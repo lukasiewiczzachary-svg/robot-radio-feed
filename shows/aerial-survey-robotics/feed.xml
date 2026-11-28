@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Two drones build one map beneath the trees</title>
+<description>November 1, 2018: A university test uses laser scans and shared landmarks to map a forest from multiple aircraft.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>258</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102</link>
+<guid isPermaLink="false">c72ea198-2b20-ba7b-54ed-f693e132c964</guid>
+<pubDate>Sat, 28 Nov 2026 11:56:34 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c72ea198-2b20-ba7b-54ed-f693e132c964.mp3" length="2064970" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -5,7 +5,20 @@
  "shows": {
   "aerial-survey-robotics": {
    "feed": "shows/aerial-survey-robotics/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/c72ea198-2b20-ba7b-54ed-f693e132c964.mp3",
+     "audio_bytes": 2064970,
+     "audio_sha256": "c72ea1982b20ba7b54edf693e132c9646fdef4095fc82240d0a3aa668c80a5f4",
+     "event_id": "aerial-survey-robotics-mit-canopy-mapping-2018-11-01",
+     "guid": "c72ea198-2b20-ba7b-54ed-f693e132c964",
+     "locale": "en-us",
+     "source_ids": [
+      "33f632d5af32bbbef0d18f167c3cfcfb01b77a082c846ce6c33f8fb250009025"
+     ],
+     "source_url": "https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102"
+    }
+   ],
    "title": "Aerial Survey Robotics"
   },
   "agricultural-robotics": {
