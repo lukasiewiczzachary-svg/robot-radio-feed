@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Keeping track of aircraft in a simulated wildfire response</title>
+<description>March 25, 2025: NASA describes initial simulated wildfire airspace coordination tests, with portable management units and participating aircraft.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-new-wildland-fire-airspace-management-system/</link>
+<guid isPermaLink="false">7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5</guid>
+<pubDate>Sat, 28 Nov 2026 11:21:36 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5.mp3" length="2086495" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -107,7 +107,20 @@
   },
   "first-response-robotics": {
    "feed": "shows/first-response-robotics/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5.mp3",
+     "audio_bytes": 2086495,
+     "audio_sha256": "7ccd285fdbf5035696e5fd6fc83fb8d5bbd6842bd335f69465ad25102c2219b4",
+     "event_id": "first-response-robotics-wildland-airspace-2025-03-25",
+     "guid": "7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5",
+     "locale": "en-us",
+     "source_ids": [
+      "1a2bf7f692040b0dcd31cd76833dcc7851e47b5f9f742355c53deb295fb0f6cf"
+     ],
+     "source_url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-new-wildland-fire-airspace-management-system/"
+    }
+   ],
    "title": "First Response Robotics"
   },
   "fleet-control": {
