@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A tethered robot dive to the deepest part of the ocean</title>
+<description>June 2, 2009: Woods Hole Oceanographic Institution reports a May 31 tethered research dive. The account separates the vehicle’s human-piloted mission from its optional autonomous design mode.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>260</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.whoi.edu/press-room/news-release/hybrid-remotely-operated-vehicle-nereus-reaches-deepest-part-of-the-ocean/</link>
+<guid isPermaLink="false">650a3183-5bac-d27e-ff67-5a80e7c77531</guid>
+<pubDate>Sat, 28 Nov 2026 14:09:15 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/650a3183-5bac-d27e-ff67-5a80e7c77531.mp3" length="2083360" type="audio/mpeg"/>
+</item>
+<item>
 <title>An underwater machine that can travel and hold still</title>
 <description>December 29, 1970: A remotely controlled underwater vehicle design separates getting to a site from holding position to inspect or sample it. Source: United States patent 3,550,386.</description>
 <itunes:author>Robot Radio</itunes:author>
