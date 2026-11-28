@@ -1178,6 +1178,18 @@
    "feed": "shows/the-autonomous-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/eb9508bd-2160-755f-aea1-3320ee47e3ff.mp3",
+     "audio_bytes": 2127037,
+     "audio_sha256": "eb9508bd2160755faea13320ee47e3ffa6c7332978bfcef34f259d90615fb318",
+     "event_id": "the-autonomous-lab-liquid-sample-dispenser-1970-01-20",
+     "guid": "eb9508bd-2160-755f-aea1-3320ee47e3ff",
+     "locale": "en-us",
+     "source_ids": [
+      "daa08c7398f6b117c06ecdcd404734f68171f3f905fe9208eb4ef00444c07e47"
+     ],
+     "source_url": "https://patents.google.com/patent/US3491369A/en"
+    },
+    {
      "audio": "audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3",
      "audio_bytes": 2089420,
      "audio_sha256": "36e7816bcb0691d02b0a19110e87401566698d91c76f34fe33b152a7680f7e1e",
