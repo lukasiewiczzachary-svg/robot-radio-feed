@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How a small code can send an object down the right conveyor exit</title>
+<description>March 27, 1973: A conveyor sorting patent describes pairing a moving object with a code carrier that selects its discharge position.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>245</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3722425A/en</link>
+<guid isPermaLink="false">f39bbcc6-1fef-d3da-e315-f95496f37e6c</guid>
+<pubDate>Sat, 28 Nov 2026 11:25:39 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f39bbcc6-1fef-d3da-e315-f95496f37e6c.mp3" length="1964242" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

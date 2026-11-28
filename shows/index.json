@@ -256,7 +256,20 @@
   },
   "pick-pack-sort": {
    "feed": "shows/pick-pack-sort/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/f39bbcc6-1fef-d3da-e315-f95496f37e6c.mp3",
+     "audio_bytes": 1964242,
+     "audio_sha256": "f39bbcc61fefd3dae315f95496f37e6c848904963774891ac6b5c25273574798",
+     "event_id": "pick-pack-sort-conveyor-coding-1973-03-27",
+     "guid": "f39bbcc6-1fef-d3da-e315-f95496f37e6c",
+     "locale": "en-us",
+     "source_ids": [
+      "aae906cc209fa9c95996244f17f02ae92074fbcefc81bbaeebf7b0f56b442503"
+     ],
+     "source_url": "https://patents.google.com/patent/US3722425A/en"
+    }
+   ],
    "title": "Pick, Pack, Sort"
   },
   "planetary-rovers": {
