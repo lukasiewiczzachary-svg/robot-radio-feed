@@ -590,7 +590,20 @@
   },
   "vertical-flight": {
    "feed": "shows/vertical-flight/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3",
+     "audio_bytes": 2084614,
+     "audio_sha256": "007fbdb79f7297a719104e0c12f417cda3f4c4bc82d0473a2c972c2c0e42df04",
+     "event_id": "vertical-flight-nasa-design-study-2010-08-24",
+     "guid": "007fbdb7-9f72-97a7-1910-4e0c12f417cd",
+     "locale": "en-us",
+     "source_ids": [
+      "b1cc6ba69efbdf24d60285708eb471ce29b7fe703f3090d685a27dc2fe3d3303"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20100031107"
+    }
+   ],
    "title": "Vertical Flight"
   },
   "warehouse-on-wheels": {

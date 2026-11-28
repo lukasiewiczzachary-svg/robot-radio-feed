@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A field mission asks one aircraft to fly for a day and land without a runway</title>
+<description>August 24, 2010: A NASA conceptual study considers an uncrewed vertical-flight aircraft for a full-day science mission with field transport constraints.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/20100031107</link>
+<guid isPermaLink="false">007fbdb7-9f72-97a7-1910-4e0c12f417cd</guid>
+<pubDate>Sat, 28 Nov 2026 11:39:28 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3" length="2084614" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
