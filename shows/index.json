@@ -530,6 +530,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/2c1abf49-4fad-aa74-9ed1-68c46a989ac5.mp3",
+     "audio_bytes": 2105721,
+     "audio_sha256": "2c1abf494fadaa749ed168c46a989ac5ffdc2d3d16c815532c063c0302d2e719",
+     "event_id": "planetary-rovers-nasa-curiosity-first-drilled-sample-2013-02-21",
+     "guid": "2c1abf49-4fad-aa74-9ed1-68c46a989ac5",
+     "locale": "en-us",
+     "source_ids": [
+      "bf21e3724cd24f90a7303a833f537e39dbc37db8e87c35ff5f3a47b777fe5844"
+     ],
+     "source_url": "https://science.nasa.gov/resource/curiosity-collects-first-rock-sample-on-mars/"
+    },
+    {
      "audio": "audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3",
      "audio_bytes": 2019830,
      "audio_sha256": "0659d1bae79ac3724c06c2468e50aa839492dc81b24fad860208921eee0b4379",
