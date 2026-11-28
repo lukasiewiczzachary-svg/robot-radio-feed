@@ -142,7 +142,20 @@
   },
   "long-haul-autonomy": {
    "feed": "shows/long-haul-autonomy/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3",
+     "audio_bytes": 1952121,
+     "audio_sha256": "2fb8990a2fc6006659b6df248b7d8e7e19215fdaaf593772e430b2eff84b5317",
+     "event_id": "long-haul-autonomy-source-archive-2018-03-09",
+     "guid": "2fb8990a-2fc6-0066-59b6-df248b7d8e7e",
+     "locale": "en-us",
+     "source_ids": [
+      "9fec67e1cd4f1c4d905a719167163b037d19c83eaec9384b1ae5216768059ff8"
+     ],
+     "source_url": "https://waymo.com/blog/2018/03/same-driver-different-vehicle-bringing/"
+    }
+   ],
    "title": "Long Haul Autonomy"
   },
   "machine-senses": {

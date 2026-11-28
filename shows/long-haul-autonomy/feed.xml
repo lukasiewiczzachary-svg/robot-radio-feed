@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/long-haul-autonomy/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A self-driving truck takes on a real freight load in a supervised pilot</title>
+<description>March 9, 2018: Waymo announces a supervised freight pilot using self-driving trucks in the Atlanta area.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>244</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://waymo.com/blog/2018/03/same-driver-different-vehicle-bringing/</link>
+<guid isPermaLink="false">2fb8990a-2fc6-0066-59b6-df248b7d8e7e</guid>
+<pubDate>Sat, 28 Nov 2026 10:58:12 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3" length="1952121" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
