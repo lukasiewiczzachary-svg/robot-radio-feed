@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A robot simulation makes its programmers question how to describe behavior</title>
+<description>June 15, 1972: A research report describes how a simulated robot prompted an inquiry into ways to write the same routine. It does not demonstrate a new physical robot or measured speed improvement.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19720020547</link>
+<guid isPermaLink="false">091104c3-6d21-e2d1-5e93-4eacacac019c</guid>
+<pubDate>Sat, 28 Nov 2026 17:00:35 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/091104c3-6d21-e2d1-5e93-4eacacac019c.mp3" length="2178446" type="audio/mpeg"/>
+</item>
+<item>
 <title>What a robot learns in a simulated world</title>
 <description>October 31, 2017: The October 2017 author account compares simulated examples and recorded real grasps, and explains what did and did not transfer.</description>
 <itunes:author>Robot Radio</itunes:author>
