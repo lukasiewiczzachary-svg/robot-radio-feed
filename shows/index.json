@@ -1460,6 +1460,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
+     "audio_bytes": 2115125,
+     "audio_sha256": "9ba4a012c4a78710ecaad4f67ab2165510751978518f389a911f74beefedb264",
+     "event_id": "the-robot-cell-clay-car-to-press-die-1970-09-05",
+     "guid": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655",
+     "locale": "en-us",
+     "source_ids": [
+      "e795e9cffda87271881691ef1d738ead68e0b5f8ae57b672214a93ab4ee8961d"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf"
+    },
+    {
      "audio": "audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
      "audio_bytes": 1996843,
      "audio_sha256": "1b3b327401142a495492fbd56bc28f5fa024affabd5c978866d65050bb94c73b",

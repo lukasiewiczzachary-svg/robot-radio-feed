@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>From a clay car to a press die</title>
+<description>September 5, 1970: A Toyota engineer traces how a car design travels from clay models and drawings to the tools that will shape sheet metal.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>264</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf</link>
+<guid isPermaLink="false">9ba4a012-c4a7-8710-ecaa-d4f67ab21655</guid>
+<pubDate>Sat, 28 Nov 2026 21:50:26 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3" length="2115125" type="audio/mpeg"/>
+</item>
+<item>
 <title>Repairing a motor control without rebuilding it</title>
 <description>July 25, 1970: An engineering report describes standardized motor-control units that could be replaced separately, while distinguishing that design from tests of the components themselves.</description>
 <itunes:author>Robot Radio</itunes:author>
