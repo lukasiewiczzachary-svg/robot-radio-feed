@@ -144,7 +144,20 @@
   },
   "ocean-instruments": {
    "feed": "shows/ocean-instruments/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/48dcede7-dd90-5cbb-4a37-ff604f32434d.mp3",
+     "audio_bytes": 2033205,
+     "audio_sha256": "48dcede7dd905cbb4a37ff604f32434dff2012cfed35432a0cfbdd266d12a9d9",
+     "event_id": "autonomous-oceanographic-data-buoy-1970-04-14",
+     "guid": "48dcede7-dd90-5cbb-4a37-ff604f32434d",
+     "locale": "en-us",
+     "source_ids": [
+      "b24ea983f93c67d620bfbd5dc40d2c1f9f6c1e59332b6dc1eebee0ba2163db9c"
+     ],
+     "source_url": "https://patents.google.com/patent/US3506841A/en"
+    }
+   ],
    "title": "Ocean Instruments"
   },
   "orbit-workshop": {
