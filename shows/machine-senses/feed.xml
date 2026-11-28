@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>An optical scanner follows a curve without moving its internal optics</title>
+<description>March 24, 1970: A patent describes a moving head that follows a drawn curve while optical components stay fixed within the head. The document gives a proposal, not a demonstrated production performance result.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>265</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3502880A/en</link>
+<guid isPermaLink="false">605dddf7-d85c-bfb4-f60f-cc046bbcfe5d</guid>
+<pubDate>Sat, 28 Nov 2026 18:07:18 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d.mp3" length="2120558" type="audio/mpeg"/>
+</item>
+<item>
 <title>A fingertip sensor helps a robot line up a dangling plug</title>
 <description>September 19, 2014: A camera and gel in a fingertip help a research robot align a connector more precisely. This experiment does not establish general dexterity.</description>
 <itunes:author>Robot Radio</itunes:author>
