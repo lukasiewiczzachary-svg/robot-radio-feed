@@ -25,7 +25,20 @@
   },
   "below-the-surface": {
    "feed": "shows/below-the-surface/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/585c30aa-f834-093c-849a-a42ea3540bed.mp3",
+     "audio_bytes": 2051177,
+     "audio_sha256": "585c30aaf834093c849aa42ea3540bedf9bc1586935bac01b88316120a873d99",
+     "event_id": "steadier-remote-underwater-vehicle-1970-12-29",
+     "guid": "585c30aa-f834-093c-849a-a42ea3540bed",
+     "locale": "en-us",
+     "source_ids": [
+      "317a4dfd8b9eeee41349d09482fd2acb3fa0ee74c0a713c0b9ae3026b3522a31"
+     ],
+     "source_url": "https://patents.google.com/patent/US3550386A/en"
+    }
+   ],
    "title": "Below the Surface"
   },
   "care-at-home": {

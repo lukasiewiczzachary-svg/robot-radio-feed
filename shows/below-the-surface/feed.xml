@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An underwater machine that can travel and hold still</title>
+<description>December 29, 1970: A remotely controlled underwater vehicle design separates getting to a site from holding position to inspect or sample it. Source: United States patent 3,550,386.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>256</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3550386A/en</link>
+<guid isPermaLink="false">585c30aa-f834-093c-849a-a42ea3540bed</guid>
+<pubDate>Sat, 28 Nov 2026 10:15:07 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/585c30aa-f834-093c-849a-a42ea3540bed.mp3" length="2051177" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
