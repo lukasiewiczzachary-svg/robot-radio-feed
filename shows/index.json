@@ -199,7 +199,20 @@
   },
   "machine-senses": {
    "feed": "shows/machine-senses/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3",
+     "audio_bytes": 2106348,
+     "audio_sha256": "07cd5bd217fac79617941cf0a2f98a87276161c001029e7e9749c3b0a1332811",
+     "event_id": "machine-senses-character-features-1971-10-12",
+     "guid": "07cd5bd2-17fa-c796-1794-1cf0a2f98a87",
+     "locale": "en-us",
+     "source_ids": [
+      "06abbc721ce8d46f1a7ea6de262c641dae90fae98af248e2a5ce7f6b320d321c"
+     ],
+     "source_url": "https://patents.google.com/patent/US3613080A/en"
+    }
+   ],
    "title": "Machine Senses"
   },
   "mobile-manipulation": {

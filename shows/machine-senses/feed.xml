@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A machine can recognize a letter by asking smaller questions first</title>
+<description>October 12, 1971: A character recognition patent describes extracting local features as a scanned pattern moves through a window.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>263</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3613080A/en</link>
+<guid isPermaLink="false">07cd5bd2-17fa-c796-1794-1cf0a2f98a87</guid>
+<pubDate>Sat, 28 Nov 2026 11:31:54 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3" length="2106348" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
