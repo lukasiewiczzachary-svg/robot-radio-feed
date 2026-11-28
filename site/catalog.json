@@ -45,6 +45,25 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "spiral-blue-forest-lidar-2025-09-29",
+    "lang": "en",
+    "title": "Mapping Forests from Orbit",
+    "description": "Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.",
+    "original": "2025-09-29",
+    "published": "2026-11-28",
+    "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
+    "paragraphs": [
+      "A picture of a forest from above shows the canopy. It tells you less about the vegetation underneath. A Sydney-led project aims to test whether a laser sensor small enough for a satellite can help fill in that part of the picture.",
+      "Spiral Blue said on September 29, 2025 that it had received A$3 million under Australia’s Cooperative Research Centres Projects program. The project aims to use laser ranging and onboard processing to collect observations that could help researchers study forest biomass and bushfire fuel. It is a grant announcement, not a report of a successful orbital test.",
+      "A laser return can tell researchers something about the distance to the surface it bounced off. In a forest, returns from different heights can add context an overhead photograph does not provide. That could help distinguish what is visible at the top of the canopy from observations below it. A missing return, though, does not prove an area is clear.",
+      "For forestry teams, that distinction matters. Mapping vegetation structure may help identify where to look more closely, but a vegetation map alone cannot predict where a fire will start or how it will spread. Weather and fuel moisture matter too. Likewise, measurements of forest structure can inform biomass estimates; they are not direct measurements of carbon.",
+      "Spiral Blue says the technology has been validated in the laboratory. The company intends to test it in the stratosphere in 2026 and in space in 2027. The useful benchmark for the project is not just whether the sensor works from higher up, but whether its observations can be checked against measurements on the ground."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "clay-car-to-press-die-1970-09-05",
