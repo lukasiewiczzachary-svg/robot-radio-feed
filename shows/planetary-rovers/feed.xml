@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Radio tracking draws a separate map of an Apollo rover trip</title>
+<description>November 16, 1972: A timing meeting wraps up with a distinct way to map an Apollo 16 rover trip: using Earth-based radio observations and comparing the result with the rover's onboard readings.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19750003186</link>
+<guid isPermaLink="false">0bd5a085-64f1-26c7-ce42-0036f7db0e89</guid>
+<pubDate>Sat, 28 Nov 2026 17:21:04 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0bd5a085-64f1-26c7-ce42-0036f7db0e89.mp3" length="2126619" type="audio/mpeg"/>
+</item>
+<item>
 <title>Three landmarks give a lunar rover a backup navigation proposal</title>
 <description>June 25, 1971: NASA proposes a way to estimate a lunar rover's position using three landmark observations, with crew observations and work on the ground. It does not claim the method was used.</description>
 <itunes:author>Robot Radio</itunes:author>
