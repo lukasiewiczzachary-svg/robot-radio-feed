@@ -20,7 +20,20 @@
   },
   "autonomous-surface-vessels": {
    "feed": "shows/autonomous-surface-vessels/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/e77b4a92-5e40-73e1-d709-7f7ff7cbeabc.mp3",
+     "audio_bytes": 2122857,
+     "audio_sha256": "e77b4a925e4073e1d7097f7ff7cbeabcc160cd921b0acd216b0d234fc034233b",
+     "event_id": "autonomous-surface-vessels-atlantic-crossing-2019-08-08",
+     "guid": "e77b4a92-5e40-73e1-d709-7f7ff7cbeabc",
+     "locale": "en-us",
+     "source_ids": [
+      "594a9f4a6218dafe7f7dcac8f4ffcd51ad1d3772d728a2992540d243427646e1"
+     ],
+     "source_url": "https://www.saildrone.com/news/saildrone-completes-fastest-atlantic-crossing-unmanned-vehicle"
+    }
+   ],
    "title": "Autonomous Surface Vessels"
   },
   "below-the-surface": {

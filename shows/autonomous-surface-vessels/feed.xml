@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An uncrewed sailboat crosses an ocean after a repair</title>
+<description>August 8, 2019: Saildrone describes the repair and relaunch of a research vessel followed by a seventy-five-day crossing from Bermuda to southern England.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>265</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.saildrone.com/news/saildrone-completes-fastest-atlantic-crossing-unmanned-vehicle</link>
+<guid isPermaLink="false">e77b4a92-5e40-73e1-d709-7f7ff7cbeabc</guid>
+<pubDate>Sat, 28 Nov 2026 11:06:22 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e77b4a92-5e40-73e1-d709-7f7ff7cbeabc.mp3" length="2122857" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
