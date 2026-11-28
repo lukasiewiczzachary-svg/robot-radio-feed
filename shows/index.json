@@ -518,7 +518,20 @@
   },
   "robot-reinforcement-learning": {
    "feed": "shows/robot-reinforcement-learning/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/463b9d3e-716e-e194-c44c-d1a68b62349e.mp3",
+     "audio_bytes": 2156085,
+     "audio_sha256": "463b9d3e716ee194c44cd1a68b62349e2e6a2496e9ae1eac35c50f482611d396",
+     "event_id": "robot-reinforcement-learning-google-grasp-feedback-2018-06-28",
+     "guid": "463b9d3e-716e-e194-c44c-d1a68b62349e",
+     "locale": "en-us",
+     "source_ids": [
+      "35933bf65a8b87a3ee1828feb69b1437cc3a72e364eea9d5e2e3011bf861919d"
+     ],
+     "source_url": "https://research.google/blog/scalable-deep-reinforcement-learning-for-robotic-manipulation/"
+    }
+   ],
    "title": "Robot Reinforcement Learning"
   },
   "robot-training-data": {
