@@ -45,7 +45,20 @@
   },
   "driver-assist-watch": {
    "feed": "shows/driver-assist-watch/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/a2a68d4e-4ff0-fb7d-5df2-ed764f6167af.mp3",
+     "audio_bytes": 1971765,
+     "audio_sha256": "a2a68d4e4ff0fb7d5df2ed764f6167af57cc5a3690566cfde387032032f52740",
+     "event_id": "automatic-vehicle-spacing-1970-02-01",
+     "guid": "a2a68d4e-4ff0-fb7d-5df2-ed764f6167af",
+     "locale": "en-us",
+     "source_ids": [
+      "21ea9a2cd8feaf7736094fb7c8921774ef172d6d4bac43231d3ae79f5ea7cbfb"
+     ],
+     "source_url": "https://saemobilus.sae.org/papers/automatic-headway-control-automatic-vehicle-spacing-system-700086"
+    }
+   ],
    "title": "Driver Assist Watch"
   },
   "driverless-transit": {
