@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A powered artificial arm needs both a command and a power source</title>
+<description>October 30, 1970: An original biomedical engineering review compares ways of powering and controlling artificial limbs and orthotic devices.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>291</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/</link>
+<guid isPermaLink="false">2f5a4f0a-28d0-592d-42fa-76bf23128326</guid>
+<pubDate>Sat, 28 Nov 2026 10:55:51 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3" length="2329956" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -483,7 +483,20 @@
   },
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3",
+     "audio_bytes": 2329956,
+     "audio_sha256": "2f5a4f0a28d0592d42fa76bf23128326005afafc681732fe9c0ab13f6178a281",
+     "event_id": "wearable-assistance-externally-powered-prosthetics-1970-10-30",
+     "guid": "2f5a4f0a-28d0-592d-42fa-76bf23128326",
+     "locale": "en-us",
+     "source_ids": [
+      "9ee5e8d65306a174a098edd97ec891093a142fdf2cf9562d1baf9999b9c7c983"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/"
+    }
+   ],
    "title": "Wearable Assistance"
   }
  }
