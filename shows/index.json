@@ -253,6 +253,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/14f633d0-d492-6333-93d3-78344cf1dc4c.mp3",
+     "audio_bytes": 2190776,
+     "audio_sha256": "14f633d0d492633393d378344cf1dc4c4abcf4e983c625b7f2540f0ff738e168",
+     "event_id": "fleet-control-cmu-cobot-1000-km-2014-11-25",
+     "guid": "14f633d0-d492-6333-93d3-78344cf1dc4c",
+     "locale": "en-us",
+     "source_ids": [
+      "4829221027443a453a2666227e3caf6a73fffad57700c7cd5b76ace37cbb74fc"
+     ],
+     "source_url": "https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html"
+    },
+    {
      "audio": "audio/1f1713b3-362b-6e22-a449-1c6ef13111b2.mp3",
      "audio_bytes": 2158593,
      "audio_sha256": "1f1713b3362b6e22a4491c6ef13111b2e9b0ec9f66c622ceea52794c38d4d474",

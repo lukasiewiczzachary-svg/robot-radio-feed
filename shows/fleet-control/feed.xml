@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Three campus robots report a thousand kilometers indoors</title>
+<description>November 25, 2014: A university reports that three campus robots collectively logged a thousand kilometers indoors, distinguishing the team's operations evidence from a general claim of autonomy.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>274</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html</link>
+<guid isPermaLink="false">14f633d0-d492-6333-93d3-78344cf1dc4c</guid>
+<pubDate>Sat, 28 Nov 2026 15:28:02 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/14f633d0-d492-6333-93d3-78344cf1dc4c.mp3" length="2190776" type="audio/mpeg"/>
+</item>
+<item>
 <title>A virtual warehouse puts fleet changes to the test</title>
 <description>January 6, 2025: A vendor blueprint models a warehouse fleet so changes to missions and routes can be studied before deployment.</description>
 <itunes:author>Robot Radio</itunes:author>
