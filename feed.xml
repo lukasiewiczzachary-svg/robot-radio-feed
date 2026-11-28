@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Robot Radio</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/feed.xml</link>
+<description>News on robotics and autonomy, read from primary sources.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Iberdrola España examines the industrial deployment of AI, robotics and drones on electricity grids at its Bilbao hub</title>
+<description>Robot Radio for November 27, 2026. In Bilbao, Iberdrola España brought together utility staff, a field contractor and researchers to discuss what would make drones and ground robots useful for everyday grid maintenance. Source: Iberdrola España press room, 27 November 2026, https://www.iberdrolaespana.com/sala-comunicacion/noticias/despliegue-industrial-ia-robotrica-drones-redes-electricas. Synthetic voice narration. The script and audio were checked by software only; no person reviewed this audio before release.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.iberdrolaespana.com/sala-comunicacion/noticias/despliegue-industrial-ia-robotrica-drones-redes-electricas</link>
+<guid isPermaLink="false">4e44f782-8740-342d-0f5b-6265d9e592bc</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4e44f782-8740-342d-0f5b-6265d9e592bc.mp3" length="2179909" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>
