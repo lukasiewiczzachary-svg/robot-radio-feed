@@ -578,6 +578,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/24d80b6d-6b64-68e9-44ae-d1fbc863513b.mp3",
+     "audio_bytes": 2262038,
+     "audio_sha256": "24d80b6d6b6468e944aed1fbc863513b3fd5bda000c358f2452cce93b7e1267f",
+     "event_id": "planetary-rovers-nasa-robot-rock-dating-instrument-2015-07-24",
+     "guid": "24d80b6d-6b64-68e9-44ae-d1fbc863513b",
+     "locale": "en-us",
+     "source_ids": [
+      "f991d6c811c4308904466067ae2d83b38749413a2678f965d3bb8716ce0ad43c"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20150015513"
+    },
+    {
      "audio": "audio/2c1abf49-4fad-aa74-9ed1-68c46a989ac5.mp3",
      "audio_bytes": 2105721,
      "audio_sha256": "2c1abf494fadaa749ed168c46a989ac5ffdc2d3d16c815532c063c0302d2e719",
