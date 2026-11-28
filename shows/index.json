@@ -1256,6 +1256,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/1a587f7d-96cc-8562-1df5-12cfdadd0729.mp3",
+     "audio_bytes": 2115543,
+     "audio_sha256": "1a587f7d96cc85621df512cfdadd0729277574035419e4784d45e07e0128d3e0",
+     "event_id": "the-human-shift-steel-crew-display-1970-08-25",
+     "guid": "1a587f7d-96cc-8562-1df5-12cfdadd0729",
+     "locale": "en-us",
+     "source_ids": [
+      "44ea3c05d033e3a858e6fe207d0685c916f3e6c1befa10362c6abac73ad5b680"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/08/1970_08_01.pdf"
+    },
+    {
      "audio": "audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3",
      "audio_bytes": 2134978,
      "audio_sha256": "f8c038b5722f74ebf1514935afabe9b09b1ea1f0978373b6c29dedf4de079d31",
