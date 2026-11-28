@@ -349,6 +349,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
+     "audio_bytes": 1960062,
+     "audio_sha256": "e3563855e638cbaf452967ade25f1d0ae854925ecfea86e3a2a22595a19ea86a",
+     "event_id": "humanoid-dispatch-volvo-hexagon-ghent-2026-11-26",
+     "guid": "e3563855-e638-cbaf-4529-67ade25f1d0a",
+     "locale": "en-us",
+     "source_ids": [
+      "272d2a2e01f77f1fb50877a2d4b141f324caa4948437ac20235ca3c8d6bbd44c"
+     ],
+     "source_url": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398"
+    },
+    {
      "audio": "audio/4d0de109-c30c-917b-8236-2f17adf391a5.mp3",
      "audio_bytes": 2244274,
      "audio_sha256": "4d0de109c30c917b82362f17adf391a52a28753e2bad17f8aa91d648355d82ea",
