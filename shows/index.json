@@ -678,7 +678,20 @@
   },
   "secure-by-design": {
    "feed": "shows/secure-by-design/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/363c3115-3564-3f25-554a-fe3f72363473.mp3",
+     "audio_bytes": 2150025,
+     "audio_sha256": "363c311535643f25554afe3f723634739d4595149c0f9131119fd71f402ce102",
+     "event_id": "secure-by-design-cisa-ot-procurement-2025-01-13",
+     "guid": "363c3115-3564-3f25-554a-fe3f72363473",
+     "locale": "en-us",
+     "source_ids": [
+      "ea0e9018de6c242067fe8d9f7a6a5be125208b1a28fc18d69bbd7c0e0486e54a"
+     ],
+     "source_url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3cc4725"
+    }
+   ],
    "title": "Secure by Design"
   },
   "shared-skies": {
