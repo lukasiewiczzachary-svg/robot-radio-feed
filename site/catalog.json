@@ -71,6 +71,24 @@
   {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "jsme-rough-turning-1970-10-05",
+    "lang": "en",
+    "title": "Programming the First Cut",
+    "description": "An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.",
+    "original": "1970-10-05",
+    "published": "2026-11-28",
+    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
+    "paragraphs": [
+      "A drawing tells a machinist what the finished part should look like. It doesn't tell the lathe how to make the first rough cut. An October 1970 abstract in the Journal of the Japan Society of Mechanical Engineers describes a computer program designed to help make that decision for a specific operation: lengthwise rough turning.",
+      "The researchers drew on twelve years of test data. They describe breaking the decision into smaller routines, from classifying the material and checking which feed rates are available on the machine to considering the load and power required to make the cut.",
+      "The program is meant to improve productivity while retaining a reasonable tool life. That is different from simply choosing the quickest possible pass. The abstract also describes checking for chatter, unwanted vibration during cutting, and choosing a chip breaker.",
+      "The abstract reports no factory-wide savings or universal setting for a lathe. It describes how to turn test data and practical machine limits into programming decisions for one kind of work. It is a shift in what gets programmed: not just where the tool moves, but how the conditions for that move are chosen."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "clay-car-to-press-die-1970-09-05",
     "lang": "en",
     "title": "From a clay car to a press die",
