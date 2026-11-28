@@ -723,6 +723,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/ccb88541-ae94-a52f-7e51-1b9d295b136e.mp3",
+     "audio_bytes": 2068732,
+     "audio_sha256": "ccb88541ae94a52f7e511b9d295b136ebbf18157e2431125ce37bd47bb5760fd",
+     "event_id": "robot-grippers-nasa-patent-contact-calculation-2015-06-30",
+     "guid": "ccb88541-ae94-a52f-7e51-1b9d295b136e",
+     "locale": "en-us",
+     "source_ids": [
+      "eb85dd13c478d71056188b95bb29724bda59440014a5ec2c0d8460d33690c6a7"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20150012208"
+    },
+    {
      "audio": "audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3",
      "audio_bytes": 2036967,
      "audio_sha256": "3ec73c0651a30141c255ecac265c251c4eb436f77c84be113df6a1fc31178c7e",
