@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Tiny robots that sense and signal to their neighbors</title>
+<description>December 2, 2008: The European Commission’s research news service reports on how small research robots could use infrared to sense or signal near their neighbors. It distinguishes individual capabilities from the project’s larger target.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>262</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots</link>
+<guid isPermaLink="false">c06b587d-3d28-1fdc-a47c-3feb9568bedd</guid>
+<pubDate>Sat, 28 Nov 2026 13:52:28 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3" length="2098616" type="audio/mpeg"/>
+</item>
+<item>
 <title>A machine can recognize a letter by asking smaller questions first</title>
 <description>October 12, 1971: A character recognition patent describes extracting local features as a scanned pattern moves through a window.</description>
 <itunes:author>Robot Radio</itunes:author>

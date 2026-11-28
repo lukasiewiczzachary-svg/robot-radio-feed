@@ -331,6 +331,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3",
+     "audio_bytes": 2098616,
+     "audio_sha256": "c06b587d3d281fdca47c3feb9568beddb6ac8ce38be86606b994af29bd198d7d",
+     "event_id": "machine-senses-cordis-i-swarm-infrared-2008-12-02",
+     "guid": "c06b587d-3d28-1fdc-a47c-3feb9568bedd",
+     "locale": "en-us",
+     "source_ids": [
+      "ca2d9948ee833481f0fdf4823d58c864757a9a72b45187c8bf5f8131cef6cabb"
+     ],
+     "source_url": "https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots"
+    },
+    {
      "audio": "audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3",
      "audio_bytes": 2106348,
      "audio_sha256": "07cd5bd217fac79617941cf0a2f98a87276161c001029e7e9749c3b0a1332811",
