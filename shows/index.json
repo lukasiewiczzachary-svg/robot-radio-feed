@@ -1611,6 +1611,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/b5397291-50e2-4120-5134-656872d557cf.mp3",
+     "audio_bytes": 1929760,
+     "audio_sha256": "b539729150e241205134656872d557cfafc1d8ce1ed8daf04b7bc394bd924fc6",
+     "event_id": "warehouse-on-wheels-overhead-crane-racks-1970-02-10",
+     "guid": "b5397291-50e2-4120-5134-656872d557cf",
+     "locale": "en-us",
+     "source_ids": [
+      "cf68a9f36294b661fb376ebaf37539bf984acb15ec355e4f6d93dbcbca7222a1"
+     ],
+     "source_url": "https://patents.google.com/patent/US3494488A/en"
+    },
+    {
      "audio": "audio/7d5dbbd2-35ea-87b6-de57-5d052e63d61d.mp3",
      "audio_bytes": 1922655,
      "audio_sha256": "7d5dbbd235ea87b6de575d052e63d61d88c535b55737dd102acfb771d3884f8f",
