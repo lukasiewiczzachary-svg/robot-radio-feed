@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>One wheel, two jobs for a camera sent to Mars</title>
+<description>January 15, 1970: A symposium paper explains how a shallow rotating disk combines the shutter and filter changes in the Mariner wide-angle camera. Source: the original proceedings and NASA archive record.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>259</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19700012131</link>
+<guid isPermaLink="false">bae70984-5248-f56f-367a-87e032e24131</guid>
+<pubDate>Sat, 28 Nov 2026 09:42:34 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bae70984-5248-f56f-367a-87e032e24131.mp3" length="2069567" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

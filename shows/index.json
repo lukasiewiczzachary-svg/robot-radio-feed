@@ -130,7 +130,21 @@
   },
   "planetary-rovers": {
    "feed": "shows/planetary-rovers/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/bae70984-5248-f56f-367a-87e032e24131.mp3",
+     "audio_bytes": 2069567,
+     "audio_sha256": "bae709845248f56f367a87e032e24131df494d8b6e9d6af95b003c0283ff1b1e",
+     "event_id": "mariner-camera-shutter-1970-01-15",
+     "guid": "bae70984-5248-f56f-367a-87e032e24131",
+     "locale": "en-us",
+     "source_ids": [
+      "1a3df52be3858b3683b0d4b5e6edfa4745e8b4447784784c0eaf5a303ad0d401",
+      "2efffda40b243765cfdfe206ac6727ed659a9ced3ea84884f7601846dd227747"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19700012131"
+    }
+   ],
    "title": "Planetary Rovers"
   },
   "recovery-machines": {
