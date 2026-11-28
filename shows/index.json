@@ -407,7 +407,20 @@
   },
   "permission-to-operate": {
    "feed": "shows/permission-to-operate/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/5ea5bd2c-b57f-204d-311d-29c51ab58e87.mp3",
+     "audio_bytes": 2395367,
+     "audio_sha256": "5ea5bd2cb57f204d311d29c51ab58e879679e9519dc2d375465398932f6b3df7",
+     "event_id": "permission-to-operate-faa-air-carrier-certification-2019-10-01",
+     "guid": "5ea5bd2c-b57f-204d-311d-29c51ab58e87",
+     "locale": "en-us",
+     "source_ids": [
+      "ec650f69f05fa934e96a129dd57fe1e4913d8aa612c2991eff2ca924a43c6c05"
+     ],
+     "source_url": "https://www.faa.gov/newsroom/us-transportation-secretary-elaine-l-chao-announces-faa-certification-ups-flight-forward"
+    }
+   ],
    "title": "Permission to Operate"
   },
   "pick-pack-sort": {
