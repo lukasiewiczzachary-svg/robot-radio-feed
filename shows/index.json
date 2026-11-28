@@ -342,7 +342,20 @@
   },
   "sim-to-real": {
    "feed": "shows/sim-to-real/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3",
+     "audio_bytes": 3301084,
+     "audio_sha256": "e618616a9fa796dec5da5078e6e7d9c173d4666287a53ee28f6fc1819783bf88",
+     "event_id": "sim-to-real-research-archive-2024-07-31",
+     "guid": "e618616a-9fa7-96de-c5da-5078e6e7d9c1",
+     "locale": "en-us",
+     "source_ids": [
+      "8eabc924a0e7409cc6b3c2d606611026a7667a4361a2f840c1705924b2c49fd0"
+     ],
+     "source_url": "https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731"
+    }
+   ],
    "title": "Sim to Real"
   },
   "subsea-infrastructure-robotics": {
