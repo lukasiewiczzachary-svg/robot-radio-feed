@@ -23,6 +23,24 @@
     }
   },
   {
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "volvo-hexagon-ghent-2026-11-26",
+    "lang": "en",
+    "title": "Volvo’s Humanoid Trial Starts With Two Fixtures",
+    "description": "Volvo Cars is training a Hexagon humanoid to place components in fixtures at its Ghent plant before a planned factory pilot.",
+    "original": "2026-11-26",
+    "published": "2026-11-28",
+    "source": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398",
+    "paragraphs": [
+      "Volvo Cars says it is training Hexagon Robotics’ AEON humanoid at its Ghent factory in Belgium. The first task is precise placement of components into two fixtures. It is training for a planned pilot, not yet production use.",
+      "The carmaker says the team is using imitation learning, teaching the robot by showing it how a task is done. The initial assignment gives it a specific outcome to assess. Volvo has not reported a success rate for that assignment, a verified improvement in throughput or a reduction in worker strain.",
+      "The robot moves on wheels rather than on feet. Volvo frames it as a possible complement to fixed automation in jobs that call for more flexibility. In later training, the carmaker expects to try harder work such as handling more than one component, moving around the production area and interacting with existing automated systems.",
+      "The company plans a pilot in the first half of 2027, with the goal of putting the robots into production from the middle of that year. The useful question is whether the robot can perform repeatably as the work gets harder, not just whether it can place a component in a demonstration."
+    ],
+    "audio": null
+  },
+  {
     "show": "hospital-rounds",
     "show_name": "Hospital Rounds",
     "key": "moxi-2-delivery-rollout-2026-08-17",
