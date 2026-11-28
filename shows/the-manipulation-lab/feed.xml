@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A research robot reads the drawing and looks for the parts</title>
+<description>November 25, 1970: Hitachi announces a research prototype that interprets an assembly drawing, finds physical parts, and plans handling within a limited class of shapes. This is not factory deployment.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>276</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_00_news.pdf</link>
+<guid isPermaLink="false">efa23243-b788-78ff-c09e-1aa641020ea5</guid>
+<pubDate>Sat, 28 Nov 2026 18:35:15 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/efa23243-b788-78ff-c09e-1aa641020ea5.mp3" length="2211047" type="audio/mpeg"/>
+</item>
+<item>
 <title>A report asks how to move robot software between labs</title>
 <description>September 15, 1972: A lab report describes what might transfer from one robot research setup to another, and what still needs adapting. It does not certify that the transfer was complete.</description>
 <itunes:author>Robot Radio</itunes:author>
