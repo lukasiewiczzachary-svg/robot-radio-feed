@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A study considers how a lunar rover could navigate between fixes</title>
+<description>January 20, 1970: A dated engineering study considers combining continuous position estimates and periodic fixes for a proposed lunar rover. It is analysis, not a report of lunar travel.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>260</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19700026210</link>
+<guid isPermaLink="false">69d06445-79a7-8fcf-fb45-1b45e23f52d3</guid>
+<pubDate>Sat, 28 Nov 2026 13:08:47 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3" length="2077927" type="audio/mpeg"/>
+</item>
+<item>
 <title>One wheel, two jobs for a camera sent to Mars</title>
 <description>January 15, 1970: A symposium paper explains how a shallow rotating disk combines the shutter and filter changes in the Mariner wide-angle camera. Source: the original proceedings and NASA archive record.</description>
 <itunes:author>Robot Radio</itunes:author>

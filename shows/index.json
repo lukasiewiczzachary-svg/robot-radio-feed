@@ -458,6 +458,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3",
+     "audio_bytes": 2077927,
+     "audio_sha256": "69d0644579a78fcffb451b45e23f52d3d250a9844b4952cec7e0f6618a0bfe5c",
+     "event_id": "planetary-rovers-nasa-dual-mode-navigation-1970-01-20",
+     "guid": "69d06445-79a7-8fcf-fb45-1b45e23f52d3",
+     "locale": "en-us",
+     "source_ids": [
+      "2b2b415965b009d5a168ea25b8e8b2be7d34d6cea85367ed58d0b250d8b83e34"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19700026210"
+    },
+    {
      "audio": "audio/bae70984-5248-f56f-367a-87e032e24131.mp3",
      "audio_bytes": 2069567,
      "audio_sha256": "bae709845248f56f367a87e032e24131df494d8b6e9d6af95b003c0283ff1b1e",
