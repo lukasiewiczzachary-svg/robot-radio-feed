@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An industrial inspection robotics company announces a fifty million dollar round</title>
+<description>May 16, 2023: The May 2023 announcement describes a Series B round and intentions for global delivery and service, not realized revenue or safety results.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>293</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.ngpcap.com/insights/anybotics-secures-50m-series-b-funding-to-revolutionize-industrial-inspection-with-its-four-legged-robotic-workforce</link>
+<guid isPermaLink="false">afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd</guid>
+<pubDate>Sat, 28 Nov 2026 12:56:19 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd.mp3" length="2343122" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

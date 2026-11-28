@@ -598,7 +598,20 @@
   },
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd.mp3",
+     "audio_bytes": 2343122,
+     "audio_sha256": "afe415b30676c5d0a8ec3dfa2e1fb4fd173af4aec6d4a37e24809c73d266f7a7",
+     "event_id": "robotics-capital-anybotics-series-b-2023-05-16",
+     "guid": "afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd",
+     "locale": "en-us",
+     "source_ids": [
+      "a56f7ccddc619addc3d2630bc173e43f160933b0b0085a6161c82abd86b7cf1a"
+     ],
+     "source_url": "https://www.ngpcap.com/insights/anybotics-secures-50m-series-b-funding-to-revolutionize-industrial-inspection-with-its-four-legged-robotic-workforce"
+    }
+   ],
    "title": "Robotics Capital"
   },
   "robotics-m-a": {
