@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Teaching a computer-controlled hand to work by contact</title>
+<description>July 5, 1970: An original engineering paper describes practical experiments with a computer-controlled artificial hand and contact sensing.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>394</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076129/_article/-char/ja/</link>
+<guid isPermaLink="false">52e1458a-c457-58db-314b-1d8fc1bf12d1</guid>
+<pubDate>Sat, 28 Nov 2026 10:43:45 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3" length="3153127" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

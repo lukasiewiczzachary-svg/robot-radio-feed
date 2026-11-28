@@ -382,7 +382,20 @@
   },
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3",
+     "audio_bytes": 3153127,
+     "audio_sha256": "52e1458ac45758db314b1d8fc1bf12d13f6ae52a3d999248194f3d3f27e7071d",
+     "event_id": "the-manipulation-lab-archive-1970-07-05",
+     "guid": "52e1458a-c457-58db-314b-1d8fc1bf12d1",
+     "locale": "en-us",
+     "source_ids": [
+      "29a36b116f778b9422027e60eea558752ee511254ed02874bfc2897e6320e23f"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076129/_article/-char/ja/"
+    }
+   ],
    "title": "The Manipulation Lab"
   },
   "the-robot-cell": {
