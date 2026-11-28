@@ -629,7 +629,20 @@
   },
   "robotics-m-a": {
    "feed": "shows/robotics-m-a/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/ba6082f5-c8d4-c12a-2bee-243e17f32f27.mp3",
+     "audio_bytes": 2319925,
+     "audio_sha256": "ba6082f5c8d4c12a2bee243e17f32f27fa7f49c530c80d963a5960a12555dfe7",
+     "event_id": "robotics-m-a-boston-dynamics-hyundai-close-2021-06-21",
+     "guid": "ba6082f5-c8d4-c12a-2bee-243e17f32f27",
+     "locale": "en-us",
+     "source_ids": [
+      "e8c4f2441fc57d538f46217327ca6e1208cc162b815ce1517319e3a22de2d643"
+     ],
+     "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516"
+    }
+   ],
    "title": "Robotics M&A"
   },
   "robots-at-home": {

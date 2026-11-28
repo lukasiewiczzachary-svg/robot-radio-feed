@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A car maker closes a deal for control of a mobile robot company</title>
+<description>June 21, 2021: Hyundai’s June 2021 closing announcement separates the controlling ownership stake and reported valuation from payment details and expectations.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>290</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516</link>
+<guid isPermaLink="false">ba6082f5-c8d4-c12a-2bee-243e17f32f27</guid>
+<pubDate>Sat, 28 Nov 2026 12:59:48 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ba6082f5-c8d4-c12a-2bee-243e17f32f27.mp3" length="2319925" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
