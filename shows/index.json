@@ -583,7 +583,20 @@
   },
   "the-automated-pharmacy": {
    "feed": "shows/the-automated-pharmacy/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/c468f569-a75c-172b-6020-45f19ae767b1.mp3",
+     "audio_bytes": 2087122,
+     "audio_sha256": "c468f569a75c172b602045f19ae767b171b5b4dcf30ec7d709844a492e93e22f",
+     "event_id": "the-automated-pharmacy-va-packaging-2022-05-20",
+     "guid": "c468f569-a75c-172b-6020-45f19ae767b1",
+     "locale": "en-us",
+     "source_ids": [
+      "be5a9583f39f369ae20bfa2d0d45c751aba91825c6c61bfa76bfd32553a6d6a0"
+     ],
+     "source_url": "https://www.va.gov/northern-california-health-care/stories/pills-pharmacy-robot-debuts-at-redding-va-clinic/"
+    }
+   ],
    "title": "The Automated Pharmacy"
   },
   "the-automated-port": {

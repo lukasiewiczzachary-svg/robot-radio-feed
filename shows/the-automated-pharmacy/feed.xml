@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-pharmacy/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A pharmacy robot packages medicines and pharmacists check the result</title>
+<description>May 20, 2022: The Redding clinic’s May 2022 report describes robotic packaging alongside pharmacist review, not a change to who makes treatment decisions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.va.gov/northern-california-health-care/stories/pills-pharmacy-robot-debuts-at-redding-va-clinic/</link>
+<guid isPermaLink="false">c468f569-a75c-172b-6020-45f19ae767b1</guid>
+<pubDate>Sat, 28 Nov 2026 12:08:40 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c468f569-a75c-172b-6020-45f19ae767b1.mp3" length="2087122" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
