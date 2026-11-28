@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Repairing a motor control without rebuilding it</title>
+<description>July 25, 1970: An engineering report describes standardized motor-control units that could be replaced separately, while distinguishing that design from tests of the components themselves.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>250</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf</link>
+<guid isPermaLink="false">1b3b3274-0114-2a49-5492-fbd56bc28f5f</guid>
+<pubDate>Sat, 28 Nov 2026 20:53:53 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3" length="1996843" type="audio/mpeg"/>
+</item>
+<item>
 <title>Why a yarn winder needs more than one speed</title>
 <description>March 25, 1970: A published engineering report explains why a yarn winder uses separate motors to draw the thread, move the guide, and drive the spool.</description>
 <itunes:author>Robot Radio</itunes:author>

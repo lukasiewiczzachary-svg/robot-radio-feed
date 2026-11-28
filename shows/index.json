@@ -1436,6 +1436,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
+     "audio_bytes": 1996843,
+     "audio_sha256": "1b3b327401142a495492fbd56bc28f5fa024affabd5c978866d65050bb94c73b",
+     "event_id": "the-robot-cell-replaceable-mill-controls-1970-07-25",
+     "guid": "1b3b3274-0114-2a49-5492-fbd56bc28f5f",
+     "locale": "en-us",
+     "source_ids": [
+      "47f0420732697e80694028beaacde0b4cce30e1045d16bfc06c8585e5a4feb45"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf"
+    },
+    {
      "audio": "audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3",
      "audio_bytes": 1954002,
      "audio_sha256": "9123a9e37b17d19e188e7848bd6759bd1a2224a76f111a2a99299b7003a43c39",
