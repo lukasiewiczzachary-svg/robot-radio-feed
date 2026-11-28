@@ -257,7 +257,20 @@
   },
   "incident-desk": {
    "feed": "shows/incident-desk/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/f34d17ee-2764-992e-7fd8-37434227b4c3.mp3",
+     "audio_bytes": 2217943,
+     "audio_sha256": "f34d17ee2764992e7fd837434227b4c35ed62e3cff4b14763bc20c959c7d86d7",
+     "event_id": "incident-desk-fda-mira-console-recall-2025-06-04",
+     "guid": "f34d17ee-2764-992e-7fd8-37434227b4c3",
+     "locale": "en-us",
+     "source_ids": [
+      "ce64c654e5e7a445786bf4fba02df6673b81a15b978a9257ed638b34e5d93d99"
+     ],
+     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=213740"
+    }
+   ],
    "title": "Incident Desk"
   },
   "inspection-rounds": {

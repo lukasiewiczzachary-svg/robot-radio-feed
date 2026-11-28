@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/incident-desk/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>FDA posts a surgical robot console software recall</title>
+<description>June 4, 2025: The FDA lists a Class Two recall for a surgical robot console software version, describing a possible interrupted display and distinguishing the public posting from the manufacturer’s earlier action.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>277</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=213740</link>
+<guid isPermaLink="false">f34d17ee-2764-992e-7fd8-37434227b4c3</guid>
+<pubDate>Sat, 28 Nov 2026 13:02:07 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f34d17ee-2764-992e-7fd8-37434227b4c3.mp3" length="2217943" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
