@@ -37,6 +37,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/6020e2c0-111c-4ddf-5912-afd265e8a59d.mp3",
+     "audio_bytes": 2069567,
+     "audio_sha256": "6020e2c0111c4ddf5912afd265e8a59d8d45ebcd0ee261bfb6668535d4d7d857",
+     "event_id": "agricultural-robotics-naro-strawberry-harvest-2013-06-04",
+     "guid": "6020e2c0-111c-4ddf-5912-afd265e8a59d",
+     "locale": "en-us",
+     "source_ids": [
+      "87fec94c73cc5b2f3d33acc9a14b3195986e38d0dd0336bbfeb48e00c0203b15"
+     ],
+     "source_url": "https://www.naro.go.jp/publicity_report/press/laboratory/brain/046905.html"
+    },
+    {
      "audio": "audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3",
      "audio_bytes": 2081897,
      "audio_sha256": "850797b38acafae5cd89e4e588330c50318937cd89c369131895b33accdffbb5",
