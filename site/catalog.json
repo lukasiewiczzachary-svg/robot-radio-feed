@@ -160,6 +160,24 @@
     }
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "miniature-chip-sorter-1970-08-25",
+    "lang": "en",
+    "title": "The Sorter That Can Wait",
+    "description": "A 1970 design lets a component sorter prepare its next part without getting in the way of a test already under way.",
+    "original": "1970-08-25",
+    "published": "2026-11-28",
+    "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
+    "paragraphs": [
+      "A patent issued on August 25, 1970 describes a sorter that tests small components before sending them to the proper receptacle. It tackles a problem that does not go away simply by making the transfer arm move faster: different tests can take different amounts of time.",
+      "An earlier design kept the transfer arm on a fixed cycle, which had to allow time for the longest expected test. The patent also describes problems in a version that repeatedly switched the motor off and on. According to the inventor, those switches could interfere with the electronic test and routing signals.",
+      "The proposed design keeps the motor running but gives the arm a clutch. The arm can bring a new chip partway toward the test platform and wait there while the current chip is classified. The next chip is closer when the platform is ready, without arriving before there is room for it.",
+      "The patent also describes sharing test equipment among multiple stations. Both ideas address the same problem: one part of a machine often finishes before the other. The patent proposes ways to use that time, rather than reporting how much a particular factory saved."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "replaceable-mill-controls-1970-07-25",
