@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A robot map that can correct its own memory</title>
+<description>November 27, 2026: Robbyant releases mapping and navigation models that help robots correct their maps and remember places between tasks. The company reports benchmark results, not fleet deployment.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&amp;publisherId=259167</link>
+<guid isPermaLink="false">eda50e51-bac2-6db5-4813-95d4b35b0501</guid>
+<pubDate>Sat, 28 Nov 2026 21:12:32 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3" length="2179491" type="audio/mpeg"/>
+</item>
+<item>
 <title>A model connects camera images and words to robot actions</title>
 <description>July 28, 2023: The research team combines previously learned visual and language patterns with data from robot demonstrations to predict actions.</description>
 <itunes:author>Robot Radio</itunes:author>

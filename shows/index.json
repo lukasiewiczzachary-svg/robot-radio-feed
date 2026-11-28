@@ -861,6 +861,18 @@
    "feed": "shows/robot-foundation-models/feed.xml",
    "items": [
     {
+     "audio": "audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
+     "audio_bytes": 2179491,
+     "audio_sha256": "eda50e51bac26db5481395d4b35b0501e769088c5b6243cec25b67a9173c2cda",
+     "event_id": "robot-foundation-models-robbyant-robot-map-memory-2026-11-27",
+     "guid": "eda50e51-bac2-6db5-4813-95d4b35b0501",
+     "locale": "en-us",
+     "source_ids": [
+      "79845132f225609abefd46b20c62ce157a47843769457322944220c017ab22f2"
+     ],
+     "source_url": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167"
+    },
+    {
      "audio": "audio/0cb2760d-3e2b-0e2a-1a5b-366be7806167.mp3",
      "audio_bytes": 2124320,
      "audio_sha256": "0cb2760d3e2b0e2a1a5b366be7806167aa2a1fdf9bed0d71fbab8ac70cc05361",
