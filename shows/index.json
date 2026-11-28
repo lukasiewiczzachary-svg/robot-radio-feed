@@ -96,7 +96,20 @@
   },
   "humanoid-dispatch": {
    "feed": "shows/humanoid-dispatch/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/5741eb85-e8d5-8c48-a739-b5acdd4f6565.mp3",
+     "audio_bytes": 2500692,
+     "audio_sha256": "5741eb85e8d58c48a739b5acdd4f65654cfc021f5f5fa8876f4f2db0fe1ce11e",
+     "event_id": "humanoid-dispatch-source-archive-2026-09-23",
+     "guid": "5741eb85-e8d5-8c48-a739-b5acdd4f6565",
+     "locale": "en-us",
+     "source_ids": [
+      "059c985d18dca7c49d2371d47305d30834f872fb317a5984854f017d0c27225d"
+     ],
+     "source_url": "https://philab.esa.int/exploring-eve-with-two-new-humanoid-robots/"
+    }
+   ],
    "title": "Humanoid Dispatch"
   },
   "incident-desk": {
