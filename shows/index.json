@@ -7,6 +7,18 @@
    "feed": "shows/aerial-survey-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6.mp3",
+     "audio_bytes": 2154831,
+     "audio_sha256": "3c2854d8e8d7d8dc3c6cdfd754fd35f63a72cee5c35c61ee786e9a60ea8617b0",
+     "event_id": "aerial-survey-robotics-noaa-atmospheric-survey-2010-04-07",
+     "guid": "3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6",
+     "locale": "en-us",
+     "source_ids": [
+      "9238bebf951df836c1114954e4672c27867dac828d47057cdd633472798e5eed"
+     ],
+     "source_url": "https://csl.noaa.gov/news/2010/78_0407.html"
+    },
+    {
      "audio": "audio/c72ea198-2b20-ba7b-54ed-f693e132c964.mp3",
      "audio_bytes": 2064970,
      "audio_sha256": "c72ea1982b20ba7b54edf693e132c9646fdef4095fc82240d0a3aa668c80a5f4",

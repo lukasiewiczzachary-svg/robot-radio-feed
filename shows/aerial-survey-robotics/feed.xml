@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>An uncrewed aircraft test for atmospheric sampling</title>
+<description>April 7, 2010: NOAA describes the first science flight of an atmospheric sampling study, with observations transmitted during flight. The account distinguishes this flight from planned work and future scientific conclusions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>269</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://csl.noaa.gov/news/2010/78_0407.html</link>
+<guid isPermaLink="false">3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6</guid>
+<pubDate>Sat, 28 Nov 2026 14:13:59 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6.mp3" length="2154831" type="audio/mpeg"/>
+</item>
+<item>
 <title>Two drones build one map beneath the trees</title>
 <description>November 1, 2018: A university test uses laser scans and shared landmarks to map a forest from multiple aircraft.</description>
 <itunes:author>Robot Radio</itunes:author>
