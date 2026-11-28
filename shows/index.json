@@ -913,7 +913,20 @@
   },
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3",
+     "audio_bytes": 2115334,
+     "audio_sha256": "506af68c5d0ec0fa826229a994b25bf9fcc56707317f46816070c811b00a34e2",
+     "event_id": "the-robotic-or-fda-device-clearance-2024-03-14",
+     "guid": "506af68c-5d0e-c0fa-8262-29a994b25bf9",
+     "locale": "en-us",
+     "source_ids": [
+      "0be6793036f89e8c1985d6caf768f3c6600b4d4ef8dda68221ec027f6eb9db05"
+     ],
+     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232610"
+    }
+   ],
    "title": "The Robotic OR"
   },
   "the-safety-case": {
