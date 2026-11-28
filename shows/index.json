@@ -677,7 +677,20 @@
   },
   "synthetic-worlds": {
    "feed": "shows/synthetic-worlds/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3",
+     "audio_bytes": 2365483,
+     "audio_sha256": "167b9faa9056fca2af497aee23f9d97aa116cc2ab5f8386456d330da2d36ac3c",
+     "event_id": "synthetic-worlds-google-grasp-simulation-gap-2017-10-31",
+     "guid": "167b9faa-9056-fca2-af49-7aee23f9d97a",
+     "locale": "en-us",
+     "source_ids": [
+      "159a6d807d05b9ec8cc56cde414b3b4aebb23d6c50829ab0e2c7f6315c877ca4"
+     ],
+     "source_url": "https://research.google/blog/closing-the-simulation-to-reality-gap-for-deep-robotic-learning/"
+    }
+   ],
    "title": "Synthetic Worlds"
   },
   "the-automated-jobsite": {

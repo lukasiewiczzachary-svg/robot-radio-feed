@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What a robot learns in a simulated world</title>
+<description>October 31, 2017: The October 2017 author account compares simulated examples and recorded real grasps, and explains what did and did not transfer.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>296</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://research.google/blog/closing-the-simulation-to-reality-gap-for-deep-robotic-learning/</link>
+<guid isPermaLink="false">167b9faa-9056-fca2-af49-7aee23f9d97a</guid>
+<pubDate>Sat, 28 Nov 2026 12:39:24 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3" length="2365483" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
