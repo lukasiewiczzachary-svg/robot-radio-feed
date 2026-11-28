@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A ground study proposes a display for remote lunar rover driving</title>
+<description>June 30, 1970: Volume One of a ground study considers a proposed remote rover driver display and visual aids, not a report of operation on the Moon.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>246</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19700033701</link>
+<guid isPermaLink="false">4974ca2e-3b0f-4750-8c14-5ddba538ee4e</guid>
+<pubDate>Sat, 28 Nov 2026 13:09:51 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4974ca2e-3b0f-4750-8c14-5ddba538ee4e.mp3" length="1969675" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a remote manipulator can send force back to the operator</title>
 <description>July 23, 1970: A patent disclosure shows how a remote operator might feel the load at the far end of a mechanical manipulator.</description>
 <itunes:author>Robot Radio</itunes:author>

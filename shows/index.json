@@ -507,6 +507,18 @@
    "feed": "shows/remote-hands/feed.xml",
    "items": [
     {
+     "audio": "audio/4974ca2e-3b0f-4750-8c14-5ddba538ee4e.mp3",
+     "audio_bytes": 1969675,
+     "audio_sha256": "4974ca2e3b0f47508c145ddba538ee4e8b5d8f3abaadac0c4230504e2548732d",
+     "event_id": "remote-hands-nasa-lunar-rover-ground-study-1970-06-30",
+     "guid": "4974ca2e-3b0f-4750-8c14-5ddba538ee4e",
+     "locale": "en-us",
+     "source_ids": [
+      "7706d942f8fd3366b3b296acd2cc9f2b8d04b6c6789af6c24df88b875e81d1b9"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19700033701"
+    },
+    {
      "audio": "audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3",
      "audio_bytes": 2370498,
      "audio_sha256": "dc2aebf6fb8f203eae250c21956a362b17cf9aaa03201d335b032e89dc8b978c",
