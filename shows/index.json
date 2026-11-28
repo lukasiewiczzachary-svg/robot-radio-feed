@@ -110,7 +110,21 @@
   },
   "orbit-workshop": {
    "feed": "shows/orbit-workshop/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3",
+     "audio_bytes": 2012725,
+     "audio_sha256": "dae9adfddaf602d5d43a67b694e37f0d39773e33ea9fd7183e911ab643434ca3",
+     "event_id": "spacecraft-experiment-pointing-1970-02-03",
+     "guid": "dae9adfd-daf6-02d5-d43a-67b694e37f0d",
+     "locale": "en-us",
+     "source_ids": [
+      "53f21bd9a7fa6fcf8a6b55ad679d5b4342e9e2bc0144c1ee3a8d5356d0108866",
+      "c38ba6e6c6a2be95d655307ae74bdda87d1f118bb44b09748d6851e8bb8a2b7a"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19710004657"
+    }
+   ],
    "title": "Orbit Workshop"
   },
   "orbital-traffic": {

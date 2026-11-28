@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Keeping a spacecraft pointed without firing a jet for every correction</title>
+<description>February 3, 1970: A spacecraft pointing patent describes how three gyroscope units, sensors and a guidance computer can hold an instrument on target, with jets available when the gyroscopes reach a limit. Source: United States patent 3,493,194 and NASA archival record.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>252</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19710004657</link>
+<guid isPermaLink="false">dae9adfd-daf6-02d5-d43a-67b694e37f0d</guid>
+<pubDate>Sat, 28 Nov 2026 09:50:39 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3" length="2012725" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
