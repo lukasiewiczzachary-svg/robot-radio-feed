@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A robotic lab checks its work after moving the mirrors</title>
+<description>September 17, 2026: An MIT optics lab demonstrates automated assembly, alignment, and recovery after a disturbance.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917</link>
+<guid isPermaLink="false">36e7816b-cb06-91d0-2b0a-19110e874015</guid>
+<pubDate>Sat, 28 Nov 2026 10:59:00 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3" length="2089420" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

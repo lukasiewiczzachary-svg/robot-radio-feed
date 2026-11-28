@@ -424,7 +424,20 @@
   },
   "the-autonomous-lab": {
    "feed": "shows/the-autonomous-lab/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3",
+     "audio_bytes": 2089420,
+     "audio_sha256": "36e7816bcb0691d02b0a19110e87401566698d91c76f34fe33b152a7680f7e1e",
+     "event_id": "the-autonomous-lab-source-archive-2026-09-17",
+     "guid": "36e7816b-cb06-91d0-2b0a-19110e874015",
+     "locale": "en-us",
+     "source_ids": [
+      "d60d413610c368252e12824874d18af13fb68da99ee4b6ae98d1579666a03c9d"
+     ],
+     "source_url": "https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917"
+    }
+   ],
    "title": "The Autonomous Lab"
   },
   "the-human-shift": {
