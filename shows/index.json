@@ -980,6 +980,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/9f0fc671-5cf2-7c9e-df05-f825e8ce02b9.mp3",
+     "audio_bytes": 2132888,
+     "audio_sha256": "9f0fc6715cf27c9edf05f825e8ce02b98a7e8ac2beb52c1c35659281349a2b42",
+     "event_id": "the-automated-jobsite-mx3d-metal-bridge-proposal-2015-06-10",
+     "guid": "9f0fc671-5cf2-7c9e-df05-f825e8ce02b9",
+     "locale": "en-us",
+     "source_ids": [
+      "ec2c8a579e83cb7cd7f1790285c04106d17c5c09046985541078abb70e3809c6"
+     ],
+     "source_url": "https://old.mx3d.com/mx3d-bridge-watch-the-start-of-a-project/"
+    },
+    {
      "audio": "audio/dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a.mp3",
      "audio_bytes": 2040101,
      "audio_sha256": "dc3a2d0b966b2e6645ae0b5fb6ed702ad64a8089b0dd01220d6dfdf0707be36d",
