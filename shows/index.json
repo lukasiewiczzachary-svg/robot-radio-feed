@@ -321,7 +321,20 @@
   },
   "mobile-manipulation": {
    "feed": "shows/mobile-manipulation/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/fccc28f4-8583-a8f8-220f-0d0e1ee14490.mp3",
+     "audio_bytes": 2285652,
+     "audio_sha256": "fccc28f48583a8f8220f0d0e1ee14490c68d8c420ca81c4543210c031d732fa3",
+     "event_id": "mobile-manipulation-berkeley-ongoing-learning-2024-05-09",
+     "guid": "fccc28f4-8583-a8f8-220f-0d0e1ee14490",
+     "locale": "en-us",
+     "source_ids": [
+      "9330ccc181ee0b5cc21a0415a54f8d058ed842443ca060191e1e961860143463"
+     ],
+     "source_url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html"
+    }
+   ],
    "title": "Mobile Manipulation"
   },
   "ocean-instruments": {

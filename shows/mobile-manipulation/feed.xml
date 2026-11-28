@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A mobile robot collects new examples as it works</title>
+<description>May 9, 2024: A 2024 technical report describes a research prototype that gathers fresh examples for navigation and manipulation, not a general autonomy claim.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>286</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html</link>
+<guid isPermaLink="false">fccc28f4-8583-a8f8-220f-0d0e1ee14490</guid>
+<pubDate>Sat, 28 Nov 2026 12:32:26 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fccc28f4-8583-a8f8-220f-0d0e1ee14490.mp3" length="2285652" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
