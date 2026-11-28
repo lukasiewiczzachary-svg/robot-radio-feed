@@ -204,7 +204,20 @@
   },
   "robot-grippers": {
    "feed": "shows/robot-grippers/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3",
+     "audio_bytes": 2036967,
+     "audio_sha256": "3ec73c0651a30141c255ecac265c251c4eb436f77c84be113df6a1fc31178c7e",
+     "event_id": "tactile-sensing-electromechanical-hand-1970-05-05",
+     "guid": "3ec73c06-51a3-0141-c255-ecac265c251c",
+     "locale": "en-us",
+     "source_ids": [
+      "e9c0066209742085c56d65eea0d2223b73e1aa72f34c74d0578869ce0587fa76"
+     ],
+     "source_url": "https://patents.google.com/patent/US3509583A/en"
+    }
+   ],
    "title": "Robot Grippers"
   },
   "robot-imitation-learning": {
