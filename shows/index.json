@@ -296,7 +296,20 @@
   },
   "robots-at-home": {
    "feed": "shows/robots-at-home/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/5cc97202-8ebd-e17f-fb12-1e98654cde64.mp3",
+     "audio_bytes": 2483138,
+     "audio_sha256": "5cc972028ebde17ffb121e98654cde64ff134753e1ad9f80eb33c4e947c605b7",
+     "event_id": "robots-at-home-research-archive-2023-07-14",
+     "guid": "5cc97202-8ebd-e17f-fb12-1e98654cde64",
+     "locale": "en-us",
+     "source_ids": [
+      "5834cb5d6fe21dc5586f8e9162248a11278c0e8982c4dd561705676b3b3da11b"
+     ],
+     "source_url": "https://news.mit.edu/2023/ai-helps-household-robots-cut-planning-time-half-0714"
+    }
+   ],
    "title": "Robots at Home"
   },
   "secure-by-design": {
