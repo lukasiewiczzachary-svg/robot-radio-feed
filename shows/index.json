@@ -458,6 +458,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2.mp3",
+     "audio_bytes": 2046162,
+     "audio_sha256": "cc1bc5ddd39f0bc67841ca24a7be4eb25ad5a54e8cbf85f08fc33dc96fa1e230",
+     "event_id": "planetary-rovers-nasa-lunar-hazard-mapping-1970-03-23",
+     "guid": "cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2",
+     "locale": "en-us",
+     "source_ids": [
+      "a9b6562f404647c328466b8d1c89d145de403825d8d63dd03673c139a1c9770a"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19700028123"
+    },
+    {
      "audio": "audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3",
      "audio_bytes": 2077927,
      "audio_sha256": "69d0644579a78fcffb451b45e23f52d3d250a9844b4952cec7e0f6618a0bfe5c",
