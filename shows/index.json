@@ -1280,6 +1280,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/47a43a7a-0f03-b6bf-bff4-fb4d897caa95.mp3",
+     "audio_bytes": 2190776,
+     "audio_sha256": "47a43a7a0f03b6bfbff4fb4d897caa95e11553b6c26901f60233ef28d8c8d98e",
+     "event_id": "the-robot-cell-jsme-car-door-line-1970-05-05",
+     "guid": "47a43a7a-0f03-b6bf-bff4-fb4d897caa95",
+     "locale": "en-us",
+     "source_ids": [
+      "ac67bc6bcef0a8d0d6588c88f81c674c5d6f50d8d57d0b430c4cf139a2d4bf9d"
+     ],
+     "source_url": "https://doi.org/10.1299/jsmemag.73.616_727"
+    },
+    {
      "audio": "audio/9f1c487a-81e0-d64b-cf46-315d30c07114.mp3",
      "audio_bytes": 2041355,
      "audio_sha256": "9f1c487a81e0d64bcf46315d30c07114ed10fd3392b5fe42c724b05c81830f4d",
