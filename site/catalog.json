@@ -151,7 +151,12 @@
       "The machine in the patent picks up an item and brings it to a station that checks which side is up. It can send an inverted item through a holder that turns it over, then pick it up again. A separate station deals with angular alignment so the item can be delivered in a specified position.",
       "That is a more selective handoff than a conveyor that turns every item the same way. The patent describes the arrangement and the decisions it is meant to make. It does not show that it can recognize arbitrary parts, report how often the transfer succeeds, or establish that a factory used it."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-28T22:25:28.551231+00:00",
+      "id": "dff122b4-9c17-777e-a2d5-160e1558774a"
+    }
   },
   {
     "show": "pick-pack-sort",
