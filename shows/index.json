@@ -458,6 +458,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3",
+     "audio_bytes": 2019830,
+     "audio_sha256": "0659d1bae79ac3724c06c2468e50aa839492dc81b24fad860208921eee0b4379",
+     "event_id": "planetary-rovers-nasa-steering-redundancy-1971-09-09",
+     "guid": "0659d1ba-e79a-c372-4c06-c2468e50aa83",
+     "locale": "en-us",
+     "source_ids": [
+      "3511a2f8470105cab93999f2fd5cce593a0f9c46197225fd95f76647de79d997"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19720004516"
+    },
+    {
      "audio": "audio/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2.mp3",
      "audio_bytes": 2046162,
      "audio_sha256": "cc1bc5ddd39f0bc67841ca24a7be4eb25ad5a54e8cbf85f08fc33dc96fa1e230",

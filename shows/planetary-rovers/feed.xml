@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>How backup steering kept a lunar rover moving</title>
+<description>September 9, 1971: A NASA report describes one traverse using rear steering, then a later traverse with front steering available again. The record does not establish the initial fault’s cause.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>252</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19720004516</link>
+<guid isPermaLink="false">0659d1ba-e79a-c372-4c06-c2468e50aa83</guid>
+<pubDate>Sat, 28 Nov 2026 13:41:26 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3" length="2019830" type="audio/mpeg"/>
+</item>
+<item>
 <title>Mapping hazards for a lunar rover</title>
 <description>March 23, 1970: A dated study maps potential surface hazards for a proposed lunar rover using observations of one area. The study does not demonstrate a completed lunar route.</description>
 <itunes:author>Robot Radio</itunes:author>
