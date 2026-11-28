@@ -1496,6 +1496,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
+     "audio_bytes": 2037176,
+     "audio_sha256": "0c1427e2c0d89cbeeab3df0675d3bbd1990eb41b608a7af64a810188f4490836",
+     "event_id": "the-robot-cell-jsme-rough-turning-1970-10-05",
+     "guid": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1",
+     "locale": "en-us",
+     "source_ids": [
+      "da9cc42b64097a2335e614d655bb6bdc5c74dca62507700aaff0f84609e1e88f"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja"
+    },
+    {
      "audio": "audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
      "audio_bytes": 2115125,
      "audio_sha256": "9ba4a012c4a78710ecaad4f67ab2165510751978518f389a911f74beefedb264",
