@@ -854,6 +854,18 @@
    "feed": "shows/shared-skies/feed.xml",
    "items": [
     {
+     "audio": "audio/fcad4da5-74c9-de4e-e4a9-1813d5d72999.mp3",
+     "audio_bytes": 2290041,
+     "audio_sha256": "fcad4da574c9de4ee4a91813d5d729996503f1c6bc36b0df26e942baa7398d1b",
+     "event_id": "shared-skies-faa-first-uas-roadmap-2013-11-07",
+     "guid": "fcad4da5-74c9-de4e-e4a9-1813d5d72999",
+     "locale": "en-us",
+     "source_ids": [
+      "4327ce758a168836a4e7791e6ca22e257057de3cc3d4d01dea2624b0aede1938"
+     ],
+     "source_url": "https://www.faa.gov/speeches/uas-roadmap"
+    },
+    {
      "audio": "audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3",
      "audio_bytes": 2313029,
      "audio_sha256": "0f3b2b637d8ed994074df89acd2ecba7d1e662915483ddac993503b7a00ba4a6",
