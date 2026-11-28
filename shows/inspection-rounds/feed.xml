@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A passive robot listens for signs of a water pipe leak</title>
+<description>July 17, 2017: The July 2017 MIT report describes passive leak inspection and repeated test passes, not a general detection threshold or full deployment.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>279</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718</link>
+<guid isPermaLink="false">73dc2094-8f27-6d09-453b-9a55d328656e</guid>
+<pubDate>Sat, 28 Nov 2026 12:27:58 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/73dc2094-8f27-6d09-453b-9a55d328656e.mp3" length="2230273" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

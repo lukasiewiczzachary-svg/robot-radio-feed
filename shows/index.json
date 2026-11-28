@@ -249,7 +249,20 @@
   },
   "inspection-rounds": {
    "feed": "shows/inspection-rounds/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/73dc2094-8f27-6d09-453b-9a55d328656e.mp3",
+     "audio_bytes": 2230273,
+     "audio_sha256": "73dc20948f276d09453b9a55d328656e79389d94cb9c6911c5026db21aa2ef1c",
+     "event_id": "inspection-rounds-mit-water-leak-robot-2017-07-17",
+     "guid": "73dc2094-8f27-6d09-453b-9a55d328656e",
+     "locale": "en-us",
+     "source_ids": [
+      "3af6b6f91fb6da7742d587f39686dc90d526a6f3624039ef89cbe2d1791b3d2f"
+     ],
+     "source_url": "https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718"
+    }
+   ],
    "title": "Inspection Rounds"
   },
   "legged-field-robots": {
