@@ -592,7 +592,20 @@
   },
   "shared-skies": {
    "feed": "shows/shared-skies/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3",
+     "audio_bytes": 2313029,
+     "audio_sha256": "0f3b2b637d8ed994074df89acd2ecba7d1e662915483ddac993503b7a00ba4a6",
+     "event_id": "shared-skies-nasa-drone-traffic-project-2021-06-22",
+     "guid": "0f3b2b63-7d8e-d994-074d-f89acd2ecba7",
+     "locale": "en-us",
+     "source_ids": [
+      "a9c16243850b830479ad4aa772c36ff298571e6946e6e408e1ccd540b444c4b7"
+     ],
+     "source_url": "https://www.nasa.gov/aeronautics/air-traffic-solutions/new-era-begins-as-drone-traffic-management-project-wraps-up/"
+    }
+   ],
    "title": "Shared Skies"
   },
   "sidewalk-dispatch": {

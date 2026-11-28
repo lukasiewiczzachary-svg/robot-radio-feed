@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How several drone operators share the same low airspace</title>
+<description>June 22, 2021: The NASA project wrap describes a series of experimental steps toward coordinating uncrewed aircraft, not a general flight approval.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>289</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nasa.gov/aeronautics/air-traffic-solutions/new-era-begins-as-drone-traffic-management-project-wraps-up/</link>
+<guid isPermaLink="false">0f3b2b63-7d8e-d994-074d-f89acd2ecba7</guid>
+<pubDate>Sat, 28 Nov 2026 12:36:34 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3" length="2313029" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
