@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-port/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A new port opens with automation and people working together</title>
+<description>September 1, 2022: Singapore’s September 2022 Tuas Port opening describes automated equipment, oversight, and a capacity target for the completed port.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/</link>
+<guid isPermaLink="false">d15a95f7-c0f3-5e3f-be8f-6e522782e5ae</guid>
+<pubDate>Sat, 28 Nov 2026 12:23:51 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d15a95f7-c0f3-5e3f-be8f-6e522782e5ae.mp3" length="2178237" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

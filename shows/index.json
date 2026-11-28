@@ -653,7 +653,20 @@
   },
   "the-automated-port": {
    "feed": "shows/the-automated-port/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/d15a95f7-c0f3-5e3f-be8f-6e522782e5ae.mp3",
+     "audio_bytes": 2178237,
+     "audio_sha256": "d15a95f7c0f35e3fbe8f6e522782e5ae3ccd1ebfb79c36c1ac04149558532cf1",
+     "event_id": "the-automated-port-tuas-opening-2022-09-01",
+     "guid": "d15a95f7-c0f3-5e3f-be8f-6e522782e5ae",
+     "locale": "en-us",
+     "source_ids": [
+      "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
+     ],
+     "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
+    }
+   ],
    "title": "The Automated Port"
   },
   "the-autonomous-lab": {
