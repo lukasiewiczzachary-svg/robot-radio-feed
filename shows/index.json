@@ -854,6 +854,18 @@
    "feed": "shows/robots-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/f1a2e666-3d8e-0520-4e89-c0908fc87022.mp3",
+     "audio_bytes": 2148980,
+     "audio_sha256": "f1a2e6663d8e05204e89c0908fc8702274fb7c816fa0d34c44c80ff13cb12cb6",
+     "event_id": "robots-at-home-mit-multiple-view-recognition-2015-01-12",
+     "guid": "f1a2e666-3d8e-0520-4e89-c0908fc87022",
+     "locale": "en-us",
+     "source_ids": [
+      "78193a2bd0ab8daa23a42b70f30aa48a89b79b7183da2106038091a7f137143b"
+     ],
+     "source_url": "https://news.mit.edu/2015/algorithm-for-better-robot-object-recognition-0112"
+    },
+    {
      "audio": "audio/5cc97202-8ebd-e17f-fb12-1e98654cde64.mp3",
      "audio_bytes": 2483138,
      "audio_sha256": "5cc972028ebde17ffb121e98654cde64ff134753e1ad9f80eb33c4e947c605b7",

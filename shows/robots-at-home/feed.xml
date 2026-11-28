@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robots-at-home/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A household robot vision study makes the case for a second look</title>
+<description>January 12, 2015: A research team evaluates recognizing objects from multiple viewpoints in clutter. The result is a perception experiment, not a deployed household robot.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>269</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2015/algorithm-for-better-robot-object-recognition-0112</link>
+<guid isPermaLink="false">f1a2e666-3d8e-0520-4e89-c0908fc87022</guid>
+<pubDate>Sat, 28 Nov 2026 16:00:45 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f1a2e666-3d8e-0520-4e89-c0908fc87022.mp3" length="2148980" type="audio/mpeg"/>
+</item>
+<item>
 <title>Teaching a household robot to reject a bad plan early</title>
 <description>July 14, 2023: An MIT lab tests a way to rank household robot plans before spending time checking whether each one can be carried out.</description>
 <itunes:author>Robot Radio</itunes:author>
