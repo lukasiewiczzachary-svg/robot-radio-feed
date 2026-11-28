@@ -23,6 +23,23 @@
     }
   },
   {
+    "show": "hospital-rounds",
+    "show_name": "Hospital Rounds",
+    "key": "moxi-2-delivery-rollout-2026-08-17",
+    "lang": "en",
+    "title": "Moxi 2.0 and the hospital delivery run",
+    "description": "August 17, 2026: Diligent Robotics says it has begun rolling out the second generation of its Moxi hospital delivery robot.",
+    "original": "2026-08-17",
+    "published": "2026-11-28",
+    "source": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
+    "paragraphs": [
+      "A delivery robot in a hospital has to share hallways with people who are already doing time-sensitive work. On August 17, 2026, Diligent Robotics said it had started rolling out the second generation of its Moxi hospital delivery robot. The company identified three health systems among its rollout sites.",
+      "The changes include new cameras and sensors, faster onboard processing, and redesigned storage drawers. Diligent says it can use experience from its installed fleet to improve later versions of the navigation software. That is different from having a hospital robot learn new behavior in the middle of a delivery. The company says the system that controls movement runs on the robot itself.",
+      "The announcement describes a rollout, not a controlled comparison of hospitals or shifts. A useful test for a hospital would be whether deliveries arrive when staff need them, how often someone has to step in, and how easily people can work around a robot in a busy hallway."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "clay-car-to-press-die-1970-09-05",
