@@ -407,7 +407,20 @@
   },
   "robot-foundation-models": {
    "feed": "shows/robot-foundation-models/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/0cb2760d-3e2b-0e2a-1a5b-366be7806167.mp3",
+     "audio_bytes": 2124320,
+     "audio_sha256": "0cb2760d3e2b0e2a1a5b366be7806167aa2a1fdf9bed0d71fbab8ac70cc05361",
+     "event_id": "robot-foundation-models-deepmind-vision-action-2023-07-28",
+     "guid": "0cb2760d-3e2b-0e2a-1a5b-366be7806167",
+     "locale": "en-us",
+     "source_ids": [
+      "fc537a17db9ec3a825c227165d293a0a102557587185a680c15e31f308574892"
+     ],
+     "source_url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/"
+    }
+   ],
    "title": "Robot Foundation Models"
   },
   "robot-grippers": {

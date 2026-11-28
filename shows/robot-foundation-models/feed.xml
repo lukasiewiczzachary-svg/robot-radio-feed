@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A model connects camera images and words to robot actions</title>
+<description>July 28, 2023: The research team combines previously learned visual and language patterns with data from robot demonstrations to predict actions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>265</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/</link>
+<guid isPermaLink="false">0cb2760d-3e2b-0e2a-1a5b-366be7806167</guid>
+<pubDate>Sat, 28 Nov 2026 12:11:33 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0cb2760d-3e2b-0e2a-1a5b-366be7806167.mp3" length="2124320" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
