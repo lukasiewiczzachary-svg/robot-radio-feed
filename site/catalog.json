@@ -16,7 +16,12 @@
       "The paper also compared speed controls with and without a separate stage to regulate motor current. That part of the report addressed how the drive responds, not how long a mill might sit idle during a repair. The authors presented analysis and examples of the controls in use, but did not report how many hours of downtime the interchangeable units saved or whether mills maintained higher output over time.",
       "The distinction still makes the report worth reading. Testing components addresses the chance that a fault will occur. Designing the system in replaceable units addresses what people face once it does. Neither makes the mill repair itself. What the authors offered was a way to make a fault in one part of the control a smaller problem for the people who had to get the equipment running again."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-28T20:59:06.773338+00:00",
+      "id": "1b3b3274-0114-2a49-5492-fbd56bc28f5f"
+    }
   },
   {
     "show": "the-human-shift",
