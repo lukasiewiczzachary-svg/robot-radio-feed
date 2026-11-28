@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A flexible robot arm inspired by an elephant trunk</title>
+<description>December 2, 2010: Fraunhofer reports an award for a flexible prototype and describes a demonstration with a raw egg. One demonstration does not establish repeatability, workplace safety or deployment.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>265</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html</link>
+<guid isPermaLink="false">ae01a3ee-7e29-7d98-6b5e-44711c73d66a</guid>
+<pubDate>Sat, 28 Nov 2026 14:18:26 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ae01a3ee-7e29-7d98-6b5e-44711c73d66a.mp3" length="2124111" type="audio/mpeg"/>
+</item>
+<item>
 <title>A mechanical gripper for removing metal castings</title>
 <description>August 4, 1970: An issued patent describes a gripper intended to remove a casting and hand it off after the die opens. It does not establish factory adoption, cycle time or realized cost reductions.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -986,6 +986,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/ae01a3ee-7e29-7d98-6b5e-44711c73d66a.mp3",
+     "audio_bytes": 2124111,
+     "audio_sha256": "ae01a3ee7e297d986b5e44711c73d66a36c52d196b0d262ad0a6965bfe275816",
+     "event_id": "the-manipulation-lab-fraunhofer-flexible-arm-prize-2010-12-02",
+     "guid": "ae01a3ee-7e29-7d98-6b5e-44711c73d66a",
+     "locale": "en-us",
+     "source_ids": [
+      "e3ff4cac0ffb9b3b0abb7cd93f5cbfb8a5a93c699f2e867749f5c76e05fa1d46"
+     ],
+     "source_url": "https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html"
+    },
+    {
      "audio": "audio/af1d1e4c-441c-8e2d-6d24-06c30c170542.mp3",
      "audio_bytes": 1985767,
      "audio_sha256": "af1d1e4c441c8e2d6d2406c30c170542286daab8bd85aeec8b090d7c4277af39",
