@@ -37,6 +37,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/3162a467-c055-a5f6-ffbe-19cb8a9a4740.mp3",
+     "audio_bytes": 2104049,
+     "audio_sha256": "3162a467c055a5f6ffbe19cb8a9a474089a815b5f8e6f74944097b82b80092ac",
+     "event_id": "agricultural-robotics-light-beam-thinning-1970-05-19",
+     "guid": "3162a467-c055-a5f6-ffbe-19cb8a9a4740",
+     "locale": "en-us",
+     "source_ids": [
+      "9f51f0502ae248ad088a99d23fb578ec9eccf25da7ae8ed51320905c2d0e8a5c"
+     ],
+     "source_url": "https://patents.google.com/patent/US3512587A/en"
+    },
+    {
      "audio": "audio/6020e2c0-111c-4ddf-5912-afd265e8a59d.mp3",
      "audio_bytes": 2069567,
      "audio_sha256": "6020e2c0111c4ddf5912afd265e8a59d8d45ebcd0ee261bfb6668535d4d7d857",
