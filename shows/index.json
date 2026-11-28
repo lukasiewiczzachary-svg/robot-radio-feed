@@ -451,6 +451,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3",
+     "audio_bytes": 2089838,
+     "audio_sha256": "54e8af10c6fff4c8f1e350b58bfe2972301fcf52e2fd9942bcfb41fbb28b4755",
+     "event_id": "machine-senses-small-difference-air-pressure-1970-09-25",
+     "guid": "54e8af10-c6ff-f4c8-f1e3-50b58bfe2972",
+     "locale": "en-us",
+     "source_ids": [
+      "a6620a25ac03446c49235b5f6d03c7a1c33212a794b1bf6e9996eaf267056e24"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf"
+    },
+    {
      "audio": "audio/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d.mp3",
      "audio_bytes": 2120558,
      "audio_sha256": "605dddf7d85cbfb4f60fcc046bbcfe5d7f1825c610dbc75850eacd19903ae1af",

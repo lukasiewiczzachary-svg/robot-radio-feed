@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Reading a small difference in air pressure</title>
+<description>September 25, 1970: A published sensor design turns a small pressure difference into an electrical reading. Its tests show how response, zero drift, and tilt affect the measurement, not how a plant was controlled.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf</link>
+<guid isPermaLink="false">54e8af10-c6ff-f4c8-f1e3-50b58bfe2972</guid>
+<pubDate>Sat, 28 Nov 2026 19:12:48 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3" length="2089838" type="audio/mpeg"/>
+</item>
+<item>
 <title>An optical scanner follows a curve without moving its internal optics</title>
 <description>March 24, 1970: A patent describes a moving head that follows a drawn curve while optical components stay fixed within the head. The document gives a proposal, not a demonstrated production performance result.</description>
 <itunes:author>Robot Radio</itunes:author>
