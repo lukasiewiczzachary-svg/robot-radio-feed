@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A safety problem is not closed just because someone wrote it down</title>
+<description>March 6, 1970: The NASA system safety volume describes carrying hazard analysis, verification, and residual risk information through an aerospace program.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19940003975</link>
+<guid isPermaLink="false">49b30f7e-7968-0bdb-f599-581f89785943</guid>
+<pubDate>Sat, 28 Nov 2026 11:31:10 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3" length="2172594" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

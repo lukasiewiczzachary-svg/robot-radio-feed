@@ -541,7 +541,20 @@
   },
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3",
+     "audio_bytes": 2172594,
+     "audio_sha256": "49b30f7e79680bdbf599581f89785943d829a5de7c9e285672cf822548f0daad",
+     "event_id": "the-safety-case-nasa-system-safety-1970-03-06",
+     "guid": "49b30f7e-7968-0bdb-f599-581f89785943",
+     "locale": "en-us",
+     "source_ids": [
+      "13c869b71da70c4c840395371bcd6ff1e2cb07fff47edd9218b7067951d92743"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19940003975"
+    }
+   ],
    "title": "The Safety Case"
   },
   "the-shared-workcell": {
