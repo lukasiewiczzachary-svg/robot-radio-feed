@@ -229,6 +229,23 @@
     }
   },
   {
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "cotton-crane-punched-card-1970-03-31",
+    "lang": "en",
+    "title": "A Crane That Reads a Punched Card",
+    "description": "A 1970 patent describes a stacker crane that uses punched cards to store one load and retrieve another on the same trip.",
+    "original": "1970-03-31",
+    "published": "2026-11-28",
+    "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
+    "paragraphs": [
+      "A March 31, 1970 patent describes a warehouse crane that can store one load and retrieve another on the same trip. An operator issues orders from a fixed station with punched cards. One reader accepts the storage order; another accepts the retrieval order.",
+      "The crane has to translate each order into several motions. A bridge travels along the warehouse, a trolley moves across it and a hoist brings the fork to the appropriate level. The patent describes coded position markers and readers that tell the controller where those parts are. Comparing actual and desired position gives the controller information about direction and remaining distance.",
+      "A card can name the intended bin, but it does not confirm that a fork is aligned or that an article is ready to be transferred. The patent separates destination, position and the conditions that allow the next movement. It presents a design for doing both jobs on one trip, not evidence of installation at a named warehouse or a measured improvement in throughput."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "conveyor-can-transfer-1970-03-24",
