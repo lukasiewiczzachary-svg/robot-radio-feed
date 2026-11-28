@@ -545,7 +545,20 @@
   },
   "sidewalk-dispatch": {
    "feed": "shows/sidewalk-dispatch/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/7b5bf503-f5b3-4281-d4fc-78f3cadd0893.mp3",
+     "audio_bytes": 2053058,
+     "audio_sha256": "7b5bf503f5b34281d4fc78f3cadd08932eb5541ddf75d6d697814e767388acb0",
+     "event_id": "sidewalk-dispatch-starship-fairfax-campus-2019-01-22",
+     "guid": "7b5bf503-f5b3-4281-d4fc-78f3cadd0893",
+     "locale": "en-us",
+     "source_ids": [
+      "256b9d97e83d7cc90fe6ceaf6ec93a2ff178ffcb98a5c9388b005e77cc73dc2c"
+     ],
+     "source_url": "https://www.multivu.com/players/English/8398251-sodexo-starship-technologies-delivery-robots-george-mason-university-fairfax/"
+    }
+   ],
    "title": "Sidewalk Dispatch"
   },
   "sim-to-real": {

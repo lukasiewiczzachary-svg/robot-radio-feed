@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Campus food delivery moves onto the sidewalk</title>
+<description>January 22, 2019: The operators' January 2019 George Mason University campus launch explains ordering, rendezvous and real delivery handoffs.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>257</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.multivu.com/players/English/8398251-sodexo-starship-technologies-delivery-robots-george-mason-university-fairfax/</link>
+<guid isPermaLink="false">7b5bf503-f5b3-4281-d4fc-78f3cadd0893</guid>
+<pubDate>Sat, 28 Nov 2026 12:15:53 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7b5bf503-f5b3-4281-d4fc-78f3cadd0893.mp3" length="2053058" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
