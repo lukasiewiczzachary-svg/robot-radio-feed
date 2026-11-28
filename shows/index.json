@@ -111,7 +111,20 @@
   },
   "legged-field-robots": {
    "feed": "shows/legged-field-robots/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/6c071f97-039c-3121-faec-564b61f29dd1.mp3",
+     "audio_bytes": 1991618,
+     "audio_sha256": "6c071f97039c3121faec564b61f29dd120d535744377046d0f70249c87023eb3",
+     "event_id": "walking-machine-frame-on-legs-1970-07-01",
+     "guid": "6c071f97-039c-3121-faec-564b61f29dd1",
+     "locale": "en-us",
+     "source_ids": [
+      "f392e7185e63f793795ba17773b29ed311fc301a6c4f97822f644dce92dbe8de"
+     ],
+     "source_url": "https://patents.google.com/patent/GB1196781A/en"
+    }
+   ],
    "title": "Legged Field Robots"
   },
   "long-haul-autonomy": {
