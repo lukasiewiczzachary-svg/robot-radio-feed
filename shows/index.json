@@ -1214,6 +1214,18 @@
    "feed": "shows/the-autonomous-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/bb6f9784-0dc4-19d3-861c-09df25a0857e.mp3",
+     "audio_bytes": 2242603,
+     "audio_sha256": "bb6f97840dc419d3861c09df25a0857e8f0d82df681f1e13e5ea092c4a3821ce",
+     "event_id": "the-autonomous-lab-two-wavelengths-1970-11-25",
+     "guid": "bb6f9784-0dc4-19d3-861c-09df25a0857e",
+     "locale": "en-us",
+     "source_ids": [
+      "e345ae8ab9ec22d03a221895ed8b7e8a265e40fb155e5a407a6382ae1a54f18e"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_07.pdf"
+    },
+    {
      "audio": "audio/eb9508bd-2160-755f-aea1-3320ee47e3ff.mp3",
      "audio_bytes": 2127037,
      "audio_sha256": "eb9508bd2160755faea13320ee47e3ffa6c7332978bfcef34f259d90615fb318",

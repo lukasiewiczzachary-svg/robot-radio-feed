@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Comparing two wavelengths in one sample</title>
+<description>November 25, 1970: An engineering report compares two colors of light through one sample. It distinguishes recording an optical difference from interpreting what it means.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_07.pdf</link>
+<guid isPermaLink="false">bb6f9784-0dc4-19d3-861c-09df25a0857e</guid>
+<pubDate>Sat, 28 Nov 2026 18:45:10 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bb6f9784-0dc4-19d3-861c-09df25a0857e.mp3" length="2242603" type="audio/mpeg"/>
+</item>
+<item>
 <title>An early lab machine tries to give each liquid sample a clear ending</title>
 <description>January 20, 1970: A patent describes an automated liquid dispenser that treats the end of delivery as a separate part of the job. It proposes a design, not measured instrument outcomes.</description>
 <itunes:author>Robot Radio</itunes:author>
