@@ -253,6 +253,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/4d0de109-c30c-917b-8236-2f17adf391a5.mp3",
+     "audio_bytes": 2244274,
+     "audio_sha256": "4d0de109c30c917b82362f17adf391a52a28753e2bad17f8aa91d648355d82ea",
+     "event_id": "humanoid-dispatch-aist-hrp4c-2009-03-16",
+     "guid": "4d0de109-c30c-917b-8236-2f17adf391a5",
+     "locale": "en-us",
+     "source_ids": [
+      "eaa5b70f0223be408a5a21ff81ca7fec806948d07b36754cc0edbc2a5533398e"
+     ],
+     "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html"
+    },
+    {
      "audio": "audio/5741eb85-e8d5-8c48-a739-b5acdd4f6565.mp3",
      "audio_bytes": 2500692,
      "audio_sha256": "5741eb85e8d58c48a739b5acdd4f65654cfc021f5f5fa8876f4f2db0fe1ce11e",
