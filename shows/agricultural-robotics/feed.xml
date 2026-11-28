@@ -12,14 +12,14 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>A farm machine uses a light beam to space seedlings</title>
-<description>May 19, 1970: A patent describes using light detection and timed control to thin crops along a row. The design is not plant identification or an autonomous tractor.</description>
+<description>May 19, 1970: A patent describes using light detection and timed control to thin crops along a row. The design is not plant identification or an autonomous tractor. Correction: a second seedling passing while the beam is off does not start another cycle.</description>
 <itunes:author>Robot Radio</itunes:author>
-<itunes:duration>263</itunes:duration>
+<itunes:duration>00:04:17</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://patents.google.com/patent/US3512587A/en</link>
 <guid isPermaLink="false">3162a467-c055-a5f6-ffbe-19cb8a9a4740</guid>
 <pubDate>Sat, 28 Nov 2026 17:48:19 +0000</pubDate>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3162a467-c055-a5f6-ffbe-19cb8a9a4740.mp3" length="2104049" type="audio/mpeg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dc724ef4-6327-8ce8-9228-a9c62f964b7c.mp3" length="2057447" type="audio/mpeg"/>
 </item>
 <item>
 <title>A strawberry harvester stays put while the plants come to it</title>
