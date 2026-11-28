@@ -1,0 +1,292 @@
+{
+ "aggregate_feed": "feed.xml",
+ "host": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed",
+ "schema": "rr-show-index-v2",
+ "shows": {
+  "aerial-survey-robotics": {
+   "feed": "shows/aerial-survey-robotics/feed.xml",
+   "items": [],
+   "title": "Aerial Survey Robotics"
+  },
+  "agricultural-robotics": {
+   "feed": "shows/agricultural-robotics/feed.xml",
+   "items": [],
+   "title": "Agricultural Robotics"
+  },
+  "autonomous-delivery-vans": {
+   "feed": "shows/autonomous-delivery-vans/feed.xml",
+   "items": [],
+   "title": "Autonomous Delivery Vans"
+  },
+  "autonomous-surface-vessels": {
+   "feed": "shows/autonomous-surface-vessels/feed.xml",
+   "items": [],
+   "title": "Autonomous Surface Vessels"
+  },
+  "below-the-surface": {
+   "feed": "shows/below-the-surface/feed.xml",
+   "items": [],
+   "title": "Below the Surface"
+  },
+  "care-at-home": {
+   "feed": "shows/care-at-home/feed.xml",
+   "items": [],
+   "title": "Care at Home"
+  },
+  "defense-autonomy-brief": {
+   "feed": "shows/defense-autonomy-brief/feed.xml",
+   "items": [],
+   "title": "Defense Autonomy Brief"
+  },
+  "delivery-by-air": {
+   "feed": "shows/delivery-by-air/feed.xml",
+   "items": [],
+   "title": "Delivery by Air"
+  },
+  "driver-assist-watch": {
+   "feed": "shows/driver-assist-watch/feed.xml",
+   "items": [],
+   "title": "Driver Assist Watch"
+  },
+  "driverless-transit": {
+   "feed": "shows/driverless-transit/feed.xml",
+   "items": [],
+   "title": "Driverless Transit"
+  },
+  "first-response-robotics": {
+   "feed": "shows/first-response-robotics/feed.xml",
+   "items": [],
+   "title": "First Response Robotics"
+  },
+  "fleet-control": {
+   "feed": "shows/fleet-control/feed.xml",
+   "items": [],
+   "title": "Fleet Control"
+  },
+  "hospital-rounds": {
+   "feed": "shows/hospital-rounds/feed.xml",
+   "items": [],
+   "title": "Hospital Rounds"
+  },
+  "humanoid-dispatch": {
+   "feed": "shows/humanoid-dispatch/feed.xml",
+   "items": [],
+   "title": "Humanoid Dispatch"
+  },
+  "incident-desk": {
+   "feed": "shows/incident-desk/feed.xml",
+   "items": [],
+   "title": "Incident Desk"
+  },
+  "inspection-rounds": {
+   "feed": "shows/inspection-rounds/feed.xml",
+   "items": [],
+   "title": "Inspection Rounds"
+  },
+  "legged-field-robots": {
+   "feed": "shows/legged-field-robots/feed.xml",
+   "items": [],
+   "title": "Legged Field Robots"
+  },
+  "long-haul-autonomy": {
+   "feed": "shows/long-haul-autonomy/feed.xml",
+   "items": [],
+   "title": "Long Haul Autonomy"
+  },
+  "machine-senses": {
+   "feed": "shows/machine-senses/feed.xml",
+   "items": [],
+   "title": "Machine Senses"
+  },
+  "mobile-manipulation": {
+   "feed": "shows/mobile-manipulation/feed.xml",
+   "items": [],
+   "title": "Mobile Manipulation"
+  },
+  "ocean-instruments": {
+   "feed": "shows/ocean-instruments/feed.xml",
+   "items": [],
+   "title": "Ocean Instruments"
+  },
+  "orbit-workshop": {
+   "feed": "shows/orbit-workshop/feed.xml",
+   "items": [],
+   "title": "Orbit Workshop"
+  },
+  "orbital-traffic": {
+   "feed": "shows/orbital-traffic/feed.xml",
+   "items": [],
+   "title": "Orbital Traffic"
+  },
+  "permission-to-operate": {
+   "feed": "shows/permission-to-operate/feed.xml",
+   "items": [],
+   "title": "Permission to Operate"
+  },
+  "pick-pack-sort": {
+   "feed": "shows/pick-pack-sort/feed.xml",
+   "items": [],
+   "title": "Pick, Pack, Sort"
+  },
+  "planetary-rovers": {
+   "feed": "shows/planetary-rovers/feed.xml",
+   "items": [],
+   "title": "Planetary Rovers"
+  },
+  "recovery-machines": {
+   "feed": "shows/recovery-machines/feed.xml",
+   "items": [],
+   "title": "Recovery Machines"
+  },
+  "remote-hands": {
+   "feed": "shows/remote-hands/feed.xml",
+   "items": [],
+   "title": "Remote Hands"
+  },
+  "robot-foundation-models": {
+   "feed": "shows/robot-foundation-models/feed.xml",
+   "items": [],
+   "title": "Robot Foundation Models"
+  },
+  "robot-grippers": {
+   "feed": "shows/robot-grippers/feed.xml",
+   "items": [],
+   "title": "Robot Grippers"
+  },
+  "robot-imitation-learning": {
+   "feed": "shows/robot-imitation-learning/feed.xml",
+   "items": [],
+   "title": "Robot Imitation Learning"
+  },
+  "robot-radio": {
+   "feed": "shows/robot-radio/feed.xml",
+   "items": [],
+   "title": "Robot Radio"
+  },
+  "robot-reinforcement-learning": {
+   "feed": "shows/robot-reinforcement-learning/feed.xml",
+   "items": [],
+   "title": "Robot Reinforcement Learning"
+  },
+  "robot-training-data": {
+   "feed": "shows/robot-training-data/feed.xml",
+   "items": [],
+   "title": "Robot Training Data"
+  },
+  "robotaxi-report": {
+   "feed": "shows/robotaxi-report/feed.xml",
+   "items": [],
+   "title": "Robotaxi Report"
+  },
+  "robotics-capital": {
+   "feed": "shows/robotics-capital/feed.xml",
+   "items": [],
+   "title": "Robotics Capital"
+  },
+  "robotics-m-a": {
+   "feed": "shows/robotics-m-a/feed.xml",
+   "items": [],
+   "title": "Robotics M&A"
+  },
+  "robots-at-home": {
+   "feed": "shows/robots-at-home/feed.xml",
+   "items": [],
+   "title": "Robots at Home"
+  },
+  "secure-by-design": {
+   "feed": "shows/secure-by-design/feed.xml",
+   "items": [],
+   "title": "Secure by Design"
+  },
+  "shared-skies": {
+   "feed": "shows/shared-skies/feed.xml",
+   "items": [],
+   "title": "Shared Skies"
+  },
+  "sidewalk-dispatch": {
+   "feed": "shows/sidewalk-dispatch/feed.xml",
+   "items": [],
+   "title": "Sidewalk Dispatch"
+  },
+  "sim-to-real": {
+   "feed": "shows/sim-to-real/feed.xml",
+   "items": [],
+   "title": "Sim to Real"
+  },
+  "subsea-infrastructure-robotics": {
+   "feed": "shows/subsea-infrastructure-robotics/feed.xml",
+   "items": [],
+   "title": "Subsea Infrastructure Robotics"
+  },
+  "synthetic-worlds": {
+   "feed": "shows/synthetic-worlds/feed.xml",
+   "items": [],
+   "title": "Synthetic Worlds"
+  },
+  "the-automated-jobsite": {
+   "feed": "shows/the-automated-jobsite/feed.xml",
+   "items": [],
+   "title": "The Automated Jobsite"
+  },
+  "the-automated-pharmacy": {
+   "feed": "shows/the-automated-pharmacy/feed.xml",
+   "items": [],
+   "title": "The Automated Pharmacy"
+  },
+  "the-automated-port": {
+   "feed": "shows/the-automated-port/feed.xml",
+   "items": [],
+   "title": "The Automated Port"
+  },
+  "the-autonomous-lab": {
+   "feed": "shows/the-autonomous-lab/feed.xml",
+   "items": [],
+   "title": "The Autonomous Lab"
+  },
+  "the-human-shift": {
+   "feed": "shows/the-human-shift/feed.xml",
+   "items": [],
+   "title": "The Human Shift"
+  },
+  "the-manipulation-lab": {
+   "feed": "shows/the-manipulation-lab/feed.xml",
+   "items": [],
+   "title": "The Manipulation Lab"
+  },
+  "the-robot-cell": {
+   "feed": "shows/the-robot-cell/feed.xml",
+   "items": [],
+   "title": "The Robot Cell"
+  },
+  "the-robotic-or": {
+   "feed": "shows/the-robotic-or/feed.xml",
+   "items": [],
+   "title": "The Robotic OR"
+  },
+  "the-safety-case": {
+   "feed": "shows/the-safety-case/feed.xml",
+   "items": [],
+   "title": "The Safety Case"
+  },
+  "the-shared-workcell": {
+   "feed": "shows/the-shared-workcell/feed.xml",
+   "items": [],
+   "title": "The Shared Workcell"
+  },
+  "vertical-flight": {
+   "feed": "shows/vertical-flight/feed.xml",
+   "items": [],
+   "title": "Vertical Flight"
+  },
+  "warehouse-on-wheels": {
+   "feed": "shows/warehouse-on-wheels/feed.xml",
+   "items": [],
+   "title": "Warehouse on Wheels"
+  },
+  "wearable-assistance": {
+   "feed": "shows/wearable-assistance/feed.xml",
+   "items": [],
+   "title": "Wearable Assistance"
+  }
+ }
+}

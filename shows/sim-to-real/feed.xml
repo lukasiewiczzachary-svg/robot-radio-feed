@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Sim to Real</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link>
+<description>Simulation, digital twins, and transfer to physical robots</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>
