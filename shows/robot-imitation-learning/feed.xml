@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What a few demonstrations teach a robot about picking up objects</title>
+<description>April 25, 2022: An MIT study uses three-dimensional shape and human demonstrations to help a robot grasp familiar kinds of objects in unfamiliar positions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2022/teach-pick-robots-new-task-0425</link>
+<guid isPermaLink="false">74aa44de-ff84-38d1-a3f7-a5b18e15c43b</guid>
+<pubDate>Sat, 28 Nov 2026 12:05:43 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3" length="2085241" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

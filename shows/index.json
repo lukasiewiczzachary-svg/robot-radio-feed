@@ -430,7 +430,20 @@
   },
   "robot-imitation-learning": {
    "feed": "shows/robot-imitation-learning/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3",
+     "audio_bytes": 2085241,
+     "audio_sha256": "74aa44deff8438d1a3f7a5b18e15c43bb914d3b306d6f3e9c396b8cd6bdf10c7",
+     "event_id": "robot-imitation-learning-mit-object-geometry-2022-04-25",
+     "guid": "74aa44de-ff84-38d1-a3f7-a5b18e15c43b",
+     "locale": "en-us",
+     "source_ids": [
+      "fe7b7089a596731deb7dd91170756ae2d6562c03b1850abe21934b586b957e6a"
+     ],
+     "source_url": "https://news.mit.edu/2022/teach-pick-robots-new-task-0425"
+    }
+   ],
    "title": "Robot Imitation Learning"
   },
   "robot-radio": {
