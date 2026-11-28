@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What it takes for a drone to deliver a package to a home</title>
+<description>October 18, 2019: Wing launches a local home-delivery service by drone and describes on-demand and opt-in scheduled orders.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>265</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://wing.com/news/wing-launches-americas-first-commercial</link>
+<guid isPermaLink="false">406ba772-e85b-fc76-5fcb-c2930d091091</guid>
+<pubDate>Sat, 28 Nov 2026 11:07:55 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3" length="2122857" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -66,7 +66,20 @@
   },
   "delivery-by-air": {
    "feed": "shows/delivery-by-air/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3",
+     "audio_bytes": 2122857,
+     "audio_sha256": "406ba772e85bfc765fcbc2930d09109184991a06042a4473018f6522cd26d182",
+     "event_id": "delivery-by-air-home-service-2019-10-18",
+     "guid": "406ba772-e85b-fc76-5fcb-c2930d091091",
+     "locale": "en-us",
+     "source_ids": [
+      "63c2020be25d5987f030ddfbf75c494a45a8b51a97fdb810f0b0022981cd7a1f"
+     ],
+     "source_url": "https://wing.com/news/wing-launches-americas-first-commercial"
+    }
+   ],
    "title": "Delivery by Air"
   },
   "driver-assist-watch": {
