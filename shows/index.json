@@ -97,6 +97,18 @@
    "feed": "shows/autonomous-surface-vessels/feed.xml",
    "items": [
     {
+     "audio": "audio/5d617b27-1d14-d157-4654-fe1b91141247.mp3",
+     "audio_bytes": 2225675,
+     "audio_sha256": "5d617b271d14d1574654fe1b91141247c0e9fe443812296e6de2aa54da628b9f",
+     "event_id": "autonomous-surface-vessels-tanker-navigation-experiment-1970-09-25",
+     "guid": "5d617b27-1d14-d157-4654-fe1b91141247",
+     "locale": "en-us",
+     "source_ids": [
+      "cd98f6bffd864b14873c15f532214c8aae6e413d1a3974e9850930c10fef99dd"
+     ],
+     "source_url": "https://doi.org/10.18949/jinnavib.32.0_28"
+    },
+    {
      "audio": "audio/e77b4a92-5e40-73e1-d709-7f7ff7cbeabc.mp3",
      "audio_bytes": 2122857,
      "audio_sha256": "e77b4a925e4073e1d7097f7ff7cbeabcc160cd921b0acd216b0d234fc034233b",
