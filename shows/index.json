@@ -914,6 +914,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/71e873a0-5256-90e9-7d24-0573b8730bcb.mp3",
+     "audio_bytes": 1944807,
+     "audio_sha256": "71e873a0525690e97d240573b8730bcbf6482f85546655d043a078f075e9d13e",
+     "event_id": "the-manipulation-lab-us3543947a-1970-12-01",
+     "guid": "71e873a0-5256-90e9-7d24-0573b8730bcb",
+     "locale": "en-us",
+     "source_ids": [
+      "f873cdf562001323cd127d8fb4ef7f247b3989acbeb09e61e6f44a09df19ad12"
+     ],
+     "source_url": "https://patents.google.com/patent/US3543947A/en"
+    },
+    {
      "audio": "audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3",
      "audio_bytes": 3153127,
      "audio_sha256": "52e1458ac45758db314b1d8fc1bf12d13f6ae52a3d999248194f3d3f27e7071d",

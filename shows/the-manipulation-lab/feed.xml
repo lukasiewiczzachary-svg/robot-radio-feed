@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Keeping a robot tool pointed as its arm moves</title>
+<description>December 1, 1970: A newly granted patent describes a design for coordinating where an arm moves and where its tool points. A patent is not evidence of factory adoption or demonstrated performance.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>243</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3543947A/en</link>
+<guid isPermaLink="false">71e873a0-5256-90e9-7d24-0573b8730bcb</guid>
+<pubDate>Sat, 28 Nov 2026 13:20:19 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/71e873a0-5256-90e9-7d24-0573b8730bcb.mp3" length="1944807" type="audio/mpeg"/>
+</item>
+<item>
 <title>Teaching a computer-controlled hand to work by contact</title>
 <description>July 5, 1970: An original engineering paper describes practical experiments with a computer-controlled artificial hand and contact sensing.</description>
 <itunes:author>Robot Radio</itunes:author>
