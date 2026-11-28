@@ -1412,6 +1412,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3",
+     "audio_bytes": 1954002,
+     "audio_sha256": "9123a9e37b17d19e188e7848bd6759bd1a2224a76f111a2a99299b7003a43c39",
+     "event_id": "the-robot-cell-yarn-winding-motors-1970-03-25",
+     "guid": "9123a9e3-7b17-d19e-188e-7848bd6759bd",
+     "locale": "en-us",
+     "source_ids": [
+      "59fb4fe2f3b39fb94c832fbc077d96705b226109a29269e74f5c44f49b31c491"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf"
+    },
+    {
      "audio": "audio/47a43a7a-0f03-b6bf-bff4-fb4d897caa95.mp3",
      "audio_bytes": 2190776,
      "audio_sha256": "47a43a7a0f03b6bfbff4fb4d897caa95e11553b6c26901f60233ef28d8c8d98e",

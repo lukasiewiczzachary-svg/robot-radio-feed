@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Why a yarn winder needs more than one speed</title>
+<description>March 25, 1970: A published engineering report explains why a yarn winder uses separate motors to draw the thread, move the guide, and drive the spool.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>244</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf</link>
+<guid isPermaLink="false">9123a9e3-7b17-d19e-188e-7848bd6759bd</guid>
+<pubDate>Sat, 28 Nov 2026 19:20:47 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3" length="1954002" type="audio/mpeg"/>
+</item>
+<item>
 <title>On an automated car door line, welding is only part of the work</title>
 <description>May 5, 1970: A Japanese engineering article uses an automated car door welding line to show how fixtures, transport and part flow interact. Its stated capacity is specific to the example.</description>
 <itunes:author>Robot Radio</itunes:author>
