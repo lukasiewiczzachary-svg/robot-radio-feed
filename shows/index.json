@@ -1107,6 +1107,18 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e.mp3",
+     "audio_bytes": 2160474,
+     "audio_sha256": "2396b8eef7b1c13430b773b2cfd0aa6e85912baa1207635629be68ef0be135f1",
+     "event_id": "the-shared-workcell-ifr-lightweight-arm-award-2012-05-30",
+     "guid": "2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e",
+     "locale": "en-us",
+     "source_ids": [
+      "6fa94b5f3a806e546d86ba85b34862dbe8587e1a1e193d74235751aa968ebe93"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/8th-2012-invention-and-entrepreneurship-in-robotics-and-automation-iera-award"
+    },
+    {
      "audio": "audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3",
      "audio_bytes": 2166116,
      "audio_sha256": "c398264c62a1d721492857dc2c2443e81550ff123e4c86022c9a4915eb503f26",
