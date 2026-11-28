@@ -243,7 +243,12 @@
       "The crane has to translate each order into several motions. A bridge travels along the warehouse, a trolley moves across it and a hoist brings the fork to the appropriate level. The patent describes coded position markers and readers that tell the controller where those parts are. Comparing actual and desired position gives the controller information about direction and remaining distance.",
       "A card can name the intended bin, but it does not confirm that a fork is aligned or that an article is ready to be transferred. The patent separates destination, position and the conditions that allow the next movement. It presents a design for doing both jobs on one trip, not evidence of installation at a named warehouse or a measured improvement in throughput."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+      "verified": "2026-11-28T23:05:04.967062+00:00",
+      "id": "5e04c25e-bee3-8e70-a438-c07e04829545"
+    }
   },
   {
     "show": "pick-pack-sort",
