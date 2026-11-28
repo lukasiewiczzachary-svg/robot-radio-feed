@@ -832,7 +832,20 @@
   },
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3",
+     "audio_bytes": 2134978,
+     "audio_sha256": "f8c038b5722f74ebf1514935afabe9b09b1ea1f0978373b6c29dedf4de079d31",
+     "event_id": "the-human-shift-tuas-operator-training-2022-09-01",
+     "guid": "f8c038b5-722f-74eb-f151-4935afabe9b0",
+     "locale": "en-us",
+     "source_ids": [
+      "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
+     ],
+     "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
+    }
+   ],
    "title": "The Human Shift"
   },
   "the-manipulation-lab": {
