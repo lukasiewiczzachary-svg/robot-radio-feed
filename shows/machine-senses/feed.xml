@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Before a Spacecraft Picks Its Sensors</title>
+<description>A March 1970 report for NASA starts with the observations an unmanned mission would need before choosing instruments.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>257</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf</link>
+<guid isPermaLink="false">804287f5-3312-3b8b-943f-2cc565ad9764</guid>
+<pubDate>Sat, 28 Nov 2026 23:12:38 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3" length="2056820" type="audio/mpeg"/>
+</item>
+<item>
 <title>Mapping Forests from Orbit</title>
 <description>Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.</description>
 <itunes:author>Robot Radio</itunes:author>

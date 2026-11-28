@@ -487,6 +487,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
+     "audio_bytes": 2056820,
+     "audio_sha256": "804287f533123b8b943f2cc565ad9764cbe28114124ef86978359fa8754002d2",
+     "event_id": "machine-senses-unmanned-planetary-observations-1970-03-11",
+     "guid": "804287f5-3312-3b8b-943f-2cc565ad9764",
+     "locale": "en-us",
+     "source_ids": [
+      "70e5e875f7d7934f88c92042f2db85d308a9df22a333d8b1477b82ac92df2b56"
+     ],
+     "source_url": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf"
+    },
+    {
      "audio": "audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
      "audio_bytes": 1980960,
      "audio_sha256": "a62fd526ca4bb7c595bb05d8007f2bb0a5c79e6b13b40b6e233d54a269f2790b",
