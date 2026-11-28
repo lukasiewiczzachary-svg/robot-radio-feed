@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An electric delivery vehicle is designed to carry goods, not people</title>
+<description>February 11, 2020: A formal federal notice describes a limited exemption for Nuro’s low-speed electric delivery vehicle and explains the conditions it attached.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.govinfo.gov/content/pkg/FR-2020-02-11/html/2020-02668.htm</link>
+<guid isPermaLink="false">3990acb0-daa8-fbaf-69d4-abdf39a4d1ca</guid>
+<pubDate>Sat, 28 Nov 2026 12:03:05 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3" length="2240095" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

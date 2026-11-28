@@ -28,7 +28,20 @@
   },
   "autonomous-delivery-vans": {
    "feed": "shows/autonomous-delivery-vans/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3",
+     "audio_bytes": 2240095,
+     "audio_sha256": "3990acb0daa8fbaf69d4abdf39a4d1ca7aa27561915091dce17dd64940d099f1",
+     "event_id": "autonomous-delivery-vans-federal-register-exemption-2020-02-11",
+     "guid": "3990acb0-daa8-fbaf-69d4-abdf39a4d1ca",
+     "locale": "en-us",
+     "source_ids": [
+      "4a158d6a3424471886ccfad36776475fed5d3eeec3654e1c24bd666224344ce3"
+     ],
+     "source_url": "https://www.govinfo.gov/content/pkg/FR-2020-02-11/html/2020-02668.htm"
+    }
+   ],
    "title": "Autonomous Delivery Vans"
   },
   "autonomous-surface-vessels": {
