@@ -487,7 +487,20 @@
   },
   "the-automated-jobsite": {
    "feed": "shows/the-automated-jobsite/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a.mp3",
+     "audio_bytes": 2040101,
+     "audio_sha256": "dc3a2d0b966b2e6645ae0b5fb6ed702ad64a8089b0dd01220d6dfdf0707be36d",
+     "event_id": "the-automated-jobsite-mit-construction-2017-04-26",
+     "guid": "dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a",
+     "locale": "en-us",
+     "source_ids": [
+      "01852dfba8162168931e644e79f3c904bbcf690429c40c6b9a2c934cbe35f4dc"
+     ],
+     "source_url": "https://news.mit.edu/2017/3-d-printing-buildings-0426"
+    }
+   ],
    "title": "The Automated Jobsite"
   },
   "the-automated-pharmacy": {

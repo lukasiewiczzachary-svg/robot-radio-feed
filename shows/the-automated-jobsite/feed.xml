@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A mobile robot prints the form for a dome</title>
+<description>April 26, 2017: A university prototype builds the insulating formwork for a dome and shows how a mobile robot could take on one construction step.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>255</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2017/3-d-printing-buildings-0426</link>
+<guid isPermaLink="false">dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a</guid>
+<pubDate>Sat, 28 Nov 2026 11:46:29 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a.mp3" length="2040101" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
