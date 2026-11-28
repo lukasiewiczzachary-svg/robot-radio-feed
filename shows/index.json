@@ -475,6 +475,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
+     "audio_bytes": 1980960,
+     "audio_sha256": "a62fd526ca4bb7c595bb05d8007f2bb0a5c79e6b13b40b6e233d54a269f2790b",
+     "event_id": "machine-senses-spiral-blue-forest-lidar-2025-09-29",
+     "guid": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0",
+     "locale": "en-us",
+     "source_ids": [
+      "8da828103400a0695f3d3e6e71edbf321c94d554118f91af27c8be4002ed3378"
+     ],
+     "source_url": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst"
+    },
+    {
      "audio": "audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3",
      "audio_bytes": 1930805,
      "audio_sha256": "a989bd204166c41195266721e81ba87c0d2beb27c10c2fa8c2a90d8a2022bc59",
