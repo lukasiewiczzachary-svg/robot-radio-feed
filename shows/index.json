@@ -451,6 +451,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3",
+     "audio_bytes": 1930805,
+     "audio_sha256": "a989bd204166c41195266721e81ba87c0d2beb27c10c2fa8c2a90d8a2022bc59",
+     "event_id": "machine-senses-magnetic-motion-switch-1970-11-25",
+     "guid": "a989bd20-4166-c411-9526-6721e81ba87c",
+     "locale": "en-us",
+     "source_ids": [
+      "1782a8f541257df20086084566335aef5e530dbc0c69d4e2496cdadde5a83154"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf"
+    },
+    {
      "audio": "audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3",
      "audio_bytes": 2089838,
      "audio_sha256": "54e8af10c6fff4c8f1e350b58bfe2972301fcf52e2fd9942bcfb41fbb28b4755",

@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A magnetic switch that detects motion</title>
+<description>November 25, 1970: A published engineering report shows how a reed switch lets a machine detect that a moving part reached a particular position, without tracking its entire path.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>241</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf</link>
+<guid isPermaLink="false">a989bd20-4166-c411-9526-6721e81ba87c</guid>
+<pubDate>Sat, 28 Nov 2026 19:16:42 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3" length="1930805" type="audio/mpeg"/>
+</item>
+<item>
 <title>Reading a small difference in air pressure</title>
 <description>September 25, 1970: A published sensor design turns a small pressure difference into an electrical reading. Its tests show how response, zero drift, and tilt affect the measurement, not how a plant was controlled.</description>
 <itunes:author>Robot Radio</itunes:author>
