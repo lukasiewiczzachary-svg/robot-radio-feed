@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>How a conveyor handed off cans sideways</title>
+<description>March 24, 1970: An issued patent describes how known cylindrical containers could enter a transfer end-first and roll sideways into the next stage.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>250</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3502195A/en</link>
+<guid isPermaLink="false">4ed9d5ed-b5c4-d621-26a9-270d9c01a765</guid>
+<pubDate>Sat, 28 Nov 2026 21:31:49 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3" length="2002694" type="audio/mpeg"/>
+</item>
+<item>
 <title>The mail sorter that read handwritten numbers</title>
 <description>July 5, 1970: Two engineers describe a Japanese mail sorter that reads handwritten postal codes rather than full addresses, and explain how it handles uncertain readings.</description>
 <itunes:author>Robot Radio</itunes:author>

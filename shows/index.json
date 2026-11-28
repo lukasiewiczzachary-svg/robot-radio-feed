@@ -656,6 +656,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
+     "audio_bytes": 2002694,
+     "audio_sha256": "4ed9d5edb5c4d62126a9270d9c01a765f69ce535cde14e48647aae2c554203ee",
+     "event_id": "pick-pack-sort-conveyor-can-transfer-1970-03-24",
+     "guid": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765",
+     "locale": "en-us",
+     "source_ids": [
+      "4a36e2decbccd5775cbf553b48d8dc02b48aa93e26e7102077d618f427663f2f"
+     ],
+     "source_url": "https://patents.google.com/patent/US3502195A/en"
+    },
+    {
      "audio": "audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3",
      "audio_bytes": 2178237,
      "audio_sha256": "6425ca2fc678caf7c6dd726324e27538cd5fec80ceac7c37e16d0e04ca3a6e6e",
