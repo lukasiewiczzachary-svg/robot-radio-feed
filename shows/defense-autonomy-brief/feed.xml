@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A cargo aircraft prototype is acquired for ship resupply research</title>
+<description>December 21, 2020: A public December 2020 issuer report distinguishes initial acquisition and further evaluation of a cargo-only research aircraft from operational rollout.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>274</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.dvidshub.net/news/385490/navy-develops-unmanned-air-system-ship-cargo-resupply</link>
+<guid isPermaLink="false">bbd76068-13b9-dd17-ce0b-20a63fe628cf</guid>
+<pubDate>Sat, 28 Nov 2026 12:49:29 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bbd76068-13b9-dd17-ce0b-20a63fe628cf.mp3" length="2195582" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

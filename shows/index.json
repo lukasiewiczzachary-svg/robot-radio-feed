@@ -113,7 +113,20 @@
   },
   "defense-autonomy-brief": {
    "feed": "shows/defense-autonomy-brief/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/bbd76068-13b9-dd17-ce0b-20a63fe628cf.mp3",
+     "audio_bytes": 2195582,
+     "audio_sha256": "bbd7606813b9dd17ce0b20a63fe628cf2fe099f4c79fe8e2244ed147ab707c9b",
+     "event_id": "defense-autonomy-brief-navy-cargo-resupply-2020-12-21",
+     "guid": "bbd76068-13b9-dd17-ce0b-20a63fe628cf",
+     "locale": "en-us",
+     "source_ids": [
+      "cb09a5bc0613958508491f7c0bdc09bb0c7e4756b2ade97c3635586d7c209d8d"
+     ],
+     "source_url": "https://www.dvidshub.net/news/385490/navy-develops-unmanned-air-system-ship-cargo-resupply"
+    }
+   ],
    "title": "Defense Autonomy Brief"
   },
   "delivery-by-air": {
