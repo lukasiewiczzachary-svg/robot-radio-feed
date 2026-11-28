@@ -1059,6 +1059,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/67c354cd-9a96-99c9-dc6b-297af93ced8e.mp3",
+     "audio_bytes": 2095481,
+     "audio_sha256": "67c354cd9a9699c9dc6b297af93ced8e3ba4a4ef9511e32cd5483599a6c8ccd5",
+     "event_id": "the-robotic-or-hansen-conformity-mark-2011-07-25",
+     "guid": "67c354cd-9a96-99c9-dc6b-297af93ced8e",
+     "locale": "en-us",
+     "source_ids": [
+      "41bc88aabde3fd50dfd595a86c0f24021d8525d2872aa24fa40ba9470cc45001"
+     ],
+     "source_url": "https://www.biospace.com/hansen-medical-receives-ce-mark-for-its-magellan-tm-robotic-system-for-peripheral-vascular-interventions"
+    },
+    {
      "audio": "audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3",
      "audio_bytes": 2115334,
      "audio_sha256": "506af68c5d0ec0fa826229a994b25bf9fcc56707317f46816070c811b00a34e2",
