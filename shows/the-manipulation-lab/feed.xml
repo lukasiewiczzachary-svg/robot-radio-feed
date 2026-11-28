@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A mechanical gripper for removing metal castings</title>
+<description>August 4, 1970: An issued patent describes a gripper intended to remove a casting and hand it off after the die opens. It does not establish factory adoption, cycle time or realized cost reductions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>248</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3522838A/en</link>
+<guid isPermaLink="false">af1d1e4c-441c-8e2d-6d24-06c30c170542</guid>
+<pubDate>Sat, 28 Nov 2026 13:22:42 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/af1d1e4c-441c-8e2d-6d24-06c30c170542.mp3" length="1985767" type="audio/mpeg"/>
+</item>
+<item>
 <title>Keeping a robot tool pointed as its arm moves</title>
 <description>December 1, 1970: A newly granted patent describes a design for coordinating where an arm moves and where its tool points. A patent is not evidence of factory adoption or demonstrated performance.</description>
 <itunes:author>Robot Radio</itunes:author>
