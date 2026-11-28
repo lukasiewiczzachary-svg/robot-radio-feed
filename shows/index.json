@@ -753,6 +753,18 @@
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
     {
+     "audio": "audio/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57.mp3",
+     "audio_bytes": 2123066,
+     "audio_sha256": "8c19bbbe85fa1a90509ad6e63ae0ad57f2cbdbf5213614670127524b8ea746a2",
+     "event_id": "robot-imitation-learning-freedy-learning-arm-1970-07-17",
+     "guid": "8c19bbbe-85fa-1a90-509a-d6e63ae0ad57",
+     "locale": "en-us",
+     "source_ids": [
+      "634501ca63705960b517715d387d5844b9013a992e9d1c1551d6f13a85ba02ad"
+     ],
+     "source_url": "https://www.rijha.org/wp-content/uploads/voiceandherald/1967/1970-7-17.pdf"
+    },
+    {
      "audio": "audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3",
      "audio_bytes": 2085241,
      "audio_sha256": "74aa44deff8438d1a3f7a5b18e15c43bb914d3b306d6f3e9c396b8cd6bdf10c7",
