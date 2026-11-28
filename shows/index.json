@@ -436,7 +436,20 @@
   },
   "recovery-machines": {
    "feed": "shows/recovery-machines/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3",
+     "audio_bytes": 2249081,
+     "audio_sha256": "30fbdd3ce9845b2901c876e02550df83eb3b50ea882a761b90401c33bc4a0588",
+     "event_id": "recovery-machines-mit-motion-measurement-2014-02-11",
+     "guid": "30fbdd3c-e984-5b29-01c8-76e02550df83",
+     "locale": "en-us",
+     "source_ids": [
+      "680fba38adb6e49a8317a3cf235fc8d63effe338ea255bed31c1baf5429a2ba1"
+     ],
+     "source_url": "https://news.mit.edu/2014/mit-robot-may-accelerate-trials-for-stroke-medications-0211"
+    }
+   ],
    "title": "Recovery Machines"
   },
   "remote-hands": {

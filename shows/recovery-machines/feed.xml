@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A rehabilitation robot measures how an arm moves</title>
+<description>February 11, 2014: An MIT study explored whether measurements from a rehabilitation robot could help researchers assess arm movement, not whether a treatment worked.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>281</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2014/mit-robot-may-accelerate-trials-for-stroke-medications-0211</link>
+<guid isPermaLink="false">30fbdd3c-e984-5b29-01c8-76e02550df83</guid>
+<pubDate>Sat, 28 Nov 2026 12:45:58 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3" length="2249081" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
