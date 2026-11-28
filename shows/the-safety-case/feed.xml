@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A crane failure report asks what changed before the break</title>
+<description>January 5, 1970: An engineering journal examines fracture evidence from a crane support connection and separates the observed break from the proposed explanation. Not a robot incident or safety advice.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://doi.org/10.1299/jsmemag.73.612_67</link>
+<guid isPermaLink="false">f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6</guid>
+<pubDate>Sat, 28 Nov 2026 18:29:24 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6.mp3" length="2128291" type="audio/mpeg"/>
+</item>
+<item>
 <title>A safety problem is not closed just because someone wrote it down</title>
 <description>March 6, 1970: The NASA system safety volume describes carrying hazard analysis, verification, and residual risk information through an aerospace program.</description>
 <itunes:author>Robot Radio</itunes:author>

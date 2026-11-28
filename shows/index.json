@@ -1401,6 +1401,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6.mp3",
+     "audio_bytes": 2128291,
+     "audio_sha256": "f0e4a0216f7a0aa8120c5a80f2b71ea6c1b389598268acd5161f76f521b3ed49",
+     "event_id": "the-safety-case-crane-failure-investigation-1970-01-05",
+     "guid": "f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6",
+     "locale": "en-us",
+     "source_ids": [
+      "54dd0a39d9383beeb70abc7d1e16ba0e1fffc24ca0394ea57b4b9a88acce7420"
+     ],
+     "source_url": "https://doi.org/10.1299/jsmemag.73.612_67"
+    },
+    {
      "audio": "audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3",
      "audio_bytes": 2172594,
      "audio_sha256": "49b30f7e79680bdbf599581f89785943d829a5de7c9e285672cf822548f0daad",
