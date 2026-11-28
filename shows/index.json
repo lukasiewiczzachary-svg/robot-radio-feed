@@ -482,6 +482,18 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/fdcd3f58-98a8-ba39-98fc-3f484b28b2e9.mp3",
+     "audio_bytes": 2283772,
+     "audio_sha256": "fdcd3f5898a8ba3998fc3f484b28b2e9583b9827abfac55cb6e94b292aeb644f",
+     "event_id": "permission-to-operate-california-sb1298-2012-09-25",
+     "guid": "fdcd3f58-98a8-ba39-98fc-3f484b28b2e9",
+     "locale": "en-us",
+     "source_ids": [
+      "0a767daa4cf5e2e11b65fb571054c845e3823434ef6deb55419fa8b2373369b6"
+     ],
+     "source_url": "https://leginfo.ca.gov/pub/11-12/bill/sen/sb_1251-1300/sb_1298_bill_20120925_chaptered.html"
+    },
+    {
      "audio": "audio/5ea5bd2c-b57f-204d-311d-29c51ab58e87.mp3",
      "audio_bytes": 2395367,
      "audio_sha256": "5ea5bd2cb57f204d311d29c51ab58e879679e9519dc2d375465398932f6b3df7",
