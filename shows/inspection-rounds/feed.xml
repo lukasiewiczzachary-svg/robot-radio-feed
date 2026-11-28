@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>An optical inspection patent gives the scanner a way to skip selected regions</title>
+<description>February 29, 1972: An issued patent describes comparing two optical patterns and using a separate control pattern to identify regions intentionally excluded from comparison. No factory use or performance is claimed.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>262</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3645626A/en</link>
+<guid isPermaLink="false">4b8175f5-820b-61c0-e64d-788c768f77bc</guid>
+<pubDate>Sat, 28 Nov 2026 17:26:31 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4b8175f5-820b-61c0-e64d-788c768f77bc.mp3" length="2100496" type="audio/mpeg"/>
+</item>
+<item>
 <title>A passive robot listens for signs of a water pipe leak</title>
 <description>July 17, 2017: The July 2017 MIT report describes passive leak inspection and repeated test passes, not a general detection threshold or full deployment.</description>
 <itunes:author>Robot Radio</itunes:author>

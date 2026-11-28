@@ -349,6 +349,18 @@
    "feed": "shows/inspection-rounds/feed.xml",
    "items": [
     {
+     "audio": "audio/4b8175f5-820b-61c0-e64d-788c768f77bc.mp3",
+     "audio_bytes": 2100496,
+     "audio_sha256": "4b8175f5820b61c0e64d788c768f77bc8b37751c5901b02819ef624bfec2a061",
+     "event_id": "inspection-rounds-optical-control-pattern-1972-02-29",
+     "guid": "4b8175f5-820b-61c0-e64d-788c768f77bc",
+     "locale": "en-us",
+     "source_ids": [
+      "1eebc566d00b4b2f285d86496dd27fbf765aa195729551f0a701b6d7fe7ad4d2"
+     ],
+     "source_url": "https://patents.google.com/patent/US3645626A/en"
+    },
+    {
      "audio": "audio/73dc2094-8f27-6d09-453b-9a55d328656e.mp3",
      "audio_bytes": 2230273,
      "audio_sha256": "73dc20948f276d09453b9a55d328656e79389d94cb9c6911c5026db21aa2ef1c",
