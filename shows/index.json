@@ -97,6 +97,18 @@
    "feed": "shows/care-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/be5e04e6-ff27-7642-79c8-a21878d11bde.mp3",
+     "audio_bytes": 2138322,
+     "audio_sha256": "be5e04e6ff27764279c8a21878d11bdeed5f30fcedfa54b56ada967b9872d367",
+     "event_id": "care-at-home-aist-assistance-prototype-2009-09-28",
+     "guid": "be5e04e6-ff27-7642-79c8-a21878d11bde",
+     "locale": "en-us",
+     "source_ids": [
+      "3f374d6fcfee0aa3a264a0492cac136a51eda20bab1aba16469af65304b5ddbc"
+     ],
+     "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090928/pr20090928.html"
+    },
+    {
      "audio": "audio/3808feea-525f-03be-8703-2e4c01bf6ac4.mp3",
      "audio_bytes": 2161727,
      "audio_sha256": "3808feea525f03be87032e4c01bf6ac429d10ef24d03bb180832715065b22268",
