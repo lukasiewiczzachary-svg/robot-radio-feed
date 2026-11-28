@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/subsea-infrastructure-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An upgrade helps a research robot work on the seafloor</title>
+<description>March 29, 2016: The March 2016 research institution report describes increased lifting capability for Jason and a simpler operating configuration for some observatory work.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.whoi.edu/press-room/news-release/jason-upgrade/</link>
+<guid isPermaLink="false">543350a5-9cfe-5558-89a6-40d96da9becf</guid>
+<pubDate>Sat, 28 Nov 2026 12:26:09 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3" length="2238005" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

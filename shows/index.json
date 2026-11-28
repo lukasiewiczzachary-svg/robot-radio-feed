@@ -607,7 +607,20 @@
   },
   "subsea-infrastructure-robotics": {
    "feed": "shows/subsea-infrastructure-robotics/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3",
+     "audio_bytes": 2238005,
+     "audio_sha256": "543350a59cfe555889a640d96da9becff1b5e1e765f0b2440b30d9a49b68a3e7",
+     "event_id": "subsea-infrastructure-robotics-whoi-jason-upgrade-2016-03-29",
+     "guid": "543350a5-9cfe-5558-89a6-40d96da9becf",
+     "locale": "en-us",
+     "source_ids": [
+      "9c68f602443eec6eb7f42ab0f0e0438b7af798b6c7d6a76f9ecbd3cf2a8975fc"
+     ],
+     "source_url": "https://www.whoi.edu/press-room/news-release/jason-upgrade/"
+    }
+   ],
    "title": "Subsea Infrastructure Robotics"
   },
   "synthetic-worlds": {
