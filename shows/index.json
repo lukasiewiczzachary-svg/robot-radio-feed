@@ -403,6 +403,18 @@
    "feed": "shows/legged-field-robots/feed.xml",
    "items": [
     {
+     "audio": "audio/5190c6e4-7578-3906-40bb-f4c2e7e113a2.mp3",
+     "audio_bytes": 2143546,
+     "audio_sha256": "5190c6e47578390640bbf4c2e7e113a221a9d1a1de25a06c3745c90a14f5aeab",
+     "event_id": "legged-field-robots-legs-or-wheels-1970-09-05",
+     "guid": "5190c6e4-7578-3906-40bb-f4c2e7e113a2",
+     "locale": "en-us",
+     "source_ids": [
+      "8b6f59e88a7834066c17828edb3f3da50e122eb89fd86b3d320743d56fad01c5"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076348/_pdf/-char/ja"
+    },
+    {
      "audio": "audio/6c071f97-039c-3121-faec-564b61f29dd1.mp3",
      "audio_bytes": 1991618,
      "audio_sha256": "6c071f97039c3121faec564b61f29dd120d535744377046d0f70249c87023eb3",
