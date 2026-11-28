@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A report asks how to move robot software between labs</title>
+<description>September 15, 1972: A lab report describes what might transfer from one robot research setup to another, and what still needs adapting. It does not certify that the transfer was complete.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19720025542</link>
+<guid isPermaLink="false">8751f942-243c-647f-2649-063ec8ee4bc7</guid>
+<pubDate>Sat, 28 Nov 2026 16:41:50 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8751f942-243c-647f-2649-063ec8ee4bc7.mp3" length="2168624" type="audio/mpeg"/>
+</item>
+<item>
 <title>A flexible robot arm inspired by an elephant trunk</title>
 <description>December 2, 2010: Fraunhofer reports an award for a flexible prototype and describes a demonstration with a raw egg. One demonstration does not establish repeatability, workplace safety or deployment.</description>
 <itunes:author>Robot Radio</itunes:author>

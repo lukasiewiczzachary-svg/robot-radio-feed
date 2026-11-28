@@ -1142,6 +1142,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/8751f942-243c-647f-2649-063ec8ee4bc7.mp3",
+     "audio_bytes": 2168624,
+     "audio_sha256": "8751f942243c647f2649063ec8ee4bc794966abc58854a2f1e40394aab7b6a91",
+     "event_id": "the-manipulation-lab-jpl-cognosys-phase-1-1972-09-15",
+     "guid": "8751f942-243c-647f-2649-063ec8ee4bc7",
+     "locale": "en-us",
+     "source_ids": [
+      "87accc7be035670acbce76d34ac0d9f503a2bb54718c5a5d6cddb3ba4ccb7c0f"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19720025542"
+    },
+    {
      "audio": "audio/ae01a3ee-7e29-7d98-6b5e-44711c73d66a.mp3",
      "audio_bytes": 2124111,
      "audio_sha256": "ae01a3ee7e297d986b5e44711c73d66a36c52d196b0d262ad0a6965bfe275816",
