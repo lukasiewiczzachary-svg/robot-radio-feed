@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Four nurses study how robots fit into hospital rounds</title>
+<description>May 12, 2025: ChristianaCare’s May 2025 account describes a nurse-led research fellowship about collaborative robots and nursing workflows, not results of the broader study.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>270</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.christianacare.org/2025/05/christianacare-charts-new-course-for-nurse-robotics-research-fellowship/</link>
+<guid isPermaLink="false">3c6ee5e1-7512-df0f-0876-94042f4dece4</guid>
+<pubDate>Sat, 28 Nov 2026 12:21:11 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3" length="2157966" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

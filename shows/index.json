@@ -208,7 +208,20 @@
   },
   "hospital-rounds": {
    "feed": "shows/hospital-rounds/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3",
+     "audio_bytes": 2157966,
+     "audio_sha256": "3c6ee5e17512df0f087694042f4dece4223594a64a9004bf089aad23d6614187",
+     "event_id": "hospital-rounds-christianacare-fellowship-2025-05-12",
+     "guid": "3c6ee5e1-7512-df0f-0876-94042f4dece4",
+     "locale": "en-us",
+     "source_ids": [
+      "c7444c9037d6dd9cb8794e4ae9cd3ce67a47e5cb10d2ffe1d77fd2d8768532e4"
+     ],
+     "source_url": "https://news.christianacare.org/2025/05/christianacare-charts-new-course-for-nurse-robotics-research-fellowship/"
+    }
+   ],
    "title": "Hospital Rounds"
   },
   "humanoid-dispatch": {
