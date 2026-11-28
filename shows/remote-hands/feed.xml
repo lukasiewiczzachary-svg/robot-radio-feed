@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How a remote manipulator can send force back to the operator</title>
+<description>July 23, 1970: A patent disclosure shows how a remote operator might feel the load at the far end of a mechanical manipulator.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>296</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/DE2000013A1/de</link>
+<guid isPermaLink="false">dc2aebf6-fb8f-203e-ae25-0c21956a362b</guid>
+<pubDate>Sat, 28 Nov 2026 10:31:51 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3" length="2370498" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

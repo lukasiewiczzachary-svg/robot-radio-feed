@@ -220,7 +220,20 @@
   },
   "remote-hands": {
    "feed": "shows/remote-hands/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3",
+     "audio_bytes": 2370498,
+     "audio_sha256": "dc2aebf6fb8f203eae250c21956a362b17cf9aaa03201d335b032e89dc8b978c",
+     "event_id": "remote-hands-archive-1970-07-23",
+     "guid": "dc2aebf6-fb8f-203e-ae25-0c21956a362b",
+     "locale": "en-us",
+     "source_ids": [
+      "ffef9549fed998b2b8a4c54502e15e3a491e54c39f23d55ae3eea6f5052ba09d"
+     ],
+     "source_url": "https://patents.google.com/patent/DE2000013A1/de"
+    }
+   ],
    "title": "Remote Hands"
   },
   "robot-foundation-models": {
