@@ -578,6 +578,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec.mp3",
+     "audio_bytes": 2138740,
+     "audio_sha256": "b6ed5672a3f045dd10c907a1c8dfb2ec38e490555f6c2ffb860e20b384a2c00c",
+     "event_id": "planetary-rovers-lunar-three-landmarks-1971-06-25",
+     "guid": "b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec",
+     "locale": "en-us",
+     "source_ids": [
+      "800155c046fc86b5652d3e6fdc1fb88703303fc979447705e1d636666f2bc10c"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19720007017"
+    },
+    {
      "audio": "audio/24d80b6d-6b64-68e9-44ae-d1fbc863513b.mp3",
      "audio_bytes": 2262038,
      "audio_sha256": "24d80b6d6b6468e944aed1fbc863513b3fd5bda000c358f2452cce93b7e1267f",

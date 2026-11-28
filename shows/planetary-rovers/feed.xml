@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Three landmarks give a lunar rover a backup navigation proposal</title>
+<description>June 25, 1971: NASA proposes a way to estimate a lunar rover's position using three landmark observations, with crew observations and work on the ground. It does not claim the method was used.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>267</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/19720007017</link>
+<guid isPermaLink="false">b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec</guid>
+<pubDate>Sat, 28 Nov 2026 17:07:16 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec.mp3" length="2138740" type="audio/mpeg"/>
+</item>
+<item>
 <title>A rover instrument proposal asks how old a rock is</title>
 <description>July 24, 2015: A new presentation describes a proposed instrument for estimating rock ages on a future planetary mission. Laboratory comparisons are not evidence of a deployed instrument.</description>
 <itunes:author>Robot Radio</itunes:author>
