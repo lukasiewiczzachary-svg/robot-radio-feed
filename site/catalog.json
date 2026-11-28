@@ -15,7 +15,12 @@
       "The navigation model can use the stored map to retrieve places and objects from earlier tasks. The company’s end-to-end tests reported about 56 percent success on one benchmark and about 32 percent on a separate dataset built from scenes it captured. The drop is a reminder that a robot can remember a place and still fail to reach it.",
       "Robbyant has released technical reports, code, and specified model weights. Those materials let other teams inspect the approach. The announcement does not show that a fleet could rely on it through an ordinary shift."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml",
+      "verified": "2026-11-28T21:20:48.357308+00:00",
+      "id": "eda50e51-bac2-6db5-4813-95d4b35b0501"
+    }
   },
   {
     "show": "the-robot-cell",
