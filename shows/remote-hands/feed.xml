@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A remote gripper gets a wrist covering that leaves more room to move</title>
+<description>December 1, 1970: A patent describes moving part of a remote gripper's protective boundary into the wrist to free movement and reduce visual obstructions. It does not report measured results.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>262</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3543592A/en</link>
+<guid isPermaLink="false">9a6c0fb7-1ef8-dc09-be99-33487e032953</guid>
+<pubDate>Sat, 28 Nov 2026 18:15:23 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9a6c0fb7-1ef8-dc09-be99-33487e032953.mp3" length="2096108" type="audio/mpeg"/>
+</item>
+<item>
 <title>A moving camera changes what a remote operator can see</title>
 <description>July 4, 1972: A report compares arm-mounted, fixed and direct views for a remote peg-placement test. The catalog publication date matches the report's July 4 end of period; the trial does not establish general speed or safety.</description>
 <itunes:author>Robot Radio</itunes:author>

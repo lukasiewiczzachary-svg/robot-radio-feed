@@ -735,6 +735,18 @@
    "feed": "shows/remote-hands/feed.xml",
    "items": [
     {
+     "audio": "audio/9a6c0fb7-1ef8-dc09-be99-33487e032953.mp3",
+     "audio_bytes": 2096108,
+     "audio_sha256": "9a6c0fb71ef8dc09be9933487e032953288d8b7d657c291d5a813d492e624ac8",
+     "event_id": "remote-hands-sealed-wrist-joint-1970-12-01",
+     "guid": "9a6c0fb7-1ef8-dc09-be99-33487e032953",
+     "locale": "en-us",
+     "source_ids": [
+      "c7b4b2168c383d292fa5aef8c0d8408d3a4dff8e28992d1a1ac3fa0bffc4a6bf"
+     ],
+     "source_url": "https://patents.google.com/patent/US3543592A/en"
+    },
+    {
      "audio": "audio/8a331352-745b-56e2-b3f6-c80a8eb85f56.mp3",
      "audio_bytes": 2006038,
      "audio_sha256": "8a331352745b56e2b3f6c80a8eb85f56702437ed48087da2e322e587eb92faba",
