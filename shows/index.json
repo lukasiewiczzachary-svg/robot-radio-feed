@@ -7,6 +7,18 @@
    "feed": "shows/aerial-survey-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
+     "audio_bytes": 2078345,
+     "audio_sha256": "2cfc5136bc0df5f7648c1ab3369c985ab20ca3f8125179fc8d5f3f93a112e46f",
+     "event_id": "aerial-survey-robotics-orca-research-drones-2024-10-12",
+     "guid": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a",
+     "locale": "en-us",
+     "source_ids": [
+      "5daca59fc25506168896a43deba1bbc35d9af874111344e342061e9137487251"
+     ],
+     "source_url": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf"
+    },
+    {
      "audio": "audio/3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6.mp3",
      "audio_bytes": 2154831,
      "audio_sha256": "3c2854d8e8d7d8dc3c6cdfd754fd35f63a72cee5c35c61ee786e9a60ea8617b0",
