@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A warehouse carrier that moves another vehicle between aisles</title>
+<description>October 27, 1970: An issued patent describes a cart designed to carry a separate stacker between warehouse aisles and provide two receiving stations. It is a proposal, not a report of actual plant results.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>240</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3536209A/en</link>
+<guid isPermaLink="false">7d5dbbd2-35ea-87b6-de57-5d052e63d61d</guid>
+<pubDate>Sat, 28 Nov 2026 13:37:39 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7d5dbbd2-35ea-87b6-de57-5d052e63d61d.mp3" length="1922655" type="audio/mpeg"/>
+</item>
+<item>
 <title>Sideways loading for narrow warehouse aisles</title>
 <description>June 30, 1970: An issued patent describes a carriage intended to load or retrieve goods on either side of a warehouse aisle without turning. The patent is not evidence of deployment or measured efficiency.</description>
 <itunes:author>Robot Radio</itunes:author>
