@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Moxi 2.0 and the hospital delivery run</title>
+<description>August 17, 2026: Diligent Robotics says it has begun rolling out the second generation of its Moxi hospital delivery robot.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>256</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20</link>
+<guid isPermaLink="false">4a585cb2-add7-bd90-3ead-ba552075e129</guid>
+<pubDate>Sat, 28 Nov 2026 21:50:41 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3" length="2048669" type="audio/mpeg"/>
+</item>
+<item>
 <title>Four nurses study how robots fit into hospital rounds</title>
 <description>May 12, 2025: ChristianaCare’s May 2025 account describes a nurse-led research fellowship about collaborative robots and nursing workflows, not results of the broader study.</description>
 <itunes:author>Robot Radio</itunes:author>

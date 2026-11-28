@@ -307,6 +307,18 @@
    "feed": "shows/hospital-rounds/feed.xml",
    "items": [
     {
+     "audio": "audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
+     "audio_bytes": 2048669,
+     "audio_sha256": "4a585cb2add7bd903eadba552075e1290130c50f3c3b1b2b443b49b399390a8b",
+     "event_id": "hospital-rounds-moxi-2-delivery-rollout-2026-08-17",
+     "guid": "4a585cb2-add7-bd90-3ead-ba552075e129",
+     "locale": "en-us",
+     "source_ids": [
+      "3755fbd458fbf90c5785e2a890ff3ef32edd0da99a291a2b53a0b2a14ba3aeef"
+     ],
+     "source_url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
+    },
+    {
      "audio": "audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3",
      "audio_bytes": 2157966,
      "audio_sha256": "3c6ee5e17512df0f087694042f4dece4223594a64a9004bf089aad23d6614187",
