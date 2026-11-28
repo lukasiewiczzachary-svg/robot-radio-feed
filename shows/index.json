@@ -1413,6 +1413,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/21b426fe-0431-3253-68b7-ecf3681f3a69.mp3",
+     "audio_bytes": 2104885,
+     "audio_sha256": "21b426fe0431325368b7ecf3681f3a696c02b8a67f3cdeb2541faa4e6a7cba7a",
+     "event_id": "the-safety-case-station-sequence-monitor-1970-12-25",
+     "guid": "21b426fe-0431-3253-68b7-ecf3681f3a69",
+     "locale": "en-us",
+     "source_ids": [
+      "8d612e0842680037e37cbf10cc3121b4695157048720243e71d8f28470a446d8"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/12/1970_12_03.pdf"
+    },
+    {
      "audio": "audio/f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6.mp3",
      "audio_bytes": 2128291,
      "audio_sha256": "f0e4a0216f7a0aa8120c5a80f2b71ea6c1b389598268acd5161f76f521b3ed49",

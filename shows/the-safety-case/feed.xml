@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A computer follows the sequence while operators keep control</title>
+<description>December 25, 1970: An engineering report describes a power-station computer monitoring an operating sequence while human operators retain control. It does not establish a measured safety benefit.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>263</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.hitachihyoron.com/jp/pdf/1970/12/1970_12_03.pdf</link>
+<guid isPermaLink="false">21b426fe-0431-3253-68b7-ecf3681f3a69</guid>
+<pubDate>Sat, 28 Nov 2026 18:37:41 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/21b426fe-0431-3253-68b7-ecf3681f3a69.mp3" length="2104885" type="audio/mpeg"/>
+</item>
+<item>
 <title>A crane failure report asks what changed before the break</title>
 <description>January 5, 1970: An engineering journal examines fracture evidence from a crane support connection and separates the observed break from the proposed explanation. Not a robot incident or safety advice.</description>
 <itunes:author>Robot Radio</itunes:author>
