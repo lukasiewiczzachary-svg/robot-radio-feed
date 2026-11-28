@@ -1,5 +1,24 @@
 [
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "replaceable-mill-controls-1970-07-25",
+    "lang": "en",
+    "title": "A Rolling Mill Drive Designed to Be Repaired in Pieces",
+    "description": "A Hitachi engineering report describes standard, interchangeable motor-control units for rolling mills, distinct from tests intended to reduce faults.",
+    "original": "1970-07-25",
+    "published": "2026-11-28",
+    "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
+    "paragraphs": [
+      "A rolling mill needs more from its motor controls than accurate speed. It also needs a way to get back to work if the controls fail. In a July 1970 engineering report, Hitachi’s authors treated those as separate problems and designed their controls around both.",
+      "The first problem was making electronic failures less likely. The authors described paying attention to component quality and testing. The second problem started after a failure. Even well-tested components could fail, and a control fault could stop the equipment it directed. The authors proposed building the control from standard, interchangeable units so that a fault would not necessarily mean replacing a whole control system.",
+      "Standardizing the units did not mean giving every motor the same controls. The report’s example was cold rolling equipment, where rolls work the metal and reels handle the strip. The engineers showed how to combine units differently for those jobs. A unit could have a defined role and a common design without dictating how the rest of the equipment had to be arranged.",
+      "The paper also compared speed controls with and without a separate stage to regulate motor current. That part of the report addressed how the drive responds, not how long a mill might sit idle during a repair. The authors presented analysis and examples of the controls in use, but did not report how many hours of downtime the interchangeable units saved or whether mills maintained higher output over time.",
+      "The distinction still makes the report worth reading. Testing components addresses the chance that a fault will occur. Designing the system in replaceable units addresses what people face once it does. Neither makes the mill repair itself. What the authors offered was a way to make a fault in one part of the control a smaller problem for the people who had to get the equipment running again."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-human-shift",
     "show_name": "El turno humano",
     "key": "road-tunnel-control-room-1970-06-25",
@@ -61,6 +80,24 @@
       "The design makes an assumption that matters: every container comes in with a known shape and orientation. The mechanism does not have to identify a loose object, read a label, or decide whether a can arrived backward. It is meant to repeat one physical handoff under the conditions described in the patent. The feed conveyor and the guides matter as much to that handoff as the rotating plate does.",
       "That is the industrial lesson in the drawing. Where two machines meet, getting the part there is only half the job. The next machine needs it to arrive in a condition it can handle. Benner’s design addresses that problem at the boundary between conveyors, without asking either stage to accept the other’s way of moving the can.",
       "The application was filed June 19, 1968. March 24, 1970 is the grant date, not evidence that a factory put the design into service. The patent describes a mechanism and its intended behavior; it does not establish a production installation or measured throughput."
+    ],
+    "audio": null
+  },
+  {
+    "show": "warehouse-on-wheels",
+    "show_name": "Almacenes sobre ruedas",
+    "key": "overhead-crane-racks-1970-02-10",
+    "lang": "es",
+    "title": "Estanterías fuera del alcance de la grúa principal",
+    "description": "Una patente de 1970 propone un equipo dirigido por una persona para alcanzar estanterías que quedan fuera del alcance de la grúa principal.",
+    "original": "1970-02-10",
+    "published": "2026-11-28",
+    "source": "https://patents.google.com/patent/US3494488A/en",
+    "paragraphs": [
+      "Una patente estadounidense propone aprovechar una franja de un edificio industrial que queda dentro de sus paredes, pero fuera del alcance de la grúa principal. Los soportes de los carriles de la grúa pueden dejar espacio junto a la pared. El inventor propone colocar allí estanterías para piezas largas y atenderlas con un equipo distinto.",
+      "El diseño separa tres movimientos. Un bastidor se desplaza a lo largo de las estanterías. Un carro sube o baja dentro del bastidor para llegar a distintas alturas. Las horquillas del carro alcanzan las posiciones de almacenamiento. Eso permite entender por qué los movimientos no son intercambiables: llegar a la altura de una pieza no basta para sacarla de la estantería, y avanzar junto a la pared no acerca las horquillas al fondo de una posición.",
+      "El documento cita barras y tubos. Los dibujos muestran conjuntos de horquillas que dan apoyo a esas piezas largas durante el traslado entre la estantería y el carro. La patente también presenta una versión para alcanzar cargas en el suelo y otra ilustración en la que el bastidor sigue un recorrido curvo para atender estanterías en más de una pared. Son variantes del diseño, no ejemplos de instalaciones comprobadas.",
+      "La patente describe mandos para que una persona dirija el equipo. No atribuye a una computadora la elección de los destinos ni describe un almacén que funcione sin personal. La solicitud se presentó en agosto de 1968; el 10 de febrero de 1970 es la fecha de concesión, no la de la apertura de un almacén. El documento tampoco aporta cifras de espacio ahorrado ni resultados medidos de seguridad."
     ],
     "audio": null
   }
