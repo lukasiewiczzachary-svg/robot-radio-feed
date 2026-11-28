@@ -296,7 +296,21 @@
   },
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/b25dfbee-df8f-a078-b4f2-04624f283f44.mp3",
+     "audio_bytes": 2068105,
+     "audio_sha256": "b25dfbeedf8fa078b4f204624f283f44cb4c0a97af6cd0a79a8a4423e035cecf",
+     "event_id": "robot-industry-object-recognition-1970-01-05",
+     "guid": "b25dfbee-df8f-a078-b4f2-04624f283f44",
+     "locale": "en-us",
+     "source_ids": [
+      "29a189e0c8526c7ad12423f8731e8fb5e8321f6eed0a8bdfacd9c912732e481e",
+      "356bc0ec3f76aa6a7bdfb3a6d94add6c31ac62133a4086a33bcbe1666b49affa"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ00003075416/_article/-char/ja/"
+    }
+   ],
    "title": "The Robot Cell"
   },
   "the-robotic-or": {

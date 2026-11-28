@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>When the part is turned, can a factory robot tell?</title>
+<description>January 5, 1970: Masakazu Ejiri describes the limits of fixed-motion factory robots and why industrial vision and object recognition matter for handling, inspection and assembly.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>258</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ00003075416/_article/-char/ja/</link>
+<guid isPermaLink="false">b25dfbee-df8f-a078-b4f2-04624f283f44</guid>
+<pubDate>Sat, 28 Nov 2026 10:03:58 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b25dfbee-df8f-a078-b4f2-04624f283f44.mp3" length="2068105" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
