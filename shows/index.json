@@ -520,7 +520,20 @@
   },
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3",
+     "audio_bytes": 2166116,
+     "audio_sha256": "c398264c62a1d721492857dc2c2443e81550ff123e4c86022c9a4915eb503f26",
+     "event_id": "the-shared-workcell-cobots-1999-09-14",
+     "guid": "c398264c-62a1-d721-4928-57dc2c2443e8",
+     "locale": "en-us",
+     "source_ids": [
+      "1b2181fd55a97d95c605fce015ef9cfc621e421dba86042f2ae4e2b7919da0cb"
+     ],
+     "source_url": "https://patents.google.com/patent/US5952796A/en"
+    }
+   ],
    "title": "The Shared Workcell"
   },
   "vertical-flight": {

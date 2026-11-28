@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A collaborative robot guides motion that starts with a person</title>
+<description>September 14, 1999: An original collaborative robot patent describes using adjustable transmission and programmable boundaries to guide a person's motion.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US5952796A/en</link>
+<guid isPermaLink="false">c398264c-62a1-d721-4928-57dc2c2443e8</guid>
+<pubDate>Sat, 28 Nov 2026 11:08:50 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3" length="2166116" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
