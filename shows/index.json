@@ -1719,6 +1719,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
+     "audio_bytes": 1937701,
+     "audio_sha256": "5e04c25ebee38e70a438c07e048295456f623b157f058982fcd41e4fcc364557",
+     "event_id": "warehouse-on-wheels-cotton-crane-punched-card-1970-03-31",
+     "guid": "5e04c25e-bee3-8e70-a438-c07e04829545",
+     "locale": "en-us",
+     "source_ids": [
+      "912f6bf7078d24f12047c321a1c2ba0a4a73560335a13dc32d7690f834adeecc"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf"
+    },
+    {
      "audio": "audio/b5397291-50e2-4120-5134-656872d557cf.mp3",
      "audio_bytes": 1929760,
      "audio_sha256": "b539729150e241205134656872d557cfafc1d8ce1ed8daf04b7bc394bd924fc6",

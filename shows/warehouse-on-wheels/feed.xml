@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A Crane That Reads a Punched Card</title>
+<description>A 1970 patent describes a stacker crane that uses punched cards to store one load and retrieve another on the same trip.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>242</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf</link>
+<guid isPermaLink="false">5e04c25e-bee3-8e70-a438-c07e04829545</guid>
+<pubDate>Sat, 28 Nov 2026 23:02:39 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3" length="1937701" type="audio/mpeg"/>
+</item>
+<item>
 <title>Reaching the racks an overhead crane misses</title>
 <description>February 10, 1970: An issued patent describes a separate handling machine that could reach long-parts racks beyond an overhead crane’s usual working area.</description>
 <itunes:author>Robot Radio</itunes:author>
