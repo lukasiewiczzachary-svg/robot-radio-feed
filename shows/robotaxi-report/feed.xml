@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Taking the test driver out of the driving seat</title>
+<description>November 7, 2017: Waymo says a subset of vehicles will test on public roads around Phoenix without anyone in the driver’s seat. It describes testing, not a general paid service.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/</link>
+<guid isPermaLink="false">98789156-86cb-61e4-084a-87e1c5d37262</guid>
+<pubDate>Sat, 28 Nov 2026 10:54:58 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3" length="2174057" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

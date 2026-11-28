@@ -307,7 +307,20 @@
   },
   "robotaxi-report": {
    "feed": "shows/robotaxi-report/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3",
+     "audio_bytes": 2174057,
+     "audio_sha256": "9878915686cb61e4084a87e1c5d37262f82887bfa5ea4e5353352ab521e04dc3",
+     "event_id": "robotaxi-report-source-archive-2017-11-07",
+     "guid": "98789156-86cb-61e4-084a-87e1c5d37262",
+     "locale": "en-us",
+     "source_ids": [
+      "b95c379680d3bc702b20199770b4091537b2e8f7f2cd7f5a9ea852e8a1e2b02c"
+     ],
+     "source_url": "https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/"
+    }
+   ],
    "title": "Robotaxi Report"
   },
   "robotics-capital": {
