@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A flying assistant inside the space station</title>
+<description>August 31, 2015: A new research paper proposes a free-flying assistant for use inside the space station. Planned tasks are not evidence of operational deployment.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>270</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/20150018250</link>
+<guid isPermaLink="false">8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc</guid>
+<pubDate>Sat, 28 Nov 2026 15:47:29 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc.mp3" length="2160892" type="audio/mpeg"/>
+</item>
+<item>
 <title>Keeping a spacecraft pointed without firing a jet for every correction</title>
 <description>February 3, 1970: A spacecraft pointing patent describes how three gyroscope units, sensors and a guidance computer can hold an instrument on target, with jets available when the gyroscopes reach a limit. Source: United States patent 3,493,194 and NASA archival record.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -481,6 +481,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc.mp3",
+     "audio_bytes": 2160892,
+     "audio_sha256": "8b226dbe079b6d6c4956bb9ba7c5cfdc4ab309dc297f9b3eee9468b38b699060",
+     "event_id": "orbit-workshop-nasa-astrobee-proposal-2015-08-31",
+     "guid": "8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc",
+     "locale": "en-us",
+     "source_ids": [
+      "438984baf4d07b7cd935b16f94a674715fc54c9a19cae097f6fe1744fffff6d3"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20150018250"
+    },
+    {
      "audio": "audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3",
      "audio_bytes": 2012725,
      "audio_sha256": "dae9adfddaf602d5d43a67b694e37f0d39773e33ea9fd7183e911ab643434ca3",
