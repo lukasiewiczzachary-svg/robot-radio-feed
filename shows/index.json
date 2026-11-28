@@ -752,6 +752,18 @@
    "feed": "shows/robotics-m-a/feed.xml",
    "items": [
     {
+     "audio": "audio/13e9a33e-bc81-2680-5cb3-6130c0b2dadc.mp3",
+     "audio_bytes": 2196836,
+     "audio_sha256": "13e9a33ebc8126805cb36130c0b2dadc5413d0abcc5f928d7407f7a0bb3cc949",
+     "event_id": "robotics-m-a-amazon-kiva-agreement-2012-03-19",
+     "guid": "13e9a33e-bc81-2680-5cb3-6130c0b2dadc",
+     "locale": "en-us",
+     "source_ids": [
+      "87f61b1a52d8e4c790da9a94198e22451bda17cf9508a11de3b4f18f3569c525"
+     ],
+     "source_url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+    },
+    {
      "audio": "audio/ba6082f5-c8d4-c12a-2bee-243e17f32f27.mp3",
      "audio_bytes": 2319925,
      "audio_sha256": "ba6082f5c8d4c12a2bee243e17f32f27fa7f49c530c80d963a5960a12555dfe7",
