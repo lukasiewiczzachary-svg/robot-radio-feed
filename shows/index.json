@@ -23,7 +23,20 @@
   },
   "agricultural-robotics": {
    "feed": "shows/agricultural-robotics/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3",
+     "audio_bytes": 2081897,
+     "audio_sha256": "850797b38acafae5cd89e4e588330c50318937cd89c369131895b33accdffbb5",
+     "event_id": "agricultural-robotics-deere-orchard-autonomy-2025-01-06",
+     "guid": "850797b3-8aca-fae5-cd89-e4e588330c50",
+     "locale": "en-us",
+     "source_ids": [
+      "f6e73a465639788ea4d357c17f8eb0ebb910749ca0cc98b73567dcd9da184694"
+     ],
+     "source_url": "https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518"
+    }
+   ],
    "title": "Agricultural Robotics"
   },
   "autonomous-delivery-vans": {

@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An orchard tractor adds another way to see between the trees</title>
+<description>January 6, 2025: John Deere’s announcement contrasts the sensing choices for an open-field tillage tractor and an orchard tractor intended for repetitive spraying.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>260</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518</link>
+<guid isPermaLink="false">850797b3-8aca-fae5-cd89-e4e588330c50</guid>
+<pubDate>Sat, 28 Nov 2026 12:04:44 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3" length="2081897" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
