@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A floor wire tells a driverless cart where to go, but not when to stop</title>
+<description>February 17, 1970: An original guidance patent combines a floor-embedded conductor and coded signals at stations and branches for unmanned vehicles.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>253</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3495677A/en</link>
+<guid isPermaLink="false">a5b21519-8da2-46d5-0b7b-cd5480efcd6f</guid>
+<pubDate>Sat, 28 Nov 2026 11:12:05 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3" length="2022756" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

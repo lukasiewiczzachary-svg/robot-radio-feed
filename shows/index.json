@@ -543,7 +543,20 @@
   },
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3",
+     "audio_bytes": 2022756,
+     "audio_sha256": "a5b215198da246d50b7bcd5480efcd6f1b5d0aeb59d7cff90ee0226b0b86ee97",
+     "event_id": "warehouse-on-wheels-guidance-1970-02-17",
+     "guid": "a5b21519-8da2-46d5-0b7b-cd5480efcd6f",
+     "locale": "en-us",
+     "source_ids": [
+      "037c28712e1f35a3d5ff4fc04ac31a0d9c74436c51673c836a62a953dc67411d"
+     ],
+     "source_url": "https://patents.google.com/patent/US3495677A/en"
+    }
+   ],
    "title": "Warehouse on Wheels"
   },
   "wearable-assistance": {
