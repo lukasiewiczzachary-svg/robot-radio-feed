@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An on-demand shuttle is planned for a university town</title>
+<description>September 21, 2021: The September 2021 Ann Arbor announcement describes a planned weekday shared shuttle, an app and one vehicle designed to carry a wheelchair passenger.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>260</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://annarborusa.org/news/a2go-autonomous-shuttle-service-launches-in-ann-arbor-on-october-11/</link>
+<guid isPermaLink="false">702fde61-e5af-0218-baa8-98fe5aa9e61b</guid>
+<pubDate>Sat, 28 Nov 2026 12:18:07 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/702fde61-e5af-0218-baa8-98fe5aa9e61b.mp3" length="2081061" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

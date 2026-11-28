@@ -154,7 +154,20 @@
   },
   "driverless-transit": {
    "feed": "shows/driverless-transit/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/702fde61-e5af-0218-baa8-98fe5aa9e61b.mp3",
+     "audio_bytes": 2081061,
+     "audio_sha256": "702fde61e5af0218baa898fe5aa9e61bbdf271134cc52bcdc904560227c5b6f5",
+     "event_id": "driverless-transit-a2go-ann-arbor-2021-09-21",
+     "guid": "702fde61-e5af-0218-baa8-98fe5aa9e61b",
+     "locale": "en-us",
+     "source_ids": [
+      "33c56aca373c95fae0f0a7c4321ed71ee4ccd3075a809ecdd82f07ddc4bb44e7"
+     ],
+     "source_url": "https://annarborusa.org/news/a2go-autonomous-shuttle-service-launches-in-ann-arbor-on-october-11/"
+    }
+   ],
    "title": "Driverless Transit"
   },
   "first-response-robotics": {
