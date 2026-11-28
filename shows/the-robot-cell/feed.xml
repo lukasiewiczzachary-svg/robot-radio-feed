@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A welding machine measures the seam as it moves</title>
+<description>September 22, 1970: A patent describes how contact measurements can help a welding machine follow a seam it has been set up to track. No factory deployment or weld-quality results are claimed.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>255</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patents.google.com/patent/US3530273A/en</link>
+<guid isPermaLink="false">9f1c487a-81e0-d64b-cf46-315d30c07114</guid>
+<pubDate>Sat, 28 Nov 2026 17:40:35 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9f1c487a-81e0-d64b-cf46-315d30c07114.mp3" length="2041355" type="audio/mpeg"/>
+</item>
+<item>
 <title>When the part is turned, can a factory robot tell?</title>
 <description>January 5, 1970: Masakazu Ejiri describes the limits of fixed-motion factory robots and why industrial vision and object recognition matter for handling, inspection and assembly.</description>
 <itunes:author>Robot Radio</itunes:author>
