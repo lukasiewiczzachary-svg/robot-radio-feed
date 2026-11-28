@@ -1304,6 +1304,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
+     "audio_bytes": 2032996,
+     "audio_sha256": "1e1642cd9e0ff42224c903907e39b014e848f6800d4c188367ac0ad8fa238fdb",
+     "event_id": "the-human-shift-road-tunnel-control-room-1970-06-25",
+     "guid": "1e1642cd-9e0f-f422-24c9-03907e39b014",
+     "locale": "en-us",
+     "source_ids": [
+      "84ab3db4598ea848aa08119edf12ca559ea39062b7487a9379931c5027648e90"
+     ],
+     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf"
+    },
+    {
      "audio": "audio/1a587f7d-96cc-8562-1df5-12cfdadd0729.mp3",
      "audio_bytes": 2115543,
      "audio_sha256": "1a587f7d96cc85621df512cfdadd0729277574035419e4784d45e07e0128d3e0",
