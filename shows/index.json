@@ -1341,6 +1341,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3",
+     "audio_bytes": 2192238,
+     "audio_sha256": "2b906d0b4a28936e5f27265a07fad69f0c2052307b136e7da9ccaf5ad2fbe8cf",
+     "event_id": "wearable-assistance-nasa-hopper-testbed-2015-01-13",
+     "guid": "2b906d0b-4a28-936e-5f27-265a07fad69f",
+     "locale": "en-us",
+     "source_ids": [
+      "bc03e90d05dfac6d37c9e9d471cb4a6823bd8b3f3ea4e6ad6faa07b7cb4c4c44"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20150001646"
+    },
+    {
      "audio": "audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3",
      "audio_bytes": 2329956,
      "audio_sha256": "2f5a4f0a28d0592d42fa76bf23128326005afafc681732fe9c0ab13f6178a281",

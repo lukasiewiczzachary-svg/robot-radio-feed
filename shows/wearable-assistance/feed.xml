@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>A wearable prototype explores how to create exercise resistance in space</title>
+<description>January 13, 2015: A workshop abstract describes a prototype that uses motors for resistance in a microgravity exercise concept. It does not demonstrate health outcomes in orbit.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>274</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/citations/20150001646</link>
+<guid isPermaLink="false">2b906d0b-4a28-936e-5f27-265a07fad69f</guid>
+<pubDate>Sat, 28 Nov 2026 16:25:54 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3" length="2192238" type="audio/mpeg"/>
+</item>
+<item>
 <title>A powered artificial arm needs both a command and a power source</title>
 <description>October 30, 1970: An original biomedical engineering review compares ways of powering and controlling artificial limbs and orthotic devices.</description>
 <itunes:author>Robot Radio</itunes:author>
