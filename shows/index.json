@@ -1047,6 +1047,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/15b6403d-1ad3-50af-d54c-796b6586ca66.mp3",
+     "audio_bytes": 2007709,
+     "audio_sha256": "15b6403d1ad350afd54c796b6586ca66a0c3714435b2d19ad3fb39dfd8efdb2a",
+     "event_id": "warehouse-on-wheels-us3517845a-1970-06-30",
+     "guid": "15b6403d-1ad3-50af-d54c-796b6586ca66",
+     "locale": "en-us",
+     "source_ids": [
+      "b179035438b9767b3a64cce90b5950eadc7a562b3dd6a43b2888532c9fc1be41"
+     ],
+     "source_url": "https://patents.google.com/patent/US3517845A/en"
+    },
+    {
      "audio": "audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3",
      "audio_bytes": 2022756,
      "audio_sha256": "a5b215198da246d50b7bcd5480efcd6f1b5d0aeb59d7cff90ee0226b0b86ee97",
