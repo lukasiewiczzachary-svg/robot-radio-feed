@@ -56,7 +56,20 @@
   },
   "care-at-home": {
    "feed": "shows/care-at-home/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/3808feea-525f-03be-8703-2e4c01bf6ac4.mp3",
+     "audio_bytes": 2161727,
+     "audio_sha256": "3808feea525f03be87032e4c01bf6ac429d10ef24d03bb180832715065b22268",
+     "event_id": "care-at-home-mit-mobility-assist-2025-05-13",
+     "guid": "3808feea-525f-03be-8703-2e4c01bf6ac4",
+     "locale": "en-us",
+     "source_ids": [
+      "13a833d4d4b5e318c0770c40388670114281bff3775c85525d42213d4e3bd79a"
+     ],
+     "source_url": "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513"
+    }
+   ],
    "title": "Care at Home"
   },
   "defense-autonomy-brief": {

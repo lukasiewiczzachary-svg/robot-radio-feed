@@ -10,5 +10,16 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A mobile prototype supports movement at home</title>
+<description>May 13, 2025: A remotely operated research prototype tests how mobile support might help older adults move around a home.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>270</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513</link>
+<guid isPermaLink="false">3808feea-525f-03be-8703-2e4c01bf6ac4</guid>
+<pubDate>Sat, 28 Nov 2026 11:54:17 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3808feea-525f-03be-8703-2e4c01bf6ac4.mp3" length="2161727" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
