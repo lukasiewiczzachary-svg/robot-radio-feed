@@ -668,6 +668,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
+     "audio_bytes": 1952957,
+     "audio_sha256": "dff122b49c17777ea2d5160e1558774afc7f0c9fe61f5dce1f35faa28757d0a5",
+     "event_id": "pick-pack-sort-devol-right-side-up-1970-03-31",
+     "guid": "dff122b4-9c17-777e-a2d5-160e1558774a",
+     "locale": "en-us",
+     "source_ids": [
+      "19134c3aab7fafb880be522f591e080e4126a6f3ff52eb8c2f9a70c54449b712"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf"
+    },
+    {
      "audio": "audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
      "audio_bytes": 2002694,
      "audio_sha256": "4ed9d5edb5c4d62126a9270d9c01a765f69ce535cde14e48647aae2c554203ee",
