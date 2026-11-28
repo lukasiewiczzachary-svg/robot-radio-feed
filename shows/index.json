@@ -276,7 +276,20 @@
   },
   "robot-training-data": {
    "feed": "shows/robot-training-data/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/1c12fcfe-4da7-772c-9056-424ac42f0b58.mp3",
+     "audio_bytes": 2252216,
+     "audio_sha256": "1c12fcfe4da7772c9056424ac42f0b5800ed30d9fcb18c160e1e87200cf489c7",
+     "event_id": "robot-training-data-research-archive-2026-07-13",
+     "guid": "1c12fcfe-4da7-772c-9056-424ac42f0b58",
+     "locale": "en-us",
+     "source_ids": [
+      "7057161d98c69151cc3e891d5fe7ce3f12e6a0e017bae5d572d568495eba52d4"
+     ],
+     "source_url": "https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-to-help-robots-get-crucial-training-data-0713"
+    }
+   ],
    "title": "Robot Training Data"
   },
   "robotaxi-report": {
