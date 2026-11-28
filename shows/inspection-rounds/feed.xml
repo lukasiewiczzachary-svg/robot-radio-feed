@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>What a weld image can and cannot show</title>
+<description>November 25, 1970: An engineering study uses known defects in test pieces to ask what an image can reveal about a welded joint, and where the evidence stops.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja</link>
+<guid isPermaLink="false">df806084-293d-52cb-78d1-3f2ac881613a</guid>
+<pubDate>Sat, 28 Nov 2026 19:36:44 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3" length="2125783" type="audio/mpeg"/>
+</item>
+<item>
 <title>An optical inspection patent gives the scanner a way to skip selected regions</title>
 <description>February 29, 1972: An issued patent describes comparing two optical patterns and using a separate control pattern to identify regions intentionally excluded from comparison. No factory use or performance is claimed. Correction: the two patterns can be on the same substrate or on different substrates.</description>
 <itunes:author>Robot Radio</itunes:author>

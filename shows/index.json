@@ -373,6 +373,18 @@
    "feed": "shows/inspection-rounds/feed.xml",
    "items": [
     {
+     "audio": "audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3",
+     "audio_bytes": 2125783,
+     "audio_sha256": "df806084293d52cb78d13f2ac881613ab425e732c72c0ecdebd9a33b708e0cd7",
+     "event_id": "inspection-rounds-reading-weld-images-1970-11-25",
+     "guid": "df806084-293d-52cb-78d1-3f2ac881613a",
+     "locale": "en-us",
+     "source_ids": [
+      "033e6327780a7a531cfb978b7a8216e8a2fcae65a5cc5456a1f8f284b87bbe9c"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja"
+    },
+    {
      "audio": "audio/044bc690-5247-bb00-d63d-9874f46321c2.mp3",
      "audio_bytes": 2131425,
      "audio_sha256": "044bc6905247bb00d63d9874f46321c25c46c7bb475a4ddf8853cfc073c1b381",
