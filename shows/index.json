@@ -391,6 +391,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58.mp3",
+     "audio_bytes": 2029652,
+     "audio_sha256": "e5f4c1eaedb9a5a263a51ff62305fb58889491298cdb1578389c05692a051a55",
+     "event_id": "machine-senses-mit-optical-fingertip-2014-09-19",
+     "guid": "e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58",
+     "locale": "en-us",
+     "source_ids": [
+      "afc4d50228ecbd2b7cf08535ddc04f6c005703d3c7835463c1b1ec1a6f6f3c07"
+     ],
+     "source_url": "https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterity-0919"
+    },
+    {
      "audio": "audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3",
      "audio_bytes": 2098616,
      "audio_sha256": "c06b587d3d281fdca47c3feb9568beddb6ac8ce38be86606b994af29bd198d7d",
