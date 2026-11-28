@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>The mail sorter that read handwritten numbers</title>
+<description>July 5, 1970: Two engineers describe a Japanese mail sorter that reads handwritten postal codes rather than full addresses, and explain how it handles uncertain readings.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja</link>
+<guid isPermaLink="false">6425ca2f-c678-caf7-c6dd-726324e27538</guid>
+<pubDate>Sat, 28 Nov 2026 19:03:20 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3" length="2178237" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a small code can send an object down the right conveyor exit</title>
 <description>March 27, 1973: A conveyor sorting patent describes pairing a moving object with a code carrier that selects its discharge position.</description>
 <itunes:author>Robot Radio</itunes:author>

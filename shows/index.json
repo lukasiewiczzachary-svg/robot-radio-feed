@@ -608,6 +608,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3",
+     "audio_bytes": 2178237,
+     "audio_sha256": "6425ca2fc678caf7c6dd726324e27538cd5fec80ceac7c37e16d0e04ca3a6e6e",
+     "event_id": "pick-pack-sort-handwritten-postal-codes-1970-07-05",
+     "guid": "6425ca2f-c678-caf7-c6dd-726324e27538",
+     "locale": "en-us",
+     "source_ids": [
+      "7e369aaaed8b8189e006fae39a40351bdca0c09029871447594b0355d213793a"
+     ],
+     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja"
+    },
+    {
      "audio": "audio/f39bbcc6-1fef-d3da-e315-f95496f37e6c.mp3",
      "audio_bytes": 1964242,
      "audio_sha256": "f39bbcc61fefd3dae315f95496f37e6c848904963774891ac6b5c25273574798",
