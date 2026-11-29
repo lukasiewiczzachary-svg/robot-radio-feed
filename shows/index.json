@@ -1759,6 +1759,18 @@
    "feed": "shows/shared-skies/feed.xml",
    "items": [
     {
+     "audio": "audio/b1d744ae-f618-807a-c52a-501b2f450a76.mp3",
+     "audio_bytes": 2831925,
+     "audio_sha256": "b1d744aef618807ac52a501b2f450a76b781bb6b977e41ba64a0c6b2f5b977e7",
+     "event_id": "shared-skies-when-a-rescue-drone-shows-up-on-the-display-2026-11-26",
+     "guid": "b1d744ae-f618-807a-c52a-501b2f450a76",
+     "locale": "en-us",
+     "source_ids": [
+      "c1738d5d268f7b4963266f797aa5c89686ddd41bb653e6b9f1931f8a7d6192ff"
+     ],
+     "source_url": "https://news.cision.com/everdrone-ab/r/everdrone-and-avincis-test-new-technology-to-enable-safer-operations-between-drones-and-air-ambulanc%2Cc4429286"
+    },
+    {
      "audio": "audio/fcad4da5-74c9-de4e-e4a9-1813d5d72999.mp3",
      "audio_bytes": 2290041,
      "audio_sha256": "fcad4da574c9de4ee4a91813d5d729996503f1c6bc36b0df26e942baa7398d1b",
