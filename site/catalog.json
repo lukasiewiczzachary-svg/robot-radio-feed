@@ -36,6 +36,23 @@
     "audio": null
   },
   {
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "embo-seed-2026-11-23",
+    "lang": "en",
+    "title": "Embo Raises One Hundred Ten Million Dollars",
+    "description": "Embo secures $110M from Andreessen Horowitz and strategic partners to build frontier AI models for robots using world models trained on internet-scale video data, with approach and team background but no deployment or performance validation disclosed",
+    "original": "2026-11-23",
+    "published": "2026-11-29",
+    "source": "https://embo.com/introducing-embo",
+    "paragraphs": [
+      "Embo announced a $110 million Seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA, and other strategic investors. The AI robotics company aims to build frontier AI models for robots with deep understanding of physical reality and fine-grained motor skills, capable of working in unfamiliar scenarios.",
+      "The company's approach centers on world models trained from internet-scale video data. Instead of relying solely on task demonstrations, Embo's model learns about objects, physical interactions, and how tasks unfold through video prediction. The company plans to finetune this pretrained foundation with experience from its humanoid robot fleet, then post-train using reinforcement learning to optimize robot behavior.",
+      "Embo's leadership brings expertise from Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, with prior work on Dreamer, VideoGPT, and Diffusion Forcing. The team previously built infrastructure to train multimodal models across seventy thousand GPUs, applying that knowledge to robotics. The company stated it will share progress as technical work unfolds."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-safety-case",
     "show_name": "El expediente de seguridad",
     "key": "motional-robotaxi-review-scope-2026-11-19",
