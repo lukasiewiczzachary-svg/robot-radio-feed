@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg</url><title>Permission to Operate</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>What a Freeway Restriction Can Do</title>
+<description>A plain-language look at Waymo's November 2026 freeway closed-lane software recall, distinguishing the company's filing from the federal acknowledgment, the affected-unit count from actual incidents, and the current interim restriction from the still-unfinished final remedy.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>393</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf</link>
+<guid isPermaLink="false">225cf733-4eab-2683-6ab9-f8f30803f3c2</guid>
+<pubDate>Sun, 29 Nov 2026 14:25:25 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/225cf733-4eab-2683-6ab9-f8f30803f3c2.mp3" length="3142887" type="audio/mpeg"/>
+</item>
+<item>
 <title>A City Road Trial Starts With One Car</title>
 <description>Gwangju's autonomous driving pilot moves from weeks of preparation to its first real-road trial, with one government-supervised test vehicle starting Monday, November 30, while broader rollout targets remain works in progress.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -1001,6 +1001,19 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/225cf733-4eab-2683-6ab9-f8f30803f3c2.mp3",
+     "audio_bytes": 3142887,
+     "audio_sha256": "225cf7334eab26836ab9f8f30803f3c228409961804fd7af728c6a811bb2b239",
+     "event_id": "permission-to-operate-what-a-freeway-restriction-can-do-2026-11-23",
+     "guid": "225cf733-4eab-2683-6ab9-f8f30803f3c2",
+     "locale": "en-us",
+     "source_ids": [
+      "0337f712e82589d911d3ecf4fecf5573dfbba488199fb41661ea89d53a332b65",
+      "5396dbd4c10fc53ea887bc3b0c8225c544de5fb8dfb8f46d1eab0d708fe79587"
+     ],
+     "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf"
+    },
+    {
      "audio": "audio/beaa1ac9-29b3-9e41-9184-621dd4139116.mp3",
      "audio_bytes": 3154172,
      "audio_sha256": "beaa1ac929b39e419184621dd41391168aa02ac11c2f4b5044aff61e9321f5a2",
