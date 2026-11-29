@@ -928,6 +928,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/3d6144b3-6694-6eb7-f57d-6e9f791900d1.mp3",
+     "audio_bytes": 2913427,
+     "audio_sha256": "3d6144b366946eb7f57d6e9f791900d1b3d026f58da7b8a03e232de890112b65",
+     "event_id": "orbit-workshop-a-paper-mission-to-mars-and-phobos-1993-11-29",
+     "guid": "3d6144b3-6694-6eb7-f57d-6e9f791900d1",
+     "locale": "en-us",
+     "source_ids": [
+      "d3990f4a45b1f9e01ca7435e3d7c9c04b934cfb14d8514fb5139c2a2e24f950a"
+     ],
+     "source_url": "https://ntrs.nasa.gov/api/citations/19950005894/downloads/19950005894.pdf?attachment=true"
+    },
+    {
      "audio": "audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
      "audio_bytes": 2136859,
      "audio_sha256": "d7ef0b132a98f651dcd2b67389e288bbf1bc54d37f094fab33b9719ec89d4d5b",
