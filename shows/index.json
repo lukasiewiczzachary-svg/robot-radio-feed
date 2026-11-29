@@ -1773,6 +1773,19 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/5a8f6508-554e-ba02-f885-15b2c7be9bbb.mp3",
+     "audio_bytes": 2882498,
+     "audio_sha256": "5a8f6508554eba02f88515b2c7be9bbb524e91fb24d298cee67e1195a5cc20c5",
+     "event_id": "the-robot-cell-two-ways-to-change-a-tool-1970-09-29",
+     "guid": "5a8f6508-554e-ba02-f885-15b2c7be9bbb",
+     "locale": "en-us",
+     "source_ids": [
+      "12d7f9c7facc280b80dfc4f42edabe739847d95442452338bf6e77466ff4c335",
+      "b994bb3bcdc6900453de9f2737017e188668538b58bf19bfd981c921f2416398"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/3f/ea/43/b66ab9a1a9488a/US3530570.pdf"
+    },
+    {
      "audio": "audio/2be4fe9f-2e36-7d90-62b3-29771238df4b.mp3",
      "audio_bytes": 2657636,
      "audio_sha256": "2be4fe9f2e367d9062b329771238df4bd1bbe77ec5c77487a2d44a12449ef1dc",
