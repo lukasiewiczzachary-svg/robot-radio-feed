@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Moving Both Layers Through a Seam</title><desc id="desc">Two sketches show upper and lower contacts advancing cloth while a needle is raised, and the contacts disengaging during a stitch.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#915638"/></marker></defs>
+<rect width="1200" height="675" fill="#f1ece4"/><path d="M65 170h1070M601 213v347M65 574h1070" stroke="#b8b4a7" stroke-width="2"/>
+<g fill="#2d3d39"><text x="62" y="94" font-family="Georgia,serif" font-size="57">Moving Both Layers Through a Seam</text><text x="66" y="135" font-family="system-ui,sans-serif" font-size="21" letter-spacing="3">THE ROBOT CELL / SEPTEMBER 1970</text></g>
+<g fill="#2d3d39" font-family="Georgia,serif" font-size="34"><text x="65" y="240">Advance the cloth</text><text x="633" y="240">Make the stitch</text></g>
+<g stroke="#6d8b79" stroke-width="4" fill="#cadbcb"><path d="M93 364h426v21H93zM662 364h426v21H662z"/></g>
+<g stroke="#9e7359" stroke-width="4" fill="#eac7a9"><path d="M93 387h426v21H93zM662 387h426v21H662z"/></g>
+<g fill="none" stroke="#374c42" stroke-width="5">
+<path d="M350 274v62m-6-8 6 8 6-8M919 280v149m-6-8 6 8 6-8"/>
+<path d="M184 309h126v39l-16 10-16-10-16 10-16-10-16 10-16-10-16 10-14-10zM178 458h126v-38l-16-10-16 10-16-10-16 10-16-10-16 10-16-10-14 10z"/>
+<path d="M749 286h126v38l-16 10-16-10-16 10-16-10-16 10-16-10-16 10-14-10zM743 487h126v-38l-16-10-16 10-16-10-16 10-16-10-16 10-16-10-14 10z"/>
+</g>
+<path d="M402 445h97" stroke="#915638" stroke-width="4" marker-end="url(#a)"/>
+<g fill="#52675c" font-family="system-ui,sans-serif" font-size="21"><text x="93" y="535">Needle up. The two feeds move the layers.</text><text x="662" y="535">Needle down. The feeds release and return.</text><text x="65" y="625" font-size="18">ROBOT RADIO / MECHANISM NOTES</text><text x="1134" y="625" text-anchor="end" font-size="17">Schematics after U.S. Patent 3,530,809</text></g>
+</svg>

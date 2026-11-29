@@ -647,6 +647,29 @@
     ]
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "moving-both-layers-through-a-seam-1970-09-29",
+    "lang": "en",
+    "title": "Moving Both Layers Through a Seam",
+    "description": "A September 1970 patent adds an upper fabric feed linked to the lower feed and timed by the sewing machine's needle drive.",
+    "original": "1970-09-29",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/13/b7/3b/e3c4ecc06a9b3c/US3530809.pdf",
+    "paragraphs": [
+      "A patent issued September 29, 1970 describes a sewing machine that advances two layers of fabric with separate contacts. The lower feed provides the horizontal movement; the needle drive provides the timing for lifting the upper feed.",
+      "A sewing machine can make the next stitch only after it has moved the material into the next position. When there are two layers of cloth, moving the bottom layer is not necessarily the same as moving the top layer. The lower layer is directly over the mechanism that normally advances the work. The upper layer rests on that layer. What the bottom mechanism does can therefore leave a separate job for the person working at the machine. A patent issued September 29, 1970 describes a way to give the top layer its own contact point, timed to move with the bottom.",
+      "Look at the work surface described in the patent. Below the cloth is a metal plate with openings in it. Through those openings come small toothed pieces that the patent calls feed dogs. One is the main feed dog. It can rise to touch the underside of the material, move it along, then go down and return without carrying the material back. The needle makes a different motion. It goes through the material to form a stitch and then withdraws. Moving the cloth and making the stitch are different parts of a cycle. The proposed attachment takes a mechanical cue from each.",
+      "The problem it addresses is the movement of one layer in relation to another. The patent describes an operator sometimes having to slow the lower layer and smooth the upper one to keep the cloth from gathering or stretching in unwanted ways. The new design brings a toothed surface to the top of the work. Rather than asking pressure between the layers to carry all the motion upward, the proposed upper feed can touch and move the top surface directly. It is placed opposite the main lower feed. The two surfaces are intended to act together where the fabric is advanced.",
+      "That upper contact is made by the end of an arm. The arm is mounted so that it can pivot, and its mounting is carried by the bar that drives the main lower feed dog. That connection gives the end of the arm its general back and forth motion along the work. It does not, by itself, determine when the upper teeth should touch the cloth. An arm that stayed on the cloth for the whole trip back could pull the layer the wrong way. The design also needs to be able to lift its upper contact off and return it before the next advance.",
+      "The patent supplies that timing from the stitching drive. It describes a shaped moving part, called a cam, under the upper feed arm. The cam moves with the drive that also moves the needle. A spring keeps the arm following the cam and provides pressure on the work when the upper feed is engaged. The two connections therefore answer different questions. Motion from the lower bar supplies the advance along the seam. Motion from the needle drive helps decide when the top feed is down on the material and when it is raised off it.",
+      "The two drawings show different points in that cycle. At the end of the feeding motion, the lower teeth are up through the plate and the needle is out of the cloth. In the drawing showing the stitching stroke, the upper feed has been lifted off the work and the lower parts have dropped and started their return. As the needle withdraws again, the cam allows the upper arm to come back toward the work. The patent describes the upper and main lower feeds acting like two opposing faces during advance. What looks like one motion to someone watching the seam depends on several parts arriving in the correct order.",
+      "The attachment does not replace every part that already moves the cloth. In the example, there is a main lower feed and another lower feed with a different horizontal movement. The upper arm is linked to the main feed bar, not presented as a copy of every lower part. The drawing also keeps the usual presser foot in place. The inventor describes a separate way to lift the upper feed with a link to a foot control. That allows the operator to disengage this contact when its feed is not wanted. It is not a design that selects and presents fabric to the machine on its own.",
+      "The patent describes incorporating the mechanism into a sewing machine or adding it as an attachment where the appropriate lower feed already exists. It does not give a production trial showing fewer spoiled seams or a particular increase in speed. What it shows is an attempt to put coordination into the motion of the machine itself. The top surface and the bottom surface each have their own contact point, and the movement along the work is tied to the movement of the lower feed while the lift is timed with the needle. The design question is not simply how to pull the material harder. It is when to move each layer, and when to let go so the next stitch can be made."
+    ],
+    "audio": null
+  },
+  {
     "show": "recovery-machines",
     "show_name": "Recovery Machines",
     "key": "when-a-chair-switches-from-wheels-to-tracks-1970-09-22",
