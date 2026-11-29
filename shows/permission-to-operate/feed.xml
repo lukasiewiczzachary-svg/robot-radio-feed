@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>What Ohio’s Driverless Vehicle Bill Would Require</title>
+<description>An Ohio proposal addresses what driverless vehicles would do after a failure and how emergency responders would get information.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/</link>
+<guid isPermaLink="false">a23b373a-5b6d-bdba-8c92-95b4570d10b7</guid>
+<pubDate>Sun, 29 Nov 2026 00:13:50 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3" length="2140620" type="audio/mpeg"/>
+</item>
+<item>
 <title>California separates road testing from wider autonomous vehicle operation</title>
 <description>September 25, 2012: California's chaptered autonomous vehicle law distinguishes supervised public-road testing from broader operation and directs the development of regulations.</description>
 <itunes:author>Robot Radio</itunes:author>

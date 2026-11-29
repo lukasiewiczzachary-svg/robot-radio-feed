@@ -686,6 +686,18 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3",
+     "audio_bytes": 2140620,
+     "audio_sha256": "a23b373a5b6dbdba8c9295b4570d10b74a6eb827041655329617ef19d2976ec3",
+     "event_id": "permission-to-operate-ohio-hb1034-introduced-2026-10-28",
+     "guid": "a23b373a-5b6d-bdba-8c92-95b4570d10b7",
+     "locale": "en-us",
+     "source_ids": [
+      "77feb61f37962629c2e23aed6a2227fa024b7f3d35dc08dbf985c37a5eff0566"
+     ],
+     "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/"
+    },
+    {
      "audio": "audio/fdcd3f58-98a8-ba39-98fc-3f484b28b2e9.mp3",
      "audio_bytes": 2283772,
      "audio_sha256": "fdcd3f5898a8ba3998fc3f484b28b2e9583b9827abfac55cb6e94b292aeb644f",
