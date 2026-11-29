@@ -519,7 +519,30 @@
       "The distinction also helps readers track future announcements. The question is not whether the same pilot gets mentioned again. It is whether a later account contains evidence the company did not publish here.",
       "What remains open, based solely on this announcement, is whether Salt Lake City's pilot produces consistent performance in rain and snow, and whether that performance becomes public. The company has stated the test. It has not yet stated the outcome."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f1d3fdac-3725-49f2-05d2-19f5f910b984.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml",
+      "verified": "2026-11-29T18:56:01.513136+00:00",
+      "id": "f1d3fdac-3725-49f2-05d2-19f5f910b984"
+    },
+    "reader_transcript": [
+      "This is Robot Radio. November ten, twenty twenty six. On sidewalk dispatch today, why a delivery robot is testing the weather.",
+      "On November tenth, twenty twenty six, the delivery company announced a new pilot in salt lake city. It centers on a delivery robot called dot, and the question it is meant to explore is what happens when the weather changes.",
+      "According to the delivery company's own announcement, dot is a compact, fully electric ground robot. It is built to carry goods, not people, and it already works on ordinary roads and sidewalks in other cities.",
+      "So why run a special pilot in salt lake city. Because the delivery company says it wants to learn what dot can handle consistently when the weather turns mixed, meaning rain one day and snow another.",
+      "That word, learn, matters. The announcement is framed around testing and finding out, not around declaring a finished capability. The delivery company has identified a question it wants to answer. It has not reported the answer.",
+      "Now here is what the announcement does not tell us. It does not say that paying customers in salt lake city are currently getting deliveries from dot. It does not say the robot performs reliably once a real storm hits. And it gives no results, no numbers, no description of the sensors involved, and no stated thresholds for what counts as success.",
+      "It helps to keep two things separate here. One is the intent behind a pilot, meaning what a company says it plans to test and why. The other is actual engineering evidence, meaning proof of how a system performed once it met real conditions. An announcement like this one gives us the first. It does not give us the second.",
+      "Speaking generally, and not as a claim about this specific program, weather pilots in outdoor robotics tend to work a certain way. Engineers run repeated trials as conditions shift, they watch closely what was tried and what happened each time, and eventually they apply some criteria for deciding whether to keep going, change something, or stop and study further. That is simply how this kind of testing tends to unfold in the field broadly. It is not a description of any undisclosed method the delivery company is actually using for dot.",
+      "Here is an example of the difference. Imagine walking the same block in the morning and again later in the day. The second time, parts of the sidewalk are still wet, even though the rain has stopped. If you were told only that both walks happened on a rainy day, you would know the broad setting but not what either traveler actually saw along the route. I am not describing a dot trial here. The example just shows why what happened under one label is not automatically what happens under every version of that condition.",
+      "Now imagine a snowy day. A route can be familiar on a map while looking different outside. Some parts of a path might be easier to recognize than others. And the next block does not necessarily look like the first. Again, those are illustrations, not reports from salt lake city. They are a reason to listen for details in a later account of the pilot, such as what conditions it really covered and whether a result held across more than one outing.",
+      "There is a second distinction that matters when the object you are testing is meant to deliver something. A robot can be evaluated as a machine on a route. A delivery service is judged by whether an order actually gets where it is supposed to go. A trip on a sidewalk and a completed delivery are two different observations. The company says its robot is intended to bring goods to people's doors. That does not make the announcement a report that customers in this city have received orders from it.",
+      "A useful follow up would keep the questions separate. What conditions did the company test. How often did it try them. Did a reported result describe part of a route, a whole test trip, or service for a customer. We do not need to assume an answer while we wait for data. We can say exactly what this announcement gives us, a place, a robot, and a purpose, and leave the rest open.",
+      "What is left open, based only on what has been said so far, is whether dot actually holds up through real rain and real snow in salt lake city, and whether the delivery company ever shares what that testing found.",
+      "For now, the announcement tells us the test has started. It does not tell us how the test turns out.",
+      "There is a way to read this kind of news without underselling the work or overstating what it proved. Give the company credit for putting a particular question on the table. Then wait for results before treating a successful delivery in winter as something customers can expect.",
+      "This is Robot Radio."
+    ]
   },
   {
     "show": "the-automated-jobsite",
