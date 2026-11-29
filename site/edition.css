@@ -136,3 +136,31 @@ body[data-view=home] .newsroom-grid.sparse-edition,body[data-view=news] .newsroo
  #main.shell,body[data-view=home] #main.shell,body[data-view=news] #main.shell{padding-top:1.3rem}
  body[data-view=home] .newsroom-grid.sparse-edition,body[data-view=news] .newsroom-grid.sparse-edition{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Keep the playback label legible in every interactive state. */
+.rr-player .rr-player-ui button.primary {
+  background-color: #872b2a;
+  border-color: #872b2a;
+  color: #fff;
+  text-shadow: none;
+}
+.rr-player .rr-player-ui button.primary:hover:not(:disabled),
+.rr-player .rr-player-ui button.primary:focus-visible:not(:disabled) {
+  background-color: #642020;
+  border-color: #642020;
+  color: #fff;
+}
+.rr-player .rr-player-ui button.primary:active:not(:disabled) {
+  background-color: #531b1b;
+  border-color: #531b1b;
+  color: #fff;
+}
+.rr-player .rr-player-ui button.primary:focus-visible {
+  outline: 2px solid #1b343b;
+  outline-offset: 3px;
+}
+.rr-player .rr-player-ui button.primary:disabled {
+  background-color: #e6ddd5;
+  border-color: #c8bdb4;
+  color: #5c514c;
+}
