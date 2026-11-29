@@ -753,7 +753,7 @@
     "title": "Cartografiar los bosques desde la órbita",
     "description": "Spiral Blue anuncia una subvención para probar si un sensor satelital puede mejorar la observación de la vegetación bajo la cubierta forestal.",
     "original": "2025-09-29",
-    "published": "2026-11-29",
+    "published": "2025-09-29",
     "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
     "paragraphs": [
       "Una imagen de un bosque tomada desde arriba muestra la copa de los árboles. Dice mucho menos sobre la vegetación que hay debajo. Un proyecto liderado desde Sídney se propone comprobar si un sensor láser lo bastante pequeño para un satélite puede ayudar a completar esa parte del cuadro.",
@@ -772,7 +772,7 @@
     "title": "Dónde pueden ensayar los robots el trabajo dentro de un hábitat",
     "description": "Un informe de 2024 describe una instalación terrestre para ensayar tareas robóticas en el interior de un hábitat espacial.",
     "original": "2024-12-10",
-    "published": "2026-11-29",
+    "published": "2024-12-10",
     "source": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf",
     "paragraphs": [
       "Un informe de la NASA fechado el 10 de diciembre de 2024 describe un banco de pruebas donde los equipos pueden ensayar tareas robóticas pensadas para el interior de un hábitat, la cabina de un vehículo explorador o el módulo de una estación. La instalación ofrece maquetas físicas, entre ellas escotillas, elementos de almacenamiento y bolsas de carga. También ofrece robots y simulaciones.",
@@ -789,7 +789,7 @@
     "title": "Where Robots Can Rehearse Work Inside a Habitat",
     "description": "A December 2024 NASA facility report describes an Earth-based testbed for rehearsing robotic work inside a space habitat.",
     "original": "2024-12-10",
-    "published": "2026-11-29",
+    "published": "2024-12-10",
     "source": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf",
     "paragraphs": [
       "A NASA facility report dated December 10, 2024 describes a testbed where teams can try out robotic work intended for the inside of a habitat, rover cabin, or station module. The facility offers physical mockups, including hatches, stowage fixtures and cargo bags, as well as robots and simulations.",
@@ -800,7 +800,7 @@
       "id": "d7ef0b13-2a98-f651-dcd2-b67389e288bb",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
-      "verified": "2026-11-29T03:51:11.368465+00:00"
+      "verified": true
     }
   },
   {
@@ -811,7 +811,7 @@
     "title": "Cómo reaccionan las orcas cuando un dron de investigación sobrevuela",
     "description": "Un estudio de 2024 analizó las reacciones visibles a los drones de investigación en dos grupos de orcas y halló pocas en las condiciones estudiadas.",
     "original": "2024-10-12",
-    "published": "2026-11-29",
+    "published": "2024-10-12",
     "source": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf",
     "paragraphs": [
       "Un dron puede recoger muestras del aliento de las orcas sin acercar tanto el barco de investigación. Pero la aeronave sigue estando cerca de un animal salvaje. Un estudio publicado en línea en Marine Mammal Science el 12 de octubre de 2024 examinó qué hacían las orcas mientras los investigadores sobrevolaban la zona.",
@@ -829,7 +829,7 @@
     "title": "Why a Heavier Arm Changes What It Can Hold",
     "description": "A Robot Radio report examining the Universal Robots announcement of its new heavier rated arm, separating stated facts from offered examples and explaining what a rated payload actually establishes about carrying tooling for removing and loading parts.",
     "original": "2023-11-29",
-    "published": "2026-11-29",
+    "published": "2023-11-29",
     "source": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-continues-its-innovation-journey-by-launching-new-30-kg-collaborative-robot/",
     "paragraphs": [
       "On November 29, 2023, Universal Robots announced the UR30, a collaborative arm with a rated 30-kilogram payload. Its machine-tending example makes clear why some of that capacity can go to tooling as well as parts.",
@@ -848,7 +848,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c61def82-9540-5814-4476-e7a37c2aa8c8.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml",
-      "verified": "2026-11-29T17:41:54.730921+00:00",
+      "verified": true,
       "id": "c61def82-9540-5814-4476-e7a37c2aa8c8"
     }
   },
@@ -860,7 +860,7 @@
     "title": "When the Workpiece Stops Being Predictable",
     "description": "Robot Radio episode on the Japanese manufacturer's announcement of a new robot family whose controller adds a judgment layer alongside motion control, aimed at work where the object and the task are not perfectly predictable, with a staged rollout beginning in December.",
     "original": "2023-11-29",
-    "published": "2026-11-29",
+    "published": "2023-11-29",
     "source": "https://www.yaskawa.co.jp/newsrelease/product/1154379",
     "paragraphs": [
       "On November 29, 2023, Yaskawa Electric announced MOTOMAN NEXT, an industrial robot family intended to judge changing conditions rather than follow a fixed sequence alone. The company plans to start rolling out the five models in December.",
@@ -878,7 +878,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3a849188-9bc5-6c8b-0f71-1cca62067453.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T16:51:38.112761+00:00",
+      "verified": true,
       "id": "3a849188-9bc5-6c8b-0f71-1cca62067453"
     }
   },
@@ -890,7 +890,7 @@
     "title": "When Curiosity Came Back Into Contact",
     "description": "How the Curiosity rover kept observing while the Sun interrupted new commands, and how its team began catching up on the data.",
     "original": "2023-11-29",
-    "published": "2026-11-29",
+    "published": "2023-11-29",
     "source": "https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-conjunction-2023/",
     "paragraphs": [
       "On November 29, 2023, NASA reported that contact was returning after a solar conjunction. Curiosity had continued observations while parked at its drill site, and the team expected more of the saved data to arrive.",
@@ -907,7 +907,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7eb7ecf5-ba4a-2f69-ee0a-dc227db6fabe.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml",
-      "verified": "2026-11-29T16:11:04.609140+00:00",
+      "verified": true,
       "id": "7eb7ecf5-ba4a-2f69-ee0a-dc227db6fabe"
     }
   },
@@ -919,7 +919,7 @@
     "title": "What a Robot Safety Demo Can Show",
     "description": "Robot Radio looks at NEXCOM subsidiary NexCOBOT's November 29, 2023 announcement that it will show a modular collaborative robot safety package at Tokyo's iREX exhibition, and asks what a trade-show demonstration can and cannot establish about safety in a specific application.",
     "original": "2023-11-29",
-    "published": "2026-11-29",
+    "published": "2023-11-29",
     "source": "https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024",
     "paragraphs": [
       "On November 29, 2023, NEXCOM published a statement on its Taiwan news page announcing that its subsidiary NexCOBOT would bring a modular collaborative robot safety solution to the iREX exhibition in Tokyo, running November 29 through December 2. An English-language version carrying the same release text was later posted with a November 30 wrapper date, though the underlying report is dated November 29. Readers should note that the system itself was not new: the same configuration had already been shown in August 2023 in Taipei. The Tokyo appearance is a second public demonstration, not a debut.",
@@ -933,7 +933,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a0a919e1-b917-3f47-20b5-803ad8ca35a8.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml",
-      "verified": "2026-11-29T18:27:22.611618+00:00",
+      "verified": true,
       "id": "a0a919e1-b917-3f47-20b5-803ad8ca35a8"
     },
     "reader_transcript": [
@@ -956,7 +956,7 @@
     "title": "When the Picker and Robot Plan Together",
     "description": "A University of Missouri research team proposes a coordinated planning model for warehouses where human pickers and mobile transport robots work together, aiming to schedule batching, sequencing, and routing as one connected problem rather than two separate tasks.",
     "original": "2022-11-29",
-    "published": "2026-11-29",
+    "published": "2022-11-29",
     "source": "https://showme.missouri.edu/2022/making-transport-robots-smarter/",
     "paragraphs": [
       "Warehouses that rely on both human pickers and mobile robots often run into a basic coordination problem: the people picking items from shelves and the machines hauling those items away tend to be scheduled as if they belong to two separate operations. Workers get their pick lists. Robots get their routes. The two plans rarely talk to each other, and that gap can leave people waiting on a robot that is still finishing another task, or a robot idling near an empty shelf while a worker is still on the far side of the building.",
@@ -972,7 +972,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ab763a96-4e48-4ae2-5ce7-735d2542687f.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T18:50:42.149140+00:00",
+      "verified": true,
       "id": "ab763a96-4e48-4ae2-5ce7-735d2542687f"
     },
     "reader_transcript": [
@@ -998,7 +998,7 @@
     "title": "When a Field Robot Is Sold as a Service",
     "description": "A spoken historical report for Robot Radio examining the reported Series A funding close for an agricultural robotics company and what that financing does and does not establish about field service, plant records, and measured outcomes.",
     "original": "2022-11-29",
-    "published": "2026-11-29",
+    "published": "2022-11-29",
     "source": "https://www.verdantrobotics.com/news/verdant-robotics-raises-46-5-million-to-reduce-ag-chemicals-improve-farm-profits",
     "paragraphs": [
       "On November 29, 2022, Verdant Robotics said it had closed a $46.5 million Series A led by Cleveland Avenue to expand the fleet behind its existing farm robotics service.",
@@ -1017,7 +1017,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ba31da18-be19-de2e-53ba-2af6811e60e6.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T17:24:59.671641+00:00",
+      "verified": true,
       "id": "ba31da18-be19-de2e-53ba-2af6811e60e6"
     }
   },
@@ -1029,7 +1029,7 @@
     "title": "Buying a Ride to the Moon",
     "description": "As-of report on NASA release 18-105 (November 29, 2018): nine U.S. companies became eligible to bid on Commercial Lunar Payload Services delivery contracts, distinguishing eligibility from actual mission orders.",
     "original": "2018-11-29",
-    "published": "2026-11-29",
+    "published": "2018-11-29",
     "source": "https://www.nasa.gov/news-release/nasa-announces-new-partnerships-for-commercial-lunar-payload-delivery-services/",
     "paragraphs": [
       "On November 29, 2018, NASA made nine companies eligible to bid for deliveries of science and technology payloads to the Moon. This was a decision about who could compete, not an assignment of a flight.",
@@ -1045,7 +1045,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bedbc244-1106-0269-cb25-76999aed3bac.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
-      "verified": "2026-11-29T16:17:36.666892+00:00",
+      "verified": true,
       "id": "bedbc244-1106-0269-cb25-76999aed3bac"
     }
   },
@@ -1057,7 +1057,7 @@
     "title": "Why a Steep Slope Changes the Job of a Wearable Robot",
     "description": "Robot Radio script for November 29 2017 covering the public showcase of a forestry wearable power assist prototype at a Tokyo robotics exhibition, focused on how uphill and downhill walking demand different kinds of assistance, why the company reported numbers describe output rather than proven safety, and why sensing posture is not the same as replacing a worker's judgment.",
     "original": "2017-11-29",
-    "published": "2026-11-29",
+    "published": "2017-11-29",
     "source": "https://news.panasonic.com/global/topics/5160",
     "paragraphs": [
       "On November 29, 2017, Panasonic reported the first exhibition of ATOUN’s TABITO-03 forestry prototype in Tokyo. The same powered suit was designed to assist a step uphill and resist knee movement on the way downhill.",
@@ -1075,7 +1075,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/68cca458-2c15-335e-8aa6-c678db11e891.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml",
-      "verified": "2026-11-29T17:04:31.803329+00:00",
+      "verified": true,
       "id": "68cca458-2c15-335e-8aa6-c678db11e891"
     }
   },
@@ -1087,7 +1087,7 @@
     "title": "When the Operator Taught the Robot by Moving",
     "description": "Robot Radio episode for November 29, 2017, covering Kawasaki Heavy Industries' Tokyo announcement of Successor, a system pairing remote human operation with robot automation for civilian factory jobs, including its training feedback function and staged rollout schedule.",
     "original": "2017-11-29",
-    "published": "2026-11-29",
+    "published": "2017-11-29",
     "source": "https://global.kawasaki.com/en/corp/newsroom/news/detail/?f=20171129_0725",
     "paragraphs": [
       "On November 29, 2017, Kawasaki announced Successor, a factory robot system that combines remote operation with automated movements. Its own planned introduction and subsequent sales were separate from the announcement.",
@@ -1104,7 +1104,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cad5ea31-9fff-fcfd-1e28-104b4b95a477.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml",
-      "verified": "2026-11-29T16:40:40.753938+00:00",
+      "verified": true,
       "id": "cad5ea31-9fff-fcfd-1e28-104b4b95a477"
     }
   },
@@ -1116,7 +1116,7 @@
     "title": "When a Two-Arm Robot Family Got a Single Arm",
     "description": "Robot Radio for November 29, 2017: ABB's printed announcement previewing a single-arm addition to the existing dual-arm YuMi collaborative robot family, examined strictly through the stated specification, design, and timing claims in the release, with no safety, deployment, or performance claims added.",
     "original": "2017-11-29",
-    "published": "2026-11-29",
+    "published": "2017-11-29",
     "source": "https://resources.news.e.abb.com/attachments/published/2624/en-US/21268F9A3D92/ABB_unveils_newest_member_of_the_YuMi_family.pdf",
     "paragraphs": [
       "On November 29, 2017, ABB previewed a single-arm addition to its YuMi family in Tokyo. The company described a smaller machine for small-parts work and planned the official launch for the following year.",
@@ -1133,7 +1133,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/37258a08-a322-62d0-2893-745939dc5fc1.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml",
-      "verified": "2026-11-29T16:06:08.976204+00:00",
+      "verified": true,
       "id": "37258a08-a322-62d0-2893-745939dc5fc1"
     }
   },
@@ -1145,7 +1145,7 @@
     "title": "What a Tendon Does in a Robot Hand",
     "description": "A November 29, 2016 anniversary episode on US Patent 9,505,134, examining how a tendon anchored at a robot finger's far segment produces rotation at the joints between phalanges, how three fingers and a thumb attached to a base structure form a hand, and what the patent record does and does not establish.",
     "original": "2016-11-29",
-    "published": "2026-11-29",
+    "published": "2016-11-29",
     "source": "https://ntrs.nasa.gov/api/citations/20160014462/downloads/20160014462.pdf",
     "paragraphs": [
       "A patent issued November 29, 2016 describes pulling tendons to move several finger joints as part of an articulated robotic hand.",
@@ -1159,7 +1159,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e6858b8b-af2b-95d6-59f7-0f979d3beab5.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml",
-      "verified": "2026-11-29T14:17:17.555851+00:00",
+      "verified": true,
       "id": "e6858b8b-af2b-95d6-59f7-0f979d3beab5"
     }
   },
@@ -1171,7 +1171,7 @@
     "title": "Naming Two Robots, One Bound for Space",
     "description": "On November 29, 2012, the Kibo Robot Project asked the public to name two communication robots: one intended for space and one for Earth.",
     "original": "2012-11-29",
-    "published": "2026-11-29",
+    "published": "2012-11-29",
     "source": "https://www.dentsu.co.jp/news/release/pdf-cms/2012119-1129.pdf",
     "paragraphs": [
       "On November 29, 2012, the Kibo Robot Project asked the public to name two planned communication robots. One was meant for the International Space Station and the other for ground outreach and backup.",
@@ -1189,7 +1189,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f03fd9e0-8fa8-16b6-117a-6a21901084b4.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
-      "verified": "2026-11-29T16:31:39.223294+00:00",
+      "verified": true,
       "id": "f03fd9e0-8fa8-16b6-117a-6a21901084b4"
     }
   },
@@ -1201,7 +1201,7 @@
     "title": "When Robotics Labs Opened Their Doors",
     "description": "Robot Radio recaps the opening days of the 2011 European Robotics Week, focusing on open labs, hands-on student workshops, and an online viewing option, based solely on the organizers' November 29, 2011 German-language announcement.",
     "original": "2011-11-29",
-    "published": "2026-11-29",
+    "published": "2011-11-29",
     "source": "https://old.eu-robotics.net/robotics_week/newsroom/press/europaeische-woche-der-robotik.html?changelang=4",
     "paragraphs": [
       "On November 29, 2011, the organizers of the first European Robotics Week reported on a public program that had opened a day earlier. The events were announced, not independently observed outcomes.",
@@ -1217,7 +1217,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1672bdb0-c54e-f731-b03c-3b60d7f4e2cb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml",
-      "verified": "2026-11-29T15:42:54.361025+00:00",
+      "verified": true,
       "id": "1672bdb0-c54e-f731-b03c-3b60d7f4e2cb"
     }
   },
@@ -1229,7 +1229,7 @@
     "title": "A Paper Mission to Mars and Phobos",
     "description": "On November 29, 1993, a University of Texas at Austin student design team describes a proposed robotic mission to Mars and Phobos. The report explores how to pair an orbital survey with surface measurements, study exposed material on Phobos and divide the scientific work among spacecraft and probes.",
     "original": "1993-11-29",
-    "published": "2026-11-29",
+    "published": "1993-11-29",
     "source": "https://ntrs.nasa.gov/api/citations/19950005894/downloads/19950005894.pdf?attachment=true",
     "paragraphs": [
       "On November 29, 1993, a University of Texas student design team submitted a preliminary report on a robotic mission to Mars and Phobos. It was a proposal, not a launched mission.",
@@ -1243,7 +1243,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3d6144b3-6694-6eb7-f57d-6e9f791900d1.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
-      "verified": "2026-11-29T14:30:28.537826+00:00",
+      "verified": true,
       "id": "3d6144b3-6694-6eb7-f57d-6e9f791900d1"
     }
   },
@@ -1255,7 +1255,7 @@
     "title": "Una computadora para la soldadura robótica",
     "description": "Un informe de 1986 describe programas para intercambiar instrucciones entre una computadora y un robot de soldadura.",
     "original": "1986-05-08",
-    "published": "2026-11-29",
+    "published": "1986-05-08",
     "source": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf",
     "paragraphs": [
       "Un informe fechado el 8 de mayo de 1986 documenta programas desarrollados para una computadora de una célula de soldadura robótica. La computadora es un equipo distinto del robot que realiza los movimientos. El informe describe funciones para transferir programas entre ambos y editarlos en la computadora.",
@@ -1272,7 +1272,7 @@
     "title": "A Computer for Robotic Welding",
     "description": "A 1986 report describes software for passing welding robot programs between a workcell computer and a robot, with other routines intended to support later sensing work.",
     "original": "1986-05-08",
-    "published": "2026-11-29",
+    "published": "1986-05-08",
     "source": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf",
     "paragraphs": [
       "A report dated May 8, 1986 documents software built for a computer in a robotic welding workcell. The computer is a separate part of the setup from the robot that carries out a motion. The report describes routines for transferring programs between the two and editing them at the computer.",
@@ -1283,7 +1283,7 @@
       "id": "1ad2f169-78d4-5c2f-6389-d2740e9b387b",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T03:51:11.171057+00:00"
+      "verified": true
     }
   },
   {
@@ -1294,7 +1294,7 @@
     "title": "Cuando un robot descubre que su predicción era incorrecta",
     "description": "Un informe de 1977 propone que los robots comparen el resultado esperado de una acción con lo que después registran sus sensores.",
     "original": "1977-04-15",
-    "published": "2026-11-29",
+    "published": "1977-04-15",
     "source": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf",
     "paragraphs": [
       "Un informe del 15 de abril de 1977 describe una forma de que un robot aprenda de la diferencia entre el resultado que espera y lo que luego registran sus sensores. El diseñador proporciona categorías de resultados para acciones conocidas y define los patrones que permiten reconocerlos. El robot puede comparar su predicción con lo que observa durante una tarea.",
@@ -1311,7 +1311,7 @@
     "title": "When a Robot Notices Its Guess Was Wrong",
     "description": "A 1977 report proposes a learning system that compares what a robot expects an action to do with what its sensors report afterward.",
     "original": "1977-04-15",
-    "published": "2026-11-29",
+    "published": "1977-04-15",
     "source": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf",
     "paragraphs": [
       "An April 15, 1977 report describes a way for a robot to learn from the gap between an expected result and what its sensors actually report. The designer supplies categories of outcomes for known actions and the patterns that indicate them. The robot can then compare its own expectation with observations made during a task.",
@@ -1322,7 +1322,7 @@
       "id": "76722210-3aa6-a411-1830-854e195f7d8a",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T03:38:12.903645+00:00"
+      "verified": true
     }
   },
   {
@@ -1333,7 +1333,7 @@
     "title": "Un mando que permite guiar el brazo con la mano",
     "description": "Un informe de 1973 describe un prototipo de mando para dirigir un manipulador a distancia.",
     "original": "1973-06-25",
-    "published": "2026-11-29",
+    "published": "1973-06-25",
     "source": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf",
     "paragraphs": [
       "Un informe del 25 de junio de 1973 describe un prototipo de mando manual para un manipulador a distancia. Sus diseñadores buscaban que los movimientos de la mano del operador se correspondieran con el trabajo que debía realizarse en el otro extremo. Desarrollaron un mando con tres ejes dispuestos en torno a la muñeca, en lugar de situarlos por delante de la empuñadura.",
@@ -1350,7 +1350,7 @@
     "title": "A Hand Controller That Lets the Operator Point",
     "description": "A 1973 report describes a prototype hand controller intended to give an operator a more direct way to guide a remote manipulator.",
     "original": "1973-06-25",
-    "published": "2026-11-29",
+    "published": "1973-06-25",
     "source": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf",
     "paragraphs": [
       "A June 25, 1973 report describes a prototype hand controller for a remote manipulator. The designers were trying to match the operator’s hand movements to the work being done at the far end. They developed a controller with three axes arranged around the wrist rather than in front of the handle.",
@@ -1361,7 +1361,7 @@
       "id": "f483554b-41c8-7ba2-bba1-4121af51c759",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f483554b-41c8-7ba2-bba1-4121af51c759.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml",
-      "verified": "2026-11-29T03:38:12.810087+00:00"
+      "verified": true
     }
   },
   {
@@ -1372,7 +1372,7 @@
     "title": "Three Ways to Watch a Remote Arm",
     "description": "A 1973 camera-positioning study shows how the view shapes a remote operator’s ability to guide a mechanical arm.",
     "original": "1973-02-15",
-    "published": "2026-11-29",
+    "published": "1973-02-15",
     "source": "https://ntrs.nasa.gov/api/citations/19730011412/downloads/19730011412.pdf",
     "paragraphs": [
       "A report dated February 15, 1973 compares ways to give an operator television feedback while guiding a remote manipulator. The tests put the cameras in three positions and use direct viewing as a separate reference.",
@@ -1389,7 +1389,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66d92841-3c2f-4033-5a5a-1dde22eb45f3.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml",
-      "verified": "2026-11-29T04:40:16.198470+00:00",
+      "verified": true,
       "id": "66d92841-3c2f-4033-5a5a-1dde22eb45f3"
     }
   },
@@ -1401,7 +1401,7 @@
     "title": "A Sorting Machine That Keeps the Wafer Map",
     "description": "A civil industry Robot Radio archive episode from June eight, nineteen seventy one, describing a patented die sorting system that matches electrical test results to physical semiconductor dice by preserving wafer address through testing, division, and sorting.",
     "original": "1971-06-08",
-    "published": "2026-11-29",
+    "published": "1971-06-08",
     "source": "https://patentimages.storage.googleapis.com/c5/d2/f3/611bef7daf14cb/US3583561.pdf",
     "paragraphs": [
       "A patent issued June 8, 1971 proposes sorting semiconductor pieces by keeping each one aligned with its recorded electrical test result even after the wafer is broken apart.",
@@ -1420,7 +1420,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/41555529-4c20-661a-89a4-b0f409a6b18e.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T11:31:51.972380+00:00",
+      "verified": true,
       "id": "41555529-4c20-661a-89a4-b0f409a6b18e"
     }
   },
@@ -1432,7 +1432,7 @@
     "title": "Un punto de atraque para un sumergible",
     "description": "Una patente de Westinghouse describe cómo aprovechar una estructura submarina para situar un sumergible y realizar la transferencia de una carga.",
     "original": "1970-12-29",
-    "published": "2026-11-29",
+    "published": "1970-12-29",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3550388",
     "paragraphs": [
       "Una patente estadounidense de Westinghouse, concedida el 29 de diciembre de 1970, describe cómo un sumergible podría localizar una estructura en el fondo del mar y fijarse a ella. El diseño formaba parte de los trabajos en torno a una instalación costa afuera de petróleo o gas. Su finalidad era colocar el vehículo en posición para entregar o retirar una carga, y no simplemente aproximarse al lugar.",
@@ -1449,7 +1449,7 @@
     "title": "A Docking Point for a Submersible",
     "description": "A Westinghouse patent describes using an underwater structure to position a submersible for payload transfer.",
     "original": "1970-12-29",
-    "published": "2026-11-29",
+    "published": "1970-12-29",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3550388",
     "paragraphs": [
       "A December 29, 1970 United States patent from Westinghouse describes how a submersible could locate and secure itself on a structure beneath the sea. The design was part of work on an offshore oil or gas facility. Its purpose was to position the vehicle so it could deliver or remove a payload, not merely approach the site.",
@@ -1466,7 +1466,7 @@
     "title": "Turning a Paper Edge Into a Reference",
     "description": "Robot Radio spoken news essay marking the December 29, 1970 grant of patent 3,550,933, covering how the feed mechanism turns a sheet's edge into a stable reference before reading.",
     "original": "1970-12-29",
-    "published": "2026-11-29",
+    "published": "1970-12-29",
     "source": "https://patentimages.storage.googleapis.com/22/f8/70/7e6fd314cfa659/US3550933.pdf",
     "paragraphs": [
       "A U.S. patent granted December 29, 1970 describes a way to position the edges of moving documents before a reader. It reports examples for the feeding mechanism, not a commercial deployment.",
@@ -1483,7 +1483,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/20d96ebf-9c51-7621-9a3f-53d003351f9b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T15:48:32.950991+00:00",
+      "verified": true,
       "id": "20d96ebf-9c51-7621-9a3f-53d003351f9b"
     }
   },
@@ -1495,7 +1495,7 @@
     "title": "Una pierna artificial que responde a cada paso",
     "description": "Una patente de 1970 propone emplear el peso que recae sobre el talón para modificar el margen de movimiento de la rodilla y el tobillo de una pierna artificial.",
     "original": "1970-12-15",
-    "published": "2026-11-29",
+    "published": "1970-12-15",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712",
     "paragraphs": [
       "Una patente estadounidense concedida el 15 de diciembre de 1970 propone una pierna artificial cuya rodilla y cuyo tobillo pueden alternar entre dos estados a medida que el usuario carga el peso sobre el talón y lo descarga. Una varilla alojada en la parte inferior de la pierna vincula lo que ocurre en el talón con lo que ocurre en la rodilla. Se trata de un diseño mecánico.",
@@ -1512,7 +1512,7 @@
     "title": "An Artificial Leg That Changes With the Step",
     "description": "A 1970 patent proposes using weight on the heel to change how the knee and ankle of an artificial leg can move.",
     "original": "1970-12-15",
-    "published": "2026-11-29",
+    "published": "1970-12-15",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712",
     "paragraphs": [
       "A U.S. patent issued December 15, 1970 proposes an artificial leg whose knee and ankle can shift between two states as the wearer puts weight on the heel and takes it away. A rod inside the lower leg links what happens at the heel to what happens at the knee. The design is mechanical.",
@@ -1522,7 +1522,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3319e100-4436-a88b-d078-9f6effa0906e.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml",
-      "verified": "2026-11-29T02:54:46.672225+00:00",
+      "verified": true,
       "id": "3319e100-4436-a88b-d078-9f6effa0906e"
     }
   },
@@ -1534,7 +1534,7 @@
     "title": "Catching Light from a Moving Tube",
     "description": "A 1970 optical reader measures moving glass tubes by pairing a timing beam with a circuit that captures and holds the useful peak in transmitted light.",
     "original": "1970-12-01",
-    "published": "2026-11-29",
+    "published": "1970-12-01",
     "source": "https://patentimages.storage.googleapis.com/c1/ff/51/eb3c81eda17448/US3544225.pdf",
     "paragraphs": [
       "A patent issued December 1, 1970 describes an instrument that reads through glass tubes without stopping them. A separate timing beam marks each tube and a peak holding circuit gives the meter time to read the useful part of the signal.",
@@ -1551,7 +1551,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3e5b2397-042a-5f2f-5b9e-2819f2e37e40.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T08:47:07.038898+00:00",
+      "verified": true,
       "id": "3e5b2397-042a-5f2f-5b9e-2819f2e37e40"
     }
   },
@@ -1563,7 +1563,7 @@
     "title": "Catching Fruit Closer to the Branch",
     "description": "Robot Radio report for December 1, 1970, on a newly issued patent for a fruit harvesting method proposing shallow in-canopy catch surfaces that tilt to move fallen fruit onto a conveyor, reducing fall distance compared to ground-level mats or hand picking.",
     "original": "1970-12-01",
-    "published": "2026-11-29",
+    "published": "1970-12-01",
     "source": "https://patentimages.storage.googleapis.com/2a/7d/ed/82ab1f2f6d591b/US3543486.pdf",
     "paragraphs": [
       "A patent issued December 1, 1970 proposes orchard receivers raised into gaps between branches, where they catch fruit shaken loose above before tipping it toward a conveyor.",
@@ -1579,7 +1579,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7ec5cc83-ca6c-c103-b911-de05c41e4ceb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T12:14:59.134807+00:00",
+      "verified": true,
       "id": "7ec5cc83-ca6c-c103-b911-de05c41e4ceb"
     }
   },
@@ -1591,7 +1591,7 @@
     "title": "When Two Bottles Get Stuck Together",
     "description": "Robot Radio broadcast for November 10, 1970, on United States Patent 3,538,991, a continuation-in-part apparatus for arranging and conveying bottles, focused on the disclosed bottle separator that frees accidentally engaged threaded necks before delivery.",
     "original": "1970-11-10",
-    "published": "2026-11-29",
+    "published": "1970-11-10",
     "source": "https://patentimages.storage.googleapis.com/d7/5c/db/c4d38c0a13c6e1/US3538991.pdf",
     "paragraphs": [
       "A patent issued November 10, 1970 describes arranging random bottles into timed lanes and separating bottles whose necks lock together.",
@@ -1607,7 +1607,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0a6d9f30-454c-786f-9a50-4f2ff6dc28f7.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T13:47:17.064966+00:00",
+      "verified": true,
       "id": "0a6d9f30-454c-786f-9a50-4f2ff6dc28f7"
     }
   },
@@ -1619,7 +1619,7 @@
     "title": "From the Hedge to the Bin",
     "description": "A 1970 patent puts people at different picking heights, then gives fruit and field bins separate routes through the same vehicle.",
     "original": "1970-11-03",
-    "published": "2026-11-29",
+    "published": "1970-11-03",
     "source": "https://patentimages.storage.googleapis.com/f7/ca/d4/45a8f10cfa72a6/US3537236.pdf",
     "paragraphs": [
       "A patent issued November 3, 1970 describes a moving platform for people working between two rows of fruit. The people pick the fruit; the machine carries the fruit and the bins.",
@@ -1635,7 +1635,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e235d9f2-69c3-db28-2471-f5b5520e1439.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T06:06:21.965833+00:00",
+      "verified": true,
       "id": "e235d9f2-69c3-db28-2471-f5b5520e1439"
     }
   },
@@ -1647,7 +1647,7 @@
     "title": "Un puesto de trabajo que recorre el huerto",
     "description": "Una patente de 1970 muestra cómo un vehículo de huerto desplaza a los operarios y traslada la fruta recogida hasta las cajas, sin seleccionar él mismo la fruta.",
     "original": "1970-11-03",
-    "published": "2026-11-29",
+    "published": "1970-11-03",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236",
     "paragraphs": [
       "Una patente estadounidense concedida el 3 de noviembre de 1970 describe un vehículo que avanza entre dos hileras de árboles frutales. Las personas siguen recogiendo la fruta a mano. La máquina cambia la manera de alcanzarla y el destino que tiene una vez recogida.",
@@ -1664,7 +1664,7 @@
     "title": "Moving the Orchard Workstation",
     "description": "A 1970 patent shows how an orchard vehicle moves workers and carries picked fruit to bins without choosing the fruit itself.",
     "original": "1970-11-03",
-    "published": "2026-11-29",
+    "published": "1970-11-03",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236",
     "paragraphs": [
       "A U.S. patent issued November 3, 1970 describes a vehicle that moves between two rows of fruit trees. People still pick the fruit by hand. The machine changes how they reach it and where it goes after they pick it.",
@@ -1674,7 +1674,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cd1226f2-2df0-175a-0dc3-83b6acc9b311.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml",
-      "verified": "2026-11-29T02:34:51.691372+00:00",
+      "verified": true,
       "id": "cd1226f2-2df0-175a-0dc3-83b6acc9b311"
     }
   },
@@ -1686,7 +1686,7 @@
     "title": "A Mat That Catches the Fruit",
     "description": "Robot Radio for October 27, 1970 reports on a patent for a fruit catching frame whose ground drape rolls up over a roller to hand fruit directly onto a conveyor, as a proposed design rather than a described field deployment.",
     "original": "1970-10-27",
-    "published": "2026-11-29",
+    "published": "1970-10-27",
     "source": "https://patentimages.storage.googleapis.com/2f/56/f0/4f6d15ee9a2bdd/US3535864.pdf",
     "paragraphs": [
       "A patent issued October 27, 1970 describes an orchard catcher whose mat rolls up to move fruit to a conveyor after a separate shaking operation.",
@@ -1702,7 +1702,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a11900ac-3248-a531-3d6e-fe89515903e7.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T12:01:43.952382+00:00",
+      "verified": true,
       "id": "a11900ac-3248-a531-3d6e-fe89515903e7"
     }
   },
@@ -1714,7 +1714,7 @@
     "title": "When Light Decides Which Sheet Moves On",
     "description": "Robot Radio, October twenty, nineteen seventy. Machine Senses looks at a patent for inspecting and sorting sheet materials with photoelectric light. The show explains how a narrow beam crossing a moving web at a shallow angle can tell a normal weave hole apart from a real flaw, so a sorting line knows which sheet to pull.",
     "original": "1970-10-20",
-    "published": "2026-11-29",
+    "published": "1970-10-20",
     "source": "https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf",
     "paragraphs": [
       "A patent issued October 20, 1970 describes shining light at a shallow angle so ordinary openings in a moving sheet can be distinguished from larger holes.",
@@ -1734,7 +1734,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T12:39:36.191514+00:00",
+      "verified": true,
       "id": "a5c74b46-457f-b677-f721-6dcbbd6a5ff1"
     }
   },
@@ -1746,7 +1746,7 @@
     "title": "A Sampler That Flushes Before It Closes",
     "description": "Robot Radio report dated October 6, 1970, on US Patent 3,531,995, a deep submergence water sampler that floods open on descent and closes by linked pistons purging and then sealing a cylinder at a chosen depth.",
     "original": "1970-10-06",
-    "published": "2026-11-29",
+    "published": "1970-10-06",
     "source": "https://patentimages.storage.googleapis.com/fd/74/64/6de048f56fe11d/US3531995.pdf",
     "paragraphs": [
       "A U.S. patent granted October 6, 1970 describes a device for trapping a water sample at a selected depth. Its central idea is to push out water already in the chamber before sealing the sample.",
@@ -1762,7 +1762,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fbd02a9c-ff3a-0213-c87f-5a7c4634f508.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml",
-      "verified": "2026-11-29T14:53:24.184804+00:00",
+      "verified": true,
       "id": "fbd02a9c-ff3a-0213-c87f-5a7c4634f508"
     }
   },
@@ -1774,7 +1774,7 @@
     "title": "Programar el primer corte",
     "description": "Un resumen de investigación de octubre de 1970 muestra cómo los ensayos previos y los límites de la máquina podían guiar el primer desbaste en un torno.",
     "original": "1970-10-05",
-    "published": "2026-11-29",
+    "published": "1970-10-05",
     "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
     "paragraphs": [
       "Un plano le dice al tornero cómo debe quedar la pieza terminada, pero no le indica al torno cómo dar el primer corte de desbaste. Un resumen publicado en octubre de 1970 en la revista de la Sociedad Japonesa de Ingenieros Mecánicos describe un programa informático concebido para ayudar a tomar esa decisión en una operación concreta: el torneado longitudinal de desbaste.",
@@ -1792,7 +1792,7 @@
     "title": "Two Ways to Change a Tool",
     "description": "Two September 1970 patents show different ways to exchange a cutter: move the magazine beneath the spindle, or move the tools through a turning transfer head.",
     "original": "1970-09-29",
-    "published": "2026-11-29",
+    "published": "1970-09-29",
     "source": "https://patentimages.storage.googleapis.com/3f/ea/43/b66ab9a1a9488a/US3530570.pdf",
     "paragraphs": [
       "Two patents issued in September 1970 describe different ways to exchange a cutting tool. The September 29 grant uses a turning transfer head; the September 1 grant moves a tool magazine beneath the spindle. Neither patent shows which arrangement performs better in a comparative test.",
@@ -1809,7 +1809,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5a8f6508-554e-ba02-f885-15b2c7be9bbb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T06:15:19.843682+00:00",
+      "verified": true,
       "id": "5a8f6508-554e-ba02-f885-15b2c7be9bbb"
     },
     "sources": [
@@ -1833,7 +1833,7 @@
     "title": "Moving Both Layers Through a Seam",
     "description": "A September 1970 patent adds an upper fabric feed linked to the lower feed and timed by the sewing machine's needle drive.",
     "original": "1970-09-29",
-    "published": "2026-11-29",
+    "published": "1970-09-29",
     "source": "https://patentimages.storage.googleapis.com/13/b7/3b/e3c4ecc06a9b3c/US3530809.pdf",
     "paragraphs": [
       "A patent issued September 29, 1970 describes a sewing machine that advances two layers of fabric with separate contacts. The lower feed provides the horizontal movement; the needle drive provides the timing for lifting the upper feed.",
@@ -1849,7 +1849,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/6b648247-0b9f-8c15-eb5f-7406076bb16e.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T07:05:48.214317+00:00",
+      "verified": true,
       "id": "6b648247-0b9f-8c15-eb5f-7406076bb16e"
     }
   },
@@ -1861,7 +1861,7 @@
     "title": "Lining Up a Piece of Cloth Before Sewing",
     "description": "A patent-grounded Robot Radio segment on apparatus and methods for automatically registering limp fabric workpieces before a combining or sewing operation, using pulsating air jets and vibrating reed elements along with suction-holding movable heads, as disclosed in United States Patent 3,531,107, issued September twenty nine, nineteen seventy.",
     "original": "1970-09-29",
-    "published": "2026-11-29",
+    "published": "1970-09-29",
     "source": "https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead6645eda/US3531107.pdf",
     "paragraphs": [
       "A patent issued September 29, 1970 describes ways to position floppy fabric workpieces consistently before moving them into later assembly operations.",
@@ -1878,7 +1878,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c544e67a-65e8-b61a-4763-9de1715a811b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T11:46:56.362022+00:00",
+      "verified": true,
       "id": "c544e67a-65e8-b61a-4763-9de1715a811b"
     }
   },
@@ -1890,7 +1890,7 @@
     "title": "Catching the Next Slot",
     "description": "Robot Radio news segment for September 29, 1970, explaining US Patent 3,531,108, a document stacker and sorter that senses document position against a rotating slotted wheel and corrects timing on the fly.",
     "original": "1970-09-29",
-    "published": "2026-11-29",
+    "published": "1970-09-29",
     "source": "https://patentimages.storage.googleapis.com/53/cf/d0/47c056d7592930/US3531108.pdf",
     "paragraphs": [
       "On September 29, 1970, the U.S. Patent Office granted a patent for a document sorter that adjusts a moving sheet so it reaches a rotating wheel when a slot is ready. The grant describes the mechanism, not a measured sorting result.",
@@ -1906,7 +1906,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fd70f4fa-877b-16b4-4098-a919afff68d8.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T15:13:18.617799+00:00",
+      "verified": true,
       "id": "fd70f4fa-877b-16b4-4098-a919afff68d8"
     }
   },
@@ -1918,7 +1918,7 @@
     "title": "When a Chair Switches from Wheels to Tracks",
     "description": "A September 1970 patent describes a powered wheelchair with wheels for level ground and adjustable track sections for changes in surface, including the transition to a landing.",
     "original": "1970-09-22",
-    "published": "2026-11-29",
+    "published": "1970-09-22",
     "source": "https://patentimages.storage.googleapis.com/fd/39/6f/063101d52238ee/US3529688.pdf",
     "paragraphs": [
       "A patent issued September 22, 1970 describes a powered wheelchair with two ways to meet the ground. It uses wheels for level movement and proposes adjustable track sections for changing surfaces. The patent is not operating advice or evidence of a clinical test.",
@@ -1934,7 +1934,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ace481e7-2f0b-6e9f-8794-09251ceb99cc.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml",
-      "verified": "2026-11-29T06:46:14.416789+00:00",
+      "verified": true,
       "id": "ace481e7-2f0b-6e9f-8794-09251ceb99cc"
     }
   },
@@ -1946,7 +1946,7 @@
     "title": "Lo que la sombra de una botella puede revelar",
     "description": "Una patente de 1970 coloca sensores de luz emparejados a ambos lados del borde previsto para comprobar la forma de una botella que gira.",
     "original": "1970-09-15",
-    "published": "2026-11-29",
+    "published": "1970-09-15",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169",
     "paragraphs": [
       "Una patente estadounidense concedida el 15 de septiembre de 1970 describe una estación de inspección que se vale del borde de la sombra de una botella para verificar su forma. Una cinta transportadora hace avanzar los recipientes de vidrio en fila india. En la estación, una correa hace girar cada botella sobre su eje vertical mientras un haz de luz proyecta su perfil sobre un conjunto de sensores.",
@@ -1963,7 +1963,7 @@
     "title": "What a Bottle’s Shadow Can Tell You",
     "description": "A 1970 patent puts paired light sensors on either side of the expected edge to check the shape of a rotating bottle.",
     "original": "1970-09-15",
-    "published": "2026-11-29",
+    "published": "1970-09-15",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169",
     "paragraphs": [
       "A U.S. patent issued September 15, 1970 describes an inspection station that uses the edge of a bottle’s shadow to check its shape. A conveyor brings glassware in single file. At the station, a belt rotates each bottle around its upright axis while a beam of light projects its profile onto an array of sensors.",
@@ -1973,7 +1973,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/63ae06cc-bb36-0978-5993-5637c0deb487.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T03:05:13.989918+00:00",
+      "verified": true,
       "id": "63ae06cc-bb36-0978-5993-5637c0deb487"
     }
   },
@@ -1985,7 +1985,7 @@
     "title": "Forming a Bottle in One Mold",
     "description": "A September 1970 patent forms a threaded glass bottle in one split mold, then turns the closed mold to set the finished container upright.",
     "original": "1970-09-15",
-    "published": "2026-11-29",
+    "published": "1970-09-15",
     "source": "https://patentimages.storage.googleapis.com/fe/2c/dc/2a34e5379cab2b/US3528793.pdf",
     "paragraphs": [
       "A patent issued September 15, 1970 describes a split glass mold that forms both the neck and body of a bottle at the first station. The arm moves the closed mold after the full shape is formed, then opens it to leave the container upright.",
@@ -2003,7 +2003,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4b0a2712-a0ba-77df-74d2-76f34e864124.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T08:37:51.473648+00:00",
+      "verified": true,
       "id": "4b0a2712-a0ba-77df-74d2-76f34e864124"
     }
   },
@@ -2015,7 +2015,7 @@
     "title": "How Fillers Get Feedback",
     "description": "Two patents describe different feedback in factory filling: sensing the liquid level during a fill and weighing packages after filling.",
     "original": "1970-09-08",
-    "published": "2026-11-29",
+    "published": "1970-09-08",
     "source": "https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf",
     "paragraphs": [
       "A patent issued September 8, 1970 describes a way to stop filling at a specified liquid level. An earlier grant dated February 6, 1968 describes measuring filled packages and controlling corrections to a filler. The records distinguish an immediate cutoff from feedback based on finished packages.",
@@ -2033,7 +2033,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/15787707-9fff-500d-370f-92dcc1be84d3.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T04:57:04.053832+00:00",
+      "verified": true,
       "id": "15787707-9fff-500d-370f-92dcc1be84d3"
     },
     "sources": [
@@ -2057,7 +2057,7 @@
     "title": "Una cosechadora de lúpulo que sostiene la planta",
     "description": "Una patente de 1970 muestra cómo unos bastidores de recolección inclinados pueden sostener las plantas mientras unos dedos móviles desprenden el lúpulo.",
     "original": "1970-09-08",
-    "published": "2026-11-29",
+    "published": "1970-09-08",
     "source": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf",
     "paragraphs": [
       "Una patente estadounidense concedida el 8 de septiembre de 1970 describe una máquina que desprende el lúpulo de las plantas directamente en el campo. El diseño emplea bancadas enfrentadas de dedos de recolección en movimiento. La inclinación del bastidor ayuda a mantener la planta extendida y sostenida mientras los dedos arrancan la cosecha.",
@@ -2074,7 +2074,7 @@
     "title": "A Hop Picker That Supports the Vine",
     "description": "A 1970 patent shows how inclined picking frames can support vines while moving fingers strip hops.",
     "original": "1970-09-08",
-    "published": "2026-11-29",
+    "published": "1970-09-08",
     "source": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf",
     "paragraphs": [
       "A U.S. patent issued September 8, 1970 describes a machine that strips hops from vines in the field. The design uses opposing banks of moving picking fingers. The frame angles help keep the vine extended and supported as the fingers strip the crop.",
@@ -2084,7 +2084,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/37a19e1d-05ab-8e26-ea54-0081fa4e1095.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T02:22:43.803228+00:00",
+      "verified": true,
       "id": "37a19e1d-05ab-8e26-ea54-0081fa4e1095"
     }
   },
@@ -2096,7 +2096,7 @@
     "title": "De un coche de arcilla a una matriz de estampación",
     "description": "5 de septiembre de 1970: un ingeniero de Toyota describe el recorrido del diseño de un automóvil, desde los modelos de arcilla y los planos hasta las herramientas que darán forma a la chapa.",
     "original": "1970-09-05",
-    "published": "2026-11-29",
+    "published": "1970-09-05",
     "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf",
     "paragraphs": [
       "La carrocería de un coche nace de unos bocetos y de un modelo de arcilla. Las herramientas que acabarán conformando la chapa tienen que llevar esa idea hasta la fábrica. Un informe de septiembre de 1970, firmado por un ingeniero de Toyota, sigue la larga cadena que une ambos extremos.",
@@ -2113,7 +2113,7 @@
     "title": "Where the Warehouse Stops",
     "description": "Two 1970 patents distinguish sharing a route between warehouse vehicles from aligning a retrieval carrier with an exact storage opening.",
     "original": "1970-09-01",
-    "published": "2026-11-29",
+    "published": "1970-09-01",
     "source": "https://patentimages.storage.googleapis.com/63/10/ba/0d9c340d46f7da/US3526327.pdf",
     "paragraphs": [
       "Two separate 1970 patent grants address different warehouse problems. The September 1 grant describes dividing the handling of full loads and small orders. The June 23 grant describes locating a particular storage position before making an automatic transfer. Neither grant reports a test of the two designs together.",
@@ -2130,7 +2130,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/107894e4-1507-8302-1cd5-7730543dcfcf.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
-      "verified": "2026-11-29T05:41:36.741147+00:00",
+      "verified": true,
       "id": "107894e4-1507-8302-1cd5-7730543dcfcf"
     },
     "sources": [
@@ -2154,7 +2154,7 @@
     "title": "The Joint Above the Elbow",
     "description": "Robot Radio recounts a September 1, 1970 patent for a prosthetic arm with a rotating upper-arm bearing, separate elbow and rotation locks, and a cable-actuated grasp driven by shoulder-muscle movement.",
     "original": "1970-09-01",
-    "published": "2026-11-29",
+    "published": "1970-09-01",
     "source": "https://patentimages.storage.googleapis.com/54/cb/0c/b357e8a62bab7f/US3526007.pdf",
     "paragraphs": [
       "A patent issued September 1, 1970 describes a body-powered prosthetic arm that can turn above the elbow. It treats orientation, elbow flexion and grasp as distinct tasks.",
@@ -2173,7 +2173,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f0c09dbd-fa5e-28ee-f557-2116c0af8f6f.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml",
-      "verified": "2026-11-29T05:54:03.245575+00:00",
+      "verified": true,
       "id": "f0c09dbd-fa5e-28ee-f557-2116c0af8f6f"
     }
   },
@@ -2185,7 +2185,7 @@
     "title": "Guiding a Car by One Tire",
     "description": "A September 1970 vehicle conveyor puts a moving guide beside the tire, separate from the roller that pushes the vehicle forward.",
     "original": "1970-09-01",
-    "published": "2026-11-29",
+    "published": "1970-09-01",
     "source": "https://patentimages.storage.googleapis.com/9f/89/a1/fdd0f165c66b02/US3526193.pdf",
     "paragraphs": [
       "A patent issued September 1, 1970 describes a vehicle conveyor with one roller pushing a tire forward and a separate smooth wheel guiding it from the side. Both pieces travel with the powered chain.",
@@ -2202,7 +2202,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c2406384-7095-209f-9b06-63f309062575.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T09:07:24.078696+00:00",
+      "verified": true,
       "id": "c2406384-7095-209f-9b06-63f309062575"
     }
   },
@@ -2214,7 +2214,7 @@
     "title": "El clasificador que sabe esperar",
     "description": "Un diseño de 1970 permite que un clasificador de componentes prepare la siguiente pieza sin entorpecer una prueba que ya está en curso.",
     "original": "1970-08-25",
-    "published": "2026-11-29",
+    "published": "1970-08-25",
     "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
     "paragraphs": [
       "Una patente concedida el 25 de agosto de 1970 describe un clasificador que somete a prueba componentes pequeños antes de enviarlos al receptáculo que les corresponde. Aborda un problema que no se resuelve con solo acelerar el brazo de transferencia: cada prueba puede llevar un tiempo distinto.",
@@ -2232,7 +2232,7 @@
     "title": "How a Collator Remembers a Bad Book",
     "description": "Robot Radio archival coverage, August 25, 1970: US Patent 3,525,516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.",
     "original": "1970-08-25",
-    "published": "2026-11-29",
+    "published": "1970-08-25",
     "source": "https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf",
     "paragraphs": [
       "A patent issued August 25, 1970 describes keeping the conveyor moving while precisely tracking a defective book until it reaches a rejection point.",
@@ -2251,7 +2251,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T12:59:20.927412+00:00",
+      "verified": true,
       "id": "66bc7ce7-7ba1-6e43-a0db-e7e599b0a097"
     }
   },
@@ -2263,7 +2263,7 @@
     "title": "Un invernadero que riega por turnos",
     "description": "Una patente de 1970 propone un controlador que recorre los circuitos de riego y cambia entre programas preestablecidos.",
     "original": "1970-08-18",
-    "published": "2026-11-29",
+    "published": "1970-08-18",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471",
     "paragraphs": [
       "Una patente estadounidense concedida el 18 de agosto de 1970 describe un controlador central que recorre en orden los circuitos de riego de un invernadero. Cada sector puede tener su propia válvula. Un temporizador y un interruptor paso a paso determinan cuándo pasa el controlador de un circuito al siguiente.",
@@ -2280,7 +2280,7 @@
     "title": "The Greenhouse That Can Water in Batches",
     "description": "A greenhouse controller proposed in 1970 steps through watering circuits and can switch between preset programs.",
     "original": "1970-08-18",
-    "published": "2026-11-29",
+    "published": "1970-08-18",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471",
     "paragraphs": [
       "A U.S. patent issued August 18, 1970 describes a central controller that runs through a greenhouse’s watering circuits in sequence. Different sections can have their own valves. A timer and stepping switch determine when the controller moves from one circuit to the next.",
@@ -2290,7 +2290,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9f9890a0-9d78-7bcc-cdac-6ec114d27fca.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T03:21:26.137558+00:00",
+      "verified": true,
       "id": "9f9890a0-9d78-7bcc-cdac-6ec114d27fca"
     }
   },
@@ -2302,7 +2302,7 @@
     "title": "Lifting a Wafer with Air",
     "description": "An August 1970 patent separates three jobs in wafer handling: lifting the face with moving air, steering the wafer and locating it by an edge notch.",
     "original": "1970-08-11",
-    "published": "2026-11-29",
+    "published": "1970-08-11",
     "source": "https://patentimages.storage.googleapis.com/30/f1/39/3756d44b4408ff/US3523706.pdf",
     "paragraphs": [
       "A patent issued August 11, 1970 describes lifting a semiconductor wafer with moving air, then using a notch on the rim to fix its orientation. The carrier avoids contact on the face; the positioning design still makes contact at the edge.",
@@ -2318,7 +2318,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d40c73a9-ef39-23d6-22a0-308ebd91ef12.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T06:35:39.716245+00:00",
+      "verified": true,
       "id": "d40c73a9-ef39-23d6-22a0-308ebd91ef12"
     }
   },
@@ -2330,7 +2330,7 @@
     "title": "Feeding a Book One Fold at a Time",
     "description": "Archival Robot Radio segment dated August 4, 1970, covering US Patent 3,522,943, Kermit E. Swanson's signature feeder for a bookbinding gathering machine, assigned to R. R. Donnelley & Sons Company.",
     "original": "1970-08-04",
-    "published": "2026-11-29",
+    "published": "1970-08-04",
     "source": "https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf",
     "paragraphs": [
       "A patent issued August 4, 1970 describes replenishing a book gatherer with an overlapping stream of folded bundles, instead of turning its small working box into a large storage stack.",
@@ -2349,7 +2349,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T13:25:13.033840+00:00",
+      "verified": true,
       "id": "58eb961e-5e8a-1753-bf54-be36ea2dceb0"
     }
   },
@@ -2361,7 +2361,7 @@
     "title": "When the Label Meets the Bottle",
     "description": "A 1970 patent proposes a bottle-labeling machine whose applicators pivot as they travel, changing the way each label makes contact with a moving bottle.",
     "original": "1970-07-28",
-    "published": "2026-11-29",
+    "published": "1970-07-28",
     "source": "https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf",
     "paragraphs": [
       "A patent issued July 28, 1970 proposes a bottle-labeling machine with applicators that pivot as they travel. The compound motion changes how each label approaches and makes contact with a moving article.",
@@ -2379,7 +2379,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e17b14b5-8724-a0cb-6d82-b4a374ed3989.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T10:44:39.262700+00:00",
+      "verified": true,
       "id": "e17b14b5-8724-a0cb-6d82-b4a374ed3989"
     }
   },
@@ -2391,7 +2391,7 @@
     "title": "Un accionamiento de tren de laminación pensado para repararse por partes",
     "description": "Un informe técnico de Hitachi describe unidades de control de motor normalizadas e intercambiables para trenes de laminación, algo distinto de las pruebas destinadas a reducir fallos.",
     "original": "1970-07-25",
-    "published": "2026-11-29",
+    "published": "1970-07-25",
     "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
     "paragraphs": [
       "Un tren de laminación exige de sus controles de motor algo más que precisión en la velocidad. También necesita una vía para volver a producir si esos controles fallan. En un informe técnico de julio de 1970, los autores de Hitachi trataron ambas cuestiones como problemas separados y diseñaron sus controles atendiendo a los dos.",
@@ -2410,7 +2410,7 @@
     "title": "Cuando la maleta lleva escrito su destino",
     "description": "Una patente de 1970 propone usar una etiqueta de radio para indicarle a una cinta de equipajes cuándo desviar la maleta por el ramal correcto.",
     "original": "1970-07-14",
-    "published": "2026-11-29",
+    "published": "1970-07-14",
     "source": "https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf",
     "paragraphs": [
       "Una patente estadounidense del 14 de julio de 1970 describe una forma de encaminar el equipaje una vez que las maletas de varios destinos de vuelo se han reunido sobre una misma cinta transportadora. En lugar de apoyarse en el orden en que llegan las maletas, la propuesta asigna a cada una una etiqueta capaz de responder a una consulta por radio.",
@@ -2428,7 +2428,7 @@
     "title": "When the Bag Carries Its Own Destination",
     "description": "A 1970 patent proposes using a radio tag to tell a baggage conveyor when to send a bag down the right branch.",
     "original": "1970-07-14",
-    "published": "2026-11-29",
+    "published": "1970-07-14",
     "source": "https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf",
     "paragraphs": [
       "A July 14, 1970 U.S. patent describes a way to route baggage after bags for several flight destinations have been collected onto the same conveyor. Instead of relying on the order in which bags arrive, the proposal gives each bag a tag that can answer a radio query.",
@@ -2446,7 +2446,7 @@
     "title": "When a Letter Has to Wait",
     "description": "A 1970 patent shows how a letter sorter can accept irregular arrivals, preserve their order and keep each envelope matched with its destination.",
     "original": "1970-07-07",
-    "published": "2026-11-29",
+    "published": "1970-07-07",
     "source": "https://patentimages.storage.googleapis.com/22/d7/3b/8934c11c869171/US3519145.pdf",
     "paragraphs": [
       "A patent issued July 7, 1970 describes a buffer between an irregular letter feeder and a sorting conveyor that runs at a fixed speed. It lets letters wait while preserving the order of their destination codes.",
@@ -2463,7 +2463,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9408e8e8-8133-3518-4013-7251c99917ed.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T06:26:17.612001+00:00",
+      "verified": true,
       "id": "9408e8e8-8133-3518-4013-7251c99917ed"
     }
   },
@@ -2475,7 +2475,7 @@
     "title": "Cuando el barro cubre los rodillos",
     "description": "Una patente de 1970 propone clasificar productos agrícolas por tamaño con rodillos de tracción flexibles y aberturas graduadas.",
     "original": "1970-07-07",
-    "published": "2026-11-29",
+    "published": "1970-07-07",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129",
     "paragraphs": [
       "Una patente estadounidense concedida el 7 de julio de 1970 describe un transportador de rodillos concebido para seguir funcionando cuando la cosecha llega cubierta de barro. Los rodillos giran y tienen nervaduras y salientes flexibles en la superficie. Al doblarse durante el funcionamiento, estas piezas pueden desprender el barro que, de otro modo, dejaría lisos los rodillos.",
@@ -2492,7 +2492,7 @@
     "title": "When Mud Gets on the Rollers",
     "description": "A 1970 patent proposes using flexible traction rollers and graded openings to separate produce by size.",
     "original": "1970-07-07",
-    "published": "2026-11-29",
+    "published": "1970-07-07",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129",
     "paragraphs": [
       "A U.S. patent issued July 7, 1970 describes a produce conveyor intended to keep working when the crop arrives with mud on it. It uses a bed of rotating rollers whose outer surfaces have flexible ribs and projections. As those parts bend in use, they can dislodge mud that might otherwise turn the rollers into smooth surfaces.",
@@ -2502,7 +2502,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f2e17078-caed-e439-979a-73f55fea9214.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T04:03:18.771615+00:00",
+      "verified": true,
       "id": "f2e17078-caed-e439-979a-73f55fea9214"
     }
   },
@@ -2514,7 +2514,7 @@
     "title": "Before the Roughing Tool Touches a Shoe",
     "description": "Robot Radio broadcast for July 7, 1970, examining US3518851: a shoe-roughing machine control that checks whether the clamped shoe and the mounted template agree before the roughing tool is permitted to move.",
     "original": "1970-07-07",
-    "published": "2026-11-29",
+    "published": "1970-07-07",
     "source": "https://patentimages.storage.googleapis.com/05/42/89/82492d7f347075/US3518851.pdf",
     "paragraphs": [
       "A patent issued July 7, 1970 describes checking a left or right shoe against the controlling template before the guided roughing tool operates.",
@@ -2531,7 +2531,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4acc3700-ed80-8fba-a00c-887e96521ed5.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T14:24:33.402991+00:00",
+      "verified": true,
       "id": "4acc3700-ed80-8fba-a00c-887e96521ed5"
     }
   },
@@ -2543,7 +2543,7 @@
     "title": "How a Crane Reduces Swing",
     "description": "A 1970 crane patent proposes timing two same-direction changes in trolley acceleration half a swing period apart to reduce the sway of a hanging load.",
     "original": "1970-06-30",
-    "published": "2026-11-29",
+    "published": "1970-06-30",
     "source": "https://patentimages.storage.googleapis.com/ce/a7/54/df386277e3fed6/US3517830.pdf",
     "paragraphs": [
       "A patent issued June 30, 1970 proposes reducing the swing of a suspended crane load by shaping the trolley’s motion. Rather than asking the driver to time a second movement, the circuit calculates when to repeat the change in acceleration.",
@@ -2560,7 +2560,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0f1202fc-f825-832b-0be7-3ec4b091a766.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml",
-      "verified": "2026-11-29T07:47:13.268412+00:00",
+      "verified": true,
       "id": "0f1202fc-f825-832b-0be7-3ec4b091a766"
     }
   },
@@ -2572,7 +2572,7 @@
     "title": "A Machine for Bottles and Crates",
     "description": "A 1970 patent for a pallet loading and unloading machine that uses simultaneous dual transfer hands to load and unload bottles and crates with no empty return trips.",
     "original": "1970-06-30",
-    "published": "2026-11-29",
+    "published": "1970-06-30",
     "source": "https://patentimages.storage.googleapis.com/76/40/ba/77c466798f3c6c/US3517831.pdf",
     "paragraphs": [
       "A United States patent issued June 30, 1970 sets out the machinery in this story. The grant describes a design, not a measurement of performance in a working plant.",
@@ -2593,7 +2593,7 @@
       "id": "76cd7690-05d6-d5f5-1fc2-783feca6bf24",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76cd7690-05d6-d5f5-1fc2-783feca6bf24.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T05:19:32.561475+00:00"
+      "verified": true
     }
   },
   {
@@ -2604,7 +2604,7 @@
     "title": "Putting a Score Line Where the Glass Needs It",
     "description": "A Robot Radio episode for June 2, 1970, explaining a patented glass-scoring apparatus that positions a bank of cutting tools along a traveling girder using combinations of fixed-stroke screw jacks, with each tool's travel zone overlapping its neighbors to cover the full width of the sheet.",
     "original": "1970-06-02",
-    "published": "2026-11-29",
+    "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/72/fe/82/d5675b959152bd/US3515020.pdf",
     "paragraphs": [
       "A patent issued June 2, 1970 describes a scoring beam whose tools are positioned by adding together the fixed movements of individual jacks.",
@@ -2620,7 +2620,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/52050af0-4f4c-67cd-0994-825eaeb7d086.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T12:23:24.609084+00:00",
+      "verified": true,
       "id": "52050af0-4f4c-67cd-0994-825eaeb7d086"
     }
   },
@@ -2632,7 +2632,7 @@
     "title": "Cómo hallar el centro de una saca de correo en movimiento",
     "description": "Una patente de 1970 describe el uso de un haz de luz y un contador electrónico para localizar el punto medio de las sacas de correo en movimiento.",
     "original": "1970-06-02",
-    "published": "2026-11-29",
+    "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/4f/9b/5b/f0387cffc31f64/US3515254.pdf",
     "paragraphs": [
       "Una patente estadounidense concedida el 2 de junio de 1970 describe un método para seguir el centro de una saca de correo sobre una cinta transportadora. Una fuente de luz y una fotocélula se enfrentan a ambos lados de la cinta. Al pasar, la saca interrumpe la luz; la interrupción y el posterior restablecimiento de la señal permiten al sistema distinguir la parte delantera de la trasera.",
@@ -2649,7 +2649,7 @@
     "title": "Finding the Middle of a Moving Mail Sack",
     "description": "A 1970 patent describes using a light beam and an electronic counter to find the midpoint of moving mail sacks.",
     "original": "1970-06-02",
-    "published": "2026-11-29",
+    "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/4f/9b/5b/f0387cffc31f64/US3515254.pdf",
     "paragraphs": [
       "A U.S. patent issued June 2, 1970 describes a way to track the middle of a mail sack on a conveyor. A light source and photocell face one another across the belt. The sack interrupts the light as it passes; the interruption and return signal let the system distinguish the front from the rear.",
@@ -2666,7 +2666,7 @@
     "title": "Removing Membranes from Citrus",
     "description": "A 1970 patent proposes using shaped rolls, moving carriers and a timed hopper to remove membranes from prepared citrus.",
     "original": "1970-06-02",
-    "published": "2026-11-29",
+    "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/7d/af/60/18af25b1286847/US3515188.pdf",
     "paragraphs": [
       "A U.S. patent issued June 2, 1970 describes equipment for a step in citrus canning that comes after removal of the outer peel. The apparatus is intended to remove the membranes still surrounding the segments. Its drawings use tangerines as the example, not as the only fruit it could handle.",
@@ -2677,7 +2677,7 @@
       "id": "7a419d87-bfa1-d6ef-f7c1-945226972b9f",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7a419d87-bfa1-d6ef-f7c1-945226972b9f.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T04:32:02.661978+00:00"
+      "verified": true
     }
   },
   {
@@ -2688,7 +2688,7 @@
     "title": "Why the Paint Fixture Turns Both Ways",
     "description": "A 1970 patent describes a coating line that advances fixtures around a booth while two separate drive chains turn each part in opposite directions at successive spray positions.",
     "original": "1970-05-26",
-    "published": "2026-11-29",
+    "published": "1970-05-26",
     "source": "https://patentimages.storage.googleapis.com/50/a2/da/cbe7731d05e09a/US3513808.pdf",
     "paragraphs": [
       "A patent issued May 26, 1970 describes a spray booth where the conveyor advances parts around a loop, but it is a separate set of drives that turns them. Two successive chain engagements give the same fixture opposite rotation at the spray area.",
@@ -2706,7 +2706,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/69696186-ba23-8cee-be5c-c168db5e3887.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T07:26:22.373540+00:00",
+      "verified": true,
       "id": "69696186-ba23-8cee-be5c-c168db5e3887"
     }
   },
@@ -2718,7 +2718,7 @@
     "title": "Wood Controls a Water Valve",
     "description": "A 1970 patent proposes that a wick carry soil moisture to a stack of wooden blocks whose movement can control a watering valve.",
     "original": "1970-05-19",
-    "published": "2026-11-29",
+    "published": "1970-05-19",
     "source": "https://patentimages.storage.googleapis.com/fa/ae/1c/4388f94685d4fc/US3512712.pdf",
     "paragraphs": [
       "A patent issued May 19, 1970 proposes using changes in a stack of wooden blocks to operate a watering valve. A wick brings moisture from the soil to the wood. Unlike a greenhouse controller that follows a schedule, the proposed mechanism responds as the wood swells or shrinks.",
@@ -2735,7 +2735,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/51181eee-880e-c722-74fa-d996ac8ee0de.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
-      "verified": "2026-11-29T07:39:45.889370+00:00",
+      "verified": true,
       "id": "51181eee-880e-c722-74fa-d996ac8ee0de"
     }
   },
@@ -2747,7 +2747,7 @@
     "title": "When a Drum Makes Dots",
     "description": "A 1970 patent proposes a refreshable Braille reader whose rotating pin drum translates cells already encoded on magnetic tape into a moving surface readers can feel.",
     "original": "1970-05-12",
-    "published": "2026-11-29",
+    "published": "1970-05-12",
     "source": "https://patentimages.storage.googleapis.com/8e/42/a4/bdae12e84b1839/US3510967.pdf",
     "paragraphs": [
       "A patent issued May 12, 1970 proposes making a moving Braille surface from patterns already encoded on magnetic tape. A rotating drum carries reusable sets of pins past a writing station, the reader’s fingers, and a mechanical reset.",
@@ -2764,7 +2764,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31b8f595-d441-eada-6457-34344968f488.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml",
-      "verified": "2026-11-29T07:57:07.186712+00:00",
+      "verified": true,
       "id": "31b8f595-d441-eada-6457-34344968f488"
     }
   },
@@ -2776,7 +2776,7 @@
     "title": "Keeping Newspapers on Course",
     "description": "A May 1970 design lets a press operator steer a moving stream of folded newspapers by shifting the delivery roller sideways while the conveyor entrance stays fixed.",
     "original": "1970-05-12",
-    "published": "2026-11-29",
+    "published": "1970-05-12",
     "source": "https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf",
     "paragraphs": [
       "A patent issued May 12, 1970 gives press operators a way to steer a conveyor full of folded newspapers. The delivery roller moves sideways to correct drift, but the entry end continues receiving papers from the same place.",
@@ -2794,7 +2794,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4e78d86c-6c48-6790-4981-728c55f8b1e5.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T08:42:24.758203+00:00",
+      "verified": true,
       "id": "4e78d86c-6c48-6790-4981-728c55f8b1e5"
     }
   },
@@ -2806,7 +2806,7 @@
     "title": "Probar la pieza, no toda la cinta",
     "description": "Una patente de 1970 propone probar pequeños componentes eléctricos a distintas temperaturas sin calentar ni enfriar toda la cinta transportadora.",
     "original": "1970-05-12",
-    "published": "2026-11-29",
+    "published": "1970-05-12",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369",
     "paragraphs": [
       "Una patente estadounidense concedida el 12 de mayo de 1970 describe un probador automático de pequeños componentes electrónicos, como los diodos. Cada componente puede someterse a varias condiciones mientras la máquina lo hace avanzar. La idea es calentar o enfriar una pieza concreta durante la prueba, en lugar de modificar la temperatura de toda la cinta.",
@@ -2823,7 +2823,7 @@
     "title": "Test the Part, Not the Conveyor",
     "description": "A 1970 patent proposes testing small electrical components at different temperatures without heating or cooling the whole conveyor.",
     "original": "1970-05-12",
-    "published": "2026-11-29",
+    "published": "1970-05-12",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369",
     "paragraphs": [
       "A U.S. patent issued May 12, 1970 describes an automatic tester for small electronic components such as diodes. A component can be tested under several conditions as the machine carries it forward. The idea is to heat or cool an individual part while it is being tested rather than make the whole conveyor change temperature.",
@@ -2833,7 +2833,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T01:56:43.868544+00:00",
+      "verified": true,
       "id": "301e985a-db96-e2c2-dacc-fbc34996256f"
     }
   },
@@ -2845,7 +2845,7 @@
     "title": "How a Ship Holds Position",
     "description": "A 1970 patent proposes an extra thrust response for a ship or floating installation that has drifted beyond its position limit, so it can move back rather than merely stop drifting.",
     "original": "1970-04-28",
-    "published": "2026-11-29",
+    "published": "1970-04-28",
     "source": "https://patentimages.storage.googleapis.com/74/d2/df/200d34bf5c29e7/US3508512.pdf",
     "paragraphs": [
       "A patent issued April 28, 1970 proposes taking a floating vessel back toward a selected position after wind or current pushes it away. Its controller adds a change in thrust after drift passes a chosen distance limit.",
@@ -2862,7 +2862,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/30042fea-19d2-02a7-b52e-be509196a6bc.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml",
-      "verified": "2026-11-29T08:06:21.836152+00:00",
+      "verified": true,
       "id": "30042fea-19d2-02a7-b52e-be509196a6bc"
     }
   },
@@ -2874,7 +2874,7 @@
     "title": "Una hoja a la vez",
     "description": "Una patente de abril de 1970 describe un alimentador de documentos que aplica más fuerza al principio y la reduce para que la siguiente hoja no se mueva antes de tiempo.",
     "original": "1970-04-14",
-    "published": "2026-11-29",
+    "published": "1970-04-14",
     "source": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf",
     "paragraphs": [
       "Una patente estadounidense concedida el 14 de abril de 1970 describe un mecanismo para sacar de una pila hojas, tarjetas, cartas o folletos de uno en uno. En el ejemplo, el mecanismo toma el documento de abajo y lo hace avanzar por el canto sobre una placa de apoyo. Las ruedas motrices están debajo de la placa, no encima de la pila.",
@@ -2891,7 +2891,7 @@
     "title": "One Sheet at a Time",
     "description": "An April 1970 patent describes a document feeder that starts with more grip, then gradually lets go so the next sheet stays put.",
     "original": "1970-04-14",
-    "published": "2026-11-29",
+    "published": "1970-04-14",
     "source": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf",
     "paragraphs": [
       "A U.S. patent issued April 14, 1970 describes a mechanism for taking individual sheets, cards, letters or booklets from a stack. The example takes the bottom document and moves it edgewise across a support plate. The rollers sit below the surface rather than riding on top of the stack.",
@@ -2901,7 +2901,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c6198d67-945e-16d5-2b45-bc615e1665a8.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-29T04:14:27.348927+00:00",
+      "verified": true,
       "id": "c6198d67-945e-16d5-2b45-bc615e1665a8"
     }
   },
@@ -2913,7 +2913,7 @@
     "title": "Diseñar una silla de ruedas pensando en todo el trayecto",
     "description": "Un informe de la NASA de 1970 documenta un programa de rehabilitación que concibe la silla de ruedas como una parte más de un trayecto.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true",
     "paragraphs": [
       "Un informe del Southwest Research Institute del 31 de marzo de 1970, preparado para la NASA, documenta dos problemas relacionados del programa de transporte de pacientes del Rancho Los Amigos Hospital, en Downey, California. Uno se refería a los mandos manuales para la movilidad motorizada; el otro, a la fuente de alimentación de una silla de ruedas autopropulsada. El hospital presentó ambos problemas el 20 de enero. Las entradas recogen el trabajo hasta el 28 de febrero, no el lanzamiento de un dispositivo.",
@@ -2930,7 +2930,7 @@
     "title": "Designing a Wheelchair Around the Whole Trip",
     "description": "A 1970 NASA report records a rehabilitation program looking at the wheelchair as one part of a journey.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true",
     "paragraphs": [
       "A March 31, 1970 Southwest Research Institute report prepared for NASA records two related problems from the patient transportation program at Rancho Los Amigos Hospital in Downey, California. One concerned manual controls for powered mobility; the other concerned a power supply for a self-propelled wheelchair. The hospital submitted both problems on January 20. The entries record work through February 28, not the launch of a device.",
@@ -2940,7 +2940,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml",
-      "verified": "2026-11-29T00:35:32.382789+00:00",
+      "verified": true,
       "id": "041e15d7-e9a0-4ee2-84d3-edc93aeeddbe"
     }
   },
@@ -2952,7 +2952,7 @@
     "title": "Poner una pieza del lado correcto",
     "description": "Una patente del 31 de marzo de 1970 describe una máquina de transferencia que comprueba si una pieza está boca abajo y luego la alinea para la siguiente estación.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf",
     "paragraphs": [
       "Una pieza que llega boca abajo requiere una corrección distinta de la que está del lado correcto pero girada en la dirección equivocada. La patente de George Devol del 31 de marzo de 1970 describe un aparato de transferencia que trata ambos casos como problemas separados.",
@@ -2969,7 +2969,7 @@
     "title": "Una grúa que lee una tarjeta perforada",
     "description": "Una patente de 1970 describe una grúa apiladora que emplea tarjetas perforadas para almacenar una carga y retirar otra en un mismo recorrido.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
     "paragraphs": [
       "Una patente del 31 de marzo de 1970 describe una grúa de almacén capaz de depositar una carga y recoger otra en un mismo viaje. El operario dicta las órdenes desde un puesto fijo mediante tarjetas perforadas. Un lector recibe la orden de almacenamiento; otro, la orden de retiro.",
@@ -2986,7 +2986,7 @@
     "title": "Un carro que cambia de pasillo",
     "description": "Una patente de almacenamiento de 1970 describe un carro de transferencia que lleva de un pasillo a otro un apilador que manipula las cargas.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf",
     "paragraphs": [
       "Una patente estadounidense concedida el 31 de marzo de 1970 describe un sistema de almacén en el que un vehículo transporta a otro entre los pasillos de almacenamiento. El apilador se desplaza entre las estanterías, eleva una carga hasta la altura elegida y la introduce en un hueco. El carro de transferencia recorre las entradas de los pasillos y lleva el apilador al pasillo seleccionado.",
@@ -3003,7 +3003,7 @@
     "title": "A Cart That Changes Aisles",
     "description": "A 1970 warehouse patent describes a transfer cart that carries a load-handling stacker from aisle to aisle.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf",
     "paragraphs": [
       "A U.S. patent issued March 31, 1970 describes a warehouse system in which one vehicle carries another between storage aisles. The stacker travels between the racks, lifts a load to the selected height and moves it into a bin. The transfer cart travels across aisle entrances and carries the stacker to the selected aisle.",
@@ -3013,7 +3013,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31d61640-a59b-3d88-9ace-9c53db17392a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
-      "verified": "2026-11-29T01:23:40.264835+00:00",
+      "verified": true,
       "id": "31d61640-a59b-3d88-9ace-9c53db17392a"
     }
   },
@@ -3025,7 +3025,7 @@
     "title": "A Camera That Turns as It Slides",
     "description": "A 1970 patent describes a film camera that slides on straight tracks and swivels with an adjustable guide, enabling it to keep facing the subject while recording different viewpoints.",
     "original": "1970-03-31",
-    "published": "2026-11-29",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/4a/4c/f2/c084dceaeab06f/US3503316.pdf",
     "paragraphs": [
       "A patent issued March 31, 1970 sets out a camera that turns as it travels along straight tracks. An adjustable guide keeps the lens facing the center of the subject, while a screen shifts relative to the film inside the camera.",
@@ -3042,7 +3042,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ad50ae6e-9a66-e99e-5420-1a46e975b873.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T08:27:08.345051+00:00",
+      "verified": true,
       "id": "ad50ae6e-9a66-e99e-5420-1a46e975b873"
     }
   },
@@ -3054,7 +3054,7 @@
     "title": "A Bridge Between Two Heights",
     "description": "Herbert Bottomley's patented machine and conveyor assembly solves the problem of moving workpieces between surfaces at different heights by introducing an intermediate rotating carrier that absorbs height differences while allowing simultaneous load and unload operations.",
     "original": "1970-03-24",
-    "published": "2026-11-29",
+    "published": "1970-03-24",
     "source": "https://patentimages.storage.googleapis.com/d7/41/46/eddf0966ee9d39/US3501870.pdf",
     "paragraphs": [
       "A United States patent issued March 24, 1970 sets out the machinery in this story. The grant describes a design, not a measurement of performance in a working plant.",
@@ -3076,7 +3076,7 @@
       "id": "2be4fe9f-2e36-7d90-62b3-29771238df4b",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2be4fe9f-2e36-7d90-62b3-29771238df4b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T05:19:32.375333+00:00"
+      "verified": true
     }
   },
   {
@@ -3087,7 +3087,7 @@
     "title": "Cómo una cinta transportadora pasaba las latas de costado",
     "description": "Una patente de 1970 describe cómo un relevo entre transportadores gira las latas cilíndricas para que puedan rodar hacia la etapa siguiente.",
     "original": "1970-03-24",
-    "published": "2026-11-29",
+    "published": "1970-03-24",
     "source": "https://patents.google.com/patent/US3502195A/en",
     "paragraphs": [
       "Una lata que avanza con la base por delante no puede seguir rodando en esa misma disposición. En una patente concedida el 24 de marzo de 1970, William R. Benner propuso una máquina para salvar ese desfase: recibir un recipiente cilíndrico por su base, sujetarlo durante el traspaso y entregarlo de costado para que pueda rodar hacia la etapa siguiente.",
@@ -3106,7 +3106,7 @@
     "title": "Antes de que una nave elija sus sensores",
     "description": "Un informe de marzo de 1970 para la NASA parte de las observaciones que una misión no tripulada necesitaría antes de escoger sus instrumentos.",
     "original": "1970-03-11",
-    "published": "2026-11-29",
+    "published": "1970-03-11",
     "source": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf",
     "paragraphs": [
       "Un informe de contratista fechado el 11 de marzo de 1970 y preparado para la NASA arranca con una pregunta que precede a la elección de una cámara o de cualquier otro instrumento: ¿qué necesita averiguar una nave espacial no tripulada?",
@@ -3124,7 +3124,7 @@
     "title": "When a Car Wash Brush Turns Back",
     "description": "A March 1970 patent uses the load on a car-wash brush to reverse it briefly as it meets a difficult front corner.",
     "original": "1970-03-03",
-    "published": "2026-11-29",
+    "published": "1970-03-03",
     "source": "https://patentimages.storage.googleapis.com/53/9d/0a/74e3d69aa3748d/US3497894.pdf",
     "paragraphs": [
       "A patent issued March 3, 1970 describes an automatic car-wash brush that reverses briefly when it meets a difficult front corner. The conveyor continues to move the car while the brush changes how it works against the surface.",
@@ -3142,7 +3142,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8407e380-eac6-fa27-a17d-a36d0c9f5746.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T08:58:16.809012+00:00",
+      "verified": true,
       "id": "8407e380-eac6-fa27-a17d-a36d0c9f5746"
     }
   },
@@ -3154,7 +3154,7 @@
     "title": "A Machine Against the Building Face",
     "description": "A March 1970 patent proposes a cable-suspended cleaning machine that adjusts different tools to windows, wall panels, beams and sills.",
     "original": "1970-03-03",
-    "published": "2026-11-29",
+    "published": "1970-03-03",
     "source": "https://patentimages.storage.googleapis.com/c8/01/5c/042a1972f81f8c/US3497902.pdf",
     "paragraphs": [
       "A patent issued March 3, 1970 describes a suspended machine for cleaning building façades. Its tools reach different surfaces of the building, including recessed glass and projecting beams, while a separate hoist moves it vertically.",
@@ -3170,7 +3170,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bcb75651-26ac-81a1-910f-c0f8767f4297.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml",
-      "verified": "2026-11-29T07:15:42.765086+00:00",
+      "verified": true,
       "id": "bcb75651-26ac-81a1-910f-c0f8767f4297"
     }
   },
@@ -3182,7 +3182,7 @@
     "title": "When a Tool Sends a Signal You Can Feel",
     "description": "A Radio Robot episode on Machine Senses, dated February 24, 1970, examining a tactile control system for operator-guided machine tools, as described in U.S. patent 3,497,668.",
     "original": "1970-02-24",
-    "published": "2026-11-29",
+    "published": "1970-02-24",
     "source": "https://patentimages.storage.googleapis.com/f9/52/98/02b56aa19300c1/US3497668.pdf",
     "paragraphs": [
       "A U.S. patent granted February 24, 1970 describes giving a machine-tool operator tactile information about the tool’s interaction with a workpiece while the operator watches its position. It describes a feedback concept, not a measured production outcome.",
@@ -3202,7 +3202,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a8a1005b-30cc-2985-8b1d-731448ab9ee1.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T15:26:06.433288+00:00",
+      "verified": true,
       "id": "a8a1005b-30cc-2985-8b1d-731448ab9ee1"
     }
   },
@@ -3214,7 +3214,7 @@
     "title": "When Print Uses More Than One Font",
     "description": "A historical radio documentary examining the patent for multifont character recognition, granted February 17, 1970, explaining how pooled electronic mask logic solved the font tolerance problem in optical reading machines.",
     "original": "1970-02-17",
-    "published": "2026-11-29",
+    "published": "1970-02-17",
     "source": "https://patentimages.storage.googleapis.com/10/ae/8d/09043468342b23/US3496542.pdf",
     "paragraphs": [
       "Optical character reading machines had long required separate electronic masks for each character variation they could recognize. A large printed numeral two and a small printed two were treated as fundamentally different characters, requiring additional patterns as more variants were included.",
@@ -3225,7 +3225,7 @@
       "id": "31e0cca7-c246-4361-e80c-4839bba2606a",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31e0cca7-c246-4361-e80c-4839bba2606a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T04:32:02.629921+00:00"
+      "verified": true
     }
   },
   {
@@ -3236,7 +3236,7 @@
     "title": "Putting a Speed Limit on the Yarn Guide",
     "description": "A January 1970 patent links the speed setting of a yarn winder to a mechanical limit on its back-and-forth guide.",
     "original": "1970-01-27",
-    "published": "2026-11-29",
+    "published": "1970-01-27",
     "source": "https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d051d/US3491960.pdf",
     "paragraphs": [
       "A patent issued January 27, 1970 describes a mechanical link that limits the speed of a yarn guide without imposing the same ceiling on the winding coil. The guide has to reverse at both ends of the package, even while the coil keeps turning.",
@@ -3253,7 +3253,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/711dd5d3-98fb-5fd5-35c0-c26ce8555422.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T09:02:40.723247+00:00",
+      "verified": true,
       "id": "711dd5d3-98fb-5fd5-35c0-c26ce8555422"
     }
   },
@@ -3265,7 +3265,7 @@
     "title": "Un solo brazo, dos formas de control",
     "description": "Una patente estadounidense de 1970 presenta un brazo protésico cuya mano y codo se controlan de maneras distintas.",
     "original": "1970-01-27",
-    "published": "2026-11-29",
+    "published": "1970-01-27",
     "source": "https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf",
     "paragraphs": [
       "Una patente estadounidense concedida el 27 de enero de 1970 describe un brazo protésico que combina el control eléctrico y el mecánico. Las señales de los músculos del hombro ordenan los movimientos de la mano, mientras que unas varillas mecánicas accionan el codo. La solicitud se presentó en febrero de 1967. La concesión no acredita un primer uso clínico ni verifica una mejora en el uso cotidiano.",
@@ -3282,7 +3282,7 @@
     "title": "One Arm, Two Kinds of Control",
     "description": "A 1970 United States patent illustrates a prosthetic arm whose hand and elbow use different kinds of control.",
     "original": "1970-01-27",
-    "published": "2026-11-29",
+    "published": "1970-01-27",
     "source": "https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf",
     "paragraphs": [
       "A United States patent issued January 27, 1970 describes a prosthetic arm that combines electrical and mechanical control. Signals from muscles at the shoulder command movements of the hand, while mechanical rods operate the elbow. The application was filed in February 1967. The grant does not establish a first clinical use or verify an improvement in everyday wear.",
@@ -3299,7 +3299,7 @@
     "title": "Cerrar una botella a la profundidad elegida",
     "description": "Una patente de 1970 describe cómo tomar varias muestras de agua en un mismo descenso.",
     "original": "1970-01-13",
-    "published": "2026-11-29",
+    "published": "1970-01-13",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012",
     "paragraphs": [
       "Una patente estadounidense concedida el 13 de enero de 1970 describe un instrumento para tomar varias muestras de agua durante un mismo descenso. Lleva varias botellas abiertas por ambos extremos en un solo soporte. Mientras el instrumento baja, el agua puede circular por las botellas que todavía no se han cerrado.",
@@ -3316,7 +3316,7 @@
     "title": "Closing a Bottle at Depth",
     "description": "A 1970 patent proposes collecting several water samples on one descent by closing bottles independently at selected depths.",
     "original": "1970-01-13",
-    "published": "2026-11-29",
+    "published": "1970-01-13",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012",
     "paragraphs": [
       "A U.S. patent issued January 13, 1970 describes a device that can collect more than one water sample during a descent. It carries several open-ended bottles on one holder. As the instrument descends, water can pass through bottles not yet closed.",
@@ -3326,7 +3326,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml",
-      "verified": "2026-11-29T03:25:03.763417+00:00",
+      "verified": true,
       "id": "43098d9a-bf99-dd15-bc11-e5e19ef61685"
     }
   },
@@ -3338,7 +3338,7 @@
     "title": "Keeping Yarn from Piling into Ridges",
     "description": "The Robot Cell examines Johnson and Smith's winding patent, which fixes ridge and pattern defects in yarn packages by deliberately shifting the ratio of spindle to guide speed as the parcel's diameter grows.",
     "original": "1970-01-13",
-    "published": "2026-11-29",
+    "published": "1970-01-13",
     "source": "https://patentimages.storage.googleapis.com/f9/e2/b1/7b7755274114fd/US3488938.pdf",
     "paragraphs": [
       "A patent issued January 13, 1970 describes changing the relationship between spindle speed and guide motion as a yarn package grows. It proposes ways to keep successive turns from repeatedly landing over the same path and building a ridge.",
@@ -3353,7 +3353,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/aeb31f85-6e00-576e-a732-f21450255980.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-29T10:14:47.380351+00:00",
+      "verified": true,
       "id": "aeb31f85-6e00-576e-a732-f21450255980"
     }
   },
@@ -3365,7 +3365,7 @@
     "title": "Reading Rain from a Distance",
     "description": "A January 1970 patent turns pressure from collected precipitation into an electrical reading a remote station could transmit or record.",
     "original": "1970-01-06",
-    "published": "2026-11-29",
+    "published": "1970-01-06",
     "source": "https://patentimages.storage.googleapis.com/2d/44/fb/dab8f87012f56f/US3487684.pdf",
     "paragraphs": [
       "A patent issued January 6, 1970 describes how to measure precipitation at a remote site. It separates the vessel that collects precipitation from the sensor that converts liquid pressure into an electrical reading.",
@@ -3381,7 +3381,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/de004201-ef97-e984-043d-720b4055b203.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-29T06:55:03.885025+00:00",
+      "verified": true,
       "id": "de004201-ef97-e984-043d-720b4055b203"
     }
   },
@@ -3479,7 +3479,7 @@
     "title": "Mapping Forests from Orbit",
     "description": "Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.",
     "original": "2025-09-29",
-    "published": "2026-11-28",
+    "published": "2025-09-29",
     "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
     "paragraphs": [
       "A picture of a forest from above shows the canopy. It tells you less about the vegetation underneath. A Sydney-led project aims to test whether a laser sensor small enough for a satellite can help fill in that part of the picture.",
@@ -3491,7 +3491,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-28T22:44:02.960195+00:00",
+      "verified": true,
       "id": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0"
     }
   },
@@ -3503,7 +3503,7 @@
     "title": "What Whales Do When a Research Drone Flies Over",
     "description": "A 2024 study looked at visible reactions to research drones in two groups of killer whales, and found few under the conditions studied.",
     "original": "2024-10-12",
-    "published": "2026-11-28",
+    "published": "2024-10-12",
     "source": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf",
     "paragraphs": [
       "A drone can collect breath samples from killer whales without bringing the research boat as close. But the aircraft is still near a wild animal. A study published online in Marine Mammal Science on October 12, 2024 examined what the whales did while researchers flew overhead.",
@@ -3514,7 +3514,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml",
-      "verified": "2026-11-28T22:56:16.378908+00:00",
+      "verified": true,
       "id": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a"
     }
   },
@@ -3526,7 +3526,7 @@
     "title": "Programming the First Cut",
     "description": "An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.",
     "original": "1970-10-05",
-    "published": "2026-11-28",
+    "published": "1970-10-05",
     "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
     "paragraphs": [
       "A drawing tells a machinist what the finished part should look like. It doesn't tell the lathe how to make the first rough cut. An October 1970 abstract in the Journal of the Japan Society of Mechanical Engineers describes a computer program designed to help make that decision for a specific operation: lengthwise rough turning.",
@@ -3537,7 +3537,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-28T22:52:26.294460+00:00",
+      "verified": true,
       "id": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1"
     }
   },
@@ -3549,7 +3549,7 @@
     "title": "From a clay car to a press die",
     "description": "September 5, 1970: A Toyota engineer traces how a car design travels from clay models and drawings to the tools that will shape sheet metal.",
     "original": "1970-09-05",
-    "published": "2026-11-28",
+    "published": "1970-09-05",
     "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf",
     "paragraphs": [
       "A car’s body begins with sketches and a clay model. The tools that will eventually shape the sheet metal have to carry that idea into the factory. A September 1970 report from a Toyota engineer follows the long chain between the two.",
@@ -3559,7 +3559,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-28T22:11:31.906213+00:00",
+      "verified": true,
       "id": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655"
     }
   },
@@ -3571,7 +3571,7 @@
     "title": "The Sorter That Can Wait",
     "description": "A 1970 design lets a component sorter prepare its next part without getting in the way of a test already under way.",
     "original": "1970-08-25",
-    "published": "2026-11-28",
+    "published": "1970-08-25",
     "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
     "paragraphs": [
       "A patent issued on August 25, 1970 describes a sorter that tests small components before sending them to the proper receptacle. It tackles a problem that does not go away simply by making the transfer arm move faster: different tests can take different amounts of time.",
@@ -3589,7 +3589,7 @@
     "title": "A Rolling Mill Drive Designed to Be Repaired in Pieces",
     "description": "A Hitachi engineering report describes standard, interchangeable motor-control units for rolling mills, distinct from tests intended to reduce faults.",
     "original": "1970-07-25",
-    "published": "2026-11-28",
+    "published": "1970-07-25",
     "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
     "paragraphs": [
       "A rolling mill needs more from its motor controls than accurate speed. It also needs a way to get back to work if the controls fail. In a July 1970 engineering report, Hitachi’s authors treated those as separate problems and designed their controls around both.",
@@ -3601,7 +3601,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": "2026-11-28T20:59:06.773338+00:00",
+      "verified": true,
       "id": "1b3b3274-0114-2a49-5492-fbd56bc28f5f"
     }
   },
@@ -3613,7 +3613,7 @@
     "title": "Una sala para supervisar varios túneles de carretera",
     "description": "25 de junio de 1970. Un informe describe cómo el personal puede seguir varios túneles desde una sala mientras algunos equipos responden de forma local. No mide resultados de seguridad ni de carga de trabajo.",
     "original": "1970-06-25",
-    "published": "2026-11-28",
+    "published": "1970-06-25",
     "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
     "paragraphs": [
       "En un informe de ingeniería de 1970 sobre un tramo de autopista, varios túneles compartían una sala de control aunque no todos necesitaban los mismos equipos. Algunos requerían ventilación mecánica; otros no. Desde la sala, el personal tenía que seguir lo que ocurría en el conjunto y saber a qué túnel correspondía cada señal.",
@@ -3624,7 +3624,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/87c625fe-ca92-ecfd-2636-b1cf90487293.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/es/feed.xml",
-      "verified": "2026-11-28T19:39:43.533460+00:00",
+      "verified": true,
       "id": "87c625fe-ca92-ecfd-2636-b1cf90487293"
     }
   },
@@ -3636,7 +3636,7 @@
     "title": "Watching several road tunnels from one room",
     "description": "June 25, 1970: An engineering report describes how a control room gave crews a shared view of conditions in several road tunnels while some equipment responded locally.",
     "original": "1970-06-25",
-    "published": "2026-11-28",
+    "published": "1970-06-25",
     "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
     "paragraphs": [
       "In a 1970 engineering report on a stretch of expressway, several road tunnels shared a control room even though they did not all need the same equipment. Some needed powered ventilation; others did not. The central room had to show staff both what was happening across the route and which tunnel each signal came from.",
@@ -3647,7 +3647,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml",
-      "verified": "2026-11-28T19:28:21.522841+00:00",
+      "verified": true,
       "id": "1e1642cd-9e0f-f422-24c9-03907e39b014"
     }
   },
@@ -3659,7 +3659,7 @@
     "title": "Putting a Part Right Side Up",
     "description": "A March 31, 1970 patent describes a transfer machine that checks whether a part is upside down, then aligns it for the next station.",
     "original": "1970-03-31",
-    "published": "2026-11-28",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf",
     "paragraphs": [
       "A part arriving upside down needs a different correction from one that is right side up but turned the wrong way. George Devol’s March 31, 1970 patent describes a transfer apparatus that treats those as separate problems.",
@@ -3669,7 +3669,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-28T22:25:28.551231+00:00",
+      "verified": true,
       "id": "dff122b4-9c17-777e-a2d5-160e1558774a"
     }
   },
@@ -3681,7 +3681,7 @@
     "title": "A Crane That Reads a Punched Card",
     "description": "A 1970 patent describes a stacker crane that uses punched cards to store one load and retrieve another on the same trip.",
     "original": "1970-03-31",
-    "published": "2026-11-28",
+    "published": "1970-03-31",
     "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
     "paragraphs": [
       "A March 31, 1970 patent describes a warehouse crane that can store one load and retrieve another on the same trip. An operator issues orders from a fixed station with punched cards. One reader accepts the storage order; another accepts the retrieval order.",
@@ -3691,7 +3691,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
-      "verified": "2026-11-28T23:05:04.967062+00:00",
+      "verified": true,
       "id": "5e04c25e-bee3-8e70-a438-c07e04829545"
     }
   },
@@ -3703,7 +3703,7 @@
     "title": "How a Conveyor Handed Off Cans Sideways",
     "description": "A 1970 patent describes how a conveyor handoff turns cylindrical cans so they can roll toward the next stage.",
     "original": "1970-03-24",
-    "published": "2026-11-28",
+    "published": "1970-03-24",
     "source": "https://patents.google.com/patent/US3502195A/en",
     "paragraphs": [
       "A can that travels closed end first cannot roll onward in that same arrangement. In a patent issued March 24, 1970, William R. Benner proposed a machine to bridge that gap: receive a cylindrical container end first, hold it during the transfer, and deliver it sideways so it can roll to the next stage.",
@@ -3715,7 +3715,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": "2026-11-28T21:34:15.233221+00:00",
+      "verified": true,
       "id": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765"
     }
   },
@@ -3727,7 +3727,7 @@
     "title": "Before a Spacecraft Picks Its Sensors",
     "description": "A March 1970 report for NASA starts with the observations an unmanned mission would need before choosing instruments.",
     "original": "1970-03-11",
-    "published": "2026-11-28",
+    "published": "1970-03-11",
     "source": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf",
     "paragraphs": [
       "A March 11, 1970 contractor report prepared for NASA starts with a question that comes before the choice of a camera or other instrument: What does an unmanned spacecraft need to find out?",
@@ -3738,7 +3738,7 @@
     "audio": {
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": "2026-11-28T23:15:28.836437+00:00",
+      "verified": true,
       "id": "804287f5-3312-3b8b-943f-2cc565ad9764"
     }
   },
@@ -3750,7 +3750,7 @@
     "title": "Estanterías fuera del alcance de la grúa principal",
     "description": "Una patente de 1970 propone un equipo dirigido por una persona para alcanzar estanterías que quedan fuera del alcance de la grúa principal.",
     "original": "1970-02-10",
-    "published": "2026-11-28",
+    "published": "1970-02-10",
     "source": "https://patents.google.com/patent/US3494488A/en",
     "paragraphs": [
       "Una patente estadounidense propone aprovechar una franja de un edificio industrial que queda dentro de sus paredes, pero fuera del alcance de la grúa principal. Los soportes de los carriles de la grúa pueden dejar espacio junto a la pared. El inventor propone colocar allí estanterías para piezas largas y atenderlas con un equipo distinto.",
