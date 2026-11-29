@@ -205,6 +205,19 @@
    "feed": "shows/autonomous-surface-vessels/feed.xml",
    "items": [
     {
+     "audio": "audio/0b929da5-db4c-b736-5d65-f9eab17ec2fc.mp3",
+     "audio_bytes": 3147902,
+     "audio_sha256": "0b929da5db4cb7365d65f9eab17ec2fcc66a648410535dd95203fc4c59d7aa4b",
+     "event_id": "autonomous-surface-vessels-the-next-step-for-autonomous-ships-2026-11-23",
+     "guid": "0b929da5-db4c-b736-5d65-f9eab17ec2fc",
+     "locale": "en-us",
+     "source_ids": [
+      "81828e8b733656ba86ad4e4ede6b23869533c87b9d5331f856ecbda87b2226d7",
+      "95cf5045f7b97136da34bc186075fa7d2f47931e9317050ebe3d470b8823ff51"
+     ],
+     "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23817.htm"
+    },
+    {
      "audio": "audio/30042fea-19d2-02a7-b52e-be509196a6bc.mp3",
      "audio_bytes": 2612914,
      "audio_sha256": "30042fea19d202a7b52ebe509196a6bc40138b256a95e57fe019fa3b156d6991",
