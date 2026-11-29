@@ -2211,6 +2211,18 @@
    "feed": "shows/the-automated-port/feed.xml",
    "items": [
     {
+     "audio": "audio/9b32bcfb-b550-4aea-5bea-944141e42347.mp3",
+     "audio_bytes": 2573417,
+     "audio_sha256": "9b32bcfbb5504aea5bea944141e42347c1258877873b0d51cfd5f44526d1ff87",
+     "event_id": "the-automated-port-how-a-container-changed-cranes-at-the-dock-1970-12-01",
+     "guid": "9b32bcfb-b550-4aea-5bea-944141e42347",
+     "locale": "en-us",
+     "source_ids": [
+      "b363842fa24f39fc2b27073db9f91d420554cf32ae322e49cd9b8ffdd4ee3a98"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/6e/d6/f6/55ba40d6958c75/US3543952.pdf"
+    },
+    {
      "audio": "audio/d15a95f7-c0f3-5e3f-be8f-6e522782e5ae.mp3",
      "audio_bytes": 2178237,
      "audio_sha256": "d15a95f7c0f35e3fbe8f6e522782e5ae3ccd1ebfb79c36c1ac04149558532cf1",
