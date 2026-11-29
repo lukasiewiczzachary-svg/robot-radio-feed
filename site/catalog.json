@@ -840,6 +840,23 @@
   },
   {
     "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "document-feeding-1970-04-14",
+    "lang": "es",
+    "title": "Una hoja a la vez",
+    "description": "Una patente de abril de 1970 describe un alimentador de documentos que aplica más fuerza al principio y la reduce para que la siguiente hoja no se mueva antes de tiempo.",
+    "original": "1970-04-14",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 14 de abril de 1970 describe un mecanismo para sacar de una pila hojas, tarjetas, cartas o folletos de uno en uno. En el ejemplo, el mecanismo toma el documento de abajo y lo hace avanzar por el canto sobre una placa de apoyo. Las ruedas motrices están debajo de la placa, no encima de la pila.",
+      "Las ruedas giran de forma sincronizada y llevan zapatas de alta fricción que sobresalen por aberturas de la placa. Al comienzo, varias zapatas tocan el documento a la vez, cuando más fuerza hace falta para moverlo. A medida que el documento avanza, las zapatas pierden el contacto una tras otra y la fuerza disminuye.",
+      "Con esta secuencia, el diseño busca terminar de sacar un documento antes de mover el siguiente, aunque las ruedas sigan girando. La patente explica el mecanismo y el problema que busca resolver. No establece una velocidad de producción ni una tasa medida de alimentación doble."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "document-feeding-1970-04-14",
     "lang": "en",
