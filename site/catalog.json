@@ -461,6 +461,23 @@
   },
   {
     "show": "agricultural-robotics",
+    "show_name": "Robótica agrícola",
+    "key": "greenhouse-watering-circuit-1970-08-18",
+    "lang": "es",
+    "title": "Un invernadero que riega por turnos",
+    "description": "Una patente de 1970 propone un controlador que recorre los circuitos de riego y cambia entre programas preestablecidos.",
+    "original": "1970-08-18",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 18 de agosto de 1970 describe un controlador central que recorre en orden los circuitos de riego de un invernadero. Cada sector puede tener su propia válvula. Un temporizador y un interruptor paso a paso determinan cuándo pasa el controlador de un circuito al siguiente.",
+      "El operador puede decidir de antemano qué válvulas se abrirán en un programa de riego y cuáles lo harán en otro. El controlador puede cambiar de programa entre ciclos, sin que nadie tenga que recorrer el invernadero para reajustar cada válvula.",
+      "La propuesta sirve para coordinar el riego. El temporizador permite dejar la válvula cerrada durante una parte del paso, por lo que el intervalo entre circuitos no tiene por qué coincidir con el tiempo de riego. El operador puede tener en cuenta el efecto de un inyector de fertilizante si lo utiliza. La patente no describe una medición directa de la humedad de cada maceta ni presenta pruebas de que el programa mejore el rendimiento de los cultivos."
+    ],
+    "audio": null
+  },
+  {
+    "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "greenhouse-watering-circuit-1970-08-18",
     "lang": "en",
