@@ -253,6 +253,18 @@
    "feed": "shows/care-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/5a331356-dacf-1e5d-3ccb-e4ef4105e9c7.mp3",
+     "audio_bytes": 2709672,
+     "audio_sha256": "5a331356dacf1e5d3ccbe4ef4105e9c748081c230106febebb64cfa2a2f92f7e",
+     "event_id": "care-at-home-a-wheelchair-route-to-the-gate-2026-11-16",
+     "guid": "5a331356-dacf-1e5d-3ccb-e4ef4105e9c7",
+     "locale": "en-us",
+     "source_ids": [
+      "f99b984ab347bf1d89d984a8c2fa8cc8f7d30c70889549e15d0678d3a192c159"
+     ],
+     "source_url": "https://newsroom.flughafen-zuerich.ch/en/zurich-airport-ltd-tests-self-driving-wheelchairs/"
+    },
+    {
      "audio": "audio/31b8f595-d441-eada-6457-34344968f488.mp3",
      "audio_bytes": 2470390,
      "audio_sha256": "31b8f595d441eada645734344968f488331be95de39ba94b4c9920515598ebb2",
