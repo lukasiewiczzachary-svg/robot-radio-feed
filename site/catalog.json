@@ -1555,7 +1555,12 @@
       "There are ways to adjust the instrument in the patent as well. The position of the sensing unit relative to the vessel changes its pressure input. The coil can also be adjusted in relation to the bellows inside the canister. The reason for those provisions is that the electrical reading has to make sense for the configuration in which the unit is installed. In operation, the job is not to move the coil back and forth to take each reading. It is the motion of the core in relation to the coil that represents the change at the sensor.",
       "The point of this proposal is not that every weather station can be left alone, or that the patent proves a particular accuracy in wind and snow. It is that collection, measurement and reporting no longer have to happen in the same part of the instrument. The collecting vessel receives the precipitation. The pressure sensor translates the result into a change an electrical circuit can use. A transmitter or recorder can take the reading from there. That gives someone a way to observe changes without standing next to the container, while the instrument itself remains where the weather is happening."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/de004201-ef97-e984-043d-720b4055b203.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T06:55:03.885025+00:00",
+      "id": "de004201-ef97-e984-043d-720b4055b203"
+    }
   },
   {
     "show": "robot-foundation-models",
