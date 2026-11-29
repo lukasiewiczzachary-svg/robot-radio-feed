@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/7ec5cc83-ca6c-c103-b911-de05c41e4ceb.mp3",
+     "audio_bytes": 3065564,
+     "audio_sha256": "7ec5cc83ca6cc103b911de05c41e4ceb453645ee59fde970c634ccc1d4831e96",
+     "event_id": "agricultural-robotics-catching-fruit-closer-to-the-branch-1970-12-01",
+     "guid": "7ec5cc83-ca6c-c103-b911-de05c41e4ceb",
+     "locale": "en-us",
+     "source_ids": [
+      "a5979c47b2324cfe0170272f048406902876f8a6bb947dc3ff1e1d1de6d93d4b"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/2a/7d/ed/82ab1f2f6d591b/US3543486.pdf"
+    },
+    {
      "audio": "audio/a11900ac-3248-a531-3d6e-fe89515903e7.mp3",
      "audio_bytes": 2556281,
      "audio_sha256": "a11900ac3248a5313d6efe89515903e78252156712c40c775ba6dde3aa795f3c",
