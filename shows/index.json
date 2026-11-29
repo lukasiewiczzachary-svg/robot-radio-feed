@@ -1303,6 +1303,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/7eb7ecf5-ba4a-2f69-ee0a-dc227db6fabe.mp3",
+     "audio_bytes": 2414175,
+     "audio_sha256": "7eb7ecf5ba4a2f69ee0adc227db6fabe330fc93c50e6638b50f9e738925bc894",
+     "event_id": "planetary-rovers-when-curiosity-came-back-into-contact-2023-11-29",
+     "guid": "7eb7ecf5-ba4a-2f69-ee0a-dc227db6fabe",
+     "locale": "en-us",
+     "source_ids": [
+      "dbbdde4c60c9df94fc6c56826e710b2aa268a583d48dab800f9c9dd34cd0d95e"
+     ],
+     "source_url": "https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-conjunction-2023/"
+    },
+    {
      "audio": "audio/0bd5a085-64f1-26c7-ce42-0036f7db0e89.mp3",
      "audio_bytes": 2126619,
      "audio_sha256": "0bd5a08564f126c7ce420036f7db0e8975c6922a80cb943a4dfa83dde23d621b",
