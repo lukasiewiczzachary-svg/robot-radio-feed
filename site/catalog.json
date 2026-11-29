@@ -861,7 +861,12 @@
       "The patent shows drawings of this machine and describes three different arrangements of how to build it. In one version, there are two separate pallet tables side by side, so one can be unloading while the other is loading. Each transfer hand works with its own conveyor belt and its own pallet station.",
       "This is a proposed design - an inventor showing how he thinks the work could be organized more cleverly than before. No claim is made that factories have adopted it or that it has been proven in the field."
     ],
-    "audio": null
+    "audio": {
+      "id": "76cd7690-05d6-d5f5-1fc2-783feca6bf24",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76cd7690-05d6-d5f5-1fc2-783feca6bf24.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T05:19:32.561475+00:00"
+    }
   },
   {
     "show": "machine-senses",
@@ -1135,7 +1140,12 @@
       "The control systems needed are simpler too. Because the transfer arms operate at a single fixed height, only one height setting is required for their operative position. The various heights of the machine work station are handled by the geometry and motion of the intermediate carrier alone.",
       "This design represents a bridge between two worlds of different heights. By accepting that the machine and conveyor exist at their natural levels and placing a simple rotating mechanism between them, the proposal shows how a carrier could connect these stations without putting the same height-changing step into the transfer device. The document gives a layout, not a measurement of factory performance."
     ],
-    "audio": null
+    "audio": {
+      "id": "2be4fe9f-2e36-7d90-62b3-29771238df4b",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2be4fe9f-2e36-7d90-62b3-29771238df4b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T05:19:32.375333+00:00"
+    }
   },
   {
     "show": "pick-pack-sort",
