@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/e235d9f2-69c3-db28-2471-f5b5520e1439.mp3",
+     "audio_bytes": 2502155,
+     "audio_sha256": "e235d9f269c3db282471f5b5520e14396597607b8524c423986e016f0b09dff5",
+     "event_id": "agricultural-robotics-hedgerow-picking-machine-1970-11-03",
+     "guid": "e235d9f2-69c3-db28-2471-f5b5520e1439",
+     "locale": "en-us",
+     "source_ids": [
+      "924b3ddb58ea4ded5f319ea3e152c377408882dd826b7d2fe3314fb931f2b112"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/f7/ca/d4/45a8f10cfa72a6/US3537236.pdf"
+    },
+    {
      "audio": "audio/7a419d87-bfa1-d6ef-f7c1-945226972b9f.mp3",
      "audio_bytes": 2181372,
      "audio_sha256": "7a419d87bfa1d6eff7c1945226972b9f4fef3860bef60276af0dd56f3655d9ba",
