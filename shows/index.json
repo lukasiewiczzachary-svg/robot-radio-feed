@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/51181eee-880e-c722-74fa-d996ac8ee0de.mp3",
+     "audio_bytes": 2478749,
+     "audio_sha256": "51181eee880ec72274fad996ac8ee0de711b792dda5d9ed40040800e102c5cf6",
+     "event_id": "agricultural-robotics-wood-controls-a-water-valve-1970-05-19",
+     "guid": "51181eee-880e-c722-74fa-d996ac8ee0de",
+     "locale": "en-us",
+     "source_ids": [
+      "8012ff6815c99ed707788b811ab955f91ce09323a46c2540394d4409f302a1d7"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/fa/ae/1c/4388f94685d4fc/US3512712.pdf"
+    },
+    {
      "audio": "audio/e235d9f2-69c3-db28-2471-f5b5520e1439.mp3",
      "audio_bytes": 2502155,
      "audio_sha256": "e235d9f269c3db282471f5b5520e14396597607b8524c423986e016f0b09dff5",
