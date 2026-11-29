@@ -989,6 +989,19 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/beaa1ac9-29b3-9e41-9184-621dd4139116.mp3",
+     "audio_bytes": 3154172,
+     "audio_sha256": "beaa1ac929b39e419184621dd41391168aa02ac11c2f4b5044aff61e9321f5a2",
+     "event_id": "permission-to-operate-a-city-road-trial-starts-with-one-car-2026-11-29",
+     "guid": "beaa1ac9-29b3-9e41-9184-621dd4139116",
+     "locale": "en-us",
+     "source_ids": [
+      "27408c04397f33926aef6d6936d31d7349bd2bf13279408a65717b0e34086f21",
+      "869d40f5badb67794e7fdf68c595a2d6ad48845d37f175afc57105f1520508e4"
+     ],
+     "source_url": "https://www.koreatimes.co.kr/business/companies/20261129/gwangju-to-launch-real-road-autonomous-car-trial"
+    },
+    {
      "audio": "audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3",
      "audio_bytes": 2140620,
      "audio_sha256": "a23b373a5b6dbdba8c9295b4570d10b74a6eb827041655329617ef19d2976ec3",
