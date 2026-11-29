@@ -58,6 +58,23 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "chilton-temperature-testing-1970-05-12",
+    "lang": "en",
+    "title": "Test the Part, Not the Conveyor",
+    "description": "A 1970 patent proposes testing small electrical components at different temperatures without heating or cooling the whole conveyor.",
+    "original": "1970-05-12",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369",
+    "paragraphs": [
+      "A U.S. patent issued May 12, 1970 describes an automatic tester for small electronic components such as diodes. A component can be tested under several conditions as the machine carries it forward. The idea is to heat or cool an individual part while it is being tested rather than make the whole conveyor change temperature.",
+      "The system lays out transport and test contacts as different jobs. The transport advances parts through stations. Electrical contacts make the connection needed for a measurement. The example uses diodes, but the patent describes a way of handling and testing small parts more generally.",
+      "That difference matters when looking at a line that has to sort parts based on measurements, rather than merely route them by size or destination. The patent describes a proposed arrangement and a way to order the work. It does not establish how many parts a factory processed per hour or that any particular factory installed it."
+    ],
+    "audio": null
+  },
+  {
     "show": "recovery-machines",
     "show_name": "Recovery Machines",
     "key": "rancho-wheelchair-controls-1970-03-31",
