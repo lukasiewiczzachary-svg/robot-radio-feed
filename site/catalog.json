@@ -217,6 +217,40 @@
     "audio": null
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "nasa-error-correction-1977-04-15",
+    "lang": "en",
+    "title": "When a Robot Notices Its Guess Was Wrong",
+    "description": "A 1977 report proposes a learning system that compares what a robot expects an action to do with what its sensors report afterward.",
+    "original": "1977-04-15",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf",
+    "paragraphs": [
+      "An April 15, 1977 report describes a way for a robot to learn from the gap between an expected result and what its sensors actually report. The designer supplies categories of outcomes for known actions and the patterns that indicate them. The robot can then compare its own expectation with observations made during a task.",
+      "The report treats that comparison as useful even when the expected result occurs. A previously unfamiliar pattern can be associated with a known outcome. If the experience does not fit the prediction, the same comparison can help identify an error while a plan is being carried out.",
+      "The authors describe a model under implementation, not a completed system proven across real operations. Their argument is that recognizing whether an action worked can give a robot a basis for acquiring knowledge and choosing what to do after a mismatch."
+    ],
+    "audio": null
+  },
+  {
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "nasa-teleoperator-hand-controller-1973-06-25",
+    "lang": "en",
+    "title": "A Hand Controller That Lets the Operator Point",
+    "description": "A 1973 report describes a prototype hand controller intended to give an operator a more direct way to guide a remote manipulator.",
+    "original": "1973-06-25",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf",
+    "paragraphs": [
+      "A June 25, 1973 report describes a prototype hand controller for a remote manipulator. The designers were trying to match the operator’s hand movements to the work being done at the far end. They developed a controller with three axes arranged around the wrist rather than in front of the handle.",
+      "The report compares this approach with using a switch for each actuator or using a joystick to guide the tool tip. Those choices give the person different things to think about. With separate switches, the person commands individual movements. A tip-oriented interface starts with what the tool at the other end is supposed to do.",
+      "The researchers describe a prototype, the control laws and possible applications. The report establishes a design and a way to explore it. It does not establish that the controller has flown, or that one interface will be the best choice for every job."
+    ],
+    "audio": null
+  },
+  {
     "show": "subsea-infrastructure-robotics",
     "show_name": "Robótica de infraestructura submarina",
     "key": "westinghouse-docking-1970-12-29",
