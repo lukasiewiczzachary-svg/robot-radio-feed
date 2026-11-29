@@ -549,6 +549,30 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "catching-light-from-a-moving-tube-1970-12-01",
+    "lang": "en",
+    "title": "Catching Light from a Moving Tube",
+    "description": "A 1970 optical reader measures moving glass tubes by pairing a timing beam with a circuit that captures and holds the useful peak in transmitted light.",
+    "original": "1970-12-01",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/c1/ff/51/eb3c81eda17448/US3544225.pdf",
+    "paragraphs": [
+      "A patent issued December 1, 1970 describes an instrument that reads through glass tubes without stopping them. A separate timing beam marks each tube and a peak holding circuit gives the meter time to read the useful part of the signal.",
+      "A light detector can see a moving glass tube without seeing the part of the tube that matters. The front edge of the opening around the tube lets stray light through. So does the back edge. In between, the curved glass can steer the measuring beam away from the detector. A patent issued December 1, 1970 describes a way to use the brief moment when the tube is centered. It takes the strongest reading in that part of the passage, holds it for a meter, and clears it for the next tube.",
+      "The machine brings a succession of glass tubes past the same lamp and detector. The tubes sit upright in a rack. Near the bottom of the rack, openings expose the lower portions of the tubes to the measuring beam. The rack follows a loop past the reading station. That gives each position another turn in front of the same optics instead of giving every tube a lamp and detector of its own. The tubes keep moving through the beam. The challenge is to decide when the detector is seeing the light path through the tube rather than the edges around it.",
+      "A glass tube does not behave like a window with flat, parallel faces. When a beam meets the curved part on one side, the walls can bend the light enough that it misses the detector. Near the middle of the tube, the beam meets surfaces that are nearly parallel. In the arrangement shown, the beam then reaches the detector. As the tube moves a little farther, the glass can bend the beam away again. The shape that complicates the reading also helps define a distinct peak near the center.",
+      "The patent's drawing of the detector output shows three peaks. The first is stray light as one edge of the rack opening comes into line. The next comes from the centered tube. The last is stray light from the gap at the other edge. Those peaks do not tell the same story. Only the middle one represents the intended path through the glass and its contents. Looking for the largest signal over the entire passage would not tell the instrument whether the beam actually crossed the tube the way the designers intended.",
+      "The extra clue comes from a separate light beam. The rack has locating holes as well as the openings used for measurement. A second lamp and detector are set up so that a locating hole gives a pulse when it passes between them. That pulse serves as a timing mark. It brings the peak reading circuit into operation near the part of the passage the designers want. The two beams have distinct duties. One makes the measurement; the other tells the electronics when the rack is in the right position to make it.",
+      "That division matters because the timing mark alone is not the reading. The measuring detector still sends a changing signal as the glass moves through its beam. Amplifiers pass the measuring signal to a capacitor during the reading period. As the useful signal rises, the capacitor stores a corresponding voltage. This is the most useful part of the arrangement. The system need not command a meter to look at the exact instant of the peak. The brief peak leaves a voltage the meter can read after that instant has passed.",
+      "The drawings show the sequence from another point of view. Watch the measuring signal first, then the voltage held on the capacitor. The measuring signal rises and falls again, but the stored voltage holds the peak long enough for the meter to read it. A feedback signal from the readout then clears the stored value. Without that reset, a strong peak left over from one tube could mask a weaker one on the next pass. Reading and resetting are separate parts of the cycle, just like finding the right position and measuring the light.",
+      "There is an older alternative in the background of the patent. A flat sided sample holder makes the light path more predictable, but the inventors describe that kind of holder as more costly. They also discuss how readings can change when a round tube is turned and its glass walls are not perfectly concentric. Their proposal uses the focusing behavior of a round tube instead of assuming that every point along its curved wall is equally useful. It does not say that a round tube has stopped bending light. It uses the change in that bending as the rack moves.",
+      "The digital meter is a readout for the amplitude the circuit kept. The patent describes a method of reading a signal, not a table of verified measurement errors or operating speeds. The part to remember is how the mechanical motion and electrical reading are tied together. A locating hole says where to look. The measuring beam supplies the value. The capacitor holds the peak until it is read. The reset leaves the circuit ready for the next tube. Each of those steps solves a different problem, though the rack can keep moving through all of them."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "hedgerow-picking-machine-1970-11-03",
