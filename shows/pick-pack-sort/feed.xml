@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg</url><title>Pick, Pack, Sort</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>Feeding a Book One Fold at a Time</title>
+<description>Archival Robot Radio segment dated August 4, 1970, covering US Patent 3,522,943, Kermit E. Swanson's signature feeder for a bookbinding gathering machine, assigned to R. R. Donnelley &amp; Sons Company.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>383</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf</link>
+<guid isPermaLink="false">58eb961e-5e8a-1753-bf54-be36ea2dceb0</guid>
+<pubDate>Sun, 29 Nov 2026 13:13:29 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3" length="3060549" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a Collator Remembers a Bad Book</title>
 <description>Robot Radio archival coverage, August 25, 1970: US Patent 3,525,516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.</description>
 <itunes:author>Robot Radio</itunes:author>

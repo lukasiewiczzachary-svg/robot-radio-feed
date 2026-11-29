@@ -1005,6 +1005,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3",
+     "audio_bytes": 3060549,
+     "audio_sha256": "58eb961e5e8a1753bf54be36ea2dceb0704498baf2cbc06f5cd30489725ec942",
+     "event_id": "pick-pack-sort-feeding-a-book-one-fold-at-a-time-1970-08-04",
+     "guid": "58eb961e-5e8a-1753-bf54-be36ea2dceb0",
+     "locale": "en-us",
+     "source_ids": [
+      "08c9042664a9d7cd3b6fd07ac67f25899094cfe7cf2c7337ae16b72c827339f2"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf"
+    },
+    {
      "audio": "audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3",
      "audio_bytes": 2826492,
      "audio_sha256": "66bc7ce77ba16e43a0dbe7e599b0a097ca0e97a6fd344de1608776756282bebb",
