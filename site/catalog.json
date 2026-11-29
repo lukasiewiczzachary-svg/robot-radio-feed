@@ -118,6 +118,23 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "photoelectric-bottle-shape-1970-09-15",
+    "lang": "en",
+    "title": "What a Bottle’s Shadow Can Tell You",
+    "description": "A 1970 patent puts paired light sensors on either side of the expected edge to check the shape of a rotating bottle.",
+    "original": "1970-09-15",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169",
+    "paragraphs": [
+      "A U.S. patent issued September 15, 1970 describes an inspection station that uses the edge of a bottle’s shadow to check its shape. A conveyor brings glassware in single file. At the station, a belt rotates each bottle around its upright axis while a beam of light projects its profile onto an array of sensors.",
+      "Each pair of sensors straddles the position of an acceptable edge. As the bottle turns, an edge that moves too far inward or outward can change one of the sensor signals. The distance between the sensors sets the permitted amount of deviation at that point.",
+      "The patent shows how that signal could operate an indicator or a reject gate. It is a proposal for gauging external shape, not proof of a production installation or a machine that detects every defect inside a bottle."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "hops-picker-1970-09-08",
