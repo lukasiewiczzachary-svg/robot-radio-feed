@@ -231,7 +231,12 @@
       "The report treats that comparison as useful even when the expected result occurs. A previously unfamiliar pattern can be associated with a known outcome. If the experience does not fit the prediction, the same comparison can help identify an error while a plan is being carried out.",
       "The authors describe a model under implementation, not a completed system proven across real operations. Their argument is that recognizing whether an action worked can give a robot a basis for acquiring knowledge and choosing what to do after a mismatch."
     ],
-    "audio": null
+    "audio": {
+      "id": "76722210-3aa6-a411-1830-854e195f7d8a",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T03:38:12.903645+00:00"
+    }
   },
   {
     "show": "remote-hands",
@@ -248,7 +253,12 @@
       "The report compares this approach with using a switch for each actuator or using a joystick to guide the tool tip. Those choices give the person different things to think about. With separate switches, the person commands individual movements. A tip-oriented interface starts with what the tool at the other end is supposed to do.",
       "The researchers describe a prototype, the control laws and possible applications. The report establishes a design and a way to explore it. It does not establish that the controller has flown, or that one interface will be the best choice for every job."
     ],
-    "audio": null
+    "audio": {
+      "id": "f483554b-41c8-7ba2-bba1-4121af51c759",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f483554b-41c8-7ba2-bba1-4121af51c759.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml",
+      "verified": "2026-11-29T03:38:12.810087+00:00"
+    }
   },
   {
     "show": "subsea-infrastructure-robotics",
