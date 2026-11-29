@@ -1893,6 +1893,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/4b0a2712-a0ba-77df-74d2-76f34e864124.mp3",
+     "audio_bytes": 2681460,
+     "audio_sha256": "4b0a2712a0ba77df74d276f34e86412433fa2ca5479ad6fb19b4b6566a251159",
+     "event_id": "the-robot-cell-forming-a-bottle-in-one-mold-1970-09-15",
+     "guid": "4b0a2712-a0ba-77df-74d2-76f34e864124",
+     "locale": "en-us",
+     "source_ids": [
+      "d371e07517e429cf27fac8883b37c3194fd1f2ebc66746e1fd1681976fcf5a6e"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/fe/2c/dc/2a34e5379cab2b/US3528793.pdf"
+    },
+    {
      "audio": "audio/69696186-ba23-8cee-be5c-c168db5e3887.mp3",
      "audio_bytes": 2702149,
      "audio_sha256": "69696186ba238ceebe5cc168db5e3887a52af4ba5ffd7b283ef14975d5a46e9d",
