@@ -58,6 +58,23 @@
     "audio": null
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "mail-sack-midpoint-1970-06-02",
+    "lang": "en",
+    "title": "Finding the Middle of a Moving Mail Sack",
+    "description": "A 1970 patent describes using a light beam and an electronic counter to find the midpoint of moving mail sacks.",
+    "original": "1970-06-02",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/4f/9b/5b/f0387cffc31f64/US3515254.pdf",
+    "paragraphs": [
+      "A U.S. patent issued June 2, 1970 describes a way to track the middle of a mail sack on a conveyor. A light source and photocell face one another across the belt. The sack interrupts the light as it passes; the interruption and return signal let the system distinguish the front from the rear.",
+      "The design uses those two observations to estimate the position halfway along the sack in the direction of travel. That position is not the sack’s center of mass. It gives the conveyor control a reference that is less dependent on whether the load is short or long than looking only at its leading edge.",
+      "The patent concerns how to locate and track the center of a load for sorting. It does not show that the photocell can read an address or choose a destination. Nor does the grant establish results from a working postal facility."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "chilton-temperature-testing-1970-05-12",
