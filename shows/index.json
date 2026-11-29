@@ -1105,6 +1105,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/20d96ebf-9c51-7621-9a3f-53d003351f9b.mp3",
+     "audio_bytes": 2799115,
+     "audio_sha256": "20d96ebf9c5176219a3f53d003351f9bdac7fa5e2de7c4f7001b600e14fd62fa",
+     "event_id": "pick-pack-sort-turning-a-paper-edge-into-a-reference-1970-12-29",
+     "guid": "20d96ebf-9c51-7621-9a3f-53d003351f9b",
+     "locale": "en-us",
+     "source_ids": [
+      "591f82dd33c06ddf09bd7007f6f2e7d548116a3334de34a77f8a5ed025fc07a2"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/22/f8/70/7e6fd314cfa659/US3550933.pdf"
+    },
+    {
      "audio": "audio/fd70f4fa-877b-16b4-4098-a919afff68d8.mp3",
      "audio_bytes": 2700268,
      "audio_sha256": "fd70f4fa877b16b44098a919afff68d869b51a158cd1b5545ea560117eddb25e",
