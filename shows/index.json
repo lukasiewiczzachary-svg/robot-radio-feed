@@ -946,6 +946,18 @@
    "feed": "shows/ocean-instruments/feed.xml",
    "items": [
     {
+     "audio": "audio/4fac8157-a944-9624-c8be-06ac5aa029d3.mp3",
+     "audio_bytes": 2894410,
+     "audio_sha256": "4fac8157a9449624c8be06ac5aa029d3395e6e010946c6346b705a673d37ce49",
+     "event_id": "ocean-instruments-a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01",
+     "guid": "4fac8157-a944-9624-c8be-06ac5aa029d3",
+     "locale": "en-us",
+     "source_ids": [
+      "771c8437d0b1f2c502f4249ce0c751cf63a16774e5acc8919c39d7b4d7eabf3a"
+     ],
+     "source_url": "https://news.mit.edu/2025/aquaculture-shock-ai-and-autonomy-aquaculture-1201"
+    },
+    {
      "audio": "audio/fbd02a9c-ff3a-0213-c87f-5a7c4634f508.mp3",
      "audio_bytes": 2885842,
      "audio_sha256": "fbd02a9cff3a0213c87f5a7c4634f5087f0c4370795ffdc00a4b252f7bf8d006",
