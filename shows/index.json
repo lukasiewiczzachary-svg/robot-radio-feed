@@ -2100,6 +2100,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/4acc3700-ed80-8fba-a00c-887e96521ed5.mp3",
+     "audio_bytes": 2634230,
+     "audio_sha256": "4acc3700ed808fbaa00c887e96521ed5eb623106d8108956ba3914d9236dbe71",
+     "event_id": "the-robot-cell-before-the-roughing-tool-touches-a-shoe-1970-07-07",
+     "guid": "4acc3700-ed80-8fba-a00c-887e96521ed5",
+     "locale": "en-us",
+     "source_ids": [
+      "9cbabfebfee3e9acb017c8675b949357fa1590184aba9bd3e4e99ef1f31f263f"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/05/42/89/82492d7f347075/US3518851.pdf"
+    },
+    {
      "audio": "audio/8259f460-be2d-88a2-be6b-61bb36b9ea86.mp3",
      "audio_bytes": 2904232,
      "audio_sha256": "8259f460be2d88a2be6b61bb36b9ea8618a8393161a52a0260bd919c58ba5b3a",
