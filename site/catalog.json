@@ -74,6 +74,23 @@
     "audio": null
   },
   {
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "weight-responsive-artificial-leg-1970-12-15",
+    "lang": "en",
+    "title": "An Artificial Leg That Changes With the Step",
+    "description": "A 1970 patent proposes using weight on the heel to change how the knee and ankle of an artificial leg can move.",
+    "original": "1970-12-15",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712",
+    "paragraphs": [
+      "A U.S. patent issued December 15, 1970 proposes an artificial leg whose knee and ankle can shift between two states as the wearer puts weight on the heel and takes it away. A rod inside the lower leg links what happens at the heel to what happens at the knee. The design is mechanical.",
+      "In one position, the heel holds the rod where it can engage a socket at the knee, restraining movement at both joints. In the other position, the heel allows the rod to move out of the socket, so the joints can articulate. The interesting part is not a new kind of motor but the use of the step itself as a signal.",
+      "The grant describes a proposed mechanism and how its parts are meant to work. It does not establish how the design performed for wearers or across different walking conditions."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "fridley-orchard-workstation-1970-11-03",
