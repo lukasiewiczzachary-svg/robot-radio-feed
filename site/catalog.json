@@ -826,7 +826,12 @@
       "The distinction between an example movement and an entire job is important. The company describes working with parts that may differ slightly in shape, or jobs that might not run in long batches. When a person controls the robot in a particular case, that movement is a response to that case. A recording of how one case was handled is not proof that every later part will be the same. The reported ability to mix automated and remote operation is part of the proposal for that sort of variation. It is not a measurement of how often a person would still have to step in.",
       "Put together, today's release describes a system called Successor, announced by the company out of Tokyo, aimed at civilian factory jobs that combine remote operation with repeatable and adjustable robot motion, paired with a training feedback function, and set against a staged timeline running from an internal manufacturing line toward limited customer sales and then wider sales. None of that, according to the material issued today, amounts to a completed sale, an outside installation, or a measured performance result. That line comes directly from how the company itself describes its own plans, not from any claim added here."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cad5ea31-9fff-fcfd-1e28-104b4b95a477.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml",
+      "verified": "2026-11-29T16:40:40.753938+00:00",
+      "id": "cad5ea31-9fff-fcfd-1e28-104b4b95a477"
+    }
   },
   {
     "show": "the-shared-workcell",
