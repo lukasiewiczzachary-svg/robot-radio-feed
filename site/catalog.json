@@ -1497,6 +1497,29 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "putting-a-score-line-where-the-glass-needs-it-1970-06-02",
+    "lang": "en",
+    "title": "Putting a Score Line Where the Glass Needs It",
+    "description": "A Robot Radio episode for June 2, 1970, explaining a patented glass-scoring apparatus that positions a bank of cutting tools along a traveling girder using combinations of fixed-stroke screw jacks, with each tool's travel zone overlapping its neighbors to cover the full width of the sheet.",
+    "original": "1970-06-02",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/72/fe/82/d5675b959152bd/US3515020.pdf",
+    "paragraphs": [
+      "A patent issued June 2, 1970 describes a scoring beam whose tools are positioned by adding together the fixed movements of individual jacks.",
+      "A sheet of glass moves along on rollers toward the breaking station, and above it waits a girder, a long beam set parallel to the line of travel. That girder can slide crosswise over the glass, from one edge to the other, carrying with it a whole row of scoring tools strung out along its length. The idea on the drafting table is simple to say and careful to build: put a tool wherever the glass wants a cut, and do it fast, in one pass of the beam.",
+      "The patent at hand is not about finding the flaws in the glass. That job belongs to someone else, an operator who looks the sheet over beforehand and marks the trouble spots. By the time the sheet reaches this station, the plan for cutting it is already decided. What this apparatus does is carry out that plan, placing each tool at its assigned point along the beam so the breaking lines land exactly where the earlier inspection called for.",
+      "Here is the clever part. Each tool sits on a small carriage, and that carriage cannot wander freely up and down the beam. Instead it is pushed by a set of screw jacks lined up end to end, body to rod, body to rod, like a short train of pistons threaded on a guide bar fixed to the girder. Every jack in that chain has one stroke length and one only, set in advance by a ring of calibrated thickness fitted inside the jack between its body and its head. A jack is either all the way out or not extended at all. There is no half measure, no creeping to a mark by trial.",
+      "So how does a handful of fixed, all-or-nothing strokes let a carriage land on practically any point it needs to reach? By addition. If a set holds several jacks, each with its own stroke length, then firing some combination of them end to end adds their strokes together. Pick a different combination and the carriage stops at a different distance. With enough jacks of carefully chosen lengths in a set, the possible combinations cover every position needed inside that carriage's working zone, in fine steps, without any jack needing to be anything other than fully open or fully closed. The whole apparatus reduces to a problem of addition, which a keyboard worked by hand, or better yet an electronic data processor using the required pieces and the flaws already marked, can use to choose a combination and then fire the right jacks for every carriage at once.",
+      "Each carriage only has to cover a fraction of the beam's full length, a zone sized to the reach of its own jack set. So the beam is handled as many short stretches rather than one tool trying to cover the whole width. But a sheet of glass does not care about the boundary between one carriage's zone and the next, and a cut has to be possible anywhere across the sheet, including right at those boundaries. That is why the zones of neighboring carriages are built to overlap at their ends. The last reachable point of one carriage's territory sits past the first reachable point of the next carriage's territory, so between the two of them there is no gap in coverage, no stretch of glass that no tool can reach. Line up every carriage's overlapping zone across the whole girder and the cutting lines can be dropped anywhere along the full width of the sheet.",
+      "The jacks themselves can be driven by pressure of a fluid pushing a piston, or by electromagnets pulling a rod, either way working against that same fixed stroke set by the calibrated ring. The tools themselves are mounted so a counterweight presses them down onto the glass to score it, and an electromagnet lifts them clear again during tool positioning or during scoring as needed. None of that motion needs watching or correcting as it happens, because the stroke lengths were fixed at assembly and the positions were worked out beforehand from the cutting program.",
+      "Scoring is only one part of the cutting sequence. The patent starts with a sheet that has already been looked over for faults, and describes scoring across that sheet before it is broken along the lines. The pieces then move in a perpendicular direction for further scoring and breaking. A mark in the glass is therefore not the same as a finished cut. The purpose of the positioner is to set down the planned score lines at the right points in that sequence, rather than look for flaws or break the sheet itself.",
+      "What the designer is after, as described in the filing, is speed married to coverage. The scoring has to happen in one movement of the beam across the sheet, in the brief span allowed before the next sheet arrives, and it has to be possible to place a score line at any point the earlier fault marking called for. Fixed strokes, summed in combination, and zones built to overlap, together give a bank of tools spread the width of a girder the ability to reach nearly any point on the glass below, all without a single tool needing to creep or hunt for its mark."
+    ],
+    "audio": null
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "mail-sack-midpoint-1970-06-02",
