@@ -1,2031 +1,2055 @@
 {
- "aggregate_feed": "feed.xml",
- "host": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed",
- "schema": "rr-show-index-v2",
- "shows": {
-  "aerial-survey-robotics": {
-   "feed": "shows/aerial-survey-robotics/feed.xml",
-   "items": [
-    {
-     "audio": "audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
-     "audio_bytes": 2078345,
-     "audio_sha256": "2cfc5136bc0df5f7648c1ab3369c985ab20ca3f8125179fc8d5f3f93a112e46f",
-     "event_id": "aerial-survey-robotics-orca-research-drones-2024-10-12",
-     "guid": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a",
-     "locale": "en-us",
-     "source_ids": [
-      "5daca59fc25506168896a43deba1bbc35d9af874111344e342061e9137487251"
-     ],
-     "source_url": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf"
+  "aggregate_feed": "feed.xml",
+  "host": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed",
+  "schema": "rr-show-index-v2",
+  "shows": {
+    "aerial-survey-robotics": {
+      "feed": "shows/aerial-survey-robotics/feed.xml",
+      "items": [
+        {
+          "audio": "audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
+          "audio_bytes": 2078345,
+          "audio_sha256": "2cfc5136bc0df5f7648c1ab3369c985ab20ca3f8125179fc8d5f3f93a112e46f",
+          "event_id": "aerial-survey-robotics-orca-research-drones-2024-10-12",
+          "guid": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a",
+          "locale": "en-us",
+          "source_ids": [
+            "5daca59fc25506168896a43deba1bbc35d9af874111344e342061e9137487251"
+          ],
+          "source_url": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf"
+        },
+        {
+          "audio": "audio/3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6.mp3",
+          "audio_bytes": 2154831,
+          "audio_sha256": "3c2854d8e8d7d8dc3c6cdfd754fd35f63a72cee5c35c61ee786e9a60ea8617b0",
+          "event_id": "aerial-survey-robotics-noaa-atmospheric-survey-2010-04-07",
+          "guid": "3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6",
+          "locale": "en-us",
+          "source_ids": [
+            "9238bebf951df836c1114954e4672c27867dac828d47057cdd633472798e5eed"
+          ],
+          "source_url": "https://csl.noaa.gov/news/2010/78_0407.html"
+        },
+        {
+          "audio": "audio/c72ea198-2b20-ba7b-54ed-f693e132c964.mp3",
+          "audio_bytes": 2064970,
+          "audio_sha256": "c72ea1982b20ba7b54edf693e132c9646fdef4095fc82240d0a3aa668c80a5f4",
+          "event_id": "aerial-survey-robotics-mit-canopy-mapping-2018-11-01",
+          "guid": "c72ea198-2b20-ba7b-54ed-f693e132c964",
+          "locale": "en-us",
+          "source_ids": [
+            "33f632d5af32bbbef0d18f167c3cfcfb01b77a082c846ce6c33f8fb250009025"
+          ],
+          "source_url": "https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102"
+        }
+      ],
+      "title": "Aerial Survey Robotics"
     },
-    {
-     "audio": "audio/3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6.mp3",
-     "audio_bytes": 2154831,
-     "audio_sha256": "3c2854d8e8d7d8dc3c6cdfd754fd35f63a72cee5c35c61ee786e9a60ea8617b0",
-     "event_id": "aerial-survey-robotics-noaa-atmospheric-survey-2010-04-07",
-     "guid": "3c2854d8-e8d7-d8dc-3c6c-dfd754fd35f6",
-     "locale": "en-us",
-     "source_ids": [
-      "9238bebf951df836c1114954e4672c27867dac828d47057cdd633472798e5eed"
-     ],
-     "source_url": "https://csl.noaa.gov/news/2010/78_0407.html"
+    "agricultural-robotics": {
+      "feed": "shows/agricultural-robotics/feed.xml",
+      "items": [
+        {
+          "audio": "audio/7a419d87-bfa1-d6ef-f7c1-945226972b9f.mp3",
+          "audio_bytes": 2181372,
+          "audio_sha256": "7a419d87bfa1d6eff7c1945226972b9f4fef3860bef60276af0dd56f3655d9ba",
+          "event_id": "agricultural-robotics-citrus-processing-rollers-1970-06-02",
+          "guid": "7a419d87-bfa1-d6ef-f7c1-945226972b9f",
+          "locale": "en-us",
+          "source_ids": [
+            "232024baae79700ef1b803d3ceb94ace6f6a3f9a20a0e57bf3139bd606376500"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/7d/af/60/18af25b1286847/US3515188.pdf"
+        },
+        {
+          "audio": "audio/f2e17078-caed-e439-979a-73f55fea9214.mp3",
+          "audio_bytes": 2004993,
+          "audio_sha256": "f2e17078caede439979a73f55fea92142164acbc5f4f449f97ad41ee080001b8",
+          "event_id": "agricultural-robotics-produce-traction-rollers-1970-07-07",
+          "guid": "f2e17078-caed-e439-979a-73f55fea9214",
+          "locale": "en-us",
+          "source_ids": [
+            "bc21eaafd75e3d4b15d28efa77cfe8f6075c13a2d9294315e66b3f28d17b2624"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129"
+        },
+        {
+          "audio": "audio/9f9890a0-9d78-7bcc-cdac-6ec114d27fca.mp3",
+          "audio_bytes": 2180954,
+          "audio_sha256": "9f9890a09d787bcccdac6ec114d27fca74085319905a2302578322e851ab311e",
+          "event_id": "agricultural-robotics-greenhouse-watering-circuit-1970-08-18",
+          "guid": "9f9890a0-9d78-7bcc-cdac-6ec114d27fca",
+          "locale": "en-us",
+          "source_ids": [
+            "9c96bc857198da5da7ab37e984f3b7d86535fea0a968ac0701365e9d0b29b71a"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471"
+        },
+        {
+          "audio": "audio/37a19e1d-05ab-8e26-ea54-0081fa4e1095.mp3",
+          "audio_bytes": 2130798,
+          "audio_sha256": "37a19e1d05ab8e26ea540081fa4e10952ae2803ec94b5d515056577d3d99c475",
+          "event_id": "agricultural-robotics-hops-picker-1970-09-08",
+          "guid": "37a19e1d-05ab-8e26-ea54-0081fa4e1095",
+          "locale": "en-us",
+          "source_ids": [
+            "58f6f778d6393278795ba820cff05f824e8e6e1d8ea67efe459ef94abf6b7de7"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf"
+        },
+        {
+          "audio": "audio/dc724ef4-6327-8ce8-9228-a9c62f964b7c.mp3",
+          "audio_bytes": 2057447,
+          "audio_sha256": "dc724ef463278ce89228a9c62f964b7c05b7a7033364097beec433e6de3bf31a",
+          "event_id": "agricultural-robotics-light-beam-thinning-1970-05-19",
+          "guid": "3162a467-c055-a5f6-ffbe-19cb8a9a4740",
+          "locale": "en-us",
+          "source_ids": [
+            "9f51f0502ae248ad088a99d23fb578ec9eccf25da7ae8ed51320905c2d0e8a5c"
+          ],
+          "source_url": "https://patents.google.com/patent/US3512587A/en"
+        },
+        {
+          "audio": "audio/6020e2c0-111c-4ddf-5912-afd265e8a59d.mp3",
+          "audio_bytes": 2069567,
+          "audio_sha256": "6020e2c0111c4ddf5912afd265e8a59d8d45ebcd0ee261bfb6668535d4d7d857",
+          "event_id": "agricultural-robotics-naro-strawberry-harvest-2013-06-04",
+          "guid": "6020e2c0-111c-4ddf-5912-afd265e8a59d",
+          "locale": "en-us",
+          "source_ids": [
+            "87fec94c73cc5b2f3d33acc9a14b3195986e38d0dd0336bbfeb48e00c0203b15"
+          ],
+          "source_url": "https://www.naro.go.jp/publicity_report/press/laboratory/brain/046905.html"
+        },
+        {
+          "audio": "audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3",
+          "audio_bytes": 2081897,
+          "audio_sha256": "850797b38acafae5cd89e4e588330c50318937cd89c369131895b33accdffbb5",
+          "event_id": "agricultural-robotics-deere-orchard-autonomy-2025-01-06",
+          "guid": "850797b3-8aca-fae5-cd89-e4e588330c50",
+          "locale": "en-us",
+          "source_ids": [
+            "f6e73a465639788ea4d357c17f8eb0ebb910749ca0cc98b73567dcd9da184694"
+          ],
+          "source_url": "https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518"
+        }
+      ],
+      "title": "Agricultural Robotics"
     },
-    {
-     "audio": "audio/c72ea198-2b20-ba7b-54ed-f693e132c964.mp3",
-     "audio_bytes": 2064970,
-     "audio_sha256": "c72ea1982b20ba7b54edf693e132c9646fdef4095fc82240d0a3aa668c80a5f4",
-     "event_id": "aerial-survey-robotics-mit-canopy-mapping-2018-11-01",
-     "guid": "c72ea198-2b20-ba7b-54ed-f693e132c964",
-     "locale": "en-us",
-     "source_ids": [
-      "33f632d5af32bbbef0d18f167c3cfcfb01b77a082c846ce6c33f8fb250009025"
-     ],
-     "source_url": "https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102"
+    "autonomous-delivery-vans": {
+      "feed": "shows/autonomous-delivery-vans/feed.xml",
+      "items": [
+        {
+          "audio": "audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3",
+          "audio_bytes": 2240095,
+          "audio_sha256": "3990acb0daa8fbaf69d4abdf39a4d1ca7aa27561915091dce17dd64940d099f1",
+          "event_id": "autonomous-delivery-vans-federal-register-exemption-2020-02-11",
+          "guid": "3990acb0-daa8-fbaf-69d4-abdf39a4d1ca",
+          "locale": "en-us",
+          "source_ids": [
+            "4a158d6a3424471886ccfad36776475fed5d3eeec3654e1c24bd666224344ce3"
+          ],
+          "source_url": "https://www.govinfo.gov/content/pkg/FR-2020-02-11/html/2020-02668.htm"
+        }
+      ],
+      "title": "Autonomous Delivery Vans"
+    },
+    "autonomous-surface-vessels": {
+      "feed": "shows/autonomous-surface-vessels/feed.xml",
+      "items": [
+        {
+          "audio": "audio/5d617b27-1d14-d157-4654-fe1b91141247.mp3",
+          "audio_bytes": 2225675,
+          "audio_sha256": "5d617b271d14d1574654fe1b91141247c0e9fe443812296e6de2aa54da628b9f",
+          "event_id": "autonomous-surface-vessels-tanker-navigation-experiment-1970-09-25",
+          "guid": "5d617b27-1d14-d157-4654-fe1b91141247",
+          "locale": "en-us",
+          "source_ids": [
+            "cd98f6bffd864b14873c15f532214c8aae6e413d1a3974e9850930c10fef99dd"
+          ],
+          "source_url": "https://doi.org/10.18949/jinnavib.32.0_28"
+        },
+        {
+          "audio": "audio/e77b4a92-5e40-73e1-d709-7f7ff7cbeabc.mp3",
+          "audio_bytes": 2122857,
+          "audio_sha256": "e77b4a925e4073e1d7097f7ff7cbeabcc160cd921b0acd216b0d234fc034233b",
+          "event_id": "autonomous-surface-vessels-atlantic-crossing-2019-08-08",
+          "guid": "e77b4a92-5e40-73e1-d709-7f7ff7cbeabc",
+          "locale": "en-us",
+          "source_ids": [
+            "594a9f4a6218dafe7f7dcac8f4ffcd51ad1d3772d728a2992540d243427646e1"
+          ],
+          "source_url": "https://www.saildrone.com/news/saildrone-completes-fastest-atlantic-crossing-unmanned-vehicle"
+        }
+      ],
+      "title": "Autonomous Surface Vessels"
+    },
+    "below-the-surface": {
+      "feed": "shows/below-the-surface/feed.xml",
+      "items": [
+        {
+          "audio": "audio/650a3183-5bac-d27e-ff67-5a80e7c77531.mp3",
+          "audio_bytes": 2083360,
+          "audio_sha256": "650a31835bacd27eff675a80e7c775312a8625cc8895bb0e4ffb13e5811e409f",
+          "event_id": "below-the-surface-whoi-nereus-tethered-dive-2009-06-02",
+          "guid": "650a3183-5bac-d27e-ff67-5a80e7c77531",
+          "locale": "en-us",
+          "source_ids": [
+            "add535286a036c92ab9b2bb8a4ea6653e0dc2a525462eec34ec2d60568d4f966"
+          ],
+          "source_url": "https://www.whoi.edu/press-room/news-release/hybrid-remotely-operated-vehicle-nereus-reaches-deepest-part-of-the-ocean/"
+        },
+        {
+          "audio": "audio/585c30aa-f834-093c-849a-a42ea3540bed.mp3",
+          "audio_bytes": 2051177,
+          "audio_sha256": "585c30aaf834093c849aa42ea3540bedf9bc1586935bac01b88316120a873d99",
+          "event_id": "steadier-remote-underwater-vehicle-1970-12-29",
+          "guid": "585c30aa-f834-093c-849a-a42ea3540bed",
+          "locale": "en-us",
+          "source_ids": [
+            "317a4dfd8b9eeee41349d09482fd2acb3fa0ee74c0a713c0b9ae3026b3522a31"
+          ],
+          "source_url": "https://patents.google.com/patent/US3550386A/en"
+        }
+      ],
+      "title": "Below the Surface"
+    },
+    "care-at-home": {
+      "feed": "shows/care-at-home/feed.xml",
+      "items": [
+        {
+          "audio": "audio/be5e04e6-ff27-7642-79c8-a21878d11bde.mp3",
+          "audio_bytes": 2138322,
+          "audio_sha256": "be5e04e6ff27764279c8a21878d11bdeed5f30fcedfa54b56ada967b9872d367",
+          "event_id": "care-at-home-aist-assistance-prototype-2009-09-28",
+          "guid": "be5e04e6-ff27-7642-79c8-a21878d11bde",
+          "locale": "en-us",
+          "source_ids": [
+            "3f374d6fcfee0aa3a264a0492cac136a51eda20bab1aba16469af65304b5ddbc"
+          ],
+          "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090928/pr20090928.html"
+        },
+        {
+          "audio": "audio/3808feea-525f-03be-8703-2e4c01bf6ac4.mp3",
+          "audio_bytes": 2161727,
+          "audio_sha256": "3808feea525f03be87032e4c01bf6ac429d10ef24d03bb180832715065b22268",
+          "event_id": "care-at-home-mit-mobility-assist-2025-05-13",
+          "guid": "3808feea-525f-03be-8703-2e4c01bf6ac4",
+          "locale": "en-us",
+          "source_ids": [
+            "13a833d4d4b5e318c0770c40388670114281bff3775c85525d42213d4e3bd79a"
+          ],
+          "source_url": "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513"
+        }
+      ],
+      "title": "Care at Home"
+    },
+    "defense-autonomy-brief": {
+      "feed": "shows/defense-autonomy-brief/feed.xml",
+      "items": [
+        {
+          "audio": "audio/bbd76068-13b9-dd17-ce0b-20a63fe628cf.mp3",
+          "audio_bytes": 2195582,
+          "audio_sha256": "bbd7606813b9dd17ce0b20a63fe628cf2fe099f4c79fe8e2244ed147ab707c9b",
+          "event_id": "defense-autonomy-brief-navy-cargo-resupply-2020-12-21",
+          "guid": "bbd76068-13b9-dd17-ce0b-20a63fe628cf",
+          "locale": "en-us",
+          "source_ids": [
+            "cb09a5bc0613958508491f7c0bdc09bb0c7e4756b2ade97c3635586d7c209d8d"
+          ],
+          "source_url": "https://www.dvidshub.net/news/385490/navy-develops-unmanned-air-system-ship-cargo-resupply"
+        }
+      ],
+      "title": "Defense Autonomy Brief"
+    },
+    "delivery-by-air": {
+      "feed": "shows/delivery-by-air/feed.xml",
+      "items": [
+        {
+          "audio": "audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3",
+          "audio_bytes": 2122857,
+          "audio_sha256": "406ba772e85bfc765fcbc2930d09109184991a06042a4473018f6522cd26d182",
+          "event_id": "delivery-by-air-home-service-2019-10-18",
+          "guid": "406ba772-e85b-fc76-5fcb-c2930d091091",
+          "locale": "en-us",
+          "source_ids": [
+            "63c2020be25d5987f030ddfbf75c494a45a8b51a97fdb810f0b0022981cd7a1f"
+          ],
+          "source_url": "https://wing.com/news/wing-launches-americas-first-commercial"
+        }
+      ],
+      "title": "Delivery by Air"
+    },
+    "driver-assist-watch": {
+      "feed": "shows/driver-assist-watch/feed.xml",
+      "items": [
+        {
+          "audio": "audio/a2a68d4e-4ff0-fb7d-5df2-ed764f6167af.mp3",
+          "audio_bytes": 1971765,
+          "audio_sha256": "a2a68d4e4ff0fb7d5df2ed764f6167af57cc5a3690566cfde387032032f52740",
+          "event_id": "automatic-vehicle-spacing-1970-02-01",
+          "guid": "a2a68d4e-4ff0-fb7d-5df2-ed764f6167af",
+          "locale": "en-us",
+          "source_ids": [
+            "21ea9a2cd8feaf7736094fb7c8921774ef172d6d4bac43231d3ae79f5ea7cbfb"
+          ],
+          "source_url": "https://saemobilus.sae.org/papers/automatic-headway-control-automatic-vehicle-spacing-system-700086"
+        }
+      ],
+      "title": "Driver Assist Watch"
+    },
+    "driverless-transit": {
+      "feed": "shows/driverless-transit/feed.xml",
+      "items": [
+        {
+          "audio": "audio/702fde61-e5af-0218-baa8-98fe5aa9e61b.mp3",
+          "audio_bytes": 2081061,
+          "audio_sha256": "702fde61e5af0218baa898fe5aa9e61bbdf271134cc52bcdc904560227c5b6f5",
+          "event_id": "driverless-transit-a2go-ann-arbor-2021-09-21",
+          "guid": "702fde61-e5af-0218-baa8-98fe5aa9e61b",
+          "locale": "en-us",
+          "source_ids": [
+            "33c56aca373c95fae0f0a7c4321ed71ee4ccd3075a809ecdd82f07ddc4bb44e7"
+          ],
+          "source_url": "https://annarborusa.org/news/a2go-autonomous-shuttle-service-launches-in-ann-arbor-on-october-11/"
+        }
+      ],
+      "title": "Driverless Transit"
+    },
+    "first-response-robotics": {
+      "feed": "shows/first-response-robotics/feed.xml",
+      "items": [
+        {
+          "audio": "audio/7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5.mp3",
+          "audio_bytes": 2086495,
+          "audio_sha256": "7ccd285fdbf5035696e5fd6fc83fb8d5bbd6842bd335f69465ad25102c2219b4",
+          "event_id": "first-response-robotics-wildland-airspace-2025-03-25",
+          "guid": "7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5",
+          "locale": "en-us",
+          "source_ids": [
+            "1a2bf7f692040b0dcd31cd76833dcc7851e47b5f9f742355c53deb295fb0f6cf"
+          ],
+          "source_url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-new-wildland-fire-airspace-management-system/"
+        }
+      ],
+      "title": "First Response Robotics"
+    },
+    "fleet-control": {
+      "feed": "shows/fleet-control/feed.xml",
+      "items": [
+        {
+          "audio": "audio/14f633d0-d492-6333-93d3-78344cf1dc4c.mp3",
+          "audio_bytes": 2190776,
+          "audio_sha256": "14f633d0d492633393d378344cf1dc4c4abcf4e983c625b7f2540f0ff738e168",
+          "event_id": "fleet-control-cmu-cobot-1000-km-2014-11-25",
+          "guid": "14f633d0-d492-6333-93d3-78344cf1dc4c",
+          "locale": "en-us",
+          "source_ids": [
+            "4829221027443a453a2666227e3caf6a73fffad57700c7cd5b76ace37cbb74fc"
+          ],
+          "source_url": "https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html"
+        },
+        {
+          "audio": "audio/1f1713b3-362b-6e22-a449-1c6ef13111b2.mp3",
+          "audio_bytes": 2158593,
+          "audio_sha256": "1f1713b3362b6e22a4491c6ef13111b2e9b0ec9f66c622ceea52794c38d4d474",
+          "event_id": "fleet-control-nvidia-simulated-fleet-2025-01-06",
+          "guid": "1f1713b3-362b-6e22-a449-1c6ef13111b2",
+          "locale": "en-us",
+          "source_ids": [
+            "0cf97839684d5e9b072c1e79eb6375ce4e02e2159b659cfc5b31bf6cd564628c"
+          ],
+          "source_url": "https://blogs.nvidia.com/blog/mega-omniverse-blueprint/"
+        }
+      ],
+      "title": "Fleet Control"
+    },
+    "hospital-rounds": {
+      "feed": "shows/hospital-rounds/feed.xml",
+      "items": [
+        {
+          "audio": "audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
+          "audio_bytes": 2048669,
+          "audio_sha256": "4a585cb2add7bd903eadba552075e1290130c50f3c3b1b2b443b49b399390a8b",
+          "event_id": "hospital-rounds-moxi-2-delivery-rollout-2026-08-17",
+          "guid": "4a585cb2-add7-bd90-3ead-ba552075e129",
+          "locale": "en-us",
+          "source_ids": [
+            "3755fbd458fbf90c5785e2a890ff3ef32edd0da99a291a2b53a0b2a14ba3aeef"
+          ],
+          "source_url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
+        },
+        {
+          "audio": "audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3",
+          "audio_bytes": 2157966,
+          "audio_sha256": "3c6ee5e17512df0f087694042f4dece4223594a64a9004bf089aad23d6614187",
+          "event_id": "hospital-rounds-christianacare-fellowship-2025-05-12",
+          "guid": "3c6ee5e1-7512-df0f-0876-94042f4dece4",
+          "locale": "en-us",
+          "source_ids": [
+            "c7444c9037d6dd9cb8794e4ae9cd3ce67a47e5cb10d2ffe1d77fd2d8768532e4"
+          ],
+          "source_url": "https://news.christianacare.org/2025/05/christianacare-charts-new-course-for-nurse-robotics-research-fellowship/"
+        }
+      ],
+      "title": "Hospital Rounds"
+    },
+    "humanoid-dispatch": {
+      "feed": "shows/humanoid-dispatch/feed.xml",
+      "items": [
+        {
+          "audio": "audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
+          "audio_bytes": 1960062,
+          "audio_sha256": "e3563855e638cbaf452967ade25f1d0ae854925ecfea86e3a2a22595a19ea86a",
+          "event_id": "humanoid-dispatch-volvo-hexagon-ghent-2026-11-26",
+          "guid": "e3563855-e638-cbaf-4529-67ade25f1d0a",
+          "locale": "en-us",
+          "source_ids": [
+            "272d2a2e01f77f1fb50877a2d4b141f324caa4948437ac20235ca3c8d6bbd44c"
+          ],
+          "source_url": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398"
+        },
+        {
+          "audio": "audio/4d0de109-c30c-917b-8236-2f17adf391a5.mp3",
+          "audio_bytes": 2244274,
+          "audio_sha256": "4d0de109c30c917b82362f17adf391a52a28753e2bad17f8aa91d648355d82ea",
+          "event_id": "humanoid-dispatch-aist-hrp4c-2009-03-16",
+          "guid": "4d0de109-c30c-917b-8236-2f17adf391a5",
+          "locale": "en-us",
+          "source_ids": [
+            "eaa5b70f0223be408a5a21ff81ca7fec806948d07b36754cc0edbc2a5533398e"
+          ],
+          "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html"
+        },
+        {
+          "audio": "audio/5741eb85-e8d5-8c48-a739-b5acdd4f6565.mp3",
+          "audio_bytes": 2500692,
+          "audio_sha256": "5741eb85e8d58c48a739b5acdd4f65654cfc021f5f5fa8876f4f2db0fe1ce11e",
+          "event_id": "humanoid-dispatch-source-archive-2026-09-23",
+          "guid": "5741eb85-e8d5-8c48-a739-b5acdd4f6565",
+          "locale": "en-us",
+          "source_ids": [
+            "059c985d18dca7c49d2371d47305d30834f872fb317a5984854f017d0c27225d"
+          ],
+          "source_url": "https://philab.esa.int/exploring-eve-with-two-new-humanoid-robots/"
+        }
+      ],
+      "title": "Humanoid Dispatch"
+    },
+    "incident-desk": {
+      "feed": "shows/incident-desk/feed.xml",
+      "items": [
+        {
+          "audio": "audio/f34d17ee-2764-992e-7fd8-37434227b4c3.mp3",
+          "audio_bytes": 2217943,
+          "audio_sha256": "f34d17ee2764992e7fd837434227b4c35ed62e3cff4b14763bc20c959c7d86d7",
+          "event_id": "incident-desk-fda-mira-console-recall-2025-06-04",
+          "guid": "f34d17ee-2764-992e-7fd8-37434227b4c3",
+          "locale": "en-us",
+          "source_ids": [
+            "ce64c654e5e7a445786bf4fba02df6673b81a15b978a9257ed638b34e5d93d99"
+          ],
+          "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=213740"
+        }
+      ],
+      "title": "Incident Desk"
+    },
+    "inspection-rounds": {
+      "feed": "shows/inspection-rounds/feed.xml",
+      "items": [
+        {
+          "audio": "audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3",
+          "audio_bytes": 2125783,
+          "audio_sha256": "df806084293d52cb78d13f2ac881613ab425e732c72c0ecdebd9a33b708e0cd7",
+          "event_id": "inspection-rounds-reading-weld-images-1970-11-25",
+          "guid": "df806084-293d-52cb-78d1-3f2ac881613a",
+          "locale": "en-us",
+          "source_ids": [
+            "033e6327780a7a531cfb978b7a8216e8a2fcae65a5cc5456a1f8f284b87bbe9c"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja"
+        },
+        {
+          "audio": "audio/044bc690-5247-bb00-d63d-9874f46321c2.mp3",
+          "audio_bytes": 2131425,
+          "audio_sha256": "044bc6905247bb00d63d9874f46321c25c46c7bb475a4ddf8853cfc073c1b381",
+          "event_id": "inspection-rounds-optical-control-pattern-1972-02-29",
+          "guid": "4b8175f5-820b-61c0-e64d-788c768f77bc",
+          "locale": "en-us",
+          "source_ids": [
+            "1eebc566d00b4b2f285d86496dd27fbf765aa195729551f0a701b6d7fe7ad4d2"
+          ],
+          "source_url": "https://patents.google.com/patent/US3645626A/en"
+        },
+        {
+          "audio": "audio/73dc2094-8f27-6d09-453b-9a55d328656e.mp3",
+          "audio_bytes": 2230273,
+          "audio_sha256": "73dc20948f276d09453b9a55d328656e79389d94cb9c6911c5026db21aa2ef1c",
+          "event_id": "inspection-rounds-mit-water-leak-robot-2017-07-17",
+          "guid": "73dc2094-8f27-6d09-453b-9a55d328656e",
+          "locale": "en-us",
+          "source_ids": [
+            "3af6b6f91fb6da7742d587f39686dc90d526a6f3624039ef89cbe2d1791b3d2f"
+          ],
+          "source_url": "https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718"
+        }
+      ],
+      "title": "Inspection Rounds"
+    },
+    "legged-field-robots": {
+      "feed": "shows/legged-field-robots/feed.xml",
+      "items": [
+        {
+          "audio": "audio/5190c6e4-7578-3906-40bb-f4c2e7e113a2.mp3",
+          "audio_bytes": 2143546,
+          "audio_sha256": "5190c6e47578390640bbf4c2e7e113a221a9d1a1de25a06c3745c90a14f5aeab",
+          "event_id": "legged-field-robots-legs-or-wheels-1970-09-05",
+          "guid": "5190c6e4-7578-3906-40bb-f4c2e7e113a2",
+          "locale": "en-us",
+          "source_ids": [
+            "8b6f59e88a7834066c17828edb3f3da50e122eb89fd86b3d320743d56fad01c5"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076348/_pdf/-char/ja"
+        },
+        {
+          "audio": "audio/6c071f97-039c-3121-faec-564b61f29dd1.mp3",
+          "audio_bytes": 1991618,
+          "audio_sha256": "6c071f97039c3121faec564b61f29dd120d535744377046d0f70249c87023eb3",
+          "event_id": "walking-machine-frame-on-legs-1970-07-01",
+          "guid": "6c071f97-039c-3121-faec-564b61f29dd1",
+          "locale": "en-us",
+          "source_ids": [
+            "f392e7185e63f793795ba17773b29ed311fc301a6c4f97822f644dce92dbe8de"
+          ],
+          "source_url": "https://patents.google.com/patent/GB1196781A/en"
+        }
+      ],
+      "title": "Legged Field Robots"
+    },
+    "long-haul-autonomy": {
+      "feed": "shows/long-haul-autonomy/feed.xml",
+      "items": [
+        {
+          "audio": "audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3",
+          "audio_bytes": 1952121,
+          "audio_sha256": "2fb8990a2fc6006659b6df248b7d8e7e19215fdaaf593772e430b2eff84b5317",
+          "event_id": "long-haul-autonomy-source-archive-2018-03-09",
+          "guid": "2fb8990a-2fc6-0066-59b6-df248b7d8e7e",
+          "locale": "en-us",
+          "source_ids": [
+            "9fec67e1cd4f1c4d905a719167163b037d19c83eaec9384b1ae5216768059ff8"
+          ],
+          "source_url": "https://waymo.com/blog/2018/03/same-driver-different-vehicle-bringing/"
+        }
+      ],
+      "title": "Long Haul Autonomy"
+    },
+    "machine-senses": {
+      "feed": "shows/machine-senses/feed.xml",
+      "items": [
+        {
+          "audio": "audio/31e0cca7-c246-4361-e80c-4839bba2606a.mp3",
+          "audio_bytes": 2578224,
+          "audio_sha256": "31e0cca7c2464361e80c4839bba2606ae5915704a744f9f0bb9db99b0206b2e2",
+          "event_id": "machine-senses-multifont-character-reading-1970-02-17",
+          "guid": "31e0cca7-c246-4361-e80c-4839bba2606a",
+          "locale": "en-us",
+          "source_ids": [
+            "3518a05ffcf31408b8ca822006aa44427d5b9a2fe9db55c2e46e13a48c41de85"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/10/ae/8d/09043468342b23/US3496542.pdf"
+        },
+        {
+          "audio": "audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3",
+          "audio_bytes": 2310939,
+          "audio_sha256": "767222103aa6a4111830854e195f7d8a22591c3bb34bd8f3f69d6d5fc2237637",
+          "event_id": "machine-senses-nasa-error-correction-1977-04-15",
+          "guid": "76722210-3aa6-a411-1830-854e195f7d8a",
+          "locale": "en-us",
+          "source_ids": [
+            "d6c7fc9c31cd83839b1e9e621c558cea63818e747427e7411ef6bb4d4d6393f7"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf"
+        },
+        {
+          "audio": "audio/63ae06cc-bb36-0978-5993-5637c0deb487.mp3",
+          "audio_bytes": 2176147,
+          "audio_sha256": "63ae06ccbb36097859935637c0deb487269a43759a04d0e57d0b439f8486ea57",
+          "event_id": "machine-senses-photoelectric-bottle-shape-1970-09-15",
+          "guid": "63ae06cc-bb36-0978-5993-5637c0deb487",
+          "locale": "en-us",
+          "source_ids": [
+            "f7b62b00e6fd40c62375ccbf3124bb0aea14cf574eee606deb9fa4d0ca45b2de"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169"
+        },
+        {
+          "audio": "audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
+          "audio_bytes": 2056820,
+          "audio_sha256": "804287f533123b8b943f2cc565ad9764cbe28114124ef86978359fa8754002d2",
+          "event_id": "machine-senses-unmanned-planetary-observations-1970-03-11",
+          "guid": "804287f5-3312-3b8b-943f-2cc565ad9764",
+          "locale": "en-us",
+          "source_ids": [
+            "70e5e875f7d7934f88c92042f2db85d308a9df22a333d8b1477b82ac92df2b56"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf"
+        },
+        {
+          "audio": "audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
+          "audio_bytes": 1980960,
+          "audio_sha256": "a62fd526ca4bb7c595bb05d8007f2bb0a5c79e6b13b40b6e233d54a269f2790b",
+          "event_id": "machine-senses-spiral-blue-forest-lidar-2025-09-29",
+          "guid": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0",
+          "locale": "en-us",
+          "source_ids": [
+            "8da828103400a0695f3d3e6e71edbf321c94d554118f91af27c8be4002ed3378"
+          ],
+          "source_url": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst"
+        },
+        {
+          "audio": "audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3",
+          "audio_bytes": 1930805,
+          "audio_sha256": "a989bd204166c41195266721e81ba87c0d2beb27c10c2fa8c2a90d8a2022bc59",
+          "event_id": "machine-senses-magnetic-motion-switch-1970-11-25",
+          "guid": "a989bd20-4166-c411-9526-6721e81ba87c",
+          "locale": "en-us",
+          "source_ids": [
+            "1782a8f541257df20086084566335aef5e530dbc0c69d4e2496cdadde5a83154"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf"
+        },
+        {
+          "audio": "audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3",
+          "audio_bytes": 2089838,
+          "audio_sha256": "54e8af10c6fff4c8f1e350b58bfe2972301fcf52e2fd9942bcfb41fbb28b4755",
+          "event_id": "machine-senses-small-difference-air-pressure-1970-09-25",
+          "guid": "54e8af10-c6ff-f4c8-f1e3-50b58bfe2972",
+          "locale": "en-us",
+          "source_ids": [
+            "a6620a25ac03446c49235b5f6d03c7a1c33212a794b1bf6e9996eaf267056e24"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf"
+        },
+        {
+          "audio": "audio/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d.mp3",
+          "audio_bytes": 2120558,
+          "audio_sha256": "605dddf7d85cbfb4f60fcc046bbcfe5d7f1825c610dbc75850eacd19903ae1af",
+          "event_id": "machine-senses-optical-curve-scanner-1970-03-24",
+          "guid": "605dddf7-d85c-bfb4-f60f-cc046bbcfe5d",
+          "locale": "en-us",
+          "source_ids": [
+            "311969830a7b660d38278e9305728fa0378f68afe54a62c161a0f86e3cb63b68"
+          ],
+          "source_url": "https://patents.google.com/patent/US3502880A/en"
+        },
+        {
+          "audio": "audio/e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58.mp3",
+          "audio_bytes": 2029652,
+          "audio_sha256": "e5f4c1eaedb9a5a263a51ff62305fb58889491298cdb1578389c05692a051a55",
+          "event_id": "machine-senses-mit-optical-fingertip-2014-09-19",
+          "guid": "e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58",
+          "locale": "en-us",
+          "source_ids": [
+            "afc4d50228ecbd2b7cf08535ddc04f6c005703d3c7835463c1b1ec1a6f6f3c07"
+          ],
+          "source_url": "https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterity-0919"
+        },
+        {
+          "audio": "audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3",
+          "audio_bytes": 2098616,
+          "audio_sha256": "c06b587d3d281fdca47c3feb9568beddb6ac8ce38be86606b994af29bd198d7d",
+          "event_id": "machine-senses-cordis-i-swarm-infrared-2008-12-02",
+          "guid": "c06b587d-3d28-1fdc-a47c-3feb9568bedd",
+          "locale": "en-us",
+          "source_ids": [
+            "ca2d9948ee833481f0fdf4823d58c864757a9a72b45187c8bf5f8131cef6cabb"
+          ],
+          "source_url": "https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots"
+        },
+        {
+          "audio": "audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3",
+          "audio_bytes": 2106348,
+          "audio_sha256": "07cd5bd217fac79617941cf0a2f98a87276161c001029e7e9749c3b0a1332811",
+          "event_id": "machine-senses-character-features-1971-10-12",
+          "guid": "07cd5bd2-17fa-c796-1794-1cf0a2f98a87",
+          "locale": "en-us",
+          "source_ids": [
+            "06abbc721ce8d46f1a7ea6de262c641dae90fae98af248e2a5ce7f6b320d321c"
+          ],
+          "source_url": "https://patents.google.com/patent/US3613080A/en"
+        }
+      ],
+      "title": "Machine Senses"
+    },
+    "mobile-manipulation": {
+      "feed": "shows/mobile-manipulation/feed.xml",
+      "items": [
+        {
+          "audio": "audio/fccc28f4-8583-a8f8-220f-0d0e1ee14490.mp3",
+          "audio_bytes": 2285652,
+          "audio_sha256": "fccc28f48583a8f8220f0d0e1ee14490c68d8c420ca81c4543210c031d732fa3",
+          "event_id": "mobile-manipulation-berkeley-ongoing-learning-2024-05-09",
+          "guid": "fccc28f4-8583-a8f8-220f-0d0e1ee14490",
+          "locale": "en-us",
+          "source_ids": [
+            "9330ccc181ee0b5cc21a0415a54f8d058ed842443ca060191e1e961860143463"
+          ],
+          "source_url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html"
+        }
+      ],
+      "title": "Mobile Manipulation"
+    },
+    "ocean-instruments": {
+      "feed": "shows/ocean-instruments/feed.xml",
+      "items": [
+        {
+          "audio": "audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
+          "audio_bytes": 2054312,
+          "audio_sha256": "43098d9abf99dd15bc11e5e19ef61685ed81b1cb6327c6d70c5dc887c00955f5",
+          "event_id": "ocean-instruments-multi-depth-water-sampler-1970-01-13",
+          "guid": "43098d9a-bf99-dd15-bc11-e5e19ef61685",
+          "locale": "en-us",
+          "source_ids": [
+            "337d3f05d3bb75d934c1f49fb8dcebf111c83ca8c75eb2060a3f22e1729c935f"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012"
+        },
+        {
+          "audio": "audio/48dcede7-dd90-5cbb-4a37-ff604f32434d.mp3",
+          "audio_bytes": 2033205,
+          "audio_sha256": "48dcede7dd905cbb4a37ff604f32434dff2012cfed35432a0cfbdd266d12a9d9",
+          "event_id": "autonomous-oceanographic-data-buoy-1970-04-14",
+          "guid": "48dcede7-dd90-5cbb-4a37-ff604f32434d",
+          "locale": "en-us",
+          "source_ids": [
+            "b24ea983f93c67d620bfbd5dc40d2c1f9f6c1e59332b6dc1eebee0ba2163db9c"
+          ],
+          "source_url": "https://patents.google.com/patent/US3506841A/en"
+        }
+      ],
+      "title": "Ocean Instruments"
+    },
+    "orbit-workshop": {
+      "feed": "shows/orbit-workshop/feed.xml",
+      "items": [
+        {
+          "audio": "audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
+          "audio_bytes": 2136859,
+          "audio_sha256": "d7ef0b132a98f651dcd2b67389e288bbf1bc54d37f094fab33b9719ec89d4d5b",
+          "event_id": "orbit-workshop-nasa-crew-logistics-testbed-2024-12-10",
+          "guid": "d7ef0b13-2a98-f651-dcd2-b67389e288bb",
+          "locale": "en-us",
+          "source_ids": [
+            "5d61e0dc446795f99b41a25708852cf7f51ad033f6268f7a3298c2fb9788342e"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf"
+        },
+        {
+          "audio": "audio/8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc.mp3",
+          "audio_bytes": 2160892,
+          "audio_sha256": "8b226dbe079b6d6c4956bb9ba7c5cfdc4ab309dc297f9b3eee9468b38b699060",
+          "event_id": "orbit-workshop-nasa-astrobee-proposal-2015-08-31",
+          "guid": "8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc",
+          "locale": "en-us",
+          "source_ids": [
+            "438984baf4d07b7cd935b16f94a674715fc54c9a19cae097f6fe1744fffff6d3"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/20150018250"
+        },
+        {
+          "audio": "audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3",
+          "audio_bytes": 2012725,
+          "audio_sha256": "dae9adfddaf602d5d43a67b694e37f0d39773e33ea9fd7183e911ab643434ca3",
+          "event_id": "spacecraft-experiment-pointing-1970-02-03",
+          "guid": "dae9adfd-daf6-02d5-d43a-67b694e37f0d",
+          "locale": "en-us",
+          "source_ids": [
+            "53f21bd9a7fa6fcf8a6b55ad679d5b4342e9e2bc0144c1ee3a8d5356d0108866",
+            "c38ba6e6c6a2be95d655307ae74bdda87d1f118bb44b09748d6851e8bb8a2b7a"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19710004657"
+        }
+      ],
+      "title": "Orbit Workshop"
+    },
+    "orbital-traffic": {
+      "feed": "shows/orbital-traffic/feed.xml",
+      "items": [
+        {
+          "audio": "audio/532420fc-8d76-d03a-7aba-fd558a0b38a1.mp3",
+          "audio_bytes": 2151278,
+          "audio_sha256": "532420fc8d76d03a7abafd558a0b38a1fae64b37ddce819ebf9dbe61afa0d591",
+          "event_id": "orbital-traffic-nasa-debris-risk-2024-05-20",
+          "guid": "532420fc-8d76-d03a-7aba-fd558a0b38a1",
+          "locale": "en-us",
+          "source_ids": [
+            "5374d54d3a1a9ab2253de80eafbb8b887566a70101551eef3a161e0dcdb6a8c2"
+          ],
+          "source_url": "https://www.nasa.gov/organizations/otps/nasa-study-provides-new-look-at-orbital-debris-potential-solutions/"
+        }
+      ],
+      "title": "Orbital Traffic"
+    },
+    "permission-to-operate": {
+      "feed": "shows/permission-to-operate/feed.xml",
+      "items": [
+        {
+          "audio": "audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3",
+          "audio_bytes": 2140620,
+          "audio_sha256": "a23b373a5b6dbdba8c9295b4570d10b74a6eb827041655329617ef19d2976ec3",
+          "event_id": "permission-to-operate-ohio-hb1034-introduced-2026-10-28",
+          "guid": "a23b373a-5b6d-bdba-8c92-95b4570d10b7",
+          "locale": "en-us",
+          "source_ids": [
+            "77feb61f37962629c2e23aed6a2227fa024b7f3d35dc08dbf985c37a5eff0566"
+          ],
+          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/"
+        },
+        {
+          "audio": "audio/fdcd3f58-98a8-ba39-98fc-3f484b28b2e9.mp3",
+          "audio_bytes": 2283772,
+          "audio_sha256": "fdcd3f5898a8ba3998fc3f484b28b2e9583b9827abfac55cb6e94b292aeb644f",
+          "event_id": "permission-to-operate-california-sb1298-2012-09-25",
+          "guid": "fdcd3f58-98a8-ba39-98fc-3f484b28b2e9",
+          "locale": "en-us",
+          "source_ids": [
+            "0a767daa4cf5e2e11b65fb571054c845e3823434ef6deb55419fa8b2373369b6"
+          ],
+          "source_url": "https://leginfo.ca.gov/pub/11-12/bill/sen/sb_1251-1300/sb_1298_bill_20120925_chaptered.html"
+        },
+        {
+          "audio": "audio/5ea5bd2c-b57f-204d-311d-29c51ab58e87.mp3",
+          "audio_bytes": 2395367,
+          "audio_sha256": "5ea5bd2cb57f204d311d29c51ab58e879679e9519dc2d375465398932f6b3df7",
+          "event_id": "permission-to-operate-faa-air-carrier-certification-2019-10-01",
+          "guid": "5ea5bd2c-b57f-204d-311d-29c51ab58e87",
+          "locale": "en-us",
+          "source_ids": [
+            "ec650f69f05fa934e96a129dd57fe1e4913d8aa612c2991eff2ca924a43c6c05"
+          ],
+          "source_url": "https://www.faa.gov/newsroom/us-transportation-secretary-elaine-l-chao-announces-faa-certification-ups-flight-forward"
+        }
+      ],
+      "title": "Permission to Operate"
+    },
+    "pick-pack-sort": {
+      "feed": "shows/pick-pack-sort/feed.xml",
+      "items": [
+        {
+          "audio": "audio/c6198d67-945e-16d5-2b45-bc615e1665a8.mp3",
+          "audio_bytes": 2135605,
+          "audio_sha256": "c6198d67945e16d52b45bc615e1665a891f51be5e59cc06085e8d8eee1afcb57",
+          "event_id": "pick-pack-sort-document-feeding-1970-04-14",
+          "guid": "c6198d67-945e-16d5-2b45-bc615e1665a8",
+          "locale": "en-us",
+          "source_ids": [
+            "4a68177a8e082fec1d282718b94606e5c5ce76cb053363230926744885452caa"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf"
+        },
+        {
+          "audio": "audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
+          "audio_bytes": 2230064,
+          "audio_sha256": "301e985adb96e2c2daccfbc34996256f46ccf713b16f5fa79770e0aabce99339",
+          "event_id": "pick-pack-sort-chilton-temperature-testing-1970-05-12",
+          "guid": "301e985a-db96-e2c2-dacc-fbc34996256f",
+          "locale": "en-us",
+          "source_ids": [
+            "d83a8e83c3f99deba2662897326e7fb4202ea701deb8a849b8137d6a7ef6dfd4"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369"
+        },
+        {
+          "audio": "audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
+          "audio_bytes": 1952957,
+          "audio_sha256": "dff122b49c17777ea2d5160e1558774afc7f0c9fe61f5dce1f35faa28757d0a5",
+          "event_id": "pick-pack-sort-devol-right-side-up-1970-03-31",
+          "guid": "dff122b4-9c17-777e-a2d5-160e1558774a",
+          "locale": "en-us",
+          "source_ids": [
+            "19134c3aab7fafb880be522f591e080e4126a6f3ff52eb8c2f9a70c54449b712"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf"
+        },
+        {
+          "audio": "audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
+          "audio_bytes": 2002694,
+          "audio_sha256": "4ed9d5edb5c4d62126a9270d9c01a765f69ce535cde14e48647aae2c554203ee",
+          "event_id": "pick-pack-sort-conveyor-can-transfer-1970-03-24",
+          "guid": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765",
+          "locale": "en-us",
+          "source_ids": [
+            "4a36e2decbccd5775cbf553b48d8dc02b48aa93e26e7102077d618f427663f2f"
+          ],
+          "source_url": "https://patents.google.com/patent/US3502195A/en"
+        },
+        {
+          "audio": "audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3",
+          "audio_bytes": 2178237,
+          "audio_sha256": "6425ca2fc678caf7c6dd726324e27538cd5fec80ceac7c37e16d0e04ca3a6e6e",
+          "event_id": "pick-pack-sort-handwritten-postal-codes-1970-07-05",
+          "guid": "6425ca2f-c678-caf7-c6dd-726324e27538",
+          "locale": "en-us",
+          "source_ids": [
+            "7e369aaaed8b8189e006fae39a40351bdca0c09029871447594b0355d213793a"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja"
+        },
+        {
+          "audio": "audio/f39bbcc6-1fef-d3da-e315-f95496f37e6c.mp3",
+          "audio_bytes": 1964242,
+          "audio_sha256": "f39bbcc61fefd3dae315f95496f37e6c848904963774891ac6b5c25273574798",
+          "event_id": "pick-pack-sort-conveyor-coding-1973-03-27",
+          "guid": "f39bbcc6-1fef-d3da-e315-f95496f37e6c",
+          "locale": "en-us",
+          "source_ids": [
+            "aae906cc209fa9c95996244f17f02ae92074fbcefc81bbaeebf7b0f56b442503"
+          ],
+          "source_url": "https://patents.google.com/patent/US3722425A/en"
+        }
+      ],
+      "title": "Pick, Pack, Sort"
+    },
+    "planetary-rovers": {
+      "feed": "shows/planetary-rovers/feed.xml",
+      "items": [
+        {
+          "audio": "audio/0bd5a085-64f1-26c7-ce42-0036f7db0e89.mp3",
+          "audio_bytes": 2126619,
+          "audio_sha256": "0bd5a08564f126c7ce420036f7db0e8975c6922a80cb943a4dfa83dde23d621b",
+          "event_id": "planetary-rovers-apollo16-radio-track-1972-11-16",
+          "guid": "0bd5a085-64f1-26c7-ce42-0036f7db0e89",
+          "locale": "en-us",
+          "source_ids": [
+            "28d0368b6136c7fd6a73fc3fdaa16724d2af34ca1c2f30531f7f507eeba53d4e"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19750003186"
+        },
+        {
+          "audio": "audio/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec.mp3",
+          "audio_bytes": 2138740,
+          "audio_sha256": "b6ed5672a3f045dd10c907a1c8dfb2ec38e490555f6c2ffb860e20b384a2c00c",
+          "event_id": "planetary-rovers-lunar-three-landmarks-1971-06-25",
+          "guid": "b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec",
+          "locale": "en-us",
+          "source_ids": [
+            "800155c046fc86b5652d3e6fdc1fb88703303fc979447705e1d636666f2bc10c"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19720007017"
+        },
+        {
+          "audio": "audio/24d80b6d-6b64-68e9-44ae-d1fbc863513b.mp3",
+          "audio_bytes": 2262038,
+          "audio_sha256": "24d80b6d6b6468e944aed1fbc863513b3fd5bda000c358f2452cce93b7e1267f",
+          "event_id": "planetary-rovers-nasa-robot-rock-dating-instrument-2015-07-24",
+          "guid": "24d80b6d-6b64-68e9-44ae-d1fbc863513b",
+          "locale": "en-us",
+          "source_ids": [
+            "f991d6c811c4308904466067ae2d83b38749413a2678f965d3bb8716ce0ad43c"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/20150015513"
+        },
+        {
+          "audio": "audio/2c1abf49-4fad-aa74-9ed1-68c46a989ac5.mp3",
+          "audio_bytes": 2105721,
+          "audio_sha256": "2c1abf494fadaa749ed168c46a989ac5ffdc2d3d16c815532c063c0302d2e719",
+          "event_id": "planetary-rovers-nasa-curiosity-first-drilled-sample-2013-02-21",
+          "guid": "2c1abf49-4fad-aa74-9ed1-68c46a989ac5",
+          "locale": "en-us",
+          "source_ids": [
+            "bf21e3724cd24f90a7303a833f537e39dbc37db8e87c35ff5f3a47b777fe5844"
+          ],
+          "source_url": "https://science.nasa.gov/resource/curiosity-collects-first-rock-sample-on-mars/"
+        },
+        {
+          "audio": "audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3",
+          "audio_bytes": 2019830,
+          "audio_sha256": "0659d1bae79ac3724c06c2468e50aa839492dc81b24fad860208921eee0b4379",
+          "event_id": "planetary-rovers-nasa-steering-redundancy-1971-09-09",
+          "guid": "0659d1ba-e79a-c372-4c06-c2468e50aa83",
+          "locale": "en-us",
+          "source_ids": [
+            "3511a2f8470105cab93999f2fd5cce593a0f9c46197225fd95f76647de79d997"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19720004516"
+        },
+        {
+          "audio": "audio/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2.mp3",
+          "audio_bytes": 2046162,
+          "audio_sha256": "cc1bc5ddd39f0bc67841ca24a7be4eb25ad5a54e8cbf85f08fc33dc96fa1e230",
+          "event_id": "planetary-rovers-nasa-lunar-hazard-mapping-1970-03-23",
+          "guid": "cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2",
+          "locale": "en-us",
+          "source_ids": [
+            "a9b6562f404647c328466b8d1c89d145de403825d8d63dd03673c139a1c9770a"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19700028123"
+        },
+        {
+          "audio": "audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3",
+          "audio_bytes": 2077927,
+          "audio_sha256": "69d0644579a78fcffb451b45e23f52d3d250a9844b4952cec7e0f6618a0bfe5c",
+          "event_id": "planetary-rovers-nasa-dual-mode-navigation-1970-01-20",
+          "guid": "69d06445-79a7-8fcf-fb45-1b45e23f52d3",
+          "locale": "en-us",
+          "source_ids": [
+            "2b2b415965b009d5a168ea25b8e8b2be7d34d6cea85367ed58d0b250d8b83e34"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19700026210"
+        },
+        {
+          "audio": "audio/bae70984-5248-f56f-367a-87e032e24131.mp3",
+          "audio_bytes": 2069567,
+          "audio_sha256": "bae709845248f56f367a87e032e24131df494d8b6e9d6af95b003c0283ff1b1e",
+          "event_id": "mariner-camera-shutter-1970-01-15",
+          "guid": "bae70984-5248-f56f-367a-87e032e24131",
+          "locale": "en-us",
+          "source_ids": [
+            "1a3df52be3858b3683b0d4b5e6edfa4745e8b4447784784c0eaf5a303ad0d401",
+            "2efffda40b243765cfdfe206ac6727ed659a9ced3ea84884f7601846dd227747"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19700012131"
+        }
+      ],
+      "title": "Planetary Rovers"
+    },
+    "recovery-machines": {
+      "feed": "shows/recovery-machines/feed.xml",
+      "items": [
+        {
+          "audio": "audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3",
+          "audio_bytes": 2171340,
+          "audio_sha256": "041e15d7e9a04ee284d3edc93aeeddbe6cf9a94dccd9dc69ddfe6ce38d84e9a9",
+          "event_id": "recovery-machines-rancho-wheelchair-controls-1970-03-31",
+          "guid": "041e15d7-e9a0-4ee2-84d3-edc93aeeddbe",
+          "locale": "en-us",
+          "source_ids": [
+            "3324b12f7763b4fc6b55b1458b5e6d9e3d78453ba2430fb1d136d8fd962d35f3"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true"
+        },
+        {
+          "audio": "audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3",
+          "audio_bytes": 2249081,
+          "audio_sha256": "30fbdd3ce9845b2901c876e02550df83eb3b50ea882a761b90401c33bc4a0588",
+          "event_id": "recovery-machines-mit-motion-measurement-2014-02-11",
+          "guid": "30fbdd3c-e984-5b29-01c8-76e02550df83",
+          "locale": "en-us",
+          "source_ids": [
+            "680fba38adb6e49a8317a3cf235fc8d63effe338ea255bed31c1baf5429a2ba1"
+          ],
+          "source_url": "https://news.mit.edu/2014/mit-robot-may-accelerate-trials-for-stroke-medications-0211"
+        }
+      ],
+      "title": "Recovery Machines"
+    },
+    "remote-hands": {
+      "feed": "shows/remote-hands/feed.xml",
+      "items": [
+        {
+          "audio": "audio/f483554b-41c8-7ba2-bba1-4121af51c759.mp3",
+          "audio_bytes": 2103213,
+          "audio_sha256": "f483554b41c87ba2bba14121af51c759fe11b02984a20018f6645b8a12e41b74",
+          "event_id": "remote-hands-nasa-teleoperator-hand-controller-1973-06-25",
+          "guid": "f483554b-41c8-7ba2-bba1-4121af51c759",
+          "locale": "en-us",
+          "source_ids": [
+            "fcafc3cdedda7e2f1f66983e671b510c7663def4ee02e0235585d3863bc25440"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf"
+        },
+        {
+          "audio": "audio/9a6c0fb7-1ef8-dc09-be99-33487e032953.mp3",
+          "audio_bytes": 2096108,
+          "audio_sha256": "9a6c0fb71ef8dc09be9933487e032953288d8b7d657c291d5a813d492e624ac8",
+          "event_id": "remote-hands-sealed-wrist-joint-1970-12-01",
+          "guid": "9a6c0fb7-1ef8-dc09-be99-33487e032953",
+          "locale": "en-us",
+          "source_ids": [
+            "c7b4b2168c383d292fa5aef8c0d8408d3a4dff8e28992d1a1ac3fa0bffc4a6bf"
+          ],
+          "source_url": "https://patents.google.com/patent/US3543592A/en"
+        },
+        {
+          "audio": "audio/8a331352-745b-56e2-b3f6-c80a8eb85f56.mp3",
+          "audio_bytes": 2006038,
+          "audio_sha256": "8a331352745b56e2b3f6c80a8eb85f56702437ed48087da2e322e587eb92faba",
+          "event_id": "remote-hands-whitney-moving-camera-1972-07-04",
+          "guid": "8a331352-745b-56e2-b3f6-c80a8eb85f56",
+          "locale": "en-us",
+          "source_ids": [
+            "8d8539ca1d9f91271abe4a221f7d55d8ea1c68d38a427903443e1be31cc6699c"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19720022774"
+        },
+        {
+          "audio": "audio/4974ca2e-3b0f-4750-8c14-5ddba538ee4e.mp3",
+          "audio_bytes": 1969675,
+          "audio_sha256": "4974ca2e3b0f47508c145ddba538ee4e8b5d8f3abaadac0c4230504e2548732d",
+          "event_id": "remote-hands-nasa-lunar-rover-ground-study-1970-06-30",
+          "guid": "4974ca2e-3b0f-4750-8c14-5ddba538ee4e",
+          "locale": "en-us",
+          "source_ids": [
+            "7706d942f8fd3366b3b296acd2cc9f2b8d04b6c6789af6c24df88b875e81d1b9"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19700033701"
+        },
+        {
+          "audio": "audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3",
+          "audio_bytes": 2370498,
+          "audio_sha256": "dc2aebf6fb8f203eae250c21956a362b17cf9aaa03201d335b032e89dc8b978c",
+          "event_id": "remote-hands-archive-1970-07-23",
+          "guid": "dc2aebf6-fb8f-203e-ae25-0c21956a362b",
+          "locale": "en-us",
+          "source_ids": [
+            "ffef9549fed998b2b8a4c54502e15e3a491e54c39f23d55ae3eea6f5052ba09d"
+          ],
+          "source_url": "https://patents.google.com/patent/DE2000013A1/de"
+        }
+      ],
+      "title": "Remote Hands"
+    },
+    "robot-foundation-models": {
+      "feed": "shows/robot-foundation-models/feed.xml",
+      "items": [
+        {
+          "audio": "audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
+          "audio_bytes": 2179491,
+          "audio_sha256": "eda50e51bac26db5481395d4b35b0501e769088c5b6243cec25b67a9173c2cda",
+          "event_id": "robot-foundation-models-robbyant-robot-map-memory-2026-11-27",
+          "guid": "eda50e51-bac2-6db5-4813-95d4b35b0501",
+          "locale": "en-us",
+          "source_ids": [
+            "79845132f225609abefd46b20c62ce157a47843769457322944220c017ab22f2"
+          ],
+          "source_url": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167"
+        },
+        {
+          "audio": "audio/0cb2760d-3e2b-0e2a-1a5b-366be7806167.mp3",
+          "audio_bytes": 2124320,
+          "audio_sha256": "0cb2760d3e2b0e2a1a5b366be7806167aa2a1fdf9bed0d71fbab8ac70cc05361",
+          "event_id": "robot-foundation-models-deepmind-vision-action-2023-07-28",
+          "guid": "0cb2760d-3e2b-0e2a-1a5b-366be7806167",
+          "locale": "en-us",
+          "source_ids": [
+            "fc537a17db9ec3a825c227165d293a0a102557587185a680c15e31f308574892"
+          ],
+          "source_url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/"
+        }
+      ],
+      "title": "Robot Foundation Models"
+    },
+    "robot-grippers": {
+      "feed": "shows/robot-grippers/feed.xml",
+      "items": [
+        {
+          "audio": "audio/ccb88541-ae94-a52f-7e51-1b9d295b136e.mp3",
+          "audio_bytes": 2068732,
+          "audio_sha256": "ccb88541ae94a52f7e511b9d295b136ebbf18157e2431125ce37bd47bb5760fd",
+          "event_id": "robot-grippers-nasa-patent-contact-calculation-2015-06-30",
+          "guid": "ccb88541-ae94-a52f-7e51-1b9d295b136e",
+          "locale": "en-us",
+          "source_ids": [
+            "eb85dd13c478d71056188b95bb29724bda59440014a5ec2c0d8460d33690c6a7"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/20150012208"
+        },
+        {
+          "audio": "audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3",
+          "audio_bytes": 2036967,
+          "audio_sha256": "3ec73c0651a30141c255ecac265c251c4eb436f77c84be113df6a1fc31178c7e",
+          "event_id": "tactile-sensing-electromechanical-hand-1970-05-05",
+          "guid": "3ec73c06-51a3-0141-c255-ecac265c251c",
+          "locale": "en-us",
+          "source_ids": [
+            "e9c0066209742085c56d65eea0d2223b73e1aa72f34c74d0578869ce0587fa76"
+          ],
+          "source_url": "https://patents.google.com/patent/US3509583A/en"
+        }
+      ],
+      "title": "Robot Grippers"
+    },
+    "robot-imitation-learning": {
+      "feed": "shows/robot-imitation-learning/feed.xml",
+      "items": [
+        {
+          "audio": "audio/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57.mp3",
+          "audio_bytes": 2123066,
+          "audio_sha256": "8c19bbbe85fa1a90509ad6e63ae0ad57f2cbdbf5213614670127524b8ea746a2",
+          "event_id": "robot-imitation-learning-freedy-learning-arm-1970-07-17",
+          "guid": "8c19bbbe-85fa-1a90-509a-d6e63ae0ad57",
+          "locale": "en-us",
+          "source_ids": [
+            "634501ca63705960b517715d387d5844b9013a992e9d1c1551d6f13a85ba02ad"
+          ],
+          "source_url": "https://www.rijha.org/wp-content/uploads/voiceandherald/1967/1970-7-17.pdf"
+        },
+        {
+          "audio": "audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3",
+          "audio_bytes": 2085241,
+          "audio_sha256": "74aa44deff8438d1a3f7a5b18e15c43bb914d3b306d6f3e9c396b8cd6bdf10c7",
+          "event_id": "robot-imitation-learning-mit-object-geometry-2022-04-25",
+          "guid": "74aa44de-ff84-38d1-a3f7-a5b18e15c43b",
+          "locale": "en-us",
+          "source_ids": [
+            "fe7b7089a596731deb7dd91170756ae2d6562c03b1850abe21934b586b957e6a"
+          ],
+          "source_url": "https://news.mit.edu/2022/teach-pick-robots-new-task-0425"
+        }
+      ],
+      "title": "Robot Imitation Learning"
+    },
+    "robot-radio": {
+      "feed": "shows/robot-radio/feed.xml",
+      "items": [],
+      "title": "Robot Radio"
+    },
+    "robot-reinforcement-learning": {
+      "feed": "shows/robot-reinforcement-learning/feed.xml",
+      "items": [
+        {
+          "audio": "audio/463b9d3e-716e-e194-c44c-d1a68b62349e.mp3",
+          "audio_bytes": 2156085,
+          "audio_sha256": "463b9d3e716ee194c44cd1a68b62349e2e6a2496e9ae1eac35c50f482611d396",
+          "event_id": "robot-reinforcement-learning-google-grasp-feedback-2018-06-28",
+          "guid": "463b9d3e-716e-e194-c44c-d1a68b62349e",
+          "locale": "en-us",
+          "source_ids": [
+            "35933bf65a8b87a3ee1828feb69b1437cc3a72e364eea9d5e2e3011bf861919d"
+          ],
+          "source_url": "https://research.google/blog/scalable-deep-reinforcement-learning-for-robotic-manipulation/"
+        }
+      ],
+      "title": "Robot Reinforcement Learning"
+    },
+    "robot-training-data": {
+      "feed": "shows/robot-training-data/feed.xml",
+      "items": [
+        {
+          "audio": "audio/1c12fcfe-4da7-772c-9056-424ac42f0b58.mp3",
+          "audio_bytes": 2252216,
+          "audio_sha256": "1c12fcfe4da7772c9056424ac42f0b5800ed30d9fcb18c160e1e87200cf489c7",
+          "event_id": "robot-training-data-research-archive-2026-07-13",
+          "guid": "1c12fcfe-4da7-772c-9056-424ac42f0b58",
+          "locale": "en-us",
+          "source_ids": [
+            "7057161d98c69151cc3e891d5fe7ce3f12e6a0e017bae5d572d568495eba52d4"
+          ],
+          "source_url": "https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-to-help-robots-get-crucial-training-data-0713"
+        }
+      ],
+      "title": "Robot Training Data"
+    },
+    "robotaxi-report": {
+      "feed": "shows/robotaxi-report/feed.xml",
+      "items": [
+        {
+          "audio": "audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3",
+          "audio_bytes": 2174057,
+          "audio_sha256": "9878915686cb61e4084a87e1c5d37262f82887bfa5ea4e5353352ab521e04dc3",
+          "event_id": "robotaxi-report-source-archive-2017-11-07",
+          "guid": "98789156-86cb-61e4-084a-87e1c5d37262",
+          "locale": "en-us",
+          "source_ids": [
+            "b95c379680d3bc702b20199770b4091537b2e8f7f2cd7f5a9ea852e8a1e2b02c"
+          ],
+          "source_url": "https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/"
+        }
+      ],
+      "title": "Robotaxi Report"
+    },
+    "robotics-capital": {
+      "feed": "shows/robotics-capital/feed.xml",
+      "items": [
+        {
+          "audio": "audio/afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd.mp3",
+          "audio_bytes": 2343122,
+          "audio_sha256": "afe415b30676c5d0a8ec3dfa2e1fb4fd173af4aec6d4a37e24809c73d266f7a7",
+          "event_id": "robotics-capital-anybotics-series-b-2023-05-16",
+          "guid": "afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd",
+          "locale": "en-us",
+          "source_ids": [
+            "a56f7ccddc619addc3d2630bc173e43f160933b0b0085a6161c82abd86b7cf1a"
+          ],
+          "source_url": "https://www.ngpcap.com/insights/anybotics-secures-50m-series-b-funding-to-revolutionize-industrial-inspection-with-its-four-legged-robotic-workforce"
+        }
+      ],
+      "title": "Robotics Capital"
+    },
+    "robotics-m-a": {
+      "feed": "shows/robotics-m-a/feed.xml",
+      "items": [
+        {
+          "audio": "audio/13e9a33e-bc81-2680-5cb3-6130c0b2dadc.mp3",
+          "audio_bytes": 2196836,
+          "audio_sha256": "13e9a33ebc8126805cb36130c0b2dadc5413d0abcc5f928d7407f7a0bb3cc949",
+          "event_id": "robotics-m-a-amazon-kiva-agreement-2012-03-19",
+          "guid": "13e9a33e-bc81-2680-5cb3-6130c0b2dadc",
+          "locale": "en-us",
+          "source_ids": [
+            "87f61b1a52d8e4c790da9a94198e22451bda17cf9508a11de3b4f18f3569c525"
+          ],
+          "source_url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+        },
+        {
+          "audio": "audio/ba6082f5-c8d4-c12a-2bee-243e17f32f27.mp3",
+          "audio_bytes": 2319925,
+          "audio_sha256": "ba6082f5c8d4c12a2bee243e17f32f27fa7f49c530c80d963a5960a12555dfe7",
+          "event_id": "robotics-m-a-boston-dynamics-hyundai-close-2021-06-21",
+          "guid": "ba6082f5-c8d4-c12a-2bee-243e17f32f27",
+          "locale": "en-us",
+          "source_ids": [
+            "e8c4f2441fc57d538f46217327ca6e1208cc162b815ce1517319e3a22de2d643"
+          ],
+          "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516"
+        }
+      ],
+      "title": "Robotics M&A"
+    },
+    "robots-at-home": {
+      "feed": "shows/robots-at-home/feed.xml",
+      "items": [
+        {
+          "audio": "audio/f1a2e666-3d8e-0520-4e89-c0908fc87022.mp3",
+          "audio_bytes": 2148980,
+          "audio_sha256": "f1a2e6663d8e05204e89c0908fc8702274fb7c816fa0d34c44c80ff13cb12cb6",
+          "event_id": "robots-at-home-mit-multiple-view-recognition-2015-01-12",
+          "guid": "f1a2e666-3d8e-0520-4e89-c0908fc87022",
+          "locale": "en-us",
+          "source_ids": [
+            "78193a2bd0ab8daa23a42b70f30aa48a89b79b7183da2106038091a7f137143b"
+          ],
+          "source_url": "https://news.mit.edu/2015/algorithm-for-better-robot-object-recognition-0112"
+        },
+        {
+          "audio": "audio/5cc97202-8ebd-e17f-fb12-1e98654cde64.mp3",
+          "audio_bytes": 2483138,
+          "audio_sha256": "5cc972028ebde17ffb121e98654cde64ff134753e1ad9f80eb33c4e947c605b7",
+          "event_id": "robots-at-home-research-archive-2023-07-14",
+          "guid": "5cc97202-8ebd-e17f-fb12-1e98654cde64",
+          "locale": "en-us",
+          "source_ids": [
+            "5834cb5d6fe21dc5586f8e9162248a11278c0e8982c4dd561705676b3b3da11b"
+          ],
+          "source_url": "https://news.mit.edu/2023/ai-helps-household-robots-cut-planning-time-half-0714"
+        }
+      ],
+      "title": "Robots at Home"
+    },
+    "secure-by-design": {
+      "feed": "shows/secure-by-design/feed.xml",
+      "items": [
+        {
+          "audio": "audio/363c3115-3564-3f25-554a-fe3f72363473.mp3",
+          "audio_bytes": 2150025,
+          "audio_sha256": "363c311535643f25554afe3f723634739d4595149c0f9131119fd71f402ce102",
+          "event_id": "secure-by-design-cisa-ot-procurement-2025-01-13",
+          "guid": "363c3115-3564-3f25-554a-fe3f72363473",
+          "locale": "en-us",
+          "source_ids": [
+            "ea0e9018de6c242067fe8d9f7a6a5be125208b1a28fc18d69bbd7c0e0486e54a"
+          ],
+          "source_url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3cc4725"
+        }
+      ],
+      "title": "Secure by Design"
+    },
+    "shared-skies": {
+      "feed": "shows/shared-skies/feed.xml",
+      "items": [
+        {
+          "audio": "audio/fcad4da5-74c9-de4e-e4a9-1813d5d72999.mp3",
+          "audio_bytes": 2290041,
+          "audio_sha256": "fcad4da574c9de4ee4a91813d5d729996503f1c6bc36b0df26e942baa7398d1b",
+          "event_id": "shared-skies-faa-first-uas-roadmap-2013-11-07",
+          "guid": "fcad4da5-74c9-de4e-e4a9-1813d5d72999",
+          "locale": "en-us",
+          "source_ids": [
+            "4327ce758a168836a4e7791e6ca22e257057de3cc3d4d01dea2624b0aede1938"
+          ],
+          "source_url": "https://www.faa.gov/speeches/uas-roadmap"
+        },
+        {
+          "audio": "audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3",
+          "audio_bytes": 2313029,
+          "audio_sha256": "0f3b2b637d8ed994074df89acd2ecba7d1e662915483ddac993503b7a00ba4a6",
+          "event_id": "shared-skies-nasa-drone-traffic-project-2021-06-22",
+          "guid": "0f3b2b63-7d8e-d994-074d-f89acd2ecba7",
+          "locale": "en-us",
+          "source_ids": [
+            "a9c16243850b830479ad4aa772c36ff298571e6946e6e408e1ccd540b444c4b7"
+          ],
+          "source_url": "https://www.nasa.gov/aeronautics/air-traffic-solutions/new-era-begins-as-drone-traffic-management-project-wraps-up/"
+        }
+      ],
+      "title": "Shared Skies"
+    },
+    "sidewalk-dispatch": {
+      "feed": "shows/sidewalk-dispatch/feed.xml",
+      "items": [
+        {
+          "audio": "audio/7b5bf503-f5b3-4281-d4fc-78f3cadd0893.mp3",
+          "audio_bytes": 2053058,
+          "audio_sha256": "7b5bf503f5b34281d4fc78f3cadd08932eb5541ddf75d6d697814e767388acb0",
+          "event_id": "sidewalk-dispatch-starship-fairfax-campus-2019-01-22",
+          "guid": "7b5bf503-f5b3-4281-d4fc-78f3cadd0893",
+          "locale": "en-us",
+          "source_ids": [
+            "256b9d97e83d7cc90fe6ceaf6ec93a2ff178ffcb98a5c9388b005e77cc73dc2c"
+          ],
+          "source_url": "https://www.multivu.com/players/English/8398251-sodexo-starship-technologies-delivery-robots-george-mason-university-fairfax/"
+        }
+      ],
+      "title": "Sidewalk Dispatch"
+    },
+    "sim-to-real": {
+      "feed": "shows/sim-to-real/feed.xml",
+      "items": [
+        {
+          "audio": "audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3",
+          "audio_bytes": 3301084,
+          "audio_sha256": "e618616a9fa796dec5da5078e6e7d9c173d4666287a53ee28f6fc1819783bf88",
+          "event_id": "sim-to-real-research-archive-2024-07-31",
+          "guid": "e618616a-9fa7-96de-c5da-5078e6e7d9c1",
+          "locale": "en-us",
+          "source_ids": [
+            "8eabc924a0e7409cc6b3c2d606611026a7667a4361a2f840c1705924b2c49fd0"
+          ],
+          "source_url": "https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731"
+        }
+      ],
+      "title": "Sim to Real"
+    },
+    "subsea-infrastructure-robotics": {
+      "feed": "shows/subsea-infrastructure-robotics/feed.xml",
+      "items": [
+        {
+          "audio": "audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3",
+          "audio_bytes": 2238005,
+          "audio_sha256": "543350a59cfe555889a640d96da9becff1b5e1e765f0b2440b30d9a49b68a3e7",
+          "event_id": "subsea-infrastructure-robotics-whoi-jason-upgrade-2016-03-29",
+          "guid": "543350a5-9cfe-5558-89a6-40d96da9becf",
+          "locale": "en-us",
+          "source_ids": [
+            "9c68f602443eec6eb7f42ab0f0e0438b7af798b6c7d6a76f9ecbd3cf2a8975fc"
+          ],
+          "source_url": "https://www.whoi.edu/press-room/news-release/jason-upgrade/"
+        }
+      ],
+      "title": "Subsea Infrastructure Robotics"
+    },
+    "synthetic-worlds": {
+      "feed": "shows/synthetic-worlds/feed.xml",
+      "items": [
+        {
+          "audio": "audio/091104c3-6d21-e2d1-5e93-4eacacac019c.mp3",
+          "audio_bytes": 2178446,
+          "audio_sha256": "091104c36d21e2d15e934eacacac019c061731019c0ad8558e6480fb54d3323c",
+          "event_id": "synthetic-worlds-bbn-robot-simulation-1972-06-15",
+          "guid": "091104c3-6d21-e2d1-5e93-4eacacac019c",
+          "locale": "en-us",
+          "source_ids": [
+            "9d833880db694584c1e6c418fa62fe99a303eb75f5d041d44dc6a067bef8fb0c"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19720020547"
+        },
+        {
+          "audio": "audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3",
+          "audio_bytes": 2365483,
+          "audio_sha256": "167b9faa9056fca2af497aee23f9d97aa116cc2ab5f8386456d330da2d36ac3c",
+          "event_id": "synthetic-worlds-google-grasp-simulation-gap-2017-10-31",
+          "guid": "167b9faa-9056-fca2-af49-7aee23f9d97a",
+          "locale": "en-us",
+          "source_ids": [
+            "159a6d807d05b9ec8cc56cde414b3b4aebb23d6c50829ab0e2c7f6315c877ca4"
+          ],
+          "source_url": "https://research.google/blog/closing-the-simulation-to-reality-gap-for-deep-robotic-learning/"
+        }
+      ],
+      "title": "Synthetic Worlds"
+    },
+    "the-automated-jobsite": {
+      "feed": "shows/the-automated-jobsite/feed.xml",
+      "items": [
+        {
+          "audio": "audio/9f0fc671-5cf2-7c9e-df05-f825e8ce02b9.mp3",
+          "audio_bytes": 2132888,
+          "audio_sha256": "9f0fc6715cf27c9edf05f825e8ce02b98a7e8ac2beb52c1c35659281349a2b42",
+          "event_id": "the-automated-jobsite-mx3d-metal-bridge-proposal-2015-06-10",
+          "guid": "9f0fc671-5cf2-7c9e-df05-f825e8ce02b9",
+          "locale": "en-us",
+          "source_ids": [
+            "ec2c8a579e83cb7cd7f1790285c04106d17c5c09046985541078abb70e3809c6"
+          ],
+          "source_url": "https://old.mx3d.com/mx3d-bridge-watch-the-start-of-a-project/"
+        },
+        {
+          "audio": "audio/dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a.mp3",
+          "audio_bytes": 2040101,
+          "audio_sha256": "dc3a2d0b966b2e6645ae0b5fb6ed702ad64a8089b0dd01220d6dfdf0707be36d",
+          "event_id": "the-automated-jobsite-mit-construction-2017-04-26",
+          "guid": "dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a",
+          "locale": "en-us",
+          "source_ids": [
+            "01852dfba8162168931e644e79f3c904bbcf690429c40c6b9a2c934cbe35f4dc"
+          ],
+          "source_url": "https://news.mit.edu/2017/3-d-printing-buildings-0426"
+        }
+      ],
+      "title": "The Automated Jobsite"
+    },
+    "the-automated-pharmacy": {
+      "feed": "shows/the-automated-pharmacy/feed.xml",
+      "items": [
+        {
+          "audio": "audio/c468f569-a75c-172b-6020-45f19ae767b1.mp3",
+          "audio_bytes": 2087122,
+          "audio_sha256": "c468f569a75c172b602045f19ae767b171b5b4dcf30ec7d709844a492e93e22f",
+          "event_id": "the-automated-pharmacy-va-packaging-2022-05-20",
+          "guid": "c468f569-a75c-172b-6020-45f19ae767b1",
+          "locale": "en-us",
+          "source_ids": [
+            "be5a9583f39f369ae20bfa2d0d45c751aba91825c6c61bfa76bfd32553a6d6a0"
+          ],
+          "source_url": "https://www.va.gov/northern-california-health-care/stories/pills-pharmacy-robot-debuts-at-redding-va-clinic/"
+        }
+      ],
+      "title": "The Automated Pharmacy"
+    },
+    "the-automated-port": {
+      "feed": "shows/the-automated-port/feed.xml",
+      "items": [
+        {
+          "audio": "audio/d15a95f7-c0f3-5e3f-be8f-6e522782e5ae.mp3",
+          "audio_bytes": 2178237,
+          "audio_sha256": "d15a95f7c0f35e3fbe8f6e522782e5ae3ccd1ebfb79c36c1ac04149558532cf1",
+          "event_id": "the-automated-port-tuas-opening-2022-09-01",
+          "guid": "d15a95f7-c0f3-5e3f-be8f-6e522782e5ae",
+          "locale": "en-us",
+          "source_ids": [
+            "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
+          ],
+          "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
+        }
+      ],
+      "title": "The Automated Port"
+    },
+    "the-autonomous-lab": {
+      "feed": "shows/the-autonomous-lab/feed.xml",
+      "items": [
+        {
+          "audio": "audio/bb6f9784-0dc4-19d3-861c-09df25a0857e.mp3",
+          "audio_bytes": 2242603,
+          "audio_sha256": "bb6f97840dc419d3861c09df25a0857e8f0d82df681f1e13e5ea092c4a3821ce",
+          "event_id": "the-autonomous-lab-two-wavelengths-1970-11-25",
+          "guid": "bb6f9784-0dc4-19d3-861c-09df25a0857e",
+          "locale": "en-us",
+          "source_ids": [
+            "e345ae8ab9ec22d03a221895ed8b7e8a265e40fb155e5a407a6382ae1a54f18e"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_07.pdf"
+        },
+        {
+          "audio": "audio/eb9508bd-2160-755f-aea1-3320ee47e3ff.mp3",
+          "audio_bytes": 2127037,
+          "audio_sha256": "eb9508bd2160755faea13320ee47e3ffa6c7332978bfcef34f259d90615fb318",
+          "event_id": "the-autonomous-lab-liquid-sample-dispenser-1970-01-20",
+          "guid": "eb9508bd-2160-755f-aea1-3320ee47e3ff",
+          "locale": "en-us",
+          "source_ids": [
+            "daa08c7398f6b117c06ecdcd404734f68171f3f905fe9208eb4ef00444c07e47"
+          ],
+          "source_url": "https://patents.google.com/patent/US3491369A/en"
+        },
+        {
+          "audio": "audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3",
+          "audio_bytes": 2089420,
+          "audio_sha256": "36e7816bcb0691d02b0a19110e87401566698d91c76f34fe33b152a7680f7e1e",
+          "event_id": "the-autonomous-lab-source-archive-2026-09-17",
+          "guid": "36e7816b-cb06-91d0-2b0a-19110e874015",
+          "locale": "en-us",
+          "source_ids": [
+            "d60d413610c368252e12824874d18af13fb68da99ee4b6ae98d1579666a03c9d"
+          ],
+          "source_url": "https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917"
+        }
+      ],
+      "title": "The Autonomous Lab"
+    },
+    "the-human-shift": {
+      "feed": "shows/the-human-shift/feed.xml",
+      "items": [
+        {
+          "audio": "audio/cd1226f2-2df0-175a-0dc3-83b6acc9b311.mp3",
+          "audio_bytes": 2131425,
+          "audio_sha256": "cd1226f22df0175a0dc383b6acc9b3118f6e3c7652b62d100df1f2a858ad9420",
+          "event_id": "the-human-shift-fridley-orchard-workstation-1970-11-03",
+          "guid": "cd1226f2-2df0-175a-0dc3-83b6acc9b311",
+          "locale": "en-us",
+          "source_ids": [
+            "d95a52353182d059fc6b5b8462e94c82f9d04d4e5f452f637ab924630ff405bd"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236"
+        },
+        {
+          "audio": "audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
+          "audio_bytes": 2032996,
+          "audio_sha256": "1e1642cd9e0ff42224c903907e39b014e848f6800d4c188367ac0ad8fa238fdb",
+          "event_id": "the-human-shift-road-tunnel-control-room-1970-06-25",
+          "guid": "1e1642cd-9e0f-f422-24c9-03907e39b014",
+          "locale": "en-us",
+          "source_ids": [
+            "84ab3db4598ea848aa08119edf12ca559ea39062b7487a9379931c5027648e90"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf"
+        },
+        {
+          "audio": "audio/1a587f7d-96cc-8562-1df5-12cfdadd0729.mp3",
+          "audio_bytes": 2115543,
+          "audio_sha256": "1a587f7d96cc85621df512cfdadd0729277574035419e4784d45e07e0128d3e0",
+          "event_id": "the-human-shift-steel-crew-display-1970-08-25",
+          "guid": "1a587f7d-96cc-8562-1df5-12cfdadd0729",
+          "locale": "en-us",
+          "source_ids": [
+            "44ea3c05d033e3a858e6fe207d0685c916f3e6c1befa10362c6abac73ad5b680"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/08/1970_08_01.pdf"
+        },
+        {
+          "audio": "audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3",
+          "audio_bytes": 2134978,
+          "audio_sha256": "f8c038b5722f74ebf1514935afabe9b09b1ea1f0978373b6c29dedf4de079d31",
+          "event_id": "the-human-shift-tuas-operator-training-2022-09-01",
+          "guid": "f8c038b5-722f-74eb-f151-4935afabe9b0",
+          "locale": "en-us",
+          "source_ids": [
+            "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
+          ],
+          "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
+        }
+      ],
+      "title": "The Human Shift"
+    },
+    "the-manipulation-lab": {
+      "feed": "shows/the-manipulation-lab/feed.xml",
+      "items": [
+        {
+          "audio": "audio/efa23243-b788-78ff-c09e-1aa641020ea5.mp3",
+          "audio_bytes": 2211047,
+          "audio_sha256": "efa23243b78878ffc09e1aa641020ea5d2fb7ddd5b26fc0893c94933228e5cd3",
+          "event_id": "the-manipulation-lab-hitachi-drawing-assembly-1970-11-25",
+          "guid": "efa23243-b788-78ff-c09e-1aa641020ea5",
+          "locale": "en-us",
+          "source_ids": [
+            "4a24714cf19a8c3f18635acc65df0901f99a0be143137d8977d206e7843df004"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_00_news.pdf"
+        },
+        {
+          "audio": "audio/8751f942-243c-647f-2649-063ec8ee4bc7.mp3",
+          "audio_bytes": 2168624,
+          "audio_sha256": "8751f942243c647f2649063ec8ee4bc794966abc58854a2f1e40394aab7b6a91",
+          "event_id": "the-manipulation-lab-jpl-cognosys-phase-1-1972-09-15",
+          "guid": "8751f942-243c-647f-2649-063ec8ee4bc7",
+          "locale": "en-us",
+          "source_ids": [
+            "87accc7be035670acbce76d34ac0d9f503a2bb54718c5a5d6cddb3ba4ccb7c0f"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19720025542"
+        },
+        {
+          "audio": "audio/ae01a3ee-7e29-7d98-6b5e-44711c73d66a.mp3",
+          "audio_bytes": 2124111,
+          "audio_sha256": "ae01a3ee7e297d986b5e44711c73d66a36c52d196b0d262ad0a6965bfe275816",
+          "event_id": "the-manipulation-lab-fraunhofer-flexible-arm-prize-2010-12-02",
+          "guid": "ae01a3ee-7e29-7d98-6b5e-44711c73d66a",
+          "locale": "en-us",
+          "source_ids": [
+            "e3ff4cac0ffb9b3b0abb7cd93f5cbfb8a5a93c699f2e867749f5c76e05fa1d46"
+          ],
+          "source_url": "https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html"
+        },
+        {
+          "audio": "audio/af1d1e4c-441c-8e2d-6d24-06c30c170542.mp3",
+          "audio_bytes": 1985767,
+          "audio_sha256": "af1d1e4c441c8e2d6d2406c30c170542286daab8bd85aeec8b090d7c4277af39",
+          "event_id": "the-manipulation-lab-us3522838a-1970-08-04",
+          "guid": "af1d1e4c-441c-8e2d-6d24-06c30c170542",
+          "locale": "en-us",
+          "source_ids": [
+            "6f03593187e2778a771974cddbaf7a393216cc343ef2057b0b5f8f8487bbe1bc"
+          ],
+          "source_url": "https://patents.google.com/patent/US3522838A/en"
+        },
+        {
+          "audio": "audio/71e873a0-5256-90e9-7d24-0573b8730bcb.mp3",
+          "audio_bytes": 1944807,
+          "audio_sha256": "71e873a0525690e97d240573b8730bcbf6482f85546655d043a078f075e9d13e",
+          "event_id": "the-manipulation-lab-us3543947a-1970-12-01",
+          "guid": "71e873a0-5256-90e9-7d24-0573b8730bcb",
+          "locale": "en-us",
+          "source_ids": [
+            "f873cdf562001323cd127d8fb4ef7f247b3989acbeb09e61e6f44a09df19ad12"
+          ],
+          "source_url": "https://patents.google.com/patent/US3543947A/en"
+        },
+        {
+          "audio": "audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3",
+          "audio_bytes": 3153127,
+          "audio_sha256": "52e1458ac45758db314b1d8fc1bf12d13f6ae52a3d999248194f3d3f27e7071d",
+          "event_id": "the-manipulation-lab-archive-1970-07-05",
+          "guid": "52e1458a-c457-58db-314b-1d8fc1bf12d1",
+          "locale": "en-us",
+          "source_ids": [
+            "29a36b116f778b9422027e60eea558752ee511254ed02874bfc2897e6320e23f"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076129/_article/-char/ja/"
+        }
+      ],
+      "title": "The Manipulation Lab"
+    },
+    "the-robot-cell": {
+      "feed": "shows/the-robot-cell/feed.xml",
+      "items": [
+        {
+          "audio": "audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
+          "audio_bytes": 2083987,
+          "audio_sha256": "1ad2f16978d45c2f6389d2740e9b387bc8fd2717261940cddbacd3bdaa15d960",
+          "event_id": "the-robot-cell-nasa-welding-workcell-host-1986-05-08",
+          "guid": "1ad2f169-78d4-5c2f-6389-d2740e9b387b",
+          "locale": "en-us",
+          "source_ids": [
+            "8b38af97bff3451628f3a4c9521790fb55f176b1f6750ba22a9d68adf766f32d"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf"
+        },
+        {
+          "audio": "audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
+          "audio_bytes": 2037176,
+          "audio_sha256": "0c1427e2c0d89cbeeab3df0675d3bbd1990eb41b608a7af64a810188f4490836",
+          "event_id": "the-robot-cell-jsme-rough-turning-1970-10-05",
+          "guid": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1",
+          "locale": "en-us",
+          "source_ids": [
+            "da9cc42b64097a2335e614d655bb6bdc5c74dca62507700aaff0f84609e1e88f"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja"
+        },
+        {
+          "audio": "audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
+          "audio_bytes": 2115125,
+          "audio_sha256": "9ba4a012c4a78710ecaad4f67ab2165510751978518f389a911f74beefedb264",
+          "event_id": "the-robot-cell-clay-car-to-press-die-1970-09-05",
+          "guid": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655",
+          "locale": "en-us",
+          "source_ids": [
+            "e795e9cffda87271881691ef1d738ead68e0b5f8ae57b672214a93ab4ee8961d"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf"
+        },
+        {
+          "audio": "audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
+          "audio_bytes": 1996843,
+          "audio_sha256": "1b3b327401142a495492fbd56bc28f5fa024affabd5c978866d65050bb94c73b",
+          "event_id": "the-robot-cell-replaceable-mill-controls-1970-07-25",
+          "guid": "1b3b3274-0114-2a49-5492-fbd56bc28f5f",
+          "locale": "en-us",
+          "source_ids": [
+            "47f0420732697e80694028beaacde0b4cce30e1045d16bfc06c8585e5a4feb45"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf"
+        },
+        {
+          "audio": "audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3",
+          "audio_bytes": 1954002,
+          "audio_sha256": "9123a9e37b17d19e188e7848bd6759bd1a2224a76f111a2a99299b7003a43c39",
+          "event_id": "the-robot-cell-yarn-winding-motors-1970-03-25",
+          "guid": "9123a9e3-7b17-d19e-188e-7848bd6759bd",
+          "locale": "en-us",
+          "source_ids": [
+            "59fb4fe2f3b39fb94c832fbc077d96705b226109a29269e74f5c44f49b31c491"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf"
+        },
+        {
+          "audio": "audio/47a43a7a-0f03-b6bf-bff4-fb4d897caa95.mp3",
+          "audio_bytes": 2190776,
+          "audio_sha256": "47a43a7a0f03b6bfbff4fb4d897caa95e11553b6c26901f60233ef28d8c8d98e",
+          "event_id": "the-robot-cell-jsme-car-door-line-1970-05-05",
+          "guid": "47a43a7a-0f03-b6bf-bff4-fb4d897caa95",
+          "locale": "en-us",
+          "source_ids": [
+            "ac67bc6bcef0a8d0d6588c88f81c674c5d6f50d8d57d0b430c4cf139a2d4bf9d"
+          ],
+          "source_url": "https://doi.org/10.1299/jsmemag.73.616_727"
+        },
+        {
+          "audio": "audio/9f1c487a-81e0-d64b-cf46-315d30c07114.mp3",
+          "audio_bytes": 2041355,
+          "audio_sha256": "9f1c487a81e0d64bcf46315d30c07114ed10fd3392b5fe42c724b05c81830f4d",
+          "event_id": "the-robot-cell-automatic-welding-seam-1970-09-22",
+          "guid": "9f1c487a-81e0-d64b-cf46-315d30c07114",
+          "locale": "en-us",
+          "source_ids": [
+            "6e3ea93a82a23ba863ea382d3449f064f8933d9c010ef42b3b6382451d2d6a6b"
+          ],
+          "source_url": "https://patents.google.com/patent/US3530273A/en"
+        },
+        {
+          "audio": "audio/b25dfbee-df8f-a078-b4f2-04624f283f44.mp3",
+          "audio_bytes": 2068105,
+          "audio_sha256": "b25dfbeedf8fa078b4f204624f283f44cb4c0a97af6cd0a79a8a4423e035cecf",
+          "event_id": "robot-industry-object-recognition-1970-01-05",
+          "guid": "b25dfbee-df8f-a078-b4f2-04624f283f44",
+          "locale": "en-us",
+          "source_ids": [
+            "29a189e0c8526c7ad12423f8731e8fb5e8321f6eed0a8bdfacd9c912732e481e",
+            "356bc0ec3f76aa6a7bdfb3a6d94add6c31ac62133a4086a33bcbe1666b49affa"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ00003075416/_article/-char/ja/"
+        }
+      ],
+      "title": "The Robot Cell"
+    },
+    "the-robotic-or": {
+      "feed": "shows/the-robotic-or/feed.xml",
+      "items": [
+        {
+          "audio": "audio/67c354cd-9a96-99c9-dc6b-297af93ced8e.mp3",
+          "audio_bytes": 2095481,
+          "audio_sha256": "67c354cd9a9699c9dc6b297af93ced8e3ba4a4ef9511e32cd5483599a6c8ccd5",
+          "event_id": "the-robotic-or-hansen-conformity-mark-2011-07-25",
+          "guid": "67c354cd-9a96-99c9-dc6b-297af93ced8e",
+          "locale": "en-us",
+          "source_ids": [
+            "41bc88aabde3fd50dfd595a86c0f24021d8525d2872aa24fa40ba9470cc45001"
+          ],
+          "source_url": "https://www.biospace.com/hansen-medical-receives-ce-mark-for-its-magellan-tm-robotic-system-for-peripheral-vascular-interventions"
+        },
+        {
+          "audio": "audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3",
+          "audio_bytes": 2115334,
+          "audio_sha256": "506af68c5d0ec0fa826229a994b25bf9fcc56707317f46816070c811b00a34e2",
+          "event_id": "the-robotic-or-fda-device-clearance-2024-03-14",
+          "guid": "506af68c-5d0e-c0fa-8262-29a994b25bf9",
+          "locale": "en-us",
+          "source_ids": [
+            "0be6793036f89e8c1985d6caf768f3c6600b4d4ef8dda68221ec027f6eb9db05"
+          ],
+          "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232610"
+        }
+      ],
+      "title": "The Robotic OR"
+    },
+    "the-safety-case": {
+      "feed": "shows/the-safety-case/feed.xml",
+      "items": [
+        {
+          "audio": "audio/21b426fe-0431-3253-68b7-ecf3681f3a69.mp3",
+          "audio_bytes": 2104885,
+          "audio_sha256": "21b426fe0431325368b7ecf3681f3a696c02b8a67f3cdeb2541faa4e6a7cba7a",
+          "event_id": "the-safety-case-station-sequence-monitor-1970-12-25",
+          "guid": "21b426fe-0431-3253-68b7-ecf3681f3a69",
+          "locale": "en-us",
+          "source_ids": [
+            "8d612e0842680037e37cbf10cc3121b4695157048720243e71d8f28470a446d8"
+          ],
+          "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/12/1970_12_03.pdf"
+        },
+        {
+          "audio": "audio/f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6.mp3",
+          "audio_bytes": 2128291,
+          "audio_sha256": "f0e4a0216f7a0aa8120c5a80f2b71ea6c1b389598268acd5161f76f521b3ed49",
+          "event_id": "the-safety-case-crane-failure-investigation-1970-01-05",
+          "guid": "f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6",
+          "locale": "en-us",
+          "source_ids": [
+            "54dd0a39d9383beeb70abc7d1e16ba0e1fffc24ca0394ea57b4b9a88acce7420"
+          ],
+          "source_url": "https://doi.org/10.1299/jsmemag.73.612_67"
+        },
+        {
+          "audio": "audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3",
+          "audio_bytes": 2172594,
+          "audio_sha256": "49b30f7e79680bdbf599581f89785943d829a5de7c9e285672cf822548f0daad",
+          "event_id": "the-safety-case-nasa-system-safety-1970-03-06",
+          "guid": "49b30f7e-7968-0bdb-f599-581f89785943",
+          "locale": "en-us",
+          "source_ids": [
+            "13c869b71da70c4c840395371bcd6ff1e2cb07fff47edd9218b7067951d92743"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/19940003975"
+        }
+      ],
+      "title": "The Safety Case"
+    },
+    "the-shared-workcell": {
+      "feed": "shows/the-shared-workcell/feed.xml",
+      "items": [
+        {
+          "audio": "audio/2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e.mp3",
+          "audio_bytes": 2160474,
+          "audio_sha256": "2396b8eef7b1c13430b773b2cfd0aa6e85912baa1207635629be68ef0be135f1",
+          "event_id": "the-shared-workcell-ifr-lightweight-arm-award-2012-05-30",
+          "guid": "2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e",
+          "locale": "en-us",
+          "source_ids": [
+            "6fa94b5f3a806e546d86ba85b34862dbe8587e1a1e193d74235751aa968ebe93"
+          ],
+          "source_url": "https://ifr.org/ifr-press-releases/news/8th-2012-invention-and-entrepreneurship-in-robotics-and-automation-iera-award"
+        },
+        {
+          "audio": "audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3",
+          "audio_bytes": 2166116,
+          "audio_sha256": "c398264c62a1d721492857dc2c2443e81550ff123e4c86022c9a4915eb503f26",
+          "event_id": "the-shared-workcell-cobots-1999-09-14",
+          "guid": "c398264c-62a1-d721-4928-57dc2c2443e8",
+          "locale": "en-us",
+          "source_ids": [
+            "1b2181fd55a97d95c605fce015ef9cfc621e421dba86042f2ae4e2b7919da0cb"
+          ],
+          "source_url": "https://patents.google.com/patent/US5952796A/en"
+        }
+      ],
+      "title": "The Shared Workcell"
+    },
+    "vertical-flight": {
+      "feed": "shows/vertical-flight/feed.xml",
+      "items": [
+        {
+          "audio": "audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3",
+          "audio_bytes": 2084614,
+          "audio_sha256": "007fbdb79f7297a719104e0c12f417cda3f4c4bc82d0473a2c972c2c0e42df04",
+          "event_id": "vertical-flight-nasa-design-study-2010-08-24",
+          "guid": "007fbdb7-9f72-97a7-1910-4e0c12f417cd",
+          "locale": "en-us",
+          "source_ids": [
+            "b1cc6ba69efbdf24d60285708eb471ce29b7fe703f3090d685a27dc2fe3d3303"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/20100031107"
+        }
+      ],
+      "title": "Vertical Flight"
+    },
+    "warehouse-on-wheels": {
+      "feed": "shows/warehouse-on-wheels/feed.xml",
+      "items": [
+        {
+          "audio": "audio/31d61640-a59b-3d88-9ace-9c53db17392a.mp3",
+          "audio_bytes": 2143546,
+          "audio_sha256": "31d61640a59b3d889ace9c53db17392ac755a2f3443b685b7fec68d3ba4b64d6",
+          "event_id": "warehouse-on-wheels-burch-aisle-transfer-cart-1970-03-31",
+          "guid": "31d61640-a59b-3d88-9ace-9c53db17392a",
+          "locale": "en-us",
+          "source_ids": [
+            "dff630b7593b60fe072af8a8f8b78ffee605d10cfcd3db18fb6ca043e8a38e35"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf"
+        },
+        {
+          "audio": "audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
+          "audio_bytes": 1937701,
+          "audio_sha256": "5e04c25ebee38e70a438c07e048295456f623b157f058982fcd41e4fcc364557",
+          "event_id": "warehouse-on-wheels-cotton-crane-punched-card-1970-03-31",
+          "guid": "5e04c25e-bee3-8e70-a438-c07e04829545",
+          "locale": "en-us",
+          "source_ids": [
+            "912f6bf7078d24f12047c321a1c2ba0a4a73560335a13dc32d7690f834adeecc"
+          ],
+          "source_url": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf"
+        },
+        {
+          "audio": "audio/b5397291-50e2-4120-5134-656872d557cf.mp3",
+          "audio_bytes": 1929760,
+          "audio_sha256": "b539729150e241205134656872d557cfafc1d8ce1ed8daf04b7bc394bd924fc6",
+          "event_id": "warehouse-on-wheels-overhead-crane-racks-1970-02-10",
+          "guid": "b5397291-50e2-4120-5134-656872d557cf",
+          "locale": "en-us",
+          "source_ids": [
+            "cf68a9f36294b661fb376ebaf37539bf984acb15ec355e4f6d93dbcbca7222a1"
+          ],
+          "source_url": "https://patents.google.com/patent/US3494488A/en"
+        },
+        {
+          "audio": "audio/7d5dbbd2-35ea-87b6-de57-5d052e63d61d.mp3",
+          "audio_bytes": 1922655,
+          "audio_sha256": "7d5dbbd235ea87b6de575d052e63d61d88c535b55737dd102acfb771d3884f8f",
+          "event_id": "warehouse-on-wheels-us3536209a-1970-10-27",
+          "guid": "7d5dbbd2-35ea-87b6-de57-5d052e63d61d",
+          "locale": "en-us",
+          "source_ids": [
+            "492bab0541161a7d54c254bd33ca74070fcdda6326a7c87312e2b82af5e98a30"
+          ],
+          "source_url": "https://patents.google.com/patent/US3536209A/en"
+        },
+        {
+          "audio": "audio/15b6403d-1ad3-50af-d54c-796b6586ca66.mp3",
+          "audio_bytes": 2007709,
+          "audio_sha256": "15b6403d1ad350afd54c796b6586ca66a0c3714435b2d19ad3fb39dfd8efdb2a",
+          "event_id": "warehouse-on-wheels-us3517845a-1970-06-30",
+          "guid": "15b6403d-1ad3-50af-d54c-796b6586ca66",
+          "locale": "en-us",
+          "source_ids": [
+            "b179035438b9767b3a64cce90b5950eadc7a562b3dd6a43b2888532c9fc1be41"
+          ],
+          "source_url": "https://patents.google.com/patent/US3517845A/en"
+        },
+        {
+          "audio": "audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3",
+          "audio_bytes": 2022756,
+          "audio_sha256": "a5b215198da246d50b7bcd5480efcd6f1b5d0aeb59d7cff90ee0226b0b86ee97",
+          "event_id": "warehouse-on-wheels-guidance-1970-02-17",
+          "guid": "a5b21519-8da2-46d5-0b7b-cd5480efcd6f",
+          "locale": "en-us",
+          "source_ids": [
+            "037c28712e1f35a3d5ff4fc04ac31a0d9c74436c51673c836a62a953dc67411d"
+          ],
+          "source_url": "https://patents.google.com/patent/US3495677A/en"
+        }
+      ],
+      "title": "Warehouse on Wheels"
+    },
+    "wearable-assistance": {
+      "feed": "shows/wearable-assistance/feed.xml",
+      "items": [
+        {
+          "audio": "audio/3319e100-4436-a88b-d078-9f6effa0906e.mp3",
+          "audio_bytes": 1921401,
+          "audio_sha256": "3319e1004436a88bd0789f6effa0906ea250a54dafb4c247159ecc0d73aa584c",
+          "event_id": "wearable-assistance-weight-responsive-artificial-leg-1970-12-15",
+          "guid": "3319e100-4436-a88b-d078-9f6effa0906e",
+          "locale": "en-us",
+          "source_ids": [
+            "b1a7371894dac42295f04749b7adde3a51fdb57a3122235335bb00fb1ecb3b24"
+          ],
+          "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712"
+        },
+        {
+          "audio": "audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3",
+          "audio_bytes": 2192238,
+          "audio_sha256": "2b906d0b4a28936e5f27265a07fad69f0c2052307b136e7da9ccaf5ad2fbe8cf",
+          "event_id": "wearable-assistance-nasa-hopper-testbed-2015-01-13",
+          "guid": "2b906d0b-4a28-936e-5f27-265a07fad69f",
+          "locale": "en-us",
+          "source_ids": [
+            "bc03e90d05dfac6d37c9e9d471cb4a6823bd8b3f3ea4e6ad6faa07b7cb4c4c44"
+          ],
+          "source_url": "https://ntrs.nasa.gov/citations/20150001646"
+        },
+        {
+          "audio": "audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3",
+          "audio_bytes": 2329956,
+          "audio_sha256": "2f5a4f0a28d0592d42fa76bf23128326005afafc681732fe9c0ab13f6178a281",
+          "event_id": "wearable-assistance-externally-powered-prosthetics-1970-10-30",
+          "guid": "2f5a4f0a-28d0-592d-42fa-76bf23128326",
+          "locale": "en-us",
+          "source_ids": [
+            "9ee5e8d65306a174a098edd97ec891093a142fdf2cf9562d1baf9999b9c7c983"
+          ],
+          "source_url": "https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/"
+        }
+      ],
+      "title": "Wearable Assistance"
     }
-   ],
-   "title": "Aerial Survey Robotics"
-  },
-  "agricultural-robotics": {
-   "feed": "shows/agricultural-robotics/feed.xml",
-   "items": [
-    {
-     "audio": "audio/f2e17078-caed-e439-979a-73f55fea9214.mp3",
-     "audio_bytes": 2004993,
-     "audio_sha256": "f2e17078caede439979a73f55fea92142164acbc5f4f449f97ad41ee080001b8",
-     "event_id": "agricultural-robotics-produce-traction-rollers-1970-07-07",
-     "guid": "f2e17078-caed-e439-979a-73f55fea9214",
-     "locale": "en-us",
-     "source_ids": [
-      "bc21eaafd75e3d4b15d28efa77cfe8f6075c13a2d9294315e66b3f28d17b2624"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129"
-    },
-    {
-     "audio": "audio/9f9890a0-9d78-7bcc-cdac-6ec114d27fca.mp3",
-     "audio_bytes": 2180954,
-     "audio_sha256": "9f9890a09d787bcccdac6ec114d27fca74085319905a2302578322e851ab311e",
-     "event_id": "agricultural-robotics-greenhouse-watering-circuit-1970-08-18",
-     "guid": "9f9890a0-9d78-7bcc-cdac-6ec114d27fca",
-     "locale": "en-us",
-     "source_ids": [
-      "9c96bc857198da5da7ab37e984f3b7d86535fea0a968ac0701365e9d0b29b71a"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471"
-    },
-    {
-     "audio": "audio/37a19e1d-05ab-8e26-ea54-0081fa4e1095.mp3",
-     "audio_bytes": 2130798,
-     "audio_sha256": "37a19e1d05ab8e26ea540081fa4e10952ae2803ec94b5d515056577d3d99c475",
-     "event_id": "agricultural-robotics-hops-picker-1970-09-08",
-     "guid": "37a19e1d-05ab-8e26-ea54-0081fa4e1095",
-     "locale": "en-us",
-     "source_ids": [
-      "58f6f778d6393278795ba820cff05f824e8e6e1d8ea67efe459ef94abf6b7de7"
-     ],
-     "source_url": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf"
-    },
-    {
-     "audio": "audio/dc724ef4-6327-8ce8-9228-a9c62f964b7c.mp3",
-     "audio_bytes": 2057447,
-     "audio_sha256": "dc724ef463278ce89228a9c62f964b7c05b7a7033364097beec433e6de3bf31a",
-     "event_id": "agricultural-robotics-light-beam-thinning-1970-05-19",
-     "guid": "3162a467-c055-a5f6-ffbe-19cb8a9a4740",
-     "locale": "en-us",
-     "source_ids": [
-      "9f51f0502ae248ad088a99d23fb578ec9eccf25da7ae8ed51320905c2d0e8a5c"
-     ],
-     "source_url": "https://patents.google.com/patent/US3512587A/en"
-    },
-    {
-     "audio": "audio/6020e2c0-111c-4ddf-5912-afd265e8a59d.mp3",
-     "audio_bytes": 2069567,
-     "audio_sha256": "6020e2c0111c4ddf5912afd265e8a59d8d45ebcd0ee261bfb6668535d4d7d857",
-     "event_id": "agricultural-robotics-naro-strawberry-harvest-2013-06-04",
-     "guid": "6020e2c0-111c-4ddf-5912-afd265e8a59d",
-     "locale": "en-us",
-     "source_ids": [
-      "87fec94c73cc5b2f3d33acc9a14b3195986e38d0dd0336bbfeb48e00c0203b15"
-     ],
-     "source_url": "https://www.naro.go.jp/publicity_report/press/laboratory/brain/046905.html"
-    },
-    {
-     "audio": "audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3",
-     "audio_bytes": 2081897,
-     "audio_sha256": "850797b38acafae5cd89e4e588330c50318937cd89c369131895b33accdffbb5",
-     "event_id": "agricultural-robotics-deere-orchard-autonomy-2025-01-06",
-     "guid": "850797b3-8aca-fae5-cd89-e4e588330c50",
-     "locale": "en-us",
-     "source_ids": [
-      "f6e73a465639788ea4d357c17f8eb0ebb910749ca0cc98b73567dcd9da184694"
-     ],
-     "source_url": "https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518"
-    }
-   ],
-   "title": "Agricultural Robotics"
-  },
-  "autonomous-delivery-vans": {
-   "feed": "shows/autonomous-delivery-vans/feed.xml",
-   "items": [
-    {
-     "audio": "audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3",
-     "audio_bytes": 2240095,
-     "audio_sha256": "3990acb0daa8fbaf69d4abdf39a4d1ca7aa27561915091dce17dd64940d099f1",
-     "event_id": "autonomous-delivery-vans-federal-register-exemption-2020-02-11",
-     "guid": "3990acb0-daa8-fbaf-69d4-abdf39a4d1ca",
-     "locale": "en-us",
-     "source_ids": [
-      "4a158d6a3424471886ccfad36776475fed5d3eeec3654e1c24bd666224344ce3"
-     ],
-     "source_url": "https://www.govinfo.gov/content/pkg/FR-2020-02-11/html/2020-02668.htm"
-    }
-   ],
-   "title": "Autonomous Delivery Vans"
-  },
-  "autonomous-surface-vessels": {
-   "feed": "shows/autonomous-surface-vessels/feed.xml",
-   "items": [
-    {
-     "audio": "audio/5d617b27-1d14-d157-4654-fe1b91141247.mp3",
-     "audio_bytes": 2225675,
-     "audio_sha256": "5d617b271d14d1574654fe1b91141247c0e9fe443812296e6de2aa54da628b9f",
-     "event_id": "autonomous-surface-vessels-tanker-navigation-experiment-1970-09-25",
-     "guid": "5d617b27-1d14-d157-4654-fe1b91141247",
-     "locale": "en-us",
-     "source_ids": [
-      "cd98f6bffd864b14873c15f532214c8aae6e413d1a3974e9850930c10fef99dd"
-     ],
-     "source_url": "https://doi.org/10.18949/jinnavib.32.0_28"
-    },
-    {
-     "audio": "audio/e77b4a92-5e40-73e1-d709-7f7ff7cbeabc.mp3",
-     "audio_bytes": 2122857,
-     "audio_sha256": "e77b4a925e4073e1d7097f7ff7cbeabcc160cd921b0acd216b0d234fc034233b",
-     "event_id": "autonomous-surface-vessels-atlantic-crossing-2019-08-08",
-     "guid": "e77b4a92-5e40-73e1-d709-7f7ff7cbeabc",
-     "locale": "en-us",
-     "source_ids": [
-      "594a9f4a6218dafe7f7dcac8f4ffcd51ad1d3772d728a2992540d243427646e1"
-     ],
-     "source_url": "https://www.saildrone.com/news/saildrone-completes-fastest-atlantic-crossing-unmanned-vehicle"
-    }
-   ],
-   "title": "Autonomous Surface Vessels"
-  },
-  "below-the-surface": {
-   "feed": "shows/below-the-surface/feed.xml",
-   "items": [
-    {
-     "audio": "audio/650a3183-5bac-d27e-ff67-5a80e7c77531.mp3",
-     "audio_bytes": 2083360,
-     "audio_sha256": "650a31835bacd27eff675a80e7c775312a8625cc8895bb0e4ffb13e5811e409f",
-     "event_id": "below-the-surface-whoi-nereus-tethered-dive-2009-06-02",
-     "guid": "650a3183-5bac-d27e-ff67-5a80e7c77531",
-     "locale": "en-us",
-     "source_ids": [
-      "add535286a036c92ab9b2bb8a4ea6653e0dc2a525462eec34ec2d60568d4f966"
-     ],
-     "source_url": "https://www.whoi.edu/press-room/news-release/hybrid-remotely-operated-vehicle-nereus-reaches-deepest-part-of-the-ocean/"
-    },
-    {
-     "audio": "audio/585c30aa-f834-093c-849a-a42ea3540bed.mp3",
-     "audio_bytes": 2051177,
-     "audio_sha256": "585c30aaf834093c849aa42ea3540bedf9bc1586935bac01b88316120a873d99",
-     "event_id": "steadier-remote-underwater-vehicle-1970-12-29",
-     "guid": "585c30aa-f834-093c-849a-a42ea3540bed",
-     "locale": "en-us",
-     "source_ids": [
-      "317a4dfd8b9eeee41349d09482fd2acb3fa0ee74c0a713c0b9ae3026b3522a31"
-     ],
-     "source_url": "https://patents.google.com/patent/US3550386A/en"
-    }
-   ],
-   "title": "Below the Surface"
-  },
-  "care-at-home": {
-   "feed": "shows/care-at-home/feed.xml",
-   "items": [
-    {
-     "audio": "audio/be5e04e6-ff27-7642-79c8-a21878d11bde.mp3",
-     "audio_bytes": 2138322,
-     "audio_sha256": "be5e04e6ff27764279c8a21878d11bdeed5f30fcedfa54b56ada967b9872d367",
-     "event_id": "care-at-home-aist-assistance-prototype-2009-09-28",
-     "guid": "be5e04e6-ff27-7642-79c8-a21878d11bde",
-     "locale": "en-us",
-     "source_ids": [
-      "3f374d6fcfee0aa3a264a0492cac136a51eda20bab1aba16469af65304b5ddbc"
-     ],
-     "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090928/pr20090928.html"
-    },
-    {
-     "audio": "audio/3808feea-525f-03be-8703-2e4c01bf6ac4.mp3",
-     "audio_bytes": 2161727,
-     "audio_sha256": "3808feea525f03be87032e4c01bf6ac429d10ef24d03bb180832715065b22268",
-     "event_id": "care-at-home-mit-mobility-assist-2025-05-13",
-     "guid": "3808feea-525f-03be-8703-2e4c01bf6ac4",
-     "locale": "en-us",
-     "source_ids": [
-      "13a833d4d4b5e318c0770c40388670114281bff3775c85525d42213d4e3bd79a"
-     ],
-     "source_url": "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513"
-    }
-   ],
-   "title": "Care at Home"
-  },
-  "defense-autonomy-brief": {
-   "feed": "shows/defense-autonomy-brief/feed.xml",
-   "items": [
-    {
-     "audio": "audio/bbd76068-13b9-dd17-ce0b-20a63fe628cf.mp3",
-     "audio_bytes": 2195582,
-     "audio_sha256": "bbd7606813b9dd17ce0b20a63fe628cf2fe099f4c79fe8e2244ed147ab707c9b",
-     "event_id": "defense-autonomy-brief-navy-cargo-resupply-2020-12-21",
-     "guid": "bbd76068-13b9-dd17-ce0b-20a63fe628cf",
-     "locale": "en-us",
-     "source_ids": [
-      "cb09a5bc0613958508491f7c0bdc09bb0c7e4756b2ade97c3635586d7c209d8d"
-     ],
-     "source_url": "https://www.dvidshub.net/news/385490/navy-develops-unmanned-air-system-ship-cargo-resupply"
-    }
-   ],
-   "title": "Defense Autonomy Brief"
-  },
-  "delivery-by-air": {
-   "feed": "shows/delivery-by-air/feed.xml",
-   "items": [
-    {
-     "audio": "audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3",
-     "audio_bytes": 2122857,
-     "audio_sha256": "406ba772e85bfc765fcbc2930d09109184991a06042a4473018f6522cd26d182",
-     "event_id": "delivery-by-air-home-service-2019-10-18",
-     "guid": "406ba772-e85b-fc76-5fcb-c2930d091091",
-     "locale": "en-us",
-     "source_ids": [
-      "63c2020be25d5987f030ddfbf75c494a45a8b51a97fdb810f0b0022981cd7a1f"
-     ],
-     "source_url": "https://wing.com/news/wing-launches-americas-first-commercial"
-    }
-   ],
-   "title": "Delivery by Air"
-  },
-  "driver-assist-watch": {
-   "feed": "shows/driver-assist-watch/feed.xml",
-   "items": [
-    {
-     "audio": "audio/a2a68d4e-4ff0-fb7d-5df2-ed764f6167af.mp3",
-     "audio_bytes": 1971765,
-     "audio_sha256": "a2a68d4e4ff0fb7d5df2ed764f6167af57cc5a3690566cfde387032032f52740",
-     "event_id": "automatic-vehicle-spacing-1970-02-01",
-     "guid": "a2a68d4e-4ff0-fb7d-5df2-ed764f6167af",
-     "locale": "en-us",
-     "source_ids": [
-      "21ea9a2cd8feaf7736094fb7c8921774ef172d6d4bac43231d3ae79f5ea7cbfb"
-     ],
-     "source_url": "https://saemobilus.sae.org/papers/automatic-headway-control-automatic-vehicle-spacing-system-700086"
-    }
-   ],
-   "title": "Driver Assist Watch"
-  },
-  "driverless-transit": {
-   "feed": "shows/driverless-transit/feed.xml",
-   "items": [
-    {
-     "audio": "audio/702fde61-e5af-0218-baa8-98fe5aa9e61b.mp3",
-     "audio_bytes": 2081061,
-     "audio_sha256": "702fde61e5af0218baa898fe5aa9e61bbdf271134cc52bcdc904560227c5b6f5",
-     "event_id": "driverless-transit-a2go-ann-arbor-2021-09-21",
-     "guid": "702fde61-e5af-0218-baa8-98fe5aa9e61b",
-     "locale": "en-us",
-     "source_ids": [
-      "33c56aca373c95fae0f0a7c4321ed71ee4ccd3075a809ecdd82f07ddc4bb44e7"
-     ],
-     "source_url": "https://annarborusa.org/news/a2go-autonomous-shuttle-service-launches-in-ann-arbor-on-october-11/"
-    }
-   ],
-   "title": "Driverless Transit"
-  },
-  "first-response-robotics": {
-   "feed": "shows/first-response-robotics/feed.xml",
-   "items": [
-    {
-     "audio": "audio/7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5.mp3",
-     "audio_bytes": 2086495,
-     "audio_sha256": "7ccd285fdbf5035696e5fd6fc83fb8d5bbd6842bd335f69465ad25102c2219b4",
-     "event_id": "first-response-robotics-wildland-airspace-2025-03-25",
-     "guid": "7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5",
-     "locale": "en-us",
-     "source_ids": [
-      "1a2bf7f692040b0dcd31cd76833dcc7851e47b5f9f742355c53deb295fb0f6cf"
-     ],
-     "source_url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-new-wildland-fire-airspace-management-system/"
-    }
-   ],
-   "title": "First Response Robotics"
-  },
-  "fleet-control": {
-   "feed": "shows/fleet-control/feed.xml",
-   "items": [
-    {
-     "audio": "audio/14f633d0-d492-6333-93d3-78344cf1dc4c.mp3",
-     "audio_bytes": 2190776,
-     "audio_sha256": "14f633d0d492633393d378344cf1dc4c4abcf4e983c625b7f2540f0ff738e168",
-     "event_id": "fleet-control-cmu-cobot-1000-km-2014-11-25",
-     "guid": "14f633d0-d492-6333-93d3-78344cf1dc4c",
-     "locale": "en-us",
-     "source_ids": [
-      "4829221027443a453a2666227e3caf6a73fffad57700c7cd5b76ace37cbb74fc"
-     ],
-     "source_url": "https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html"
-    },
-    {
-     "audio": "audio/1f1713b3-362b-6e22-a449-1c6ef13111b2.mp3",
-     "audio_bytes": 2158593,
-     "audio_sha256": "1f1713b3362b6e22a4491c6ef13111b2e9b0ec9f66c622ceea52794c38d4d474",
-     "event_id": "fleet-control-nvidia-simulated-fleet-2025-01-06",
-     "guid": "1f1713b3-362b-6e22-a449-1c6ef13111b2",
-     "locale": "en-us",
-     "source_ids": [
-      "0cf97839684d5e9b072c1e79eb6375ce4e02e2159b659cfc5b31bf6cd564628c"
-     ],
-     "source_url": "https://blogs.nvidia.com/blog/mega-omniverse-blueprint/"
-    }
-   ],
-   "title": "Fleet Control"
-  },
-  "hospital-rounds": {
-   "feed": "shows/hospital-rounds/feed.xml",
-   "items": [
-    {
-     "audio": "audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
-     "audio_bytes": 2048669,
-     "audio_sha256": "4a585cb2add7bd903eadba552075e1290130c50f3c3b1b2b443b49b399390a8b",
-     "event_id": "hospital-rounds-moxi-2-delivery-rollout-2026-08-17",
-     "guid": "4a585cb2-add7-bd90-3ead-ba552075e129",
-     "locale": "en-us",
-     "source_ids": [
-      "3755fbd458fbf90c5785e2a890ff3ef32edd0da99a291a2b53a0b2a14ba3aeef"
-     ],
-     "source_url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
-    },
-    {
-     "audio": "audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3",
-     "audio_bytes": 2157966,
-     "audio_sha256": "3c6ee5e17512df0f087694042f4dece4223594a64a9004bf089aad23d6614187",
-     "event_id": "hospital-rounds-christianacare-fellowship-2025-05-12",
-     "guid": "3c6ee5e1-7512-df0f-0876-94042f4dece4",
-     "locale": "en-us",
-     "source_ids": [
-      "c7444c9037d6dd9cb8794e4ae9cd3ce67a47e5cb10d2ffe1d77fd2d8768532e4"
-     ],
-     "source_url": "https://news.christianacare.org/2025/05/christianacare-charts-new-course-for-nurse-robotics-research-fellowship/"
-    }
-   ],
-   "title": "Hospital Rounds"
-  },
-  "humanoid-dispatch": {
-   "feed": "shows/humanoid-dispatch/feed.xml",
-   "items": [
-    {
-     "audio": "audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
-     "audio_bytes": 1960062,
-     "audio_sha256": "e3563855e638cbaf452967ade25f1d0ae854925ecfea86e3a2a22595a19ea86a",
-     "event_id": "humanoid-dispatch-volvo-hexagon-ghent-2026-11-26",
-     "guid": "e3563855-e638-cbaf-4529-67ade25f1d0a",
-     "locale": "en-us",
-     "source_ids": [
-      "272d2a2e01f77f1fb50877a2d4b141f324caa4948437ac20235ca3c8d6bbd44c"
-     ],
-     "source_url": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398"
-    },
-    {
-     "audio": "audio/4d0de109-c30c-917b-8236-2f17adf391a5.mp3",
-     "audio_bytes": 2244274,
-     "audio_sha256": "4d0de109c30c917b82362f17adf391a52a28753e2bad17f8aa91d648355d82ea",
-     "event_id": "humanoid-dispatch-aist-hrp4c-2009-03-16",
-     "guid": "4d0de109-c30c-917b-8236-2f17adf391a5",
-     "locale": "en-us",
-     "source_ids": [
-      "eaa5b70f0223be408a5a21ff81ca7fec806948d07b36754cc0edbc2a5533398e"
-     ],
-     "source_url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html"
-    },
-    {
-     "audio": "audio/5741eb85-e8d5-8c48-a739-b5acdd4f6565.mp3",
-     "audio_bytes": 2500692,
-     "audio_sha256": "5741eb85e8d58c48a739b5acdd4f65654cfc021f5f5fa8876f4f2db0fe1ce11e",
-     "event_id": "humanoid-dispatch-source-archive-2026-09-23",
-     "guid": "5741eb85-e8d5-8c48-a739-b5acdd4f6565",
-     "locale": "en-us",
-     "source_ids": [
-      "059c985d18dca7c49d2371d47305d30834f872fb317a5984854f017d0c27225d"
-     ],
-     "source_url": "https://philab.esa.int/exploring-eve-with-two-new-humanoid-robots/"
-    }
-   ],
-   "title": "Humanoid Dispatch"
-  },
-  "incident-desk": {
-   "feed": "shows/incident-desk/feed.xml",
-   "items": [
-    {
-     "audio": "audio/f34d17ee-2764-992e-7fd8-37434227b4c3.mp3",
-     "audio_bytes": 2217943,
-     "audio_sha256": "f34d17ee2764992e7fd837434227b4c35ed62e3cff4b14763bc20c959c7d86d7",
-     "event_id": "incident-desk-fda-mira-console-recall-2025-06-04",
-     "guid": "f34d17ee-2764-992e-7fd8-37434227b4c3",
-     "locale": "en-us",
-     "source_ids": [
-      "ce64c654e5e7a445786bf4fba02df6673b81a15b978a9257ed638b34e5d93d99"
-     ],
-     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?ID=213740"
-    }
-   ],
-   "title": "Incident Desk"
-  },
-  "inspection-rounds": {
-   "feed": "shows/inspection-rounds/feed.xml",
-   "items": [
-    {
-     "audio": "audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3",
-     "audio_bytes": 2125783,
-     "audio_sha256": "df806084293d52cb78d13f2ac881613ab425e732c72c0ecdebd9a33b708e0cd7",
-     "event_id": "inspection-rounds-reading-weld-images-1970-11-25",
-     "guid": "df806084-293d-52cb-78d1-3f2ac881613a",
-     "locale": "en-us",
-     "source_ids": [
-      "033e6327780a7a531cfb978b7a8216e8a2fcae65a5cc5456a1f8f284b87bbe9c"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja"
-    },
-    {
-     "audio": "audio/044bc690-5247-bb00-d63d-9874f46321c2.mp3",
-     "audio_bytes": 2131425,
-     "audio_sha256": "044bc6905247bb00d63d9874f46321c25c46c7bb475a4ddf8853cfc073c1b381",
-     "event_id": "inspection-rounds-optical-control-pattern-1972-02-29",
-     "guid": "4b8175f5-820b-61c0-e64d-788c768f77bc",
-     "locale": "en-us",
-     "source_ids": [
-      "1eebc566d00b4b2f285d86496dd27fbf765aa195729551f0a701b6d7fe7ad4d2"
-     ],
-     "source_url": "https://patents.google.com/patent/US3645626A/en"
-    },
-    {
-     "audio": "audio/73dc2094-8f27-6d09-453b-9a55d328656e.mp3",
-     "audio_bytes": 2230273,
-     "audio_sha256": "73dc20948f276d09453b9a55d328656e79389d94cb9c6911c5026db21aa2ef1c",
-     "event_id": "inspection-rounds-mit-water-leak-robot-2017-07-17",
-     "guid": "73dc2094-8f27-6d09-453b-9a55d328656e",
-     "locale": "en-us",
-     "source_ids": [
-      "3af6b6f91fb6da7742d587f39686dc90d526a6f3624039ef89cbe2d1791b3d2f"
-     ],
-     "source_url": "https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718"
-    }
-   ],
-   "title": "Inspection Rounds"
-  },
-  "legged-field-robots": {
-   "feed": "shows/legged-field-robots/feed.xml",
-   "items": [
-    {
-     "audio": "audio/5190c6e4-7578-3906-40bb-f4c2e7e113a2.mp3",
-     "audio_bytes": 2143546,
-     "audio_sha256": "5190c6e47578390640bbf4c2e7e113a221a9d1a1de25a06c3745c90a14f5aeab",
-     "event_id": "legged-field-robots-legs-or-wheels-1970-09-05",
-     "guid": "5190c6e4-7578-3906-40bb-f4c2e7e113a2",
-     "locale": "en-us",
-     "source_ids": [
-      "8b6f59e88a7834066c17828edb3f3da50e122eb89fd86b3d320743d56fad01c5"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076348/_pdf/-char/ja"
-    },
-    {
-     "audio": "audio/6c071f97-039c-3121-faec-564b61f29dd1.mp3",
-     "audio_bytes": 1991618,
-     "audio_sha256": "6c071f97039c3121faec564b61f29dd120d535744377046d0f70249c87023eb3",
-     "event_id": "walking-machine-frame-on-legs-1970-07-01",
-     "guid": "6c071f97-039c-3121-faec-564b61f29dd1",
-     "locale": "en-us",
-     "source_ids": [
-      "f392e7185e63f793795ba17773b29ed311fc301a6c4f97822f644dce92dbe8de"
-     ],
-     "source_url": "https://patents.google.com/patent/GB1196781A/en"
-    }
-   ],
-   "title": "Legged Field Robots"
-  },
-  "long-haul-autonomy": {
-   "feed": "shows/long-haul-autonomy/feed.xml",
-   "items": [
-    {
-     "audio": "audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3",
-     "audio_bytes": 1952121,
-     "audio_sha256": "2fb8990a2fc6006659b6df248b7d8e7e19215fdaaf593772e430b2eff84b5317",
-     "event_id": "long-haul-autonomy-source-archive-2018-03-09",
-     "guid": "2fb8990a-2fc6-0066-59b6-df248b7d8e7e",
-     "locale": "en-us",
-     "source_ids": [
-      "9fec67e1cd4f1c4d905a719167163b037d19c83eaec9384b1ae5216768059ff8"
-     ],
-     "source_url": "https://waymo.com/blog/2018/03/same-driver-different-vehicle-bringing/"
-    }
-   ],
-   "title": "Long Haul Autonomy"
-  },
-  "machine-senses": {
-   "feed": "shows/machine-senses/feed.xml",
-   "items": [
-    {
-     "audio": "audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3",
-     "audio_bytes": 2310939,
-     "audio_sha256": "767222103aa6a4111830854e195f7d8a22591c3bb34bd8f3f69d6d5fc2237637",
-     "event_id": "machine-senses-nasa-error-correction-1977-04-15",
-     "guid": "76722210-3aa6-a411-1830-854e195f7d8a",
-     "locale": "en-us",
-     "source_ids": [
-      "d6c7fc9c31cd83839b1e9e621c558cea63818e747427e7411ef6bb4d4d6393f7"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf"
-    },
-    {
-     "audio": "audio/63ae06cc-bb36-0978-5993-5637c0deb487.mp3",
-     "audio_bytes": 2176147,
-     "audio_sha256": "63ae06ccbb36097859935637c0deb487269a43759a04d0e57d0b439f8486ea57",
-     "event_id": "machine-senses-photoelectric-bottle-shape-1970-09-15",
-     "guid": "63ae06cc-bb36-0978-5993-5637c0deb487",
-     "locale": "en-us",
-     "source_ids": [
-      "f7b62b00e6fd40c62375ccbf3124bb0aea14cf574eee606deb9fa4d0ca45b2de"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169"
-    },
-    {
-     "audio": "audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
-     "audio_bytes": 2056820,
-     "audio_sha256": "804287f533123b8b943f2cc565ad9764cbe28114124ef86978359fa8754002d2",
-     "event_id": "machine-senses-unmanned-planetary-observations-1970-03-11",
-     "guid": "804287f5-3312-3b8b-943f-2cc565ad9764",
-     "locale": "en-us",
-     "source_ids": [
-      "70e5e875f7d7934f88c92042f2db85d308a9df22a333d8b1477b82ac92df2b56"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf"
-    },
-    {
-     "audio": "audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
-     "audio_bytes": 1980960,
-     "audio_sha256": "a62fd526ca4bb7c595bb05d8007f2bb0a5c79e6b13b40b6e233d54a269f2790b",
-     "event_id": "machine-senses-spiral-blue-forest-lidar-2025-09-29",
-     "guid": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0",
-     "locale": "en-us",
-     "source_ids": [
-      "8da828103400a0695f3d3e6e71edbf321c94d554118f91af27c8be4002ed3378"
-     ],
-     "source_url": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst"
-    },
-    {
-     "audio": "audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3",
-     "audio_bytes": 1930805,
-     "audio_sha256": "a989bd204166c41195266721e81ba87c0d2beb27c10c2fa8c2a90d8a2022bc59",
-     "event_id": "machine-senses-magnetic-motion-switch-1970-11-25",
-     "guid": "a989bd20-4166-c411-9526-6721e81ba87c",
-     "locale": "en-us",
-     "source_ids": [
-      "1782a8f541257df20086084566335aef5e530dbc0c69d4e2496cdadde5a83154"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf"
-    },
-    {
-     "audio": "audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3",
-     "audio_bytes": 2089838,
-     "audio_sha256": "54e8af10c6fff4c8f1e350b58bfe2972301fcf52e2fd9942bcfb41fbb28b4755",
-     "event_id": "machine-senses-small-difference-air-pressure-1970-09-25",
-     "guid": "54e8af10-c6ff-f4c8-f1e3-50b58bfe2972",
-     "locale": "en-us",
-     "source_ids": [
-      "a6620a25ac03446c49235b5f6d03c7a1c33212a794b1bf6e9996eaf267056e24"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf"
-    },
-    {
-     "audio": "audio/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d.mp3",
-     "audio_bytes": 2120558,
-     "audio_sha256": "605dddf7d85cbfb4f60fcc046bbcfe5d7f1825c610dbc75850eacd19903ae1af",
-     "event_id": "machine-senses-optical-curve-scanner-1970-03-24",
-     "guid": "605dddf7-d85c-bfb4-f60f-cc046bbcfe5d",
-     "locale": "en-us",
-     "source_ids": [
-      "311969830a7b660d38278e9305728fa0378f68afe54a62c161a0f86e3cb63b68"
-     ],
-     "source_url": "https://patents.google.com/patent/US3502880A/en"
-    },
-    {
-     "audio": "audio/e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58.mp3",
-     "audio_bytes": 2029652,
-     "audio_sha256": "e5f4c1eaedb9a5a263a51ff62305fb58889491298cdb1578389c05692a051a55",
-     "event_id": "machine-senses-mit-optical-fingertip-2014-09-19",
-     "guid": "e5f4c1ea-edb9-a5a2-63a5-1ff62305fb58",
-     "locale": "en-us",
-     "source_ids": [
-      "afc4d50228ecbd2b7cf08535ddc04f6c005703d3c7835463c1b1ec1a6f6f3c07"
-     ],
-     "source_url": "https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterity-0919"
-    },
-    {
-     "audio": "audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3",
-     "audio_bytes": 2098616,
-     "audio_sha256": "c06b587d3d281fdca47c3feb9568beddb6ac8ce38be86606b994af29bd198d7d",
-     "event_id": "machine-senses-cordis-i-swarm-infrared-2008-12-02",
-     "guid": "c06b587d-3d28-1fdc-a47c-3feb9568bedd",
-     "locale": "en-us",
-     "source_ids": [
-      "ca2d9948ee833481f0fdf4823d58c864757a9a72b45187c8bf5f8131cef6cabb"
-     ],
-     "source_url": "https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots"
-    },
-    {
-     "audio": "audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3",
-     "audio_bytes": 2106348,
-     "audio_sha256": "07cd5bd217fac79617941cf0a2f98a87276161c001029e7e9749c3b0a1332811",
-     "event_id": "machine-senses-character-features-1971-10-12",
-     "guid": "07cd5bd2-17fa-c796-1794-1cf0a2f98a87",
-     "locale": "en-us",
-     "source_ids": [
-      "06abbc721ce8d46f1a7ea6de262c641dae90fae98af248e2a5ce7f6b320d321c"
-     ],
-     "source_url": "https://patents.google.com/patent/US3613080A/en"
-    }
-   ],
-   "title": "Machine Senses"
-  },
-  "mobile-manipulation": {
-   "feed": "shows/mobile-manipulation/feed.xml",
-   "items": [
-    {
-     "audio": "audio/fccc28f4-8583-a8f8-220f-0d0e1ee14490.mp3",
-     "audio_bytes": 2285652,
-     "audio_sha256": "fccc28f48583a8f8220f0d0e1ee14490c68d8c420ca81c4543210c031d732fa3",
-     "event_id": "mobile-manipulation-berkeley-ongoing-learning-2024-05-09",
-     "guid": "fccc28f4-8583-a8f8-220f-0d0e1ee14490",
-     "locale": "en-us",
-     "source_ids": [
-      "9330ccc181ee0b5cc21a0415a54f8d058ed842443ca060191e1e961860143463"
-     ],
-     "source_url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html"
-    }
-   ],
-   "title": "Mobile Manipulation"
-  },
-  "ocean-instruments": {
-   "feed": "shows/ocean-instruments/feed.xml",
-   "items": [
-    {
-     "audio": "audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
-     "audio_bytes": 2054312,
-     "audio_sha256": "43098d9abf99dd15bc11e5e19ef61685ed81b1cb6327c6d70c5dc887c00955f5",
-     "event_id": "ocean-instruments-multi-depth-water-sampler-1970-01-13",
-     "guid": "43098d9a-bf99-dd15-bc11-e5e19ef61685",
-     "locale": "en-us",
-     "source_ids": [
-      "337d3f05d3bb75d934c1f49fb8dcebf111c83ca8c75eb2060a3f22e1729c935f"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012"
-    },
-    {
-     "audio": "audio/48dcede7-dd90-5cbb-4a37-ff604f32434d.mp3",
-     "audio_bytes": 2033205,
-     "audio_sha256": "48dcede7dd905cbb4a37ff604f32434dff2012cfed35432a0cfbdd266d12a9d9",
-     "event_id": "autonomous-oceanographic-data-buoy-1970-04-14",
-     "guid": "48dcede7-dd90-5cbb-4a37-ff604f32434d",
-     "locale": "en-us",
-     "source_ids": [
-      "b24ea983f93c67d620bfbd5dc40d2c1f9f6c1e59332b6dc1eebee0ba2163db9c"
-     ],
-     "source_url": "https://patents.google.com/patent/US3506841A/en"
-    }
-   ],
-   "title": "Ocean Instruments"
-  },
-  "orbit-workshop": {
-   "feed": "shows/orbit-workshop/feed.xml",
-   "items": [
-    {
-     "audio": "audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
-     "audio_bytes": 2136859,
-     "audio_sha256": "d7ef0b132a98f651dcd2b67389e288bbf1bc54d37f094fab33b9719ec89d4d5b",
-     "event_id": "orbit-workshop-nasa-crew-logistics-testbed-2024-12-10",
-     "guid": "d7ef0b13-2a98-f651-dcd2-b67389e288bb",
-     "locale": "en-us",
-     "source_ids": [
-      "5d61e0dc446795f99b41a25708852cf7f51ad033f6268f7a3298c2fb9788342e"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf"
-    },
-    {
-     "audio": "audio/8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc.mp3",
-     "audio_bytes": 2160892,
-     "audio_sha256": "8b226dbe079b6d6c4956bb9ba7c5cfdc4ab309dc297f9b3eee9468b38b699060",
-     "event_id": "orbit-workshop-nasa-astrobee-proposal-2015-08-31",
-     "guid": "8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc",
-     "locale": "en-us",
-     "source_ids": [
-      "438984baf4d07b7cd935b16f94a674715fc54c9a19cae097f6fe1744fffff6d3"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/20150018250"
-    },
-    {
-     "audio": "audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3",
-     "audio_bytes": 2012725,
-     "audio_sha256": "dae9adfddaf602d5d43a67b694e37f0d39773e33ea9fd7183e911ab643434ca3",
-     "event_id": "spacecraft-experiment-pointing-1970-02-03",
-     "guid": "dae9adfd-daf6-02d5-d43a-67b694e37f0d",
-     "locale": "en-us",
-     "source_ids": [
-      "53f21bd9a7fa6fcf8a6b55ad679d5b4342e9e2bc0144c1ee3a8d5356d0108866",
-      "c38ba6e6c6a2be95d655307ae74bdda87d1f118bb44b09748d6851e8bb8a2b7a"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19710004657"
-    }
-   ],
-   "title": "Orbit Workshop"
-  },
-  "orbital-traffic": {
-   "feed": "shows/orbital-traffic/feed.xml",
-   "items": [
-    {
-     "audio": "audio/532420fc-8d76-d03a-7aba-fd558a0b38a1.mp3",
-     "audio_bytes": 2151278,
-     "audio_sha256": "532420fc8d76d03a7abafd558a0b38a1fae64b37ddce819ebf9dbe61afa0d591",
-     "event_id": "orbital-traffic-nasa-debris-risk-2024-05-20",
-     "guid": "532420fc-8d76-d03a-7aba-fd558a0b38a1",
-     "locale": "en-us",
-     "source_ids": [
-      "5374d54d3a1a9ab2253de80eafbb8b887566a70101551eef3a161e0dcdb6a8c2"
-     ],
-     "source_url": "https://www.nasa.gov/organizations/otps/nasa-study-provides-new-look-at-orbital-debris-potential-solutions/"
-    }
-   ],
-   "title": "Orbital Traffic"
-  },
-  "permission-to-operate": {
-   "feed": "shows/permission-to-operate/feed.xml",
-   "items": [
-    {
-     "audio": "audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3",
-     "audio_bytes": 2140620,
-     "audio_sha256": "a23b373a5b6dbdba8c9295b4570d10b74a6eb827041655329617ef19d2976ec3",
-     "event_id": "permission-to-operate-ohio-hb1034-introduced-2026-10-28",
-     "guid": "a23b373a-5b6d-bdba-8c92-95b4570d10b7",
-     "locale": "en-us",
-     "source_ids": [
-      "77feb61f37962629c2e23aed6a2227fa024b7f3d35dc08dbf985c37a5eff0566"
-     ],
-     "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/"
-    },
-    {
-     "audio": "audio/fdcd3f58-98a8-ba39-98fc-3f484b28b2e9.mp3",
-     "audio_bytes": 2283772,
-     "audio_sha256": "fdcd3f5898a8ba3998fc3f484b28b2e9583b9827abfac55cb6e94b292aeb644f",
-     "event_id": "permission-to-operate-california-sb1298-2012-09-25",
-     "guid": "fdcd3f58-98a8-ba39-98fc-3f484b28b2e9",
-     "locale": "en-us",
-     "source_ids": [
-      "0a767daa4cf5e2e11b65fb571054c845e3823434ef6deb55419fa8b2373369b6"
-     ],
-     "source_url": "https://leginfo.ca.gov/pub/11-12/bill/sen/sb_1251-1300/sb_1298_bill_20120925_chaptered.html"
-    },
-    {
-     "audio": "audio/5ea5bd2c-b57f-204d-311d-29c51ab58e87.mp3",
-     "audio_bytes": 2395367,
-     "audio_sha256": "5ea5bd2cb57f204d311d29c51ab58e879679e9519dc2d375465398932f6b3df7",
-     "event_id": "permission-to-operate-faa-air-carrier-certification-2019-10-01",
-     "guid": "5ea5bd2c-b57f-204d-311d-29c51ab58e87",
-     "locale": "en-us",
-     "source_ids": [
-      "ec650f69f05fa934e96a129dd57fe1e4913d8aa612c2991eff2ca924a43c6c05"
-     ],
-     "source_url": "https://www.faa.gov/newsroom/us-transportation-secretary-elaine-l-chao-announces-faa-certification-ups-flight-forward"
-    }
-   ],
-   "title": "Permission to Operate"
-  },
-  "pick-pack-sort": {
-   "feed": "shows/pick-pack-sort/feed.xml",
-   "items": [
-    {
-     "audio": "audio/c6198d67-945e-16d5-2b45-bc615e1665a8.mp3",
-     "audio_bytes": 2135605,
-     "audio_sha256": "c6198d67945e16d52b45bc615e1665a891f51be5e59cc06085e8d8eee1afcb57",
-     "event_id": "pick-pack-sort-document-feeding-1970-04-14",
-     "guid": "c6198d67-945e-16d5-2b45-bc615e1665a8",
-     "locale": "en-us",
-     "source_ids": [
-      "4a68177a8e082fec1d282718b94606e5c5ce76cb053363230926744885452caa"
-     ],
-     "source_url": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf"
-    },
-    {
-     "audio": "audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
-     "audio_bytes": 2230064,
-     "audio_sha256": "301e985adb96e2c2daccfbc34996256f46ccf713b16f5fa79770e0aabce99339",
-     "event_id": "pick-pack-sort-chilton-temperature-testing-1970-05-12",
-     "guid": "301e985a-db96-e2c2-dacc-fbc34996256f",
-     "locale": "en-us",
-     "source_ids": [
-      "d83a8e83c3f99deba2662897326e7fb4202ea701deb8a849b8137d6a7ef6dfd4"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369"
-    },
-    {
-     "audio": "audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
-     "audio_bytes": 1952957,
-     "audio_sha256": "dff122b49c17777ea2d5160e1558774afc7f0c9fe61f5dce1f35faa28757d0a5",
-     "event_id": "pick-pack-sort-devol-right-side-up-1970-03-31",
-     "guid": "dff122b4-9c17-777e-a2d5-160e1558774a",
-     "locale": "en-us",
-     "source_ids": [
-      "19134c3aab7fafb880be522f591e080e4126a6f3ff52eb8c2f9a70c54449b712"
-     ],
-     "source_url": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf"
-    },
-    {
-     "audio": "audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
-     "audio_bytes": 2002694,
-     "audio_sha256": "4ed9d5edb5c4d62126a9270d9c01a765f69ce535cde14e48647aae2c554203ee",
-     "event_id": "pick-pack-sort-conveyor-can-transfer-1970-03-24",
-     "guid": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765",
-     "locale": "en-us",
-     "source_ids": [
-      "4a36e2decbccd5775cbf553b48d8dc02b48aa93e26e7102077d618f427663f2f"
-     ],
-     "source_url": "https://patents.google.com/patent/US3502195A/en"
-    },
-    {
-     "audio": "audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3",
-     "audio_bytes": 2178237,
-     "audio_sha256": "6425ca2fc678caf7c6dd726324e27538cd5fec80ceac7c37e16d0e04ca3a6e6e",
-     "event_id": "pick-pack-sort-handwritten-postal-codes-1970-07-05",
-     "guid": "6425ca2f-c678-caf7-c6dd-726324e27538",
-     "locale": "en-us",
-     "source_ids": [
-      "7e369aaaed8b8189e006fae39a40351bdca0c09029871447594b0355d213793a"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja"
-    },
-    {
-     "audio": "audio/f39bbcc6-1fef-d3da-e315-f95496f37e6c.mp3",
-     "audio_bytes": 1964242,
-     "audio_sha256": "f39bbcc61fefd3dae315f95496f37e6c848904963774891ac6b5c25273574798",
-     "event_id": "pick-pack-sort-conveyor-coding-1973-03-27",
-     "guid": "f39bbcc6-1fef-d3da-e315-f95496f37e6c",
-     "locale": "en-us",
-     "source_ids": [
-      "aae906cc209fa9c95996244f17f02ae92074fbcefc81bbaeebf7b0f56b442503"
-     ],
-     "source_url": "https://patents.google.com/patent/US3722425A/en"
-    }
-   ],
-   "title": "Pick, Pack, Sort"
-  },
-  "planetary-rovers": {
-   "feed": "shows/planetary-rovers/feed.xml",
-   "items": [
-    {
-     "audio": "audio/0bd5a085-64f1-26c7-ce42-0036f7db0e89.mp3",
-     "audio_bytes": 2126619,
-     "audio_sha256": "0bd5a08564f126c7ce420036f7db0e8975c6922a80cb943a4dfa83dde23d621b",
-     "event_id": "planetary-rovers-apollo16-radio-track-1972-11-16",
-     "guid": "0bd5a085-64f1-26c7-ce42-0036f7db0e89",
-     "locale": "en-us",
-     "source_ids": [
-      "28d0368b6136c7fd6a73fc3fdaa16724d2af34ca1c2f30531f7f507eeba53d4e"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19750003186"
-    },
-    {
-     "audio": "audio/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec.mp3",
-     "audio_bytes": 2138740,
-     "audio_sha256": "b6ed5672a3f045dd10c907a1c8dfb2ec38e490555f6c2ffb860e20b384a2c00c",
-     "event_id": "planetary-rovers-lunar-three-landmarks-1971-06-25",
-     "guid": "b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec",
-     "locale": "en-us",
-     "source_ids": [
-      "800155c046fc86b5652d3e6fdc1fb88703303fc979447705e1d636666f2bc10c"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19720007017"
-    },
-    {
-     "audio": "audio/24d80b6d-6b64-68e9-44ae-d1fbc863513b.mp3",
-     "audio_bytes": 2262038,
-     "audio_sha256": "24d80b6d6b6468e944aed1fbc863513b3fd5bda000c358f2452cce93b7e1267f",
-     "event_id": "planetary-rovers-nasa-robot-rock-dating-instrument-2015-07-24",
-     "guid": "24d80b6d-6b64-68e9-44ae-d1fbc863513b",
-     "locale": "en-us",
-     "source_ids": [
-      "f991d6c811c4308904466067ae2d83b38749413a2678f965d3bb8716ce0ad43c"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/20150015513"
-    },
-    {
-     "audio": "audio/2c1abf49-4fad-aa74-9ed1-68c46a989ac5.mp3",
-     "audio_bytes": 2105721,
-     "audio_sha256": "2c1abf494fadaa749ed168c46a989ac5ffdc2d3d16c815532c063c0302d2e719",
-     "event_id": "planetary-rovers-nasa-curiosity-first-drilled-sample-2013-02-21",
-     "guid": "2c1abf49-4fad-aa74-9ed1-68c46a989ac5",
-     "locale": "en-us",
-     "source_ids": [
-      "bf21e3724cd24f90a7303a833f537e39dbc37db8e87c35ff5f3a47b777fe5844"
-     ],
-     "source_url": "https://science.nasa.gov/resource/curiosity-collects-first-rock-sample-on-mars/"
-    },
-    {
-     "audio": "audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3",
-     "audio_bytes": 2019830,
-     "audio_sha256": "0659d1bae79ac3724c06c2468e50aa839492dc81b24fad860208921eee0b4379",
-     "event_id": "planetary-rovers-nasa-steering-redundancy-1971-09-09",
-     "guid": "0659d1ba-e79a-c372-4c06-c2468e50aa83",
-     "locale": "en-us",
-     "source_ids": [
-      "3511a2f8470105cab93999f2fd5cce593a0f9c46197225fd95f76647de79d997"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19720004516"
-    },
-    {
-     "audio": "audio/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2.mp3",
-     "audio_bytes": 2046162,
-     "audio_sha256": "cc1bc5ddd39f0bc67841ca24a7be4eb25ad5a54e8cbf85f08fc33dc96fa1e230",
-     "event_id": "planetary-rovers-nasa-lunar-hazard-mapping-1970-03-23",
-     "guid": "cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2",
-     "locale": "en-us",
-     "source_ids": [
-      "a9b6562f404647c328466b8d1c89d145de403825d8d63dd03673c139a1c9770a"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19700028123"
-    },
-    {
-     "audio": "audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3",
-     "audio_bytes": 2077927,
-     "audio_sha256": "69d0644579a78fcffb451b45e23f52d3d250a9844b4952cec7e0f6618a0bfe5c",
-     "event_id": "planetary-rovers-nasa-dual-mode-navigation-1970-01-20",
-     "guid": "69d06445-79a7-8fcf-fb45-1b45e23f52d3",
-     "locale": "en-us",
-     "source_ids": [
-      "2b2b415965b009d5a168ea25b8e8b2be7d34d6cea85367ed58d0b250d8b83e34"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19700026210"
-    },
-    {
-     "audio": "audio/bae70984-5248-f56f-367a-87e032e24131.mp3",
-     "audio_bytes": 2069567,
-     "audio_sha256": "bae709845248f56f367a87e032e24131df494d8b6e9d6af95b003c0283ff1b1e",
-     "event_id": "mariner-camera-shutter-1970-01-15",
-     "guid": "bae70984-5248-f56f-367a-87e032e24131",
-     "locale": "en-us",
-     "source_ids": [
-      "1a3df52be3858b3683b0d4b5e6edfa4745e8b4447784784c0eaf5a303ad0d401",
-      "2efffda40b243765cfdfe206ac6727ed659a9ced3ea84884f7601846dd227747"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19700012131"
-    }
-   ],
-   "title": "Planetary Rovers"
-  },
-  "recovery-machines": {
-   "feed": "shows/recovery-machines/feed.xml",
-   "items": [
-    {
-     "audio": "audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3",
-     "audio_bytes": 2171340,
-     "audio_sha256": "041e15d7e9a04ee284d3edc93aeeddbe6cf9a94dccd9dc69ddfe6ce38d84e9a9",
-     "event_id": "recovery-machines-rancho-wheelchair-controls-1970-03-31",
-     "guid": "041e15d7-e9a0-4ee2-84d3-edc93aeeddbe",
-     "locale": "en-us",
-     "source_ids": [
-      "3324b12f7763b4fc6b55b1458b5e6d9e3d78453ba2430fb1d136d8fd962d35f3"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true"
-    },
-    {
-     "audio": "audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3",
-     "audio_bytes": 2249081,
-     "audio_sha256": "30fbdd3ce9845b2901c876e02550df83eb3b50ea882a761b90401c33bc4a0588",
-     "event_id": "recovery-machines-mit-motion-measurement-2014-02-11",
-     "guid": "30fbdd3c-e984-5b29-01c8-76e02550df83",
-     "locale": "en-us",
-     "source_ids": [
-      "680fba38adb6e49a8317a3cf235fc8d63effe338ea255bed31c1baf5429a2ba1"
-     ],
-     "source_url": "https://news.mit.edu/2014/mit-robot-may-accelerate-trials-for-stroke-medications-0211"
-    }
-   ],
-   "title": "Recovery Machines"
-  },
-  "remote-hands": {
-   "feed": "shows/remote-hands/feed.xml",
-   "items": [
-    {
-     "audio": "audio/f483554b-41c8-7ba2-bba1-4121af51c759.mp3",
-     "audio_bytes": 2103213,
-     "audio_sha256": "f483554b41c87ba2bba14121af51c759fe11b02984a20018f6645b8a12e41b74",
-     "event_id": "remote-hands-nasa-teleoperator-hand-controller-1973-06-25",
-     "guid": "f483554b-41c8-7ba2-bba1-4121af51c759",
-     "locale": "en-us",
-     "source_ids": [
-      "fcafc3cdedda7e2f1f66983e671b510c7663def4ee02e0235585d3863bc25440"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf"
-    },
-    {
-     "audio": "audio/9a6c0fb7-1ef8-dc09-be99-33487e032953.mp3",
-     "audio_bytes": 2096108,
-     "audio_sha256": "9a6c0fb71ef8dc09be9933487e032953288d8b7d657c291d5a813d492e624ac8",
-     "event_id": "remote-hands-sealed-wrist-joint-1970-12-01",
-     "guid": "9a6c0fb7-1ef8-dc09-be99-33487e032953",
-     "locale": "en-us",
-     "source_ids": [
-      "c7b4b2168c383d292fa5aef8c0d8408d3a4dff8e28992d1a1ac3fa0bffc4a6bf"
-     ],
-     "source_url": "https://patents.google.com/patent/US3543592A/en"
-    },
-    {
-     "audio": "audio/8a331352-745b-56e2-b3f6-c80a8eb85f56.mp3",
-     "audio_bytes": 2006038,
-     "audio_sha256": "8a331352745b56e2b3f6c80a8eb85f56702437ed48087da2e322e587eb92faba",
-     "event_id": "remote-hands-whitney-moving-camera-1972-07-04",
-     "guid": "8a331352-745b-56e2-b3f6-c80a8eb85f56",
-     "locale": "en-us",
-     "source_ids": [
-      "8d8539ca1d9f91271abe4a221f7d55d8ea1c68d38a427903443e1be31cc6699c"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19720022774"
-    },
-    {
-     "audio": "audio/4974ca2e-3b0f-4750-8c14-5ddba538ee4e.mp3",
-     "audio_bytes": 1969675,
-     "audio_sha256": "4974ca2e3b0f47508c145ddba538ee4e8b5d8f3abaadac0c4230504e2548732d",
-     "event_id": "remote-hands-nasa-lunar-rover-ground-study-1970-06-30",
-     "guid": "4974ca2e-3b0f-4750-8c14-5ddba538ee4e",
-     "locale": "en-us",
-     "source_ids": [
-      "7706d942f8fd3366b3b296acd2cc9f2b8d04b6c6789af6c24df88b875e81d1b9"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19700033701"
-    },
-    {
-     "audio": "audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3",
-     "audio_bytes": 2370498,
-     "audio_sha256": "dc2aebf6fb8f203eae250c21956a362b17cf9aaa03201d335b032e89dc8b978c",
-     "event_id": "remote-hands-archive-1970-07-23",
-     "guid": "dc2aebf6-fb8f-203e-ae25-0c21956a362b",
-     "locale": "en-us",
-     "source_ids": [
-      "ffef9549fed998b2b8a4c54502e15e3a491e54c39f23d55ae3eea6f5052ba09d"
-     ],
-     "source_url": "https://patents.google.com/patent/DE2000013A1/de"
-    }
-   ],
-   "title": "Remote Hands"
-  },
-  "robot-foundation-models": {
-   "feed": "shows/robot-foundation-models/feed.xml",
-   "items": [
-    {
-     "audio": "audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
-     "audio_bytes": 2179491,
-     "audio_sha256": "eda50e51bac26db5481395d4b35b0501e769088c5b6243cec25b67a9173c2cda",
-     "event_id": "robot-foundation-models-robbyant-robot-map-memory-2026-11-27",
-     "guid": "eda50e51-bac2-6db5-4813-95d4b35b0501",
-     "locale": "en-us",
-     "source_ids": [
-      "79845132f225609abefd46b20c62ce157a47843769457322944220c017ab22f2"
-     ],
-     "source_url": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167"
-    },
-    {
-     "audio": "audio/0cb2760d-3e2b-0e2a-1a5b-366be7806167.mp3",
-     "audio_bytes": 2124320,
-     "audio_sha256": "0cb2760d3e2b0e2a1a5b366be7806167aa2a1fdf9bed0d71fbab8ac70cc05361",
-     "event_id": "robot-foundation-models-deepmind-vision-action-2023-07-28",
-     "guid": "0cb2760d-3e2b-0e2a-1a5b-366be7806167",
-     "locale": "en-us",
-     "source_ids": [
-      "fc537a17db9ec3a825c227165d293a0a102557587185a680c15e31f308574892"
-     ],
-     "source_url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/"
-    }
-   ],
-   "title": "Robot Foundation Models"
-  },
-  "robot-grippers": {
-   "feed": "shows/robot-grippers/feed.xml",
-   "items": [
-    {
-     "audio": "audio/ccb88541-ae94-a52f-7e51-1b9d295b136e.mp3",
-     "audio_bytes": 2068732,
-     "audio_sha256": "ccb88541ae94a52f7e511b9d295b136ebbf18157e2431125ce37bd47bb5760fd",
-     "event_id": "robot-grippers-nasa-patent-contact-calculation-2015-06-30",
-     "guid": "ccb88541-ae94-a52f-7e51-1b9d295b136e",
-     "locale": "en-us",
-     "source_ids": [
-      "eb85dd13c478d71056188b95bb29724bda59440014a5ec2c0d8460d33690c6a7"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/20150012208"
-    },
-    {
-     "audio": "audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3",
-     "audio_bytes": 2036967,
-     "audio_sha256": "3ec73c0651a30141c255ecac265c251c4eb436f77c84be113df6a1fc31178c7e",
-     "event_id": "tactile-sensing-electromechanical-hand-1970-05-05",
-     "guid": "3ec73c06-51a3-0141-c255-ecac265c251c",
-     "locale": "en-us",
-     "source_ids": [
-      "e9c0066209742085c56d65eea0d2223b73e1aa72f34c74d0578869ce0587fa76"
-     ],
-     "source_url": "https://patents.google.com/patent/US3509583A/en"
-    }
-   ],
-   "title": "Robot Grippers"
-  },
-  "robot-imitation-learning": {
-   "feed": "shows/robot-imitation-learning/feed.xml",
-   "items": [
-    {
-     "audio": "audio/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57.mp3",
-     "audio_bytes": 2123066,
-     "audio_sha256": "8c19bbbe85fa1a90509ad6e63ae0ad57f2cbdbf5213614670127524b8ea746a2",
-     "event_id": "robot-imitation-learning-freedy-learning-arm-1970-07-17",
-     "guid": "8c19bbbe-85fa-1a90-509a-d6e63ae0ad57",
-     "locale": "en-us",
-     "source_ids": [
-      "634501ca63705960b517715d387d5844b9013a992e9d1c1551d6f13a85ba02ad"
-     ],
-     "source_url": "https://www.rijha.org/wp-content/uploads/voiceandherald/1967/1970-7-17.pdf"
-    },
-    {
-     "audio": "audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3",
-     "audio_bytes": 2085241,
-     "audio_sha256": "74aa44deff8438d1a3f7a5b18e15c43bb914d3b306d6f3e9c396b8cd6bdf10c7",
-     "event_id": "robot-imitation-learning-mit-object-geometry-2022-04-25",
-     "guid": "74aa44de-ff84-38d1-a3f7-a5b18e15c43b",
-     "locale": "en-us",
-     "source_ids": [
-      "fe7b7089a596731deb7dd91170756ae2d6562c03b1850abe21934b586b957e6a"
-     ],
-     "source_url": "https://news.mit.edu/2022/teach-pick-robots-new-task-0425"
-    }
-   ],
-   "title": "Robot Imitation Learning"
-  },
-  "robot-radio": {
-   "feed": "shows/robot-radio/feed.xml",
-   "items": [],
-   "title": "Robot Radio"
-  },
-  "robot-reinforcement-learning": {
-   "feed": "shows/robot-reinforcement-learning/feed.xml",
-   "items": [
-    {
-     "audio": "audio/463b9d3e-716e-e194-c44c-d1a68b62349e.mp3",
-     "audio_bytes": 2156085,
-     "audio_sha256": "463b9d3e716ee194c44cd1a68b62349e2e6a2496e9ae1eac35c50f482611d396",
-     "event_id": "robot-reinforcement-learning-google-grasp-feedback-2018-06-28",
-     "guid": "463b9d3e-716e-e194-c44c-d1a68b62349e",
-     "locale": "en-us",
-     "source_ids": [
-      "35933bf65a8b87a3ee1828feb69b1437cc3a72e364eea9d5e2e3011bf861919d"
-     ],
-     "source_url": "https://research.google/blog/scalable-deep-reinforcement-learning-for-robotic-manipulation/"
-    }
-   ],
-   "title": "Robot Reinforcement Learning"
-  },
-  "robot-training-data": {
-   "feed": "shows/robot-training-data/feed.xml",
-   "items": [
-    {
-     "audio": "audio/1c12fcfe-4da7-772c-9056-424ac42f0b58.mp3",
-     "audio_bytes": 2252216,
-     "audio_sha256": "1c12fcfe4da7772c9056424ac42f0b5800ed30d9fcb18c160e1e87200cf489c7",
-     "event_id": "robot-training-data-research-archive-2026-07-13",
-     "guid": "1c12fcfe-4da7-772c-9056-424ac42f0b58",
-     "locale": "en-us",
-     "source_ids": [
-      "7057161d98c69151cc3e891d5fe7ce3f12e6a0e017bae5d572d568495eba52d4"
-     ],
-     "source_url": "https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-to-help-robots-get-crucial-training-data-0713"
-    }
-   ],
-   "title": "Robot Training Data"
-  },
-  "robotaxi-report": {
-   "feed": "shows/robotaxi-report/feed.xml",
-   "items": [
-    {
-     "audio": "audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3",
-     "audio_bytes": 2174057,
-     "audio_sha256": "9878915686cb61e4084a87e1c5d37262f82887bfa5ea4e5353352ab521e04dc3",
-     "event_id": "robotaxi-report-source-archive-2017-11-07",
-     "guid": "98789156-86cb-61e4-084a-87e1c5d37262",
-     "locale": "en-us",
-     "source_ids": [
-      "b95c379680d3bc702b20199770b4091537b2e8f7f2cd7f5a9ea852e8a1e2b02c"
-     ],
-     "source_url": "https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/"
-    }
-   ],
-   "title": "Robotaxi Report"
-  },
-  "robotics-capital": {
-   "feed": "shows/robotics-capital/feed.xml",
-   "items": [
-    {
-     "audio": "audio/afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd.mp3",
-     "audio_bytes": 2343122,
-     "audio_sha256": "afe415b30676c5d0a8ec3dfa2e1fb4fd173af4aec6d4a37e24809c73d266f7a7",
-     "event_id": "robotics-capital-anybotics-series-b-2023-05-16",
-     "guid": "afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd",
-     "locale": "en-us",
-     "source_ids": [
-      "a56f7ccddc619addc3d2630bc173e43f160933b0b0085a6161c82abd86b7cf1a"
-     ],
-     "source_url": "https://www.ngpcap.com/insights/anybotics-secures-50m-series-b-funding-to-revolutionize-industrial-inspection-with-its-four-legged-robotic-workforce"
-    }
-   ],
-   "title": "Robotics Capital"
-  },
-  "robotics-m-a": {
-   "feed": "shows/robotics-m-a/feed.xml",
-   "items": [
-    {
-     "audio": "audio/13e9a33e-bc81-2680-5cb3-6130c0b2dadc.mp3",
-     "audio_bytes": 2196836,
-     "audio_sha256": "13e9a33ebc8126805cb36130c0b2dadc5413d0abcc5f928d7407f7a0bb3cc949",
-     "event_id": "robotics-m-a-amazon-kiva-agreement-2012-03-19",
-     "guid": "13e9a33e-bc81-2680-5cb3-6130c0b2dadc",
-     "locale": "en-us",
-     "source_ids": [
-      "87f61b1a52d8e4c790da9a94198e22451bda17cf9508a11de3b4f18f3569c525"
-     ],
-     "source_url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
-    },
-    {
-     "audio": "audio/ba6082f5-c8d4-c12a-2bee-243e17f32f27.mp3",
-     "audio_bytes": 2319925,
-     "audio_sha256": "ba6082f5c8d4c12a2bee243e17f32f27fa7f49c530c80d963a5960a12555dfe7",
-     "event_id": "robotics-m-a-boston-dynamics-hyundai-close-2021-06-21",
-     "guid": "ba6082f5-c8d4-c12a-2bee-243e17f32f27",
-     "locale": "en-us",
-     "source_ids": [
-      "e8c4f2441fc57d538f46217327ca6e1208cc162b815ce1517319e3a22de2d643"
-     ],
-     "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516"
-    }
-   ],
-   "title": "Robotics M&A"
-  },
-  "robots-at-home": {
-   "feed": "shows/robots-at-home/feed.xml",
-   "items": [
-    {
-     "audio": "audio/f1a2e666-3d8e-0520-4e89-c0908fc87022.mp3",
-     "audio_bytes": 2148980,
-     "audio_sha256": "f1a2e6663d8e05204e89c0908fc8702274fb7c816fa0d34c44c80ff13cb12cb6",
-     "event_id": "robots-at-home-mit-multiple-view-recognition-2015-01-12",
-     "guid": "f1a2e666-3d8e-0520-4e89-c0908fc87022",
-     "locale": "en-us",
-     "source_ids": [
-      "78193a2bd0ab8daa23a42b70f30aa48a89b79b7183da2106038091a7f137143b"
-     ],
-     "source_url": "https://news.mit.edu/2015/algorithm-for-better-robot-object-recognition-0112"
-    },
-    {
-     "audio": "audio/5cc97202-8ebd-e17f-fb12-1e98654cde64.mp3",
-     "audio_bytes": 2483138,
-     "audio_sha256": "5cc972028ebde17ffb121e98654cde64ff134753e1ad9f80eb33c4e947c605b7",
-     "event_id": "robots-at-home-research-archive-2023-07-14",
-     "guid": "5cc97202-8ebd-e17f-fb12-1e98654cde64",
-     "locale": "en-us",
-     "source_ids": [
-      "5834cb5d6fe21dc5586f8e9162248a11278c0e8982c4dd561705676b3b3da11b"
-     ],
-     "source_url": "https://news.mit.edu/2023/ai-helps-household-robots-cut-planning-time-half-0714"
-    }
-   ],
-   "title": "Robots at Home"
-  },
-  "secure-by-design": {
-   "feed": "shows/secure-by-design/feed.xml",
-   "items": [
-    {
-     "audio": "audio/363c3115-3564-3f25-554a-fe3f72363473.mp3",
-     "audio_bytes": 2150025,
-     "audio_sha256": "363c311535643f25554afe3f723634739d4595149c0f9131119fd71f402ce102",
-     "event_id": "secure-by-design-cisa-ot-procurement-2025-01-13",
-     "guid": "363c3115-3564-3f25-554a-fe3f72363473",
-     "locale": "en-us",
-     "source_ids": [
-      "ea0e9018de6c242067fe8d9f7a6a5be125208b1a28fc18d69bbd7c0e0486e54a"
-     ],
-     "source_url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3cc4725"
-    }
-   ],
-   "title": "Secure by Design"
-  },
-  "shared-skies": {
-   "feed": "shows/shared-skies/feed.xml",
-   "items": [
-    {
-     "audio": "audio/fcad4da5-74c9-de4e-e4a9-1813d5d72999.mp3",
-     "audio_bytes": 2290041,
-     "audio_sha256": "fcad4da574c9de4ee4a91813d5d729996503f1c6bc36b0df26e942baa7398d1b",
-     "event_id": "shared-skies-faa-first-uas-roadmap-2013-11-07",
-     "guid": "fcad4da5-74c9-de4e-e4a9-1813d5d72999",
-     "locale": "en-us",
-     "source_ids": [
-      "4327ce758a168836a4e7791e6ca22e257057de3cc3d4d01dea2624b0aede1938"
-     ],
-     "source_url": "https://www.faa.gov/speeches/uas-roadmap"
-    },
-    {
-     "audio": "audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3",
-     "audio_bytes": 2313029,
-     "audio_sha256": "0f3b2b637d8ed994074df89acd2ecba7d1e662915483ddac993503b7a00ba4a6",
-     "event_id": "shared-skies-nasa-drone-traffic-project-2021-06-22",
-     "guid": "0f3b2b63-7d8e-d994-074d-f89acd2ecba7",
-     "locale": "en-us",
-     "source_ids": [
-      "a9c16243850b830479ad4aa772c36ff298571e6946e6e408e1ccd540b444c4b7"
-     ],
-     "source_url": "https://www.nasa.gov/aeronautics/air-traffic-solutions/new-era-begins-as-drone-traffic-management-project-wraps-up/"
-    }
-   ],
-   "title": "Shared Skies"
-  },
-  "sidewalk-dispatch": {
-   "feed": "shows/sidewalk-dispatch/feed.xml",
-   "items": [
-    {
-     "audio": "audio/7b5bf503-f5b3-4281-d4fc-78f3cadd0893.mp3",
-     "audio_bytes": 2053058,
-     "audio_sha256": "7b5bf503f5b34281d4fc78f3cadd08932eb5541ddf75d6d697814e767388acb0",
-     "event_id": "sidewalk-dispatch-starship-fairfax-campus-2019-01-22",
-     "guid": "7b5bf503-f5b3-4281-d4fc-78f3cadd0893",
-     "locale": "en-us",
-     "source_ids": [
-      "256b9d97e83d7cc90fe6ceaf6ec93a2ff178ffcb98a5c9388b005e77cc73dc2c"
-     ],
-     "source_url": "https://www.multivu.com/players/English/8398251-sodexo-starship-technologies-delivery-robots-george-mason-university-fairfax/"
-    }
-   ],
-   "title": "Sidewalk Dispatch"
-  },
-  "sim-to-real": {
-   "feed": "shows/sim-to-real/feed.xml",
-   "items": [
-    {
-     "audio": "audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3",
-     "audio_bytes": 3301084,
-     "audio_sha256": "e618616a9fa796dec5da5078e6e7d9c173d4666287a53ee28f6fc1819783bf88",
-     "event_id": "sim-to-real-research-archive-2024-07-31",
-     "guid": "e618616a-9fa7-96de-c5da-5078e6e7d9c1",
-     "locale": "en-us",
-     "source_ids": [
-      "8eabc924a0e7409cc6b3c2d606611026a7667a4361a2f840c1705924b2c49fd0"
-     ],
-     "source_url": "https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731"
-    }
-   ],
-   "title": "Sim to Real"
-  },
-  "subsea-infrastructure-robotics": {
-   "feed": "shows/subsea-infrastructure-robotics/feed.xml",
-   "items": [
-    {
-     "audio": "audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3",
-     "audio_bytes": 2238005,
-     "audio_sha256": "543350a59cfe555889a640d96da9becff1b5e1e765f0b2440b30d9a49b68a3e7",
-     "event_id": "subsea-infrastructure-robotics-whoi-jason-upgrade-2016-03-29",
-     "guid": "543350a5-9cfe-5558-89a6-40d96da9becf",
-     "locale": "en-us",
-     "source_ids": [
-      "9c68f602443eec6eb7f42ab0f0e0438b7af798b6c7d6a76f9ecbd3cf2a8975fc"
-     ],
-     "source_url": "https://www.whoi.edu/press-room/news-release/jason-upgrade/"
-    }
-   ],
-   "title": "Subsea Infrastructure Robotics"
-  },
-  "synthetic-worlds": {
-   "feed": "shows/synthetic-worlds/feed.xml",
-   "items": [
-    {
-     "audio": "audio/091104c3-6d21-e2d1-5e93-4eacacac019c.mp3",
-     "audio_bytes": 2178446,
-     "audio_sha256": "091104c36d21e2d15e934eacacac019c061731019c0ad8558e6480fb54d3323c",
-     "event_id": "synthetic-worlds-bbn-robot-simulation-1972-06-15",
-     "guid": "091104c3-6d21-e2d1-5e93-4eacacac019c",
-     "locale": "en-us",
-     "source_ids": [
-      "9d833880db694584c1e6c418fa62fe99a303eb75f5d041d44dc6a067bef8fb0c"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19720020547"
-    },
-    {
-     "audio": "audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3",
-     "audio_bytes": 2365483,
-     "audio_sha256": "167b9faa9056fca2af497aee23f9d97aa116cc2ab5f8386456d330da2d36ac3c",
-     "event_id": "synthetic-worlds-google-grasp-simulation-gap-2017-10-31",
-     "guid": "167b9faa-9056-fca2-af49-7aee23f9d97a",
-     "locale": "en-us",
-     "source_ids": [
-      "159a6d807d05b9ec8cc56cde414b3b4aebb23d6c50829ab0e2c7f6315c877ca4"
-     ],
-     "source_url": "https://research.google/blog/closing-the-simulation-to-reality-gap-for-deep-robotic-learning/"
-    }
-   ],
-   "title": "Synthetic Worlds"
-  },
-  "the-automated-jobsite": {
-   "feed": "shows/the-automated-jobsite/feed.xml",
-   "items": [
-    {
-     "audio": "audio/9f0fc671-5cf2-7c9e-df05-f825e8ce02b9.mp3",
-     "audio_bytes": 2132888,
-     "audio_sha256": "9f0fc6715cf27c9edf05f825e8ce02b98a7e8ac2beb52c1c35659281349a2b42",
-     "event_id": "the-automated-jobsite-mx3d-metal-bridge-proposal-2015-06-10",
-     "guid": "9f0fc671-5cf2-7c9e-df05-f825e8ce02b9",
-     "locale": "en-us",
-     "source_ids": [
-      "ec2c8a579e83cb7cd7f1790285c04106d17c5c09046985541078abb70e3809c6"
-     ],
-     "source_url": "https://old.mx3d.com/mx3d-bridge-watch-the-start-of-a-project/"
-    },
-    {
-     "audio": "audio/dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a.mp3",
-     "audio_bytes": 2040101,
-     "audio_sha256": "dc3a2d0b966b2e6645ae0b5fb6ed702ad64a8089b0dd01220d6dfdf0707be36d",
-     "event_id": "the-automated-jobsite-mit-construction-2017-04-26",
-     "guid": "dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a",
-     "locale": "en-us",
-     "source_ids": [
-      "01852dfba8162168931e644e79f3c904bbcf690429c40c6b9a2c934cbe35f4dc"
-     ],
-     "source_url": "https://news.mit.edu/2017/3-d-printing-buildings-0426"
-    }
-   ],
-   "title": "The Automated Jobsite"
-  },
-  "the-automated-pharmacy": {
-   "feed": "shows/the-automated-pharmacy/feed.xml",
-   "items": [
-    {
-     "audio": "audio/c468f569-a75c-172b-6020-45f19ae767b1.mp3",
-     "audio_bytes": 2087122,
-     "audio_sha256": "c468f569a75c172b602045f19ae767b171b5b4dcf30ec7d709844a492e93e22f",
-     "event_id": "the-automated-pharmacy-va-packaging-2022-05-20",
-     "guid": "c468f569-a75c-172b-6020-45f19ae767b1",
-     "locale": "en-us",
-     "source_ids": [
-      "be5a9583f39f369ae20bfa2d0d45c751aba91825c6c61bfa76bfd32553a6d6a0"
-     ],
-     "source_url": "https://www.va.gov/northern-california-health-care/stories/pills-pharmacy-robot-debuts-at-redding-va-clinic/"
-    }
-   ],
-   "title": "The Automated Pharmacy"
-  },
-  "the-automated-port": {
-   "feed": "shows/the-automated-port/feed.xml",
-   "items": [
-    {
-     "audio": "audio/d15a95f7-c0f3-5e3f-be8f-6e522782e5ae.mp3",
-     "audio_bytes": 2178237,
-     "audio_sha256": "d15a95f7c0f35e3fbe8f6e522782e5ae3ccd1ebfb79c36c1ac04149558532cf1",
-     "event_id": "the-automated-port-tuas-opening-2022-09-01",
-     "guid": "d15a95f7-c0f3-5e3f-be8f-6e522782e5ae",
-     "locale": "en-us",
-     "source_ids": [
-      "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
-     ],
-     "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
-    }
-   ],
-   "title": "The Automated Port"
-  },
-  "the-autonomous-lab": {
-   "feed": "shows/the-autonomous-lab/feed.xml",
-   "items": [
-    {
-     "audio": "audio/bb6f9784-0dc4-19d3-861c-09df25a0857e.mp3",
-     "audio_bytes": 2242603,
-     "audio_sha256": "bb6f97840dc419d3861c09df25a0857e8f0d82df681f1e13e5ea092c4a3821ce",
-     "event_id": "the-autonomous-lab-two-wavelengths-1970-11-25",
-     "guid": "bb6f9784-0dc4-19d3-861c-09df25a0857e",
-     "locale": "en-us",
-     "source_ids": [
-      "e345ae8ab9ec22d03a221895ed8b7e8a265e40fb155e5a407a6382ae1a54f18e"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_07.pdf"
-    },
-    {
-     "audio": "audio/eb9508bd-2160-755f-aea1-3320ee47e3ff.mp3",
-     "audio_bytes": 2127037,
-     "audio_sha256": "eb9508bd2160755faea13320ee47e3ffa6c7332978bfcef34f259d90615fb318",
-     "event_id": "the-autonomous-lab-liquid-sample-dispenser-1970-01-20",
-     "guid": "eb9508bd-2160-755f-aea1-3320ee47e3ff",
-     "locale": "en-us",
-     "source_ids": [
-      "daa08c7398f6b117c06ecdcd404734f68171f3f905fe9208eb4ef00444c07e47"
-     ],
-     "source_url": "https://patents.google.com/patent/US3491369A/en"
-    },
-    {
-     "audio": "audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3",
-     "audio_bytes": 2089420,
-     "audio_sha256": "36e7816bcb0691d02b0a19110e87401566698d91c76f34fe33b152a7680f7e1e",
-     "event_id": "the-autonomous-lab-source-archive-2026-09-17",
-     "guid": "36e7816b-cb06-91d0-2b0a-19110e874015",
-     "locale": "en-us",
-     "source_ids": [
-      "d60d413610c368252e12824874d18af13fb68da99ee4b6ae98d1579666a03c9d"
-     ],
-     "source_url": "https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917"
-    }
-   ],
-   "title": "The Autonomous Lab"
-  },
-  "the-human-shift": {
-   "feed": "shows/the-human-shift/feed.xml",
-   "items": [
-    {
-     "audio": "audio/cd1226f2-2df0-175a-0dc3-83b6acc9b311.mp3",
-     "audio_bytes": 2131425,
-     "audio_sha256": "cd1226f22df0175a0dc383b6acc9b3118f6e3c7652b62d100df1f2a858ad9420",
-     "event_id": "the-human-shift-fridley-orchard-workstation-1970-11-03",
-     "guid": "cd1226f2-2df0-175a-0dc3-83b6acc9b311",
-     "locale": "en-us",
-     "source_ids": [
-      "d95a52353182d059fc6b5b8462e94c82f9d04d4e5f452f637ab924630ff405bd"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236"
-    },
-    {
-     "audio": "audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
-     "audio_bytes": 2032996,
-     "audio_sha256": "1e1642cd9e0ff42224c903907e39b014e848f6800d4c188367ac0ad8fa238fdb",
-     "event_id": "the-human-shift-road-tunnel-control-room-1970-06-25",
-     "guid": "1e1642cd-9e0f-f422-24c9-03907e39b014",
-     "locale": "en-us",
-     "source_ids": [
-      "84ab3db4598ea848aa08119edf12ca559ea39062b7487a9379931c5027648e90"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf"
-    },
-    {
-     "audio": "audio/1a587f7d-96cc-8562-1df5-12cfdadd0729.mp3",
-     "audio_bytes": 2115543,
-     "audio_sha256": "1a587f7d96cc85621df512cfdadd0729277574035419e4784d45e07e0128d3e0",
-     "event_id": "the-human-shift-steel-crew-display-1970-08-25",
-     "guid": "1a587f7d-96cc-8562-1df5-12cfdadd0729",
-     "locale": "en-us",
-     "source_ids": [
-      "44ea3c05d033e3a858e6fe207d0685c916f3e6c1befa10362c6abac73ad5b680"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/08/1970_08_01.pdf"
-    },
-    {
-     "audio": "audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3",
-     "audio_bytes": 2134978,
-     "audio_sha256": "f8c038b5722f74ebf1514935afabe9b09b1ea1f0978373b6c29dedf4de079d31",
-     "event_id": "the-human-shift-tuas-operator-training-2022-09-01",
-     "guid": "f8c038b5-722f-74eb-f151-4935afabe9b0",
-     "locale": "en-us",
-     "source_ids": [
-      "b9d45cb6c2b4763bd55f75bebfb663cabffd9ad8e4f3d3cf8dc1daa1e53f7802"
-     ],
-     "source_url": "https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/"
-    }
-   ],
-   "title": "The Human Shift"
-  },
-  "the-manipulation-lab": {
-   "feed": "shows/the-manipulation-lab/feed.xml",
-   "items": [
-    {
-     "audio": "audio/efa23243-b788-78ff-c09e-1aa641020ea5.mp3",
-     "audio_bytes": 2211047,
-     "audio_sha256": "efa23243b78878ffc09e1aa641020ea5d2fb7ddd5b26fc0893c94933228e5cd3",
-     "event_id": "the-manipulation-lab-hitachi-drawing-assembly-1970-11-25",
-     "guid": "efa23243-b788-78ff-c09e-1aa641020ea5",
-     "locale": "en-us",
-     "source_ids": [
-      "4a24714cf19a8c3f18635acc65df0901f99a0be143137d8977d206e7843df004"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_00_news.pdf"
-    },
-    {
-     "audio": "audio/8751f942-243c-647f-2649-063ec8ee4bc7.mp3",
-     "audio_bytes": 2168624,
-     "audio_sha256": "8751f942243c647f2649063ec8ee4bc794966abc58854a2f1e40394aab7b6a91",
-     "event_id": "the-manipulation-lab-jpl-cognosys-phase-1-1972-09-15",
-     "guid": "8751f942-243c-647f-2649-063ec8ee4bc7",
-     "locale": "en-us",
-     "source_ids": [
-      "87accc7be035670acbce76d34ac0d9f503a2bb54718c5a5d6cddb3ba4ccb7c0f"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19720025542"
-    },
-    {
-     "audio": "audio/ae01a3ee-7e29-7d98-6b5e-44711c73d66a.mp3",
-     "audio_bytes": 2124111,
-     "audio_sha256": "ae01a3ee7e297d986b5e44711c73d66a36c52d196b0d262ad0a6965bfe275816",
-     "event_id": "the-manipulation-lab-fraunhofer-flexible-arm-prize-2010-12-02",
-     "guid": "ae01a3ee-7e29-7d98-6b5e-44711c73d66a",
-     "locale": "en-us",
-     "source_ids": [
-      "e3ff4cac0ffb9b3b0abb7cd93f5cbfb8a5a93c699f2e867749f5c76e05fa1d46"
-     ],
-     "source_url": "https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html"
-    },
-    {
-     "audio": "audio/af1d1e4c-441c-8e2d-6d24-06c30c170542.mp3",
-     "audio_bytes": 1985767,
-     "audio_sha256": "af1d1e4c441c8e2d6d2406c30c170542286daab8bd85aeec8b090d7c4277af39",
-     "event_id": "the-manipulation-lab-us3522838a-1970-08-04",
-     "guid": "af1d1e4c-441c-8e2d-6d24-06c30c170542",
-     "locale": "en-us",
-     "source_ids": [
-      "6f03593187e2778a771974cddbaf7a393216cc343ef2057b0b5f8f8487bbe1bc"
-     ],
-     "source_url": "https://patents.google.com/patent/US3522838A/en"
-    },
-    {
-     "audio": "audio/71e873a0-5256-90e9-7d24-0573b8730bcb.mp3",
-     "audio_bytes": 1944807,
-     "audio_sha256": "71e873a0525690e97d240573b8730bcbf6482f85546655d043a078f075e9d13e",
-     "event_id": "the-manipulation-lab-us3543947a-1970-12-01",
-     "guid": "71e873a0-5256-90e9-7d24-0573b8730bcb",
-     "locale": "en-us",
-     "source_ids": [
-      "f873cdf562001323cd127d8fb4ef7f247b3989acbeb09e61e6f44a09df19ad12"
-     ],
-     "source_url": "https://patents.google.com/patent/US3543947A/en"
-    },
-    {
-     "audio": "audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3",
-     "audio_bytes": 3153127,
-     "audio_sha256": "52e1458ac45758db314b1d8fc1bf12d13f6ae52a3d999248194f3d3f27e7071d",
-     "event_id": "the-manipulation-lab-archive-1970-07-05",
-     "guid": "52e1458a-c457-58db-314b-1d8fc1bf12d1",
-     "locale": "en-us",
-     "source_ids": [
-      "29a36b116f778b9422027e60eea558752ee511254ed02874bfc2897e6320e23f"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076129/_article/-char/ja/"
-    }
-   ],
-   "title": "The Manipulation Lab"
-  },
-  "the-robot-cell": {
-   "feed": "shows/the-robot-cell/feed.xml",
-   "items": [
-    {
-     "audio": "audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
-     "audio_bytes": 2083987,
-     "audio_sha256": "1ad2f16978d45c2f6389d2740e9b387bc8fd2717261940cddbacd3bdaa15d960",
-     "event_id": "the-robot-cell-nasa-welding-workcell-host-1986-05-08",
-     "guid": "1ad2f169-78d4-5c2f-6389-d2740e9b387b",
-     "locale": "en-us",
-     "source_ids": [
-      "8b38af97bff3451628f3a4c9521790fb55f176b1f6750ba22a9d68adf766f32d"
-     ],
-     "source_url": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf"
-    },
-    {
-     "audio": "audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
-     "audio_bytes": 2037176,
-     "audio_sha256": "0c1427e2c0d89cbeeab3df0675d3bbd1990eb41b608a7af64a810188f4490836",
-     "event_id": "the-robot-cell-jsme-rough-turning-1970-10-05",
-     "guid": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1",
-     "locale": "en-us",
-     "source_ids": [
-      "da9cc42b64097a2335e614d655bb6bdc5c74dca62507700aaff0f84609e1e88f"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja"
-    },
-    {
-     "audio": "audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
-     "audio_bytes": 2115125,
-     "audio_sha256": "9ba4a012c4a78710ecaad4f67ab2165510751978518f389a911f74beefedb264",
-     "event_id": "the-robot-cell-clay-car-to-press-die-1970-09-05",
-     "guid": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655",
-     "locale": "en-us",
-     "source_ids": [
-      "e795e9cffda87271881691ef1d738ead68e0b5f8ae57b672214a93ab4ee8961d"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf"
-    },
-    {
-     "audio": "audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
-     "audio_bytes": 1996843,
-     "audio_sha256": "1b3b327401142a495492fbd56bc28f5fa024affabd5c978866d65050bb94c73b",
-     "event_id": "the-robot-cell-replaceable-mill-controls-1970-07-25",
-     "guid": "1b3b3274-0114-2a49-5492-fbd56bc28f5f",
-     "locale": "en-us",
-     "source_ids": [
-      "47f0420732697e80694028beaacde0b4cce30e1045d16bfc06c8585e5a4feb45"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf"
-    },
-    {
-     "audio": "audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3",
-     "audio_bytes": 1954002,
-     "audio_sha256": "9123a9e37b17d19e188e7848bd6759bd1a2224a76f111a2a99299b7003a43c39",
-     "event_id": "the-robot-cell-yarn-winding-motors-1970-03-25",
-     "guid": "9123a9e3-7b17-d19e-188e-7848bd6759bd",
-     "locale": "en-us",
-     "source_ids": [
-      "59fb4fe2f3b39fb94c832fbc077d96705b226109a29269e74f5c44f49b31c491"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf"
-    },
-    {
-     "audio": "audio/47a43a7a-0f03-b6bf-bff4-fb4d897caa95.mp3",
-     "audio_bytes": 2190776,
-     "audio_sha256": "47a43a7a0f03b6bfbff4fb4d897caa95e11553b6c26901f60233ef28d8c8d98e",
-     "event_id": "the-robot-cell-jsme-car-door-line-1970-05-05",
-     "guid": "47a43a7a-0f03-b6bf-bff4-fb4d897caa95",
-     "locale": "en-us",
-     "source_ids": [
-      "ac67bc6bcef0a8d0d6588c88f81c674c5d6f50d8d57d0b430c4cf139a2d4bf9d"
-     ],
-     "source_url": "https://doi.org/10.1299/jsmemag.73.616_727"
-    },
-    {
-     "audio": "audio/9f1c487a-81e0-d64b-cf46-315d30c07114.mp3",
-     "audio_bytes": 2041355,
-     "audio_sha256": "9f1c487a81e0d64bcf46315d30c07114ed10fd3392b5fe42c724b05c81830f4d",
-     "event_id": "the-robot-cell-automatic-welding-seam-1970-09-22",
-     "guid": "9f1c487a-81e0-d64b-cf46-315d30c07114",
-     "locale": "en-us",
-     "source_ids": [
-      "6e3ea93a82a23ba863ea382d3449f064f8933d9c010ef42b3b6382451d2d6a6b"
-     ],
-     "source_url": "https://patents.google.com/patent/US3530273A/en"
-    },
-    {
-     "audio": "audio/b25dfbee-df8f-a078-b4f2-04624f283f44.mp3",
-     "audio_bytes": 2068105,
-     "audio_sha256": "b25dfbeedf8fa078b4f204624f283f44cb4c0a97af6cd0a79a8a4423e035cecf",
-     "event_id": "robot-industry-object-recognition-1970-01-05",
-     "guid": "b25dfbee-df8f-a078-b4f2-04624f283f44",
-     "locale": "en-us",
-     "source_ids": [
-      "29a189e0c8526c7ad12423f8731e8fb5e8321f6eed0a8bdfacd9c912732e481e",
-      "356bc0ec3f76aa6a7bdfb3a6d94add6c31ac62133a4086a33bcbe1666b49affa"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ00003075416/_article/-char/ja/"
-    }
-   ],
-   "title": "The Robot Cell"
-  },
-  "the-robotic-or": {
-   "feed": "shows/the-robotic-or/feed.xml",
-   "items": [
-    {
-     "audio": "audio/67c354cd-9a96-99c9-dc6b-297af93ced8e.mp3",
-     "audio_bytes": 2095481,
-     "audio_sha256": "67c354cd9a9699c9dc6b297af93ced8e3ba4a4ef9511e32cd5483599a6c8ccd5",
-     "event_id": "the-robotic-or-hansen-conformity-mark-2011-07-25",
-     "guid": "67c354cd-9a96-99c9-dc6b-297af93ced8e",
-     "locale": "en-us",
-     "source_ids": [
-      "41bc88aabde3fd50dfd595a86c0f24021d8525d2872aa24fa40ba9470cc45001"
-     ],
-     "source_url": "https://www.biospace.com/hansen-medical-receives-ce-mark-for-its-magellan-tm-robotic-system-for-peripheral-vascular-interventions"
-    },
-    {
-     "audio": "audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3",
-     "audio_bytes": 2115334,
-     "audio_sha256": "506af68c5d0ec0fa826229a994b25bf9fcc56707317f46816070c811b00a34e2",
-     "event_id": "the-robotic-or-fda-device-clearance-2024-03-14",
-     "guid": "506af68c-5d0e-c0fa-8262-29a994b25bf9",
-     "locale": "en-us",
-     "source_ids": [
-      "0be6793036f89e8c1985d6caf768f3c6600b4d4ef8dda68221ec027f6eb9db05"
-     ],
-     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232610"
-    }
-   ],
-   "title": "The Robotic OR"
-  },
-  "the-safety-case": {
-   "feed": "shows/the-safety-case/feed.xml",
-   "items": [
-    {
-     "audio": "audio/21b426fe-0431-3253-68b7-ecf3681f3a69.mp3",
-     "audio_bytes": 2104885,
-     "audio_sha256": "21b426fe0431325368b7ecf3681f3a696c02b8a67f3cdeb2541faa4e6a7cba7a",
-     "event_id": "the-safety-case-station-sequence-monitor-1970-12-25",
-     "guid": "21b426fe-0431-3253-68b7-ecf3681f3a69",
-     "locale": "en-us",
-     "source_ids": [
-      "8d612e0842680037e37cbf10cc3121b4695157048720243e71d8f28470a446d8"
-     ],
-     "source_url": "https://www.hitachihyoron.com/jp/pdf/1970/12/1970_12_03.pdf"
-    },
-    {
-     "audio": "audio/f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6.mp3",
-     "audio_bytes": 2128291,
-     "audio_sha256": "f0e4a0216f7a0aa8120c5a80f2b71ea6c1b389598268acd5161f76f521b3ed49",
-     "event_id": "the-safety-case-crane-failure-investigation-1970-01-05",
-     "guid": "f0e4a021-6f7a-0aa8-120c-5a80f2b71ea6",
-     "locale": "en-us",
-     "source_ids": [
-      "54dd0a39d9383beeb70abc7d1e16ba0e1fffc24ca0394ea57b4b9a88acce7420"
-     ],
-     "source_url": "https://doi.org/10.1299/jsmemag.73.612_67"
-    },
-    {
-     "audio": "audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3",
-     "audio_bytes": 2172594,
-     "audio_sha256": "49b30f7e79680bdbf599581f89785943d829a5de7c9e285672cf822548f0daad",
-     "event_id": "the-safety-case-nasa-system-safety-1970-03-06",
-     "guid": "49b30f7e-7968-0bdb-f599-581f89785943",
-     "locale": "en-us",
-     "source_ids": [
-      "13c869b71da70c4c840395371bcd6ff1e2cb07fff47edd9218b7067951d92743"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/19940003975"
-    }
-   ],
-   "title": "The Safety Case"
-  },
-  "the-shared-workcell": {
-   "feed": "shows/the-shared-workcell/feed.xml",
-   "items": [
-    {
-     "audio": "audio/2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e.mp3",
-     "audio_bytes": 2160474,
-     "audio_sha256": "2396b8eef7b1c13430b773b2cfd0aa6e85912baa1207635629be68ef0be135f1",
-     "event_id": "the-shared-workcell-ifr-lightweight-arm-award-2012-05-30",
-     "guid": "2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e",
-     "locale": "en-us",
-     "source_ids": [
-      "6fa94b5f3a806e546d86ba85b34862dbe8587e1a1e193d74235751aa968ebe93"
-     ],
-     "source_url": "https://ifr.org/ifr-press-releases/news/8th-2012-invention-and-entrepreneurship-in-robotics-and-automation-iera-award"
-    },
-    {
-     "audio": "audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3",
-     "audio_bytes": 2166116,
-     "audio_sha256": "c398264c62a1d721492857dc2c2443e81550ff123e4c86022c9a4915eb503f26",
-     "event_id": "the-shared-workcell-cobots-1999-09-14",
-     "guid": "c398264c-62a1-d721-4928-57dc2c2443e8",
-     "locale": "en-us",
-     "source_ids": [
-      "1b2181fd55a97d95c605fce015ef9cfc621e421dba86042f2ae4e2b7919da0cb"
-     ],
-     "source_url": "https://patents.google.com/patent/US5952796A/en"
-    }
-   ],
-   "title": "The Shared Workcell"
-  },
-  "vertical-flight": {
-   "feed": "shows/vertical-flight/feed.xml",
-   "items": [
-    {
-     "audio": "audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3",
-     "audio_bytes": 2084614,
-     "audio_sha256": "007fbdb79f7297a719104e0c12f417cda3f4c4bc82d0473a2c972c2c0e42df04",
-     "event_id": "vertical-flight-nasa-design-study-2010-08-24",
-     "guid": "007fbdb7-9f72-97a7-1910-4e0c12f417cd",
-     "locale": "en-us",
-     "source_ids": [
-      "b1cc6ba69efbdf24d60285708eb471ce29b7fe703f3090d685a27dc2fe3d3303"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/20100031107"
-    }
-   ],
-   "title": "Vertical Flight"
-  },
-  "warehouse-on-wheels": {
-   "feed": "shows/warehouse-on-wheels/feed.xml",
-   "items": [
-    {
-     "audio": "audio/31d61640-a59b-3d88-9ace-9c53db17392a.mp3",
-     "audio_bytes": 2143546,
-     "audio_sha256": "31d61640a59b3d889ace9c53db17392ac755a2f3443b685b7fec68d3ba4b64d6",
-     "event_id": "warehouse-on-wheels-burch-aisle-transfer-cart-1970-03-31",
-     "guid": "31d61640-a59b-3d88-9ace-9c53db17392a",
-     "locale": "en-us",
-     "source_ids": [
-      "dff630b7593b60fe072af8a8f8b78ffee605d10cfcd3db18fb6ca043e8a38e35"
-     ],
-     "source_url": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf"
-    },
-    {
-     "audio": "audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
-     "audio_bytes": 1937701,
-     "audio_sha256": "5e04c25ebee38e70a438c07e048295456f623b157f058982fcd41e4fcc364557",
-     "event_id": "warehouse-on-wheels-cotton-crane-punched-card-1970-03-31",
-     "guid": "5e04c25e-bee3-8e70-a438-c07e04829545",
-     "locale": "en-us",
-     "source_ids": [
-      "912f6bf7078d24f12047c321a1c2ba0a4a73560335a13dc32d7690f834adeecc"
-     ],
-     "source_url": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf"
-    },
-    {
-     "audio": "audio/b5397291-50e2-4120-5134-656872d557cf.mp3",
-     "audio_bytes": 1929760,
-     "audio_sha256": "b539729150e241205134656872d557cfafc1d8ce1ed8daf04b7bc394bd924fc6",
-     "event_id": "warehouse-on-wheels-overhead-crane-racks-1970-02-10",
-     "guid": "b5397291-50e2-4120-5134-656872d557cf",
-     "locale": "en-us",
-     "source_ids": [
-      "cf68a9f36294b661fb376ebaf37539bf984acb15ec355e4f6d93dbcbca7222a1"
-     ],
-     "source_url": "https://patents.google.com/patent/US3494488A/en"
-    },
-    {
-     "audio": "audio/7d5dbbd2-35ea-87b6-de57-5d052e63d61d.mp3",
-     "audio_bytes": 1922655,
-     "audio_sha256": "7d5dbbd235ea87b6de575d052e63d61d88c535b55737dd102acfb771d3884f8f",
-     "event_id": "warehouse-on-wheels-us3536209a-1970-10-27",
-     "guid": "7d5dbbd2-35ea-87b6-de57-5d052e63d61d",
-     "locale": "en-us",
-     "source_ids": [
-      "492bab0541161a7d54c254bd33ca74070fcdda6326a7c87312e2b82af5e98a30"
-     ],
-     "source_url": "https://patents.google.com/patent/US3536209A/en"
-    },
-    {
-     "audio": "audio/15b6403d-1ad3-50af-d54c-796b6586ca66.mp3",
-     "audio_bytes": 2007709,
-     "audio_sha256": "15b6403d1ad350afd54c796b6586ca66a0c3714435b2d19ad3fb39dfd8efdb2a",
-     "event_id": "warehouse-on-wheels-us3517845a-1970-06-30",
-     "guid": "15b6403d-1ad3-50af-d54c-796b6586ca66",
-     "locale": "en-us",
-     "source_ids": [
-      "b179035438b9767b3a64cce90b5950eadc7a562b3dd6a43b2888532c9fc1be41"
-     ],
-     "source_url": "https://patents.google.com/patent/US3517845A/en"
-    },
-    {
-     "audio": "audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3",
-     "audio_bytes": 2022756,
-     "audio_sha256": "a5b215198da246d50b7bcd5480efcd6f1b5d0aeb59d7cff90ee0226b0b86ee97",
-     "event_id": "warehouse-on-wheels-guidance-1970-02-17",
-     "guid": "a5b21519-8da2-46d5-0b7b-cd5480efcd6f",
-     "locale": "en-us",
-     "source_ids": [
-      "037c28712e1f35a3d5ff4fc04ac31a0d9c74436c51673c836a62a953dc67411d"
-     ],
-     "source_url": "https://patents.google.com/patent/US3495677A/en"
-    }
-   ],
-   "title": "Warehouse on Wheels"
-  },
-  "wearable-assistance": {
-   "feed": "shows/wearable-assistance/feed.xml",
-   "items": [
-    {
-     "audio": "audio/3319e100-4436-a88b-d078-9f6effa0906e.mp3",
-     "audio_bytes": 1921401,
-     "audio_sha256": "3319e1004436a88bd0789f6effa0906ea250a54dafb4c247159ecc0d73aa584c",
-     "event_id": "wearable-assistance-weight-responsive-artificial-leg-1970-12-15",
-     "guid": "3319e100-4436-a88b-d078-9f6effa0906e",
-     "locale": "en-us",
-     "source_ids": [
-      "b1a7371894dac42295f04749b7adde3a51fdb57a3122235335bb00fb1ecb3b24"
-     ],
-     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712"
-    },
-    {
-     "audio": "audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3",
-     "audio_bytes": 2192238,
-     "audio_sha256": "2b906d0b4a28936e5f27265a07fad69f0c2052307b136e7da9ccaf5ad2fbe8cf",
-     "event_id": "wearable-assistance-nasa-hopper-testbed-2015-01-13",
-     "guid": "2b906d0b-4a28-936e-5f27-265a07fad69f",
-     "locale": "en-us",
-     "source_ids": [
-      "bc03e90d05dfac6d37c9e9d471cb4a6823bd8b3f3ea4e6ad6faa07b7cb4c4c44"
-     ],
-     "source_url": "https://ntrs.nasa.gov/citations/20150001646"
-    },
-    {
-     "audio": "audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3",
-     "audio_bytes": 2329956,
-     "audio_sha256": "2f5a4f0a28d0592d42fa76bf23128326005afafc681732fe9c0ab13f6178a281",
-     "event_id": "wearable-assistance-externally-powered-prosthetics-1970-10-30",
-     "guid": "2f5a4f0a-28d0-592d-42fa-76bf23128326",
-     "locale": "en-us",
-     "source_ids": [
-      "9ee5e8d65306a174a098edd97ec891093a142fdf2cf9562d1baf9999b9c7c983"
-     ],
-     "source_url": "https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/"
-    }
-   ],
-   "title": "Wearable Assistance"
   }
- }
 }

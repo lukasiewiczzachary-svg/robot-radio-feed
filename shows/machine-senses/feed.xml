@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When Print Uses More Than One Font</title>
+<description>A historical radio documentary examining the patent for multifont character recognition, granted February 17, 1970, explaining how pooled electronic mask logic solved the font tolerance problem in optical reading machines.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>322</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/10/ae/8d/09043468342b23/US3496542.pdf</link>
+<guid isPermaLink="false">31e0cca7-c246-4361-e80c-4839bba2606a</guid>
+<pubDate>Sun, 29 Nov 2026 04:28:21 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31e0cca7-c246-4361-e80c-4839bba2606a.mp3" length="2578224" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Robot Notices Its Guess Was Wrong</title>
 <description>A 1977 report proposes a learning system that compares what a robot expects an action to do with what its sensors report afterward.</description>
 <itunes:author>Robot Radio</itunes:author>
