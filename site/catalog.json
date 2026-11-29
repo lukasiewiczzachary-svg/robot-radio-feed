@@ -1,5 +1,23 @@
 [
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "turner-baggage-routing-1970-07-14",
+    "lang": "en",
+    "title": "When the Bag Carries Its Own Destination",
+    "description": "A 1970 patent proposes using a radio tag to tell a baggage conveyor when to send a bag down the right branch.",
+    "original": "1970-07-14",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf",
+    "paragraphs": [
+      "A July 14, 1970 U.S. patent describes a way to route baggage after bags for several flight destinations have been collected onto the same conveyor. Instead of relying on the order in which bags arrive, the proposal gives each bag a tag that can answer a radio query.",
+      "A reader associated with a conveyor branch asks for a response. If a bag replies with information corresponding to that branch, the equipment can operate a diverter and send the bag down the selected path.",
+      "The idea separates three jobs: assigning the destination, recognizing it at the sorting point and moving the bag. A correct read does not prove a successful transfer, and the system cannot independently correct a wrong destination assigned at check-in.",
+      "The patent describes a design, not a deployment at a named airport. Its point is that baggage for different flights can share a conveyor while carrying information that lets the equipment separate the bags again."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "key": "robbyant-robot-map-memory-2026-11-27",
