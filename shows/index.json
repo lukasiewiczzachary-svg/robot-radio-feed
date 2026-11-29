@@ -1917,6 +1917,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/711dd5d3-98fb-5fd5-35c0-c26ce8555422.mp3",
+     "audio_bytes": 2453254,
+     "audio_sha256": "711dd5d398fb5fd535c0c26ce8555422775cff310fec17586ad8b29c59001369",
+     "event_id": "the-robot-cell-putting-a-speed-limit-on-the-yarn-guide-1970-01-27",
+     "guid": "711dd5d3-98fb-5fd5-35c0-c26ce8555422",
+     "locale": "en-us",
+     "source_ids": [
+      "b4613b7c2e419dcc72630c4e4de53d0eaa5e87c1c3185953599fc2a85df89154"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d051d/US3491960.pdf"
+    },
+    {
      "audio": "audio/8407e380-eac6-fa27-a17d-a36d0c9f5746.mp3",
      "audio_bytes": 2649695,
      "audio_sha256": "8407e380eac6fa27a17da36d0c9f5746c96823ab6506ca42cfcff2e344c73802",
