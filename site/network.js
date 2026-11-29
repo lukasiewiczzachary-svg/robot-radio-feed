@@ -169,3 +169,27 @@ async function listenEdition(){
 
 const run=async()=>{try{await stories()}catch{msg('story-results','failed')}try{await shows()}catch{msg('show-results','failed')}try{await listenEdition()}catch{msg('listen-results','failed')}};run();
 })();
+;(()=>{'use strict';
+  const base='/robot-radio-feed', panel=document.querySelector('.lang-menu .lang-panel');
+  if(!panel)return;
+  const view=document.body.dataset.view||'home';
+  const matches=location.pathname.match(/^\/robot-radio-feed\/articles\/([a-z0-9-]+)\/(en|es)\/([a-z0-9-]+)\/$/);
+  const allowed=new Set(['news','shows','listen','search','feeds','sitemap']);
+  fetch(base+'/site/live-locales.json',{credentials:'same-origin'}).then(r=>r.ok?r.json():null).then(cfg=>{
+    if(!cfg||!Array.isArray(cfg.entries))return;
+    for(const entry of cfg.entries){
+      if(!/^[a-z]{2,3}(-[a-z0-9]{2,8})+$/.test(entry.code)||typeof entry.label!=='string'||entry.label.length>100)continue;
+      if(panel.querySelector('[hreflang="'+entry.code+'"]'))continue;
+      const link=document.createElement('a');link.lang=entry.code;link.hreflang=entry.code;
+      const suffix=allowed.has(view)?view+'/':'';
+      let path='/'+entry.code+'/'+suffix;
+      if(matches&&entry.articles&&typeof entry.articles[matches[1]+'/'+matches[3]]==='string'){
+        const p=entry.articles[matches[1]+'/'+matches[3]];
+        if(p==='/articles/'+matches[1]+'/'+entry.code+'/'+matches[3]+'/')path=p;
+      }
+      link.href=base+path;link.textContent=(entry.flag||'')+' '+entry.label;
+      if(matches&&path.startsWith('/articles/')&&location.hash==='#listen')link.hash='#listen';
+      panel.append(link);
+    }
+  }).catch(()=>{});
+})();
