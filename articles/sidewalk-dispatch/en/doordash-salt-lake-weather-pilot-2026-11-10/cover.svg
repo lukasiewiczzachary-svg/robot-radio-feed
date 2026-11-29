@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="ttl">
+<title id="ttl">Conceptual electric delivery robot in rain and snow</title>
+<rect width="1200" height="800" fill="#182b3e"/>
+<rect x="69" y="230" width="531" height="420" rx="8" fill="#2c5367"/>
+<rect x="600" y="230" width="532" height="420" rx="8" fill="#536e7e"/>
+<path d="m169 258-62 121m151-120-100 201m220-195-103 202m206-203-54 104m123-107-51 100" stroke="#8cd7e6" stroke-width="5" opacity=".55"/>
+<path d="M76 523h1050v125H76z" fill="#233b4b"/>
+<path d="m80 563 175-16m15 49 173-22m-152-25 134-15" stroke="#79a5b7" stroke-width="9" stroke-linecap="round" opacity=".78"/>
+<path d="M601 527q60-20 93 0 48 9 74-4 68-22 119 1 53 18 95-2 59-21 143 6v40H601z" fill="#deeae7"/>
+<g fill="#deeae7"><circle cx="669" cy="309" r="8"/><circle cx="777" cy="268" r="11"/><circle cx="813" cy="350" r="7"/><circle cx="902" cy="270" r="9"/><circle cx="1006" cy="340" r="10"/><circle cx="1080" cy="291" r="6"/></g>
+<path d="M420 451q5-28 31-41h287q37 0 45 34l28 109H389z" fill="#d87747" stroke="#f5c7a0" stroke-width="4"/>
+<path d="M452 398l48-45h203l38 45z" fill="#ef9860"/>
+<rect x="469" y="433" width="209" height="108" rx="13" fill="#f1b67f"/>
+<path d="M530 463h92" stroke="#be6446" stroke-width="10" stroke-linecap="round"/>
+<circle cx="487" cy="562" r="42" fill="#152a3c"/><circle cx="719" cy="562" r="42" fill="#152a3c"/>
+<circle cx="487" cy="562" r="19" fill="#829aa5"/><circle cx="719" cy="562" r="19" fill="#829aa5"/>
+<path d="M71 110h1058m-1058 564h1058" stroke="#65849a" stroke-width="2"/>
+<g fill="#edf4f5" font-family="system-ui,sans-serif"><text x="69" y="87" font-weight="650" font-size="23" letter-spacing="6">ROBOT RADIO / SIDEWALK DISPATCH</text><text x="68" y="170" font-size="43" font-weight="700">Why a Delivery Robot Is Testing the Weather</text><text x="70" y="727" font-size="20" fill="#abe1de" letter-spacing="4">SALT LAKE CITY  /  WEATHER PILOT</text></g>
+</svg>
