@@ -1569,6 +1569,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/bcb75651-26ac-81a1-910f-c0f8767f4297.mp3",
+     "audio_bytes": 2599749,
+     "audio_sha256": "bcb7565126ac81a1910fc0f8767f4297ebd995f4fb48b622b4ec29eadad5d3cf",
+     "event_id": "the-automated-jobsite-a-machine-against-the-building-face-1970-03-03",
+     "guid": "bcb75651-26ac-81a1-910f-c0f8767f4297",
+     "locale": "en-us",
+     "source_ids": [
+      "83efcdc7199d24622cc63febf65f0d5132c07b1ffb2a81f764a542ea2b419ec2"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/c8/01/5c/042a1972f81f8c/US3497902.pdf"
+    },
+    {
      "audio": "audio/9f0fc671-5cf2-7c9e-df05-f825e8ce02b9.mp3",
      "audio_bytes": 2132888,
      "audio_sha256": "9f0fc6715cf27c9edf05f825e8ce02b98a7e8ac2beb52c1c35659281349a2b42",
