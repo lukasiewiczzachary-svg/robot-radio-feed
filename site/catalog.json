@@ -919,6 +919,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "where-the-pull-reaches-the-grip-2025-12-01",
+    "lang": "en",
+    "title": "Where the Pull Reaches the Grip",
+    "description": "An MIT laboratory gripper closed faster and applied more force after researchers changed how the actuator pulled its fingers.",
+    "original": "2025-12-01",
+    "published": "2025-12-01",
+    "source": "https://news.mit.edu/2025/artificial-tendons-give-muscle-powered-robots-boost-1201",
+    "paragraphs": [
+      "A laboratory gripper at the Massachusetts Institute of Technology closed its fingers three times as fast and applied thirty times the force of a comparison version, the institute reported on December 1, 2025. The difference was a synthetic link that transferred a pull from the gripper's actuator to its fingers. The team did not show that those numbers carry over to other robots. The experiment asked a narrower question: how much of the pull available inside a tiny machine actually reaches the part that does the work?",
+      "Think of a gripper as a chain. At one end is something that can produce movement; at the other is the finger that touches an object. Between them is a mechanical connection. If that connection uses up too much of the available movement or does not transmit force well, a stronger actuator is not necessarily the first thing to look for. Sometimes the snag is in how the parts meet. That is a familiar problem at a larger scale too. A motor rating tells you what the motor can do, not what will happen once it has to move the rest of a machine.",
+      "In the comparison reported by the university, the team kept the focus on the same gripper design with and without the connecting tendons. That baseline matters. If you compare completely different machines, the result might be due to one of many changes, including the shape of the fingers or what drives them. Here the question was how much difference the link itself could make for this design. The gains are large against that particular baseline. They are not numbers for comparing the gripper with every other hand, claw, or industrial tool.",
+      "The threefold speed result and the thirtyfold force result describe different things. A finger can close quickly when little is in its way and still be unable to hold an object securely. A slower finger can push harder. A single measure would not give a clear picture of what changed. This is why a useful comparison tells you what moved and what was measured at the point of contact. The news here is that both measures improved in the reported setup, not that the gripper can be presumed to pick up any particular object.",
+      "The researchers also reported an elevenfold improvement in power relative to weight. That is a third measure, not a sum or multiple of the others. Power relative to weight matters when what moves has to be carried by the machine itself. Put a much heavier drive or linkage on a little robot, for example, and it can alter how the rest of that robot moves. For engineers choosing where to spend their weight budget, better transmission can be worth examining before adding a bigger drive. What counts depends on the full machine and the job it is meant to do.",
+      "The group reported that the gripper maintained performance across seven thousand cycles in its laboratory tests. That makes the evidence more useful than a single dramatic closing motion. It does not define how long a finished product would last. Repeated motions in a controlled test do not tell you what would happen with irregular loads, different objects, or a change in the environment. A test that repeats the same action is worth having because it is clear about what it measures. It is equally important to be clear about what it leaves unanswered.",
+      "There is also a practical design question. If a link between the part that pulls and the part that moves can be treated as a separate component, a designer can examine those parts on their own instead of starting with a whole new hand every time. The team sees the connector as a potential building block for different robots. That is a direction for further work, not an outcome of this comparison. A different finger geometry or duty cycle could lead to different results. The useful measure in each case would still be how much motion and force arrives at the part doing the work.",
+      "For a reader comparing robot grippers, the first thing to ask after seeing a striking headline number is what the comparison was. Next ask where the measurement was taken: was it at the drive, in the linkage, or at the grip? Last ask what the test did repeatedly, and whether that resembles the intended job. Those questions put a reported improvement in context without dismissing it. The MIT result has a particularly clear comparison: a small gripper, the same basic design, and a change in the connection from the actuator to the fingers. In that experiment, the connection made a measurable difference."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01",
