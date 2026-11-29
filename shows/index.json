@@ -957,6 +957,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/e17b14b5-8724-a0cb-6d82-b4a374ed3989.mp3",
+     "audio_bytes": 2663487,
+     "audio_sha256": "e17b14b58724a0cb6d82b4a374ed3989f8728ca7ce8888fa0109d14aeec42501",
+     "event_id": "pick-pack-sort-when-the-label-meets-the-bottle-1970-07-28",
+     "guid": "e17b14b5-8724-a0cb-6d82-b4a374ed3989",
+     "locale": "en-us",
+     "source_ids": [
+      "8516c360d86718065d0f2a49f6b6c69e16641b595194b76177645be9766e88a2"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf"
+    },
+    {
      "audio": "audio/4e78d86c-6c48-6790-4981-728c55f8b1e5.mp3",
      "audio_bytes": 2687938,
      "audio_sha256": "4e78d86c6c4867904981728c55f8b1e55d0a8dc186d28d1cb0d87e7a9a67d872",
