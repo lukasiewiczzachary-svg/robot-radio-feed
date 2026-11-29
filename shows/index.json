@@ -945,6 +945,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/4e78d86c-6c48-6790-4981-728c55f8b1e5.mp3",
+     "audio_bytes": 2687938,
+     "audio_sha256": "4e78d86c6c4867904981728c55f8b1e55d0a8dc186d28d1cb0d87e7a9a67d872",
+     "event_id": "pick-pack-sort-keeping-newspapers-on-course-1970-05-12",
+     "guid": "4e78d86c-6c48-6790-4981-728c55f8b1e5",
+     "locale": "en-us",
+     "source_ids": [
+      "d0118f97b814526c601c29e7701cc3994dc6b24c0280c396717192ef14527dcc"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf"
+    },
+    {
      "audio": "audio/9408e8e8-8133-3518-4013-7251c99917ed.mp3",
      "audio_bytes": 2615422,
      "audio_sha256": "9408e8e88133351840137251c99917ed6f6807dcc0c0ffff9b94b2cf98d5af32",
