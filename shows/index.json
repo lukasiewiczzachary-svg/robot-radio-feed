@@ -952,6 +952,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/bedbc244-1106-0269-cb25-76999aed3bac.mp3",
+     "audio_bytes": 2983226,
+     "audio_sha256": "bedbc24411060269cb2576999aed3bac3f3781062f1e803206946b0fc55388cd",
+     "event_id": "orbit-workshop-buying-a-ride-to-the-moon-2018-11-29",
+     "guid": "bedbc244-1106-0269-cb25-76999aed3bac",
+     "locale": "en-us",
+     "source_ids": [
+      "000e2eb6b29469af83b24ae480062d53f2993ee30c41e6200915e2cf273a5428"
+     ],
+     "source_url": "https://www.nasa.gov/news-release/nasa-announces-new-partnerships-for-commercial-lunar-payload-delivery-services/"
+    },
+    {
      "audio": "audio/3d6144b3-6694-6eb7-f57d-6e9f791900d1.mp3",
      "audio_bytes": 2913427,
      "audio_sha256": "3d6144b366946eb7f57d6e9f791900d1b3d026f58da7b8a03e232de890112b65",
