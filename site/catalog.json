@@ -1840,6 +1840,30 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "putting-a-speed-limit-on-the-yarn-guide-1970-01-27",
+    "lang": "en",
+    "title": "Putting a Speed Limit on the Yarn Guide",
+    "description": "A January 1970 patent links the speed setting of a yarn winder to a mechanical limit on its back-and-forth guide.",
+    "original": "1970-01-27",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d051d/US3491960.pdf",
+    "paragraphs": [
+      "A patent issued January 27, 1970 describes a mechanical link that limits the speed of a yarn guide without imposing the same ceiling on the winding coil. The guide has to reverse at both ends of the package, even while the coil keeps turning.",
+      "A yarn winder asks two moving parts to do very different work. A coil turns in the same direction as it takes up yarn. Beside it, a guide moves from end to end, then has to turn around and come back. Take the coil faster and a fixed transmission can make the guide faster too. A patent issued January 27, 1970 describes a way to tie those two motions together without making the guide follow every increase in coil speed.",
+      "The guide is what lays the yarn across the width of the coil. If a coil simply turns while the yarn comes in at one position, the yarn accumulates there. The guide shifts the incoming yarn across and back as the coil fills. That lays turns that run across one another on a cross wound package. Changing how fast the guide moves compared with how fast the coil turns changes the angle at which those turns cross. The machine needs to control the relationship, not only the rate at which it takes up yarn.",
+      "There is a limit on how quickly the guide can work. At the end of each passage it must slow, reverse and head back. The inventor points to the forces that come with this repeated reversal. Above a certain guide speed, those forces can damage the machine. A winder that keeps a single chosen ratio as the coil speeds up has to respect that guide limit. That can restrict how fast the coil is allowed to run, even when the job calls for a smaller crossing angle and the coil could otherwise turn faster.",
+      "The patent's drawing begins with one motor. A variable transmission links it to a shaft driving a roller, and that roller turns the yarn coil. The same shaft also feeds a second variable transmission for the guide. The second transmission turns a drum with a continuous guiding groove. One end of the yarn guide follows the groove, so the guide slides along a rail as the drum turns. The drum can rotate continuously even though the yarn guide that it moves has to go back and forth.",
+      "There are two adjustments in that drawing. A crank changes the position of the pivoted motor, which changes the operating diameter of a belt on its variable pulley. This changes the speed of the drive for the take up coil. Another handle changes the tension and running position of a belt in the guide transmission, which changes how quickly the drum drives the guide. A scale by the handle shows the setting for the crossing angle. So the operator can select how the yarn should lie on the coil, within the limits of the mechanism.",
+      "The extra part is a physical link between those adjustments. A lever moves with the pivoted motor. That lever moves a push rod running through an eye on the arm of the guide control. A disc on the end of the rod limits how far the guide handle can move in the direction that would make the guide faster. As the coil speed is increased, the connection can also move the guide handle toward a slower setting. The two adjustments are still distinct, but they are no longer free to put the guide beyond its permitted speed.",
+      "That is different from holding the entire machine at one conservative speed. The point is to let the winding coil run faster where the angle and guide setting permit it. A small crossing angle can call for less guide travel per turn of the coil, which leaves more room to increase winding speed without asking the guide to reverse faster than it should. Where the operator asks for more guide motion, the limiting mechanism has a role again. It constrains the combination rather than treating either dial as the whole job.",
+      "The patent does not say that the linkage has to look exactly like this. It notes that coil speed could be determined with a revolution counter and used to adjust the transmission. It also describes connecting the guide control to the control of a motor with adjustable speed. The drawing is a mechanical example, with changes to the speed setting carried directly to the guide mechanism. The common idea is that the winding speed and guide drive cannot be treated as independent settings if the guide has a fixed upper limit.",
+      "There is no production figure in the patent that tells a mill how much faster it will run. It gives a reason that one motion can be limited while the other is allowed to rise. The distinction is easy to miss when both parts are attached to the same rotating shaft. One part can keep turning. The other has to stop and turn around at every edge of the package. The proposed machine puts the limit on the motion that needs it."
+    ],
+    "audio": null
+  },
+  {
     "show": "wearable-assistance",
     "show_name": "Asistencia corporal",
     "key": "ioffe-artificial-arm-1970-01-27",
