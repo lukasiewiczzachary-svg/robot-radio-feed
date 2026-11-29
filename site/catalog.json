@@ -1299,7 +1299,12 @@
       "Take two little errors arriving on the line from different places. Each feeder has its own detector, so the monitor does not have to treat those signals as a sequence of failures from one station. A separate piece of the system keeps track of repeated signals from the same switch. That distinction is the reason the machine can both reject books as they pass the outlet and stop to deal with a problem when a particular feeder keeps misbehaving. A momentary problem and a repeating one call for different responses.",
       "The patent closes by noting that the specific components shown, the feeder type, the caliper type, and the reject mechanism, are not limiting, and that the inventive concept covers the monitoring and shift register arrangement regardless of which hardware carries it out."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T12:59:20.927412+00:00",
+      "id": "66bc7ce7-7ba1-6e43-a0db-e7e599b0a097"
+    }
   },
   {
     "show": "agricultural-robotics",
