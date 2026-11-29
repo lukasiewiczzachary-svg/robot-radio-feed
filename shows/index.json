@@ -1785,6 +1785,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/d40c73a9-ef39-23d6-22a0-308ebd91ef12.mp3",
+     "audio_bytes": 2638828,
+     "audio_sha256": "d40c73a9ef3923d622a0308ebd91ef12a373a8f08038f10a8f5f732fdc484eb7",
+     "event_id": "the-robot-cell-lifting-a-wafer-with-air-1970-08-11",
+     "guid": "d40c73a9-ef39-23d6-22a0-308ebd91ef12",
+     "locale": "en-us",
+     "source_ids": [
+      "a0ac2b8ba197897af9c1fff81b69346e8279a38f3971eaeae699d43929af6afe"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/30/f1/39/3756d44b4408ff/US3523706.pdf"
+    },
+    {
      "audio": "audio/5a8f6508-554e-ba02-f885-15b2c7be9bbb.mp3",
      "audio_bytes": 2882498,
      "audio_sha256": "5a8f6508554eba02f88515b2c7be9bbb524e91fb24d298cee67e1195a5cc20c5",
