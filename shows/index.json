@@ -511,6 +511,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/63ae06cc-bb36-0978-5993-5637c0deb487.mp3",
+     "audio_bytes": 2176147,
+     "audio_sha256": "63ae06ccbb36097859935637c0deb487269a43759a04d0e57d0b439f8486ea57",
+     "event_id": "machine-senses-photoelectric-bottle-shape-1970-09-15",
+     "guid": "63ae06cc-bb36-0978-5993-5637c0deb487",
+     "locale": "en-us",
+     "source_ids": [
+      "f7b62b00e6fd40c62375ccbf3124bb0aea14cf574eee606deb9fa4d0ca45b2de"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169"
+    },
+    {
      "audio": "audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
      "audio_bytes": 2056820,
      "audio_sha256": "804287f533123b8b943f2cc565ad9764cbe28114124ef86978359fa8754002d2",
