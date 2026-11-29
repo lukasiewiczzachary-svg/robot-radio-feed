@@ -981,6 +981,30 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "turning-a-paper-edge-into-a-reference-1970-12-29",
+    "lang": "en",
+    "title": "Turning a Paper Edge Into a Reference",
+    "description": "Robot Radio spoken news essay marking the December 29, 1970 grant of patent 3,550,933, covering how the feed mechanism turns a sheet's edge into a stable reference before reading.",
+    "original": "1970-12-29",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/22/f8/70/7e6fd314cfa659/US3550933.pdf",
+    "paragraphs": [
+      "A U.S. patent granted December 29, 1970 describes a way to position the edges of moving documents before a reader. It reports examples for the feeding mechanism, not a commercial deployment.",
+      "On this date, the united states granted a patent for document feeding apparatus. The grant date marks when the patent was granted, not when any machine built from it entered service. The description centers on a simple but careful problem: how to take a sheet moving through a feeding path and settle it against a fixed edge so that whatever reads it afterward, whether by optical or magnetic means, encounters the sheet in a known and repeatable position.",
+      "The chosen embodiment moves documents one at a time from a stack toward a reading station. A continuously running belt carries each sheet forward to a rotating feed roller. Above that roller sits a loose steel ball, pressed down by its own weight and by differential air pressure, free to ride up its guide as the leading edge of the sheet passes beneath it. The patent separates two things that are easy to confuse: how heavy the ball is, and how hard it presses on the sheet. By letting air pressure do some of the pressing, the design can use a lighter ball while still keeping steady contact with the paper as it moves through.",
+      "The patent explains why both of these things matter together. Less moving weight means the ball can start and stop its motion more quickly as a sheet arrives and passes. Continued contact means the ball keeps bearing on the sheet throughout the feed rather than bouncing free of it. The patent reports that a smaller ball assisted by air pressure settled into its working position roughly thirty times sooner than a larger, unassisted ball pressing with the same overall force. This is described strictly as a settling-time comparison within that one described setup. It does not describe how many documents move through the station, nor how accurately any reader interprets what passes beneath it.",
+      "A related detail concerns how loosely the ball sits in its guide. Air can escape around it rather than being trapped, and the patent calls this an air bearing, letting the ball rotate with very little restraint as the sheet moves beneath it. The patent also notes an example where lighter paper needed less pressing force than punched card stock to feed properly, pointing to the feeding force being adjustable rather than fixed for every kind of sheet.",
+      "The second half of the described process concerns timing and direction. In the preferred geometry, a rear grip holds the sheet during the early part of its travel. Only after that rear grip releases does the sheet receive an angled drive from a string of angled rollers. While the grip is engaged, the sheet moves on a controlled path; once released, the angled rollers push it both forward and sideways, carrying it toward a fixed aligning surface along one edge.",
+      "Once the sheet's edge meets that aligning surface, the behavior changes again. The same angled rollers continue turning, but now they slip against the paper rather than driving it sideways, and the sheet's own motion becomes straight rather than angled. The patent describes a final roller that then carries the aligned sheet onward to the reading station, where it can be read optically or magnetically. The sideways phase exists only to bring the edge to the aligning surface; the straight phase exists only after that contact is made, and the patent frames the whole sequence as aligning the sheet's orientation against an edge.",
+      "The aligning surface sets the position of the sheet edge before reading. It is not described as sensing the identity of a document, and it is not described as synchronizing a sheet's position to any sorting mechanism or storage pocket downstream. The patent's only named example application is checks, but it does not state that any bank or financial institution built or deployed this apparatus. The figures accompanying the patent show two views of the same single example apparatus, offered to illustrate the mechanism described rather than to document a finished, fielded product.",
+      "The choice to work near one edge is not incidental. The description says that rollers could instead sit along the centre of the sheet path when edge alignment is not required. That comparison makes a distinction easy to see. Forward feeding needs contact with the sheet. Edge alignment needs that contact to move the sheet toward a particular reference surface. The angled rollers and the side wall belong to that second job, not to every way of carrying paper forward.",
+      "Read together, the granted patent describes a mechanism for turning the simple physical fact of a sheet's edge into something a machine can rely on: a point of contact against a fixed surface that settles the sheet's position before it reaches a reader. The reported findings are narrow and specific, limited to how quickly one ball settles under one set of conditions and how one feeding geometry sequences grip, release, sideways motion, and straight motion. The patent does not claim real-world accuracy figures, does not describe a deployment history, and does not say what became of the invention after this date."
+    ],
+    "audio": null
+  },
+  {
     "show": "wearable-assistance",
     "show_name": "Asistencia corporal",
     "key": "weight-responsive-artificial-leg-1970-12-15",
