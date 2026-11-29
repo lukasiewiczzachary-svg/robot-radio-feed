@@ -1460,6 +1460,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/cd1226f2-2df0-175a-0dc3-83b6acc9b311.mp3",
+     "audio_bytes": 2131425,
+     "audio_sha256": "cd1226f22df0175a0dc383b6acc9b3118f6e3c7652b62d100df1f2a858ad9420",
+     "event_id": "the-human-shift-fridley-orchard-workstation-1970-11-03",
+     "guid": "cd1226f2-2df0-175a-0dc3-83b6acc9b311",
+     "locale": "en-us",
+     "source_ids": [
+      "d95a52353182d059fc6b5b8462e94c82f9d04d4e5f452f637ab924630ff405bd"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236"
+    },
+    {
      "audio": "audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
      "audio_bytes": 2032996,
      "audio_sha256": "1e1642cd9e0ff42224c903907e39b014e848f6800d4c188367ac0ad8fa238fdb",
