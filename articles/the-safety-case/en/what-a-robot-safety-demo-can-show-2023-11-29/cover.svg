@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+<title id="title">A demonstration cell and the separate records needed to evaluate it</title>
+<rect width="1200" height="800" fill="#152339"/>
+<path d="M64 561 430 257l378 110-290 323z" fill="#20334b" stroke="#4e6f86" stroke-width="3"/>
+<path d="M128 529 415 289l314 89-234 253z" fill="#134c4f" stroke="#74d8c4" stroke-width="4" stroke-dasharray="10 12"/>
+<ellipse cx="392" cy="541" rx="102" ry="46" fill="#477386"/>
+<path d="M390 518 366 414l105-116 107 49" fill="none" stroke="#eab26b" stroke-linecap="round" stroke-linejoin="round" stroke-width="58"/>
+<circle cx="367" cy="415" r="25" fill="#e8f1ec"/><circle cx="472" cy="299" r="25" fill="#e8f1ec"/>
+<path d="m571 347 43 27-14 32m-43-51 43 27-17 27" stroke="#e8f1ec" fill="none" stroke-width="9" stroke-linecap="round"/>
+<path d="M813 209h277v347H813z" fill="#314760"/><path d="M785 181h277v347H785z" fill="#d9e6db"/>
+<path d="M829 261h180m-180 67h180m-180 67h180m-180 67h121" stroke="#315267" stroke-width="10" stroke-linecap="round"/>
+<path d="M813 234h24v24h-24zm0 67h24v24h-24zm0 67h24v24h-24z" fill="#db8249"/>
+<path d="M68 109h632m-632 558h1064" stroke="#54738b" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" fill="#eef2ed"><text x="69" y="86" font-weight="650" font-size="23" letter-spacing="6">ROBOT RADIO / THE SAFETY CASE</text><text x="67" y="172" font-size="42" font-weight="700">What a Robot Safety Demo Can Show</text></g>
+<g font-family="system-ui,sans-serif" fill="#86d8c5" font-size="19" letter-spacing="4" font-weight="700"><text x="69" y="718">DEMONSTRATION</text><text x="783" y="718">APPLICATION EVIDENCE</text></g>
+</svg>
