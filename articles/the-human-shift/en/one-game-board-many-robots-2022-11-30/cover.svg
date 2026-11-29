@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">One Game Board, Many Robots</title><desc id="d">Original conceptual illustration: a cream model shuttle on an orange tabletop grid with a small robot claw approaching from the side. Not a likeness or classroom photograph.</desc>
+<defs><pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0v38" fill="none" stroke="#f9ddb9" stroke-width="1.1" opacity=".44"/></pattern></defs>
+<rect width="1040" height="585" fill="#1e3139"/><rect x="25" y="24" width="990" height="534" rx="10" fill="#ba6846"/><rect x="47" y="47" width="946" height="454" rx="8" fill="url(#grid)" stroke="#dd9c73"/>
+<path d="M180 112h620v296H180z" fill="#d8855d" stroke="#f4be90" stroke-width="2"/>
+<path d="M200 275H783M513 127v262" stroke="#f6cda4" stroke-width="3" stroke-dasharray="12 12" opacity=".7"/>
+<circle cx="616" cy="244" r="96" fill="#9f573d" opacity=".36"/><circle cx="616" cy="244" r="74" fill="#d7a57d" opacity=".84"/>
+<path d="M454 242 553 220l75-88q18-21 26 4l16 91 54 27v23l-68-7-42 52-31-11 12-52-135 9z" fill="#f4eee0" stroke="#713e32" stroke-width="4" stroke-linejoin="round"/>
+<path d="m633 172 12 52-39 1z" fill="#556d73"/><path d="M489 244h67m9 46 37-7" stroke="#b8634c" stroke-width="6"/>
+<rect x="252" y="213" width="107" height="78" rx="12" fill="#28464c" stroke="#183037" stroke-width="5"/><rect x="250" y="207" width="13" height="92" rx="4" fill="#1e3034"/><rect x="348" y="207" width="13" height="92" rx="4" fill="#1e3034"/>
+<path d="M316 253 419 197 457 227M419 197l49-8m-11 38 36-7" stroke="#f0c467" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle cx="419" cy="197" r="13" fill="#6f874c" stroke="#f9d58c" stroke-width="3"/>
+<path d="M305 328h183" stroke="#f0d09c" stroke-width="2"/><text x="304" y="350" fill="#fff0d6" font-family="system-ui" font-size="14" letter-spacing="1">CONCEPT ILLUSTRATION / NOT CLASSROOM HARDWARE</text>
+<rect x="25" y="416" width="990" height="142" fill="#213840"/><text x="59" y="449" font-family="system-ui" font-size="14" fill="#e4ac70" letter-spacing="4">THE HUMAN SHIFT / NOVEMBER 2022</text>
+<text x="57" y="509" font-family="Georgia" font-size="53" font-weight="700" fill="#faf0de">One game board, many robots</text>
+<text x="59" y="538" font-family="system-ui" font-size="17" fill="#c9d1c5">A classroom challenge and the engineer behind an unexpected solution</text></svg>
