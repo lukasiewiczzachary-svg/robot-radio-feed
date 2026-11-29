@@ -2631,6 +2631,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/a0a919e1-b917-3f47-20b5-803ad8ca35a8.mp3",
+     "audio_bytes": 2520545,
+     "audio_sha256": "a0a919e1b9173f4720b5803ad8ca35a8387f1f76c22892bad776869aceda0fbe",
+     "event_id": "the-safety-case-what-a-robot-safety-demo-can-show-2023-11-29",
+     "guid": "a0a919e1-b917-3f47-20b5-803ad8ca35a8",
+     "locale": "en-us",
+     "source_ids": [
+      "913f8d1721fb6f137d18cf0d0676121fb6e76ce2fb053ab21f3497575b96af67"
+     ],
+     "source_url": "https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024"
+    },
+    {
      "audio": "audio/21b426fe-0431-3253-68b7-ecf3681f3a69.mp3",
      "audio_bytes": 2104885,
      "audio_sha256": "21b426fe0431325368b7ecf3681f3a696c02b8a67f3cdeb2541faa4e6a7cba7a",

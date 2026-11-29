@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg</url><title>The Safety Case</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>What a Robot Safety Demo Can Show</title>
+<description>Robot Radio looks at NEXCOM subsidiary NexCOBOT's November 29, 2023 announcement that it will show a modular collaborative robot safety package at Tokyo's iREX exhibition, and asks what a trade-show demonstration can and cannot establish about safety in a specific application.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>315</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024</link>
+<guid isPermaLink="false">a0a919e1-b917-3f47-20b5-803ad8ca35a8</guid>
+<pubDate>Sun, 29 Nov 2026 18:19:58 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a0a919e1-b917-3f47-20b5-803ad8ca35a8.mp3" length="2520545" type="audio/mpeg"/>
+</item>
+<item>
 <title>A computer follows the sequence while operators keep control</title>
 <description>December 25, 1970: An engineering report describes a power-station computer monitoring an operating sequence while human operators retain control. It does not establish a measured safety benefit.</description>
 <itunes:author>Robot Radio</itunes:author>
