@@ -627,7 +627,12 @@
       "There is a common problem beneath the two designs. A cutting tool must sit securely while it is in use, and it must also sit securely when it is in storage. During the exchange, neither place can simply let go without the next part of the mechanism being in position to receive the tool. The September one design puts the storage holder directly at the spindle. The September twenty nine design uses grippers that have to reach both sides and carry the tools between them. One makes the magazine part of the direct handoff. The other gives the transfer its own moving head and a turning motion.",
       "These are descriptions from two patents, not the results of running both machines beside one another. They cannot tell us which method changes a tool faster in a shop, or which costs less to maintain. What they do show is the mechanical choice facing the designers. A tool change can be built around bringing the storage to the work position. Or it can be built around a moving mechanism that bridges the gap and changes the tool's orientation. Either way, the cutter in the spindle is only the visible part of the problem. The rest is the path to get it there and the way to send the old one back."
     ],
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5a8f6508-554e-ba02-f885-15b2c7be9bbb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T06:15:19.843682+00:00",
+      "id": "5a8f6508-554e-ba02-f885-15b2c7be9bbb"
+    },
     "sources": [
       {
         "title": "Machine tool with automatic tool change facilities",
