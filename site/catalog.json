@@ -1385,7 +1385,12 @@
       "The patent explains how it wants the command to change, but it is not a report of a sea trial. It does not give measured accuracy for a ship under different weather conditions, and a sketch of sensors does not tell us how every installation would determine its position. The important point is narrower. The proposal recognizes that balancing an outside force and returning to a chosen point are not necessarily the same job. Its extra correction is meant to address the gap between the two.",
       "Go back to the ship in the steady wind. It drifts far enough to cross the chosen boundary. The controller then has a reason to increase the return effort independently of the size of the latest error reading. The measurement tells it that the ship has moved and in which direction. The added response changes what the propellers are asked to do while that movement is being corrected. The success the inventors are aiming for is not simply a ship that has stopped going sideways. It is a ship that can get back toward the place where it was supposed to stay, even when the force that pushed it away has not yet gone."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/30042fea-19d2-02a7-b52e-be509196a6bc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml",
+      "verified": "2026-11-29T08:06:21.836152+00:00",
+      "id": "30042fea-19d2-02a7-b52e-be509196a6bc"
+    }
   },
   {
     "show": "pick-pack-sort",
