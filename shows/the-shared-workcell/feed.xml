@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg</url><title>The Shared Workcell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>Two Arms, One Path Around a Shelf</title>
+<description>MIT researchers demonstrated a way to plan coordinated robot motion with two arms carrying a mug around a shelf. The experiment illustrates the difference between choosing a route and planning how the arms move along it.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>367</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2023/new-optimization-framework-robot-motion-planning-1130</link>
+<guid isPermaLink="false">8b89ebd9-809e-3107-82f5-9316bab5f7f6</guid>
+<pubDate>Thu, 30 Nov 2023 00:00:00 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8b89ebd9-809e-3107-82f5-9316bab5f7f6.mp3" length="2939132" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Two-Arm Robot Family Got a Single Arm</title>
 <description>Robot Radio for November 29, 2017: ABB's printed announcement previewing a single-arm addition to the existing dual-arm YuMi collaborative robot family, examined strictly through the stated specification, design, and timing claims in the release, with no safety, deployment, or performance claims added.</description>
 <itunes:author>Robot Radio</itunes:author>

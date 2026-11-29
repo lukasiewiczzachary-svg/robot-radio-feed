@@ -2721,6 +2721,18 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/8b89ebd9-809e-3107-82f5-9316bab5f7f6.mp3",
+     "audio_bytes": 2939132,
+     "audio_sha256": "8b89ebd9809e310782f59316bab5f7f61b080fe806b8d80b428cf22aaffaa85c",
+     "event_id": "the-shared-workcell-two-arms-one-path-around-a-shelf-2023-11-30",
+     "guid": "8b89ebd9-809e-3107-82f5-9316bab5f7f6",
+     "locale": "en-us",
+     "source_ids": [
+      "b7565d4f2a916134402c2bb7487dd0573e84990f9dc0befbd8b153ffc129d014"
+     ],
+     "source_url": "https://news.mit.edu/2023/new-optimization-framework-robot-motion-planning-1130"
+    },
+    {
      "audio": "audio/37258a08-a322-62d0-2893-745939dc5fc1.mp3",
      "audio_bytes": 2737257,
      "audio_sha256": "37258a08a32262d02893745939dc5fc14eca3a9e971b6d49df1aeea74ce074c6",
