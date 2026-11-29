@@ -2209,6 +2209,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/009be74b-63e4-da39-065a-201a10365c15.mp3",
+     "audio_bytes": 2722211,
+     "audio_sha256": "009be74b63e4da39065a201a10365c15448cfa6bf0af647ea0caa5de14e6484f",
+     "event_id": "the-human-shift-one-game-board-many-robots-2022-11-30",
+     "guid": "009be74b-63e4-da39-065a-201a10365c15",
+     "locale": "en-us",
+     "source_ids": [
+      "9febe01fbbc1747aa0159f5bd7dea7c9f02cba5f3759647c680802a39ddd89cc"
+     ],
+     "source_url": "https://news.mit.edu/2022/austen-roberson-robots-1130"
+    },
+    {
      "audio": "audio/1672bdb0-c54e-f731-b03c-3b60d7f4e2cb.mp3",
      "audio_bytes": 3279977,
      "audio_sha256": "1672bdb0c54ef731b03c3b60d7f4e2cb939093d80f43670384d9e4759fdec342",
