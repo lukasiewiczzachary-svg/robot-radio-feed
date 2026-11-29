@@ -885,6 +885,18 @@
    "feed": "shows/recovery-machines/feed.xml",
    "items": [
     {
+     "audio": "audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3",
+     "audio_bytes": 2171340,
+     "audio_sha256": "041e15d7e9a04ee284d3edc93aeeddbe6cf9a94dccd9dc69ddfe6ce38d84e9a9",
+     "event_id": "recovery-machines-rancho-wheelchair-controls-1970-03-31",
+     "guid": "041e15d7-e9a0-4ee2-84d3-edc93aeeddbe",
+     "locale": "en-us",
+     "source_ids": [
+      "3324b12f7763b4fc6b55b1458b5e6d9e3d78453ba2430fb1d136d8fd962d35f3"
+     ],
+     "source_url": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true"
+    },
+    {
      "audio": "audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3",
      "audio_bytes": 2249081,
      "audio_sha256": "30fbdd3ce9845b2901c876e02550df83eb3b50ea882a761b90401c33bc4a0588",

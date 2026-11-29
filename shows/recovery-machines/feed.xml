@@ -11,6 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Designing a Wheelchair Around the Whole Trip</title>
+<description>A 1970 NASA report records a rehabilitation program looking at the wheelchair as one part of a journey.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true</link>
+<guid isPermaLink="false">041e15d7-e9a0-4ee2-84d3-edc93aeeddbe</guid>
+<pubDate>Sun, 29 Nov 2026 00:30:43 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3" length="2171340" type="audio/mpeg"/>
+</item>
+<item>
 <title>A rehabilitation robot measures how an arm moves</title>
 <description>February 11, 2014: An MIT study explored whether measurements from a rehabilitation robot could help researchers assess arm movement, not whether a treatment worked.</description>
 <itunes:author>Robot Radio</itunes:author>
