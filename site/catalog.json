@@ -201,6 +201,43 @@
     }
   },
   {
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "what-a-freeway-restriction-can-do-2026-11-23",
+    "lang": "en",
+    "title": "What a Freeway Restriction Can Do",
+    "description": "A plain-language look at Waymo's November 2026 freeway closed-lane software recall, distinguishing the company's filing from the federal acknowledgment, the affected-unit count from actual incidents, and the current interim restriction from the still-unfinished final remedy.",
+    "original": "2026-11-23",
+    "published": "2026-11-29",
+    "source": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf",
+    "paragraphs": [
+      "This is Robot Radio. November twenty three, twenty twenty six. On permission to operate today, what a freeway restriction can do.",
+      "Here's the stake for riders and nearby drivers alike. When a company narrows where and when a driverless system is allowed to operate, that can genuinely reduce the chance of running into a specific hazard. But a narrower set of operating conditions is a temporary shield, not a fix. An interim restriction limits exposure. It does not mean the underlying software problem has been solved. That distinction matters for anyone trying to understand what today's filing actually promises, and what it does not.",
+      "The issue comes with two separate paper trails worth telling apart. One is a safety recall filing that waymo itself submitted, under federal reporting rules, describing in its own words what went wrong, how many vehicles are involved, and what the company has done so far. The other is a short acknowledgment letter sent back by federal highway safety regulators, confirming they received that filing and will be tracking it. Receiving an acknowledgment is a procedural step. It is not a government stamp of approval, and it is not a finding that the problem has been resolved.",
+      "The issue itself centers on software built into two generations of waymo's automated driving system. According to the company's own description, that software could let a vehicle enter a closed freeway lane and keep driving at speed, instead of recognizing the closure and steering clear of it. Driving into a lane that has been shut down for construction, an incident, or a traffic break raises the odds of a crash. This is the only matter being covered in this report. Robot Radio is not describing any other recall or investigation involving waymo here, and this account does not touch on any other software campaign the company may have underway.",
+      "It helps to keep two very different kinds of numbers apart. The company reports that a little under four thousand five hundred vehicles are potentially affected, meaning that is the full pool of vehicles running the software in question. That figure is not a count of incidents. It is a count of exposure. According to the company's own account of events, a small handful of vehicles, fewer than a dozen all together, actually entered a closed freeway lane across a span of several weeks in October and November. The overwhelming majority of the potentially affected vehicles never did anything of the sort. Treating the larger number as if it describes actual crashes or near misses would badly misread what the filing says.",
+      "waymo states plainly that none of the described events involved a collision or an injury. Vehicles drove into lanes marked closed by cones, by highway patrol during a traffic break, or by construction equipment, and in every one of those cases there was no crash and nobody was hurt, according to the company's own account. That fact does not make the underlying software behavior acceptable, but it is worth stating accurately rather than letting listeners assume the worst about what actually happened on the road.",
+      "So what has the company actually done so far? Twice in November, waymo narrowed the conditions under which its vehicles are allowed to drive themselves on freeways, limiting certain trips and routing in situations where a closed lane was more likely to turn up. That narrowing is the interim step described in the filing. It is a form of permission management, adjusting where and when the system is cleared to operate. It is not, on its own, a software fix. The company has told federal regulators, in writing, that the permanent repair for this problem is still being developed. There is no public timeline yet for when that lasting remedy will be ready, and reporting rules require the company to spell it out in a future amended filing once it exists.",
+      "There is another detail that distinguishes this situation from a typical car recall. waymo owns every vehicle in the affected fleet, so there are no individual owners to notify and no dealers to involve. The interim restriction was applied directly by the company to its own vehicles on the day it was adopted. That is different from a recall where a letter goes out to private owners asking them to bring a car in for service. Here, the company controls the entire fleet, which is part of why the restriction could take effect immediately rather than over weeks or months while notices reach individual owners.",
+      "In the weeks leading up to this filing, waymo was already in ongoing technical conversation with federal safety regulators about these freeway events, even before the recall was formally decided. The company's own safety review board met in mid-November and chose to pursue a voluntary recall rather than waiting to be compelled to do so. That timeline, discussions first, then a voluntary decision, then a formal filing, is itself part of the story, because it shows the restriction on freeway operation came days before the recall paperwork was finalized.",
+      "That is the core lesson underneath this story. A company can respond quickly to a safety concern by changing where, when, and how its vehicles are permitted to operate, and that response can be meaningful. Fewer freeway miles driven under risky conditions likely does mean fewer chances to repeat the behavior described here. But permission to operate under narrower conditions is not the same claim as saying the problem is fixed. Listeners weighing any driverless vehicle recall should ask two separate questions: what has the company restricted today, and what has the company actually repaired. Those two answers can arrive months apart, and only one of them means the underlying defect is gone.",
+      "This is Robot Radio."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "NHTSA: Recall acknowledgment 26E086",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf",
+        "published": "2026-11-23"
+      },
+      {
+        "title": "Waymo: Part 573 safety recall report 26E086",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+        "published": "2026-11-19"
+      }
+    ]
+  },
+  {
     "show": "autonomous-surface-vessels",
     "show_name": "Autonomous Surface Vessels",
     "key": "the-next-step-for-autonomous-ships-2026-11-23",
