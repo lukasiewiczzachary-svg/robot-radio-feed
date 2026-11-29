@@ -2001,6 +2001,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/8259f460-be2d-88a2-be6b-61bb36b9ea86.mp3",
+     "audio_bytes": 2904232,
+     "audio_sha256": "8259f460be2d88a2be6b61bb36b9ea8618a8393161a52a0260bd919c58ba5b3a",
+     "event_id": "the-robot-cell-breaking-ground-on-a-robot-factory-in-vietnam-2026-11-29",
+     "guid": "8259f460-be2d-88a2-be6b-61bb36b9ea86",
+     "locale": "en-us",
+     "source_ids": [
+      "6b912fb34ad458faaf491a8bdc1611b86ecc1e5415590b176041e865da645dfa"
+     ],
+     "source_url": "https://www.vietnam.vn/lam-chu-cong-nghe-nang-cao-gia-tri-do-nguoi-viet-nam-tao-ra-trong-cac-du-an-dau-tu"
+    },
+    {
      "audio": "audio/52050af0-4f4c-67cd-0994-825eaeb7d086.mp3",
      "audio_bytes": 2670802,
      "audio_sha256": "52050af04f4c67cd0994825eaeb7d086bc77b8631988983899aaef44c9629765",
