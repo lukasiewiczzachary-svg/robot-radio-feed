@@ -145,7 +145,11 @@
       "There is one more difference between a report about an experiment and a promise about later use. The announcement identifies the samples and the kinds of observation researchers plan to make. It does not show whether the findings will carry over to larger structures or other materials. Reporting the planned inspection and return work helps preserve the distinction between what the team can watch and what it can ultimately claim.",
       "Taken in that order, the story is less sweeping than the idea of building large structures in orbit, and more informative. The first public fact is a payload on its way to the station. The next question is whether the experiment can produce and observe the planned joints in its intended environment. The later question is what returned samples allow researchers to conclude. Nothing in these two sources as of November 29 answers those latter questions. That is the point of sending an experiment rather than sending up a construction crew."
     ],
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a392ce03-5285-2d9a-7fce-5e8c3f746f03.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
+      "id": "a392ce03-5285-2d9a-7fce-5e8c3f746f03"
+    },
     "sources": [
       {
         "title": "Lockheed Martin-developed JOINS to Test Robotic In-Space Welding",
