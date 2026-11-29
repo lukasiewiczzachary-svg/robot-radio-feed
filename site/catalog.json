@@ -1002,7 +1002,12 @@
       "The choice to work near one edge is not incidental. The description says that rollers could instead sit along the centre of the sheet path when edge alignment is not required. That comparison makes a distinction easy to see. Forward feeding needs contact with the sheet. Edge alignment needs that contact to move the sheet toward a particular reference surface. The angled rollers and the side wall belong to that second job, not to every way of carrying paper forward.",
       "Read together, the granted patent describes a mechanism for turning the simple physical fact of a sheet's edge into something a machine can rely on: a point of contact against a fixed surface that settles the sheet's position before it reaches a reader. The reported findings are narrow and specific, limited to how quickly one ball settles under one set of conditions and how one feeding geometry sequences grip, release, sideways motion, and straight motion. The patent does not claim real-world accuracy figures, does not describe a deployment history, and does not say what became of the invention after this date."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/20d96ebf-9c51-7621-9a3f-53d003351f9b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T15:48:32.950991+00:00",
+      "id": "20d96ebf-9c51-7621-9a3f-53d003351f9b"
+    }
   },
   {
     "show": "wearable-assistance",
