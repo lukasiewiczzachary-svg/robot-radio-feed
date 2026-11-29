@@ -1795,6 +1795,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/dba63acb-0c6c-9b31-dd57-e5a57d53c066.mp3",
+     "audio_bytes": 2774665,
+     "audio_sha256": "dba63acb0c6c9b31dd57e5a57d53c06671d1fcb6c3f802ce0dfc5031277c1b9b",
+     "event_id": "robotics-capital-what-locus-raised-to-scale-2022-11-29",
+     "guid": "dba63acb-0c6c-9b31-dd57-e5a57d53c066",
+     "locale": "en-us",
+     "source_ids": [
+      "d7b896529ac65e4c39f602b46f6ea696cad5f8858726600d2ec6c271415cbc82"
+     ],
+     "source_url": "https://locusrobotics.com/news/117-million-in-series-f-funding-bringing-valuation-close-to-2-billion/"
+    },
+    {
      "audio": "audio/87cb27eb-19e7-7600-9a82-71be97f1e91b.mp3",
      "audio_bytes": 2898589,
      "audio_sha256": "87cb27eb19e776009a8271be97f1e91ba3ba19a6faa6b24fed5345e92b517d7b",
