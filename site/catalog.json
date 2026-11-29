@@ -1296,6 +1296,30 @@
     }
   },
   {
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "when-a-drum-makes-dots-1970-05-12",
+    "lang": "en",
+    "title": "When a Drum Makes Dots",
+    "description": "A 1970 patent proposes a refreshable Braille reader whose rotating pin drum translates cells already encoded on magnetic tape into a moving surface readers can feel.",
+    "original": "1970-05-12",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/8e/42/a4/bdae12e84b1839/US3510967.pdf",
+    "paragraphs": [
+      "A patent issued May 12, 1970 proposes making a moving Braille surface from patterns already encoded on magnetic tape. A rotating drum carries reusable sets of pins past a writing station, the reader’s fingers, and a mechanical reset.",
+      "Put a finger on a raised dot and it stays raised until you turn the page. That is one reason a page of Braille can be read by touch. It is also what makes the page a piece of physical material. A recorded signal on a strip of magnetic tape does not have that surface. A device described in a patent issued May 12, 1970 tries to supply it. It makes one group of dots after another on the edge of a rotating drum and carries them under the reader's fingertips.",
+      "The inventors are not merely trying to make a single character appear. They point out that a reader can feel more than one cell while moving across a line. A machine showing one cell at a time does not offer the same succession of patterns. Their proposal is to use the rim of the drum like a short moving surface. One row of pin sets goes past the reading position. Each set changes before it comes around again.",
+      "A cell in the system has six positions, represented by six separate metal pins. You can think of them as two columns of three. A pin at one of those positions can stick out far enough to feel, or sit flush with the surface and leave no raised dot. In the design shown, the wheel carries thirty six sets of these pins around its edge. That does not mean a reader can touch them all at once. Only part of the drum projects through the opening in the case. The exposed portion is where successive cells can pass beneath the fingers.",
+      "Start with a set of pins coming around from its previous trip. The machine has reset the pins to their outward positions. It does not have to lift the desired dots one by one as the set passes the writing station. Instead, it uses the pattern from the tape to push inward the pins that are not to appear. The pins that stay out form the cell. That is a useful detail to watch for in the drawing: the new character appears by removing some raised dots from an already reset group.",
+      "The part that changes the pattern is stationary. Six electrical actuators and their links sit close to the inside of the rim. The drum brings each group of pins to them in turn. The pins move inward or outward through the rim. A ring of material inside the drum grips the pins by friction. A pin can therefore stay in the position where it was left while its group moves away from the actuators and toward the reader. There is no need to carry a separate set of coils all the way around for every cell.",
+      "Follow that same group past the reading position. The exposed dots travel under the fingers. Farther around the path, a roller inside the drum pushes back out the pins that were pressed inward. The old pattern is gone. The group can now go through exactly the same mechanical cycle with a different signal from the tape. The drum is doing two jobs at once: moving a sequence of readable cells past the person, and bringing their hardware back to be reused.",
+      "The tape and the drum have to agree on which cell comes next. The tape has already been encoded with the cells. It advances in steps instead of running continuously. A motor turns the drum and also drives a timing wheel through gearing. The timing wheel operates switches. Those switches are part of a circuit that coordinates reading the tape with changing the pins. It matters that these operations happen in order. A pattern set at the wrong moment would leave the wrong impression at the reading point, no matter how precisely the individual pins moved.",
+      "The patent treats the size of a conventional embossed book as one motivation for magnetic storage. It also argues that a display of one cell at a time misses something important about reading by touch. The diagrams make clear what the machine is supposed to offer instead. They do not give us the conclusions of a trial comparing this reader with a printed page. They also do not describe a device that takes an ordinary printed book and automatically converts it. The tape has to carry the patterns before the reader can display them.",
+      "Imagine the path once more from the point of view of a fingertip. A raised group of dots passes through reach. Behind it comes another group, already set to a new pattern. Below the cover the first group is being cleared for its next turn. A book can extend beyond the number of pin sets on the drum because those sets are not committed to one character for the life of the machine. They can carry a different pattern on the next revolution. That is the idea at the center of the invention: store the sequence on tape, make it physical where it is needed, and then use the same pins again."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "chilton-temperature-testing-1970-05-12",
