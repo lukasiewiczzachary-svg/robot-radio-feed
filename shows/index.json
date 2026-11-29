@@ -969,6 +969,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/41555529-4c20-661a-89a4-b0f409a6b18e.mp3",
+     "audio_bytes": 2618348,
+     "audio_sha256": "415555294c20661a89a4b0f409a6b18e36e290d3cf7045d2168bb71abce6cb5e",
+     "event_id": "pick-pack-sort-a-sorting-machine-that-keeps-the-wafer-map-1971-06-08",
+     "guid": "41555529-4c20-661a-89a4-b0f409a6b18e",
+     "locale": "en-us",
+     "source_ids": [
+      "865ade95d3e25237152c1fc21682c86fbd938daa601c06650d8cee1a11436d91"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/c5/d2/f3/611bef7daf14cb/US3583561.pdf"
+    },
+    {
      "audio": "audio/e17b14b5-8724-a0cb-6d82-b4a374ed3989.mp3",
      "audio_bytes": 2663487,
      "audio_sha256": "e17b14b58724a0cb6d82b4a374ed3989f8728ca7ce8888fa0109d14aeec42501",
