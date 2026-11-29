@@ -1020,7 +1020,12 @@
       "At the pickup point, the patent shows arrangements that let a roller rise into its working path. In one arrangement a movable ramp lets a roller pass below the pickup point if the vehicle is to wait. The conveyor can keep going, but not every passing roller has to pick up a car. The description still gives an attendant a role in spacing vehicles as they enter. The invention automates the movement and restraint once a vehicle is lined up; it does not describe an unattended system that decides every spacing question by itself.",
       "The most useful feature is the split of a seemingly simple job in two. The tire needs a force from behind to move the car forward. It may also need a force from the side to stay on line. A stationary rail tries to take that second force while the tire travels past it. The proposal puts the side contact on a wheel that travels with the push. Forward motion and sideways guidance are still separate tasks, but both are carried along by the same chain."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c2406384-7095-209f-9b06-63f309062575.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T09:07:24.078696+00:00",
+      "id": "c2406384-7095-209f-9b06-63f309062575"
+    }
   },
   {
     "show": "pick-pack-sort",
