@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Two warehouse problems in 1970</title><desc id="desc">Plan of a shared transfer platform at the ends of aisles, followed by an elevation of a carrier aligned with a specific rack opening.</desc>
+<defs><pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ddd8c8" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#8f3c30"/></marker></defs>
+<rect width="1200" height="675" fill="#f3eedf"/><rect width="1200" height="675" fill="url(#paper)"/>
+<path d="M600 137v419 M56 120h1088M56 568h1088" stroke="#b5ae9e" stroke-width="2"/>
+<g font-family="Georgia,serif" fill="#202b29"><text x="58" y="85" font-size="55">Where the Warehouse Stops</text><text x="66" y="169" font-size="30">Across the aisles</text><text x="635" y="169" font-size="30">At the right opening</text></g>
+<g font-family="system-ui,sans-serif" font-size="22" fill="#33423b">
+<text x="66" y="202">September 1970 · plan</text><text x="635" y="202">June 1970 · elevation</text>
+<text x="110" y="537">Shared end-of-aisle platform</text><text x="718" y="537">Carrier aligns with selected space</text>
+<text x="58" y="620" letter-spacing="4" font-size="19">ROBOT RADIO  /  WAREHOUSE ON WHEELS</text><text x="1142" y="620" text-anchor="end" font-size="17">Schematic · separate patent designs</text>
+</g>
+<g fill="#cfdbcf" stroke="#42564d" stroke-width="3"><rect x="109" y="244" width="72" height="160"/><rect x="285" y="244" width="72" height="160"/><rect x="463" y="244" width="72" height="160"/>
+<path d="M109 282h72m-72 40h72m-72 42h72m104-82h72m-72 40h72m-72 42h72m106-82h72m-72 40h72m-72 42h72" fill="none"/>
+<rect x="733" y="246" width="338" height="212"/><path d="M733 315h338m-338 72h338m-227-141v212m114-212v212" fill="none"/>
+</g>
+<g fill="none" stroke="#8f3c30" stroke-width="4" marker-end="url(#arrow)" marker-start="url(#arrow)"><path d="M110 452h415"/><path d="M640 261v199"/><path d="M827 350h110"/></g>
+<g fill="#faf2dc" stroke="#8f3c30" stroke-width="4"><rect x="199" y="421" width="68" height="60" rx="4"/><rect x="846" y="319" width="109" height="64" fill="#ead3aa"/><rect x="675" y="320" width="121" height="63" rx="4"/></g>
+<path d="M734 242v226" stroke="#42564d" stroke-width="4" stroke-dasharray="8 8"/>
+</svg>

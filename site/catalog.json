@@ -686,6 +686,42 @@
     "audio": null
   },
   {
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "where-the-warehouse-stops-1970-09-01",
+    "lang": "en",
+    "title": "Where the Warehouse Stops",
+    "description": "Two 1970 patents distinguish sharing a route between warehouse vehicles from aligning a retrieval carrier with an exact storage opening.",
+    "original": "1970-09-01",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/63/10/ba/0d9c340d46f7da/US3526327.pdf",
+    "paragraphs": [
+      "Two separate 1970 patent grants address different warehouse problems. The September 1 grant describes dividing the handling of full loads and small orders. The June 23 grant describes locating a particular storage position before making an automatic transfer. Neither grant reports a test of the two designs together.",
+      "A warehouse aisle can be the route to a whole load or the route to one item out of that load. It is a small distinction on an order slip, but a large one when the stock rests on a machine that can carry the whole load. A patent issued September 1, 1970 describes a warehouse with two vehicles for those different jobs. A second patent, issued June twenty three, describes how to get a retrieval vehicle opposite one selected opening in the first place. The documents describe separate designs. Put side by side, they show two decisions that a warehouse has to get right before anything comes off a shelf.",
+      "Start at the end of the aisle in today's patent. The storage bays run in parallel rows. Between the rows are tracks for travel along an aisle. Across their ends is another set of tracks for a moving platform. The platform can carry a vehicle sideways, all the way to the entrance of another aisle. That gives one vehicle access to more than one row of stock without requiring it to turn around a corner. It also means that this sideways move and travel down the aisle are different movements. The vehicle does not take itself sideways. The transfer platform carries it there.",
+      "The vehicle drawn for full loads has an upright frame on wheels and an elevator that travels up and down the frame. Travel along the rail selects a position along the row. Travel up the frame puts the elevator at the level of a bin. An extractor on the elevator can extend sideways toward the storage bay. The patent describes using it both to deposit a load and to withdraw a load already in a bin. The patent also shows a pickup and discharge station at an aisle end. A load can pass through that station on the way into storage or on the way back out.",
+      "The smaller vehicle does not need to take a complete load to the end of the aisle so a person can get at it. A worker rides on the smaller machine and controls its movement. It travels along an aisle and has an elevator so the worker can approach the stock at the right level. The worker can take individual items in place and leave the rest behind. The drawing and description make clear that the small machine is not a second automatic load carrier. Its job includes carrying the person who does the picking, not replacing that person or bringing every load to a separate station.",
+      "The larger and smaller vehicles can both use the transfer platform between aisles. That is the point at which they share equipment, even though they have different purposes once they are in a row. The patent also offers a way of organizing the shelves around the two jobs. Higher positions can hold reserve loads, while lower positions serve as picking locations. The automatic carrier can bring a reserve load down when needed. The person can then pick from that stock without requiring the automatic carrier to take the whole load away for every small order. Those are proposed ways to use the equipment, not measured improvements in a working warehouse.",
+      "Now look at the earlier patent. In that design, a vehicle carrying a container moves up and down a column. The column itself travels along the aisle past the storage array. A selected module has an address. Getting next to that module requires a horizontal position for the column and a vertical position for the vehicle. Getting just one of them right would still leave the vehicle at the wrong opening. The design uses information about where the mechanism actually is, rather than treating the requested address as proof that it has arrived.",
+      "The horizontal guidance is part of the proposal, not just a background detail. Gears at the upper and lower portions of the moving column engage corresponding toothed tracks. A shaft links them, which is intended to keep the parts of the column moving together as the vehicle rides at different heights. The shaft also turns in relation to travel along the aisle. Through gearing, it moves a coded disc, so that the position reached along the aisle can be represented by an electrical signal. The same mechanical arrangement that helps keep the top and bottom together also provides a way of following how far the column has moved.",
+      "For vertical position, switches are mounted along the column. A part on the moving vehicle operates them as it passes the positions associated with them. The earlier patent describes comparing the signals for the selected position with signals from the moving equipment. When the selected and sensed positions agree, the drive can stop. Once the vehicle is alongside the chosen module, a container can transfer between the opening and the receiving space in the vehicle. In the example system, an operator calls for a container at a work station, and transport equipment takes it there from the retrieval vehicle. It can later be returned to storage.",
+      "One record asks how to share a route among two kinds of work. The other asks how to tell that a retrieval machine has arrived at an individual opening, not merely at the right aisle. The distinction is visible in what is moving. In the newer account, a platform carries an entire vehicle from aisle to aisle. In the earlier account, the whole column travels along a row while the smaller vehicle takes the height of a particular shelf. Neither patent describes a joint installation. Neither tells us how the two systems would have performed in the same building. The comparison is narrower and useful for that reason. Assigning the right machine to a load is one problem. Knowing where its moving parts have stopped is another."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Storage and order picking system",
+        "url": "https://patentimages.storage.googleapis.com/63/10/ba/0d9c340d46f7da/US3526327.pdf",
+        "published": "1970-09-01"
+      },
+      {
+        "title": "Positional control means for a material handling and storage system",
+        "url": "https://patentimages.storage.googleapis.com/2f/a4/5f/b7f9c75dca0079/US3516557.pdf",
+        "published": "1970-06-23"
+      }
+    ]
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "miniature-chip-sorter-1970-08-25",
