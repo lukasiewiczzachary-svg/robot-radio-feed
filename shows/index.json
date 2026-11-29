@@ -392,6 +392,19 @@
    "feed": "shows/driver-assist-watch/feed.xml",
    "items": [
     {
+     "audio": "audio/5b92ff29-a9d5-2981-b836-450ec02fd46f.mp3",
+     "audio_bytes": 3220836,
+     "audio_sha256": "5b92ff29a9d52981b836450ec02fd46f438483adcb4d8b52d2d50be4c153eeba",
+     "event_id": "driver-assist-watch-two-driver-assistance-lines-one-shared-base-2026-11-29",
+     "guid": "5b92ff29-a9d5-2981-b836-450ec02fd46f",
+     "locale": "en-us",
+     "source_ids": [
+      "b4bce7cbab36e2507c43ae6b1ded5c4466a276335b6a609b2002889917f794f6",
+      "f4b83b4e9865a7cb562418e930e68f17d76a8da3718f20111535d2c75b25db9f"
+     ],
+     "source_url": "https://english.news18a.com/news/english_319460.html"
+    },
+    {
      "audio": "audio/a2a68d4e-4ff0-fb7d-5df2-ed764f6167af.mp3",
      "audio_bytes": 1971765,
      "audio_sha256": "a2a68d4e4ff0fb7d5df2ed764f6167af57cc5a3690566cfde387032032f52740",
