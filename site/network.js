@@ -20,19 +20,31 @@ for(const row of items){const box=el('article',null,'show-episode');const label=
 async function shows(){const index=await(await load('site/show-locales.json')).json();const rows=index[l]||{};const preferred=['robot-foundation-models','humanoid-dispatch','the-robot-cell','autonomous-delivery-vans','robotics-capital'];if(by('topic-links'))by('topic-links').replaceChildren(...preferred.filter(k=>rows[k]).map(k=>link(route('shows')+'?show='+k,rows[k].title,'chip')));for(const x of document.querySelectorAll('[data-show-label]'))if(rows[x.dataset.showLabel])x.textContent=rows[x.dataset.showLabel].title;
 if(!by('show-results'))return;if(show&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(show))return showDetail(show);
 const entries=Object.entries(rows).filter(([id,r])=>find(r.title+' '+r.description)).sort((a,b)=>a[1].title.localeCompare(b[1].title,l));by('show-results').replaceChildren(...(entries.length?entries.map(([id,r])=>{const card=el('article',null,'story-card');card.append(el('h3'),el('p',r.description,'muted'));card.firstChild.append(link(route(v==='listen'?'listen':'shows')+'?show='+id,r.title));card.append(link(B+'/'+feedOf(id),t.feed,'chip'));return card}):[el('p',t.empty,'muted')]))}
-const storyArts={
- 'rancho-wheelchair-controls-1970-03-31':'wheelchair',
- 'ohio-hb1034-introduced-2026-10-28':'autonomy',
- 'turner-baggage-routing-1970-07-14':'baggage',
- 'robbyant-robot-map-memory-2026-11-27':'mapping'
+const storyPhotos={
+ 'ohio-hb1034-introduced-2026-10-28':{file:'waymo',en:'A Waymo vehicle in San Francisco, 2023. File photo.',es:'Vehículo de Waymo en San Francisco, 2023. Foto de archivo.',credit:'Dllu',page:'https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg',license:'https://creativecommons.org/licenses/by/4.0/',licenseName:'CC BY 4.0'},
+ 'westinghouse-docking-1970-12-29':{file:'noaa',en:'NOAA’s Deep Discoverer, 2026. A modern ROV, not the 1970 prototype.',es:'Deep Discoverer de la NOAA, 2026. Vehículo actual, no el diseño de 1970.',credit:'NOAA Ocean Exploration',page:'https://oceanexplorer.noaa.gov/multimedia/deep-discoverer-at-work/'},
+ 'turner-baggage-routing-1970-07-14':{file:'baggage',en:'Baggage claim at Zurich Airport, 2023. File photo.',es:'Recogida de equipaje en Zúrich, 2023. Foto de archivo.',credit:'Asurnipal',page:'https://commons.wikimedia.org/wiki/File:Zuerich_airport-Baggage_handling_system-02ASD.jpg',license:'https://creativecommons.org/licenses/by-sa/4.0/',licenseName:'CC BY-SA 4.0'}
 };
-function deskArt(a,cls){if(cls!=='lead-story'&&cls!=='secondary-story')return null;const file=storyArts[a.key];if(!file)return null;
- const figure=el('figure',null,'editorial-art');const img=el('img');img.src=B+'/site/editorial-'+file+'.svg';img.alt='';img.width=720;img.height=400;img.decoding='async';
- figure.append(img,el('figcaption',t.illustration));img.addEventListener('error',()=>figure.remove());return figure;}
+function deskArt(a,cls){if(!['lead-story','secondary-story','archive-story'].includes(cls))return null;const r=storyPhotos[a.key];if(!r)return null;
+ const figure=el('figure',null,'editorial-photo');figure.dataset.photo=r.file;
+ const img=el('img');img.src=B+'/site/photo-'+r.file+'.jpg';img.alt=r[l];img.width=1180;img.height=664;img.decoding='async';img.loading=cls==='lead-story'?'eager':'lazy';if(cls==='lead-story')img.fetchPriority='high';
+ const cap=el('figcaption');cap.append(document.createTextNode(r[l]+' '),link(r.page,r.credit));
+ if(r.license)cap.append(document.createTextNode(' · '),link(r.license,r.licenseName),document.createTextNode(l==='es'?' · recorte':' · cropped'));
+ const cover=link(article(a),null,'photo-link');cover.setAttribute('aria-label',t.read+': '+a.title);cover.append(img);figure.append(cover,cap);img.addEventListener('error',()=>figure.remove());return figure;}
 async function stories(){if(!by('story-results'))return;const catalog=await(await load('site/catalog.json')).json(), picked=catalog.filter(a=>a.lang===l&&find(a.title+' '+a.description+' '+a.paragraphs.join(' ')));const make=(a,cls)=>{const x=el('article',null,cls);const k=el('p',a.show_name,'eyebrow');k.dataset.showLabel=a.show;
 const title=el('h3');title.append(link(article(a),a.title));const time=el('time',new Intl.DateTimeFormat(l,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(a.original+'T12:00:00Z')));time.dateTime=a.original;
-const meta=el('div',null,'story-meta');meta.append(time);if(a.audio)meta.append(el('span','·'),link(article(a)+'#listen',t.listen,'listen-link'));
+const meta=el('div',null,'story-meta');meta.append(el('span','Robot Radio','desk-byline'),el('span','·'),time);if(a.audio)meta.append(el('span','·'),link(article(a)+'#listen',t.listen,'listen-link'));
 const figure=deskArt(a,cls);if(figure)x.append(figure);x.append(k,title,el('p',a.description,'summary'),meta);return x};
-if(!picked.length)return msg('story-results','empty');if(v==='home'){const list=el('aside',null,'desk-rail headline-list');list.append(el('h2',t.rail));for(const a of picked.slice(3,9))list.append(make(a,'headline'));const lead=el('div',null,'front-stack');lead.append(make(picked[0],'lead-story'));const second=el('div',null,'front-secondaries');for(const a of picked.slice(1,3))second.append(make(a,'secondary-story'));by('story-results').replaceChildren(lead,second,list);if(picked.length>9){const more=el('div',null,'newswire-stream');for(const a of picked.slice(9,15))more.append(make(a,'headline'));by('story-results').after(more)}}else by('story-results').replaceChildren(...picked.map(a=>make(a,'story-card')))}
+if(!picked.length){by('all-stories')?.setAttribute('hidden','');return msg('story-results','empty');}
+if(v==='home'||v==='news'){
+ const photos=picked.filter(x=>storyPhotos[x.key]).slice(0,3);const front=[...photos,...picked.filter(x=>!photos.includes(x))].slice(0,3);
+ const remaining=picked.filter(x=>!front.includes(x));const rail=el('aside',null,'desk-rail headline-list');
+ rail.append(el('h2',t.latest));for(const a of remaining.slice(0,6))rail.append(make(a,'headline'));
+ const lead=el('div',null,'front-stack');lead.append(make(front[0],'lead-story'));
+ const second=el('div',null,'front-secondaries');for(const a of front.slice(1))second.append(make(a,'secondary-story'));
+ if(remaining.length)by('story-results').replaceChildren(lead,second,rail);else {by('story-results').replaceChildren(lead,second);by('story-results').classList.add('short-edition')}
+ const all=by('archive-results');if(all){const rows=v==='news'?picked:picked.slice(0,10);all.replaceChildren(...rows.map(a=>make(a,'archive-story')));}
+}else by('story-results').replaceChildren(...picked.map(a=>make(a,'story-card')));}
+
 const run=async()=>{try{await stories()}catch{msg('story-results','failed')}try{await shows()}catch{msg('show-results','failed')}};run();
 })();
