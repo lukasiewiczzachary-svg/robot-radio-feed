@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg</url><title>Remote Hands</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>Three Ways to Watch a Remote Arm</title>
+<description>A 1973 camera-positioning study shows how the view shapes a remote operator’s ability to guide a mechanical arm.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>400</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19730011412/downloads/19730011412.pdf</link>
+<guid isPermaLink="false">66d92841-3c2f-4033-5a5a-1dde22eb45f3</guid>
+<pubDate>Sun, 29 Nov 2026 04:36:46 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66d92841-3c2f-4033-5a5a-1dde22eb45f3.mp3" length="3197639" type="audio/mpeg"/>
+</item>
+<item>
 <title>A Hand Controller That Lets the Operator Point</title>
 <description>A 1973 report describes a prototype hand controller intended to give an operator a more direct way to guide a remote manipulator.</description>
 <itunes:author>Robot Radio</itunes:author>
