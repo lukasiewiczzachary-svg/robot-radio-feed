@@ -833,7 +833,12 @@
       "The patent is careful to say this is about reading transmitted light through a flat, tensioned stretch of material, not about touching it with a feeler or any mechanical probe. The beam itself is kept narrow in the direction the sheet travels, so that it reads a small area at a time and catches small flaws rather than averaging them away over a wide patch.",
       "That is the idea on the table today. A slanted beam of light, a careful angle set by the material thickness and its normal hole size, and a photocell reading the difference between a quiet signal and a spike. That is how light tells a sorting line which sheet needs attention and which one simply moves on."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T12:39:36.191514+00:00",
+      "id": "a5c74b46-457f-b677-f721-6dcbbd6a5ff1"
+    }
   },
   {
     "show": "the-robot-cell",
