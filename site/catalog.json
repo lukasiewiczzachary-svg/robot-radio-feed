@@ -213,7 +213,12 @@
       "Teams can work from a separate operator station. The lab can vary the quality of the connection and expose a test to delays or interruptions. A local demonstration may show that a machine can move an object cleanly; a remote test asks whether the operator can still supervise the same task when information reaches them late or not at all.",
       "The report describes a ground test facility, not an announcement that a robot completed a job in space. It distinguishes simulations already available from work planned to make simulated behavior closer to what hardware does."
     ],
-    "audio": null
+    "audio": {
+      "id": "d7ef0b13-2a98-f651-dcd2-b67389e288bb",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
+      "verified": "2026-11-29T03:51:11.368465+00:00"
+    }
   },
   {
     "show": "aerial-survey-robotics",
@@ -248,7 +253,12 @@
       "Other routines let the workcell computer communicate with a separate computer-aided design system. The pieces have different roles: one supports design work, another helps prepare and move the robot programs, and the robot executes a program in the cell.",
       "The report also describes access to robot functions that could support later work on seam tracking and control. It does not establish that the workcell already handles every weld automatically. Its practical contribution is to document a way for the existing parts to work together."
     ],
-    "audio": null
+    "audio": {
+      "id": "1ad2f169-78d4-5c2f-6389-d2740e9b387b",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T03:51:11.171057+00:00"
+    }
   },
   {
     "show": "machine-senses",
