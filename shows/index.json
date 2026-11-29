@@ -1483,6 +1483,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/e6858b8b-af2b-95d6-59f7-0f979d3beab5.mp3",
+     "audio_bytes": 2585538,
+     "audio_sha256": "e6858b8baf2b95d659f70f979d3beab5257971e343ba03874c4e2ff1d3ab80c6",
+     "event_id": "robot-grippers-what-a-tendon-does-in-a-robot-hand-2016-11-29",
+     "guid": "e6858b8b-af2b-95d6-59f7-0f979d3beab5",
+     "locale": "en-us",
+     "source_ids": [
+      "9f76d9052f754415257dfa60393c93dc55804b1cc5f0a2974fdbfa8d71c2a4e7"
+     ],
+     "source_url": "https://ntrs.nasa.gov/api/citations/20160014462/downloads/20160014462.pdf"
+    },
+    {
      "audio": "audio/ccb88541-ae94-a52f-7e51-1b9d295b136e.mp3",
      "audio_bytes": 2068732,
      "audio_sha256": "ccb88541ae94a52f7e511b9d295b136ebbf18157e2431125ce37bd47bb5760fd",
