@@ -11,6 +11,7 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg</url><title>Wearable Assistance</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml</link></image>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>A wearable prototype explores how to create exercise resistance in space</title>
 <description>January 13, 2015: A workshop abstract describes a prototype that uses motors for resistance in a microgravity exercise concept. It does not demonstrate health outcomes in orbit.</description>

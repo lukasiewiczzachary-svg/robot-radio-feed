@@ -11,6 +11,7 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg</url><title>Robot Grippers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</link></image>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>A patent describes predicting where a robot finger will meet an object</title>
 <description>June 30, 2015: A newly granted patent describes calculating finger contact in a proposed grasp using inputs about the hand and object. It does not establish real-world performance.</description>

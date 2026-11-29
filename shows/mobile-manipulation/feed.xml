@@ -11,6 +11,7 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/cover.jpg</url><title>Mobile Manipulation</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/feed.xml</link></image>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>A mobile robot collects new examples as it works</title>
 <description>May 9, 2024: A 2024 technical report describes a research prototype that gathers fresh examples for navigation and manipulation, not a general autonomy claim.</description>

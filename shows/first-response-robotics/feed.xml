@@ -11,6 +11,7 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/cover.jpg</url><title>First Response Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/feed.xml</link></image>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>Keeping track of aircraft in a simulated wildfire response</title>
 <description>March 25, 2025: NASA describes initial simulated wildfire airspace coordination tests, with portable management units and participating aircraft.</description>

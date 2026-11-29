@@ -11,6 +11,7 @@
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/cover.jpg</url><title>Fleet Control</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml</link></image>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>Three campus robots report a thousand kilometers indoors</title>
 <description>November 25, 2014: A university reports that three campus robots collectively logged a thousand kilometers indoors, distinguishing the team's operations evidence from a general claim of autonomy.</description>
