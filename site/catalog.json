@@ -588,6 +588,43 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "how-fillers-get-feedback-1970-09-08",
+    "lang": "en",
+    "title": "How Fillers Get Feedback",
+    "description": "Two patents describe different feedback in factory filling: sensing the liquid level during a fill and weighing packages after filling.",
+    "original": "1970-09-08",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf",
+    "paragraphs": [
+      "A patent issued September 8, 1970 describes a way to stop filling at a specified liquid level. An earlier grant dated February 6, 1968 describes measuring filled packages and controlling corrections to a filler. The records distinguish an immediate cutoff from feedback based on finished packages.",
+      "A moving line of containers presents a deceptively simple question. How does a machine know when it has put in enough? That question can refer to the container under the nozzle now, or to the behavior of the filler over a run of many containers. A patent issued September 8, 1970 describes a way to answer the first question by detecting a liquid level. A patent from two years earlier describes a system that weighs filled packages and can adjust the machine that filled them. Those are two different kinds of feedback, even though both concern the amount a machine dispenses.",
+      "Start with the newer patent. It describes a line in which containers move through a filling machine. A filling head has a nozzle that enters a container during filling and is withdrawn afterward. Inside that nozzle is an air sensing tube. The tube gives the control system a way to recognize a condition inside the container while the product is still flowing. That matters because the design is not simply waiting a set amount of time and hoping each container has reached the intended level when the time is up.",
+      "The patent describes what happens at the tube opening. Before the product reaches it, air can pass through. When the product rises high enough to block the opening, the pressure in the tube rises. The control unit uses that change to shut off the product fill valve. The amount of air pressure is not a measurement of the weight of the product. It is a signal that the liquid has reached the position of the tube opening. The nozzle, the tube and the valve together connect a point inside a moving container to the decision to stop that fill.",
+      "There is a distinction between the pressure signal and the event it stands for. The machine wants to know whether the product has reached a height. The control responds to a change in air pressure, which the patent ties to that height by placing the tube where the product can reach it. The machine does not need a person watching the bottle or reading a mark. What its control sees is a change in the sensing line. The filling mechanism responds to that change while the container is still being filled.",
+      "Now consider the earlier patent. Its device is a checkweigher. A package reaches the scale after it has already been filled. The system is meant to let packages in the accepted weight range pass through. It can divert packages that weigh too little to one path and packages that weigh too much to another. The comparison here is about the weight of a filled article. It is not about whether liquid has reached the height of a tube while a nozzle is in the container.",
+      "The earlier patent does not end at sorting. It also describes a connection back to the filler. The complete system can take weight samples periodically and use those results to control a motor that corrects the fill. This is easy to confuse with shutting off the fill valve in the newer patent, but it is a separate action. The container on the checkweigher is finished. A correction made in response to a weight sample is directed back to the filling device. It cannot change how much was already put in the package that supplied the sample.",
+      "The two patents therefore put their sensors at different points in the process. In the newer one, the sensor is in the filling head and the useful event is a change during the current fill. In the earlier one, the sensor is part of a weighing apparatus downstream and observes an already filled package. The two records also describe different responses. One stops flow into that container. The other can classify a finished package and, across the process, use samples to adjust the filling device. It is possible to describe both as feedback without treating them as the same action.",
+      "This distinction changes what one can learn from each observation. A signal at the nozzle tells the control that product has reached the sensing point. The patent does not use it to report the weight of the package. A scale signal tells the other system about a finished article and lets it compare that article with the accepted range. It does not tell the system at which instant a liquid first reached a particular height during the fill. The information each machine has available is tied to the place and time it makes the observation.",
+      "The earlier grant also recognizes that there is a practical job after weighing. It needs to direct an out of range package onto the appropriate path, not just make a reading and leave the package in place. The later grant has a different physical job once its sensor responds. Its control has to stop the delivery of product through the fill nozzle. Each patent is therefore describing an arrangement of measurement and action. The measurement is useful because the design connects it to the right event on the line.",
+      "These grants do not supply a head to head test of competing machines. They do not show how many containers a plant actually processed or establish that one method is more accurate than the other. The useful comparison is what each design asks the sensor to notice and what it does with the result. One senses a liquid level in time to stop the fill in front of it. The other weighs filled packages, separates those outside its limits, and can use periodic results to correct the filler. The common idea is listening to the process. The important difference is when the machinery listens and what that measurement allows it to change."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Automatic container filling apparatus",
+        "url": "https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf",
+        "published": "1970-09-08"
+      },
+      {
+        "title": "Automatic weighing and fill control apparatus",
+        "url": "https://patentimages.storage.googleapis.com/79/55/90/804b965bb941fd/US3367433.pdf",
+        "published": "1968-02-06"
+      }
+    ]
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Robótica agrícola",
     "key": "hops-picker-1970-09-08",
