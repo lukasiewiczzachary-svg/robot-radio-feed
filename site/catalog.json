@@ -1238,6 +1238,30 @@
     }
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "wood-controls-a-water-valve-1970-05-19",
+    "lang": "en",
+    "title": "Wood Controls a Water Valve",
+    "description": "A 1970 patent proposes that a wick carry soil moisture to a stack of wooden blocks whose movement can control a watering valve.",
+    "original": "1970-05-19",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/fa/ae/1c/4388f94685d4fc/US3512712.pdf",
+    "paragraphs": [
+      "A patent issued May 19, 1970 proposes using changes in a stack of wooden blocks to operate a watering valve. A wick brings moisture from the soil to the wood. Unlike a greenhouse controller that follows a schedule, the proposed mechanism responds as the wood swells or shrinks.",
+      "A watering clock can tell you when the hour has arrived. It cannot tell you whether the soil is still damp. An inventor has a different idea in a patent issued May 19, 1970. He proposes putting a wick into the soil and carrying that moisture to a stack of wooden blocks. As the blocks swell or shrink, they move a small shaft. That movement can operate a valve in a watering line. The signal in this machine is a change in the length of the stack, not a time read from a clock.",
+      "Start at the pot in the drawing. One end of the wick goes into the soil. The other passes through a line of cylindrical wooden blocks. The wick conducts moisture by capillary action, the same general property that lets a piece of cloth draw up water when its end is dipped. A sleeve protects the part of the wick that runs outside the soil and before it reaches the housing. The point is to bring moisture to the sensing material, not to deliver the irrigation water through the wick. That water has its own line and valve.",
+      "The arrangement also leaves the wood exposed to the surrounding air. Rods support the blocks inside the housing without enclosing the full surface of every block. There are holes through their walls and a bore down the middle for the wick. The holes are intended to equalize pressure around the bore so the moisture in the wick can distribute along its length. This is not a sealed comparison between a wet object and a dry reference. The specification treats humidity in the air as one of the influences on the wood alongside moisture carried from the soil.",
+      "The stack puts those changes in dimension to work. The blocks are arranged one after the other along the shaft. A broad head on one end bears against the last block. A coil spring keeps the head in contact. When the wood changes size, the end of the stack shifts, carrying the shaft along. You do not have to build a separate switch for each block. The linkage follows the overall movement of the stack, which is what the valve arrangement uses.",
+      "In the mechanical version, the moving shaft acts through a linkage whose head can operate a water valve during dry conditions. There is also a dial. The linkage moves an arm, and the arm turns the dial to show how far the mechanism has shifted. A grower can see that movement without taking apart the housing. The scale is an indication of the mechanism's position. The patent does not give us a table that would convert that position into an exact moisture measurement for every sort of soil.",
+      "Another version keeps the wood as the sensing material but uses an electrical switch to control the water valve. The important distinction is that the switch does not replace the wick or the blocks. It replaces the way the mechanical movement gets to the valve. A grower looking at the two drawings can separate what notices the change from what acts on it. Both versions notice it in the same way. One then uses a direct mechanical arrangement, while the other uses the movement to change an electrical contact.",
+      "There is a difference between this and a timer that rotates through greenhouse watering circuits. A timed system may give a grower a useful way to divide a day among several valves. This proposal concerns whether the material at the sensor has changed enough for the mechanism to respond. It shows a potted plant as an example. It does not establish that one wick in one part of a large field could represent every root on that field, or that the response of a particular wood would be the same under all conditions.",
+      "That difference matters when reading a promise of automatic operation. The drawings explain a way to move the valve without a person opening it each time. They do not record a trial that compares growth, water consumption or the accuracy of the mechanism through a season. There is no need to imagine those results to see what the design has accomplished on paper. It has connected something that responds to moisture to the part of the machine that controls the water supply.",
+      "Trace the signal from end to end. Moisture in the soil reaches the wick. The wick and the surrounding air condition the blocks. The stack moves a spring loaded shaft. The shaft can turn an indicator and operate a valve, or move a switch that operates the valve. Where a clock would begin with a schedule, this proposed device begins with a physical change in a piece of wood. The watering line responds only through that chain of parts. That is what makes a row of ordinary wooden blocks the sensing element in today's design."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "chilton-temperature-testing-1970-05-12",
