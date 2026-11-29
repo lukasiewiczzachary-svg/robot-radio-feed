@@ -260,6 +260,31 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "keeping-meaning-when-a-machine-goes-live-2026-11-24",
+    "lang": "en",
+    "title": "Keeping Meaning When a Machine Goes Live",
+    "description": "Robot Radio covers the joint announcement that automation em el will become part of the o p c foundation effective January 1, 2027, examining what the change means for preserving engineering meaning from design through maintenance.",
+    "original": "2026-11-24",
+    "published": "2026-11-29",
+    "source": "https://opcfoundation.org/news/press-releases/automationml-to-join-the-opc-foundation/",
+    "paragraphs": [
+      "The OPC Foundation posted a joint announcement on November 24, 2026, with a November 25 Brussels dateline. AutomationML is set to become part of the foundation on January 1, 2027. That is an organizational announcement, not a reported deployment.",
+      "On november twenty four, the OPC Foundation posted a page about a change to its relationship with AutomationML. The statement on that page has a Brussels date line of november twenty five. Those are separate dates on a document. Neither is the date on which the change takes effect. The two organizations say their collaboration will move under one roof in the new year.",
+      "The change itself has a single effective date, and it sits in the future relative to this announcement. Both organizations state that the engineering data group joining the foundation, along with the transfer of its technology assets, takes effect January 1, 2027. The notice puts the organizational change on that future date.",
+      "It helps to separate two kinds of information that machinery carries. One kind is documented ahead of time, before a machine is ever commissioned: the engineering descriptions, the design intent, the structure of how a production system is supposed to work. The engineering data group has served that purpose, giving tools and domains a shared way to exchange that documented information even when those tools come from different vendors or different engineering disciplines.",
+      "One way to see the problem is to imagine the person who only gets involved after the machine has begun running. They can see an operating value, but a value alone does not tell them which part of the machine it describes, how that part is arranged, or what the designer intended it to do. Engineering information supplies context of that kind. The announcement is about keeping that context available, not about making an operating value substitute for a design record.",
+      "The other kind of information is what a machine produces once it is actually running. During operation, a system generates data about its own state, continuously and in real time. The foundation describes its unified architecture as providing standardized information models, meaning, and vendor-independent communication for that operational layer. So one side documents a system before it starts, and the other side carries what the system says about itself while it runs.",
+      "Commissioning is a useful boundary to keep in mind. Before it, a description helps people put a system together and check what is supposed to be there. After it, an operating record can describe what is happening. Those records can be related without being identical. Preserving the relationship would let a person interpret an operating change without confusing it with a change to the original plan. The organizations describe continuity of meaning as a goal, rather than presenting a particular work cell where that goal has already been demonstrated.",
+      "Why would anyone care about aligning those two sides? Because a machine's life does not end at commissioning. It moves into years of use, and eventually into maintenance, long after the engineers who built it have moved on to other projects. If the meaning behind the original engineering information survives that transition intact, the people doing maintenance later have something solid to work from, rather than having to reconstruct intent from whatever operational data happens to be available at the time. The organizations involved say that preserving meaning across that full lifespan, from design and commissioning through to use and maintenance, is part of what motivates this move.",
+      "It is worth being precise about what kind of change this actually is. What has been announced is an organizational one: the engineering data group joining the foundation, and the transfer of its technology assets. That is different from a claim that products built on one standard will now work interchangeably with products built on the other. The announcement does not include any statement about compatibility testing, any named product rollout, or any promise that systems using either standard will automatically interoperate once the organizational change takes effect. The document covers who is joining whom, not what already works together.",
+      "The two organizations note they have cooperated for more than a decade already, which is part of the backdrop to this move rather than something new being introduced by it. The announcement also mentions digital twins, in passing, as one place where a more coherent set of information models could matter, since a digital twin depends on engineering meaning staying consistent across a life of the system. That is offered as a reason the organizations hope this kind of alignment matters, not as a report of a project, a timeline, or a result already achieved.",
+      "The future transfer also puts two different kinds of decisions on different clocks. The organizations have set a date for a change in where the technology assets sit. They have not given listeners a date on which a particular machine or computer program will work differently. A maintenance group still has to distinguish a shared description from the behavior of its installed equipment. That distinction is why the announcement matters to people whose jobs span years of design, operation and repair."
+    ],
+    "audio": null
+  },
+  {
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "what-a-freeway-restriction-can-do-2026-11-23",
