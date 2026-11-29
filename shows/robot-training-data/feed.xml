@@ -10,6 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg</url><title>Robot Training Data</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml</link></image>
 <item>
 <title>A virtual room is only useful to a robot if it behaves like a real one</title>
 <description>July 13, 2026: An MIT research announcement describes creating interactive rooms to give robots more varied training environments.</description>
