@@ -647,6 +647,29 @@
     ]
   },
   {
+    "show": "recovery-machines",
+    "show_name": "Recovery Machines",
+    "key": "when-a-chair-switches-from-wheels-to-tracks-1970-09-22",
+    "lang": "en",
+    "title": "When a Chair Switches from Wheels to Tracks",
+    "description": "A September 1970 patent describes a powered wheelchair with wheels for level ground and adjustable track sections for changes in surface, including the transition to a landing.",
+    "original": "1970-09-22",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/fd/39/6f/063101d52238ee/US3529688.pdf",
+    "paragraphs": [
+      "A patent issued September 22, 1970 describes a powered wheelchair with two ways to meet the ground. It uses wheels for level movement and proposes adjustable track sections for changing surfaces. The patent is not operating advice or evidence of a clinical test.",
+      "A wheel works well on a level floor, but a staircase presents a series of edges rather than one continuous surface. A patent issued September 22, 1970 describes a motorized wheelchair with a set of wheels and another way of making contact beneath them. The second arrangement uses belts that run around rollers, like tracks. The tracks are not fixed at one angle. The proposal lets different parts of their support frames move in relation to one another and to the chair. It is a design for changing what supports the chair, not a study of people using it on a staircase.",
+      "On a level surface, the drawings show a familiar arrangement: large wheels on either side of the seat and smaller supporting rollers toward the front. The patent describes a chair that can use electric power, while the large wheels also have hand rims for manual movement. The track assembly has another position when the wheels carry the load. Its frame is raised, and the tracks need not be the surfaces that move the chair along the floor. The vehicle is not intended to be a tracked machine at all times. The wheels and the tracks are available for different jobs.",
+      "Put the drawings of that wheel mode next to the drawings of the track assembly. Below the chair are two belts, one on each side. Along each side, the rollers are carried by a forward section and a rear section. The two sections meet at a common cross axle. The belt continues over both sections, even though they do not have to lie in a straight line. The patent shows cleats on the outside of the belts and rollers supporting the portion that meets the ground. Those parts give a different contact surface from the small area where an ordinary wheel touches the floor.",
+      "There are two separate adjustments in that assembly. One changes the position of the common axle relative to the chair. That is part of changing whether the wheels or the tracks support the chair. Other adjustments change the angles of the front and rear sections about that axle. The patent describes hydraulic cylinders for those movements. They do not all act as one rigid piece. One section can be at a different angle from the other. The need for those adjustments is easier to see at the edge of a staircase than it is on a flat floor.",
+      "Consider the transition the drawings are meant to explain. While a chair passes between stairs and a landing, part of its supporting structure can be over steps and part of it over a level surface. Setting the whole track at a single angle would not make both parts follow those two surfaces. The inventor describes using the different sections to make contact across that change in shape. The drawings also distinguish the moment when the large wheels can meet the landing again. These are the positions the designer proposed. The patent does not provide a set of verified conditions under which someone could safely use a chair of this design.",
+      "The way the motors send power to the ground is another part of the design. The patent shows a motor on each side and a drive for the large wheels. It also shows belts that can carry power from those motors to the tracks. The assembly changes the tension in that drive when its position changes. In the illustrated arrangement, the track drive belts have slack when the track assembly is raised, and they can transmit motion when it is lowered into its working position. That is a mechanical part of changing modes. The difference is not simply whether the motor is running. It is which set of parts can pass that motion on to the ground.",
+      "The patent's drawing of a chair with moving tracks can suggest a machine that chooses its own path. That is not what the document describes. The user has controls for the movements, and the patent depicts those controls as part of the chair. The hydraulics change the frame positions; they do not read the shape of the stairs or pick a route. The motors provide power; they do not decide when it is safe to move. This is a powered mobility proposal whose mechanical parts can be repositioned by the person using it. An automated stair navigation system would be a different proposal.",
+      "The useful design question is not whether a set of tracks can be attached to a chair. It is how the chair might move between two kinds of ground contact and account for a change in surface on the way. In this proposal, the large wheels, the position of the axle, and the two angled sections all play different roles. The drawing is an account of how the inventor thought those roles could fit together. It is not a claim that the design was tested against other chairs, put into use, or proven safe for particular users. What it gives us is a clear historical example of treating the transition from a floor to steps, and back to a floor, as its own engineering problem."
+    ],
+    "audio": null
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "photoelectric-bottle-shape-1970-09-15",
