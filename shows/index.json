@@ -571,6 +571,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/de004201-ef97-e984-043d-720b4055b203.mp3",
+     "audio_bytes": 2734958,
+     "audio_sha256": "de004201ef97e984043d720b4055b203b4373aa5bf09fc1b56e8bae21acbc6a7",
+     "event_id": "machine-senses-reading-rain-from-a-distance-1970-01-06",
+     "guid": "de004201-ef97-e984-043d-720b4055b203",
+     "locale": "en-us",
+     "source_ids": [
+      "d5147b16a2a8e193ca5b54faf875ca4a0165515c787591c83c19abae455e559c"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/2d/44/fb/dab8f87012f56f/US3487684.pdf"
+    },
+    {
      "audio": "audio/15787707-9fff-500d-370f-92dcc1be84d3.mp3",
      "audio_bytes": 2926802,
      "audio_sha256": "157877079fff500d370f92dcc1be84d3bb602434a7eceba43b78817fc25e575b",
