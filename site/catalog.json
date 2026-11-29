@@ -1120,6 +1120,30 @@
     }
   },
   {
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "how-a-crane-reduces-swing-1970-06-30",
+    "lang": "en",
+    "title": "How a Crane Reduces Swing",
+    "description": "A 1970 crane patent proposes timing two same-direction changes in trolley acceleration half a swing period apart to reduce the sway of a hanging load.",
+    "original": "1970-06-30",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/ce/a7/54/df386277e3fed6/US3517830.pdf",
+    "paragraphs": [
+      "A patent issued June 30, 1970 proposes reducing the swing of a suspended crane load by shaping the trolley’s motion. Rather than asking the driver to time a second movement, the circuit calculates when to repeat the change in acceleration.",
+      "A crane operator can stop the trolley and still have work to do. The steel or timber hanging below may be swinging long after the trolley has stopped. The difficulty is not simply getting the load to the other side of the bridge. It is getting the load to settle there. A patent issued June 30, 1970 proposes a way to change how the crane starts and stops. Divide a change in motion into two parts. Then time the second one so it opposes the swing set up by the first.",
+      "Start with a bridge crane. A trolley moves sideways along the bridge. It carries a lifting device, and the load hangs below it on a cable or chain. The trolley and the load are not fixed together like two parts of one rigid frame. The trolley can begin to move while the load lags behind. The support above then draws the load along. The load can pass underneath and swing to the other side. Even after that first swing it can keep going back and forth unless something takes energy out of the motion or another movement opposes it.",
+      "The proposal uses the timing of that motion. Picture the load swinging from one side to the other and back again. That complete cycle is its period. Half a period puts the load at the opposite phase of the swing. If a change in trolley acceleration starts one swing, the patent calls for an equal change in the same direction half a period later. The changes are in the same direction at the trolley, but the swings they set off are timed to oppose each other. Reversing the trolley for the second change would not be the same idea.",
+      "One drawing shows how that works over a longer trip. The trolley first accelerates to half its intended running speed. After a delay, it accelerates to full speed using a second step of the same kind. That sequence has not eliminated the swing during the first step. The drawing shows why the contributions from the two steps can then oppose each other rather than reinforcing each other. The patent also divides the slowing at the other end of the trip into two coordinated steps. It is using the same principle to bring the load to rest as it used to get it moving.",
+      "A short move needs a different treatment. Imagine tapping the button and letting go before the timed step would normally begin. In the version for short movements, releasing the button makes the trolley start to stop. But the circuit remembers how long the button was held. The timer later calls for another short movement in the same direction, matching the first. The operator does not have to press the button a second time. Instead, the circuit uses the brief command as an instruction it can reproduce at the appropriate point in the load's swing.",
+      "There is a practical question in both versions. How does the mechanism know what delay to use? A longer suspension can make the swing slower. The patent describes taking a setting from the cable drum on the winch. That setting changes the starting voltage on a capacitor. The capacitor then discharges until it reaches a value that makes a relay act. The circuit thus uses the position of the lifting gear to set a delay, rather than assuming the same wait is right for every height of the hook.",
+      "That is not quite the same as measuring the swing of the actual load. The position of its center of gravity can be different for different loads on the same hook. The patent says such a difference can affect the timing. It also describes what may happen when the load is heavy compared with the trolley. It can resist the first motion and help pull the trolley during the next one. That means equal command times need not produce equal motion. The specification discusses matching short travel distances as a possible way to reduce the resulting error.",
+      "The drawings lay out a proposed control arrangement. They do not tell us how many cranes have used it or how much time a crew would save on a real lift. What they show is a change to the relation between a command and the resulting motion. A button can ask the trolley to travel in a direction without requiring the operator to perform each separate movement by hand. The timer takes one part of that work, while the driver still chooses where the crane is to go.",
+      "Think again about the trolley stopped at the end of the bridge. If the crane simply traveled there and braked in one motion, the suspended load could still be swinging. This proposal seeks to leave less of that motion behind by deciding when the acceleration changes should occur. It is not a different hook or a way to fasten the load more tightly to the trolley. It is a way of timing the drive so a second movement can undo some of the swing left by the first. That is the difference between merely stopping the trolley and bringing the load along with it."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "crate-bottle-pallet-transfer-1970-06-30",
