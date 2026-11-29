@@ -4,9 +4,17 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCas
 const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text)x.textContent=text;if(cls)x.className=cls;return x}, link=(href,text,cls)=>Object.assign(el('a',text,cls),{href}), msg=(id,key)=>by(id)?.replaceChildren(el('p',t[key],'muted')), article=a=>B+'/articles/'+a.show+'/'+l+'/'+a.key+'/', find=(hay)=>!query||norm(hay).includes(norm(query));
 try{const p=localStorage.getItem('rr.interface.locale');if(v==='home'&&l==='en'&&p==='es'&&!qs.has('lang')){location.replace(B+'/es/'+location.search+location.hash);return;}if(v==='home'&&l==='es')localStorage.setItem('rr.interface.locale','es')}catch{}
 document.querySelectorAll('[data-locale-choice]').forEach(a=>{if(v!=='article'&&location.search){const dest=new URL(a.href);for(const k of ['show','q','sort','period','topic','date'])if(qs.has(k))dest.searchParams.set(k,qs.get(k));a.href=dest.href}if(location.hash==='#all-stories'&&(v==='home'||v==='news')){const u=new URL(a.href);u.hash=location.hash;a.href=u.href}if(v==='home'&&a.dataset.localeChoice==='en'){const u=new URL(a.href);u.searchParams.set('lang','en');a.href=u.href}a.addEventListener('click',()=>{if(v==='home'||v==='news'){const dest=new URL(a.href), current=new URL(location.href);for(const k of ['sort','period','topic','date']){if(current.searchParams.has(k))dest.searchParams.set(k,current.searchParams.get(k));else dest.searchParams.delete(k)}a.href=dest.href}try{localStorage.setItem('rr.interface.locale',a.dataset.localeChoice)}catch{}})});
-const modes=['trending','hot','new','top'], periods={all:Infinity,week:7,month:30,year:365}, day=864e5;
-const selectedMode=modes.includes(qs.get('sort'))?qs.get('sort'):'front';
-const topWindow=Object.hasOwn(periods,qs.get('period'))?qs.get('period'):'all';
+const modes=['front','trending','hot','new','top'], periods=['all','week','month','year'], day=864e5;
+const pick=(value,allowed,fallback)=>allowed.includes(value)?value:fallback;
+const slugTopics=['all',...Object.keys(window.RR_TOPICS)];
+const facet=(language,mode,period,topic)=>B+(language==='es'?'/es':'')+'/news/by/'+mode+'/'+period+'/'+topic+'/';
+const pathState=/\/news\/by\/([^/]+)\/([^/]+)\/([^/]+)\/?$/.exec(location.pathname);
+const selectedMode=pick(pathState?.[1]||qs.get('sort'),modes,'front');
+const topWindow=pick(pathState?.[2]||qs.get('period'),periods,'all');
+const selectedTopic=pick(pathState?.[3]||qs.get('topic'),slugTopics,'all');
+if(!pathState&&['home','news'].includes(v)&&['sort','period','topic','date'].some(k=>qs.has(k))){
+ location.replace(facet(l,selectedMode,topWindow,selectedTopic));return;
+}
 const activityKey='rr.reading.local.v1', storyID=a=>[a.show,a.lang,a.key].join('/');
 function activity(){try{const data=JSON.parse(localStorage.getItem(activityKey)||'{}');return data&&typeof data==='object'&&!Array.isArray(data)?data:{}}catch{return {}}}
 if(v==='article'&&!document.querySelector('meta[name=robots]')){
@@ -20,55 +28,46 @@ if(v==='article'&&!document.querySelector('meta[name=robots]')){
  }catch{}
 }
 const revision=a=>Date.parse((a.published||'')+'T00:00:00Z')||0;
-function discovery(rows){
- let mode=selectedMode, period=topWindow, topic=Object.hasOwn(window.RR_TOPICS,qs.get('topic'))?qs.get('topic'):'all', basis=qs.get('date')==='original'?'original':'site';
- const topics=by('story-topic'), dates=by('date-basis'), filterBox=by('discovery-filter-toggle');
- if(filterBox&&(period!=='all'||topic!=='all'||basis==='original'))filterBox.open=true;
- const topical={deployments:/\b(?:deployment|deploy(?:ed|s|ing)?|rollout|pilot|dispatch|despliegue|implementaci[oó]n)\b/i,fundraising:/\b(?:fundrais\w*|funding|capital raise|series [a-g]|financiaci[oó]n|levantamiento de capital)\b/i};
- function relevant(a){
-  if(topic==='all')return true;
-  if(window.RR_TOPICS[topic][2].split(' ').includes(a.show))return true;
-  return topical[topic]?.test(a.title+' '+a.description)||false;
- }
- const nav=[...document.querySelectorAll('[data-sort-mode]')], select=by('top-window'), windowBox=by('rank-window'), note=by('discovery-note'), out=by('archive-results');
- if(!out)return;
- function update(){
-  const now=Date.now(), history=activity();
-  document.body.dataset.newsOrder=mode==='front'&&(topic!=='all'||period!=='all'||basis==='original')?'filtered':mode;
-  const start=period==='all'?-Infinity:now-periods[period]*day;
-  const chosen=a=>basis==='original'?(Date.parse(a.original+'T00:00:00Z')||0):revision(a);
-  const recent=rows.filter(a=>relevant(a)&&chosen(a)>=start);
-  const score=a=>{
-   const opens=(Array.isArray(history[storyID(a)])?history[storyID(a)]:[]).filter(n=>typeof n==='number'&&n<=now&&n>=start);
-   const age=Math.max(0,(now-revision(a))/day);
-   if(mode==='top')return opens.length;
-   if(mode==='hot')return opens.reduce((n,x)=>n+1/(1+(now-x)/day),0)/(1+age*.1);
-   if(mode==='trending'){
-    const last=opens.filter(n=>now-n<=2*day).length;
-    const previous=opens.filter(n=>now-n>2*day&&now-n<=8*day).length;
-    return last?Math.max(.01,last-previous/3)/(1+age*.18):0;
-   }return 0;
-  };
-  const sorted=recent.map((a,i)=>({a,i,score:score(a)})).sort((a,b)=>b.score-a.score||chosen(b.a)-chosen(a.a)||a.i-b.i);
-  if(note){note.hidden=mode==='front';note.textContent=mode==='front'?'':t[(mode==='top'?'best':mode)+'_note'];if(mode!=='front'&&mode!=='new'&&!sorted.some(x=>x.score>0))note.append(' '+t.no_activity)}
-  for(const tab of nav){if(tab.dataset.sortMode===mode)tab.setAttribute('aria-current','true');else tab.removeAttribute('aria-current')}
-  windowBox.hidden=false;select.value=period;topics.value=topic;dates.value=basis;
-  out.replaceChildren(...(sorted.length?(v==='home'&&mode==='front'?sorted.slice(0,10):sorted).map(({a})=>makeStory(a,'archive-story')):[el('p',t.no_period,'muted')]));
- }
- function change(next,range){
-  mode=next;period=range;const url=new URL(location.href);if(mode==='front')url.searchParams.delete('sort');else url.searchParams.set('sort',mode);url.hash='';if(period!=='all')url.searchParams.set('period',period);else url.searchParams.delete('period');
-  if(topic!=='all')url.searchParams.set('topic',topic);else url.searchParams.delete('topic');
-  if(basis==='original')url.searchParams.set('date',basis);else url.searchParams.delete('date');
-  if(url.href!==location.href)history.pushState(null,'',url.href);update();
- }
- for(const tab of nav)tab.addEventListener('click',e=>{if(e.button||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;e.preventDefault();tab.dataset.sortMode==='front'?(topic='all',basis='site',change('front','all')):change(tab.dataset.sortMode,period)});
- select.addEventListener('change',()=>change(mode,select.value));
- topics.addEventListener('change',()=>{topic=topics.value;change(mode,period)});
- dates.addEventListener('change',()=>{basis=dates.value;change(mode,period)});
- addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);mode=modes.includes(p.get('sort'))?p.get('sort'):'front';period=Object.hasOwn(periods,p.get('period'))?p.get('period'):'all';topic=Object.hasOwn(window.RR_TOPICS,p.get('topic'))?p.get('topic'):'all';basis=p.get('date')==='original'?'original':'site';update()});
- update();
+const original=a=>Date.parse((a.original||'')+'T00:00:00Z')||0;
+function periodStart(n,period){
+ const d=new Date(n), y=d.getUTCFullYear(), m=d.getUTCMonth(), dayOfMonth=d.getUTCDate();
+ if(period==='year')return Date.UTC(y,0,1);
+ if(period==='month')return Date.UTC(y,m,1);
+ if(period==='week')return Date.UTC(y,m,dayOfMonth-(d.getUTCDay()+6)%7);
+ return -Infinity;
 }
-
+function discovery(rows){
+ const mode=selectedMode, period=topWindow, topic=selectedTopic;
+ const topics=by('story-topic'), select=by('top-window'), note=by('discovery-note'), out=by('archive-results');
+ if(!out)return;
+ const topical={deployments:/\b(?:deployment|deploy(?:ed|s|ing)?|rollout|pilot|dispatch|despliegue|implementaci[oó]n)\b/i,fundraising:/\b(?:fundrais\w*|funding|capital raise|series [a-g]|financiaci[oó]n|levantamiento de capital)\b/i};
+ const relevant=a=>topic==='all'||window.RR_TOPICS[topic][2].split(' ').includes(a.show)||topical[topic]?.test(a.title+' '+a.description);
+ const now=Date.now(), history=activity(), start=periodStart(now,period);
+ document.body.dataset.newsOrder=mode==='front' && pathState ? 'filtered' : mode;
+ const eligible=rows.filter(a=>relevant(a)&&original(a)>=start&&original(a)<=now);
+ const score=a=>{
+  const opens=(Array.isArray(history[storyID(a)])?history[storyID(a)]:[]).filter(n=>typeof n==='number'&&n<=now&&n>=start);
+  const age=Math.max(0,(now-revision(a))/day);
+  if(mode==='top')return opens.length;
+  if(mode==='hot')return opens.reduce((n,x)=>n+1/(1+(now-x)/day),0)/(1+age*.1);
+  if(mode==='trending'){
+   const last=opens.filter(n=>now-n<=2*day).length, previous=opens.filter(n=>now-n>2*day&&now-n<=8*day).length;
+   return last?Math.max(.01,last-previous/3)/(1+age*.18):0;
+  }return 0;
+ };
+ const dateForOrder=mode==='new'?revision:original;
+ const sorted=eligible.map((a,i)=>({a,i,score:score(a)})).sort((a,b)=>b.score-a.score||dateForOrder(b.a)-dateForOrder(a.a)||a.i-b.i);
+ if(note){note.hidden=mode==='front';note.textContent=mode==='front'?'':t[(mode==='top'?'best':mode)+'_note'];if(mode!=='front'&&mode!=='new'&&!sorted.some(x=>x.score>0))note.append(' '+t.no_activity)}
+ for(const tab of document.querySelectorAll('[data-sort-mode]')){
+  const s=tab.dataset.sortMode;
+  if(s===mode)tab.setAttribute('aria-current','true');else tab.removeAttribute('aria-current');
+  if(s==='front'&&!pathState)tab.href=route(v==='home'?'':'news');else tab.href=facet(l,s,period,topic);
+ }
+ const hop=(m,p,k)=>location.assign(facet(l,m,p,k));
+ if(select){select.value=period;select.addEventListener('change',()=>hop(mode,select.value,topic));}
+ if(topics){topics.value=topic;topics.addEventListener('change',()=>hop(mode,period,topics.value));}
+ out.replaceChildren(...(sorted.length?(v==='home'&&mode==='front'?sorted.slice(0,10):sorted).map(({a})=>makeStory(a,'archive-story')):[el('p',t.no_period,'muted')]));
+}
 
 const menu=document.querySelector('.lang-menu');document.addEventListener('click',e=>{if(menu?.open&&!menu.contains(e.target))menu.open=false});menu?.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.querySelector('summary').focus()}});
 if(by('q'))by('q').value=query;
@@ -115,7 +114,8 @@ function makeStory(a,cls){const x=el('article',null,cls);const k=el('p',a.show_n
 const title=el('h3');title.append(link(article(a),a.title));const time=el('time',new Intl.DateTimeFormat(l,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(a.original+'T12:00:00Z')));time.dateTime=a.original;
 const meta=el('div',null,'story-meta');meta.append(el('span','Robot Radio','desk-byline'),el('span','·'),time);if(a.audio)meta.append(el('span','·'),link(article(a)+'#listen',t.listen,'listen-link'));
 const figure=deskArt(a,cls);if(figure)x.append(figure);x.append(k,title,el('p',a.description,'summary'),meta);return x}
-async function stories(){if(!by('story-results'))return;const catalog=await(await load('site/catalog.json')).json();const picked=catalog.filter(a=>a.lang===l&&find(a.title+' '+a.description+' '+a.paragraphs.join(' ')));
+async function stories(){if(!by('story-results')&&!by('archive-results'))return;const catalog=await(await load('site/catalog.json')).json();const picked=catalog.filter(a=>a.lang===l&&find(a.title+' '+a.description+' '+a.paragraphs.join(' ')));
+if(pathState){discovery(picked);return;}
 if(!picked.length){by('all-stories')?.setAttribute('hidden','');return msg('story-results','empty');}
 if(v==='home'||v==='news'){
  const photos=picked.filter(x=>storyPhotos[x.key]).slice(0,3);const front=[...photos,...picked.filter(x=>!photos.includes(x))].slice(0,3);
@@ -136,5 +136,30 @@ if(v==='home'||v==='news'){
  discovery(picked);
 }else by('story-results').replaceChildren(...picked.map(a=>makeStory(a,'story-card')));}
 
-const run=async()=>{try{await stories()}catch{msg('story-results','failed')}try{await shows()}catch{msg('show-results','failed')}};run();
+async function listenEdition(){
+ const out=by('listen-results'),select=by('listen-show'),more=by('listen-more');if(!out||!select)return;
+ const data=(await(await load('site/listen-index.json')).json()).filter(x=>x.lang===l&&safeAudio(x.audio));
+ const menu=Array.from(new Map(data.map(x=>[x.show,x.show_name]))).sort((a,b)=>a[1].localeCompare(b[1],l));
+ for(const [key,value] of menu){const opt=el('option',value);opt.value=key;select.append(opt);}
+ const requested=qs.get('show')||'';if(menu.some(x=>x[0]===requested))select.value=requested;
+ let limit=18;
+ function render(){
+  const filtered=data.filter(x=>!select.value||x.show===select.value);
+  const rows=filtered.slice(0,limit).map(x=>{
+   const box=el('article',null,'listen-entry'), k=el('p',null,'eyebrow'), title=el('h3',x.title);
+   const stamp=el('time',new Intl.DateTimeFormat(l,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(x.date)));stamp.dateTime=x.date;
+   k.append(link(route('shows')+'?show='+x.show,x.show_name),document.createTextNode(' · '),stamp);
+   if(x.duration)k.append(document.createTextNode(' · '+Math.floor(x.duration/60)+':'+String(x.duration%60).padStart(2,'0')));
+   const playerBox=el('section',null,'rr-player'),a=el('audio');a.src=x.audio;a.preload='none';a.controls=true;a.setAttribute('aria-label',t.listen+': '+x.title);
+   a.addEventListener('play',()=>{for(const other of document.querySelectorAll('.listen-entry audio'))if(other!==a)other.pause()});
+   playerBox.append(a,link(x.audio,t.open_audio),document.createTextNode(' · '),link(x.feed,t.feed));box.append(k,title,el('p',x.description,'listen-summary'),playerBox);player(playerBox);
+   return box;
+  });
+  out.replaceChildren(...(rows.length?rows:[el('p',t.no_live,'muted')]));more.hidden=limit>=filtered.length;
+ }
+ select.addEventListener('change',()=>{limit=18;const u=new URL(location.href);if(select.value)u.searchParams.set('show',select.value);else u.searchParams.delete('show');history.replaceState(null,'',u);render()});
+ more.addEventListener('click',()=>{limit+=18;render()});render();
+}
+
+const run=async()=>{try{await stories()}catch{msg('story-results','failed')}try{await shows()}catch{msg('show-results','failed')}try{await listenEdition()}catch{msg('listen-results','failed')}};run();
 })();

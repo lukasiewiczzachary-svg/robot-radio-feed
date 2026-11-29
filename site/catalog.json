@@ -1,5 +1,59 @@
 [
   {
+    "show": "robot-foundation-models",
+    "show_name": "Modelos base para robots",
+    "key": "robbyant-robot-map-memory-2026-11-27",
+    "lang": "es",
+    "title": "Un mapa robótico capaz de corregir su propia memoria",
+    "description": "27 de noviembre de 2026: Robbyant publica modelos de mapeo y navegación que ayudan a los robots a corregir sus mapas y a recordar lugares entre tareas. La empresa informa de resultados en pruebas de referencia, no de un despliegue de flota.",
+    "original": "2026-11-27",
+    "published": "2026-11-29",
+    "source": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167",
+    "paragraphs": [
+      "Un robot puede pasar junto al mismo armario en dos encargos distintos. Si recuerda el primer recorrido, el segundo encargo arranca con un destino prometedor en lugar de una búsqueda desde cero. El armario es un ejemplo ilustrativo, no una demostración comunicada por la empresa. Recordar lugares entre tareas es el problema que Robbyant se propuso abordar el 27 de noviembre con dos modelos de software para el mapeo y la navegación.",
+      "El modelo de mapeo actualiza su representación interna cuando corrige una estimación de posición. En una ruta urbana de algo más de cinco kilómetros, la empresa informó de un error medio de trayectoria de unos 31 metros con su modelo anterior y de menos de cinco metros con el nuevo. Ese es el resultado de una prueba de referencia, no una garantía para otra ruta.",
+      "El modelo de navegación puede usar el mapa almacenado para recuperar lugares y objetos de tareas anteriores. Las pruebas de extremo a extremo de la empresa registraron un acierto de alrededor del 56 por ciento en una prueba de referencia y de en torno al 32 por ciento en un conjunto de datos distinto, construido a partir de escenas captadas por ella misma. La caída recuerda que un robot puede recordar un lugar y, aun así, no conseguir llegar a él.",
+      "Robbyant ha publicado informes técnicos, código y determinados pesos de los modelos. Esos materiales permiten que otros equipos examinen el enfoque. El anuncio no demuestra que una flota pudiera confiar en él a lo largo de un turno normal."
+    ],
+    "audio": null
+  },
+  {
+    "show": "humanoid-dispatch",
+    "show_name": "Crónica humanoide",
+    "key": "volvo-hexagon-ghent-2026-11-26",
+    "lang": "es",
+    "title": "El ensayo humanoide de Volvo arranca con dos utillajes",
+    "description": "Volvo Cars entrena a un humanoide de Hexagon para colocar componentes en utillajes de su planta de Gante antes de un piloto de fábrica previsto.",
+    "original": "2026-11-26",
+    "published": "2026-11-29",
+    "source": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398",
+    "paragraphs": [
+      "Volvo Cars afirma que está entrenando al humanoide AEON, de Hexagon Robotics, en su fábrica de Gante (Bélgica). La primera tarea consiste en colocar con precisión componentes en dos utillajes. Es un entrenamiento de cara a un piloto previsto, aún no un uso en producción.",
+      "La automotriz señala que el equipo recurre al aprendizaje por imitación: se enseña al robot mostrándole cómo se realiza una tarea. La asignación inicial le fija un resultado concreto que evaluar. Volvo no ha comunicado una tasa de éxito en esa asignación, ni una mejora verificada en el rendimiento de la línea, ni una reducción del esfuerzo físico de los trabajadores.",
+      "El robot se desplaza sobre ruedas, no sobre piernas. Volvo lo plantea como un posible complemento de la automatización fija en tareas que exigen mayor flexibilidad. En fases posteriores del entrenamiento, la compañía espera abordar trabajos más exigentes, como manipular más de un componente, moverse por la zona de producción e interactuar con los sistemas automatizados ya existentes.",
+      "La empresa prevé un piloto en la primera mitad de 2027, con el objetivo de llevar los robots a producción a partir de mediados de ese año. La pregunta de fondo es si el robot puede rendir de forma repetible a medida que el trabajo se complica, no solo si logra colocar un componente en una demostración."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-safety-case",
+    "show_name": "El expediente de seguridad",
+    "key": "motional-robotaxi-review-scope-2026-11-19",
+    "lang": "es",
+    "title": "Tres revisiones antes de los viajes sin conductor",
+    "description": "Motional describe una evaluación externa y dos revisiones de preparación con sus socios antes de los viajes comerciales sin conductor previstos en Las Vegas.",
+    "original": "2026-11-19",
+    "published": "2026-11-29",
+    "source": "https://motional.com/news/put-test-motional-completes-independent-and-partner-safety-reviews-advance-driverless",
+    "paragraphs": [
+      "Motional afirma haber completado tres tipos de revisión de seguridad antes de los viajes comerciales sin conductor previstos para sus robotaxis en Las Vegas. Su anuncio del 19 de noviembre de 2026 describe una evaluación externa de TÜV SÜD, una revisión con su socio de vehículos, Hyundai Motor Group, y una revisión aparte con Uber.",
+      "Motional sostiene que TÜV SÜD determinó que su programa de informe de seguridad (safety case) se ajustaba a una buena práctica del sector para la evaluación de este tipo de informes. La compañía añade que el trabajo también examinó la estructura de su informe de seguridad y la evidencia que lo respalda. Eso es más acotado que una conclusión de que todos los aspectos del servicio han sido aprobados o de que ha demostrado un desempeño seguro en operación comercial.",
+      "La revisión con Hyundai abarcó la integración del vehículo y el sistema de conducción automatizada. La revisión con Uber abarcó la operación prevista de la compañía frente a las directrices de seguridad de Uber. Motional indica además que los socios probaron elementos de la experiencia del pasajero, incluido el uso de la aplicación.",
+      "Cada revisión aborda una parte distinta de los argumentos para iniciar el servicio. El anuncio describe la preparación para viajes comerciales sin conductor, no el inicio de esos viajes ni una nueva autorización gubernamental."
+    ],
+    "audio": null
+  },
+  {
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "fort-listing-disclosure-2026-11-16",
@@ -53,6 +107,60 @@
       "On September 24, 2026, Maersk said it had started managing three large PUMA distribution centers in the United States. The warehouses are in Torrance, California; Phoenix, Arizona; and Whitestown, Indiana. All three use AutoStore equipment. The announcement concerns an operating handover, not the opening of three new warehouses.",
       "The company describes a system that brings inventory containers from a storage grid to employees at workstations. People still pick and pack orders there. Maersk says the network serves stores, wholesale customers and online shoppers.",
       "In Torrance, Maersk says it plans to use available capacity to serve other brands starting in 2027. The announcement describes that as a plan. It does not establish that a second brand is already shipping through the site. The change is about who operates existing infrastructure and how that capacity could be shared."
+    ],
+    "audio": null
+  },
+  {
+    "show": "hospital-rounds",
+    "show_name": "Rondas del hospital",
+    "key": "moxi-2-delivery-rollout-2026-08-17",
+    "lang": "es",
+    "title": "Moxi 2.0 y las entregas por los pasillos del hospital",
+    "description": "17 de agosto de 2026: Diligent Robotics afirma que ha comenzado a desplegar la segunda generación de su robot de entregas hospitalarias Moxi.",
+    "original": "2026-08-17",
+    "published": "2026-11-29",
+    "source": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
+    "paragraphs": [
+      "Un robot de entregas en un hospital tiene que compartir los pasillos con personas que ya realizan un trabajo contrarreloj. El 17 de agosto de 2026, Diligent Robotics anunció que había empezado a desplegar la segunda generación de su robot de entregas hospitalarias Moxi. La compañía identificó a tres sistemas de salud entre los centros donde se implanta.",
+      "Entre los cambios figuran nuevas cámaras y sensores, un procesamiento a bordo más rápido y cajones de almacenamiento rediseñados. Diligent afirma que puede aprovechar la experiencia de su flota instalada para mejorar versiones posteriores del software de navegación. Eso es distinto de que un robot hospitalario aprenda un comportamiento nuevo en mitad de una entrega. La empresa señala que el sistema que controla el movimiento se ejecuta en el propio robot.",
+      "El anuncio describe un despliegue, no una comparación controlada entre hospitales o turnos. Una prueba útil para un hospital sería si las entregas llegan cuando el personal las necesita, con qué frecuencia alguien tiene que intervenir y con qué facilidad las personas pueden sortear a un robot en un pasillo concurrido."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Los sentidos de las máquinas",
+    "key": "spiral-blue-forest-lidar-2025-09-29",
+    "lang": "es",
+    "title": "Cartografiar los bosques desde la órbita",
+    "description": "Spiral Blue anuncia una subvención para probar si un sensor satelital puede mejorar la observación de la vegetación bajo la cubierta forestal.",
+    "original": "2025-09-29",
+    "published": "2026-11-29",
+    "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
+    "paragraphs": [
+      "Una imagen de un bosque tomada desde arriba muestra la copa de los árboles. Dice mucho menos sobre la vegetación que hay debajo. Un proyecto liderado desde Sídney se propone comprobar si un sensor láser lo bastante pequeño para un satélite puede ayudar a completar esa parte del cuadro.",
+      "Spiral Blue comunicó el 29 de septiembre de 2025 que había recibido 3 millones de dólares australianos en el marco del programa Cooperative Research Centres Projects de Australia. El proyecto busca usar la telemetría láser y el procesamiento a bordo para recoger observaciones que ayuden a los investigadores a estudiar la biomasa forestal y el combustible de los incendios. Es el anuncio de una subvención, no el informe de una prueba orbital exitosa.",
+      "Un retorno láser puede decir a los investigadores algo sobre la distancia a la superficie en la que rebotó. En un bosque, los retornos desde distintas alturas pueden aportar un contexto que una fotografía cenital no ofrece. Eso podría ayudar a distinguir lo que se ve en lo alto de la copa de las observaciones situadas por debajo. Ahora bien, la ausencia de retorno no prueba que una zona esté despejada.",
+      "Para los equipos forestales, esa distinción importa. Cartografiar la estructura de la vegetación puede ayudar a señalar dónde conviene mirar con más atención, pero un mapa de vegetación por sí solo no permite predecir dónde se iniciará un incendio ni cómo se propagará. El clima y la humedad del combustible también cuentan. De igual modo, las mediciones de la estructura del bosque pueden alimentar las estimaciones de biomasa; no son mediciones directas de carbono.",
+      "Spiral Blue afirma que la tecnología se ha validado en laboratorio. La empresa tiene previsto probarla en la estratosfera en 2026 y en el espacio en 2027. El verdadero punto de referencia del proyecto no es solo si el sensor funciona desde mayor altura, sino si sus observaciones pueden contrastarse con mediciones tomadas sobre el terreno."
+    ],
+    "audio": null
+  },
+  {
+    "show": "aerial-survey-robotics",
+    "show_name": "Cartografía con drones",
+    "key": "orca-research-drones-2024-10-12",
+    "lang": "es",
+    "title": "Cómo reaccionan las orcas cuando un dron de investigación sobrevuela",
+    "description": "Un estudio de 2024 analizó las reacciones visibles a los drones de investigación en dos grupos de orcas y halló pocas en las condiciones estudiadas.",
+    "original": "2024-10-12",
+    "published": "2026-11-29",
+    "source": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf",
+    "paragraphs": [
+      "Un dron puede recoger muestras del aliento de las orcas sin acercar tanto el barco de investigación. Pero la aeronave sigue estando cerca de un animal salvaje. Un estudio publicado en línea en Marine Mammal Science el 12 de octubre de 2024 examinó qué hacían las orcas mientras los investigadores sobrevolaban la zona.",
+      "El equipo revisó imágenes de 35 vuelos sobre orcas residentes del sur y orcas de Bigg. Recogió 19 muestras del aliento y analizó 1.133 segmentos de comportamiento observado de cerca. Esos segmentos no correspondían todos a orcas distintas ni a vuelos separados.",
+      "Dos o más revisores coincidieron en que se producía una respuesta visible en nueve segmentos. Ocho correspondían a orcas que giraban sobre sí mismas sin cambiar de velocidad ni de rumbo. Uno correspondía a una residente del sur que cambiaba de dirección. Un giro puede deberse a otras causas, de modo que no toda respuesta aparente podía atribuirse a la aeronave. El estudio encontró indicios más sólidos de respuestas entre los intentos de muestreo que durante la recogida en sí.",
+      "Los autores señalan que la aeronave permitió al barco de investigación mantenerse más lejos que con la recogida desde la embarcación. El hallazgo es prometedor para la investigación de fauna con permiso, pero no demuestra que no hubiera estrés, ni establece una distancia de vuelo universal, ni autoriza al público a acercarse a las orcas."
     ],
     "audio": null
   },
@@ -198,6 +306,23 @@
   },
   {
     "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "chilton-temperature-testing-1970-05-12",
+    "lang": "es",
+    "title": "Probar la pieza, no toda la cinta",
+    "description": "Una patente de 1970 propone probar pequeños componentes eléctricos a distintas temperaturas sin calentar ni enfriar toda la cinta transportadora.",
+    "original": "1970-05-12",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 12 de mayo de 1970 describe un probador automático de pequeños componentes electrónicos, como los diodos. Cada componente puede someterse a varias condiciones mientras la máquina lo hace avanzar. La idea es calentar o enfriar una pieza concreta durante la prueba, en lugar de modificar la temperatura de toda la cinta.",
+      "El sistema separa el transporte y los contactos de prueba como tareas distintas. El transporte lleva las piezas de una estación a otra. Los contactos eléctricos establecen la conexión necesaria para cada medición. El ejemplo recurre a los diodos, pero la patente describe una forma más general de manipular y probar piezas pequeñas.",
+      "Esa distinción cobra importancia al pensar en una línea que debe clasificar las piezas según sus mediciones, y no solo encaminarlas por tamaño o destino. La patente describe una disposición propuesta y una manera de ordenar el trabajo. No determina cuántas piezas procesaba por hora una fábrica ni que alguna fábrica en concreto la instalara."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "chilton-temperature-testing-1970-05-12",
     "lang": "en",
@@ -217,6 +342,23 @@
       "verified": "2026-11-29T01:56:43.868544+00:00",
       "id": "301e985a-db96-e2c2-dacc-fbc34996256f"
     }
+  },
+  {
+    "show": "recovery-machines",
+    "show_name": "Máquinas para la recuperación",
+    "key": "rancho-wheelchair-controls-1970-03-31",
+    "lang": "es",
+    "title": "Diseñar una silla de ruedas pensando en todo el trayecto",
+    "description": "Un informe de la NASA de 1970 documenta un programa de rehabilitación que concibe la silla de ruedas como una parte más de un trayecto.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true",
+    "paragraphs": [
+      "Un informe del Southwest Research Institute del 31 de marzo de 1970, preparado para la NASA, documenta dos problemas relacionados del programa de transporte de pacientes del Rancho Los Amigos Hospital, en Downey, California. Uno se refería a los mandos manuales para la movilidad motorizada; el otro, a la fuente de alimentación de una silla de ruedas autopropulsada. El hospital presentó ambos problemas el 20 de enero. Las entradas recogen el trabajo hasta el 28 de febrero, no el lanzamiento de un dispositivo.",
+      "La entrada sobre los mandos describe un giro: en lugar de adaptar diseños previos de sillas de ruedas, se pasa a evaluar las necesidades de transporte del paciente antes de desarrollar el equipo. Pone especial énfasis en cómo interactúa la persona con los mandos e identifica la comodidad y la idoneidad como resultados buscados, no como resultados medidos. El programa, en su conjunto, consideraba la relación entre la cama, la silla de ruedas y el automóvil como partes de un mismo trayecto.",
+      "La entrada sobre la alimentación buscaba información de diseño y rendimiento sobre pilas de combustible y celdas de almacenamiento recargables. El informe señala que su equipo revisó la bibliografía de la NASA y remitió los hallazgos al director del programa. También presentó a la NASA descripciones de los problemas para obtener la aprobación de difundirlos entre los centros de investigación. Ninguna de las dos entradas identifica un sistema de alimentación elegido ni informa de resultados de un dispositivo en funcionamiento."
+    ],
+    "audio": null
   },
   {
     "show": "recovery-machines",
@@ -242,6 +384,23 @@
   },
   {
     "show": "warehouse-on-wheels",
+    "show_name": "Almacenes sobre ruedas",
+    "key": "burch-aisle-transfer-cart-1970-03-31",
+    "lang": "es",
+    "title": "Un carro que cambia de pasillo",
+    "description": "Una patente de almacenamiento de 1970 describe un carro de transferencia que lleva de un pasillo a otro un apilador que manipula las cargas.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 31 de marzo de 1970 describe un sistema de almacén en el que un vehículo transporta a otro entre los pasillos de almacenamiento. El apilador se desplaza entre las estanterías, eleva una carga hasta la altura elegida y la introduce en un hueco. El carro de transferencia recorre las entradas de los pasillos y lleva el apilador al pasillo seleccionado.",
+      "Los planos muestran cómo los rieles del carro se encuentran con los del almacén a la entrada de cada pasillo. Ese enlace permite que el apilador entre en un pasillo sin tener que girar atravesando el almacén. El carro cuenta además con estaciones de recepción donde el apilador puede recoger o depositar cargas. La patente describe a un operario que inicia órdenes programadas desde una consola.",
+      "El diseño de Clark Equipment asigna funciones distintas a los dos vehículos: uno llega hasta el interior de las estanterías y el otro se desplaza por delante de ellas. El apilador también puede usar una estación de carga al final de un pasillo sin necesidad del carro. La concesión recoge una disposición para compartirlo entre varios pasillos, no un resultado medido en un almacén en funcionamiento."
+    ],
+    "audio": null
+  },
+  {
+    "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "burch-aisle-transfer-cart-1970-03-31",
     "lang": "en",
@@ -261,6 +420,23 @@
       "verified": "2026-11-29T01:23:40.264835+00:00",
       "id": "31d61640-a59b-3d88-9ace-9c53db17392a"
     }
+  },
+  {
+    "show": "wearable-assistance",
+    "show_name": "Asistencia corporal",
+    "key": "ioffe-artificial-arm-1970-01-27",
+    "lang": "es",
+    "title": "Un solo brazo, dos formas de control",
+    "description": "Una patente estadounidense de 1970 presenta un brazo protésico cuya mano y codo se controlan de maneras distintas.",
+    "original": "1970-01-27",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 27 de enero de 1970 describe un brazo protésico que combina el control eléctrico y el mecánico. Las señales de los músculos del hombro ordenan los movimientos de la mano, mientras que unas varillas mecánicas accionan el codo. La solicitud se presentó en febrero de 1967. La concesión no acredita un primer uso clínico ni verifica una mejora en el uso cotidiano.",
+      "Los inventores distinguen entre abrir y cerrar los dedos y rotar la mano respecto del antebrazo. Su descripción abarca un diseño para el movimiento de los dedos y una disposición que añade una rotación controlada eléctricamente. La señal muscular da la orden al control electrónico; una fuente de alimentación independiente suministra energía al mecanismo motor. El documento analiza también si los movimientos de la mano deberían poder realizarse a la vez o seleccionarse por turnos.",
+      "La patente cita trabajos anteriores sobre prótesis bioeléctricas. Su aportación es una combinación concreta de controles, no el primer uso de señales musculares en una mano protésica. El diseño muestra cómo sus inventores trataron cada movimiento como una decisión independiente sobre esfuerzo, control y energía."
+    ],
+    "audio": null
   },
   {
     "show": "wearable-assistance",
