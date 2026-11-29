@@ -3,7 +3,7 @@
 <channel>
 <title>Robot Training Data</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml</link>
-<description>Real-world data collection, labeling, and provenance</description>
+<description>Robot Training Data covers the examples robots learn from, how those examples are collected, and what makes them useful beyond the setting where they were gathered. Episodes examine human motion turned into training data and a simulated room that must behave enough like a real one to matter. The show asks what gets recorded and labeled, which cases are missed, and whether evaluation reuses conditions the robot already encountered. Coverage links data provenance to the work a trained robot is meant to do, not just to the size of the dataset. It tracks what is missing, too.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>

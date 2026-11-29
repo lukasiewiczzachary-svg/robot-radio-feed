@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>How a Container Changed Cranes at the Dock</title>
-<description>A 1970 port patent divided unloading, transfer and vertical storage among separate machines. The proposal put a deliberate handoff between the ship and the storage building, without documenting a working installation.</description>
+<description>A ship is alongside a dock, and a crane brings a freight container ashore. That gets it off the ship, but it does not get it to its next destination. A United States patent granted on December 1, 1970, describes a terminal where the dockside crane, the equipment moving the container along the dock, and the crane serving a storage building do different jobs. The inventor named on the grant is Robert R. Young, and the assignee is Kaiser Industries Corporation. The proposal is a way to think about what happens in the space between taking a container off a ship and finding it again when it is needed.
+
+Under the arrangement, the carrier crane handles the vessel side. It can unload a container from a carrier or load one aboard. A separate stacker crane serves a vertical storage facility, putting containers into storage and taking them out again. Between those stations, the patent describes conveyor units that move containers along a prescribed path. The important idea is not that the storage crane somehow reaches the vessel. One part of the terminal does not have to perform every move. Each piece of equipment has a defined part of the trip.
+
+Think about those jobs as separate demands on time. The crane beside the ship has work to do while the carrier is present. Handling a stack of containers in a storage building is a different job, where the question may be which location to use or which unit must be brought back first. A transfer station is where the work of one part ends and the next part begins. That is useful only if the next part can accept what arrives. Otherwise a container can stop there and prevent more work upstream, even if the individual machines can operate faster on their own.
+
+The patent calls for the containers to be marshaled in the vertical facility with attention to their previous or eventual locations on the carrier. In ordinary language, that is the problem of sorting them so they can be found and moved when the next operation needs them. Putting a container into a space solves the immediate question of where it can sit. Choosing a storage arrangement is also a question about retrieval. If a certain container must go back to the vessel before others, the location it occupies is not merely spare space. It is part of the plan for moving the freight out again.
+
+A simple way to picture the problem is to imagine two desks receiving and sending out the same stack of numbered folders. One desk receives the folders in an order set by the person bringing them in. The other desk may need them in a different order. The place between them has to be more than a countertop if someone needs to find a particular folder at a particular time. The patent describes the much heavier industrial version of this coordination problem. The folder example is only an analogy, not a description of any equipment in the patent.
+
+The document's drawings and description also connect the terminal with an input and output side away from the ship. That matters because a storage building is not simply the end of the trip. It can sit between several parts of the process, including the vessel side and work elsewhere on the dock. The patent proposes coordinating storing, retrieving, loading, and unloading. It does not give evidence from a working terminal. It records how the inventor intended the pieces to fit, not how long an actual container would spend making the journey.
+
+Read the full article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-port/en/how-a-container-changed-cranes-at-the-dock-1970-12-01/
+Original source: https://patentimages.storage.googleapis.com/6e/d6/f6/55ba40d6958c75/US3543952.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>322</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

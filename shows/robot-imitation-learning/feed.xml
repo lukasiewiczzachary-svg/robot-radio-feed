@@ -3,7 +3,7 @@
 <channel>
 <title>Robot Imitation Learning</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml</link>
-<description>Imitation learning and human demonstrations</description>
+<description>Robot Imitation Learning follows systems that learn to do a task from human examples. Episodes look at an early demonstration watched by a robot arm and at newer research on teaching a machine to pick up objects from a small number of demonstrations. Reporting asks what the demonstration contains, how the robot turns it into motion, and whether the result transfers to an object or setup the robot has not seen. A successful reproduction of one task is evidence about that task, not proof that the system can learn every kind of work. The source matters as much as the result.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>

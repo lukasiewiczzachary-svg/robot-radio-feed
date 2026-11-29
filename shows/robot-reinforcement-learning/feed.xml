@@ -3,7 +3,7 @@
 <channel>
 <title>Robot Reinforcement Learning</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml</link>
-<description>Reinforcement learning and robot trial-and-error</description>
+<description>Robot Reinforcement Learning covers systems that improve through practice and feedback rather than being given every movement in advance. The archive includes a robot learning when to adjust its grasp, with attention to the information it receives as it tries again. Episodes ask what the system is rewarded for, what happened during training, and whether performance was measured on unfamiliar objects or situations. The show keeps progress in a controlled experiment distinct from reliable operation around people, equipment, or changing conditions.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
