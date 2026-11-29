@@ -200,6 +200,23 @@
   },
   {
     "show": "orbit-workshop",
+    "show_name": "Taller orbital",
+    "key": "nasa-crew-logistics-testbed-2024-12-10",
+    "lang": "es",
+    "title": "Dónde pueden ensayar los robots el trabajo dentro de un hábitat",
+    "description": "Un informe de 2024 describe una instalación terrestre para ensayar tareas robóticas en el interior de un hábitat espacial.",
+    "original": "2024-12-10",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf",
+    "paragraphs": [
+      "Un informe de la NASA fechado el 10 de diciembre de 2024 describe un banco de pruebas donde los equipos pueden ensayar tareas robóticas pensadas para el interior de un hábitat, la cabina de un vehículo explorador o el módulo de una estación. La instalación ofrece maquetas físicas, entre ellas escotillas, elementos de almacenamiento y bolsas de carga. También ofrece robots y simulaciones.",
+      "Los equipos pueden trabajar desde un puesto de control separado. El laboratorio permite variar la calidad de la conexión y exponer la prueba a demoras o interrupciones. Una demostración local puede mostrar que la máquina puede mover un objeto correctamente. Una prueba a distancia permite preguntar si el operador aún puede supervisar esa tarea cuando la información llega tarde o no llega.",
+      "El informe describe una instalación terrestre de pruebas. No anuncia que un robot haya completado un trabajo en el espacio. Distingue las simulaciones que ya están disponibles de los trabajos previstos para que el comportamiento simulado se aproxime más al del equipo físico."
+    ],
+    "audio": null
+  },
+  {
+    "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "nasa-crew-logistics-testbed-2024-12-10",
     "lang": "en",
@@ -235,6 +252,23 @@
       "El equipo revisó imágenes de 35 vuelos sobre orcas residentes del sur y orcas de Bigg. Recogió 19 muestras del aliento y analizó 1.133 segmentos de comportamiento observado de cerca. Esos segmentos no correspondían todos a orcas distintas ni a vuelos separados.",
       "Dos o más revisores coincidieron en que se producía una respuesta visible en nueve segmentos. Ocho correspondían a orcas que giraban sobre sí mismas sin cambiar de velocidad ni de rumbo. Uno correspondía a una residente del sur que cambiaba de dirección. Un giro puede deberse a otras causas, de modo que no toda respuesta aparente podía atribuirse a la aeronave. El estudio encontró indicios más sólidos de respuestas entre los intentos de muestreo que durante la recogida en sí.",
       "Los autores señalan que la aeronave permitió al barco de investigación mantenerse más lejos que con la recogida desde la embarcación. El hallazgo es prometedor para la investigación de fauna con permiso, pero no demuestra que no hubiera estrés, ni establece una distancia de vuelo universal, ni autoriza al público a acercarse a las orcas."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "La célula robotizada",
+    "key": "nasa-welding-workcell-host-1986-05-08",
+    "lang": "es",
+    "title": "Una computadora para la soldadura robótica",
+    "description": "Un informe de 1986 describe programas para intercambiar instrucciones entre una computadora y un robot de soldadura.",
+    "original": "1986-05-08",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf",
+    "paragraphs": [
+      "Un informe fechado el 8 de mayo de 1986 documenta programas desarrollados para una computadora de una célula de soldadura robótica. La computadora es un equipo distinto del robot que realiza los movimientos. El informe describe funciones para transferir programas entre ambos y editarlos en la computadora.",
+      "Otras funciones permiten que la computadora de la célula se comunique con un sistema independiente de diseño asistido por computadora. Cada equipo cumple una función: uno apoya el diseño, otro permite preparar y transferir los programas, y el robot ejecuta un programa en la célula.",
+      "El informe también describe el acceso a funciones del robot que podrían servir para futuros trabajos de seguimiento del cordón de soldadura y control. No demuestra que la célula ya realice por sí sola cualquier soldadura. Su aporte concreto es documentar una forma de conectar los equipos existentes."
     ],
     "audio": null
   },
