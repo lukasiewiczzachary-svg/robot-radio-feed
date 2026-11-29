@@ -1917,6 +1917,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/aeb31f85-6e00-576e-a732-f21450255980.mp3",
+     "audio_bytes": 2737884,
+     "audio_sha256": "aeb31f856e00576ea732f214502559800fbb4b138af7bb0fdcc4f4116f73c0b8",
+     "event_id": "the-robot-cell-keeping-yarn-from-piling-into-ridges-1970-01-13",
+     "guid": "aeb31f85-6e00-576e-a732-f21450255980",
+     "locale": "en-us",
+     "source_ids": [
+      "c33ed1d3607a724171fad67daded442f77b57ad4746ea84831aca4abb7de942d"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/f9/e2/b1/7b7755274114fd/US3488938.pdf"
+    },
+    {
      "audio": "audio/c2406384-7095-209f-9b06-63f309062575.mp3",
      "audio_bytes": 2517829,
      "audio_sha256": "c24063847095209f9b0663f3090625750f45ba67417a2430e50fbe037140f51a",
