@@ -1763,6 +1763,30 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "before-the-roughing-tool-touches-a-shoe-1970-07-07",
+    "lang": "en",
+    "title": "Before the Roughing Tool Touches a Shoe",
+    "description": "Robot Radio broadcast for July 7, 1970, examining US3518851: a shoe-roughing machine control that checks whether the clamped shoe and the mounted template agree before the roughing tool is permitted to move.",
+    "original": "1970-07-07",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/05/42/89/82492d7f347075/US3518851.pdf",
+    "paragraphs": [
+      "A patent issued July 7, 1970 describes checking a left or right shoe against the controlling template before the guided roughing tool operates.",
+      "The machine in question performs an irregular operation. A rotating tool moves along the overlasted margin of a shoe bottom, following a path that is not straight and not repeated identically from one shoe to the next. That path comes from a template, a cam-shaped guide mounted on a shaft above the carriage. The tool does not decide where to cut. The template decides, and the tool follows.",
+      "But a shoe is not one shape repeated twice. A left shoe and a right shoe are mirror images, and the margin that must be roughened curves one way on one and the opposite way on the other. The disclosure accounts for this with a single flat template rather than two separate pieces. Turn the template one hundred eighty degrees on its shaft, and the opposite face is presented to the cam followers. One piece of tooling, two orientations, two shoes.",
+      "This is the first of two separate choices described in the patent. The second choice belongs to the shoe itself. Somewhere in the clamping arrangement, a shoe is seated heel-first into a clamp that can itself pivot to two positions, one shown for a left shoe and one, in dotted outline, for a right. Behind that clamp sit a pair of spring-biased plungers, one for each clamp position, each resting against a small valve. The clamp and shoe are already in position when the mechanism distinguishes which side has been presented. That is a separate reading from the one taken at the template shaft.",
+      "So there are two choices made independently of one another. The operator or the machine sets the template to one orientation. The shoe, by its own shape, forces the clamp into one position. Neither choice is told what the other one is.",
+      "It would be reasonable to assume that once a template is in place, guiding the tool through its correct path, the identity of the workpiece no longer matters much. The tool is being steered by the cam, not by its own judgment. But the disclosure treats this as exactly the point at which an error becomes possible rather than impossible. A template set for a right shoe will trace a perfectly smooth, perfectly irregular path across whatever is clamped beneath it, including a left shoe. The motion will be exact. It will simply be exact in the wrong place, cutting past the margin where the sole is meant to cover the roughened leather, or leaving bare an area the sole will not reach. The template's precision does not know which shoe it is tracing. Only the separate identification of the workpiece carries that information forward.",
+      "This is the structural reason the patent gives two sensing means rather than one. A single sensor confirming the template position tells the machine what path the tool will take. It says nothing about whether that path belongs to the object underneath it. The second sensor, reading the shoe's own clamp position, supplies the other half of the comparison. Only together do the two readings establish whether the tool is about to do the right thing to the right object.",
+      "The disclosure sets those two readings against one another through a pneumatic circuit built from the cam-actuated valves already described: one pair on the template shaft, one pair tied to the heel clamp plungers. Each side of the template corresponds to one valve state. Each clamp position corresponds to another. The disclosure puts the two readings together as a check: when the shoe and template do not agree, the machine is not to operate. That condition is about choosing the correct pattern, not about certifying a general safety performance.",
+      "What happens when the pairing is incomplete is stated plainly and without elaboration in the disclosure: the machine is not operable until coincidence is present. The language is deliberately spare. It describes an interlock in terms of its outcome, not its internal wiring beyond the valve arrangement already laid out, and not in terms of what a person ought to do about it. The patent frames this as a safeguard against a particular failure already named in its background: an operator mounting a left shoe while a template remains set for a right, a pairing that would otherwise run to completion and either ruin the upper or overstress the machine.",
+      "The inventors are careful to note that the shoe application is illustrative rather than exclusive. The same logic of paired sensing and withheld operation, they write, could apply to other irregular-pattern work, generating a design on a flat panel, or guiding a blade through stacked material. The shoe is the example chosen for the roughing machine at hand, but the underlying proposal concerns any arrangement where a template steers a tool and a separate check must confirm that the template and the workpiece agree before the cycle is allowed to run."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "how-a-crane-reduces-swing-1970-06-30",
