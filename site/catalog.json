@@ -1135,7 +1135,12 @@
       "A safeguard is built in for when a label fails to transfer at pickup. A vacuum switch senses the drop in suction that occurs when an applicator's face is not covered by a label, and that signal raises a latch that blocks the applicator from following its usual cam path toward the glue roll, so an uncoated, bare applicator does not pick up adhesive with nothing to carry it.",
       "The written description carries the reader through this latch and switch arrangement and the stations feeding into it, laying out the cam tracks, the shafts, and the timed drive connections between them. It stops there, in the mechanism and its safeguards, without extending into any account of articles labeled, speeds reached, or results observed once assembled."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e17b14b5-8724-a0cb-6d82-b4a374ed3989.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T10:44:39.262700+00:00",
+      "id": "e17b14b5-8724-a0cb-6d82-b4a374ed3989"
+    }
   },
   {
     "show": "the-robot-cell",
