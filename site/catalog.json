@@ -1451,6 +1451,29 @@
     ]
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "driverless-transit",
+    "show_name": "Driverless Transit",
+    "key": "a-supplier-for-the-test-vehicle-2021-12-01",
+    "lang": "en",
+    "title": "A Supplier for the Test Vehicle",
+    "description": "Clearpath gained permission to distribute a tool for automated vehicle research. The agreement covers test equipment, not a driverless service.",
+    "original": "2021-12-01",
+    "published": "2021-12-01",
+    "source": "https://clearpathrobotics.com/blog/2021/12/clearpath-announces-partnership-to-accelerate-autonomous-vehicle-development/",
+    "paragraphs": [
+      "Clearpath Robotics says it has obtained the rights to sell and support a vehicle research system from Sygnal Technologies through its component store. The two companies announced the partnership on December 1, 2021, in Waterloo. It offers research teams a way to source a tool for testing automated driving, without implying that the tool can drive a car on its own. That distinction is the clearest way to understand what changed today: access to a component, not the arrival of a finished vehicle.",
+      "The component is what engineers call a drive by wire system. In this context that means a way for a vehicle to receive electronic requests for steering, braking and acceleration. An electronic request is not a decision about the road. It carries a decision from elsewhere in the research system to the part of the vehicle that moves. The system described in the announcement doesn't tell a car which route to take or whether a person is about to step into its path. Those decisions are outside the scope of the gear Clearpath is authorized to distribute.",
+      "Why is the supply of a component news to a research group? A team investigating a question about automated driving needs something consistent to test against. If it has to spend its time creating a new way to connect every development vehicle to the research system, that work can take attention away from the question it came to answer. A component that can be ordered and supported through an existing supplier gives a team a choice: buy and evaluate an available piece, or do that part of the work itself. The announcement does not say which choice is right for every lab.",
+      "Clearpath says its agreement covers sales and support worldwide. The two promises are related but different. A way to purchase research hardware puts the part within reach. A source of support gives a team somewhere to ask what the part was designed to do and where its documented limits are. For researchers, knowing where those limits are can matter as much as the list of features, especially when a system becomes one part of a larger experiment. The statement doesn't identify which vehicles individual customers will use or how many groups will buy the system.",
+      "The agreement also highlights a distinction that can get lost in news about self driving cars: the difference between a research platform and an operating service. A research platform is a place to ask whether an idea works under specific conditions. A service has to demonstrate that it can perform its intended job within a defined set of operating conditions. An announcement about a component is not evidence for that later stage. This one gives no public record of journeys, rider trips or comparative safety results. It names the product, the distribution channel and the audience.",
+      "Research is often easier to compare when teams can describe which parts they kept the same between trials. If a group wants to test two ways of deciding when to slow, for example, it needs a defensible account of what it changed and what it held constant. Otherwise it can be hard to say whether a new result came from the decision process or something else in the vehicle. Identifying the part a researcher can buy does not settle that experimental question. It does let readers distinguish one element of the setup from the full system under study.",
+      "What comes next will depend on what teams do with the equipment. A reader can reasonably ask what kinds of research projects adopt it and what findings those groups share. Adoption alone would not tell us that a research vehicle is ready for everyday roads. Likewise, the existence of electronic controls is not evidence that a vehicle can interpret the environment around it. Those are separate questions requiring separate evidence. Clearpath's announcement leaves them open, as a component distribution announcement should.",
+      "The practical news for a developer on December 1, 2021, is that Clearpath now has authorization to supply this research hardware and its support. For everyone else, it is a reminder to ask what an automated vehicle headline is describing. Is it a part, a study run, or a service people can ride? The partnership belongs in the first category. Knowing which category it is in makes it easier to recognize the next real development when it happens. For now the agreement tells researchers where they can turn for one component, and leaves the performance of future vehicles to be established on its own evidence."
+    ],
+    "audio": null
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "buying-a-ride-to-the-moon-2018-11-29",
