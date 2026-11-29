@@ -1993,6 +1993,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/a3d2e625-2620-f575-6dd4-a5cb82c52bce.mp3",
+     "audio_bytes": 2828581,
+     "audio_sha256": "a3d2e6252620f5756dd4a5cb82c52bceb5d2dd3c7a2fd9cd062517c4423e13df",
+     "event_id": "the-automated-jobsite-when-a-construction-site-changes-between-rounds-2026-11-05",
+     "guid": "a3d2e625-2620-f575-6dd4-a5cb82c52bce",
+     "locale": "en-us",
+     "source_ids": [
+      "a460587eceddf008e1d7c8f84d4bc3c34400286b98657e146a956b924ccf0a4f"
+     ],
+     "source_url": "https://www.kajima.co.jp/news/press/202611/5m1-j.html"
+    },
+    {
      "audio": "audio/0f1202fc-f825-832b-0be7-3ec4b091a766.mp3",
      "audio_bytes": 2564849,
      "audio_sha256": "0f1202fcf825832b0be73ec4b091a766cbd77f53b63649a6b6bedd92f5c032b0",

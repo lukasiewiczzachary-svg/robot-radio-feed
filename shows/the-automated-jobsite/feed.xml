@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg</url><title>The Automated Jobsite</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Construction Site Changes Between Rounds</title>
+<description>A plain language explainer on how autonomous jobsite robots build and update maps across repeated rounds, why onsite processing differs from outside connection dependent systems, and why patrol counts and deployment numbers are not the same thing as safety performance.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>354</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.kajima.co.jp/news/press/202611/5m1-j.html</link>
+<guid isPermaLink="false">a3d2e625-2620-f575-6dd4-a5cb82c52bce</guid>
+<pubDate>Sun, 29 Nov 2026 16:53:37 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a3d2e625-2620-f575-6dd4-a5cb82c52bce.mp3" length="2828581" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a Crane Reduces Swing</title>
 <description>A 1970 crane patent proposes timing two same-direction changes in trolley acceleration half a swing period apart to reduce the sway of a hanging load.</description>
 <itunes:author>Robot Radio</itunes:author>
