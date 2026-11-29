@@ -325,6 +325,18 @@
    "feed": "shows/delivery-by-air/feed.xml",
    "items": [
     {
+     "audio": "audio/db494dc8-4608-00c6-40bd-aa8f70746ca9.mp3",
+     "audio_bytes": 2811654,
+     "audio_sha256": "db494dc8460800c640bdaa8f70746ca966500ad259f2d650c8fc15e0166c60cb",
+     "event_id": "delivery-by-air-vietnam-post-adds-a-drone-leg-to-the-harvest-2026-09-21",
+     "guid": "db494dc8-4608-00c6-40bd-aa8f70746ca9",
+     "locale": "en-us",
+     "source_ids": [
+      "6875ede14ef855dcb36d638196ec82998c59459556ba161b7539bc259b404c12"
+     ],
+     "source_url": "https://vnpost.vn/vi/hoat-dong-nganh/vietnam-post-dua-uav-vao-phuc-vu-nong-nghiep"
+    },
+    {
      "audio": "audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3",
      "audio_bytes": 2122857,
      "audio_sha256": "406ba772e85bfc765fcbc2930d09109184991a06042a4473018f6522cd26d182",
