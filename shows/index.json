@@ -873,6 +873,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/9408e8e8-8133-3518-4013-7251c99917ed.mp3",
+     "audio_bytes": 2615422,
+     "audio_sha256": "9408e8e88133351840137251c99917ed6f6807dcc0c0ffff9b94b2cf98d5af32",
+     "event_id": "pick-pack-sort-when-a-letter-has-to-wait-1970-07-07",
+     "guid": "9408e8e8-8133-3518-4013-7251c99917ed",
+     "locale": "en-us",
+     "source_ids": [
+      "6750a59f960d1b6c2cd2c2a795e68f06c61892f3d17a68a2a2877c3dcb2e2f0f"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/22/d7/3b/8934c11c869171/US3519145.pdf"
+    },
+    {
      "audio": "audio/76cd7690-05d6-d5f5-1fc2-783feca6bf24.mp3",
      "audio_bytes": 2790965,
      "audio_sha256": "76cd769005d6d5f51fc2783feca6bf241d9752e10fdab48a36252d9500dd948f",
