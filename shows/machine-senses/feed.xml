@@ -3,7 +3,7 @@
 <channel>
 <title>Machine Senses</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link>
-<description>Cameras, lidar, radar, and sensor fusion</description>
+<description>Machine Senses follows the cameras, lidar, rangefinders and other instruments that give a robot a view of its surroundings. We look at what each device actually measures, how software turns those measurements into a decision, and which conditions can make that decision less reliable. Episodes move between current applications and the older work behind them, from spotting the shape of a bottle to reading the position of a load. A better laboratory result is not always a better field result. The show is for people who want to understand where a robot’s view comes from and where it breaks down.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,24 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>When a Tool Sends a Signal You Can Feel</title>
-<description>A Radio Robot episode on Machine Senses, dated February 24, 1970, examining a tactile control system for operator-guided machine tools, as described in U.S. patent 3,497,668.</description>
+<description>A U.S. patent granted February 24, 1970 describes giving a machine-tool operator tactile information about the tool’s interaction with a workpiece while the operator watches its position. It describes a feedback concept, not a measured production outcome.
+
+A patent granted this day, number three million four hundred ninety seven thousand six hundred sixty eight, describes a tactile control system for a machine tool operated by a human hand. The proposed feedback is meant for the person operating the tool, not for a machine making a decision on its own. The idea concerns an ordinary civilian machine tool, the kind used to shape a workpiece on a bench, and how an operator comes to know what that tool is doing to the material it touches.
+
+Picture the operator at the machine. He can see the tool. He can see its position against the workpiece, how far it has advanced, how much has been cut away. That part is visual, and it is available to him at a glance. But there is another quantity at work that the eye cannot easily catch, and that is the reaction force, the push back from the workpiece against the tool as material resists being removed.
+
+The patent notes that in many such operations, the workpiece rests on the bench, or the tool's motion is governed automatically, and so the operator does not feel this pressure directly through his hands the way he might if he were holding a hand tool against solid resistance. The connection between hand and workpiece is indirect. The force is there, changing moment to moment, but it does not reach the operator's senses on its own.
+
+So the system proposes to measure that force and hand it to the operator through touch instead of sight. Strain gages are placed on the shank of the tool itself. As the tool bends under load, however slightly, the strain in the shank changes, and that strain is proportional to the stress the tool is under. This gives a conceptual way to measure tool pressure, not by watching the workpiece, but by reading the tiny flex of the tool that is doing the cutting.
+
+That measurement is then converted into a vibratory signal delivered to the operator, with higher frequency standing in for greater pressure. In some arrangements described in the patent, no signal is given at all until the pressure nears a critical level, at which point the vibration begins, acting as a fine warning before any failure of the tool or the operation.
+
+Here is the distinction the patent draws out carefully. The eye, looking at the tool's position, sees where things stand at this instant, a displacement that has already happened. It does not readily sense a rate of change, the way pressure is climbing or falling as the cut proceeds. The tactile signal, by contrast, carries that rate forward in time. Rising pressure, and its speed of rise, hints at how much material will be removed as the process continues, a displacement still to come rather than one already made.
+
+This is why the patent treats the added information as something distinct from the machine's own action. The machine simply advances the tool and cuts. The sensing system is a separate layer laid on top of that action, converting an otherwise invisible internal strain into a stimulus the operator's body can register without looking away from the task in front of him.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-a-tool-sends-a-signal-you-can-feel-1970-02-24/
+Original source: https://patentimages.storage.googleapis.com/f9/52/98/02b56aa19300c1/US3497668.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>356</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +42,26 @@
 </item>
 <item>
 <title>When Light Decides Which Sheet Moves On</title>
-<description>Robot Radio, October twenty, nineteen seventy. Machine Senses looks at a patent for inspecting and sorting sheet materials with photoelectric light. The show explains how a narrow beam crossing a moving web at a shallow angle can tell a normal weave hole apart from a real flaw, so a sorting line knows which sheet to pull.</description>
+<description>A patent issued October 20, 1970 describes shining light at a shallow angle so ordinary openings in a moving sheet can be distinguished from larger holes.
+
+Today we look at a patent for checking sheet material as it runs past a light. Think of paper, thin cloth, or fine mesh moving fast on rollers. The maker wants to catch bad spots, holes that should not be there, or lumps, or creases. He does this without ever touching the sheet.
+
+The method holds a section of the material flat and taut between two rollers. A lamp sends a beam of light across that flat section at a slight slant, not straight down. On the other side, a photocell waits to catch whatever light gets through. If nothing unusual is there, the photocell should see very little light, because the beam is aimed so shallow that it should not pass through the small normal openings in the weave.
+
+Here is the heart of the idea. Many sheet materials are not solid all over. A piece of filter paper or fine cloth has tiny gaps built into it by its own weave or structure. Those gaps are supposed to be there. They are not flaws. But if you shine a light straight through, a photocell cannot easily tell a normal tiny gap from a real defect gap, because both let some light through.
+
+The answer here is the angle. The inventor found that if you tilt the beam low enough, just right for the thickness of the material and the size of its normal openings, the light will not sneak through the small natural gaps at all. It gets blocked by the surrounding solid parts of the sheet, even though the gap itself is open, because the beam is coming in sideways rather than straight on.
+
+A true flaw is different. A real defect hole is bigger than the normal weave gaps. Because it is bigger, the same slanted beam can pass through it even at that shallow angle. So the photocell sees almost nothing during normal passage, then a spike of light the moment a genuine larger hole goes by. That spike is the signal. That spike tells the system something is wrong with this part of the sheet.
+
+The patent gives a simple way to pick the right angle. Take the thickness of the material. Divide it by the size of the largest normal gap in the unblemished sheet. That ratio sets the angle to use. Thicker material allows a wider angle and more light gets through a real defect, so sensitivity goes up. Thinner material needs a narrower angle, and detection gets harder, because there is less material to block the beam in the first place.
+
+Thickness is part of the calculation, not a detail that can be ignored once the light is set. If two sheets have the same usual opening sizes but one is thicker, the patent says the thicker sheet can allow a steeper angle while still blocking light through its ordinary openings. A larger defect can then let more light reach the detector. With very thin tissue, the required angle is much shallower, and the description says that sensitivity suffers. The proposed setting has to suit the particular material, rather than work the same way for every roll.
+
+The same setup catches more than holes. If a lump or a crease passes over one of the rollers, it changes the shape of that flat stretched section of material. That change also shifts how the light travels through at the critical angle. So the same beam and same photocell can pick up a raised spot or a fold, not just a torn or missing bit of material.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-light-decides-which-sheet-moves-on-1970-10-20/
+Original source: https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>331</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +72,22 @@
 </item>
 <item>
 <title>Catching Light from a Moving Tube</title>
-<description>A 1970 optical reader measures moving glass tubes by pairing a timing beam with a circuit that captures and holds the useful peak in transmitted light.</description>
+<description>A patent issued December 1, 1970 describes an instrument that reads through glass tubes without stopping them. A separate timing beam marks each tube and a peak holding circuit gives the meter time to read the useful part of the signal.
+
+A light detector can see a moving glass tube without seeing the part of the tube that matters. The front edge of the opening around the tube lets stray light through. So does the back edge. In between, the curved glass can steer the measuring beam away from the detector. A patent issued December 1, 1970 describes a way to use the brief moment when the tube is centered. It takes the strongest reading in that part of the passage, holds it for a meter, and clears it for the next tube.
+
+The machine brings a succession of glass tubes past the same lamp and detector. The tubes sit upright in a rack. Near the bottom of the rack, openings expose the lower portions of the tubes to the measuring beam. The rack follows a loop past the reading station. That gives each position another turn in front of the same optics instead of giving every tube a lamp and detector of its own. The tubes keep moving through the beam. The challenge is to decide when the detector is seeing the light path through the tube rather than the edges around it.
+
+A glass tube does not behave like a window with flat, parallel faces. When a beam meets the curved part on one side, the walls can bend the light enough that it misses the detector. Near the middle of the tube, the beam meets surfaces that are nearly parallel. In the arrangement shown, the beam then reaches the detector. As the tube moves a little farther, the glass can bend the beam away again. The shape that complicates the reading also helps define a distinct peak near the center.
+
+The patent's drawing of the detector output shows three peaks. The first is stray light as one edge of the rack opening comes into line. The next comes from the centered tube. The last is stray light from the gap at the other edge. Those peaks do not tell the same story. Only the middle one represents the intended path through the glass and its contents. Looking for the largest signal over the entire passage would not tell the instrument whether the beam actually crossed the tube the way the designers intended.
+
+The extra clue comes from a separate light beam. The rack has locating holes as well as the openings used for measurement. A second lamp and detector are set up so that a locating hole gives a pulse when it passes between them. That pulse serves as a timing mark. It brings the peak reading circuit into operation near the part of the passage the designers want. The two beams have distinct duties. One makes the measurement; the other tells the electronics when the rack is in the right position to make it.
+
+That division matters because the timing mark alone is not the reading. The measuring detector still sends a changing signal as the glass moves through its beam. Amplifiers pass the measuring signal to a capacitor during the reading period. As the useful signal rises, the capacitor stores a corresponding voltage. This is the most useful part of the arrangement. The system need not command a meter to look at the exact instant of the peak. The brief peak leaves a voltage the meter can read after that instant has passed.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/catching-light-from-a-moving-tube-1970-12-01/
+Original source: https://patentimages.storage.googleapis.com/c1/ff/51/eb3c81eda17448/US3544225.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>319</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,7 +98,24 @@
 </item>
 <item>
 <title>A Camera That Turns as It Slides</title>
-<description>A 1970 patent describes a film camera that slides on straight tracks and swivels with an adjustable guide, enabling it to keep facing the subject while recording different viewpoints.</description>
+<description>A patent issued March 31, 1970 sets out a camera that turns as it travels along straight tracks. An adjustable guide keeps the lens facing the center of the subject, while a screen shifts relative to the film inside the camera.
+
+Imagine moving a camera from your left to your right while keeping it aimed at a small object on a table. If you only slide the camera sideways, its lens will start pointing past the object. You need to turn the camera a little as you go. A patent issued March 31, 1970 shows a way to couple those two motions. The camera rides on a straight track. A separate guide turns it as the carriage travels, so it can keep facing the center of the scene.
+
+The inventors are interested in making pictures that give a sense of depth. For their design, the camera needs to record the scene from a series of viewpoints. Objects are seen from slightly different directions as the camera moves. Those differences are part of what a picture made for this purpose has to preserve. The proposal is not to move the object to several locations in turn. It is to move the camera while the center of the object remains the point the camera faces.
+
+An older arrangement described in the patent put the camera on a fixed curved path. That path could carry it around the center of the subject. But the curve was chosen for a particular distance. If you wanted to move the subject closer or farther away, the fixed shape of the path limited what you could do. The inventors propose a straight track with an adjustable way of turning the camera. That separates the support that carries the camera from the setting that determines how it points.
+
+Look at the base of the apparatus first. Two straight parallel tracks run along the sides. Rotating screws move the carriage along those tracks. A motor and gears turn the screws together. The camera sits on an upper plate that can rotate relative to the moving support. In other words, the carriage and the camera do not have to point in the same direction. The carriage follows the tracks. The plate allows the camera to turn on top of it.
+
+The guiding rail is another part of the arrangement. A pin attached to the upper plate follows that rail as the carriage moves. The rail can be set at an angle. The distance the pin moves sideways relative to the carriage then changes as the carriage travels along its straight path. The pin is attached to the plate, so that sideways displacement rotates the camera. Set the guide for the required distance and the camera has a different pointing correction without needing a different pair of tracks. The operator has not been asked to steer it by looking through the lens at every step.
+
+There is also movement inside the camera. The patent describes a screen immediately in front of the film. It has a set of narrow cylindrical lenses side by side. The screen can shift relative to the film while the camera travels. The description calls for shifting by the distance of one screen line from one end of the camera's travel to the other. That movement is synchronized with the travel of the camera. The screen mechanism is a separate job from keeping the whole camera aimed at the subject: it concerns how different views are recorded across the film.
+
+This is what makes the order of operations matter. There is the movement of the carriage, which changes the viewpoint. There is the angle of the camera, which keeps the subject in the direction of view. There is the small shift at the film, which accompanies the change in viewpoint. Making any one of those movements does not take care of the other two. The invention puts each on its own mechanical path and coordinates them in the same apparatus.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-camera-that-turns-as-it-slides-1970-03-31/
+Original source: https://patentimages.storage.googleapis.com/4a/4c/f2/c084dceaeab06f/US3503316.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>307</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -58,7 +126,20 @@
 </item>
 <item>
 <title>Reading Rain from a Distance</title>
-<description>A January 1970 patent turns pressure from collected precipitation into an electrical reading a remote station could transmit or record.</description>
+<description>A patent issued January 6, 1970 describes how to measure precipitation at a remote site. It separates the vessel that collects precipitation from the sensor that converts liquid pressure into an electrical reading.
+
+A rain gauge at an isolated site can collect water without anyone standing nearby. Getting the result out of that gauge is a different job. If a person travels to the instrument only occasionally, the total in the vessel cannot tell that person exactly when its contents arrived. A patent issued January 6, 1970 describes a gauge whose reading can be sent to another place. It connects the pressure of liquid in a collecting vessel to a moving electrical part. The electrical part can then give a recorder or a transmitter something to read. What makes it interesting is that the device does not have to serve as the scale that holds up the entire vessel.
+
+The patent begins with the problem of a gauge that is hard to reach. It describes earlier instruments that infer precipitation by weighing a collection vessel. A scale beneath an outdoor vessel can receive forces from more than the water it contains. The patent points to wind pushing on the vessel or its support as an example. The design it proposes is intended to separate the measurement from the job of holding the container in place. Instead of making the support weigh the vessel, it connects the collected liquid to a pressure sensing unit. The vessel and the sensing unit can be mounted separately.
+
+The connection between them is a conduit. It gives the liquid column a path to apply pressure at the sensing unit without making that unit carry the collecting vessel. As the liquid pressure changes, the proposed sensor changes position. In the version the patent describes in most detail, the moving part is a bellows. The bellows is enclosed in a canister and connected to the liquid pressure. As it expands or contracts, it moves a magnetic core that is attached to its far end. That core is lined up with an electrical coil. The important movement at this point is small and local. It takes place inside the sensor, not in the tower or the vessel support.
+
+The coil is comparatively stationary during a reading. The core moves into it or out of it as the bellows changes length. The patent describes an electrical indication that changes with the position of the core. This is the conversion the instrument needs. Changes at the collector become changes in pressure. Pressure gives the bellows something to respond to. The bellows moves the magnetic core. An electrical circuit connected to the coil can use that movement as a signal. The transmitter does not need to make a mechanical connection to the rain vessel. It can take the result from the instrument that has already converted the pressure into an electrical indication.
+
+The choice of signal destination is separate from the choice of sensor. The patent allows for a local indicator, a recorder, or transmitting equipment. In the example of a remote station, the collector and the sensor are mounted on a tower. A cable goes from the sensor to a radio transmitter. The transmitter connects to an antenna, and readings can be sent on command or at intervals. That turns a reading into something that can be obtained without a fresh trip to the gauge for each observation. It does not establish how often a particular station would transmit or how far the signal traveled in service.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/reading-rain-from-a-distance-1970-01-06/
+Original source: https://patentimages.storage.googleapis.com/2d/44/fb/dab8f87012f56f/US3487684.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>342</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -69,7 +150,22 @@
 </item>
 <item>
 <title>How Fillers Get Feedback</title>
-<description>Two patents describe different feedback in factory filling: sensing the liquid level during a fill and weighing packages after filling.</description>
+<description>A patent issued September 8, 1970 describes a way to stop filling at a specified liquid level. An earlier grant dated February 6, 1968 describes measuring filled packages and controlling corrections to a filler. The records distinguish an immediate cutoff from feedback based on finished packages.
+
+A moving line of containers presents a deceptively simple question. How does a machine know when it has put in enough? That question can refer to the container under the nozzle now, or to the behavior of the filler over a run of many containers. A patent issued September 8, 1970 describes a way to answer the first question by detecting a liquid level. A patent from two years earlier describes a system that weighs filled packages and can adjust the machine that filled them. Those are two different kinds of feedback, even though both concern the amount a machine dispenses.
+
+Start with the newer patent. It describes a line in which containers move through a filling machine. A filling head has a nozzle that enters a container during filling and is withdrawn afterward. Inside that nozzle is an air sensing tube. The tube gives the control system a way to recognize a condition inside the container while the product is still flowing. That matters because the design is not simply waiting a set amount of time and hoping each container has reached the intended level when the time is up.
+
+The patent describes what happens at the tube opening. Before the product reaches it, air can pass through. When the product rises high enough to block the opening, the pressure in the tube rises. The control unit uses that change to shut off the product fill valve. The amount of air pressure is not a measurement of the weight of the product. It is a signal that the liquid has reached the position of the tube opening. The nozzle, the tube and the valve together connect a point inside a moving container to the decision to stop that fill.
+
+There is a distinction between the pressure signal and the event it stands for. The machine wants to know whether the product has reached a height. The control responds to a change in air pressure, which the patent ties to that height by placing the tube where the product can reach it. The machine does not need a person watching the bottle or reading a mark. What its control sees is a change in the sensing line. The filling mechanism responds to that change while the container is still being filled.
+
+Now consider the earlier patent. Its device is a checkweigher. A package reaches the scale after it has already been filled. The system is meant to let packages in the accepted weight range pass through. It can divert packages that weigh too little to one path and packages that weigh too much to another. The comparison here is about the weight of a filled article. It is not about whether liquid has reached the height of a tube while a nozzle is in the container.
+
+The earlier patent does not end at sorting. It also describes a connection back to the filler. The complete system can take weight samples periodically and use those results to control a motor that corrects the fill. This is easy to confuse with shutting off the fill valve in the newer patent, but it is a separate action. The container on the checkweigher is finished. A correction made in response to a weight sample is directed back to the filling device. It cannot change how much was already put in the package that supplied the sample.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/how-fillers-get-feedback-1970-09-08/
+Original source: https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>366</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -80,7 +176,14 @@
 </item>
 <item>
 <title>When Print Uses More Than One Font</title>
-<description>A historical radio documentary examining the patent for multifont character recognition, granted February 17, 1970, explaining how pooled electronic mask logic solved the font tolerance problem in optical reading machines.</description>
+<description>Optical character reading machines had long required separate electronic masks for each character variation they could recognize. A large printed numeral two and a small printed two were treated as fundamentally different characters, requiring additional patterns as more variants were included.
+
+The core problem arose from scanning resolution limits. When a character is scanned, its image occupies a grid of elemental areas. At typical resolution, a single printed line spans two to five areas across its width. Designers faced an impossible choice: narrow masks that precisely match one font style but reject any variation, or broad masks that accept variation but fail to recognize thin characters. No single mask design could satisfy both requirements.
+
+The solution uses logical OR gates to pool multiple elemental areas across the character's width. When a single elemental area or five elemental areas show ink, the OR gate produces identical output. This tolerates fonts that vary in size, style, and line thickness using one mask set where older machines required separate masks for each variation. Combined with AND gates for background negation, the design is intended to recognize more than one font with fewer masks and decision logic required.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/multifont-character-reading-1970-02-17/
+Original source: https://patentimages.storage.googleapis.com/10/ae/8d/09043468342b23/US3496542.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>322</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -91,7 +194,14 @@
 </item>
 <item>
 <title>When a Robot Notices Its Guess Was Wrong</title>
-<description>A 1977 report proposes a learning system that compares what a robot expects an action to do with what its sensors report afterward.</description>
+<description>An April 15, 1977 report describes a way for a robot to learn from the gap between an expected result and what its sensors actually report. The designer supplies categories of outcomes for known actions and the patterns that indicate them. The robot can then compare its own expectation with observations made during a task.
+
+The report treats that comparison as useful even when the expected result occurs. A previously unfamiliar pattern can be associated with a known outcome. If the experience does not fit the prediction, the same comparison can help identify an error while a plan is being carried out.
+
+The authors describe a model under implementation, not a completed system proven across real operations. Their argument is that recognizing whether an action worked can give a robot a basis for acquiring knowledge and choosing what to do after a mismatch.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/nasa-error-correction-1977-04-15/
+Original source: https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>289</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -102,7 +212,14 @@
 </item>
 <item>
 <title>What a Bottle’s Shadow Can Tell You</title>
-<description>A 1970 patent puts paired light sensors on either side of the expected edge to check the shape of a rotating bottle.</description>
+<description>A U.S. patent issued September 15, 1970 describes an inspection station that uses the edge of a bottle’s shadow to check its shape. A conveyor brings glassware in single file. At the station, a belt rotates each bottle around its upright axis while a beam of light projects its profile onto an array of sensors.
+
+Each pair of sensors straddles the position of an acceptable edge. As the bottle turns, an edge that moves too far inward or outward can change one of the sensor signals. The distance between the sensors sets the permitted amount of deviation at that point.
+
+The patent shows how that signal could operate an indicator or a reject gate. It is a proposal for gauging external shape, not proof of a production installation or a machine that detects every defect inside a bottle.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/photoelectric-bottle-shape-1970-09-15/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -113,7 +230,16 @@
 </item>
 <item>
 <title>Before a Spacecraft Picks Its Sensors</title>
-<description>A March 1970 report for NASA starts with the observations an unmanned mission would need before choosing instruments.</description>
+<description>A March 11, 1970 contractor report prepared for NASA starts with a question that comes before the choice of a camera or other instrument: What does an unmanned spacecraft need to find out?
+
+North American Rockwell’s study separates broad exploration goals from the knowledge needed to achieve them, then works down to what an instrument would have to observe. The report treats imagery as one possible observation, alongside techniques that measure properties such as the distribution of light across different wavelengths.
+
+To keep the growing list comparable, the researchers describe a standard data sheet and a computer program for compiling the entries into tables. The idea is to connect the reason for an observation to the quantity and quality of information a useful measurement would require.
+
+This report covers the requirements phase. It leaves the evaluation and grouping of candidate instruments for later work. It records how the team is deciding what a useful observation would be, not the results of an instrument test or a flight.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/unmanned-planetary-observations-1970-03-11/
+Original source: https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>257</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -124,7 +250,18 @@
 </item>
 <item>
 <title>Mapping Forests from Orbit</title>
-<description>Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.</description>
+<description>A picture of a forest from above shows the canopy. It tells you less about the vegetation underneath. A Sydney-led project aims to test whether a laser sensor small enough for a satellite can help fill in that part of the picture.
+
+Spiral Blue said on September 29, 2025 that it had received A$3 million under Australia’s Cooperative Research Centres Projects program. The project aims to use laser ranging and onboard processing to collect observations that could help researchers study forest biomass and bushfire fuel. It is a grant announcement, not a report of a successful orbital test.
+
+A laser return can tell researchers something about the distance to the surface it bounced off. In a forest, returns from different heights can add context an overhead photograph does not provide. That could help distinguish what is visible at the top of the canopy from observations below it. A missing return, though, does not prove an area is clear.
+
+For forestry teams, that distinction matters. Mapping vegetation structure may help identify where to look more closely, but a vegetation map alone cannot predict where a fire will start or how it will spread. Weather and fuel moisture matter too. Likewise, measurements of forest structure can inform biomass estimates; they are not direct measurements of carbon.
+
+Spiral Blue says the technology has been validated in the laboratory. The company intends to test it in the stratosphere in 2026 and in space in 2027. The useful benchmark for the project is not just whether the sensor works from higher up, but whether its observations can be checked against measurements on the ground.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/spiral-blue-forest-lidar-2025-09-29/
+Original source: https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>248</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

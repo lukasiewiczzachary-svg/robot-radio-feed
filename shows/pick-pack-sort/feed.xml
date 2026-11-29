@@ -3,7 +3,7 @@
 <channel>
 <title>Pick, Pack, Sort</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml</link>
-<description>Fulfillment, piece-picking, sorting, and palletizing</description>
+<description>Pick, Pack, Sort follows the machines that separate, route and pack objects quickly. The objects may be parcels, pieces of mail, bottles, or small parts that arrive in the wrong orientation. We look at how equipment spots the difference it needs to act on, how it moves an item without damaging it, and how the next stage knows what it has received. Episodes draw on patents, original records and current reports. They distinguish a mechanism shown in a drawing from a machine that can handle a mixed stream of goods all shift. Listen for the decisions behind reliable sorting and handling.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When the Picker and Robot Plan Together</title>
-<description>A University of Missouri research team proposes a coordinated planning model for warehouses where human pickers and mobile transport robots work together, aiming to schedule batching, sequencing, and routing as one connected problem rather than two separate tasks.</description>
+<description>Warehouses that rely on both human pickers and mobile robots often run into a basic coordination problem: the people picking items from shelves and the machines hauling those items away tend to be scheduled as if they belong to two separate operations. Workers get their pick lists. Robots get their routes. The two plans rarely talk to each other, and that gap can leave people waiting on a robot that is still finishing another task, or a robot idling near an empty shelf while a worker is still on the far side of the building.
+
+Researchers at the University of Missouri set out to address that gap directly. Sharan Srinivas and Shitao Yu, publishing in the International Journal of Production Economics, proposed a model that treats order batching, item sequencing, and the routing of both pickers and robots as a single connected planning problem, rather than handling the human side and the robot side independently.
+
+In the arrangement the researchers describe, people remain the ones doing the physical picking. Workers are stationed across different zones of the warehouse, and when an order calls for an item, a human picker pulls it from the shelf and places it onto a waiting mobile robot. The robot itself does not reach onto shelves or select merchandise; its role is to receive items from pickers and carry them onward to a designated drop-off point, where orders can be consolidated for the next stage of fulfillment.
+
+The modeling challenge, as the university describes it, is in how to group orders into batches, decide the order in which items within a batch get picked, and plan routes for both the human workers and the robots so that the two sides meet up efficiently rather than working at cross purposes. Because a single order might include several items scattered across different shelf locations, the sequencing question is not trivial. A picker moving in one direction to collect items in a sensible order needs a robot that can be in the right place at roughly the right time, without requiring either side to simply wait around for the other.
+
+To make that concrete: imagine an order that includes three or four items stored in different aisles. One approach would have a picker working methodically down a single aisle before doubling back for items elsewhere, with a robot following a fixed loop regardless of where the picker actually is. The model proposed by Srinivas and Yu instead treats the picker's path and the robot's path as parts of the same plan, so that the sequence in which items get picked and the route a robot takes toward a drop-off point are determined together. This is an illustration of the kind of problem the model addresses, not a measured outcome from an operating warehouse.
+
+That kind of joint planning is also what separates this proposal from simpler forms of automation already common in warehouses. Conveyor belts and fixed sorting lines move items along a predetermined path with no real decision-making involved. Mobile robots introduce flexibility, since they can be redirected to different pickers or drop-off points as needed, but that flexibility only pays off if there is a planning layer deciding where each robot should go and when. The university's description frames this research as building out that planning layer, using mathematical modeling to work through batching, sequencing, and routing as one coordinated system rather than three separate decisions made in isolation.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-the-picker-and-robot-plan-together-2022-11-29/
+Original source: https://showme.missouri.edu/2022/making-transport-robots-smarter/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>323</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -26,7 +39,22 @@
 </item>
 <item>
 <title>Turning a Paper Edge Into a Reference</title>
-<description>Robot Radio spoken news essay marking the December 29, 1970 grant of patent 3,550,933, covering how the feed mechanism turns a sheet's edge into a stable reference before reading.</description>
+<description>A U.S. patent granted December 29, 1970 describes a way to position the edges of moving documents before a reader. It reports examples for the feeding mechanism, not a commercial deployment.
+
+On this date, the united states granted a patent for document feeding apparatus. The grant date marks when the patent was granted, not when any machine built from it entered service. The description centers on a simple but careful problem: how to take a sheet moving through a feeding path and settle it against a fixed edge so that whatever reads it afterward, whether by optical or magnetic means, encounters the sheet in a known and repeatable position.
+
+The chosen embodiment moves documents one at a time from a stack toward a reading station. A continuously running belt carries each sheet forward to a rotating feed roller. Above that roller sits a loose steel ball, pressed down by its own weight and by differential air pressure, free to ride up its guide as the leading edge of the sheet passes beneath it. The patent separates two things that are easy to confuse: how heavy the ball is, and how hard it presses on the sheet. By letting air pressure do some of the pressing, the design can use a lighter ball while still keeping steady contact with the paper as it moves through.
+
+The patent explains why both of these things matter together. Less moving weight means the ball can start and stop its motion more quickly as a sheet arrives and passes. Continued contact means the ball keeps bearing on the sheet throughout the feed rather than bouncing free of it. The patent reports that a smaller ball assisted by air pressure settled into its working position roughly thirty times sooner than a larger, unassisted ball pressing with the same overall force. This is described strictly as a settling-time comparison within that one described setup. It does not describe how many documents move through the station, nor how accurately any reader interprets what passes beneath it.
+
+A related detail concerns how loosely the ball sits in its guide. Air can escape around it rather than being trapped, and the patent calls this an air bearing, letting the ball rotate with very little restraint as the sheet moves beneath it. The patent also notes an example where lighter paper needed less pressing force than punched card stock to feed properly, pointing to the feeding force being adjustable rather than fixed for every kind of sheet.
+
+The second half of the described process concerns timing and direction. In the preferred geometry, a rear grip holds the sheet during the early part of its travel. Only after that rear grip releases does the sheet receive an angled drive from a string of angled rollers. While the grip is engaged, the sheet moves on a controlled path; once released, the angled rollers push it both forward and sideways, carrying it toward a fixed aligning surface along one edge.
+
+Once the sheet's edge meets that aligning surface, the behavior changes again. The same angled rollers continue turning, but now they slip against the paper rather than driving it sideways, and the sheet's own motion becomes straight rather than angled. The patent describes a final roller that then carries the aligned sheet onward to the reading station, where it can be read optically or magnetically. The sideways phase exists only to bring the edge to the aligning surface; the straight phase exists only after that contact is made, and the patent frames the whole sequence as aligning the sheet's orientation against an edge.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/turning-a-paper-edge-into-a-reference-1970-12-29/
+Original source: https://patentimages.storage.googleapis.com/22/f8/70/7e6fd314cfa659/US3550933.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>350</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -37,7 +65,20 @@
 </item>
 <item>
 <title>Catching the Next Slot</title>
-<description>Robot Radio news segment for September 29, 1970, explaining US Patent 3,531,108, a document stacker and sorter that senses document position against a rotating slotted wheel and corrects timing on the fly.</description>
+<description>On September 29, 1970, the U.S. Patent Office granted a patent for a document sorter that adjusts a moving sheet so it reaches a rotating wheel when a slot is ready. The grant describes the mechanism, not a measured sorting result.
+
+A patent granted today describes a machine for stacking and sorting paper documents, things like cards, printed sheets, and envelopes, as they move along a belt at speed. The heart of the machine is a wheel that spins on a shaft, its rim cut with a ring of curved slots. Each slot forms a pocket with a wide mouth at the wheel's edge, tapering inward. As the wheel turns, these pockets sweep past the incoming stream of documents. When a sheet's leading edge arrives at the right instant, it slides into an open pocket, gets carried partway around with the wheel, and is then peeled off by a fixed stripper blade so it lands neatly on a growing stack.
+
+The trouble the patent sets out to solve is timing. A slotted wheel only has an opening facing the document path for part of each rotation, the arc where a pocket mouth and the gap before it line up with the belt. The rest of the rotation presents solid rim. A sheet fed onto a steadily moving belt will reach the wheel at whatever instant its own travel time dictates, and that instant has no built-in relationship to where the wheel happens to be in its spin. So even though the belt runs at constant speed and the wheel runs at constant speed, a sheet's leading edge can show up exactly when the rim, not a slot, is in front of it. Steady motion on both sides does not guarantee the two steady motions line up with each other.
+
+To catch that mismatch, the patent describes a sensing arrangement built around the wheel itself rather than around the document alone. A light source and a row of small holes near the wheel's shaft let a photocell read off the wheel's rotational position, generating a signal that marks which portion of each turn corresponds to a document being accepted and which portion corresponds to the rim being in the way. A second light beam sits upstream in the document path and marks the instant a sheet's leading edge passes a fixed point. By comparing the two signals, the machine can tell whether a given sheet, if left alone, would arrive at the wheel during the open part of the cycle or the closed part.
+
+When the comparison shows a sheet is headed for the closed part of the cycle, the disclosure calls for a brief, local correction. A set of rollers just ahead of the wheel can be sped up or slowed down for a short stretch of travel, enough to shift the sheet's arrival time by a fraction of the wheel's rotation without needing to touch the wheel's own steady speed or the main belt's steady speed. That short burst of extra or reduced speed is what nudges an otherwise mistimed sheet into the accepting window, so it reaches the slot instead of the rim.
+
+The patent is careful to separate this timing correction from an earlier stage in the document path, an acceleration zone placed before the timing check. That zone speeds a document up relative to the one trailing behind it, opening a gap between sheets. The disclosure treats this purely as spacing, a way to keep documents from crowding each other and to leave room for the timing adjustment to happen without one sheet interfering with the next. Acceleration by itself does nothing to align a sheet with the wheel's rotation; it only makes sure there is enough room between sheets so that the separate timing correction, and the wheel's own slot pattern, have space to work.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/catching-the-next-slot-1970-09-29/
+Original source: https://patentimages.storage.googleapis.com/53/cf/d0/47c056d7592930/US3531108.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>337</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -48,7 +89,20 @@
 </item>
 <item>
 <title>When Two Bottles Get Stuck Together</title>
-<description>Robot Radio broadcast for November 10, 1970, on United States Patent 3,538,991, a continuation-in-part apparatus for arranging and conveying bottles, focused on the disclosed bottle separator that frees accidentally engaged threaded necks before delivery.</description>
+<description>A patent issued November 10, 1970 describes arranging random bottles into timed lanes and separating bottles whose necks lock together.
+
+The patent issued this day describes a feeding apparatus for the packaging industry, built to take articles such as bottles from a hopper where they have been randomly placed and deliver them, one at a time from each of several channels, in an end to end relationship, at predetermined intervals, to a receiving machine or hopper. The filing is a continuation in part of an earlier copending application, filed in May of nineteen sixty seven, which has since issued as its own patent. The new disclosure does not claim to have originated bottle sorting; it builds forward from that earlier arranging and conveying apparatus, adding a specific mechanism for a specific failure.
+
+The failure addressed is this. As bottles travel along the conveyor in single file, particularly plastic bottles with exterior screw threads, two neighboring bottles may temporarily and accidentally join together, the threads of one partly meshing into the threads of the one ahead or behind it. Tapered bottles, the text notes, can wedge against each other in a similar way. Ordinary random loading from the hopper does not by itself cause this; the problem arises downstream, after the vibration mechanism has aligned the bottles into channels and the conveyor belt is carrying them forward in close succession toward the delivery end. It is at that point, with bottles pressed end to end, that accidental thread engagement becomes possible, and if left uncorrected it can jam the machine, with costly slowing or stoppage.
+
+To handle ordinary feeding, the apparatus relies on a retarder and an escapement working together, timed by air cylinders. The retarder uses finger grip assemblies with flexible rubber fingers that project through slots in the adjustable channel side walls, moved inward by a double acting air cylinder and traverse bar to temporarily grip and hold a bottle from the side, then released on reverse actuation. The escapement places flat retarder members in front of the line of bottles in each channel, swung up and out of the way at predetermined intervals by rotation of a shaft driven through a bearing block linkage from another air cylinder, letting a bottle proceed when its moment comes.
+
+Separation of accidentally joined bottles is handled by a distinct device, described as, in effect, a portion of the channel side guide itself. A section of the side wall, called a gate, is cut out and mounted so that it can swing gatelike away from or into the channel on a hinged pivot located toward the delivery end of the apparatus. Multiple gates are tied together by a traversely arranged link connected to round link posts atop each gate, and that link is driven by the output thrust rod of a double acting air cylinder through a pivoted bracket connection.
+
+At predetermined times, the air cylinder extends or retracts, driving the pivoted link, which swings the gates sidewise on their hinges from their resting position into an operative position intruding into the channel. Acting on the bottle still within the gate, this sideways swing pushes that bottle to break away from the bottle immediately behind or ahead of it with which its threads have become accidentally engaged. The text specifies that the gates may swing to one side or the other, since the mirror image of the thread engagement can occur, and that the timing of the separator cylinder is preferably related to the retarder and escapement cylinders so the three operate substantially simultaneously.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-two-bottles-get-stuck-together-1970-11-10/
+Original source: https://patentimages.storage.googleapis.com/d7/5c/db/c4d38c0a13c6e1/US3538991.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>362</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -59,7 +113,24 @@
 </item>
 <item>
 <title>Feeding a Book One Fold at a Time</title>
-<description>Archival Robot Radio segment dated August 4, 1970, covering US Patent 3,522,943, Kermit E. Swanson's signature feeder for a bookbinding gathering machine, assigned to R. R. Donnelley &amp; Sons Company.</description>
+<description>A patent issued August 4, 1970 describes replenishing a book gatherer with an overlapping stream of folded bundles, instead of turning its small working box into a large storage stack.
+
+Today's patent comes from the bindery floor. Its subject is not how to stitch a book, but how to keep the right bundles of folded pages coming to the machine that gathers them. The patent calls each of those bundles a signature.
+
+Before describing the apparatus, it helps to say what a signature means in this setting. A signature, in bookbinding, is not a handwritten name. It is a single folded printed sheet that forms one section of a book, holding several pages at once before the sections are gathered together into a complete volume. A gathering machine assembles a book by moving a long conveyor past a row of supply boxes, one box for each signature, drawing one signature from the bottom of each box in turn so that every station on the conveyor ends up holding one complete set.
+
+The patent explains that gathering machines of this kind must be filled by hand. Helpers take packs of signatures from larger stacks stored on pallets behind the machine and place them into the supply boxes, winding the sheets to separate them, jogging their edges into alignment, and checking index marks printed along the folded edges to be sure each box receives the correct signature. The patent states that large catalogs and metropolitan telephone directories can require anywhere from ninety to one hundred thirty signatures, and that machines built for this kind of work have needed roughly one unskilled helper for every four or five supply boxes.
+
+The apparatus described in the patent begins with a tall reserve stack of signatures, set well above the first conveyor, held in place by a pair of guide plates that keep the trailing edges of the sheets aligned. The patent describes this stack as being several times higher than the supply that the gathering machine's own box could ever hold directly, which is the point of placing it there in the first place.
+
+From that reserve stack, the signatures move onto the first endless conveyor, which is inclined upward in the direction of travel. As the sheets pass beneath a set of metering rollers positioned above the belt, they are released from vertical alignment and allowed to slide forward and down, forming what the patent calls a shingled stream, with the leading edges of the signatures uppermost and their folded edges visible for inspection as they travel.
+
+The patent is specific that the height of this stack, and the depth of the shingled stream it produces, is not interchangeable from one paper stock to the next. Signatures made of relatively heavy coated stock, the patent states, form a shallower stream that occupies a smaller angle against the first conveyor, and for this stock the metering rollers are set close to the belt surface. Signatures made of thinner, uncoated stock, of the kind used for telephone directories, require a stream that stands much more nearly upright and deep against the belt, and for this stock the patent describes raising the metering rollers correspondingly higher, in part to reduce damage to the individual sheets as they pass beneath them.
+
+The shingled stream leaves the first conveyor at its discharge end and is received by a second endless conveyor, whose receiving end overlaps the first so that the stream of signatures is carried onward without disruption. This second conveyor is inclined downward and terminates at the rear of the gathering machine's signature supply box, where it feeds signatures directly onto the top of whatever supply remains there, abutting them against a stop.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/feeding-a-book-one-fold-at-a-time-1970-08-04/
+Original source: https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>383</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -70,7 +141,24 @@
 </item>
 <item>
 <title>How a Collator Remembers a Bad Book</title>
-<description>Robot Radio archival coverage, August 25, 1970: US Patent 3,525,516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.</description>
+<description>A patent issued August 25, 1970 describes keeping the conveyor moving while precisely tracking a defective book until it reaches a rejection point.
+
+Patent number three million five hundred twenty five thousand five hundred sixteen was granted this day to describe a signature collating system, the kind of machine that gathers printed signatures from a row of feeders and assembles them into a complete book before it goes on to binding.
+
+The patent opens by describing how collating lines have long worked. A series of feeders, each holding its own signature, deposits sheets in sequence onto a moving conveyor. A caliper at each feeder measures what passes through, checking for a missing sheet, an extra sheet, or some other delivery fault. In older designs, any single fault detected by any caliper stopped the whole line so an attendant could find and fix the problem by hand.
+
+The inventors propose a different approach, one meant to keep the line running at full speed. Each feeder still gets its own caliper, but instead of halting the machine the moment a fault is caught, the fault is recorded as an electrical pulse and fed into a shift register, a chain of connected memory elements that advances one step every time the conveyor advances one station. Because the register moves in step with the physical book, the pulse representing the fault stays tied to the specific book that caused it as that book continues down the line.
+
+When the marked book reaches a reject station positioned beyond the last feeder, the stored pulse reaches the end of the register and triggers a solenoid that kicks the imperfect book out of the delivery path. The patent is explicit that this ejection happens without any slowdown or stoppage of the conveyor. Other books on the line, undisturbed, continue straight through to binding.
+
+This is presented as a proposed design rather than a report of results from a running installation. The document describes how the mechanism is meant to function, including gate logic and station spacing, without reporting measured production rates or field performance figures.
+
+The patent separately addresses why calipering a finished book at the end of the line, rather than at each feeder, was found unreliable. Paper stock supplied to printers varies in thickness from sheet to sheet, and when several signatures are gathered into one book those small variations accumulate. The patent states that this cumulative thickness variation can exceed the thickness of a single signature, which means a caliper reading taken only at the end of the line cannot reliably tell a genuinely defective book from one that is simply built from thicker or thinner paper. That is the stated reason for putting a caliper at each individual feeder instead.
+
+The design also distinguishes between a single transient fault and a pattern of repeated faults from the same feeder. One isolated malfunction signal from a given caliper results only in that one book being rejected downstream, with the conveyor continuing to run. But the patent describes a second monitoring path built from AND gates that watches for a train of malfunction signals coming from the same feeder's switch in direct succession. In the specific example given in the patent, two malfunction signals in a row from one feeder are treated as a gross malfunction, and that condition trips a relay that cuts power to the drive and stops the entire collating system, rather than simply ejecting another book.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/how-a-collator-remembers-a-bad-book-1970-08-25/
+Original source: https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>353</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -81,7 +169,26 @@
 </item>
 <item>
 <title>A Sorting Machine That Keeps the Wafer Map</title>
-<description>A civil industry Robot Radio archive episode from June eight, nineteen seventy one, describing a patented die sorting system that matches electrical test results to physical semiconductor dice by preserving wafer address through testing, division, and sorting.</description>
+<description>A patent issued June 8, 1971 proposes sorting semiconductor pieces by keeping each one aligned with its recorded electrical test result even after the wafer is broken apart.
+
+A patent issued June 8, 1971 describes a proposed approach to a long standing puzzle in chip making. When a wafer full of tiny devices is tested, each one shows its own strengths and flaws, even though all were meant to come out identical. The question the patent addresses is how to keep track of which result belongs to which physical piece once the wafer is cut apart.
+
+As described, the wafer sits on a table that moves it in small steps along two directions, so a probe can reach every device in turn. A test set, already common in industry, measures each device and reports its characteristics. The proposal is that this data would not simply be written down. Instead it would be turned into light.
+
+According to the patent, an optical head moves together with the wafer as it steps through the grid. Small bulbs, wired to the test set through a power source, would light up in patterns that stand for the test outcome of each device. These patterns would be projected onto photographic film held steady nearby. Because the film does not move while the wafer does, the patent explains, the recorded pattern on film would end up arranged exactly like the grid of devices on the wafer itself.
+
+When testing finishes, the proposal calls for the wafer to be scored with shallow lines between each device, then mounted face down on a flexible sheet coated with adhesive. Bending the wafer along those lines would separate the individual dice from one another. The patent stresses that the adhesive sheet would hold every die in its original place, so breaking the wafer apart would not scramble the arrangement.
+
+The developed film and the divided dice, still held by the adhesive sheet, would then be brought together. The patent describes a mounting station with magnifying viewers, used to line up the film record and the dice side by side on a shared frame. Once aligned, the patent states, a fixed distance in two directions from any die would lead a reader to that same die's test record on the film.
+
+At this point the important thing is not that one kind of record replaces another. It is that the machine has two different things to locate, a small solid part and an image. Keeping both on the same frame lets one motion advance to a different part and its matching patch of film. If the film and the wafer were mounted at different angles, a fixed offset at the first die would not keep the two in step farther across the grid.
+
+With the frame assembled, it would move to a separate sorting instrument. There, a second indexing table would step the frame through its grid, this time under a fixed optical reading head rather than a moving one. The patent describes banks of light sensitive elements that would convert the film's light and dark pattern into electrical signals, using a scheme borrowed from magnetic tape recording where a change between light and dark marks a signal and no change marks its absence.
+
+Those electrical signals, the patent explains, would be held briefly and used to direct a mechanical turret. A row of pickup heads on the turret would each carry a small needle beneath the adhesive sheet, pushing a chosen die upward into a hollow collet that holds it by suction. The turret would then turn to one of several stations arranged around it, releasing the die into a bin or strip reserved for devices sharing the same test outcome.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/a-sorting-machine-that-keeps-the-wafer-map-1971-06-08/
+Original source: https://patentimages.storage.googleapis.com/c5/d2/f3/611bef7daf14cb/US3583561.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>327</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -92,7 +199,24 @@
 </item>
 <item>
 <title>When the Label Meets the Bottle</title>
-<description>A 1970 patent proposes a bottle-labeling machine whose applicators pivot as they travel, changing the way each label makes contact with a moving bottle.</description>
+<description>A patent issued July 28, 1970 proposes a bottle-labeling machine with applicators that pivot as they travel. The compound motion changes how each label approaches and makes contact with a moving article.
+
+A filing from eighteen years earlier, continued and finally granted, describes a labeling machine built around one idea. The applicator that carries the label does not simply swing past the article on a fixed arc. It pivots.
+
+As drawn in the figures, each applicator sits on a slide, and the slide sits on a block mounted to a shaft. A cam track controls the pivot of the block, and a second cam surface controls the slide's reach outward. Near the labeling station, the two motions combine. The applicator leaves its curved path around the central shaft and briefly travels in a straight line, matching the article's own straight line movement on the conveyor. The text describes this geometrically, tracing a perpendicular line through the pivot point as it swings from one side of the central axis to the other while the applicator covers that stretch.
+
+This is proposed design, worked out through cam profiles and linkage described on paper. The document does not report a built machine running at a verified rate. The one number offered, two hundred articles per minute, appears only as an example to explain gear ratios for the feed screw, phrased as what would follow if the machine were set up that way. It is a design target expressed through the mechanism, not a measurement taken from a working line.
+
+The kinematics are laid out in detail: how the pivot angle changes, how the slide advances under spring tension, how the combined path becomes rectilinear for roughly two to three inches. Separate from this are the claimed benefits. The document states that smoothing the applicator's motion in this way should allow higher speeds without excessive wear, and should reduce maintenance costs. Those are objectives stated in the introduction. The geometry that follows is offered as the means toward them, but the document itself does not present wear data or speed trials to confirm the claim. The two threads, the traced motion and the stated savings, are presented separately, one as mechanism and one as intention.
+
+What changes as the applicator enters contact with the article is described precisely. Vacuum, which has held the label flat against the applicator's rubber face since pickup, is broken shortly after the applicator passes the point of initial contact. The label stays pressed to the article under sustained force through the straight line portion of travel, then the applicator pivots away again as it returns to its curved path. A compressible layer backing the label surface is mentioned as helping the initial pressing engagement.
+
+The machine is built around a single source of label supply for each drum, one stack held in a hopper that oscillates in timed relation with the drum's rotation. The hopper's oscillation is linked by cam and shaft to the same drive that turns the applicators, so the terminal label in the stack and the approaching applicator move together for a moment, long enough for the label to be drawn off cleanly. The document states this single supply arrangement is meant to keep the machine simple, compared to designs needing separate feed paths.
+
+On change parts, the applicators are described as flat and separable, bolted to their slides so they can be removed and replaced. The stated purpose is to let an operator fit the machine for a different label size without replacing the larger drum structure underneath, keeping the cost of adapting to a new label format lower than refitting the whole mechanism.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-the-label-meets-the-bottle-1970-07-28/
+Original source: https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>333</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -103,7 +227,24 @@
 </item>
 <item>
 <title>Keeping Newspapers on Course</title>
-<description>A May 1970 design lets a press operator steer a moving stream of folded newspapers by shifting the delivery roller sideways while the conveyor entrance stays fixed.</description>
+<description>A patent issued May 12, 1970 gives press operators a way to steer a conveyor full of folded newspapers. The delivery roller moves sideways to correct drift, but the entry end continues receiving papers from the same place.
+
+The daily paper can leave the folder in good order and still arrive at the stacker crooked. The trouble starts in the stretch of conveyor between the two. A patent issued May 12, 1970 describes a way to move the delivery end of that conveyor sideways while keeping its entry end in place. A press operator can use it to correct the line of overlapping newspapers before they make the turn to the floor above.
+
+Picture the papers coming off the folding machine. Their folded edges run across the conveyor rather than along it, and each paper overlaps the one in front. They move in a continuous stream. The horizontal belts deliver the papers to a vertical conveyor, where wires hold them between opposing runs. The wires carry the papers around a right angle and up to stacking or handling equipment. A little sideways error at the bottom can become a much bigger problem by the time the upstairs machinery tries to take the papers.
+
+The patent points out a nuisance peculiar to a press room. The paper is not necessarily the same load on every run. The number of pages changes with the day or the edition, and that changes the weight of the folded newspaper. The inventor says that this change can send the stream off to one side or the other. If the papers enter the vertical conveyor on the wrong line, they can climb at an angle and end up too far out of alignment to be handled. Then the trouble is no longer just at the conveyor. It can delay the printing operation.
+
+The proposed correction takes place before the climb. Four belts run from the entry roller to the delivery roller in the drawing, although the description does not make the number of belts essential. The roller at the entry end turns freely. The roller at the delivery end is driven by a shaft. The two rollers have parallel axes, and when the machine is centered the belts travel at right angles to them. The novelty is that the driven roller can also slide left or right along its own axis.
+
+The shaft has to keep driving the roller even when the roller slides. The drawing shows keys fitting into slots, so that the shaft and roller turn together while still allowing movement along the length of the shaft. Each belt runs between flanges on its pulley. As the driven roller slides sideways, the flanges take the delivery ends of the belts along with it. The pulley is not being tipped at an angle. Its position changes, and that changes the line the belts take as they approach the handoff.
+
+At the other end, an aligning roller keeps the returning belts in their usual crosswise positions before they reach the entry roller. The belts therefore still meet the folder at the same place. They do not need to run along the same line on the return side that they follow on the delivery side. The return path bends around the aligning roller and a tensioning roller. A spring presses the tensioning roller against the belts. The adjustment can redirect one end of the working run without moving the feeder or sliding both ends together.
+
+The mechanism is operated by a handwheel. A chain connects the wheel to a sprocket with a threaded center. The sprocket turns in its frame but stays in place along its axis. That lets its threads push or pull the shaft that connects to the shifting collar. The collar slides the driven roller without stopping it from turning. The drawing even provides a pointer and a reference mark, so the operator can see which side of the centered position the roller occupies.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/keeping-newspapers-on-course-1970-05-12/
+Original source: https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>336</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -114,7 +255,22 @@
 </item>
 <item>
 <title>When a Letter Has to Wait</title>
-<description>A 1970 patent shows how a letter sorter can accept irregular arrivals, preserve their order and keep each envelope matched with its destination.</description>
+<description>A patent issued July 7, 1970 describes a buffer between an irregular letter feeder and a sorting conveyor that runs at a fixed speed. It lets letters wait while preserving the order of their destination codes.
+
+A letter sorter can keep moving at a steady speed. A person reading addresses cannot be expected to do the same. Some envelopes take longer to read or to enter on a keyboard. Even when a person is ready with the next letter, the moving conveyor may not have an empty pocket available at that instant. A patent issued July 7, 1970 describes a place for letters to wait between those two parts of the system. Waiting is not the entire job. The machine must still remember the right address code for the letter that comes out first.
+
+Start on the side that receives the mail. In the example described in the patent, a feeder presents an envelope to a person who reads the address and enters a code. The feeder sends the envelope on after that work is done. The code can go to temporary storage at the same time. The patent does not describe the accumulator as a machine that decides where an address is. The address has already been turned into a destination code by the time the letter enters it. What the accumulator changes is the timing of the physical delivery.
+
+The next part of the equipment is already in motion. The sorting conveyor carries pockets, and a pocket has to be available before an envelope is released into it. In the example, an empty pocket carries a mark. A reader detects the mark as the pocket passes. That tells the system that there is an opportunity to release a letter. The sorter does not need a person to happen to press a key just as the pocket passes. It can ask for a letter that the accumulator has already received.
+
+The accumulator itself is drawn as two round sets of compartments arranged one above the other. The upper set steps as the feeder delivers letters. Each letter goes into one of its compartments. The lower set steps when the sorter is ready to receive a letter. Its rate is tied to the sorter instead of the feeder. Both sets are part of the same machine, but they do not have to step together. The upper one can accept a letter while the lower one stays in place. The lower one can also discharge a letter while the upper one is idle.
+
+Between the two sets sits a plate that supports the letters in the upper compartments. There is an opening in that plate. When the opening lines up with the appropriate compartments, a letter can pass down into the lower set. The plate is coupled by gears to the two sets of compartments. It changes position in response to their movements. A separate opening below the lower set is arranged above the path of the moving pockets. A compartment in that lower set can bring a letter to the discharge opening when the sorter asks for one.
+
+The patent works through one sequence where letters arrive and the conveyor is not asking for any. The top set can keep stepping, and some letters can move into the lower compartments without leaving the accumulator. Then it works through another sequence where the feeder is idle but empty pockets are passing below. The lower set steps to discharge the waiting letters one at a time. Those are examples in the disclosure, not measured throughput from a postal installation. They show what the designers want the machine to do when its two ends are moving at different times.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-a-letter-has-to-wait-1970-07-07/
+Original source: https://patentimages.storage.googleapis.com/22/d7/3b/8934c11c869171/US3519145.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>327</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -125,7 +281,24 @@
 </item>
 <item>
 <title>A Machine for Bottles and Crates</title>
-<description>A 1970 patent for a pallet loading and unloading machine that uses simultaneous dual transfer hands to load and unload bottles and crates with no empty return trips.</description>
+<description>A United States patent issued June 30, 1970 sets out the machinery in this story. The grant describes a design, not a measurement of performance in a working plant.
+
+A patent issued on June thirty proposes a machine for moving bottles and crates on or off a pallet. The problem named in the grant is that a transfer can carry goods in one direction and come back empty. The proposed layout gives it two different tools, each assigned a different kind of load. The intent is to let one tool do useful work on a movement that would otherwise be a return trip.
+
+The proposed machine aims to fix this by doing two jobs at once. Picture a workspace with three conveyor belts running side by side. The left belt moves bottles. The right belt moves crates or boxes. The middle belt is different - it is a table that goes up and down, and that is where the pallets sit while work happens to them. This middle table has mechanical means to lift and lower it in steps, controlled perhaps by pneumatic cylinders or hydraulic pressure. The table can support pallets, and it can rise or fall to bring different levels of a loaded pallet within reach of the working hands.
+
+Above these three belts, there is a moving arm or carriage that shifts back and forth along a horizontal path. This moving arm has two separate grabbers or hands. One hand is shaped to hold bottles - it has fingers designed to grip and lift individual bottles without harm. The other is shaped to hold crates - it has tongs or prongs that can grip the sides or corners of crates. Here is the new idea: before the carriage travels, the bottle gripper lifts the bottles at the pallet station and then carries them toward the bottle conveyor. At that same moment, the crate hand is picking up an empty crate from somewhere else. So instead of moving empty and coming back full, both hands are working during the move. Work happens in both directions.
+
+Let us trace through what happens when unloading a pallet. A loaded pallet arrives on the middle table - imagine it stacked with five layers of crates, and inside each crate are bottles. The machine is ready to take this pallet apart. The moving arm is off to one side, positioned above the loaded pallet. The bottle hand reaches down into the topmost crate and grabs the bottles from it. Special hardware at the end of the bottle hand, perhaps a small platform or cup that flexes or adjusts, grips the head of each bottle and holds it secure during movement. These bottles come up and out of the crate.
+
+Then the entire arm shifts to the left. As it moves, the bottle hand is still holding the bottles, and it swings over the left conveyor belt. The bottles get set down on that belt, which now starts to move them away - maybe to a cleaning station, or a filling station, or somewhere bottles need to go. The left belt advances one step or one layer's worth of motion. The movement takes time, and during this time, the bottles are being delivered.
+
+While this is happening, the crate hand has been in a different position. When the arm shifted left, the crate hand moved from above to the middle table - to exactly where the bottles just came out. Now it reaches down and grabs that now-empty crate and lifts it up and away. Its tongs or fingers secure the frame of the crate firmly.
+
+The arm moves back to the right. The crate hand still holding the empty crate swings out over the right conveyor belt, and the empty crate is set down. That belt moves it away too. The right belt advances. Meanwhile, the table in the middle where the pallet sits has risen up by one step, by mechanical command. This brings the second layer of the loaded pallet into reach of the bottle hand.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/crate-bottle-pallet-transfer-1970-06-30/
+Original source: https://patentimages.storage.googleapis.com/76/40/ba/77c466798f3c6c/US3517831.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>349</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -136,7 +309,14 @@
 </item>
 <item>
 <title>One Sheet at a Time</title>
-<description>An April 1970 patent describes a document feeder that starts with more grip, then gradually lets go so the next sheet stays put.</description>
+<description>A U.S. patent issued April 14, 1970 describes a mechanism for taking individual sheets, cards, letters or booklets from a stack. The example takes the bottom document and moves it edgewise across a support plate. The rollers sit below the surface rather than riding on top of the stack.
+
+Synchronized wheels carry high-friction shoes that project through openings in the plate. Several shoes make contact together at the start, when the document needs the most pull. Shoes drop out of contact in sequence as the document advances, reducing the feeding force.
+
+The proposed timing is meant to finish one feed before starting the next, even though the wheels keep turning. The patent explains the design and the problems it is meant to solve. It does not establish a production speed or a measured rate of double feeding.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/document-feeding-1970-04-14/
+Original source: https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>267</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -147,7 +327,14 @@
 </item>
 <item>
 <title>Test the Part, Not the Conveyor</title>
-<description>A 1970 patent proposes testing small electrical components at different temperatures without heating or cooling the whole conveyor.</description>
+<description>A U.S. patent issued May 12, 1970 describes an automatic tester for small electronic components such as diodes. A component can be tested under several conditions as the machine carries it forward. The idea is to heat or cool an individual part while it is being tested rather than make the whole conveyor change temperature.
+
+The system lays out transport and test contacts as different jobs. The transport advances parts through stations. Electrical contacts make the connection needed for a measurement. The example uses diodes, but the patent describes a way of handling and testing small parts more generally.
+
+That difference matters when looking at a line that has to sort parts based on measurements, rather than merely route them by size or destination. The patent describes a proposed arrangement and a way to order the work. It does not establish how many parts a factory processed per hour or that any particular factory installed it.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/chilton-temperature-testing-1970-05-12/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>279</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -158,7 +345,14 @@
 </item>
 <item>
 <title>Putting a Part Right Side Up</title>
-<description>A March 31, 1970 patent describes a transfer machine that checks whether a part is upside down, then aligns it for the next station.</description>
+<description>A part arriving upside down needs a different correction from one that is right side up but turned the wrong way. George Devol’s March 31, 1970 patent describes a transfer apparatus that treats those as separate problems.
+
+The machine in the patent picks up an item and brings it to a station that checks which side is up. It can send an inverted item through a holder that turns it over, then pick it up again. A separate station deals with angular alignment so the item can be delivered in a specified position.
+
+That is a more selective handoff than a conveyor that turns every item the same way. The patent describes the arrangement and the decisions it is meant to make. It does not show that it can recognize arbitrary parts, report how often the transfer succeeds, or establish that a factory used it.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/devol-right-side-up-1970-03-31/
+Original source: https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>244</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

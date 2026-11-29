@@ -3,7 +3,7 @@
 <channel>
 <title>Wearable Assistance</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml</link>
-<description>Prosthetics, orthotics, and powered exosuits</description>
+<description>Wearable Assistance follows devices people wear or use to support movement, from prostheses and orthoses to powered assistance. We look at what the device is meant to help with, where it transfers force, what control a person keeps, and how a design accounts for fit and comfort. Archival patents and research can explain how a mechanism was intended to work; testing and clinical evidence answer different questions. We make those limits clear and avoid turning a prototype into a promise. The show is for people who want to understand the engineering behind devices intended to help someone move.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>An Industrial Wearable Earns an Award</title>
-<description>Frost and Sullivan recognized Sarcos Robotics for an industrial wearable still in development. The award announcement did not report a shipment.</description>
+<description>An award for a company developing a powered industrial suit is not the same thing as a production release. On December 1, 2020, Frost and Sullivan gave its Company of the Year award to Sarcos Robotics after looking at the North American market for dexterous robots and exoskeletons. Its announcement centered on the Guardian XO, a full-body wearable machine for industrial work. The release referred to an alpha version already unveiled and said commercial availability was expected in 2021. It did not say the suit was shipping.
+
+An exoskeleton is a different proposition from a robot that can work its way through a fixed series of movements without a person. The person wearing the suit is still there: seeing what needs to be moved, deciding where it should go, and doing the parts of the job that call for judgment. The powered equipment is intended to assist the physical work. In civilian factories and warehouses, that distinction is why the concept attracts attention. Some tasks change from one object or position to the next. The appeal is assistance that can go with the person when the task itself is not fixed.
+
+Frost and Sullivan, which gave the award, described a battery-powered machine and promoted its potential to support physically demanding work. The research firm's announcement is evidence of what it recognized and what it expected. It is not a side-by-side study of workplaces with and without the suit. A reader weighing the story should separate the qualities highlighted by the award from evidence that those qualities held up during a real shift. That distinction matters more than any individual claim in an award announcement.
+
+Consider two different questions a warehouse manager might ask. First, can the wearable help a person with the specific movement required at a station? Second, does its use improve the whole process once the person has to walk, stop, set down one object, adjust position, and start again? A single movement and a complete job are different units of work. An advantage in one could matter a great deal or very little to the other. The announcement points to the kinds of places where such questions might be worth testing; it does not answer those questions.
+
+The same caution applies to injury claims. Reducing the effort associated with a movement and reducing injuries across a workforce are not interchangeable outcomes. A serious evaluation of the latter would need to consider how long people use the equipment, which jobs they do with it, what other changes happened at the same time, and what was recorded. Describing that evidence is not advice about how to use the device. It is a way to recognize why a design aspiration, a favorable review, and a measured change at work should be reported separately.
+
+Facility teams would also have practical questions that an award cannot resolve. Who would maintain a suit between shifts? What is the procedure when a unit is unavailable? How do workers and supervisors find out when the equipment is appropriate to a job and when an existing aid is more suitable? The answers would depend on the task and the workplace. At this stage, they are sensible questions to bring to a pilot discussion, not claims about the device or its performance. The award does not name an operating site that supplies those answers.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/an-industrial-wearable-earns-an-award-2020-12-01/
+Original source: https://www.prnewswire.com/news-releases/sarcos-robotics-named-company-of-the-year-by-frost--sullivan-for-its-potential-to-set-new-standards-of-productivity-and-safety-for-industrial-workforce-of-the-future-301179287.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>322</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,24 @@
 </item>
 <item>
 <title>Why a Steep Slope Changes the Job of a Wearable Robot</title>
-<description>Robot Radio script for November 29 2017 covering the public showcase of a forestry wearable power assist prototype at a Tokyo robotics exhibition, focused on how uphill and downhill walking demand different kinds of assistance, why the company reported numbers describe output rather than proven safety, and why sensing posture is not the same as replacing a worker's judgment.</description>
+<description>On November 29, 2017, Panasonic reported the first exhibition of ATOUN’s TABITO-03 forestry prototype in Tokyo. The same powered suit was designed to assist a step uphill and resist knee movement on the way downhill.
+
+At a robotics exhibition in Tokyo this week, a public research booth gave visitors their first look at a wearable power assist suit built with forestry work in mind. It was not sitting on a sales floor. It was sitting in a research corner, presented as a prototype still being shaped by an ongoing development effort rather than something ready to walk out the door with a buyer.
+
+The pitch behind the device is simple to state and harder to deliver. Forest workers spend long hours moving across uneven, sloped ground, often carrying tools or materials, and the physical toll of that terrain adds up across a shift. A wearable structure built around the hips and knees aims to take some of that toll off the body by adding power exactly where walking demands it.
+
+What stood out in the showcase was the attention paid to the difference between walking uphill and walking downhill. Those are not mirror images of the same motion. Climbing asks the legs to generate lift, pushing the body upward against gravity with each step. Descending asks the legs to do something closer to the opposite, absorbing and controlling the body's downward momentum so a step does not turn into a stumble.
+
+Because those two demands are so different, the exhibitor described assistance that is not a single constant push. Going uphill, the design is meant to help carry the leg through the lifting part of a step. Going downhill, the intent is to apply resistance at the knee, giving a measure of checked movement rather than added lift. The underlying idea is that a wearable assist has to change its behavior depending on which way the ground is sloping, not simply add strength in one direction.
+
+To do that kind of switching, the suit relies on sensors placed underfoot to read pressure and sensors at the joints to read angle. Together those readings are meant to let onboard systems infer posture, broadly where the body is in a step and which direction the slope is pulling it, and time the motor assistance to match. Four motors, one at each hip side and one at each knee, were described as the units doing the physical work once that timing decision is made.
+
+The numbers released alongside the showcase describe battery life of roughly three hours and a reduction in muscular load reported at up to seventeen percent. Those are figures the exhibitor is putting forward about its own prototype. A reported load reduction is a measured quantity, not a safety claim, and the distance between the two matters. A suit that measurably eases muscular effort in testing is not the same thing as a suit proven to make a given task safer in the varied, unpredictable conditions of actual forest terrain.
+
+That gap is also why development status deserves its own mention, separate from the technology itself. The announcement tied to this showcase is around a consortium effort, and the stated target for commercial viability sits years out, not a release date on a shelf. A booth appearance at a trade exhibition is a milestone in a longer development arc. It is evidence of progress, not evidence of a product that workers are currently wearing on the job.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29/
+Original source: https://news.panasonic.com/global/topics/5160</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>338</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +66,26 @@
 </item>
 <item>
 <title>The Joint Above the Elbow</title>
-<description>Robot Radio recounts a September 1, 1970 patent for a prosthetic arm with a rotating upper-arm bearing, separate elbow and rotation locks, and a cable-actuated grasp driven by shoulder-muscle movement.</description>
+<description>A patent issued September 1, 1970 describes a body-powered prosthetic arm that can turn above the elbow. It treats orientation, elbow flexion and grasp as distinct tasks.
+
+The patent issued on this date describes an artificial arm built in three jointed sections: an upper arm worn against the stump, a forearm, and a terminal grasping piece at the end. The drawings separate the motions of turning the upper arm, bending the elbow, and opening the grasp, rather than treating any one of them as a substitute for the others.
+
+The shell of the upper arm has an upper and a lower part. Those parts are joined by a bearing made of two plates, so the lower assembly can turn relative to the upper part. This turning is what the document calls humeral rotation, meaning the facing direction of the lower assembly, and with it the forearm and hand, can be swung around while the upper part stays fixed against the body.
+
+This rotating motion is distinct from the bending of the elbow. The elbow joint connects the lower part of the upper arm to the forearm and allows the forearm to flex toward or away from the upper arm, changing what the document calls the angle of flexion. The document is careful to present rotation at the bearing above the elbow and bending at the elbow as two separate ranges of motion, each needing its own locking hardware.
+
+At the far end of the forearm sits the terminal device, shown in the drawings as a hook-style fitting, though the patent notes that a hand-shaped fitting or other grasping piece could be substituted without changing how the arm works. The terminal device has a fixed member and a moving member that a spring pushes together by default, so the resting state of the grasp is closed rather than open.
+
+The two plates that form the rotating joint turn against each other on a bearing built from matching circular channels packed with ball bearings, with a center axle holding the assembly together. Built into this same joint is a separate latch, described as engaging a sequence of positions set around the plate, so that once the lower plate is turned to a chosen facing direction it can be held there rather than drifting back.
+
+The elbow has its own latch as well, described as a row of detents arranged in the plane in which the forearm swings, paired with a catch that can be released and reset. This lock is described separately from the rotation lock at the upper plates, meaning the arm can be fixed at a chosen elbow angle without affecting whatever facing direction the lower assembly has already been turned to.
+
+Opening the terminal device is handled through a cable, separate again from either lock. The cable runs from the grasping piece up through the forearm, along the outside of the upper arm, and back to a strap connected to the harness worn across the shoulders. The document states that this strap is positioned so that a movement of the shoulder blade draws the cable taut, which pulls against the spring and separates the two members of the terminal device, opening the grasp. Releasing that shoulder movement lets the spring push the members closed again.
+
+A like arrangement is described for the elbow latch, with its own cable and its own shoulder strap, so that engaging or releasing the elbow's locked position is likewise tied to a particular body movement rather than to a hand control.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/the-joint-above-the-elbow-1970-09-01/
+Original source: https://patentimages.storage.googleapis.com/54/cb/0c/b357e8a62bab7f/US3526007.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>325</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,7 +96,14 @@
 </item>
 <item>
 <title>An Artificial Leg That Changes With the Step</title>
-<description>A 1970 patent proposes using weight on the heel to change how the knee and ankle of an artificial leg can move.</description>
+<description>A U.S. patent issued December 15, 1970 proposes an artificial leg whose knee and ankle can shift between two states as the wearer puts weight on the heel and takes it away. A rod inside the lower leg links what happens at the heel to what happens at the knee. The design is mechanical.
+
+In one position, the heel holds the rod where it can engage a socket at the knee, restraining movement at both joints. In the other position, the heel allows the rod to move out of the socket, so the joints can articulate. The interesting part is not a new kind of motor but the use of the step itself as a signal.
+
+The grant describes a proposed mechanism and how its parts are meant to work. It does not establish how the design performed for wearers or across different walking conditions.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/weight-responsive-artificial-leg-1970-12-15/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>240</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

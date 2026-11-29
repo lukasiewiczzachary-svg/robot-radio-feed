@@ -3,7 +3,7 @@
 <channel>
 <title>Agricultural Robotics</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link>
-<description>Agricultural robots, precision weeding, and harvest automation</description>
+<description>Agricultural Robotics covers machines built for fields, orchards and harvest jobs. We follow what makes a farm different from a factory: plants vary within a row, soil and weather change, and the right moment to act may be brief. Episodes look at how equipment identifies what it should pick, thin or move; how it handles what it must leave alone; and what a prototype or pilot can actually show. The show brings together archival designs and current trials. It is for growers, operators and engineers who want to know which part of a farm task a machine can take on, and under what conditions.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>From Vineyard Pilot to First Customer</title>
-<description>Monarch announced the first commercial batch of its electric, driver-optional tractor. NVIDIA named Constellation Brands as the initial customer and described the onboard computing.</description>
+<description>An electric tractor designed to work with or without a driver is moving out of pilot testing and into its first commercial batch. In its December 1, 2022 launch video, Monarch Tractor introduced the MK-V as a commercially available machine. NVIDIA, the supplier of its onboard computing platform, reported the same day that the first of six Founder Series tractors were coming off Monarch's production line in Livermore, California. It identified Constellation Brands as the first customer expected to receive the keys at the launch event.
+
+That makes this a story about a manufacturer's move into production, not a report on what the tractors achieved after a season on a farm. Announcing a customer helps set it apart from an exhibition of a prototype. It still leaves practical questions unanswered: how the tractors will fit into a working farm, which tasks operators will choose to automate, and whether results observed later can be generalized. The two launch accounts do not answer those questions.
+
+The immediate history at this point was not the same as the commercial announcement. NVIDIA said Monarch had introduced pilot test tractors at Wente Vineyards in 2021. The 2022 launch story, by contrast, named an initial customer and described a Founder Series production batch. The difference matters because an earlier farm trial and a sale show different things. A trial gives a company a place to test a working idea. A production batch establishes that it is offering a particular machine to a customer. Neither, by itself, establishes what another farm would achieve with it.
+
+The tractor's electrical drive and its automation are related features, but they are not interchangeable. Electrics describe how the machine is powered. The driver's role concerns who is carrying out or supervising work. A buyer interested in the first does not have to make the same decisions as one interested in the second. Monarch's phrase driver optional is a description of the announced product. It does not tell us that every operation is being carried out without people, or that all the equipment a farm already owns can perform its job unattended.
+
+NVIDIA's account gives a sense of why a computing supplier was involved. It describes the tractor using onboard Jetson modules, and describes cameras providing information for its automation. That is a supplier's description of the hardware, not an independent finding about the system's performance. The idea of onboard computation is that some decisions about operating functions can be made at the machine, using what its equipment observes. The source does not turn the configuration into an audited guarantee of protection. No benchmark from the initial customer's fields was available in either announcement.
+
+The sources also distinguish the tractor from the implements it can work with. Monarch's leadership described it as a platform that could support equipment used for different tasks. That is a useful way to understand why an agricultural tractor is not only a vehicle. It is often part of a job carried out with another piece of equipment. Making a vehicle electrically powered or giving it cameras does not make every job technically identical. The launch account can describe the platform and the sorts of work the company has in mind without proving how each possible pairing will perform.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/from-vineyard-pilot-to-first-customer-2022-12-01/
+Original source: https://www.youtube.com/watch?v=mLfJVfnARoU</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>396</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,24 @@
 </item>
 <item>
 <title>When a Field Robot Is Sold as a Service</title>
-<description>A spoken historical report for Robot Radio examining the reported Series A funding close for an agricultural robotics company and what that financing does and does not establish about field service, plant records, and measured outcomes.</description>
+<description>On November 29, 2022, Verdant Robotics said it had closed a $46.5 million Series A led by Cleveland Avenue to expand the fleet behind its existing farm robotics service.
+
+A company building field robots for specialty crop agriculture announced the close of a first major venture funding round reported at roughly forty six and a half million dollars. The round was led by an investment firm, with the company stating the capital would support expansion of its existing fleet and development of future products. The announcement frames this as a financing event tied to operational growth, not as a statement about results already achieved in the field or about what growers can expect to save.
+
+The idea of a field robot sold as a service rather than as a purchased machine matters because it shifts what a farm operator is actually buying. Instead of owning equipment outright, the grower contracts for an outcome delivered by the company, with the robot, its software, and its upkeep remaining the responsibility of the provider. This arrangement is presented by the company as lowering the burden of adopting new technology, since the grower is not required to become an expert in operating or maintaining the machine itself.
+
+It is worth separating that service framing from any claim about cost or performance. A service model can lower the burden of adoption without by itself proving that the service produces better agronomic results or lower expenses than existing practice. The company's own language ties the service model to reduced technology burden, not to a quantified financial or yield benefit, and no such benefit figures were included in the announcement.
+
+The company described two distinct categories of acreage in its statement. The first is acreage where the robot is already servicing specialty crops, described in the thousands of acres. The second is acreage represented by pending orders, described in the tens of thousands of acres, meaning commitments that have been placed but have not yet been fulfilled with active service.
+
+That distinction is important because it separates present activity from anticipated future activity. Acres already in service reflect work the company says is underway now. Pending orders reflect demand that has been expressed by growers but has not yet translated into an operating robot in a given field. The announcement does not attach a schedule for when pending acreage will be converted into serviced acreage, and no such timeline should be assumed from the statement alone.
+
+On the technology itself, the company describes a platform capable of weeding and of fertilizing, and it mentions the application of crop treatments more broadly. The announcement does not detail the chemistry involved, the mechanism by which treatments are applied, or any operating parameters such as speed, coverage, or frequency. Responsibility for decisions about what treatments to use and how to use them remains with the grower, and the company's materials do not describe themselves as replacing that judgment.
+
+A central feature of the platform, as described, is its ability to collect data at the level of the individual plant while performing its tasks. This means the robot can generate a record tied to a specific plant rather than only to a field or a block of acreage. That granularity is presented as a capability of the system, distinct from any claim about what conclusions can or should be drawn from the data it collects.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/when-a-field-robot-is-sold-as-a-service-2022-11-29/
+Original source: https://www.verdantrobotics.com/news/verdant-robotics-raises-46-5-million-to-reduce-ag-chemicals-improve-farm-profits</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>370</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +66,18 @@
 </item>
 <item>
 <title>Catching Fruit Closer to the Branch</title>
-<description>Robot Radio report for December 1, 1970, on a newly issued patent for a fruit harvesting method proposing shallow in-canopy catch surfaces that tilt to move fallen fruit onto a conveyor, reducing fall distance compared to ground-level mats or hand picking.</description>
+<description>A patent issued December 1, 1970 proposes orchard receivers raised into gaps between branches, where they catch fruit shaken loose above before tipping it toward a conveyor.
+
+A patent issued December 1, 1970 describes a proposed method for harvesting tree fruit that tries to solve a specific problem: fruit bruising caused by a long fall from branch to ground. The application was filed in May of nineteen sixty seven, more than three years before today's issue date. This is a description of how the proposed machine would operate. It does not establish that the design has been used on a farm.
+
+The inventor starts from an observation about existing shaker harvesting. Shaking a limb to knock fruit loose works well, but the fruit then falls a long distance to whatever is waiting on the ground. Even an inclined mat placed under the tree does not solve the bruising problem, because the fruit is still falling several feet before it lands, and then it tumbles across the mat in a chaotic mass as a whole limb's worth of fruit comes down at once. The patent's answer is to stop placing the catching surface on the ground entirely and bring it up into the tree itself.
+
+The design calls for a hydraulically lifted platform mounted on a modified tractor chassis, carrying an operator's seat, a steering wheel, and a control panel. From that platform, an arm can be swung and raised so that a picking structure is driven up and inserted sideways directly between the branches of the tree, close to where the fruit actually hangs. Mounted at the end of that arm are a pair of flat frames called receivers, covered in netting or fabric rather than solid material, so that falling fruit lands on a somewhat yielding surface instead of hard metal. A separate mechanical limb shaker, carried on its own boom and positioned by its own hydraulic cylinder, has clamping jaws that grip a selected branch above the receivers. The shaker then applies a shaking action strong enough to separate the fruit, which drops only a short distance, described as a few inches, onto the netting below, rather than falling the full height of the tree.
+
+Once fruit has landed on the shallow receivers, the design does not rely on gravity alone to move it along. The two receiver frames are hinged where they attach to the picking structure, and hydraulic cylinders let the operator swing them from a flat, fruit-catching position toward an inclined position, tilting the netting so the fruit rolls off the edge toward a conveyor built into the same arm. When the machine is not actively picking, those same receivers can be folded flat against the arm for travel between trees, rather than left extended outward. The conveyor itself is built in two separate sections joined by a pivot, so the structure can bend as the arm is raised, lowered, or swung, with the chain and slat system held in place around that bend by curved guide fingers that keep the chain engaged with its sprockets through the articulation rather than letting it slip loose.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/catching-fruit-closer-to-the-branch-1970-12-01/
+Original source: https://patentimages.storage.googleapis.com/2a/7d/ed/82ab1f2f6d591b/US3543486.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>383</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -48,7 +89,22 @@
 </item>
 <item>
 <title>A Mat That Catches the Fruit</title>
-<description>Robot Radio for October 27, 1970 reports on a patent for a fruit catching frame whose ground drape rolls up over a roller to hand fruit directly onto a conveyor, as a proposed design rather than a described field deployment.</description>
+<description>A patent issued October 27, 1970 describes an orchard catcher whose mat rolls up to move fruit to a conveyor after a separate shaking operation.
+
+A patent filed back in February of nineteen sixty nine and issued October 27, 1970 lays out a design for gathering fruit once it has been shaken down from a tree. The paper does not claim the device has been built and sent out to groves, and it does not claim to be first with this idea. It reads as a proposal, a set of drawings and written claims, meant to cover a way of putting parts together.
+
+The heart of the design is a drape, a wide sheet of material that a crew would pull out flat on the ground under a tree before the shaking begins. The sheet has a slot cut into one edge so it can be worked around the trunk, with the tree ending up near the middle of the spread cloth. Along the top of the drape, running in lines parallel to each other, are raised ridges called cleats, made of a springy rubber like material tucked inside a stitched channel. These ridges stand up about an inch high and are spaced roughly one and a half to two feet apart.
+
+The paper is careful to keep the shaking itself as a separate step that happens first. A tree shaker, a different machine entirely, is brought up and clamped onto the trunk, and it is that shaker which knocks the fruit loose so it falls onto the waiting drape. Only after the fruit has come down and settled onto the cloth does the apparatus described in this patent do its work.
+
+That work is the rolling up. The drape is attached along one edge to a roller, and that roller sits above a long conveyor belt mounted inside a towed frame. When the roller turns, it draws the drape up off the ground and over its own top surface. As the cloth is pulled in this way, the cleats act as little walls that push against the fruit lying between them, carrying the apples or oranges along rather than letting them roll free or slip backward. The fruit rides up with the drape, passes over the curve of the roller, and tips off onto the conveyor below, which then carries it along to a bin at the back of the frame.
+
+The patent sets out two versions of this drape. One is a simple sheet of woven material with the cleats sewn onto it. The other is an air filled cushion, made of two layers of rubber coated cloth joined by internal webbing so that when air is blown in, the whole sheet puffs up into a cushioned pad. The cushion version has a hose connection so a blower, mounted on the frame, can inflate it once it is spread under the tree, and small flap cut vents along the underside let the air escape again as the cushion is wound up, so it flattens down into a tidy roll rather than staying puffed out.
+
+There is an extra step when the operator uses the air cushion. The hose is attached while the mat lies flat and the blower fills it. The description allows the air supply to be stopped after the cushion is partly full, while it still holds some pressure for the falling fruit. After the fruit has landed, the operator unhooks the hose before turning the winding roll. That lets the mat move without twisting or dragging the hose around the roller. The plain sheet skips this connection and uses the same winding motion.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-mat-that-catches-the-fruit-1970-10-27/
+Original source: https://patentimages.storage.googleapis.com/2f/56/f0/4f6d15ee9a2bdd/US3535864.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>319</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -59,7 +115,22 @@
 </item>
 <item>
 <title>Wood Controls a Water Valve</title>
-<description>A 1970 patent proposes that a wick carry soil moisture to a stack of wooden blocks whose movement can control a watering valve.</description>
+<description>A patent issued May 19, 1970 proposes using changes in a stack of wooden blocks to operate a watering valve. A wick brings moisture from the soil to the wood. Unlike a greenhouse controller that follows a schedule, the proposed mechanism responds as the wood swells or shrinks.
+
+A watering clock can tell you when the hour has arrived. It cannot tell you whether the soil is still damp. An inventor has a different idea in a patent issued May 19, 1970. He proposes putting a wick into the soil and carrying that moisture to a stack of wooden blocks. As the blocks swell or shrink, they move a small shaft. That movement can operate a valve in a watering line. The signal in this machine is a change in the length of the stack, not a time read from a clock.
+
+Start at the pot in the drawing. One end of the wick goes into the soil. The other passes through a line of cylindrical wooden blocks. The wick conducts moisture by capillary action, the same general property that lets a piece of cloth draw up water when its end is dipped. A sleeve protects the part of the wick that runs outside the soil and before it reaches the housing. The point is to bring moisture to the sensing material, not to deliver the irrigation water through the wick. That water has its own line and valve.
+
+The arrangement also leaves the wood exposed to the surrounding air. Rods support the blocks inside the housing without enclosing the full surface of every block. There are holes through their walls and a bore down the middle for the wick. The holes are intended to equalize pressure around the bore so the moisture in the wick can distribute along its length. This is not a sealed comparison between a wet object and a dry reference. The specification treats humidity in the air as one of the influences on the wood alongside moisture carried from the soil.
+
+The stack puts those changes in dimension to work. The blocks are arranged one after the other along the shaft. A broad head on one end bears against the last block. A coil spring keeps the head in contact. When the wood changes size, the end of the stack shifts, carrying the shaft along. You do not have to build a separate switch for each block. The linkage follows the overall movement of the stack, which is what the valve arrangement uses.
+
+In the mechanical version, the moving shaft acts through a linkage whose head can operate a water valve during dry conditions. There is also a dial. The linkage moves an arm, and the arm turns the dial to show how far the mechanism has shifted. A grower can see that movement without taking apart the housing. The scale is an indication of the mechanism's position. The patent does not give us a table that would convert that position into an exact moisture measurement for every sort of soil.
+
+Another version keeps the wood as the sensing material but uses an electrical switch to control the water valve. The important distinction is that the switch does not replace the wick or the blocks. It replaces the way the mechanical movement gets to the valve. A grower looking at the two drawings can separate what notices the change from what acts on it. Both versions notice it in the same way. One then uses a direct mechanical arrangement, while the other uses the movement to change an electrical contact.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/wood-controls-a-water-valve-1970-05-19/
+Original source: https://patentimages.storage.googleapis.com/fa/ae/1c/4388f94685d4fc/US3512712.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>310</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -70,7 +141,22 @@
 </item>
 <item>
 <title>From the Hedge to the Bin</title>
-<description>A 1970 patent puts people at different picking heights, then gives fruit and field bins separate routes through the same vehicle.</description>
+<description>A patent issued November 3, 1970 describes a moving platform for people working between two rows of fruit. The people pick the fruit; the machine carries the fruit and the bins.
+
+A person standing beside a fruit tree can pick only as high as they can reach. Put the same person on a moving step, and another question appears. Where does the fruit go after they pick it? A patent issued November 3, 1970 describes a vehicle that handles these two problems separately. It carries people at several heights and gives them a short way to put fruit onto a conveyor. It also carries field bins through the machine so the conveyor has somewhere to deliver the fruit. The workers still decide which fruit to take and remove it by hand.
+
+The rows are part of the design. The patent describes fruit trees or bushes arranged so their sides make a nearly continuous hedge, with an aisle between adjacent rows. The vehicle travels in that aisle. One stairway faces the fruit on one side, and another faces the fruit on the other side. Both start low at the front and rise toward the rear. A picker can stand on a step at one height while another works at a different height. The stairways can be shifted toward or away from the plants, because the useful place to stand depends on the width and shape of the hedge.
+
+The stairway does not have to carry a separate box next to every picker. A trough runs beside it on the side facing the trees. Once someone has picked a piece of fruit, they can put it straight into that trough. The patent describes cushioning along the walls and flexible fingers that can slow fruit entering the opening. There is a problem with simply allowing fruit to run down a long, steep chute. It can pick up speed. At the bottom of the trough is a moving belt with raised pieces across it. Those pieces interrupt the roll and let the belt carry the fruit toward the low front end of the stairway.
+
+That direction matters. The fruit first moves toward the front on either side of the vehicle. At the lower end it passes onto another conveyor that carries it inward. Those cross conveyors can extend or shorten as the stairways change position. The place from which fruit reaches the cross conveyor can shift, but the cross conveyor still delivers toward the middle. A belt running down the center then takes fruit toward the rear. It is a route with three distinct movements: down beside a picker, across toward the middle, and back along the vehicle. The shape of that route comes from where people stand and where the receiving bin sits.
+
+An entirely separate route is provided for the bins. Empty bins can be placed on the ground along the aisle ahead of the vehicle. At the front is a frame that can be lowered so its leading edge is close to the ground. As the vehicle approaches a bin, the patent describes a pair of chains with projecting parts that catch it and lift it onto a row of powered rollers. The rollers carry the bin toward the rear of the vehicle. The bin is not being carried down the same belt that carries fruit. It moves on a lower path of its own and waits to meet the fruit at the filling position.
+
+The rear frame has two roles. Raised upright, it makes a stop for the bin that reaches the end of the roller path. The patent describes the powered rollers slipping beneath the stationary bin while the frame keeps it from moving farther. Lowered, the rear frame is a sloping roller surface that leads down toward the ground. A bin can leave the machine that way. The route starts with an empty bin on the ground in front and ends with a filled bin leaving behind. In between, the same rear structure that serves for unloading makes a physical stop at the filling position.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/hedgerow-picking-machine-1970-11-03/
+Original source: https://patentimages.storage.googleapis.com/f7/ca/d4/45a8f10cfa72a6/US3537236.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>313</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -81,7 +167,14 @@
 </item>
 <item>
 <title>Removing Membranes from Citrus</title>
-<description>A 1970 patent proposes using shaped rolls, moving carriers and a timed hopper to remove membranes from prepared citrus.</description>
+<description>A U.S. patent issued June 2, 1970 describes equipment for a step in citrus canning that comes after removal of the outer peel. The apparatus is intended to remove the membranes still surrounding the segments. Its drawings use tangerines as the example, not as the only fruit it could handle.
+
+A pair of chain conveyors carries several rocking units fitted with pairs of differently shaped rolls. A hopper releases fruit when a gap between carriers narrows. A device farther along helps hold fruit against the rotating rolls so they can grip the membranes.
+
+The grant identifies changes in fruit size and membrane hardness as problems for earlier machines. It describes how the proposed arrangement is meant to handle those differences, but it does not report comparative throughput, loss or finished-product quality.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/citrus-processing-rollers-1970-06-02/
+Original source: https://patentimages.storage.googleapis.com/7d/af/60/18af25b1286847/US3515188.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>273</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -92,7 +185,14 @@
 </item>
 <item>
 <title>When Mud Gets on the Rollers</title>
-<description>A 1970 patent proposes using flexible traction rollers and graded openings to separate produce by size.</description>
+<description>A U.S. patent issued July 7, 1970 describes a produce conveyor intended to keep working when the crop arrives with mud on it. It uses a bed of rotating rollers whose outer surfaces have flexible ribs and projections. As those parts bend in use, they can dislodge mud that might otherwise turn the rollers into smooth surfaces.
+
+The rollers do more than move the crop forward. Their shape can guide a potato along a lane. In one grading arrangement, a potato that fits an opening between rollers can drop to a chute, while a larger one keeps moving until it reaches another opening.
+
+The grant offers a design that can be used for conveying, removing undersized produce or grading by size. It explains the intended mechanics, not measured sorting accuracy, crop damage or performance on a working farm.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/produce-traction-rollers-1970-07-07/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>251</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -103,7 +203,14 @@
 </item>
 <item>
 <title>The Greenhouse That Can Water in Batches</title>
-<description>A greenhouse controller proposed in 1970 steps through watering circuits and can switch between preset programs.</description>
+<description>A U.S. patent issued August 18, 1970 describes a central controller that runs through a greenhouse’s watering circuits in sequence. Different sections can have their own valves. A timer and stepping switch determine when the controller moves from one circuit to the next.
+
+The operator can decide which valves should run in one watering program and which should run in another. The controller can change programs between cycles rather than making someone walk through the greenhouse to change all the valve settings.
+
+The system is a proposal for coordinating a schedule. The timing mechanism can leave a valve off for part of a step, so the interval between steps need not equal the watering time. The operator can allow for the effect of a fertilizer injector if one is used. It is not described as making a direct measurement of every pot’s moisture or as proof that the proposed schedule improves yields.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/greenhouse-watering-circuit-1970-08-18/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>273</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -114,7 +221,14 @@
 </item>
 <item>
 <title>A Hop Picker That Supports the Vine</title>
-<description>A 1970 patent shows how inclined picking frames can support vines while moving fingers strip hops.</description>
+<description>A U.S. patent issued September 8, 1970 describes a machine that strips hops from vines in the field. The design uses opposing banks of moving picking fingers. The frame angles help keep the vine extended and supported as the fingers strip the crop.
+
+The banks are not identical. The outer bank is narrower than the inner one, and the gap between them is wider at the top than at the bottom. The machine handles the vines and the detached hops as separate material streams. A conveyor takes the removed hops onward to be separated and cleaned. The stripped vines are left on the ground.
+
+The design shows how a harvesting machine can use the shape and arrangement of its moving parts to guide flexible material. The patent records a proposal, not evidence of yield, adoption or operating speed.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/hops-picker-1970-09-08/
+Original source: https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
