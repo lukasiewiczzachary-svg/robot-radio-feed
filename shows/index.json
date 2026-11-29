@@ -547,6 +547,19 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/15787707-9fff-500d-370f-92dcc1be84d3.mp3",
+     "audio_bytes": 2926802,
+     "audio_sha256": "157877079fff500d370f92dcc1be84d3bb602434a7eceba43b78817fc25e575b",
+     "event_id": "machine-senses-how-fillers-get-feedback-1970-09-08",
+     "guid": "15787707-9fff-500d-370f-92dcc1be84d3",
+     "locale": "en-us",
+     "source_ids": [
+      "7b547d9db67502356d484539a47bf9130704ead5cc7b5d756fc89fe622ff1761",
+      "a98604b2253a9984f5487e36c4adea0db84f420fb926a784a0442c003e9c2665"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf"
+    },
+    {
      "audio": "audio/31e0cca7-c246-4361-e80c-4839bba2606a.mp3",
      "audio_bytes": 2578224,
      "audio_sha256": "31e0cca7c2464361e80c4839bba2606ae5915704a744f9f0bb9db99b0206b2e2",
