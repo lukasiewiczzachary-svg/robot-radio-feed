@@ -655,6 +655,18 @@
    "feed": "shows/ocean-instruments/feed.xml",
    "items": [
     {
+     "audio": "audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
+     "audio_bytes": 2054312,
+     "audio_sha256": "43098d9abf99dd15bc11e5e19ef61685ed81b1cb6327c6d70c5dc887c00955f5",
+     "event_id": "ocean-instruments-multi-depth-water-sampler-1970-01-13",
+     "guid": "43098d9a-bf99-dd15-bc11-e5e19ef61685",
+     "locale": "en-us",
+     "source_ids": [
+      "337d3f05d3bb75d934c1f49fb8dcebf111c83ca8c75eb2060a3f22e1729c935f"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012"
+    },
+    {
      "audio": "audio/48dcede7-dd90-5cbb-4a37-ff604f32434d.mp3",
      "audio_bytes": 2033205,
      "audio_sha256": "48dcede7dd905cbb4a37ff604f32434dff2012cfed35432a0cfbdd266d12a9d9",
