@@ -1767,6 +1767,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/31d61640-a59b-3d88-9ace-9c53db17392a.mp3",
+     "audio_bytes": 2143546,
+     "audio_sha256": "31d61640a59b3d889ace9c53db17392ac755a2f3443b685b7fec68d3ba4b64d6",
+     "event_id": "warehouse-on-wheels-burch-aisle-transfer-cart-1970-03-31",
+     "guid": "31d61640-a59b-3d88-9ace-9c53db17392a",
+     "locale": "en-us",
+     "source_ids": [
+      "dff630b7593b60fe072af8a8f8b78ffee605d10cfcd3db18fb6ca043e8a38e35"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf"
+    },
+    {
      "audio": "audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
      "audio_bytes": 1937701,
      "audio_sha256": "5e04c25ebee38e70a438c07e048295456f623b157f058982fcd41e4fcc364557",
