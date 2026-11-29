@@ -724,7 +724,12 @@
       "The rollers do more than move the crop forward. Their shape can guide a potato along a lane. In one grading arrangement, a potato that fits an opening between rollers can drop to a chute, while a larger one keeps moving until it reaches another opening.",
       "The grant offers a design that can be used for conveying, removing undersized produce or grading by size. It explains the intended mechanics, not measured sorting accuracy, crop damage or performance on a working farm."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f2e17078-caed-e439-979a-73f55fea9214.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+      "verified": "2026-11-29T04:03:18.771615+00:00",
+      "id": "f2e17078-caed-e439-979a-73f55fea9214"
+    }
   },
   {
     "show": "machine-senses",
