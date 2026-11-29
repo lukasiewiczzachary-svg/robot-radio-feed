@@ -63,6 +63,23 @@
     }
   },
   {
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "ioffe-artificial-arm-1970-01-27",
+    "lang": "en",
+    "title": "One Arm, Two Kinds of Control",
+    "description": "A 1970 United States patent illustrates a prosthetic arm whose hand and elbow use different kinds of control.",
+    "original": "1970-01-27",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf",
+    "paragraphs": [
+      "A United States patent issued January 27, 1970 describes a prosthetic arm that combines electrical and mechanical control. Signals from muscles at the shoulder command movements of the hand, while mechanical rods operate the elbow. The application was filed in February 1967. The grant does not establish a first clinical use or verify an improvement in everyday wear.",
+      "The inventors distinguish between opening and closing the fingers and rotating the hand relative to the forearm. Their description covers a design for finger movement and an arrangement that adds electrically controlled rotation. The muscle signal instructs the electronic control; a separate power source supplies the motor mechanism. The document also discusses whether hand motions should be possible at the same time or selected in turn.",
+      "The patent cites earlier work on bioelectric prostheses. Its contribution is a specific combination of controls, not the first use of muscle signals in a prosthetic hand. The design shows how its inventors treated each movement as a separate decision about effort, control and power."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "key": "robbyant-robot-map-memory-2026-11-27",
