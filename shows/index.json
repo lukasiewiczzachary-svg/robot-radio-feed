@@ -619,6 +619,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/3e5b2397-042a-5f2f-5b9e-2819f2e37e40.mp3",
+     "audio_bytes": 2556490,
+     "audio_sha256": "3e5b2397042a5f2f5b9e2819f2e37e40f565c287de7079b10a91f0b2e93b62cb",
+     "event_id": "machine-senses-catching-light-from-a-moving-tube-1970-12-01",
+     "guid": "3e5b2397-042a-5f2f-5b9e-2819f2e37e40",
+     "locale": "en-us",
+     "source_ids": [
+      "673efb7520d6ae2c7881a65f51712b73c4276137ffa8d460c48d02fff80c22c8"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/c1/ff/51/eb3c81eda17448/US3544225.pdf"
+    },
+    {
      "audio": "audio/ad50ae6e-9a66-e99e-5420-1a46e975b873.mp3",
      "audio_bytes": 2453463,
      "audio_sha256": "ad50ae6e9a66e99e54201a46e975b873d4433e6d1a1417365ccbe0f6eeb27da2",
