@@ -146,6 +146,30 @@
     }
   },
   {
+    "show": "long-haul-autonomy",
+    "show_name": "Long Haul Autonomy",
+    "key": "t2-off-the-expressway-2026-10-21",
+    "lang": "en",
+    "title": "Where the Expressway Ends",
+    "description": "T2 reports separate supervised truck trials connecting Japanese expressways and switching sites, ahead of its planned driverless transport service.",
+    "original": "2026-10-21",
+    "published": "2026-11-29",
+    "source": "https://t2.auto/news/2026/1021.pdf",
+    "paragraphs": [
+      "Japanese trucking developer T2 said on October 21, 2026 that it had tested automatic departure at TransGate Ayase and automatic arrival at TransGate Nishinomiya-Kita. These were separate assisted-driving demonstrations, not one continuous driverless run.",
+      "A truck can travel hundreds of kilometers on an expressway, yet the trip still begins before it gets to the tollgate and ends after it leaves one. Those connections are the point of a trial announced today by T2, a developer of automated trucks. Japan is the setting for both demonstrations. It reports getting a truck out of one switching site and onto an expressway, and getting a truck off an expressway and into another site. The two movements happened in separate trials. Both were at level two, with a driver monitoring. This is not an announcement of a driverless trip between the two sites.",
+      "What is a switching site for? The company sets out a plan in which the handoff between driving with a person and driving without one does not take place on the expressway itself. It takes place at a facility near an interchange. The driver would be able to get out at one of these sites and a driver could get in at the other end. The company calls the facilities switching sites because that change is their job. The sites sit outside the expressway. A truck leaving one must still use a local road, pass a tollgate and join the main road. The reverse connection is needed at the other end.",
+      "The most recent experiment reports both kinds of connection. In the departure demonstration, the truck started at the switching site near the interchange, drove along the local approach, passed the tollgate and joined the expressway. In the arrival demonstration, the truck left an expressway through a different tollgate and finished at another switching site after driving along a local road. One exercise starts at a facility and ends on the main road. The other starts on the main road and ends at a facility. They establish different pieces of the proposal. The release reports the pieces separately, not a single completed journey without supervision.",
+      "The approach road changes what the designers must account for. The company points to two examples. A long truck has to fit through the site entrance. And a truck on a local road may encounter a person walking or riding a bicycle. It cannot treat the access road as just another stretch of the expressway. For the site entrance, the release describes preparing a trajectory in advance with the turning behavior of a long truck in mind. The rear of the truck does not follow exactly the same path as the front. A route that lines up the front still has to allow for the rest of the vehicle.",
+      "On the local roads, the developers describe using sensors already carried on the truck to recognize objects in front. The release describes the ability to follow or stop after detecting something ahead and explains why maintaining distance matters for people walking or cycling. That is a description of the intended response and the evidence offered for developing it. It is not a claim that the trials covered every encounter possible on a public road. The driver remained responsible for monitoring in these trials.",
+      "The departure demonstration also has a second piece that does not look like truck driving at all. A worker can issue a departure instruction through a web application on a phone. The announcement says that the company demonstrated the instruction and used the exercise to check the worker's steps leading up to dispatch. That does not mean a worker drove the truck remotely. The phone is the means of sending an instruction to depart. In the planned driverless operation, it is how the worker at the site would tell a truck to start out after the driver had left it.",
+      "T2 says commercial transport with its supervised trucks already exists on the route between the eastern and western regions. It plans to start introducing trucks equipped with the new technology into that existing operation from January twenty twenty seven. In the days before the announcement, it also says trucks with the technology were used on trial runs carrying goods. Neither statement makes January the start of a commercial driverless service. The company gives a different timetable for its aim of providing level four trunk transport, from the financial year beginning in twenty twenty seven onward. That is an aim, not a service announced as operating today.",
+      "There are other pieces the release explicitly leaves for future work. Among them is dealing with an emergency in a truck without a driver. The company mentions developing a way for such a truck to get to a safe place after a fault or a sudden change in weather. It also wants to give workers at switching sites a way to see the status of other trucks on the phone application. Those tasks are not checked off by the departure and arrival trials.",
+      "The point of this announcement is narrower than taking the driver out. The company is testing what an automated truck does between an expressway and the place where the driver would get in or out. The gates, local approaches and dispatch instruction turn out to be part of the job, not just details around it. T2 has reported supervised progress on those pieces. What remains is to show how they would work together when there is no driver on board."
+    ],
+    "audio": null
+  },
+  {
     "show": "warehouse-on-wheels",
     "show_name": "Almacenes sobre ruedas",
     "key": "maersk-puma-network-2026-09-24",
