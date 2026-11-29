@@ -989,7 +989,12 @@
       "Only later does the pocket reach a place where it can empty into the correct destination container. By then the address code has traveled from the operator's keyboard, through temporary storage, to a record beside the pocket. The envelope has traveled through a different path, through the upper and lower compartments and into the pocket. The two paths have to stay in step even though the person and the conveyor did not work on the same schedule. If their order were lost while the letters waited, the right code could end up beside the wrong piece of mail.",
       "That is the purpose of the pause in this patent. It gives the machine somewhere to receive a letter before a pocket is ready, and it gives the conveyor a way to request one without waiting for a fresh entry at the keyboard. It also preserves the order that connects each envelope to information entered earlier. The proposal is not just to hold a pile of letters between two machines. It is to hold them in a way that makes the next letter and its destination still agree when the conveyor is ready."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9408e8e8-8133-3518-4013-7251c99917ed.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T06:26:17.612001+00:00",
+      "id": "9408e8e8-8133-3518-4013-7251c99917ed"
+    }
   },
   {
     "show": "agricultural-robotics",
