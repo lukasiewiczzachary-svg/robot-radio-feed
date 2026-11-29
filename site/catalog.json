@@ -1208,6 +1208,31 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "why-the-paint-fixture-turns-both-ways-1970-05-26",
+    "lang": "en",
+    "title": "Why the Paint Fixture Turns Both Ways",
+    "description": "A 1970 patent describes a coating line that advances fixtures around a booth while two separate drive chains turn each part in opposite directions at successive spray positions.",
+    "original": "1970-05-26",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/50/a2/da/cbe7731d05e09a/US3513808.pdf",
+    "paragraphs": [
+      "A patent issued May 26, 1970 describes a spray booth where the conveyor advances parts around a loop, but it is a separate set of drives that turns them. Two successive chain engagements give the same fixture opposite rotation at the spray area.",
+      "Picture a round housing sitting on a spindle in front of a bank of spray guns. The guns can point at the outside of the housing, but the far face starts out hidden. You could try to place guns at more angles. A patent issued May 26, 1970 proposes a different division of work. The conveyor brings the housing to the booth. A separate drive turns the housing in front of the guns. As its fixture proceeds through the spray area, it meets a second drive that turns it the other way.",
+      "The idea is easier to see if we separate three movements that happen on the same machine. The first carries the part around the booth. The second spins the part about its own upright axis. The third can lift or lower the guns when the height of the part calls for it. None of those movements has to substitute for the others. The conveyor can come to a stop without bringing the spindle to a stop, and the guns can change height without moving the part along the line.",
+      "Start with the top view. The booth sits on a rectangular base. A double chain conveyor goes around the base, guided at the corners by sprockets. The conveyor carries bearing housings. Each housing supports an upright shaft, and the top of the shaft holds the article to be painted. If you could watch from underneath, you would see the shaft extend below the housing and end in a small sprocket. The housing travels with the conveyor. The shaft is free to turn inside it.",
+      "That sprocket underneath is the connection between travel and rotation. At the front of the booth, a separate pair of driven chains lies at its height. When the shaft reaches the first chain, the teeth of its sprocket engage the moving chain. The chain turns the shaft and the article above it. Farther along, the shaft engages the second chain instead. A pair of meshing gears ties the two drives together so that the second chain runs in the opposite direction. The article therefore turns the opposite way on the next engagement.",
+      "It matters that these are two locations. The arrangement does not require the conveyor to reverse, and it does not describe stopping each spindle and commanding it to reverse at the same spot. The fixture advances around the same loop. Its direction of rotation depends on which of the two driven chains its sprocket is engaging. A reader tracing that route on the drawing can tell when the spin changes without having to look for another motor on the fixture.",
+      "The conveyor also has a timing cycle of its own. A motor drives an indexing mechanism through a clutch and brake. The clutch engages to move the conveyor forward by a step. At the end of that movement, the indexer operates a switch. The clutch releases and the brake holds the conveyor while a timer starts. The separate motor that drives the spin chains keeps running. A shaft in engagement can therefore keep turning with the conveyor parked. When the preset interval is over, the spraying stops and the conveyor can advance again.",
+      "There is a separate adjustment on the gun side. The guns mount on brackets projecting from posts attached to a beam. The brackets can be positioned on their posts, and the guns can be aimed at their mounts. A double acting air cylinder can move the beam vertically, with a guide alongside it. If the job needs that vertical travel, the guns can sweep up or down the article while the article rotates. A shorter article may not need the beam to travel at all. The patent describes both possibilities rather than treating the vertical stroke as part of every cycle.",
+      "The loop leaves room for taking finished parts off and putting unfinished ones on. The patent mentions that a dryer could be installed along the path, but drying equipment is optional and is not what the inventors are claiming as new. The spray machine is organized around exposure to the guns. What happens after that exposure can be arranged separately.",
+      "The stated purpose is an even coat on three dimensional articles such as round or cylindrical parts. The document explains how the arrangement is intended to accomplish that, but it does not give us a set of measured coating thicknesses or a comparison against a production line using another method. What we can see directly is the motion it makes possible. Even with the conveyor held by its brake, the surface can still be moving past the guns.",
+      "Watch the same housing through the cycle one last time. It arrives upright on a shaft. The conveyor stops and a chain beneath the fixture turns the housing. The guns spray from outside the loop and can move vertically if the setup calls for it. The conveyor advances, and the drive chain at the other position turns the same shaft in the opposite direction. The small sprocket underneath is doing the job of passing rotation from stationary equipment to traveling fixtures. That is the distinctive part of the proposal: the whole line keeps moving forward, but the face it presents to the spray does not have to turn the same way every time."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "chilton-temperature-testing-1970-05-12",
