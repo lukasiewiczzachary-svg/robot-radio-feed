@@ -1953,6 +1953,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/c544e67a-65e8-b61a-4763-9de1715a811b.mp3",
+     "audio_bytes": 2798070,
+     "audio_sha256": "c544e67a65e8b61a47639de1715a811b3f070e44a6a7dbd827ccd62da8101098",
+     "event_id": "the-robot-cell-lining-up-a-piece-of-cloth-before-sewing-1970-09-29",
+     "guid": "c544e67a-65e8-b61a-4763-9de1715a811b",
+     "locale": "en-us",
+     "source_ids": [
+      "2c4c89601f307d7285bed44e630310a935262621c12c6b8fa930f738012e713a"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead6645eda/US3531107.pdf"
+    },
+    {
      "audio": "audio/aeb31f85-6e00-576e-a732-f21450255980.mp3",
      "audio_bytes": 2737884,
      "audio_sha256": "aeb31f856e00576ea732f214502559800fbb4b138af7bb0fdcc4f4116f73c0b8",
