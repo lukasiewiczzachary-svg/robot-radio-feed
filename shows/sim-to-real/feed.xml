@@ -3,7 +3,7 @@
 <channel>
 <title>Sim to Real</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link>
-<description>Simulation, digital twins, and transfer to physical robots</description>
+<description>Sim to Real follows attempts to move a robot skill from a virtual environment to a physical machine. The archive looks at research that builds a virtual copy of the room where a robot is meant to work. Episodes ask which details need to match, what can vary during training, and how researchers tell whether a result transfers to the real task. The show separates success inside the model from performance on hardware and looks at the value of experiments that report where the transfer breaks down. A good simulation is useful only for the job it represents.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>

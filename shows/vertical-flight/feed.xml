@@ -14,7 +14,13 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A field mission asks one aircraft to fly for a day and land without a runway</title>
-<description>August 24, 2010: A NASA conceptual study considers an uncrewed vertical-flight aircraft for a full-day science mission with field transport constraints.</description>
+<description>A NASA Langley paper published August 24, 2010, considered how a small uncrewed aircraft might spend a full day carrying science equipment and still take off and land without a runway. The design requirements called for a 25-pound science payload, room for satellite communications equipment, and operation at elevations up to 15,000 feet without human intervention at takeoff and landing.
+
+The mission put demands on the ground crew as well as the aircraft. The equipment had to fit in a standard full-size pickup, and two operators had to be able to assemble it. A design that satisfied the flight requirements but needed a larger truck or more people would not answer the same field problem.
+
+The authors compared configurations, selected a nearer-term design and two more advanced concepts, and explored how sensitive the results were to assumptions about the mission and available technology. Their conclusion was conditional: the mission appeared feasible within their assumptions, and the selected concepts merited further work. The paper does not report that an aircraft had already flown the mission.
+
+Original source: https://ntrs.nasa.gov/citations/20100031107</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>261</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

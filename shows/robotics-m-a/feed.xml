@@ -3,7 +3,7 @@
 <channel>
 <title>Robotics M&amp;A</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml</link>
-<description>Robotics M&amp;A and strategic partnerships</description>
+<description>Robotics M&amp;A follows what changes when a buyer takes control of a robotics company or two firms agree to work together. The archive pairs Amazon’s agreement to buy Kiva Systems with Hyundai Motor Group’s completed acquisition of a controlling interest in Boston Dynamics. Episodes separate a signed agreement from a completed deal, distinguish a purchase price from a stated valuation, and ask what the parties say they want from the transaction. The show covers control, products, distribution, and the integration work left after an announcement. Some plans never close.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,13 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Amazon agrees to buy warehouse robotics maker Kiva Systems</title>
-<description>March 19, 2012: Amazon announces an approximate cash agreement to acquire Kiva Systems, subject to adjustments. It reports an agreement, not closing or resulting operating performance.</description>
+<description>On March 19, 2012, Amazon announced an agreement to buy Kiva Systems, a warehouse robotics company. The announcement was about a signed deal, not a completed acquisition. Amazon said it expected the transaction to close in the second quarter, provided the conditions were met. Kiva’s shareholders had already approved the agreement.
+
+The companies put the cash consideration at approximately $775 million, subject to adjustments for options and other items. Amazon said Kiva’s headquarters would remain in North Reading, Massachusetts. Those details tell us the announced terms and what the companies expected to happen next; they do not say how quickly equipment might appear at individual sites.
+
+The warehouse idea was to move inventory to workers so they could pick, pack, or stow products at a station. Amazon presented the technology as an addition to automation already used in its fulfillment network. For a listener following robotics acquisitions, the operational question is where the buyer wants to put the acquired technology to work, separate from whether the deal itself has closed.
+
+Original source: https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>275</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +31,13 @@
 </item>
 <item>
 <title>A car maker closes a deal for control of a mobile robot company</title>
-<description>June 21, 2021: Hyundai’s June 2021 closing announcement separates the controlling ownership stake and reported valuation from payment details and expectations.</description>
+<description>On June 21, 2021, Hyundai Motor Group, Boston Dynamics, and SoftBank announced that Hyundai’s purchase of a controlling interest had closed. The group held 80 percent of Boston Dynamics after closing, while a SoftBank affiliate retained 20 percent. This was a completed change of control, not a pending agreement.
+
+The announcement gave Boston Dynamics a valuation of $1.1 billion and did not give additional financial terms. That figure describes the valuation the companies put on the business in the deal, not a separately disclosed cash price for the stake. The companies said closing came after regulatory approvals and other conditions were met.
+
+Hyundai pointed to opportunities in manufacturing, logistics, and automation. At the time, Boston Dynamics was already selling Spot and had introduced Stretch for warehouses and distribution centers. The episode separates the products and ownership in place that day from the companies’ plans for integration and expansion.
+
+Original source: https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>290</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

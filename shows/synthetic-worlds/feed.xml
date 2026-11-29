@@ -3,7 +3,7 @@
 <channel>
 <title>Synthetic Worlds</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link>
-<description>Generated training footage and simulated datasets</description>
+<description>Synthetic Worlds looks at virtual environments and generated examples used to build or test robot behavior. The archive revisits a robot simulation that forced programmers to consider how they described behavior, then examines later research on closing the gap between simulated and physical results. Episodes ask what the model includes, what it leaves out, and whether an apparent improvement survives a test on hardware. The show distinguishes an environment useful for studying a question from evidence that a robot can handle the real job reliably.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
