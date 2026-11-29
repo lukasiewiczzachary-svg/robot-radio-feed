@@ -460,6 +460,23 @@
     "audio": null
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "greenhouse-watering-circuit-1970-08-18",
+    "lang": "en",
+    "title": "The Greenhouse That Can Water in Batches",
+    "description": "A greenhouse controller proposed in 1970 steps through watering circuits and can switch between preset programs.",
+    "original": "1970-08-18",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471",
+    "paragraphs": [
+      "A U.S. patent issued August 18, 1970 describes a central controller that runs through a greenhouse’s watering circuits in sequence. Different sections can have their own valves. A timer and stepping switch determine when the controller moves from one circuit to the next.",
+      "The operator can decide which valves should run in one watering program and which should run in another. The controller can change programs between cycles rather than making someone walk through the greenhouse to change all the valve settings.",
+      "The system is a proposal for coordinating a schedule. The timing mechanism can leave a valve off for part of a step, so the interval between steps need not equal the watering time. The operator can allow for the effect of a fertilizer injector if one is used. It is not described as making a direct measurement of every pot’s moisture or as proof that the proposed schedule improves yields."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "La célula robotizada",
     "key": "replaceable-mill-controls-1970-07-25",
