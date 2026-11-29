@@ -968,6 +968,30 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "when-a-letter-has-to-wait-1970-07-07",
+    "lang": "en",
+    "title": "When a Letter Has to Wait",
+    "description": "A 1970 patent shows how a letter sorter can accept irregular arrivals, preserve their order and keep each envelope matched with its destination.",
+    "original": "1970-07-07",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/22/d7/3b/8934c11c869171/US3519145.pdf",
+    "paragraphs": [
+      "A patent issued July 7, 1970 describes a buffer between an irregular letter feeder and a sorting conveyor that runs at a fixed speed. It lets letters wait while preserving the order of their destination codes.",
+      "A letter sorter can keep moving at a steady speed. A person reading addresses cannot be expected to do the same. Some envelopes take longer to read or to enter on a keyboard. Even when a person is ready with the next letter, the moving conveyor may not have an empty pocket available at that instant. A patent issued July 7, 1970 describes a place for letters to wait between those two parts of the system. Waiting is not the entire job. The machine must still remember the right address code for the letter that comes out first.",
+      "Start on the side that receives the mail. In the example described in the patent, a feeder presents an envelope to a person who reads the address and enters a code. The feeder sends the envelope on after that work is done. The code can go to temporary storage at the same time. The patent does not describe the accumulator as a machine that decides where an address is. The address has already been turned into a destination code by the time the letter enters it. What the accumulator changes is the timing of the physical delivery.",
+      "The next part of the equipment is already in motion. The sorting conveyor carries pockets, and a pocket has to be available before an envelope is released into it. In the example, an empty pocket carries a mark. A reader detects the mark as the pocket passes. That tells the system that there is an opportunity to release a letter. The sorter does not need a person to happen to press a key just as the pocket passes. It can ask for a letter that the accumulator has already received.",
+      "The accumulator itself is drawn as two round sets of compartments arranged one above the other. The upper set steps as the feeder delivers letters. Each letter goes into one of its compartments. The lower set steps when the sorter is ready to receive a letter. Its rate is tied to the sorter instead of the feeder. Both sets are part of the same machine, but they do not have to step together. The upper one can accept a letter while the lower one stays in place. The lower one can also discharge a letter while the upper one is idle.",
+      "Between the two sets sits a plate that supports the letters in the upper compartments. There is an opening in that plate. When the opening lines up with the appropriate compartments, a letter can pass down into the lower set. The plate is coupled by gears to the two sets of compartments. It changes position in response to their movements. A separate opening below the lower set is arranged above the path of the moving pockets. A compartment in that lower set can bring a letter to the discharge opening when the sorter asks for one.",
+      "The patent works through one sequence where letters arrive and the conveyor is not asking for any. The top set can keep stepping, and some letters can move into the lower compartments without leaving the accumulator. Then it works through another sequence where the feeder is idle but empty pockets are passing below. The lower set steps to discharge the waiting letters one at a time. Those are examples in the disclosure, not measured throughput from a postal installation. They show what the designers want the machine to do when its two ends are moving at different times.",
+      "The order of the waiting letters matters at least as much as the timing. The first letter put into the accumulator is supposed to be the first one taken out. That lets the temporary record of destination codes advance in the same order. When a letter actually enters a pocket, the patent describes using a switch there, or a light and a photocell, to confirm its passage. In the example, that confirmation lets the system remove the empty mark and record the destination code beside the pocket now carrying the envelope. An empty pocket passing by is not by itself evidence that a letter landed inside it.",
+      "Only later does the pocket reach a place where it can empty into the correct destination container. By then the address code has traveled from the operator's keyboard, through temporary storage, to a record beside the pocket. The envelope has traveled through a different path, through the upper and lower compartments and into the pocket. The two paths have to stay in step even though the person and the conveyor did not work on the same schedule. If their order were lost while the letters waited, the right code could end up beside the wrong piece of mail.",
+      "That is the purpose of the pause in this patent. It gives the machine somewhere to receive a letter before a pocket is ready, and it gives the conveyor a way to request one without waiting for a fresh entry at the keyboard. It also preserves the order that connects each envelope to information entered earlier. The proposal is not just to hold a pile of letters between two machines. It is to hold them in a way that makes the next letter and its destination still agree when the conveyor is ready."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Robótica agrícola",
     "key": "produce-traction-rollers-1970-07-07",
