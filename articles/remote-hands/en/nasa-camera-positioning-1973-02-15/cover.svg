@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" width="1040" height="585"><title>Three Ways to Watch a Remote Arm</title><rect width="1040" height="585" fill="#4b202a"/><g opacity="0.26" fill="none" stroke="#efa8ab" stroke-width="3"><path d="M 727 158 m -60 0 h 120 m -60 -60 v 120"/><circle cx="727" cy="272" r="84"/><rect rx="7" x="844" y="305" width="64" height="64" transform="rotate(74 876 337)"/><path d="M 768 297 m -67 0 h 134 m -67 -67 v 134"/><circle cx="945" cy="119" r="24"/><rect rx="7" x="849" y="250" width="120" height="120" transform="rotate(47 909 310)"/></g><path d="M68 367h75" stroke="#efa8ab" stroke-width="3" transform="translate(0 119)"/><text x="68" y="104" fill="#efa8ab" font-family="sans-serif" font-size="22" letter-spacing="2">REMOTE HANDS</text><text x="68" y="228" fill="#fff" font-family="Georgia,serif" font-size="44">Three Ways to Watch a Remote Arm</text><text x="68" y="528" fill="#efa8ab" font-family="sans-serif" font-size="19" letter-spacing="3">ROBOT RADIO</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="585" viewBox="0 0 1040 585" role="img" aria-labelledby="title desc">
+<title id="title">Three camera positions for a remote manipulator</title>
+<desc id="desc">Three diagrams compare a fixed camera beside the arm, a fixed camera above the work surface, and a camera attached to the arm itself.</desc>
+<defs>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#49636b" stroke-opacity=".16"/></pattern>
+ <g id="camera"><path d="M-20-11h28v22h-28zM8-6l10-5v22L8 6z" fill="#b64830" stroke="#733321" stroke-width="2" stroke-linejoin="round"/><circle cx="-13" cy="-4" r="2" fill="#ffddaa"/></g>
+ <g id="board"><path d="M0 8l32-14 53 13-31 17z" fill="#cfd9cc" stroke="#274750" stroke-width="2"/><ellipse cx="36" cy="5" rx="5" ry="2.8" fill="#274750"/><ellipse cx="57" cy="10" rx="5" ry="2.8" fill="#274750"/><ellipse cx="46" cy="16" rx="5" ry="2.8" fill="#274750"/></g>
+ <g id="arm"><path d="M0 11h35v7H0z" fill="#1d3e45"/><path d="M16 8L29-40 79-62 109-43" fill="none" stroke="#1b343b" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 8L29-40 79-62 109-43" fill="none" stroke="#86a59a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="-40" r="8" fill="#eadfca" stroke="#1b343b" stroke-width="3"/><circle cx="79" cy="-62" r="8" fill="#eadfca" stroke="#1b343b" stroke-width="3"/><path d="M111-43l6 8m-1-12l6 7m-2 2 10 16" fill="none" stroke="#1b343b" stroke-width="3.4" stroke-linecap="round"/></g>
+</defs>
+<path fill="#f2ecdf" d="M0 0h1040v585H0z"/>
+<path fill="#1b343b" d="M0 0h1040v11H0z"/>
+<g fill="#1b343b" font-family="Helvetica,Arial,sans-serif">
+ <text x="38" y="52" font-size="13" font-weight="700" letter-spacing="2.7">ROBOT RADIO / REMOTE HANDS</text>
+ <text x="38" y="100" font-family="Georgia,serif" font-size="42" font-weight="700">Where did the camera go?</text>
+ <text x="1001" y="53" text-anchor="end" font-size="13" font-weight="700" letter-spacing="2">FIELD NOTES / 1973</text>
+ <path d="M39 122H1001" stroke="#829388" stroke-width="1"/>
+ <g transform="translate(38 150)">
+  <rect width="308" height="326" rx="4" fill="#fcf8ed" stroke="#8c9b90"/>
+  <rect y="80" width="308" height="187" fill="url(#grid)"/>
+  <text x="16" y="34" font-size="13" font-weight="700" fill="#a84231" letter-spacing="1.7">01 / FIXED</text>
+  <text x="16" y="63" font-size="25" font-weight="700">Side view</text>
+  <path d="M17 236h274" stroke="#49636b" stroke-width="1.5"/>
+  <path d="M66 151L207 192 178 224Z" fill="#d78852" opacity=".17" stroke="#b64830" stroke-dasharray="5 5"/>
+  <path d="M57 159v74m-15 0h30" stroke="#274750" stroke-width="4"/>
+  <use href="#camera" transform="translate(57 149) rotate(12)"/>
+  <use href="#arm" transform="translate(123 219) scale(.62)"/>
+  <use href="#board" transform="translate(181 221) scale(.82)"/>
+  <text x="16" y="294" font-size="15">A stationary camera looks across</text><text x="16" y="314" font-size="15">the work area.</text>
+ </g>
+ <g transform="translate(366 150)">
+  <rect width="308" height="326" rx="4" fill="#fcf8ed" stroke="#8c9b90"/>
+  <rect y="80" width="308" height="187" fill="url(#grid)"/>
+  <text x="16" y="34" font-size="13" font-weight="700" fill="#a84231" letter-spacing="1.7">02 / FIXED</text>
+  <text x="16" y="63" font-size="25" font-weight="700">Overhead view</text>
+  <path d="M22 236h264M228 234V106h-70" fill="none" stroke="#49636b" stroke-width="3"/>
+  <path d="M157 133L108 220h100Z" fill="#d78852" opacity=".17" stroke="#b64830" stroke-dasharray="5 5"/>
+  <use href="#camera" transform="translate(157 117) rotate(90)"/>
+  <use href="#arm" transform="translate(63 219) scale(.61)"/>
+  <use href="#board" transform="translate(120 221) scale(.9)"/>
+  <text x="16" y="294" font-size="15">A stationary camera looks down</text><text x="16" y="314" font-size="15">on the full work area.</text>
+ </g>
+ <g transform="translate(694 150)">
+  <rect width="308" height="326" rx="4" fill="#fcf8ed" stroke="#8c9b90"/>
+  <rect y="80" width="308" height="187" fill="url(#grid)"/>
+  <text x="16" y="34" font-size="13" font-weight="700" fill="#a84231" letter-spacing="1.7">03 / MOVING</text>
+  <text x="16" y="63" font-size="25" font-weight="700">Camera on arm</text>
+  <path d="M23 236h263" stroke="#49636b" stroke-width="1.5"/>
+  <use href="#board" transform="translate(156 220) scale(.89)"/>
+  <path d="M152 172l68 46-53 8z" fill="#d78852" opacity=".3" stroke="#b64830" stroke-dasharray="5 5"/>
+  <use href="#arm" transform="translate(55 220) scale(.87)"/>
+  <path d="M123 158l11 6" stroke="#274750" stroke-width="4"/>
+  <use href="#camera" transform="translate(137 165) rotate(34) scale(.86)"/>
+  <text x="16" y="294" font-size="15">The camera follows the arm for</text><text x="16" y="314" font-size="15">a closer view of the task.</text>
+ </g>
+ <path d="M38 507H1002" stroke="#829388" stroke-width="1"/>
+ <text x="38" y="539" font-size="14">Editorial diagram based on the 1973 MIT/NASA report. Not to scale.</text>
+ <circle cx="854" cy="535" r="5" fill="#b64830"/><text x="868" y="539" font-size="14">Camera position</text>
+</g></svg>
