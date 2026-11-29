@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>A Bridge Between Two Heights</title>
+<description>Herbert Bottomley's patented machine and conveyor assembly solves the problem of moving workpieces between surfaces at different heights by introducing an intermediate rotating carrier that absorbs height differences while allowing simultaneous load and unload operations.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>332</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/d7/41/46/eddf0966ee9d39/US3501870.pdf</link>
+<guid isPermaLink="false">2be4fe9f-2e36-7d90-62b3-29771238df4b</guid>
+<pubDate>Sun, 29 Nov 2026 05:15:04 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2be4fe9f-2e36-7d90-62b3-29771238df4b.mp3" length="2657636" type="audio/mpeg"/>
+</item>
+<item>
 <title>A Computer for Robotic Welding</title>
 <description>A 1986 report describes software for passing welding robot programs between a workcell computer and a robot, with other routines intended to support later sensing work.</description>
 <itunes:author>Robot Radio</itunes:author>
