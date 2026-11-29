@@ -1378,6 +1378,18 @@
    "feed": "shows/robot-foundation-models/feed.xml",
    "items": [
     {
+     "audio": "audio/ae3455b9-059c-f805-3db8-932591ab6196.mp3",
+     "audio_bytes": 3186772,
+     "audio_sha256": "ae3455b9059cf8053db8932591ab61960b5cbe7147048f2a9d0c7c73e499a8b3",
+     "event_id": "robot-foundation-models-engineai-brings-two-models-to-its-developer-conference-2026-11-29",
+     "guid": "ae3455b9-059c-f805-3db8-932591ab6196",
+     "locale": "en-us",
+     "source_ids": [
+      "2263b088ad4e03d5b81893d340048129540a59e31196821530ff45bb86d5769c"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html"
+    },
+    {
      "audio": "audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
      "audio_bytes": 2179491,
      "audio_sha256": "eda50e51bac26db5481395d4b35b0501e769088c5b6243cec25b67a9173c2cda",

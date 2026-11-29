@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/cover.jpg</url><title>Robot Foundation Models</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>Two Models for Humanoid Robot Developers</title>
+<description>At its first developer conference in Shenzhen, EngineAI described two humanoid robot models and set out plans for developer access and independent reproduction.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>398</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html</link>
+<guid isPermaLink="false">ae3455b9-059c-f805-3db8-932591ab6196</guid>
+<pubDate>Sun, 29 Nov 2026 13:03:23 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ae3455b9-059c-f805-3db8-932591ab6196.mp3" length="3186772" type="audio/mpeg"/>
+</item>
+<item>
 <title>A robot map that can correct its own memory</title>
 <description>November 27, 2026: Robbyant releases mapping and navigation models that help robots correct their maps and remember places between tasks. The company reports benchmark results, not fleet deployment.</description>
 <itunes:author>Robot Radio</itunes:author>
