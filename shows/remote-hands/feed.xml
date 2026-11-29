@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg</url><title>Remote Hands</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>A Hand Controller That Lets the Operator Point</title>
+<description>A 1973 report describes a prototype hand controller intended to give an operator a more direct way to guide a remote manipulator.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>263</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf</link>
+<guid isPermaLink="false">f483554b-41c8-7ba2-bba1-4121af51c759</guid>
+<pubDate>Sun, 29 Nov 2026 03:31:18 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f483554b-41c8-7ba2-bba1-4121af51c759.mp3" length="2103213" type="audio/mpeg"/>
+</item>
+<item>
 <title>A remote gripper gets a wrist covering that leaves more room to move</title>
 <description>December 1, 1970: A patent describes moving part of a remote gripper's protective boundary into the wrist to free movement and reduce visual obstructions. It does not report measured results.</description>
 <itunes:author>Robot Radio</itunes:author>

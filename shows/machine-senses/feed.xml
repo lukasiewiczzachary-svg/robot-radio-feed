@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Notices Its Guess Was Wrong</title>
+<description>A 1977 report proposes a learning system that compares what a robot expects an action to do with what its sensors report afterward.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>289</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf</link>
+<guid isPermaLink="false">76722210-3aa6-a411-1830-854e195f7d8a</guid>
+<pubDate>Sun, 29 Nov 2026 03:33:48 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3" length="2310939" type="audio/mpeg"/>
+</item>
+<item>
 <title>What a Bottle’s Shadow Can Tell You</title>
 <description>A 1970 patent puts paired light sensors on either side of the expected edge to check the shape of a rotating bottle.</description>
 <itunes:author>Robot Radio</itunes:author>
