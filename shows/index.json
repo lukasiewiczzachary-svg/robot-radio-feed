@@ -619,6 +619,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/ad50ae6e-9a66-e99e-5420-1a46e975b873.mp3",
+     "audio_bytes": 2453463,
+     "audio_sha256": "ad50ae6e9a66e99e54201a46e975b873d4433e6d1a1417365ccbe0f6eeb27da2",
+     "event_id": "machine-senses-a-camera-that-turns-as-it-slides-1970-03-31",
+     "guid": "ad50ae6e-9a66-e99e-5420-1a46e975b873",
+     "locale": "en-us",
+     "source_ids": [
+      "1975a9f007c4ddaaa62bbf769b377b544606c1027dc1aa20c086b57bcd1acdf3"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/4a/4c/f2/c084dceaeab06f/US3503316.pdf"
+    },
+    {
      "audio": "audio/de004201-ef97-e984-043d-720b4055b203.mp3",
      "audio_bytes": 2734958,
      "audio_sha256": "de004201ef97e984043d720b4055b203b4373aa5bf09fc1b56e8bae21acbc6a7",
