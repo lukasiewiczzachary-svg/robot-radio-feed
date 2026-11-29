@@ -882,7 +882,12 @@
       "A wearable built this way is better understood as a tool that responds to a narrow signal, not a system that understands the task the way the wearer does. The distinction between assistance and judgment is worth holding onto as more of these devices move from research booths toward the field, long before anyone should treat sensor driven timing as a stand in for a person's own sense of the ground beneath them.",
       "The contrast between pressure and angle also explains why the account spends time on sensing. Pressure at the sole tells the control system something about contact with the ground. An angle at the joint describes the position of a part of the body. Neither reading alone is a record of the entire step. The exhibitor describes using the two kinds of information to detect posture and time support. In that description the same set of motors has a different role going each way. That is a testable engineering idea, distinct from the much broader question of what the prototype would mean for a whole shift in the forest."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/68cca458-2c15-335e-8aa6-c678db11e891.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml",
+      "verified": "2026-11-29T17:04:31.803329+00:00",
+      "id": "68cca458-2c15-335e-8aa6-c678db11e891"
+    }
   },
   {
     "show": "remote-hands",
