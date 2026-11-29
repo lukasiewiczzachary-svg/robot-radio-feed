@@ -681,6 +681,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/a8a1005b-30cc-2985-8b1d-731448ab9ee1.mp3",
+     "audio_bytes": 2850524,
+     "audio_sha256": "a8a1005b30cc29858b1d731448ab9ee11bc172c39c2200ecf4dba3f27c5cc1f4",
+     "event_id": "machine-senses-when-a-tool-sends-a-signal-you-can-feel-1970-02-24",
+     "guid": "a8a1005b-30cc-2985-8b1d-731448ab9ee1",
+     "locale": "en-us",
+     "source_ids": [
+      "23f63a25172961c1e9d0809f8b5c57e75f9a07e2d48fedb0d6e6c690ec4e5232"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/f9/52/98/02b56aa19300c1/US3497668.pdf"
+    },
+    {
      "audio": "audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3",
      "audio_bytes": 2644888,
      "audio_sha256": "a5c74b46457fb677f7216dcbbd6a5ff1e8469d58e0bfc94aee988d5f98261769",
