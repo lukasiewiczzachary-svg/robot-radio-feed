@@ -1141,7 +1141,12 @@
       "The drawings lay out a proposed control arrangement. They do not tell us how many cranes have used it or how much time a crew would save on a real lift. What they show is a change to the relation between a command and the resulting motion. A button can ask the trolley to travel in a direction without requiring the operator to perform each separate movement by hand. The timer takes one part of that work, while the driver still chooses where the crane is to go.",
       "Think again about the trolley stopped at the end of the bridge. If the crane simply traveled there and braked in one motion, the suspended load could still be swinging. This proposal seeks to leave less of that motion behind by deciding when the acceleration changes should occur. It is not a different hook or a way to fasten the load more tightly to the trolley. It is a way of timing the drive so a second movement can undo some of the swing left by the first. That is the difference between merely stopping the trolley and bringing the load along with it."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0f1202fc-f825-832b-0be7-3ec4b091a766.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml",
+      "verified": "2026-11-29T07:47:13.268412+00:00",
+      "id": "0f1202fc-f825-832b-0be7-3ec4b091a766"
+    }
   },
   {
     "show": "pick-pack-sort",
