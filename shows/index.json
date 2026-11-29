@@ -2087,6 +2087,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/f0c09dbd-fa5e-28ee-f557-2116c0af8f6f.mp3",
+     "audio_bytes": 2597032,
+     "audio_sha256": "f0c09dbdfa5e28eef5572116c0af8f6f23acf2414109768432e5413e1dc4b3fb",
+     "event_id": "wearable-assistance-the-joint-above-the-elbow-1970-09-01",
+     "guid": "f0c09dbd-fa5e-28ee-f557-2116c0af8f6f",
+     "locale": "en-us",
+     "source_ids": [
+      "442f605eba0faaf24ab0ee30dd930c703df9a8d7636a79b81197cc1032ed40dd"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/54/cb/0c/b357e8a62bab7f/US3526007.pdf"
+    },
+    {
      "audio": "audio/3319e100-4436-a88b-d078-9f6effa0906e.mp3",
      "audio_bytes": 1921401,
      "audio_sha256": "3319e1004436a88bd0789f6effa0906ea250a54dafb4c247159ecc0d73aa584c",
