@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">From the Hedge to the Bin</title><desc id="desc">Separate paths run through a picking vehicle: fruit enters from the stairway on each side and goes to the fill point behind the vehicle; empty bins enter at the front and filled bins exit at the back.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="m0 0 10 5-10 5z" fill="#8a3d2c"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="m0 0 10 5-10 5z" fill="#3e604e"/></marker></defs>
+<rect width="1200" height="675" fill="#f0ebdc"/>
+<g fill="#243d30"><text x="62" y="93" font-size="61" font-family="Georgia,serif">From the Hedge to the Bin</text><text x="65" y="134" font-family="system-ui,sans-serif" letter-spacing="3.2" font-size="21">AGRICULTURAL ROBOTICS / NOVEMBER 1970</text></g>
+<path d="M65 171h1070m-1070 400h1070" stroke="#a5b19c" stroke-width="2"/>
+<rect x="233" y="237" width="675" height="268" rx="15" fill="#d8e0ca" stroke="#47664f" stroke-width="3"/>
+<g font-family="system-ui,sans-serif" font-size="22" fill="#283f33"><text x="258" y="271">Picking stairs and trough</text><text x="258" y="482">Picking stairs and trough</text><text x="71" y="380">Empty bins</text><text x="956" y="380">Filled bins</text><text x="723" y="322">Fill point</text></g>
+<g stroke="#8a3d2c" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M753 287H365v46"/><path d="M753 451H365v-49"/><path d="M374 367h428"/></g>
+<path d="M157 417H996" fill="none" stroke="#3e604e" stroke-width="4" stroke-dasharray="12 7" marker-end="url(#b)"/>
+<g fill="#faefda" stroke="#3e604e" stroke-width="3"><rect x="805" y="343" width="67" height="57" rx="4"/><path d="M823 343v57m30-57v57"/></g>
+<g font-family="system-ui,sans-serif" font-size="18" fill="#426150"><text x="64" y="622">FRUIT: SOLID PATH / BINS: DASHED PATH</text><text x="1134" y="622" text-anchor="end">Schematic after U.S. Patent 3,537,236</text></g>
+</svg>
