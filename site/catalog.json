@@ -40,6 +40,23 @@
     "audio": null
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "hops-picker-1970-09-08",
+    "lang": "en",
+    "title": "A Hop Picker That Supports the Vine",
+    "description": "A 1970 patent shows how inclined picking frames can support vines while moving fingers strip hops.",
+    "original": "1970-09-08",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf",
+    "paragraphs": [
+      "A U.S. patent issued September 8, 1970 describes a machine that strips hops from vines in the field. The design uses opposing banks of moving picking fingers. The frame angles help keep the vine extended and supported as the fingers strip the crop.",
+      "The banks are not identical. The outer bank is narrower than the inner one, and the gap between them is wider at the top than at the bottom. The machine handles the vines and the detached hops as separate material streams. A conveyor takes the removed hops onward to be separated and cleaned. The stripped vines are left on the ground.",
+      "The design shows how a harvesting machine can use the shape and arrangement of its moving parts to guide flexible material. The patent records a proposal, not evidence of yield, adoption or operating speed."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "turner-baggage-routing-1970-07-14",
