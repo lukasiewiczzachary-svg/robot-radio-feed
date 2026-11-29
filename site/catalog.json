@@ -94,6 +94,46 @@
     }
   },
   {
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "a-city-road-trial-starts-with-one-car-2026-11-29",
+    "lang": "en",
+    "title": "A City Road Trial Starts With One Car",
+    "description": "Gwangju's autonomous driving pilot moves from weeks of preparation to its first real-road trial, with one government-supervised test vehicle starting Monday, November 30, while broader rollout targets remain works in progress.",
+    "original": "2026-11-29",
+    "published": "2026-11-29",
+    "source": "https://www.koreatimes.co.kr/business/companies/20261129/gwangju-to-launch-real-road-autonomous-car-trial",
+    "paragraphs": [
+      "This is Robot Radio. November twenty nine, twenty twenty six. On permission to operate today, a city road trial starts with one car.",
+      "The Ministry of Land, Infrastructure and Transport announced Sunday that it will send out the first test vehicle for a pilot autonomous driving program in Gwangju starting Monday, November 30. The announcement marks a shift from weeks of behind-the-scenes preparation to an actual vehicle operating on public streets, even though it is only a single car to start.",
+      "Two weeks earlier, on November 16, the ministry described a city still getting ready. At that point, 67 software-defined vehicles had been delivered by Hyundai Motor to companies retrofitting them with sensors and autonomous systems, and RideFlux had just filed for a temporary operating permit on its first vehicle. The ministry was still reviewing paperwork and running vehicle evaluations, a joint operations office had not yet opened, and safety drills involving police and fire departments were still being planned. That earlier update was about setting up systems, not about cars driving on real roads.",
+      "By the November 29 report, the count of delivered vehicles had risen to 105, spread across Hyundai Motor, Autonomous A2Z and RideFlux, all undergoing the same retrofitting and inspection process described two weeks before. That is real progress from the 67 vehicles noted on November 16, but it is still short of the government's own target of 120 vehicles on the road by the end of this year, and further still from the 200-vehicle goal set for January. Those numbers are stated ambitions, not accomplishments, and the gap between them and the current count is a measure of how much retrofitting and permitting work remains.",
+      "The distinction between preparation and an actual road trial matters because the two involve very different kinds of work. Retrofitting means installing sensors and self-driving software onto vehicles that were originally built as conventional software-defined cars. Inspection means checking that each modified vehicle meets safety requirements before it is allowed anywhere near traffic. Temporary permits are government approvals granted case by case, confirming that a specific vehicle has passed review. None of that is the same as a vehicle actually driving itself down a public street, which is what begins on Monday with a single car.",
+      "Initial trials will concentrate on major roads around Gwangju Songjeong Station, Pyeongdong Industrial Complex and Cheomdan Area, before the program expands into other parts of the city. Through the first half of next year, safety drivers will stay on board every vehicle, ready to take control during emergencies. Alongside the self-driving cars, manually driven vehicles will also gather traffic data outside the designated test zones, feeding into standardization guidelines developed jointly by the ministry and the Korea Transportation Safety Authority.",
+      "That authority, known as KOTSA, has also been adjusting to the pace of the rollout. On November 18, it launched a temporary task force dedicated to processing permit requests, expanding its safety verification staff from two people to five. With autonomous vehicle operations nationwide projected to reach 3,000 vehicles next year, the ministry says it plans to streamline permit procedures for vehicles sharing identical specifications, rather than reviewing each one from scratch.",
+      "The ministry also established a new team on Thursday dedicated to overseeing the expansion of real-road trials to five or six demonstration cities, and to introducing autonomous demand-responsive transit across 50 routes nationwide next year. Ministry official Park Jun-hyung said Gwangju has now entered what he called a full-fledged testing phase with its first vehicle operating, and that the ministry intends to accelerate deployment of additional vehicles while keeping safety central to the process.",
+      "A city official, Park Jeong-hwan, said Gwangju is managing its field infrastructure and operating environment carefully so the city can serve as a practical testing ground for autonomous driving technology, while overseeing safety throughout the demonstration.",
+      "For now, what has actually happened is narrower than the government's stated goals: one vehicle beginning real-road operation on Monday, under direct human supervision, after weeks of retrofitting, inspection and permit review. The 120-vehicle and 200-vehicle targets remain markers for the months ahead, not descriptions of where the program stands today.",
+      "This is Robot Radio.",
+      "The November 16 ministry briefing also starts to answer a question that a fleet figure cannot answer. Who watches the individual cars? It describes an operations office that would bring participating companies' permitted areas and routes together in one platform. When the later report describes checking things like location, speed and vehicle status, that is part of the preparation around the cars. It does not tell us that the driving systems can handle every situation. A vehicle, a safety driver and an operations office have different roles in the test.",
+      "The same distinction applies to the response arrangements. The November 16 briefing describes preparations before first operation, including guidance on the roles of participating bodies and a rehearsal for an incident. A rehearsal tests whether people have a way to respond; it is not a test of how often the car will need help. For now, the evidence is about the arrangements made for a supervised trial. Its results will have to come from the road.",
+      "The timing of a permit also matters. The ministry’s earlier briefing described reviewing documents and assessing the first vehicle before it went onto public roads. Later vehicles were expected to move through the process as they became ready. That is why delivery to a developer does not establish that a car can join a test. Each count describes a different step in the rollout, and the later report does not turn the end-of-year target into an operating fleet."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "The Korea Times: Gwangju to launch real-road autonomous car trial",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261129/gwangju-to-launch-real-road-autonomous-car-trial",
+        "published": "2026-11-29"
+      },
+      {
+        "title": "Korea transport ministry: preparing Gwangju’s first real-road pilot car",
+        "url": "https://www.korea.kr/news/policyNewsView.do?call_from=openData&newsId=148975776",
+        "published": "2026-11-16"
+      }
+    ]
+  },
+  {
     "show": "robot-foundation-models",
     "show_name": "Modelos base para robots",
     "key": "robbyant-robot-map-memory-2026-11-27",
