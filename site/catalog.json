@@ -824,7 +824,12 @@
       "At a selected depth an electrical mechanism releases the line holding a pair of plugs away from one bottle’s ends. A resilient connection pulls the plugs into place, trapping the water that is then inside. Other bottles can remain open until their own sampling points.",
       "The design separates moving the instrument through the water from deciding when to retain a sample. It shows a proposed mechanism for collecting samples at preselected depths, not a demonstration of laboratory results or a claim that the device measures depth by itself."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml",
+      "verified": "2026-11-29T03:25:03.763417+00:00",
+      "id": "43098d9a-bf99-dd15-bc11-e5e19ef61685"
+    }
   },
   {
     "show": "robot-foundation-models",
