@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="585" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">A die lined up with its test record</title><desc id="d">Concept illustration: a circular wafer and separate rectangular photographic record sit on one aligned frame. One wafer position and the corresponding film position are highlighted.</desc>
+<defs><pattern id="g" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M33 0H0v33" fill="none" stroke="#bddeef" stroke-opacity=".62" stroke-width="1.6"/></pattern><clipPath id="c"><circle cx="303" cy="286" r="139"/></clipPath></defs>
+<path fill="#142a3b" d="M0 0h1040v585H0z"/><rect x="100" y="104" width="840" height="370" rx="30" fill="#1a3445" stroke="#7a9eb4" stroke-width="3"/>
+<circle cx="303" cy="286" r="139" fill="#24677f"/><path d="M157 140h292v292H157z" fill="url(#g)" clip-path="url(#c)"/><circle cx="303" cy="286" r="139" fill="none" stroke="#bfdfeb" stroke-width="4"/>
+<rect x="592" y="153" width="262" height="264" rx="14" fill="#244c61" stroke="#a8cadb" stroke-width="4"/><path d="M608 171h229v229H608z" fill="url(#g)"/>
+<path d="M313 281H718" stroke="#edc476" stroke-width="3" stroke-dasharray="11 10"/>
+<rect x="297" y="264" width="33" height="33" fill="#f4c46a" stroke="#fff4d8" stroke-width="3"/><rect x="703" y="264" width="33" height="33" fill="#f4c46a" stroke="#fff4d8" stroke-width="3"/>
+<text x="303" y="461" fill="#d6ebf1" text-anchor="middle" font-family="sans-serif" font-size="19">Wafer</text><text x="721" y="461" fill="#d6ebf1" text-anchor="middle" font-family="sans-serif" font-size="19">Test record on film</text>
+</svg>
