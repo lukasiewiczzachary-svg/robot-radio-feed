@@ -1821,6 +1821,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/69696186-ba23-8cee-be5c-c168db5e3887.mp3",
+     "audio_bytes": 2702149,
+     "audio_sha256": "69696186ba238ceebe5cc168db5e3887a52af4ba5ffd7b283ef14975d5a46e9d",
+     "event_id": "the-robot-cell-why-the-paint-fixture-turns-both-ways-1970-05-26",
+     "guid": "69696186-ba23-8cee-be5c-c168db5e3887",
+     "locale": "en-us",
+     "source_ids": [
+      "698f14f14a73527f8da4b5b98b5994c1a814393069e24ad32b17eaf3e3c862ea"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/50/a2/da/cbe7731d05e09a/US3513808.pdf"
+    },
+    {
      "audio": "audio/6b648247-0b9f-8c15-eb5f-7406076bb16e.mp3",
      "audio_bytes": 2514067,
      "audio_sha256": "6b6482470b9f8c15eb5f7406076bb16e4da86cc8d7430a867062ec7e6d0bb784",
