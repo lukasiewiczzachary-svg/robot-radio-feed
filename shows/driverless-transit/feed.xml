@@ -3,7 +3,7 @@
 <channel>
 <title>Driverless Transit</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml</link>
-<description>Autonomous shuttles, buses, and campus fleets</description>
+<description>Driverless Transit follows automation in shuttles, buses and other shared passenger services. We look at how a vehicle enters a route, the role of an onboard or remote operator, and what happens when traffic, weather or passenger needs interrupt the plan. A demonstration on a closed course, a public trial and regular transit service are different things. Each episode asks what an operator actually put into service and what evidence is available about boarding, transfers, accessibility and reliability. Follow the show for the decisions that turn a vehicle into a service people can use.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A Supplier for the Test Vehicle</title>
-<description>Clearpath gained permission to distribute a tool for automated vehicle research. The agreement covers test equipment, not a driverless service.</description>
+<description>Clearpath Robotics says it has obtained the rights to sell and support a vehicle research system from Sygnal Technologies through its component store. The two companies announced the partnership on December 1, 2021, in Waterloo. It offers research teams a way to source a tool for testing automated driving, without implying that the tool can drive a car on its own. That distinction is the clearest way to understand what changed today: access to a component, not the arrival of a finished vehicle.
+
+The component is what engineers call a drive by wire system. In this context that means a way for a vehicle to receive electronic requests for steering, braking and acceleration. An electronic request is not a decision about the road. It carries a decision from elsewhere in the research system to the part of the vehicle that moves. The system described in the announcement doesn't tell a car which route to take or whether a person is about to step into its path. Those decisions are outside the scope of the gear Clearpath is authorized to distribute.
+
+Why is the supply of a component news to a research group? A team investigating a question about automated driving needs something consistent to test against. If it has to spend its time creating a new way to connect every development vehicle to the research system, that work can take attention away from the question it came to answer. A component that can be ordered and supported through an existing supplier gives a team a choice: buy and evaluate an available piece, or do that part of the work itself. The announcement does not say which choice is right for every lab.
+
+Clearpath says its agreement covers sales and support worldwide. The two promises are related but different. A way to purchase research hardware puts the part within reach. A source of support gives a team somewhere to ask what the part was designed to do and where its documented limits are. For researchers, knowing where those limits are can matter as much as the list of features, especially when a system becomes one part of a larger experiment. The statement doesn't identify which vehicles individual customers will use or how many groups will buy the system.
+
+The agreement also highlights a distinction that can get lost in news about self driving cars: the difference between a research platform and an operating service. A research platform is a place to ask whether an idea works under specific conditions. A service has to demonstrate that it can perform its intended job within a defined set of operating conditions. An announcement about a component is not evidence for that later stage. This one gives no public record of journeys, rider trips or comparative safety results. It names the product, the distribution channel and the audience.
+
+Research is often easier to compare when teams can describe which parts they kept the same between trials. If a group wants to test two ways of deciding when to slow, for example, it needs a defensible account of what it changed and what it held constant. Otherwise it can be hard to say whether a new result came from the decision process or something else in the vehicle. Identifying the part a researcher can buy does not settle that experimental question. It does let readers distinguish one element of the setup from the full system under study.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/driverless-transit/en/a-supplier-for-the-test-vehicle-2021-12-01/
+Original source: https://clearpathrobotics.com/blog/2021/12/clearpath-announces-partnership-to-accelerate-autonomous-vehicle-development/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>320</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,22 @@
 </item>
 <item>
 <title>When the Safety Driver Leaves the Seat</title>
-<description>Nuro, Lucid and Uber announced on November 24, 2026 that they have begun fully driverless testing on public roads in the San Francisco Bay Area, with no safety driver in the vehicle. The companies described employee rides starting soon and a possible public launch in early 2027, but no consumer ride service exists yet.</description>
+<description>Nuro, Lucid and Uber said on November 24, 2026 that they have begun fully driverless testing on public roads in the San Francisco Bay Area. The announcement, distributed as a joint company release and also carried by Business Wire, marks a step in which the human safety driver is no longer present in the vehicle during road testing. The companies were explicit that this is a testing phase, not the start of a consumer ride-hailing service.
+
+Under the arrangement, Nuro supplies the automated driving system that operates the vehicle, Lucid provides the vehicle itself, and Uber is positioned as the eventual partner that would connect riders to a public service through its network. Lucid supplies its Gravity vehicle for the robotaxi test program. As of this announcement, Uber's role remains forward-looking rather than active; no consumer bookings through Uber's app were described.
+
+The initial driverless testing is confined to four cities in the South Bay area: Palo Alto, Mountain View, Los Altos and Sunnyvale. The companies said employee rides were expected to start soon, meaning rides for company personnel rather than the general public. A public launch was described as planned for the first quarter of 2027, but the release is explicit that this is a plan, not a milestone that has been reached.
+
+The companies pointed to a broader body of work behind the announcement. Since December 2025, Nuro has said it tested Lucid Gravity vehicles on public roads in the Bay Area and in Houston, in each case with a safety driver present. Separately, the companies cited simulation testing and closed-course testing in Las Vegas as additional components of their safety case. These are three distinct evidence streams, cited by the company, rather than findings from an independent safety audit.
+
+Analysis: the regulatory approvals named in the release are not interchangeable, and conflating them would overstate what has actually been authorized. California's Public Utilities Commission has approved a drivered pilot, in which passengers can ride with a safety operator aboard. The California DMV separately approved driverless testing, which permits testing without a human behind the wheel but does not constitute authorization for a commercial, fare-paying service. The companies did not announce clearance to run a public robotaxi service.
+
+Analysis: the release also states that Lucid has delivered more than 100 vehicles into the program. That figure describes a cumulative production and delivery count over time. It does not indicate how many vehicles are operating driverless at any given moment, how many miles have been driven without a safety driver, or how many rides, if any, have occurred. Readers should treat it as a manufacturing milestone rather than a measure of current driverless operations.
+
+Several details that would normally accompany a service milestone are absent from the announcement. There is no published pass-or-fail metric for the driverless testing phase, no disclosed operating hours or geofence boundaries at the driverless stage, and no indication that any member of the public has yet taken a ride. The safety claims in the release are company-reported assertions tied to the companies' own testing and simulation programs, not conclusions reached by an outside regulator or independent evaluator.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/driverless-transit/en/when-the-safety-driver-leaves-the-seat-2026-11-24/
+Original source: https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>342</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

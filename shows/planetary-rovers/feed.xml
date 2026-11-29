@@ -3,7 +3,7 @@
 <channel>
 <title>Planetary Rovers</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml</link>
-<description>Lunar and planetary rovers, landers, and field science</description>
+<description>Planetary Rovers follows the machines that travel the surfaces of the Moon, Mars and other worlds. From wheels and steering to navigation and onboard decisions, we look at how engineers design for terrain a rover cannot fully see until it arrives. Episodes use mission records, test reports and design studies to separate what flew, what was tested on Earth and what stayed on paper. We pay attention to what an operator could see and change from a distance, and what the rover had to manage for itself. Listen to understand how a machine moves when getting it unstuck is not a simple service call.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,24 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>When Curiosity Came Back Into Contact</title>
-<description>How the Curiosity rover kept observing while the Sun interrupted new commands, and how its team began catching up on the data.</description>
+<description>On November 29, 2023, NASA reported that contact was returning after a solar conjunction. Curiosity had continued observations while parked at its drill site, and the team expected more of the saved data to arrive.
+
+The day's news is not that the rover has moved. It is that a team on Earth is getting back to the ordinary rhythm of sending work to a machine on Mars, and hearing what the machine did. The space agency reports that Mars has just come out from behind the sun as seen from Earth. For about three weeks the mission could not safely send new commands. The early assessment says the rover appears to have come through in good shape, but the data are still arriving.
+
+The rover was already parked at its drill site before the pause. That location matters because it separates staying in place from standing idle. A plan sent before the interruption gave the rover observations to carry out for a run of martian days. On November 29 the team describes work carried out under that earlier plan and begins laying out new work. Sending a plan, doing the work, and receiving the results are separate events here. The sun's position affected those events differently.
+
+Some of the work was aimed upwards. The rover's engineering cameras made images of the atmosphere. Another instrument measured argon. Those are two different ways of looking at conditions around the rover. The imaging produces something the team can inspect visually when it comes home. The argon measurements are a separate observation. The agency does not announce a new finding from either one on this date. It reports that the observations were made while the rover stayed at the site.
+
+Now follow the record of that work. The rover was sending science and engineering data to satellites circling Mars. Those satellites serve as relays. Receiving data at a satellite is not the same as receiving it on Earth. Near the end of the conjunction, interference from the sun left some data arriving at Earth in pieces. A picture can arrive with blanks in it. That visible gap does not tell you that the camera missed the corresponding part of the view. It tells you that part of the record has not arrived.
+
+The mission expects retransmission to fill the gaps as the alignment improves. That is a plan for recovering data, not an announcement that the blanks have all gone. The rover can be in reasonable health and the team can still have incomplete evidence of everything it did. If you were looking at one of those partly received pictures on the day of the update, you would know that you had part of the picture, and that a further copy was expected. You would not yet be looking at the complete view.
+
+The new observing plan still spends time at the same site. The cameras are scheduled to make more observations of the sky, including clouds and dust, and the main camera is due to add photographs of the workspace. The team describes joining frames into a larger view. A wider view of the area near a parked rover is not the same as covering new ground. It is a different kind of progress, a better record of where the rover is and what it can see from there.
+
+There is also work that looks back at subjects already observed. The plan calls for returning to the drill hole and a nearby target to look for changes. A repeat visit by a camera can matter even when a rover has not travelled an inch. The comparison needs evidence from more than one observation. The team also schedules a diagnostic for the camera's filter wheel. That is a check on an instrument, not a new result about the landscape. Both types of work are in the same update, but they answer different questions.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/planetary-rovers/en/when-curiosity-came-back-into-contact-2023-11-29/
+Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-conjunction-2023/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>302</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

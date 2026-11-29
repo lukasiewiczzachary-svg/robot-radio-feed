@@ -3,7 +3,7 @@
 <channel>
 <title>Ocean Instruments</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml</link>
-<description>Marine science, mapping, and robotic observing</description>
+<description>Ocean Instruments follows the devices that measure the ocean and bring samples back to the surface. We look at what an instrument senses or collects, how it reaches the right depth, how operators know the sample came from the intended place, and what can go wrong before the data gets home. Episodes bring together historical designs and current research tools for ocean scientists and engineers. A paper design, a test at sea and a system that can repeat a measurement at sea offer different kinds of evidence. This show is about telling those apart and understanding what the instruments reveal.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A Robot Arm Meets the Scale of a Fish Farm</title>
-<description>Students visited a Norwegian fish farm while studying underwater robotics. The full-size net pens put the simulated arm and the surrounding observation tools in context.</description>
+<description>Two students visited a fish farm off Norway's coast, where round net pens extend below the water. What they could not see from a computer simulation was how large the site would feel beside an actual net. For one mechanical engineering student, that was part of the educational value of a research internship: a robot arm designed in a model was intended for a task on a physical structure in moving water. The visit brought the two views of the problem together.
+
+The Massachusetts Institute of Technology's Sea Grant program described the visit in a story published December 1, 2025. That is the publication date of the account, not the date the students arrived at the farm or the date a robot carried out a repair. Sea Grant and its Scandinavian exchange partner arranged summer internships at SINTEF Ocean in Norway through a program called AquaCulture Shock. The host laboratory studies robotics and autonomous systems for offshore aquaculture. The students visited the Singsholmen farm off the island of Hitra to see the setting behind some of that work.
+
+The mechanical engineering project used a simulation of a robotic arm associated with an underwater vehicle. MIT describes the project as research toward an underwater system that could navigate the farm and repair damaged nets. It does not say the student put a working arm in the sea or carried out a repair. A simulation is valuable for exploring a proposed system. It is also a different kind of evidence from a test on the water. In this account, the farm visit and the simulation are documented; a successful underwater repair is not.
+
+That distinction helps explain why the size of the farm mattered to the students. MIT describes a site with round net pens that extend below the surface and are about fifty meters across. The dimensions convey the physical setting, not the reach of the proposed arm. An illustration of a single arm next to a net can make the two look commensurate. The story offers no evidence for assuming one vehicle could inspect a whole pen, reach every tear, or repair damage in a specified amount of time. It describes students learning about the size and conditions of the problem.
+
+Robots were just one part of a much broader observation effort. A researcher at the host institute described environmental sensors for tracking oxygen, water temperature and currents. He also described cameras, acoustic instruments that send out sound to help locate fish, and tools for gathering and showing information to farm staff. These are examples of what researchers and operators can observe. The report does not claim that the students invented those instruments or that the simulated arm could use them all. The examples help explain why the work belongs in the same conversation as ocean instrumentation rather than as an announcement of one finished machine.
+
+In engineering terms, sensing and acting are separate demands. A sensor can help describe the surroundings, but it does not move a robot arm. An arm can move in a model, but that does not independently establish what the vehicle can observe or how it will behave next to real netting. The distinction is especially useful when reading a short report about autonomy. The account here shows several kinds of work at the same site. It leaves open how a future system would combine them or how it would perform. That is a limitation of the public evidence, not a verdict on the research.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01/
+Original source: https://news.mit.edu/2025/aquaculture-shock-ai-and-autonomy-aquaculture-1201</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>362</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,22 @@
 </item>
 <item>
 <title>A Sampler That Flushes Before It Closes</title>
-<description>Robot Radio report dated October 6, 1970, on US Patent 3,531,995, a deep submergence water sampler that floods open on descent and closes by linked pistons purging and then sealing a cylinder at a chosen depth.</description>
+<description>A U.S. patent granted October 6, 1970 describes a device for trapping a water sample at a selected depth. Its central idea is to push out water already in the chamber before sealing the sample.
+
+The grant issued today describes a way to lower a sampling instrument beneath a deep submergence vehicle. The challenge is to bring back water from a chosen point in the descent, rather than a mix of water left over from the journey down. That is a different job from simply closing a bottle underwater.
+
+The design starts from an open condition. The cylinder at the heart of the device has a piston rod running through it, equal in length to the cylinder itself, with a piston disc fixed at each end of that rod. Before release, the rod and its pistons are held apart in a cocked position, so the cylinder is open at both ends. The specification is explicit that the whole mechanism is meant to be flooded as it descends. Nothing about the housing resists the entry of water. This open condition is treated in the disclosure as a precondition for the device working at all, not as an incidental detail.
+
+The reason an open descent matters is that water sampled at one depth is not a stand-in for water at another. An instrument that trapped a volume on the way down, or that carried along whatever filled it at the surface, would return a mixture with no clean claim to represent any single depth. By keeping the cylinder flooded and open until the moment of actuation, the design confines the question of what the sample represents to a single instant, deferred until the mechanism is told to act. The patent does not say what that instant should be, or how deep it should occur; it describes only the mechanical means for making the moment distinct.
+
+That mechanism has two separate jobs, and the specification is careful to keep them apart. The first job is expelling whatever water already occupies the cylinder from the open descent. The piston at one end travels inward and pushes that resident water out through openings in the header at the far end. The second job, described as following immediately behind the first, is sealing the cylinder once the piston carrying out the expulsion has passed through. The same stroke that clears the old water also closes the end that was open to let it out, so that water now entering from the surrounding depth becomes trapped rather than merely passing through again.
+
+This two-part action depends on the pistons being linked rather than independent. Because both pistons are fixed to the opposite ends of a single rigid rod of fixed length, they cannot act separately. The travel of one piston into the cylinder is tied directly to the travel of the other. One disc clears the old contents out one end while the other disc, moving by the same stroke, closes off the far end. The rod functions as the coupling that converts a single triggered motion into the two actions of purging and sealing, occurring together rather than as a sequence of independently timed steps.
+
+The trigger for this motion is a fusible wire, lashed under tension so it holds the piston assembly in its open, cocked state against the pull of an elastic member running the length of the rod. Fusing that wire, described as done by passing current through it from a remote station, releases the tension and lets the elastic member draw the rod and its pistons through their stroke. The patent frames this as the sole function of the trigger: releasing a held position, not performing the purge or the seal itself. Those actions are the work of the linked pistons once released, not of the wire.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/a-sampler-that-flushes-before-it-closes-1970-10-06/
+Original source: https://patentimages.storage.googleapis.com/fd/74/64/6de048f56fe11d/US3531995.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>361</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +64,14 @@
 </item>
 <item>
 <title>Closing a Bottle at Depth</title>
-<description>A 1970 patent proposes collecting several water samples on one descent by closing bottles independently at selected depths.</description>
+<description>A U.S. patent issued January 13, 1970 describes a device that can collect more than one water sample during a descent. It carries several open-ended bottles on one holder. As the instrument descends, water can pass through bottles not yet closed.
+
+At a selected depth an electrical mechanism releases the line holding a pair of plugs away from one bottle’s ends. A resilient connection pulls the plugs into place, trapping the water that is then inside. Other bottles can remain open until their own sampling points.
+
+The design separates moving the instrument through the water from deciding when to retain a sample. It shows a proposed mechanism for collecting samples at preselected depths, not a demonstration of laboratory results or a claim that the device measures depth by itself.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/multi-depth-water-sampler-1970-01-13/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>257</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

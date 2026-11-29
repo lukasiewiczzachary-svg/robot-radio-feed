@@ -14,7 +14,22 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>One Game Board, Many Robots</title>
-<description>A classroom robot took a different path to lifting a model shuttle. An MIT profile follows the student behind it from hands-on design to supporting other engineers.</description>
+<description>A tabletop Mars course gave a group of engineering students the same model shuttle and the same rules. Austen Roberson, an aerospace engineering senior, saw a different way to lift it. Instead of driving the gears built into the game board, he used a claw to reach around the model and lift it from the outside. The university's profile, published November 30, 2022, reports that his approach won the classroom contest. It does not date the contest itself.
+
+The project came out of an autonomous machines design and manufacturing course at the Massachusetts Institute of Technology. Students had to design, build and program a robot to complete tasks on a themed board. What stood out to Roberson was not simply that a robot could lift an object. The class had been handed a common problem, and students produced different machines to solve it. The board constrained the test, but it did not prescribe a single machine.
+
+The difference between the two approaches matters. Using the board's gears would use the lifting mechanism already provided. Gripping the shuttle instead called for the student's robot to make contact with the model and lift it directly. The profile does not give dimensions, scores, engineering drawings or the other entries' details. There is no basis here to rank grippers in general or suggest the same design would work outside a classroom. The documented result is the outcome of this competition.
+
+One way to read the example is as a lesson about requirements. A task can specify the result without specifying the mechanism. Here, raising the shuttle was the objective. The board suggested one way of reaching it. Roberson treated those as two different things. That distinction is useful far beyond one exercise: the part of an assignment that looks most obvious can turn out to be a suggestion, while the outcome is what students are actually being asked to engineer.
+
+The project also brought together activities often taught separately. Making the hardware was one part of the work, programming it was another, and neither alone would have made the classroom machine complete the task. Roberson was majoring in aerospace engineering and minoring in computer science. The profile describes his interest in projects where both fields matter. He pointed to space rovers as an example of that interdependence: a machine needs both hardware that can perform the work and software that can tell it what to do. The classroom model was not space hardware, but it gave students a tangible version of a problem spanning those two fields.
+
+The profile did not stop at the design bench. Roberson also took courses in science, technology and society. He told the university that engineers need to think about whom technology helps and what it changes for them. That is a different question from whether a claw can lift a model. The two questions belong together in this account of an engineering education: first, does a design perform the intended task; second, is the task itself worth doing, and who gets to say so?
+
+There was another part of Roberson's education outside the classroom. The profile says he served for two years on the executive board of the National Society of Black Engineers. He helped organize events including interview preparation and financial literacy workshops. Those activities did not produce a machine. They gave him a way to contribute to a community of people pursuing engineering careers. He also recalled an early conference with members from other schools as a meaningful experience, describing the value of meeting people with related professional goals and experiences.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/one-game-board-many-robots-2022-11-30/
+Original source: https://news.mit.edu/2022/austen-roberson-robots-1130</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>340</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +40,20 @@
 </item>
 <item>
 <title>When Robotics Labs Opened Their Doors</title>
-<description>Robot Radio recaps the opening days of the 2011 European Robotics Week, focusing on open labs, hands-on student workshops, and an online viewing option, based solely on the organizers' November 29, 2011 German-language announcement.</description>
+<description>On November 29, 2011, the organizers of the first European Robotics Week reported on a public program that had opened a day earlier. The events were announced, not independently observed outcomes.
+
+Across the continent this week, laboratories, workshops, and training centers are opening their doors in a coordinated celebration announced as the European Robotics Week, launched one day before this broadcast and scheduled to continue through the week ahead. More than one hundred thirty organizations spread across nineteen European countries have announced their participation, and organizers say the full week will include upward of three hundred fifty separate events and activities. The stated purpose, according to organizers, is twofold: inform the general public about the state of robotics research, and spark enthusiasm in younger people who might one day choose robotics as a field of study or work.
+
+One coordinator involved in organizing the online initiative described a very personal motivation behind it. In public remarks, he said he was proud, as are many robotics researchers across the continent, of what European robotics has achieved, and that this week offered a rare opportunity to show that body of work to a broader audience. That sentiment, organizers say, is at the root of why the week exists at all: not simply to showcase finished products, but to let outsiders see the day-to-day work and the people doing it.
+
+What makes this week different from an ordinary conference or trade show is its emphasis on direct human contact with machines rather than lectures alone. One research institute announced an experiment-days format, inviting students and prospective researchers to walk through active laboratories, see current project demonstrations, and try hands-on exercises meant to sketch what a next-generation robotic solution might look like. Organizers describe this as a chance for participants to test, in a very literal sense, whether they have what it takes to become the roboticist of tomorrow. A companion career-days format was also announced by the same institute, aimed squarely at channeling that curiosity toward concrete study and career paths in applied robotics research.
+
+The emphasis on physical, hands-on contact runs through nearly every format announced this week, even though the audiences differ sharply in age and background. A university-age visitor touring an open laboratory gets to see active hardware and attempt a guided exercise; a ten-year-old in a multi-day workshop gets to program a small robot with his or her own hands and watch it move to music; a secondary-school class gets a guided session inside a working facility rather than a classroom lecture. What ties these together is the same underlying idea organizers state plainly: robotics is better understood by encountering a machine directly than by reading about one.
+
+Other organizers chose a very different register. One manufacturer announced that staff members would visit schools and kindergartens throughout the week to tell stories involving robots, a format pitched at the youngest possible audience rather than university-age students. The same organization separately invited secondary-school classes from its surrounding region to hold a class session on its own premises, giving older students a chance to learn about robots in a more structured instructional setting. And for an adult audience with no technical background at all, that manufacturer announced an evening lecture, held the night the week began, billed as a survey of robotics history from ancient literature to the present, followed by a second talk looking ahead from industrial to service robotics.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/when-robotics-labs-opened-their-doors-2011-11-29/
+Original source: https://old.eu-robotics.net/robotics_week/newsroom/press/europaeische-woche-der-robotik.html?changelang=4</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>410</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +64,14 @@
 </item>
 <item>
 <title>Moving the Orchard Workstation</title>
-<description>A 1970 patent shows how an orchard vehicle moves workers and carries picked fruit to bins without choosing the fruit itself.</description>
+<description>A U.S. patent issued November 3, 1970 describes a vehicle that moves between two rows of fruit trees. People still pick the fruit by hand. The machine changes how they reach it and where it goes after they pick it.
+
+Two adjustable stairways carry the pickers at different heights. The vehicle can bring those stairways closer to or farther from the hedgerows. At the sides, conveyors receive the fruit from the workers and hand it off to a central conveyor. In the proposed arrangement, the machine takes in bins at the front and leaves them behind as it advances.
+
+The patent puts the layout of the orchard and the layout of the machine in the same design problem. It describes a mechanical way to move workers, fruit and bins through a row, not a system that decides which fruit to pick or an independent measurement of productivity.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/fridley-orchard-workstation-1970-11-03/
+Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,7 +82,16 @@
 </item>
 <item>
 <title>Watching several road tunnels from one room</title>
-<description>June 25, 1970: An engineering report describes how a control room gave crews a shared view of conditions in several road tunnels while some equipment responded locally.</description>
+<description>In a 1970 engineering report on a stretch of expressway, several road tunnels shared a control room even though they did not all need the same equipment. Some needed powered ventilation; others did not. The central room had to show staff both what was happening across the route and which tunnel each signal came from.
+
+A panel laid out to resemble the equipment helped make that distinction. An indicator could show that something had changed and point staff toward the place it happened. The panel showed equipment status, faults and the active mode of control. Some readings stayed visible; others could be called up as needed. That let the engineers show more information without giving every reading an instrument of its own.
+
+The tunnels also had local automatic controls. Lighting, for instance, could respond to outside brightness while staff in the central room could still see its status and control it manually. The report described an installation that was operating at the time. It did not report whether the setup reduced crashes, saved staff time or changed how often people had to intervene.
+
+The detail worth keeping is the layout of the panel. A signal that something has changed is more useful when staff can also see where it changed and which kind of control was active.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/road-tunnel-control-room-1970-06-25/
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>254</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

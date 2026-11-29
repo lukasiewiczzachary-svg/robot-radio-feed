@@ -3,7 +3,7 @@
 <channel>
 <title>Robot Grippers</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</link>
-<description>Grippers, tactile hardware, and robotic hands</description>
+<description>Robot Grippers looks at the parts of a robot that first touch the work: fingers, jaws, suction cups and the sensors that help them hold, move and release objects. We follow designs through their trade-offs. A grip that works on one rigid part may not handle a soft, wet or oddly shaped object, and a strong grip can still damage what it holds. Episodes compare prototype claims with the demonstrations behind them and look at what a design would need to work repeatedly. For people building or buying robot hands, the question is not just what it can pick up, but what it can put down intact.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Where the Pull Reaches the Grip</title>
-<description>An MIT laboratory gripper closed faster and applied more force after researchers changed how the actuator pulled its fingers.</description>
+<description>A laboratory gripper at the Massachusetts Institute of Technology closed its fingers three times as fast and applied thirty times the force of a comparison version, the institute reported on December 1, 2025. The difference was a synthetic link that transferred a pull from the gripper's actuator to its fingers. The team did not show that those numbers carry over to other robots. The experiment asked a narrower question: how much of the pull available inside a tiny machine actually reaches the part that does the work?
+
+Think of a gripper as a chain. At one end is something that can produce movement; at the other is the finger that touches an object. Between them is a mechanical connection. If that connection uses up too much of the available movement or does not transmit force well, a stronger actuator is not necessarily the first thing to look for. Sometimes the snag is in how the parts meet. That is a familiar problem at a larger scale too. A motor rating tells you what the motor can do, not what will happen once it has to move the rest of a machine.
+
+In the comparison reported by the university, the team kept the focus on the same gripper design with and without the connecting tendons. That baseline matters. If you compare completely different machines, the result might be due to one of many changes, including the shape of the fingers or what drives them. Here the question was how much difference the link itself could make for this design. The gains are large against that particular baseline. They are not numbers for comparing the gripper with every other hand, claw, or industrial tool.
+
+The threefold speed result and the thirtyfold force result describe different things. A finger can close quickly when little is in its way and still be unable to hold an object securely. A slower finger can push harder. A single measure would not give a clear picture of what changed. This is why a useful comparison tells you what moved and what was measured at the point of contact. The news here is that both measures improved in the reported setup, not that the gripper can be presumed to pick up any particular object.
+
+The researchers also reported an elevenfold improvement in power relative to weight. That is a third measure, not a sum or multiple of the others. Power relative to weight matters when what moves has to be carried by the machine itself. Put a much heavier drive or linkage on a little robot, for example, and it can alter how the rest of that robot moves. For engineers choosing where to spend their weight budget, better transmission can be worth examining before adding a bigger drive. What counts depends on the full machine and the job it is meant to do.
+
+The group reported that the gripper maintained performance across seven thousand cycles in its laboratory tests. That makes the evidence more useful than a single dramatic closing motion. It does not define how long a finished product would last. Repeated motions in a controlled test do not tell you what would happen with irregular loads, different objects, or a change in the environment. A test that repeats the same action is worth having because it is clear about what it measures. It is equally important to be clear about what it leaves unanswered.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/where-the-pull-reaches-the-grip-2025-12-01/
+Original source: https://news.mit.edu/2025/artificial-tendons-give-muscle-powered-robots-boost-1201</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>313</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,24 @@
 </item>
 <item>
 <title>Why a Heavier Arm Changes What It Can Hold</title>
-<description>A Robot Radio report examining the Universal Robots announcement of its new heavier rated arm, separating stated facts from offered examples and explaining what a rated payload actually establishes about carrying tooling for removing and loading parts.</description>
+<description>On November 29, 2023, Universal Robots announced the UR30, a collaborative arm with a rated 30-kilogram payload. Its machine-tending example makes clear why some of that capacity can go to tooling as well as parts.
+
+the manufacturer released an announcement describing a new arm built for heavier work. The new arm carries a rated payload of thirty kilograms, a figure the company presents as a formal rating rather than a casual estimate. This rating places the new arm as the second machine built on an architecture the manufacturer already uses in an earlier robot. The company frames the rating as a baseline for planning integration, not a promise about how any single task will perform once installed on a factory floor.
+
+the manufacturer separately described the physical weight of the arm itself, putting the body at roughly sixty three kilograms. That number describes the robot as an object sitting on a mount, while the payload rating describes what the arm can lift and carry during motion. Keeping those two figures apart matters because a heavier body does not automatically mean a heavier allowed load, and a heavier allowed load does not say anything about how much the arm itself weighs when it ships.
+
+Among the possibilities the manufacturer raises is the idea of an arm carrying two separate tools at once, one for removing a finished part and another for loading fresh material. The company describes this as something a higher payload rating can support, since each tool and each workpiece adds weight that counts against the overall limit. Carrying two tools is presented as an application the extra rated capacity makes available, not as a built in behavior that happens automatically once the arm is turned on.
+
+It is worth separating what the manufacturer actually demonstrated from what it only described as a possibility. The company points to a public demonstration of material handling at a trade show, which stands as the stated test behind this announcement. The idea of removing a finished part and loading new material in one pass is offered as an illustrative example of what the added payload makes possible, not as a result the company showed working in front of an audience.
+
+That distinction matters because the manufacturer does not claim the double tooling example produced any measured savings in cycle time or any count of parts moved. The announcement does not say the single pass approach was tried and timed, nor does it compare it against handling one tool at a time. What the company offers is a description of a capability made possible by extra payload, left open as something customers might configure for their own purposes later.
+
+A rated payload figure establishes a ceiling the manufacturer certifies the arm can handle across its full reach, not a recommendation for every situation an owner might attempt. It tells an engineer how much combined weight of grippers, fixtures and parts the arm is allowed to carry at once. It does not by itself describe how a tool is mounted, how a workpiece is held, or how a plant arranges its line, since those remain separate decisions made after the rating is known.
+
+Beyond tending machines, the manufacturer lists palletizing and high torque fastening among the uses it expects the new arm to serve. Each example shares the same underlying idea, that the added payload rating opens tasks that a lighter arm in the same family could not attempt with the same tooling attached. The company presents these as a set of possible uses tied to the new rating, rather than claiming the arm has already been proven across every one of them.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/why-a-heavier-arm-changes-what-it-can-hold-2023-11-29/
+Original source: https://www.universal-robots.com/news-and-media/news-center/universal-robots-continues-its-innovation-journey-by-launching-new-30-kg-collaborative-robot/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>382</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +66,18 @@
 </item>
 <item>
 <title>What a Tendon Does in a Robot Hand</title>
-<description>A November 29, 2016 anniversary episode on US Patent 9,505,134, examining how a tendon anchored at a robot finger's far segment produces rotation at the joints between phalanges, how three fingers and a thumb attached to a base structure form a hand, and what the patent record does and does not establish.</description>
+<description>A patent issued November 29, 2016 describes pulling tendons to move several finger joints as part of an articulated robotic hand.
+
+A patent granted on this date describes a robotic lower arm and hand whose digits move when a tendon pulls. That sounds like one motion, until you ask where the cable attaches and how far from that point the movement appears. A human finger is not a straight rod, and neither is the sort of robotic finger described here. It consists of several short pieces linked by joints. The patent's useful starting point is to think of a bend as something happening at a series of connections, rather than as a single hand shaped part moving all at once. The document is a record of that arrangement, not a demonstration video.
+
+At the center of the disclosure is a simple chain of parts. Each digit, meaning each finger or thumb, is built from four segments called phalanges. The text labels them first, second, third, and fourth. The first phalange attaches to the base structure of the hand. The second phalange extends from the first. The third extends from the second. The fourth, the farthest segment from the base, extends from the third. Between each pair of neighboring phalanges sits a joint, and each joint defines its own axis of rotation. A first joint connects the first and second phalanges about a first axis. A second joint connects the second and third phalanges about a second axis. A third joint connects the third and fourth phalanges about a third axis. That gives each digit three joints and three axes along its length, the same general layout as the knuckles in a human finger.
+
+Now consider the tendon. The patent states that a tendon is operatively connected to the fourth phalange of each digit, that is, the segment at the very tip. The tendon's job, according to the claims, is to apply a torque to that fourth phalange so as to urge it, and the chain of phalanges behind it, to rotate in a given direction about their respective axes. This is the distinction worth sitting with. The place where the cable is attached and pulled is the far tip segment. The place where rotation is defined to occur is not that attachment point itself, but the joints located back along the digit, at the first, second, and third axes between each pair of segments. A pull applied at one end of the chain is described as producing turning motion distributed across joints positioned elsewhere along that same chain. The patent does not offer this as a general principle of mechanics; it only describes this specific structure and this specific claimed relationship between a tendon and the joints of a digit.
+
+The hand as a whole is formed by mounting several such digits to a common base structure that the patent calls the palm. Three of the digits are called fingers, numbered first, second, and third. The first finger sits next to the thumb and corresponds in position to a human index finger. The second finger sits between the first and third, corresponding to a middle finger. The third finger sits at the opposite edge, corresponding to a pinky. The fourth digit is the thumb, and it is described differently from the fingers. Its first phalange is pivotably attached to the base structure at its own base axis, and that base axis is said to run generally perpendicular to the thumb's other three axes. In plain terms, the thumb is given an extra, differently oriented joint where it meets the palm, distinguishing how it can move relative to the base structure from how the three fingers move relative to that same base.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/what-a-tendon-does-in-a-robot-hand-2016-11-29/
+Original source: https://ntrs.nasa.gov/api/citations/20160014462/downloads/20160014462.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>323</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
