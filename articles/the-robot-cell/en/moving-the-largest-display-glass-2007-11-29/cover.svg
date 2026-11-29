@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">Moving the Largest Display Glass</title><desc id="d">Conceptual outline of a large glass sheet over two fork-like arms connected to a linked industrial lift column. The geometry is editorial and is not an equipment drawing.</desc>
+<defs><pattern id="mesh" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#a9c3cb" opacity=".28"/></pattern><linearGradient id="pane"><stop stop-color="#70c7ca" stop-opacity=".32"/><stop offset="1" stop-color="#5da6cf" stop-opacity=".76"/></linearGradient></defs>
+<rect width="1040" height="585" fill="#eef2ef"/><rect x="28" y="25" width="984" height="535" fill="url(#mesh)" stroke="#a1b5b9"/>
+<text x="57" y="76" font-family="system-ui" font-size="16" fill="#356d7c" letter-spacing="4">THE ROBOT CELL / NOVEMBER 2007</text>
+<path d="M98 381 634 295l306 107-536 48Z" fill="#d8e3df"/>
+<path d="M187 370h122v22H187zM233 348l22-126 62 40 17-124" fill="#203f52"/><path d="M248 363 270 234 332 274 349 143" fill="none" stroke="#47768c" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#233d49" stroke="#a4c4ca" stroke-width="4"><circle cx="270" cy="234" r="15"/><circle cx="332" cy="274" r="15"/><circle cx="349" cy="143" r="15"/></g>
+<path d="M343 178 753 125m-388 84 409-54" stroke="#c57840" stroke-width="11" stroke-linecap="round"/><path d="M363 168 768 110m-375 89 405-58" stroke="#e6b67a" stroke-width="7" stroke-linecap="round"/>
+<path d="M318 148 716 90 904 156 506 218z" fill="url(#pane)" stroke="#28788f" stroke-width="3"/><path d="M345 154 716 101 871 155 505 207z" fill="none" stroke="#deffff" stroke-width="2" opacity=".83"/>
+<path d="M781 235h146m-58-28v58" stroke="#5a91a0" stroke-width="1" stroke-dasharray="5 6"/><text x="780" y="286" fill="#35616c" font-family="system-ui" font-size="15">ILLUSTRATIVE GLASS PLANE</text>
+<path d="M57 447H983" stroke="#9db0b6"/><text x="57" y="503" font-family="Georgia" font-weight="700" font-size="47" fill="#203e50">Moving the largest display glass</text><text x="59" y="537" font-family="system-ui" font-size="15" fill="#426c7a" letter-spacing="2">ORIGINAL CONCEPT ILLUSTRATION / NOT A MACHINE DRAWING</text></svg>

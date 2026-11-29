@@ -1472,6 +1472,31 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "moving-the-largest-display-glass-2007-11-29",
+    "lang": "en",
+    "title": "Moving the Largest Display Glass",
+    "description": "Yaskawa unveils MOTOMAN-CDL3000D, a dual-arm robot built to move tenth-generation LCD glass sheets measuring 2850 by 3050 millimeters.",
+    "original": "2007-11-29",
+    "published": "2007-11-29",
+    "source": "https://www.yaskawa-global.com/newsrelease/product/4945",
+    "paragraphs": [
+      "Yaskawa Electric Corporation, a Japanese industrial robot maker, announced on November 29, 2007, a new transfer robot built specifically to handle the largest category of liquid crystal display glass covered by the announcement, a size the industry designates as tenth generation. The company says the machine, called the MOTOMAN-CDL3000D, was designed to move glass substrate sheets measuring 2850 by 3050 millimeters. The announcement positions the robot as part of Yaskawa's ongoing line of glass-handling machines built for the flat panel display industry.",
+      "According to the release, the new machine uses a pair of robot arms working together to support and move a single sheet of glass, with each arm rated to carry a payload of up to one hundred kilograms. The payload figure is a rating for each arm, not a claim about output from a complete production line. The company describes the arms as capable of a combined front-to-back stretching stroke of 5200 millimeters.",
+      "A central feature of the design, the company says, is a new vertical lift mechanism built around a double-link column . Yaskawa states that this double-link column lift allows the arms to sag less when extended and carrying a full sheet of glass, and that it also allows the orientation of the hand, meaning the turning and twisting position used to grip the glass, to be adjusted through the movement of the linked columns. The vertical travel of the column is rated at 4000 millimeters, a specification for the lift itself, not a statement about the height of a processing line.",
+      "Yaskawa also published a modeled handling sequence intended to illustrate how quickly the robot could complete one representative cycle of work under conditions the company itself defined. In this assumed sequence, the robot removes a sheet of glass from a cassette, moves it to another location, exchanges it with a different sheet, places that sheet into a second cassette, and returns to its starting position before beginning again. The company reports that this modeled sequence takes 37.4 seconds to complete from start to finish.",
+      "It is important to note that this 37.4 second figure describes a single assumed cycle under the conditions specified by the company, and it is not a measured result drawn from an actual customer production line, nor is it an official statement of factory throughput or output volume. Yaskawa compares this modeled time to the handling times it has previously reported for its earlier machines built for the smaller eighth-generation glass, ; the comparison does not establish performance across the industry.",
+      "The release also describes a transport feature aimed at reducing the difficulty of installing the robot inside a factory. Yaskawa says the assembled machine can be folded to reduce its overall height before it is shipped and moved into a facility, which the company says would avoid the need to assemble a tall fixed lift structure directly at the installation site. This is a more limited claim than saying the robot eliminates all on-site setup work; rather, it addresses the specific challenge of transporting a lift column tall enough to manage 4000 millimeters of vertical travel without building that structure inside the customer's building.",
+      "Reading the specifications together, the dual-arm configuration, the double-link lift, and the folding transport feature appear to address three separate engineering problems created by larger glass: carrying more weight without excessive arm droop, positioning the glass precisely despite that added weight, and getting a taller machine into a factory without on-site assembly of its lift column. This is an engineering interpretation of how the stated features relate to one another, rather than a claim made directly by the company in the release itself.",
+      "Nothing in the November 29, 2007 release describes actual shipments of the robot, named customers, factories where it has been installed, sales results, or any awards or recognitions the machine may have received. The announcement is limited to the stated specifications of the robot itself and the single modeled cycle time the company chose to publish alongside those specifications, and it should be read with that limitation in mind.",
+      "The company places the new machine alongside its existing glass handling products rather than describing it as a replacement for all of them. It lists vertically articulated robots, a single-link lift and a direct-operated lift among the designs it already offers. Its stated aim is to cover glass handling across a range of substrate sizes. This announcement describes one new robot in that range. It does not explain what mix of machines a factory would choose or what other equipment a customer would install.",
+      "There is one more measurement to keep separate. Yaskawa says the height from the floor to the glass at the bottom of a cassette is adjustable up to 1,360 millimeters. That is not the travel of the vertical lift, nor is it another dimension of the glass itself. The release describes a position relative to the floor because the machine must meet a cassette as well as support the glass. This detail belongs with the installation specifications, not with the assumed cycle time."
+    ],
+    "audio": null
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "a-paper-mission-to-mars-and-phobos-1993-11-29",
