@@ -49,6 +49,19 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/a5006a02-16f8-b947-3878-585bcd45ac4b.mp3",
+     "audio_bytes": 3165665,
+     "audio_sha256": "a5006a0216f8b9473878585bcd45ac4bf1ca46de27e0c1f9314428435536ed71",
+     "event_id": "agricultural-robotics-from-vineyard-pilot-to-first-customer-2022-12-01",
+     "guid": "a5006a02-16f8-b947-3878-585bcd45ac4b",
+     "locale": "en-us",
+     "source_ids": [
+      "c5d317a6d7c462b030b5255940361f8e76f9a91d9306ea74f26ad883fe053241",
+      "e470a1a01a511439ca8f32c04299c2af8cc61dfeffc55d857cd5435aad794c31"
+     ],
+     "source_url": "https://www.youtube.com/watch?v=mLfJVfnARoU"
+    },
+    {
      "audio": "audio/ba31da18-be19-de2e-53ba-2af6811e60e6.mp3",
      "audio_bytes": 2960238,
      "audio_sha256": "ba31da18be19de2e53ba2af6811e60e656c395a968ba557f49c57a066e2b582a",
