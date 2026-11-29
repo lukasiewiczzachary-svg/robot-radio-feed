@@ -2994,6 +2994,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/e232d9aa-4891-223b-7a20-7ab9e84e8c09.mp3",
+     "audio_bytes": 2573417,
+     "audio_sha256": "e232d9aa4891223b7a207ab9e84e8c09d4c6eb7c0968b3f8f53cea3a92cf74d4",
+     "event_id": "wearable-assistance-an-industrial-wearable-earns-an-award-2020-12-01",
+     "guid": "e232d9aa-4891-223b-7a20-7ab9e84e8c09",
+     "locale": "en-us",
+     "source_ids": [
+      "e43ef28f9bce8aafcde321771349cdffebfda0da1da7fec16f923292ef748661"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/sarcos-robotics-named-company-of-the-year-by-frost--sullivan-for-its-potential-to-set-new-standards-of-productivity-and-safety-for-industrial-workforce-of-the-future-301179287.html"
+    },
+    {
      "audio": "audio/68cca458-2c15-335e-8aa6-c678db11e891.mp3",
      "audio_bytes": 2703612,
      "audio_sha256": "68cca4582c15335e8aa6c678db11e8916e1f259cdd574cdd6f2b163eab7dfaf6",
