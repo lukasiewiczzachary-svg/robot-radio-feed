@@ -748,6 +748,31 @@
     "audio": null
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-the-workpiece-stops-being-predictable-2023-11-29",
+    "lang": "en",
+    "title": "When the Workpiece Stops Being Predictable",
+    "description": "Robot Radio episode on the Japanese manufacturer's announcement of a new robot family whose controller adds a judgment layer alongside motion control, aimed at work where the object and the task are not perfectly predictable, with a staged rollout beginning in December.",
+    "original": "2023-11-29",
+    "published": "2026-11-29",
+    "source": "https://www.yaskawa.co.jp/newsrelease/product/1154379",
+    "paragraphs": [
+      "On November 29, 2023, Yaskawa Electric announced MOTOMAN NEXT, an industrial robot family intended to judge changing conditions rather than follow a fixed sequence alone. The company plans to start rolling out the five models in December.",
+      "A manufacturer put out a product news release on this date naming a new robot family, and the pitch at the center of it is almost philosophical before it is mechanical. Most arms on a factory floor are built around a comfortable assumption, that the part arriving in front of the gripper looks the same as the last one and the one before that. The company spent its announcement describing what happens when that assumption breaks down.",
+      "The examples it points to are ordinary and a little unglamorous. A workpiece whose condition, size, or shape varies slightly from unit to unit. A task order that gets interrupted or resequenced on the fly. These are not exotic failures, they are the background noise of real production, and the company frames its new controller as an attempt to let a robot keep functioning through that noise rather than stopping and waiting for a person.",
+      "The mechanism it describes is a second layer of control sitting beside the traditional one. Alongside the body control that moves the arm, there is what the company calls an autonomous control unit, and its job is not to move anything directly. It assesses the surroundings, it draws on spatial information gathered from sensors to help with motion planning, and it checks the state of the work as it proceeds. In plain terms, the robot is not only executing a path, it is also looking at what it is doing.",
+      "That distinction, a plan versus checking the job, is where this release puts its weight. A fixed program tells an arm where to go regardless of what is actually in front of it. A system that checks the state of work is at least attempting to notice when the plan and the reality have drifted apart. The company does not report an error rate or a production count to back this up, and none was given, so the honest description is an architecture it has built, not a performance figure it has proven.",
+      "On the body side, the company says it improved arm tracking using a motor it developed itself, with the goal of making the arm's actual position match its commanded position more closely. The reason given ties back to a digital twin, the idea that a virtual copy of the robot's motion should correspond closely to what the physical arm is doing. Dependable arm tracking is useful on its own, but it is also the foundation that any planning layer depends on, since judgment about the job means little if the arm cannot be trusted to go where it was told.",
+      "It is worth pausing on a distinction the company itself does not blur. Opening the application development environment so customers and partners can build with their own expertise is not the same as handing over open source code, and it is not a guarantee that any given integration will work. An environment being available to develop in says nothing about whether a particular deployment at a particular site will succeed. That gap between environment and deployment is exactly why this remains an announcement rather than a demonstrated result.",
+      "Imagine, purely as a hypothetical and not as something the company tested or reported, a line sorting mixed produce where each piece differs slightly in size and shape. A fixed program would struggle there because every item breaks the assumption it was built on. A system that checks the state of the work as it goes might, in principle, adapt within a run rather than stopping. That is a thought experiment about the kind of problem this architecture targets, not a claim about any verified outcome.",
+      "The company names its own ambitions plainly, saying it hopes to eventually automate portions of work that have relied on manual judgment, mentioning food handling, logistics, and agriculture as areas it has in mind. Those are goals the company is stating for itself, not deployments it has verified, and the release is careful enough in its own language that the distinction between hope and proof is worth preserving rather than smoothing over.",
+      "What is firm here is the calendar. The announcement carries the date November twenty nine, twenty twenty three, and the commercial detail attached to it is a staged rollout of five payload variants beginning the following month, in December. Everything about the judgment layer, the autonomous control unit, and the improved tracking is a stated design and a stated goal as of this date. What arrives on the floor in December is the part worth watching next.",
+      "The five payload classes also set a boundary on what the announcement means. The control idea is shared across a family, but a choice of rated payload is not a demonstration that every model has handled the same set of objects. The distinction matters when looking at a proposal for food handling or logistics. A change in the object and a change in the order of work put different demands on the planning system, while the rated load says something else. The release sets out the family and the intended split in control. It does not provide a record of those applications running at customer sites."
+    ],
+    "audio": null
+  },
+  {
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "when-curiosity-came-back-into-contact-2023-11-29",
