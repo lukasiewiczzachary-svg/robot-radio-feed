@@ -1364,6 +1364,30 @@
     }
   },
   {
+    "show": "autonomous-surface-vessels",
+    "show_name": "Autonomous Surface Vessels",
+    "key": "how-a-ship-holds-position-1970-04-28",
+    "lang": "en",
+    "title": "How a Ship Holds Position",
+    "description": "A 1970 patent proposes an extra thrust response for a ship or floating installation that has drifted beyond its position limit, so it can move back rather than merely stop drifting.",
+    "original": "1970-04-28",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/74/d2/df/200d34bf5c29e7/US3508512.pdf",
+    "paragraphs": [
+      "A patent issued April 28, 1970 proposes taking a floating vessel back toward a selected position after wind or current pushes it away. Its controller adds a change in thrust after drift passes a chosen distance limit.",
+      "A ship can stop moving and still be in the wrong place. A steady crosswind can push it away from the point where it was meant to stay. If the ship's propellers produce just enough force to cancel the wind after that drift, the ship can settle at the new point instead of returning to the old one. A patent issued April 28, 1970 proposes a way to make the correction continue long enough to bring a ship or floating platform back toward its intended position.",
+      "The patent calls this dynamic anchoring. The equipment uses propulsion to oppose the motion of the floating installation. Its target is a position, rather than a course to the next port. The description takes as its starting point a system with at least two propulsion units that can change their thrust. It then treats the movement of the installation and the action required from the propellers as two things that must be joined by a controller.",
+      "To see the problem, consider a simple response. Suppose the correction is proportional to the distance from the desired point. A small drift produces a small correction, and a large drift produces a larger one. If the wind keeps pushing with the same force, there can be a point where the correction finally equals that force. The installation stops drifting. But it stops at the distance needed for the controller to keep producing that correction. If it moved all the way back, the distance error would disappear, and the proportional correction would disappear with it. The wind would still be there.",
+      "The proposed arrangement adds another response when that distance exceeds a selected limit. A comparator picks up the fact that the permitted amount of drift has been exceeded. Its output in the illustrated design has a fixed size and a sign. The sign says which way the installation has moved. The fixed size means the added action does not simply get larger because the instantaneous distance is larger. That output sets in motion a change that increases the return effort with time. It supplies a way to change the thrust command while the outside force persists.",
+      "There are two versions of the rule for when to stop increasing that part of the command. In one, the progressive change stops when the position error falls back inside the selected limit. In the other, it stops increasing once the installation is no longer moving farther away. If an installation is still past the limit but has stopped drifting outward, those are different moments. One rule is concerned with getting back inside the distance boundary. The other uses the moment at which the outward movement ceases.",
+      "That intervention has to begin with an estimate of position. In one example, the patent describes a taut line from a fixed point on the bottom to the floating installation. A device can measure the tilt of the line to provide signals for the deviation along two directions. That line is part of the measuring example. The equipment is not described as pulling the hull back to its target by taking up that line. Separate propulsion units do the corrective work. The document also says the heading can be measured against a reference heading if the arrangement needs to account for it.",
+      "The propulsion examples are useful because the control idea is not tied to one propeller layout. One sketch shows two units that can pivot so their thrust can point in different directions. Another uses a transverse propeller in a tunnel at the bow and a different propulsion unit at the stern. The controller takes deviations in position and turns them into separate commands appropriate to the equipment. What the two examples have in common is the ability to push back in the direction needed rather than simply send the vessel ahead.",
+      "The patent explains how it wants the command to change, but it is not a report of a sea trial. It does not give measured accuracy for a ship under different weather conditions, and a sketch of sensors does not tell us how every installation would determine its position. The important point is narrower. The proposal recognizes that balancing an outside force and returning to a chosen point are not necessarily the same job. Its extra correction is meant to address the gap between the two.",
+      "Go back to the ship in the steady wind. It drifts far enough to cross the chosen boundary. The controller then has a reason to increase the return effort independently of the size of the latest error reading. The measurement tells it that the ship has moved and in which direction. The added response changes what the propellers are asked to do while that movement is being corrected. The success the inventors are aiming for is not simply a ship that has stopped going sideways. It is a ship that can get back toward the place where it was supposed to stay, even when the force that pushed it away has not yet gone."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "document-feeding-1970-04-14",
