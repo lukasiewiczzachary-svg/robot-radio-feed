@@ -18,7 +18,12 @@
       "The distinction also matters when a feature list is read alongside a future update. News18A describes the proposed update for the S07 and L07 AI LiDAR editions. That description attaches the plan to particular editions, not to every S07 or L07 carrying the same model name. Huawei's earlier release makes a different point about shared engineering resources, and it does not itself settle the timing or availability of Deepal's vehicle update. The two records answer different questions: the supplier outlines the two product lines, while the report describes what the automaker says it plans to deliver to some owners.",
       "Across both sources, the consistent and important distinction is between driver assistance and autonomous driving as stated goals, not as a claim about present capability or legal permission. Qiankun is described, in both the News18A report and the Huawei release, as oriented toward autonomous driving as a direction, while Xingchi is described as focused on advanced driver assistance. Neither source states that any vehicle is approved for hands-free or driverless operation, and neither source states that the described OTA upgrade has been released; the 2027 timing is a stated plan for two named editions, not a shipped update or a general industry claim. This report does not offer any assessment of relative safety between the two systems, does not provide guidance on vehicle operation or safety system settings, and does not draw conclusions about legal or testing status beyond restating what each source published on its stated date."
     ],
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5b92ff29-a9d5-2981-b836-450ec02fd46f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/feed.xml",
+      "verified": "2026-11-29T13:55:54.738871+00:00",
+      "id": "5b92ff29-a9d5-2981-b836-450ec02fd46f"
+    },
     "sources": [
       {
         "title": "Internet Info Agency: Deepal on the differences between the two systems and the upgrade plan",
