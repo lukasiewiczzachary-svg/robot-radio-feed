@@ -1809,6 +1809,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/6b648247-0b9f-8c15-eb5f-7406076bb16e.mp3",
+     "audio_bytes": 2514067,
+     "audio_sha256": "6b6482470b9f8c15eb5f7406076bb16e4da86cc8d7430a867062ec7e6d0bb784",
+     "event_id": "the-robot-cell-moving-both-layers-through-a-seam-1970-09-29",
+     "guid": "6b648247-0b9f-8c15-eb5f-7406076bb16e",
+     "locale": "en-us",
+     "source_ids": [
+      "ca55e5e66e4e4b271ef7e2661364d97ee29c3f4f4a2d8fd2a07dc494746a31cc"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/13/b7/3b/e3c4ecc06a9b3c/US3530809.pdf"
+    },
+    {
      "audio": "audio/d40c73a9-ef39-23d6-22a0-308ebd91ef12.mp3",
      "audio_bytes": 2638828,
      "audio_sha256": "d40c73a9ef3923d622a0308ebd91ef12a373a8f08038f10a8f5f732fdc484eb7",
