@@ -448,6 +448,18 @@
    "feed": "shows/driverless-transit/feed.xml",
    "items": [
     {
+     "audio": "audio/4ac1315d-cfb7-8281-8b95-edd7a270d90a.mp3",
+     "audio_bytes": 2559416,
+     "audio_sha256": "4ac1315dcfb782818b95edd7a270d90a98f5b557dd9082becded2cdf3e43be66",
+     "event_id": "driverless-transit-a-supplier-for-the-test-vehicle-2021-12-01",
+     "guid": "4ac1315d-cfb7-8281-8b95-edd7a270d90a",
+     "locale": "en-us",
+     "source_ids": [
+      "1860af3af9b34289b85d5962be614df504e7205774544b2c4d27eace5e75a663"
+     ],
+     "source_url": "https://clearpathrobotics.com/blog/2021/12/clearpath-announces-partnership-to-accelerate-autonomous-vehicle-development/"
+    },
+    {
      "audio": "audio/8a890244-5370-a726-e66b-4c6cb757cb8f.mp3",
      "audio_bytes": 2736630,
      "audio_sha256": "8a8902445370a726e66b4c6cb757cb8fee5b9c2a1ccbac8bfdd1d5a36ec4da9b",
