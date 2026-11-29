@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">The joint above the elbow</title><desc id="desc">A schematic of an upper-arm bearing turning the lower assembly, separate from flexion at the elbow.</desc>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#863e31"/></marker></defs>
+<rect width="1200" height="675" fill="#f0ebdc"/>
+<g fill="#273936"><text x="65" y="89" font-family="Georgia,serif" font-size="58">The Joint Above the Elbow</text><text x="67" y="131" font-family="system-ui,sans-serif" font-size="20" letter-spacing="3">WEARABLE ASSISTANCE / SEPTEMBER 1970</text></g>
+<path d="M68 165h1064m-1064 421h1064" stroke="#b2b8a9" stroke-width="2"/>
+<g stroke="#3e5a53" stroke-width="5" fill="#cadad0">
+<path d="M301 226h110l-12 111h-83z"/>
+<path d="M319 367h79l-7 95h-64z"/>
+<path d="M356 459 491 405l24 48-127 55z"/>
+<ellipse cx="358" cy="349" rx="54" ry="18" fill="#f6ddb5"/>
+<circle cx="376" cy="479" r="23" fill="#f6ddb5"/>
+</g>
+<path d="M282 346c-32 22 20 52 84 47 49-2 91-15 79-43" fill="none" stroke="#863e31" stroke-width="4" marker-end="url(#head)"/><path d="M431 514c32-11 42-38 32-61" fill="none" stroke="#863e31" stroke-width="4" marker-end="url(#head)"/>
+<path d="M416 330h167m-184 150h184" fill="none" stroke="#708679" stroke-width="2"/>
+<g font-family="Georgia,serif" font-size="36" fill="#263d34"><text x="618" y="319">Upper-arm rotation</text><text x="618" y="469">Elbow flexion</text></g>
+<g font-family="system-ui,sans-serif" font-size="22" fill="#3f5549"><text x="619" y="356">The lower assembly changes its facing.</text><text x="619" y="506">The forearm changes its angle.</text><text x="67" y="626" font-size="18">ROBOT RADIO / MECHANISM NOTES</text><text x="1132" y="626" text-anchor="end" font-size="17">Schematic after U.S. Patent 3,526,007</text></g>
+</svg>

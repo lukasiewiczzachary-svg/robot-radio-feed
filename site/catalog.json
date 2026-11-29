@@ -756,6 +756,32 @@
     ]
   },
   {
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "the-joint-above-the-elbow-1970-09-01",
+    "lang": "en",
+    "title": "The Joint Above the Elbow",
+    "description": "Robot Radio recounts a September 1, 1970 patent for a prosthetic arm with a rotating upper-arm bearing, separate elbow and rotation locks, and a cable-actuated grasp driven by shoulder-muscle movement.",
+    "original": "1970-09-01",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/54/cb/0c/b357e8a62bab7f/US3526007.pdf",
+    "paragraphs": [
+      "A patent issued September 1, 1970 describes a body-powered prosthetic arm that can turn above the elbow. It treats orientation, elbow flexion and grasp as distinct tasks.",
+      "The patent issued on this date describes an artificial arm built in three jointed sections: an upper arm worn against the stump, a forearm, and a terminal grasping piece at the end. The drawings separate the motions of turning the upper arm, bending the elbow, and opening the grasp, rather than treating any one of them as a substitute for the others.",
+      "The shell of the upper arm has an upper and a lower part. Those parts are joined by a bearing made of two plates, so the lower assembly can turn relative to the upper part. This turning is what the document calls humeral rotation, meaning the facing direction of the lower assembly, and with it the forearm and hand, can be swung around while the upper part stays fixed against the body.",
+      "This rotating motion is distinct from the bending of the elbow. The elbow joint connects the lower part of the upper arm to the forearm and allows the forearm to flex toward or away from the upper arm, changing what the document calls the angle of flexion. The document is careful to present rotation at the bearing above the elbow and bending at the elbow as two separate ranges of motion, each needing its own locking hardware.",
+      "At the far end of the forearm sits the terminal device, shown in the drawings as a hook-style fitting, though the patent notes that a hand-shaped fitting or other grasping piece could be substituted without changing how the arm works. The terminal device has a fixed member and a moving member that a spring pushes together by default, so the resting state of the grasp is closed rather than open.",
+      "The two plates that form the rotating joint turn against each other on a bearing built from matching circular channels packed with ball bearings, with a center axle holding the assembly together. Built into this same joint is a separate latch, described as engaging a sequence of positions set around the plate, so that once the lower plate is turned to a chosen facing direction it can be held there rather than drifting back.",
+      "The elbow has its own latch as well, described as a row of detents arranged in the plane in which the forearm swings, paired with a catch that can be released and reset. This lock is described separately from the rotation lock at the upper plates, meaning the arm can be fixed at a chosen elbow angle without affecting whatever facing direction the lower assembly has already been turned to.",
+      "Opening the terminal device is handled through a cable, separate again from either lock. The cable runs from the grasping piece up through the forearm, along the outside of the upper arm, and back to a strap connected to the harness worn across the shoulders. The document states that this strap is positioned so that a movement of the shoulder blade draws the cable taut, which pulls against the spring and separates the two members of the terminal device, opening the grasp. Releasing that shoulder movement lets the spring push the members closed again.",
+      "A like arrangement is described for the elbow latch, with its own cable and its own shoulder strap, so that engaging or releasing the elbow's locked position is likewise tied to a particular body movement rather than to a hand control.",
+      "The end fitting could itself be manually turned at its mount. That is not the rotation the inventors singled out in the title. Turning the fitting changes the orientation of the implement alone. Turning at the bearing above the elbow changes the facing direction of the rest of the lower assembly. The upper arm and forearm shells are described as hollow. The inventors also discuss locating mechanisms near their axes, because they are concerned with where the weight is carried as well as with the total weight. Those are design choices recorded in the patent, not weight or comfort results measured in a trial.",
+      "The document notes that one of the two listed inventors had lost both arms above the elbow and reported wearing the device described. This is offered as the inventors' own account of using the arm, not as a recorded measurement or outside evaluation of how well it performed, and the narration here treats it strictly as that, an anecdote from the inventors rather than any demonstrated result.",
+      "Taken together, the patent describes three movements kept deliberately apart from one another: the turning of the lower upper-arm plate against the upper plate, the bending of the forearm at the elbow, and the opening and closing of the terminal device at the far end. The rotation bearing and the elbow each have a latch. The elbow latch and the grasping device each have a separate cable. The movement most clearly distinguished by the patent is the turning of the whole lower assembly without treating that motion as bending the elbow."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "miniature-chip-sorter-1970-08-25",
