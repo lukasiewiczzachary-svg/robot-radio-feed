@@ -1081,6 +1081,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/fd70f4fa-877b-16b4-4098-a919afff68d8.mp3",
+     "audio_bytes": 2700268,
+     "audio_sha256": "fd70f4fa877b16b44098a919afff68d869b51a158cd1b5545ea560117eddb25e",
+     "event_id": "pick-pack-sort-catching-the-next-slot-1970-09-29",
+     "guid": "fd70f4fa-877b-16b4-4098-a919afff68d8",
+     "locale": "en-us",
+     "source_ids": [
+      "616a7c8a08a7ed14655ec3d9757e65786d91c9f8bab375d49c9ecceb03d54c08"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/53/cf/d0/47c056d7592930/US3531108.pdf"
+    },
+    {
      "audio": "audio/0a6d9f30-454c-786f-9a50-4f2ff6dc28f7.mp3",
      "audio_bytes": 2898172,
      "audio_sha256": "0a6d9f30454c786f9a504f2ff6dc28f705cb6e9e87e90694b1fc7d498b0b2e2f",
