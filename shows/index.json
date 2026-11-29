@@ -529,6 +529,18 @@
    "feed": "shows/long-haul-autonomy/feed.xml",
    "items": [
     {
+     "audio": "audio/c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383.mp3",
+     "audio_bytes": 2800369,
+     "audio_sha256": "c8fe37f5bfc3c4e3ef4a2fd55b4d53830cf2850435f745b6f8e5d67a24fe76aa",
+     "event_id": "long-haul-autonomy-t2-off-the-expressway-2026-10-21",
+     "guid": "c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383",
+     "locale": "en-us",
+     "source_ids": [
+      "266f9dd3a6c13659ac028090e4efb40516d1ff5ccf905831f95484d8deb452f5"
+     ],
+     "source_url": "https://t2.auto/news/2026/1021.pdf"
+    },
+    {
      "audio": "audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3",
      "audio_bytes": 1952121,
      "audio_sha256": "2fb8990a2fc6006659b6df248b7d8e7e19215fdaaf593772e430b2eff84b5317",
