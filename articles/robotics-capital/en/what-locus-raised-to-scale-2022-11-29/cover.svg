@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="title desc">
+<title id="title">What Locus raised to scale</title><desc id="desc">Original scale illustration, not a product depiction: warehouse shelf rows, blue paths, and autonomous mobile carriers beside the announced funding figure.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d8d5c9" opacity=".52"/></pattern>
+<g id="bay"><path d="M0 14 82 0 127 23 45 38 45 123 0 100Z" fill="#647e8c"/><path d="M45 38 127 23 127 106 45 123Z" fill="#d29067"/><path d="M45 64 127 49M45 92 127 77M73 33v85m29-90v84" stroke="#293a45" stroke-width="5"/><path d="M1 15 45 38 127 23M1 43l44 22m-44 5 44 23" stroke="#304b5d" stroke-width="3" fill="none"/></g>
+<g id="carrier"><path d="M0 14 31 8 53 19 52 32 22 38 0 27Z" fill="#24394a"/><path d="M0 14 31 8 53 19 22 25Z" fill="#74bdc1"/><path d="M13 14 31 11 41 16 22 20Z" fill="#f2d783"/><circle cx="18" cy="30" r="2" fill="#ffda89"/></g></defs>
+<rect width="1040" height="585" fill="#f2ede2"/><rect x="26" y="20" width="988" height="545" fill="url(#grid)" stroke="#cfc7b6"/>
+<path d="M43 225 652 118 986 296 376 411Z" fill="#e3ded1" stroke="#c3bbac" stroke-width="2"/><path d="M95 251 643 153 918 299 374 399Z" fill="none" stroke="#567b8e" stroke-width="5" stroke-dasharray="8 10"/><path d="m246 329 548-97m-376 6 275 146" fill="none" stroke="#7b9eab" stroke-width="3" stroke-dasharray="7 8"/>
+<g transform="translate(258 163)"><use href="#bay"/><use href="#bay" x="119" y="-21"/><use href="#bay" x="237" y="-42"/></g>
+<g transform="translate(405 264)"><use href="#bay"/><use href="#bay" x="118" y="-21"/><use href="#bay" x="235" y="-42"/></g>
+<use href="#carrier" x="164" y="234"/><use href="#carrier" x="351" y="321"/><use href="#carrier" x="799" y="308"/><use href="#carrier" x="663" y="153"/>
+<rect x="57" y="44" width="302" height="49" fill="#263847"/><text x="75" y="75" fill="#f3ede0" font-family="system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="3">ROBOTICS CAPITAL / 2022</text>
+<path d="M55 435H984" stroke="#b6aa96"/><text x="56" y="511" fill="#253949" font-family="Georgia,serif" font-size="71" font-weight="700">$117M</text><text x="321" y="477" fill="#ae5639" font-family="system-ui,sans-serif" font-size="23" font-weight="700" letter-spacing="2">SERIES F</text><text x="321" y="508" fill="#354c5b" font-family="system-ui,sans-serif" font-size="23">Locus Robotics • announced November 29, 2022</text>
+<text x="57" y="548" fill="#49616d" font-family="system-ui,sans-serif" font-size="14" letter-spacing="2">CONCEPT DIAGRAM  /  REPRESENTATIVE WAREHOUSE ROLES, NOT A PRODUCT SPECIFICATION</text>
+</svg>

@@ -746,6 +746,92 @@
     }
   },
   {
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "robbyant-robot-map-memory-2026-11-27",
+    "lang": "en",
+    "title": "A robot map that can correct its own memory",
+    "description": "November 27, 2026: Robbyant releases mapping and navigation models that help robots correct their maps and remember places between tasks. The company reports benchmark results, not fleet deployment.",
+    "original": "2026-11-27",
+    "published": "2026-11-28",
+    "source": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167",
+    "paragraphs": [
+      "A robot can pass the same cabinet on two different assignments. If it remembers the first trip, the second assignment starts with a promising destination rather than a fresh search. The cabinet is an illustration, not a demonstration the company reported. Remembering places between tasks is the problem Robbyant set out to tackle on November 27 with two software models for mapping and navigation.",
+      "The mapping model updates its internal representation when it corrects a position estimate. On one urban route just over five kilometers long, the company reported about 31 meters of average trajectory error with its previous model and under five meters with the new one. That is a result from one benchmark, not a guarantee for another route.",
+      "The navigation model can use the stored map to retrieve places and objects from earlier tasks. The company’s end-to-end tests reported about 56 percent success on one benchmark and about 32 percent on a separate dataset built from scenes it captured. The drop is a reminder that a robot can remember a place and still fail to reach it.",
+      "Robbyant has released technical reports, code, and specified model weights. Those materials let other teams inspect the approach. The announcement does not show that a fleet could rely on it through an ordinary shift."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml",
+      "verified": "2026-11-28T21:20:48.357308+00:00",
+      "id": "eda50e51-bac2-6db5-4813-95d4b35b0501"
+    }
+  },
+  {
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "volvo-hexagon-ghent-2026-11-26",
+    "lang": "en",
+    "title": "Volvo’s Humanoid Trial Starts With Two Fixtures",
+    "description": "Volvo Cars is training a Hexagon humanoid to place components in fixtures at its Ghent plant before a planned factory pilot.",
+    "original": "2026-11-26",
+    "published": "2026-11-28",
+    "source": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398",
+    "paragraphs": [
+      "Volvo Cars says it is training Hexagon Robotics’ AEON humanoid at its Ghent factory in Belgium. The first task is precise placement of components into two fixtures. It is training for a planned pilot, not yet production use.",
+      "The carmaker says the team is using imitation learning, teaching the robot by showing it how a task is done. The initial assignment gives it a specific outcome to assess. Volvo has not reported a success rate for that assignment, a verified improvement in throughput or a reduction in worker strain.",
+      "The robot moves on wheels rather than on feet. Volvo frames it as a possible complement to fixed automation in jobs that call for more flexibility. In later training, the carmaker expects to try harder work such as handling more than one component, moving around the production area and interacting with existing automated systems.",
+      "The company plans a pilot in the first half of 2027, with the goal of putting the robots into production from the middle of that year. The useful question is whether the robot can perform repeatably as the work gets harder, not just whether it can place a component in a demonstration."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
+      "verified": "2026-11-28T23:33:22.555668+00:00",
+      "id": "e3563855-e638-cbaf-4529-67ade25f1d0a"
+    }
+  },
+  {
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "motional-robotaxi-review-scope-2026-11-19",
+    "lang": "en",
+    "title": "Three Reviews Before Driverless Rides",
+    "description": "Motional describes an outside assessment and two partner readiness reviews before planned driverless commercial rides in Las Vegas.",
+    "original": "2026-11-19",
+    "published": "2026-11-28",
+    "source": "https://motional.com/news/put-test-motional-completes-independent-and-partner-safety-reviews-advance-driverless",
+    "paragraphs": [
+      "Motional says it has completed three kinds of safety review before planned driverless robotaxi rides in Las Vegas. The company’s November 19, 2026 announcement describes an outside assessment by TÜV SÜD, a review with vehicle partner Hyundai Motor Group and a separate review with Uber.",
+      "Motional says TÜV SÜD found that its safety case program conformed to an industry best practice for safety case assessment. The company says the engagement also examined the structure of its safety case and supporting evidence. That is narrower than a finding that every aspect of the service has been approved or that it has demonstrated safe performance in commercial operation.",
+      "The review with Hyundai covered the integration of the vehicle and automated driving system. The review with Uber covered the company’s planned operation against Uber’s safety guidelines. Motional also says the partners tested elements of the rider experience, including use of the app.",
+      "Each review addresses a different part of the case for starting service. The announcement describes preparation for driverless commercial rides, not the start of those rides or a new government approval."
+    ],
+    "audio": null
+  },
+  {
+    "show": "hospital-rounds",
+    "show_name": "Hospital Rounds",
+    "key": "moxi-2-delivery-rollout-2026-08-17",
+    "lang": "en",
+    "title": "Moxi 2.0 and the hospital delivery run",
+    "description": "August 17, 2026: Diligent Robotics says it has begun rolling out the second generation of its Moxi hospital delivery robot.",
+    "original": "2026-08-17",
+    "published": "2026-11-28",
+    "source": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
+    "paragraphs": [
+      "A delivery robot in a hospital has to share hallways with people who are already doing time-sensitive work. On August 17, 2026, Diligent Robotics said it had started rolling out the second generation of its Moxi hospital delivery robot. The company identified three health systems among its rollout sites.",
+      "The changes include new cameras and sensors, faster onboard processing, and redesigned storage drawers. Diligent says it can use experience from its installed fleet to improve later versions of the navigation software. That is different from having a hospital robot learn new behavior in the middle of a delivery. The company says the system that controls movement runs on the robot itself.",
+      "The announcement describes a rollout, not a controlled comparison of hospitals or shifts. A useful test for a hospital would be whether deliveries arrive when staff need them, how often someone has to step in, and how easily people can work around a robot in a busy hallway."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml",
+      "verified": "2026-11-28T22:13:23.773037+00:00",
+      "id": "4a585cb2-add7-bd90-3ead-ba552075e129"
+    }
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "spiral-blue-forest-lidar-2025-09-29",
@@ -763,6 +849,30 @@
       "Spiral Blue afirma que la tecnología se ha validado en laboratorio. La empresa tiene previsto probarla en la estratosfera en 2026 y en el espacio en 2027. El verdadero punto de referencia del proyecto no es solo si el sensor funciona desde mayor altura, sino si sus observaciones pueden contrastarse con mediciones tomadas sobre el terreno."
     ],
     "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "spiral-blue-forest-lidar-2025-09-29",
+    "lang": "en",
+    "title": "Mapping Forests from Orbit",
+    "description": "Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.",
+    "original": "2025-09-29",
+    "published": "2025-09-29",
+    "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
+    "paragraphs": [
+      "A picture of a forest from above shows the canopy. It tells you less about the vegetation underneath. A Sydney-led project aims to test whether a laser sensor small enough for a satellite can help fill in that part of the picture.",
+      "Spiral Blue said on September 29, 2025 that it had received A$3 million under Australia’s Cooperative Research Centres Projects program. The project aims to use laser ranging and onboard processing to collect observations that could help researchers study forest biomass and bushfire fuel. It is a grant announcement, not a report of a successful orbital test.",
+      "A laser return can tell researchers something about the distance to the surface it bounced off. In a forest, returns from different heights can add context an overhead photograph does not provide. That could help distinguish what is visible at the top of the canopy from observations below it. A missing return, though, does not prove an area is clear.",
+      "For forestry teams, that distinction matters. Mapping vegetation structure may help identify where to look more closely, but a vegetation map alone cannot predict where a fire will start or how it will spread. Weather and fuel moisture matter too. Likewise, measurements of forest structure can inform biomass estimates; they are not direct measurements of carbon.",
+      "Spiral Blue says the technology has been validated in the laboratory. The company intends to test it in the stratosphere in 2026 and in space in 2027. The useful benchmark for the project is not just whether the sensor works from higher up, but whether its observations can be checked against measurements on the ground."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": true,
+      "id": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0"
+    }
   },
   {
     "show": "orbit-workshop",
@@ -820,6 +930,29 @@
       "Los autores señalan que la aeronave permitió al barco de investigación mantenerse más lejos que con la recogida desde la embarcación. El hallazgo es prometedor para la investigación de fauna con permiso, pero no demuestra que no hubiera estrés, ni establece una distancia de vuelo universal, ni autoriza al público a acercarse a las orcas."
     ],
     "audio": null
+  },
+  {
+    "show": "aerial-survey-robotics",
+    "show_name": "Aerial Survey Robotics",
+    "key": "orca-research-drones-2024-10-12",
+    "lang": "en",
+    "title": "What Whales Do When a Research Drone Flies Over",
+    "description": "A 2024 study looked at visible reactions to research drones in two groups of killer whales, and found few under the conditions studied.",
+    "original": "2024-10-12",
+    "published": "2024-10-12",
+    "source": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf",
+    "paragraphs": [
+      "A drone can collect breath samples from killer whales without bringing the research boat as close. But the aircraft is still near a wild animal. A study published online in Marine Mammal Science on October 12, 2024 examined what the whales did while researchers flew overhead.",
+      "The team reviewed footage from 35 flights over Southern Resident and Bigg’s killer whales. It collected 19 breath samples and analyzed 1,133 segments of closely observed behavior. Those segments were not all different whales or separate flights.",
+      "Two or more reviewers agreed that a visible response occurred in nine segments. Eight involved whales rolling without changing their speed or direction. One involved a Southern Resident changing direction. A roll can happen for other reasons, so not every apparent response could be attributed to the aircraft. The study found stronger evidence for responses between sampling attempts than during collection itself.",
+      "The authors say the aircraft let the research boat stay farther away than with collection from the vessel. The finding is promising for permitted wildlife research, but it does not show there was no stress, establish a universal distance for flight, or authorize members of the public to approach whales."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml",
+      "verified": true,
+      "id": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a"
+    }
   },
   {
     "show": "robot-grippers",
@@ -1020,6 +1153,27 @@
       "verified": true,
       "id": "ba31da18-be19-de2e-53ba-2af6811e60e6"
     }
+  },
+  {
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "what-locus-raised-to-scale-2022-11-29",
+    "lang": "en",
+    "title": "What Locus Raised to Scale",
+    "description": "A source-grounded look at Locus Robotics's November 29, 2022 announcement of a 117 million US dollar Series F round and a company-reported valuation near 2 billion US dollars, distinguishing round size from valuation and flagging the commercial questions the release leaves open.",
+    "original": "2022-11-29",
+    "published": "2022-11-29",
+    "source": "https://locusrobotics.com/news/117-million-in-series-f-funding-bringing-valuation-close-to-2-billion/",
+    "paragraphs": [
+      "Locus Robotics, a company that builds autonomous mobile robots for warehouse fulfillment and distribution, announced on November 29, 2022 that it had closed a Series F funding round totaling 117 million US dollars. The round was led by Goldman Sachs Asset Management and G2 Venture Partners, according to the company's own press release. In the same announcement, Locus said the new capital brings its valuation close to 2 billion US dollars. The company framed the funding as support for continued growth and expansion within warehouse automation, though the release does not itemize how the capital will be allocated, nor does it specify timelines, headcount plans, or geographic targets. What is confirmed is the amount raised, the identity of the lead investors, and the company's own characterization of its resulting valuation.",
+      "The announcement is worth unpacking carefully because it conflates two distinct financial concepts that are easy to blur in casual reading: the size of a funding round and a company's valuation. Consider, conceptually, a business that sells a minority slice of its ownership to new investors in exchange for cash. The dollar figure changing hands, the round size, reflects only the price of that slice, not the value of the whole enterprise. The valuation, by contrast, is an extrapolation: investors and the company agree on a price per share, then multiply that price by the total number of shares outstanding to arrive at an implied worth for the entire company. A modest round can imply a large valuation if investors are willing to pay a high price for a small percentage of equity, just as a large round can imply a modest valuation if the ownership slice sold is correspondingly large. Locus's release states that its round helped bring its valuation close to 2 billion US dollars, but it does not disclose what percentage of the company that capital purchased, so the relationship between the two figures cannot be reconstructed from the public announcement alone.",
+      "The company also said that a representative from each lead investor would join its board. Board seats granted to new investors are a common feature of growth-stage financing and typically reflect negotiated governance rights rather than operational appointments. The announcement does not describe the scope of authority attached to these seats, how board composition changes the balance of founder versus investor control, or whether additional governance terms, such as liquidation preferences or anti-dilution protections, accompanied the round. Those terms are commonly negotiated alongside board rights in rounds of this size, but Locus's release is silent on them.",
+      "Beyond the financing terms, the release describes Locus's core business: the company builds autonomous mobile robots designed for fulfillment and distribution warehouses, a category of robotics aimed at helping workers move goods more efficiently inside large storage and shipping facilities. The announcement positions the funding as enabling further growth and expansion in this market, language that is promotional in nature and does not constitute evidence of expanded deployments, new customer contracts, or increased revenue. A funding announcement is, fundamentally, a capital event; it documents that money changed hands and investors took a position in the company, not that the company has achieved any particular commercial milestone as a result.",
+      "A round of this size naturally raises commercial and reporting questions that the announcement itself does not answer. Readers might reasonably ask how the new capital will be deployed, whether it will fund manufacturing capacity, software development, international expansion, or some combination of the three, and what measurable outcomes the company or its investors expect to see within a given period. They might also ask how a privately negotiated valuation compares to valuations of similar companies, and whether a close to two billion dollar figure reflects a premium tied to investor enthusiasm for warehouse automation broadly rather than an assessment specific to Locus's own financial performance. None of these questions can be answered from the November 29, 2022 release alone. The document supplies a funding figure, a list of investors, a valuation claim, and two named board appointments, and nothing more granular than that.",
+      "As of November 29, 2022, what is publicly confirmed is limited to the contents of Locus Robotics's own announcement: a 117 million dollar Series F round led by Goldman Sachs Asset Management and G2 Venture Partners, a company-reported valuation approaching 2 billion dollars, and two new board seats held by two representatives of the lead investors. Any assessment of what the funding will produce, commercially or operationally, remains speculative until the company or outside reporting provides further detail."
+    ],
+    "audio": null,
+    "date_policy": "editorial-date-v1"
   },
   {
     "show": "orbit-workshop",
@@ -1787,6 +1941,29 @@
   {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "jsme-rough-turning-1970-10-05",
+    "lang": "en",
+    "title": "Programming the First Cut",
+    "description": "An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.",
+    "original": "1970-10-05",
+    "published": "1970-10-05",
+    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
+    "paragraphs": [
+      "A drawing tells a machinist what the finished part should look like. It doesn't tell the lathe how to make the first rough cut. An October 1970 abstract in the Journal of the Japan Society of Mechanical Engineers describes a computer program designed to help make that decision for a specific operation: lengthwise rough turning.",
+      "The researchers drew on twelve years of test data. They describe breaking the decision into smaller routines, from classifying the material and checking which feed rates are available on the machine to considering the load and power required to make the cut.",
+      "The program is meant to improve productivity while retaining a reasonable tool life. That is different from simply choosing the quickest possible pass. The abstract also describes checking for chatter, unwanted vibration during cutting, and choosing a chip breaker.",
+      "The abstract reports no factory-wide savings or universal setting for a lathe. It describes how to turn test data and practical machine limits into programming decisions for one kind of work. It is a shift in what gets programmed: not just where the tool moves, but how the conditions for that move are chosen."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": true,
+      "id": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1"
+    }
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "two-ways-to-change-a-tool-1970-09-29",
     "lang": "en",
     "title": "Two Ways to Change a Tool",
@@ -2106,6 +2283,28 @@
     "audio": null
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "clay-car-to-press-die-1970-09-05",
+    "lang": "en",
+    "title": "From a clay car to a press die",
+    "description": "September 5, 1970: A Toyota engineer traces how a car design travels from clay models and drawings to the tools that will shape sheet metal.",
+    "original": "1970-09-05",
+    "published": "1970-09-05",
+    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf",
+    "paragraphs": [
+      "A car’s body begins with sketches and a clay model. The tools that will eventually shape the sheet metal have to carry that idea into the factory. A September 1970 report from a Toyota engineer follows the long chain between the two.",
+      "The account describes design drawings being revised alongside clay models, until a full-size model can be reviewed and measured. The resulting master model is then divided into the parts that will need their own press tools. Toolmakers have to add information about how metal will form that the designer’s surface alone does not specify.",
+      "The report gives computers and numerically controlled equipment specific jobs. A drawing machine can help record outlines, but the author notes that following a continuous line is different from finding the right path through a drawing with closely spaced lines. The report also describes tools being finished, matched, and tried out. Making the handoffs easier does not remove the need to check the result."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": true,
+      "id": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655"
+    }
+  },
+  {
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "where-the-warehouse-stops-1970-09-01",
@@ -2221,6 +2420,24 @@
       "Un diseño anterior mantenía el brazo de transferencia en un ciclo fijo, que debía reservar tiempo suficiente para la prueba más larga prevista. La patente también describe problemas de una versión que apagaba y encendía el motor una y otra vez. Según el inventor, esos cortes podían interferir con las señales electrónicas de prueba y de encaminamiento.",
       "El diseño propuesto mantiene el motor en marcha, pero dota al brazo de un embrague. Así, el brazo puede acercar una nueva pieza hasta media distancia de la plataforma de prueba y esperar allí mientras se clasifica la pieza en curso. La siguiente pieza queda más cerca cuando la plataforma vuelve a estar libre, sin llegar antes de que haya sitio para ella.",
       "La patente describe además la posibilidad de compartir el equipo de prueba entre varias estaciones. Ambas ideas atacan el mismo problema: una parte de la máquina suele terminar antes que la otra. La patente plantea maneras de aprovechar ese tiempo, en lugar de informar cuánto ahorró una fábrica concreta."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "miniature-chip-sorter-1970-08-25",
+    "lang": "en",
+    "title": "The Sorter That Can Wait",
+    "description": "A 1970 design lets a component sorter prepare its next part without getting in the way of a test already under way.",
+    "original": "1970-08-25",
+    "published": "1970-08-25",
+    "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
+    "paragraphs": [
+      "A patent issued on August 25, 1970 describes a sorter that tests small components before sending them to the proper receptacle. It tackles a problem that does not go away simply by making the transfer arm move faster: different tests can take different amounts of time.",
+      "An earlier design kept the transfer arm on a fixed cycle, which had to allow time for the longest expected test. The patent also describes problems in a version that repeatedly switched the motor off and on. According to the inventor, those switches could interfere with the electronic test and routing signals.",
+      "The proposed design keeps the motor running but gives the arm a clutch. The arm can bring a new chip partway toward the test platform and wait there while the current chip is classified. The next chip is closer when the platform is ready, without arriving before there is room for it.",
+      "The patent also describes sharing test equipment among multiple stations. Both ideas address the same problem: one part of a machine often finishes before the other. The patent proposes ways to use that time, rather than reporting how much a particular factory saved."
     ],
     "audio": null
   },
@@ -2401,6 +2618,30 @@
       "La distinción sigue haciendo que valga la pena leer el informe. Probar los componentes atiende a la probabilidad de que ocurra una avería. Diseñar el sistema con unidades reemplazables atiende a lo que afrontan las personas una vez ocurre. Ninguna de las dos cosas hace que el tren se repare solo. Lo que ofrecían los autores era una forma de convertir la avería de una parte del control en un problema menor para quienes tenían que volver a poner el equipo en marcha."
     ],
     "audio": null
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "replaceable-mill-controls-1970-07-25",
+    "lang": "en",
+    "title": "A Rolling Mill Drive Designed to Be Repaired in Pieces",
+    "description": "A Hitachi engineering report describes standard, interchangeable motor-control units for rolling mills, distinct from tests intended to reduce faults.",
+    "original": "1970-07-25",
+    "published": "1970-07-25",
+    "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
+    "paragraphs": [
+      "A rolling mill needs more from its motor controls than accurate speed. It also needs a way to get back to work if the controls fail. In a July 1970 engineering report, Hitachi’s authors treated those as separate problems and designed their controls around both.",
+      "The first problem was making electronic failures less likely. The authors described paying attention to component quality and testing. The second problem started after a failure. Even well-tested components could fail, and a control fault could stop the equipment it directed. The authors proposed building the control from standard, interchangeable units so that a fault would not necessarily mean replacing a whole control system.",
+      "Standardizing the units did not mean giving every motor the same controls. The report’s example was cold rolling equipment, where rolls work the metal and reels handle the strip. The engineers showed how to combine units differently for those jobs. A unit could have a defined role and a common design without dictating how the rest of the equipment had to be arranged.",
+      "The paper also compared speed controls with and without a separate stage to regulate motor current. That part of the report addressed how the drive responds, not how long a mill might sit idle during a repair. The authors presented analysis and examples of the controls in use, but did not report how many hours of downtime the interchangeable units saved or whether mills maintained higher output over time.",
+      "The distinction still makes the report worth reading. Testing components addresses the chance that a fault will occur. Designing the system in replaceable units addresses what people face once it does. Neither makes the mill repair itself. What the authors offered was a way to make a fault in one part of the control a smaller problem for the people who had to get the equipment running again."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": true,
+      "id": "1b3b3274-0114-2a49-5492-fbd56bc28f5f"
+    }
   },
   {
     "show": "pick-pack-sort",
@@ -2594,6 +2835,52 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76cd7690-05d6-d5f5-1fc2-783feca6bf24.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "show": "the-human-shift",
+    "show_name": "El turno humano",
+    "key": "road-tunnel-control-room-1970-06-25",
+    "lang": "es",
+    "title": "Una sala para supervisar varios túneles de carretera",
+    "description": "25 de junio de 1970. Un informe describe cómo el personal puede seguir varios túneles desde una sala mientras algunos equipos responden de forma local. No mide resultados de seguridad ni de carga de trabajo.",
+    "original": "1970-06-25",
+    "published": "1970-06-25",
+    "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
+    "paragraphs": [
+      "En un informe de ingeniería de 1970 sobre un tramo de autopista, varios túneles compartían una sala de control aunque no todos necesitaban los mismos equipos. Algunos requerían ventilación mecánica; otros no. Desde la sala, el personal tenía que seguir lo que ocurría en el conjunto y saber a qué túnel correspondía cada señal.",
+      "El panel reproducía la distribución de los equipos. Así, un indicador podía avisar de un cambio y señalar dónde se había producido. El panel mostraba el estado de los equipos, los fallos y el modo de control activo. Algunas lecturas se mantenían a la vista; otras se podían consultar cuando hacían falta. De ese modo, era posible presentar más información sin dedicar un instrumento a cada lectura.",
+      "Los túneles también contaban con controles automáticos locales. La iluminación, por ejemplo, podía responder a la luz exterior mientras el personal de la sala central podía consultar su estado y controlarla manualmente. Los autores señalaron que la instalación ya estaba en funcionamiento. No informaron si había reducido los choques, ahorrado trabajo al personal o cambiado la frecuencia con que alguien debía intervenir.",
+      "La disposición del panel es el detalle que merece atención. Saber que algo cambió resulta más útil cuando también se puede ver dónde ocurrió y qué modo de control estaba activo."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/87c625fe-ca92-ecfd-2636-b1cf90487293.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/es/feed.xml",
+      "verified": true,
+      "id": "87c625fe-ca92-ecfd-2636-b1cf90487293"
+    }
+  },
+  {
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "road-tunnel-control-room-1970-06-25",
+    "lang": "en",
+    "title": "Watching several road tunnels from one room",
+    "description": "June 25, 1970: An engineering report describes how a control room gave crews a shared view of conditions in several road tunnels while some equipment responded locally.",
+    "original": "1970-06-25",
+    "published": "1970-06-25",
+    "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
+    "paragraphs": [
+      "In a 1970 engineering report on a stretch of expressway, several road tunnels shared a control room even though they did not all need the same equipment. Some needed powered ventilation; others did not. The central room had to show staff both what was happening across the route and which tunnel each signal came from.",
+      "A panel laid out to resemble the equipment helped make that distinction. An indicator could show that something had changed and point staff toward the place it happened. The panel showed equipment status, faults and the active mode of control. Some readings stayed visible; others could be called up as needed. That let the engineers show more information without giving every reading an instrument of its own.",
+      "The tunnels also had local automatic controls. Lighting, for instance, could respond to outside brightness while staff in the central room could still see its status and control it manually. The report described an installation that was operating at the time. It did not report whether the setup reduced crashes, saved staff time or changed how often people had to intervene.",
+      "The detail worth keeping is the layout of the panel. A signal that something has changed is more useful when staff can also see where it changed and which kind of control was active."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml",
+      "verified": true,
+      "id": "1e1642cd-9e0f-f422-24c9-03907e39b014"
     }
   },
   {
@@ -2962,6 +3249,28 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "devol-right-side-up-1970-03-31",
+    "lang": "en",
+    "title": "Putting a Part Right Side Up",
+    "description": "A March 31, 1970 patent describes a transfer machine that checks whether a part is upside down, then aligns it for the next station.",
+    "original": "1970-03-31",
+    "published": "1970-03-31",
+    "source": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf",
+    "paragraphs": [
+      "A part arriving upside down needs a different correction from one that is right side up but turned the wrong way. George Devol’s March 31, 1970 patent describes a transfer apparatus that treats those as separate problems.",
+      "The machine in the patent picks up an item and brings it to a station that checks which side is up. It can send an inverted item through a holder that turns it over, then pick it up again. A separate station deals with angular alignment so the item can be delivered in a specified position.",
+      "That is a more selective handoff than a conveyor that turns every item the same way. The patent describes the arrangement and the decisions it is meant to make. It does not show that it can recognize arbitrary parts, report how often the transfer succeeds, or establish that a factory used it."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": true,
+      "id": "dff122b4-9c17-777e-a2d5-160e1558774a"
+    }
+  },
+  {
     "show": "warehouse-on-wheels",
     "show_name": "Almacenes sobre ruedas",
     "key": "cotton-crane-punched-card-1970-03-31",
@@ -2977,6 +3286,28 @@
       "Una tarjeta puede indicar la ubicación de destino, pero no confirma que la horquilla esté alineada ni que un artículo esté listo para ser transferido. La patente distingue entre el destino, la posición y las condiciones que habilitan el siguiente movimiento. Presenta un diseño para hacer ambas tareas en un solo recorrido, no la prueba de una instalación en un almacén concreto ni una mejora medida del rendimiento."
     ],
     "audio": null
+  },
+  {
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "cotton-crane-punched-card-1970-03-31",
+    "lang": "en",
+    "title": "A Crane That Reads a Punched Card",
+    "description": "A 1970 patent describes a stacker crane that uses punched cards to store one load and retrieve another on the same trip.",
+    "original": "1970-03-31",
+    "published": "1970-03-31",
+    "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
+    "paragraphs": [
+      "A March 31, 1970 patent describes a warehouse crane that can store one load and retrieve another on the same trip. An operator issues orders from a fixed station with punched cards. One reader accepts the storage order; another accepts the retrieval order.",
+      "The crane has to translate each order into several motions. A bridge travels along the warehouse, a trolley moves across it and a hoist brings the fork to the appropriate level. The patent describes coded position markers and readers that tell the controller where those parts are. Comparing actual and desired position gives the controller information about direction and remaining distance.",
+      "A card can name the intended bin, but it does not confirm that a fork is aligned or that an article is ready to be transferred. The patent separates destination, position and the conditions that allow the next movement. It presents a design for doing both jobs on one trip, not evidence of installation at a named warehouse or a measured improvement in throughput."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+      "verified": true,
+      "id": "5e04c25e-bee3-8e70-a438-c07e04829545"
+    }
   },
   {
     "show": "warehouse-on-wheels",
@@ -3099,6 +3430,30 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "conveyor-can-transfer-1970-03-24",
+    "lang": "en",
+    "title": "How a Conveyor Handed Off Cans Sideways",
+    "description": "A 1970 patent describes how a conveyor handoff turns cylindrical cans so they can roll toward the next stage.",
+    "original": "1970-03-24",
+    "published": "1970-03-24",
+    "source": "https://patents.google.com/patent/US3502195A/en",
+    "paragraphs": [
+      "A can that travels closed end first cannot roll onward in that same arrangement. In a patent issued March 24, 1970, William R. Benner proposed a machine to bridge that gap: receive a cylindrical container end first, hold it during the transfer, and deliver it sideways so it can roll to the next stage.",
+      "The drawing puts a rotating plate between two conveyors. The first conveyor presents the closed end of the container to the plate. A retaining mechanism keeps the container against the plate as it moves. Guides then take the container away from the plate and direct it toward the second conveyor. On that conveyor, the can’s long axis lies across its direction of travel. It can roll along its curved side rather than continuing end first.",
+      "The design makes an assumption that matters: every container comes in with a known shape and orientation. The mechanism does not have to identify a loose object, read a label, or decide whether a can arrived backward. It is meant to repeat one physical handoff under the conditions described in the patent. The feed conveyor and the guides matter as much to that handoff as the rotating plate does.",
+      "That is the industrial lesson in the drawing. Where two machines meet, getting the part there is only half the job. The next machine needs it to arrive in a condition it can handle. Benner’s design addresses that problem at the boundary between conveyors, without asking either stage to accept the other’s way of moving the can.",
+      "The application was filed June 19, 1968. March 24, 1970 is the grant date, not evidence that a factory put the design into service. The patent describes a mechanism and its intended behavior; it does not establish a production installation or measured throughput."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": true,
+      "id": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765"
+    }
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "unmanned-planetary-observations-1970-03-11",
@@ -3115,6 +3470,29 @@
       "Este informe abarca la fase de requisitos. Deja para trabajos posteriores la evaluación y la agrupación de los instrumentos candidatos. Documenta cómo decide el equipo qué sería una observación útil, no los resultados de una prueba instrumental ni de un vuelo."
     ],
     "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "unmanned-planetary-observations-1970-03-11",
+    "lang": "en",
+    "title": "Before a Spacecraft Picks Its Sensors",
+    "description": "A March 1970 report for NASA starts with the observations an unmanned mission would need before choosing instruments.",
+    "original": "1970-03-11",
+    "published": "1970-03-11",
+    "source": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf",
+    "paragraphs": [
+      "A March 11, 1970 contractor report prepared for NASA starts with a question that comes before the choice of a camera or other instrument: What does an unmanned spacecraft need to find out?",
+      "North American Rockwell’s study separates broad exploration goals from the knowledge needed to achieve them, then works down to what an instrument would have to observe. The report treats imagery as one possible observation, alongside techniques that measure properties such as the distribution of light across different wavelengths.",
+      "To keep the growing list comparable, the researchers describe a standard data sheet and a computer program for compiling the entries into tables. The idea is to connect the reason for an observation to the quantity and quality of information a useful measurement would require.",
+      "This report covers the requirements phase. It leaves the evaluation and grouping of candidate instruments for later work. It records how the team is deciding what a useful observation would be, not the results of an instrument test or a flight."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": true,
+      "id": "804287f5-3312-3b8b-943f-2cc565ad9764"
+    }
   },
   {
     "show": "the-robot-cell",
@@ -3227,6 +3605,24 @@
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
       "verified": true
     }
+  },
+  {
+    "show": "warehouse-on-wheels",
+    "show_name": "Almacenes sobre ruedas",
+    "key": "overhead-crane-racks-1970-02-10",
+    "lang": "es",
+    "title": "Estanterías fuera del alcance de la grúa principal",
+    "description": "Una patente de 1970 propone un equipo dirigido por una persona para alcanzar estanterías que quedan fuera del alcance de la grúa principal.",
+    "original": "1970-02-10",
+    "published": "1970-02-10",
+    "source": "https://patents.google.com/patent/US3494488A/en",
+    "paragraphs": [
+      "Una patente estadounidense propone aprovechar una franja de un edificio industrial que queda dentro de sus paredes, pero fuera del alcance de la grúa principal. Los soportes de los carriles de la grúa pueden dejar espacio junto a la pared. El inventor propone colocar allí estanterías para piezas largas y atenderlas con un equipo distinto.",
+      "El diseño separa tres movimientos. Un bastidor se desplaza a lo largo de las estanterías. Un carro sube o baja dentro del bastidor para llegar a distintas alturas. Las horquillas del carro alcanzan las posiciones de almacenamiento. Eso permite entender por qué los movimientos no son intercambiables: llegar a la altura de una pieza no basta para sacarla de la estantería, y avanzar junto a la pared no acerca las horquillas al fondo de una posición.",
+      "El documento cita barras y tubos. Los dibujos muestran conjuntos de horquillas que dan apoyo a esas piezas largas durante el traslado entre la estantería y el carro. La patente también presenta una versión para alcanzar cargas en el suelo y otra ilustración en la que el bastidor sigue un recorrido curvo para atender estanterías en más de una pared. Son variantes del diseño, no ejemplos de instalaciones comprobadas.",
+      "La patente describe mandos para que una persona dirija el equipo. No atribuye a una computadora la elección de los destinos ni describe un almacén que funcione sin personal. La solicitud se presentó en agosto de 1968; el 10 de febrero de 1970 es la fecha de concesión, no la de la apertura de un almacén. El documento tampoco aporta cifras de espacio ahorrado ni resultados medidos de seguridad."
+    ],
+    "audio": null
   },
   {
     "show": "the-robot-cell",
@@ -3384,380 +3780,5 @@
       "verified": true,
       "id": "de004201-ef97-e984-043d-720b4055b203"
     }
-  },
-  {
-    "show": "robot-foundation-models",
-    "show_name": "Robot Foundation Models",
-    "key": "robbyant-robot-map-memory-2026-11-27",
-    "lang": "en",
-    "title": "A robot map that can correct its own memory",
-    "description": "November 27, 2026: Robbyant releases mapping and navigation models that help robots correct their maps and remember places between tasks. The company reports benchmark results, not fleet deployment.",
-    "original": "2026-11-27",
-    "published": "2026-11-28",
-    "source": "https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&publisherId=259167",
-    "paragraphs": [
-      "A robot can pass the same cabinet on two different assignments. If it remembers the first trip, the second assignment starts with a promising destination rather than a fresh search. The cabinet is an illustration, not a demonstration the company reported. Remembering places between tasks is the problem Robbyant set out to tackle on November 27 with two software models for mapping and navigation.",
-      "The mapping model updates its internal representation when it corrects a position estimate. On one urban route just over five kilometers long, the company reported about 31 meters of average trajectory error with its previous model and under five meters with the new one. That is a result from one benchmark, not a guarantee for another route.",
-      "The navigation model can use the stored map to retrieve places and objects from earlier tasks. The company’s end-to-end tests reported about 56 percent success on one benchmark and about 32 percent on a separate dataset built from scenes it captured. The drop is a reminder that a robot can remember a place and still fail to reach it.",
-      "Robbyant has released technical reports, code, and specified model weights. Those materials let other teams inspect the approach. The announcement does not show that a fleet could rely on it through an ordinary shift."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eda50e51-bac2-6db5-4813-95d4b35b0501.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml",
-      "verified": "2026-11-28T21:20:48.357308+00:00",
-      "id": "eda50e51-bac2-6db5-4813-95d4b35b0501"
-    }
-  },
-  {
-    "show": "humanoid-dispatch",
-    "show_name": "Humanoid Dispatch",
-    "key": "volvo-hexagon-ghent-2026-11-26",
-    "lang": "en",
-    "title": "Volvo’s Humanoid Trial Starts With Two Fixtures",
-    "description": "Volvo Cars is training a Hexagon humanoid to place components in fixtures at its Ghent plant before a planned factory pilot.",
-    "original": "2026-11-26",
-    "published": "2026-11-28",
-    "source": "https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398",
-    "paragraphs": [
-      "Volvo Cars says it is training Hexagon Robotics’ AEON humanoid at its Ghent factory in Belgium. The first task is precise placement of components into two fixtures. It is training for a planned pilot, not yet production use.",
-      "The carmaker says the team is using imitation learning, teaching the robot by showing it how a task is done. The initial assignment gives it a specific outcome to assess. Volvo has not reported a success rate for that assignment, a verified improvement in throughput or a reduction in worker strain.",
-      "The robot moves on wheels rather than on feet. Volvo frames it as a possible complement to fixed automation in jobs that call for more flexibility. In later training, the carmaker expects to try harder work such as handling more than one component, moving around the production area and interacting with existing automated systems.",
-      "The company plans a pilot in the first half of 2027, with the goal of putting the robots into production from the middle of that year. The useful question is whether the robot can perform repeatably as the work gets harder, not just whether it can place a component in a demonstration."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
-      "verified": "2026-11-28T23:33:22.555668+00:00",
-      "id": "e3563855-e638-cbaf-4529-67ade25f1d0a"
-    }
-  },
-  {
-    "show": "the-safety-case",
-    "show_name": "The Safety Case",
-    "key": "motional-robotaxi-review-scope-2026-11-19",
-    "lang": "en",
-    "title": "Three Reviews Before Driverless Rides",
-    "description": "Motional describes an outside assessment and two partner readiness reviews before planned driverless commercial rides in Las Vegas.",
-    "original": "2026-11-19",
-    "published": "2026-11-28",
-    "source": "https://motional.com/news/put-test-motional-completes-independent-and-partner-safety-reviews-advance-driverless",
-    "paragraphs": [
-      "Motional says it has completed three kinds of safety review before planned driverless robotaxi rides in Las Vegas. The company’s November 19, 2026 announcement describes an outside assessment by TÜV SÜD, a review with vehicle partner Hyundai Motor Group and a separate review with Uber.",
-      "Motional says TÜV SÜD found that its safety case program conformed to an industry best practice for safety case assessment. The company says the engagement also examined the structure of its safety case and supporting evidence. That is narrower than a finding that every aspect of the service has been approved or that it has demonstrated safe performance in commercial operation.",
-      "The review with Hyundai covered the integration of the vehicle and automated driving system. The review with Uber covered the company’s planned operation against Uber’s safety guidelines. Motional also says the partners tested elements of the rider experience, including use of the app.",
-      "Each review addresses a different part of the case for starting service. The announcement describes preparation for driverless commercial rides, not the start of those rides or a new government approval."
-    ],
-    "audio": null
-  },
-  {
-    "show": "hospital-rounds",
-    "show_name": "Hospital Rounds",
-    "key": "moxi-2-delivery-rollout-2026-08-17",
-    "lang": "en",
-    "title": "Moxi 2.0 and the hospital delivery run",
-    "description": "August 17, 2026: Diligent Robotics says it has begun rolling out the second generation of its Moxi hospital delivery robot.",
-    "original": "2026-08-17",
-    "published": "2026-11-28",
-    "source": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
-    "paragraphs": [
-      "A delivery robot in a hospital has to share hallways with people who are already doing time-sensitive work. On August 17, 2026, Diligent Robotics said it had started rolling out the second generation of its Moxi hospital delivery robot. The company identified three health systems among its rollout sites.",
-      "The changes include new cameras and sensors, faster onboard processing, and redesigned storage drawers. Diligent says it can use experience from its installed fleet to improve later versions of the navigation software. That is different from having a hospital robot learn new behavior in the middle of a delivery. The company says the system that controls movement runs on the robot itself.",
-      "The announcement describes a rollout, not a controlled comparison of hospitals or shifts. A useful test for a hospital would be whether deliveries arrive when staff need them, how often someone has to step in, and how easily people can work around a robot in a busy hallway."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml",
-      "verified": "2026-11-28T22:13:23.773037+00:00",
-      "id": "4a585cb2-add7-bd90-3ead-ba552075e129"
-    }
-  },
-  {
-    "show": "machine-senses",
-    "show_name": "Machine Senses",
-    "key": "spiral-blue-forest-lidar-2025-09-29",
-    "lang": "en",
-    "title": "Mapping Forests from Orbit",
-    "description": "Spiral Blue announces a grant to test whether a satellite sensor can improve observations of vegetation below a forest canopy.",
-    "original": "2025-09-29",
-    "published": "2025-09-29",
-    "source": "https://www.spiralblue.space/news/spiral-blue-awarded-3-million-crc-p-grant-to-pioneer-world-first-ai-enabled-lidar-satellite-demonst",
-    "paragraphs": [
-      "A picture of a forest from above shows the canopy. It tells you less about the vegetation underneath. A Sydney-led project aims to test whether a laser sensor small enough for a satellite can help fill in that part of the picture.",
-      "Spiral Blue said on September 29, 2025 that it had received A$3 million under Australia’s Cooperative Research Centres Projects program. The project aims to use laser ranging and onboard processing to collect observations that could help researchers study forest biomass and bushfire fuel. It is a grant announcement, not a report of a successful orbital test.",
-      "A laser return can tell researchers something about the distance to the surface it bounced off. In a forest, returns from different heights can add context an overhead photograph does not provide. That could help distinguish what is visible at the top of the canopy from observations below it. A missing return, though, does not prove an area is clear.",
-      "For forestry teams, that distinction matters. Mapping vegetation structure may help identify where to look more closely, but a vegetation map alone cannot predict where a fire will start or how it will spread. Weather and fuel moisture matter too. Likewise, measurements of forest structure can inform biomass estimates; they are not direct measurements of carbon.",
-      "Spiral Blue says the technology has been validated in the laboratory. The company intends to test it in the stratosphere in 2026 and in space in 2027. The useful benchmark for the project is not just whether the sensor works from higher up, but whether its observations can be checked against measurements on the ground."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a62fd526-ca4b-b7c5-95bb-05d8007f2bb0.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": true,
-      "id": "a62fd526-ca4b-b7c5-95bb-05d8007f2bb0"
-    }
-  },
-  {
-    "show": "aerial-survey-robotics",
-    "show_name": "Aerial Survey Robotics",
-    "key": "orca-research-drones-2024-10-12",
-    "lang": "en",
-    "title": "What Whales Do When a Research Drone Flies Over",
-    "description": "A 2024 study looked at visible reactions to research drones in two groups of killer whales, and found few under the conditions studied.",
-    "original": "2024-10-12",
-    "published": "2024-10-12",
-    "source": "https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_DS1.pdf",
-    "paragraphs": [
-      "A drone can collect breath samples from killer whales without bringing the research boat as close. But the aircraft is still near a wild animal. A study published online in Marine Mammal Science on October 12, 2024 examined what the whales did while researchers flew overhead.",
-      "The team reviewed footage from 35 flights over Southern Resident and Bigg’s killer whales. It collected 19 breath samples and analyzed 1,133 segments of closely observed behavior. Those segments were not all different whales or separate flights.",
-      "Two or more reviewers agreed that a visible response occurred in nine segments. Eight involved whales rolling without changing their speed or direction. One involved a Southern Resident changing direction. A roll can happen for other reasons, so not every apparent response could be attributed to the aircraft. The study found stronger evidence for responses between sampling attempts than during collection itself.",
-      "The authors say the aircraft let the research boat stay farther away than with collection from the vessel. The finding is promising for permitted wildlife research, but it does not show there was no stress, establish a universal distance for flight, or authorize members of the public to approach whales."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml",
-      "verified": true,
-      "id": "2cfc5136-bc0d-f5f7-648c-1ab3369c985a"
-    }
-  },
-  {
-    "show": "the-robot-cell",
-    "show_name": "The Robot Cell",
-    "key": "jsme-rough-turning-1970-10-05",
-    "lang": "en",
-    "title": "Programming the First Cut",
-    "description": "An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.",
-    "original": "1970-10-05",
-    "published": "1970-10-05",
-    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
-    "paragraphs": [
-      "A drawing tells a machinist what the finished part should look like. It doesn't tell the lathe how to make the first rough cut. An October 1970 abstract in the Journal of the Japan Society of Mechanical Engineers describes a computer program designed to help make that decision for a specific operation: lengthwise rough turning.",
-      "The researchers drew on twelve years of test data. They describe breaking the decision into smaller routines, from classifying the material and checking which feed rates are available on the machine to considering the load and power required to make the cut.",
-      "The program is meant to improve productivity while retaining a reasonable tool life. That is different from simply choosing the quickest possible pass. The abstract also describes checking for chatter, unwanted vibration during cutting, and choosing a chip breaker.",
-      "The abstract reports no factory-wide savings or universal setting for a lathe. It describes how to turn test data and practical machine limits into programming decisions for one kind of work. It is a shift in what gets programmed: not just where the tool moves, but how the conditions for that move are chosen."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": true,
-      "id": "0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1"
-    }
-  },
-  {
-    "show": "the-robot-cell",
-    "show_name": "The Robot Cell",
-    "key": "clay-car-to-press-die-1970-09-05",
-    "lang": "en",
-    "title": "From a clay car to a press die",
-    "description": "September 5, 1970: A Toyota engineer traces how a car design travels from clay models and drawings to the tools that will shape sheet metal.",
-    "original": "1970-09-05",
-    "published": "1970-09-05",
-    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf",
-    "paragraphs": [
-      "A car’s body begins with sketches and a clay model. The tools that will eventually shape the sheet metal have to carry that idea into the factory. A September 1970 report from a Toyota engineer follows the long chain between the two.",
-      "The account describes design drawings being revised alongside clay models, until a full-size model can be reviewed and measured. The resulting master model is then divided into the parts that will need their own press tools. Toolmakers have to add information about how metal will form that the designer’s surface alone does not specify.",
-      "The report gives computers and numerically controlled equipment specific jobs. A drawing machine can help record outlines, but the author notes that following a continuous line is different from finding the right path through a drawing with closely spaced lines. The report also describes tools being finished, matched, and tried out. Making the handoffs easier does not remove the need to check the result."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": true,
-      "id": "9ba4a012-c4a7-8710-ecaa-d4f67ab21655"
-    }
-  },
-  {
-    "show": "pick-pack-sort",
-    "show_name": "Pick, Pack, Sort",
-    "key": "miniature-chip-sorter-1970-08-25",
-    "lang": "en",
-    "title": "The Sorter That Can Wait",
-    "description": "A 1970 design lets a component sorter prepare its next part without getting in the way of a test already under way.",
-    "original": "1970-08-25",
-    "published": "1970-08-25",
-    "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
-    "paragraphs": [
-      "A patent issued on August 25, 1970 describes a sorter that tests small components before sending them to the proper receptacle. It tackles a problem that does not go away simply by making the transfer arm move faster: different tests can take different amounts of time.",
-      "An earlier design kept the transfer arm on a fixed cycle, which had to allow time for the longest expected test. The patent also describes problems in a version that repeatedly switched the motor off and on. According to the inventor, those switches could interfere with the electronic test and routing signals.",
-      "The proposed design keeps the motor running but gives the arm a clutch. The arm can bring a new chip partway toward the test platform and wait there while the current chip is classified. The next chip is closer when the platform is ready, without arriving before there is room for it.",
-      "The patent also describes sharing test equipment among multiple stations. Both ideas address the same problem: one part of a machine often finishes before the other. The patent proposes ways to use that time, rather than reporting how much a particular factory saved."
-    ],
-    "audio": null
-  },
-  {
-    "show": "the-robot-cell",
-    "show_name": "The Robot Cell",
-    "key": "replaceable-mill-controls-1970-07-25",
-    "lang": "en",
-    "title": "A Rolling Mill Drive Designed to Be Repaired in Pieces",
-    "description": "A Hitachi engineering report describes standard, interchangeable motor-control units for rolling mills, distinct from tests intended to reduce faults.",
-    "original": "1970-07-25",
-    "published": "1970-07-25",
-    "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
-    "paragraphs": [
-      "A rolling mill needs more from its motor controls than accurate speed. It also needs a way to get back to work if the controls fail. In a July 1970 engineering report, Hitachi’s authors treated those as separate problems and designed their controls around both.",
-      "The first problem was making electronic failures less likely. The authors described paying attention to component quality and testing. The second problem started after a failure. Even well-tested components could fail, and a control fault could stop the equipment it directed. The authors proposed building the control from standard, interchangeable units so that a fault would not necessarily mean replacing a whole control system.",
-      "Standardizing the units did not mean giving every motor the same controls. The report’s example was cold rolling equipment, where rolls work the metal and reels handle the strip. The engineers showed how to combine units differently for those jobs. A unit could have a defined role and a common design without dictating how the rest of the equipment had to be arranged.",
-      "The paper also compared speed controls with and without a separate stage to regulate motor current. That part of the report addressed how the drive responds, not how long a mill might sit idle during a repair. The authors presented analysis and examples of the controls in use, but did not report how many hours of downtime the interchangeable units saved or whether mills maintained higher output over time.",
-      "The distinction still makes the report worth reading. Testing components addresses the chance that a fault will occur. Designing the system in replaceable units addresses what people face once it does. Neither makes the mill repair itself. What the authors offered was a way to make a fault in one part of the control a smaller problem for the people who had to get the equipment running again."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b3b3274-0114-2a49-5492-fbd56bc28f5f.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
-      "verified": true,
-      "id": "1b3b3274-0114-2a49-5492-fbd56bc28f5f"
-    }
-  },
-  {
-    "show": "the-human-shift",
-    "show_name": "El turno humano",
-    "key": "road-tunnel-control-room-1970-06-25",
-    "lang": "es",
-    "title": "Una sala para supervisar varios túneles de carretera",
-    "description": "25 de junio de 1970. Un informe describe cómo el personal puede seguir varios túneles desde una sala mientras algunos equipos responden de forma local. No mide resultados de seguridad ni de carga de trabajo.",
-    "original": "1970-06-25",
-    "published": "1970-06-25",
-    "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
-    "paragraphs": [
-      "En un informe de ingeniería de 1970 sobre un tramo de autopista, varios túneles compartían una sala de control aunque no todos necesitaban los mismos equipos. Algunos requerían ventilación mecánica; otros no. Desde la sala, el personal tenía que seguir lo que ocurría en el conjunto y saber a qué túnel correspondía cada señal.",
-      "El panel reproducía la distribución de los equipos. Así, un indicador podía avisar de un cambio y señalar dónde se había producido. El panel mostraba el estado de los equipos, los fallos y el modo de control activo. Algunas lecturas se mantenían a la vista; otras se podían consultar cuando hacían falta. De ese modo, era posible presentar más información sin dedicar un instrumento a cada lectura.",
-      "Los túneles también contaban con controles automáticos locales. La iluminación, por ejemplo, podía responder a la luz exterior mientras el personal de la sala central podía consultar su estado y controlarla manualmente. Los autores señalaron que la instalación ya estaba en funcionamiento. No informaron si había reducido los choques, ahorrado trabajo al personal o cambiado la frecuencia con que alguien debía intervenir.",
-      "La disposición del panel es el detalle que merece atención. Saber que algo cambió resulta más útil cuando también se puede ver dónde ocurrió y qué modo de control estaba activo."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/87c625fe-ca92-ecfd-2636-b1cf90487293.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/es/feed.xml",
-      "verified": true,
-      "id": "87c625fe-ca92-ecfd-2636-b1cf90487293"
-    }
-  },
-  {
-    "show": "the-human-shift",
-    "show_name": "The Human Shift",
-    "key": "road-tunnel-control-room-1970-06-25",
-    "lang": "en",
-    "title": "Watching several road tunnels from one room",
-    "description": "June 25, 1970: An engineering report describes how a control room gave crews a shared view of conditions in several road tunnels while some equipment responded locally.",
-    "original": "1970-06-25",
-    "published": "1970-06-25",
-    "source": "https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf",
-    "paragraphs": [
-      "In a 1970 engineering report on a stretch of expressway, several road tunnels shared a control room even though they did not all need the same equipment. Some needed powered ventilation; others did not. The central room had to show staff both what was happening across the route and which tunnel each signal came from.",
-      "A panel laid out to resemble the equipment helped make that distinction. An indicator could show that something had changed and point staff toward the place it happened. The panel showed equipment status, faults and the active mode of control. Some readings stayed visible; others could be called up as needed. That let the engineers show more information without giving every reading an instrument of its own.",
-      "The tunnels also had local automatic controls. Lighting, for instance, could respond to outside brightness while staff in the central room could still see its status and control it manually. The report described an installation that was operating at the time. It did not report whether the setup reduced crashes, saved staff time or changed how often people had to intervene.",
-      "The detail worth keeping is the layout of the panel. A signal that something has changed is more useful when staff can also see where it changed and which kind of control was active."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1e1642cd-9e0f-f422-24c9-03907e39b014.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml",
-      "verified": true,
-      "id": "1e1642cd-9e0f-f422-24c9-03907e39b014"
-    }
-  },
-  {
-    "show": "pick-pack-sort",
-    "show_name": "Pick, Pack, Sort",
-    "key": "devol-right-side-up-1970-03-31",
-    "lang": "en",
-    "title": "Putting a Part Right Side Up",
-    "description": "A March 31, 1970 patent describes a transfer machine that checks whether a part is upside down, then aligns it for the next station.",
-    "original": "1970-03-31",
-    "published": "1970-03-31",
-    "source": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf",
-    "paragraphs": [
-      "A part arriving upside down needs a different correction from one that is right side up but turned the wrong way. George Devol’s March 31, 1970 patent describes a transfer apparatus that treats those as separate problems.",
-      "The machine in the patent picks up an item and brings it to a station that checks which side is up. It can send an inverted item through a holder that turns it over, then pick it up again. A separate station deals with angular alignment so the item can be delivered in a specified position.",
-      "That is a more selective handoff than a conveyor that turns every item the same way. The patent describes the arrangement and the decisions it is meant to make. It does not show that it can recognize arbitrary parts, report how often the transfer succeeds, or establish that a factory used it."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": true,
-      "id": "dff122b4-9c17-777e-a2d5-160e1558774a"
-    }
-  },
-  {
-    "show": "warehouse-on-wheels",
-    "show_name": "Warehouse on Wheels",
-    "key": "cotton-crane-punched-card-1970-03-31",
-    "lang": "en",
-    "title": "A Crane That Reads a Punched Card",
-    "description": "A 1970 patent describes a stacker crane that uses punched cards to store one load and retrieve another on the same trip.",
-    "original": "1970-03-31",
-    "published": "1970-03-31",
-    "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
-    "paragraphs": [
-      "A March 31, 1970 patent describes a warehouse crane that can store one load and retrieve another on the same trip. An operator issues orders from a fixed station with punched cards. One reader accepts the storage order; another accepts the retrieval order.",
-      "The crane has to translate each order into several motions. A bridge travels along the warehouse, a trolley moves across it and a hoist brings the fork to the appropriate level. The patent describes coded position markers and readers that tell the controller where those parts are. Comparing actual and desired position gives the controller information about direction and remaining distance.",
-      "A card can name the intended bin, but it does not confirm that a fork is aligned or that an article is ready to be transferred. The patent separates destination, position and the conditions that allow the next movement. It presents a design for doing both jobs on one trip, not evidence of installation at a named warehouse or a measured improvement in throughput."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5e04c25e-bee3-8e70-a438-c07e04829545.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
-      "verified": true,
-      "id": "5e04c25e-bee3-8e70-a438-c07e04829545"
-    }
-  },
-  {
-    "show": "pick-pack-sort",
-    "show_name": "Pick, Pack, Sort",
-    "key": "conveyor-can-transfer-1970-03-24",
-    "lang": "en",
-    "title": "How a Conveyor Handed Off Cans Sideways",
-    "description": "A 1970 patent describes how a conveyor handoff turns cylindrical cans so they can roll toward the next stage.",
-    "original": "1970-03-24",
-    "published": "1970-03-24",
-    "source": "https://patents.google.com/patent/US3502195A/en",
-    "paragraphs": [
-      "A can that travels closed end first cannot roll onward in that same arrangement. In a patent issued March 24, 1970, William R. Benner proposed a machine to bridge that gap: receive a cylindrical container end first, hold it during the transfer, and deliver it sideways so it can roll to the next stage.",
-      "The drawing puts a rotating plate between two conveyors. The first conveyor presents the closed end of the container to the plate. A retaining mechanism keeps the container against the plate as it moves. Guides then take the container away from the plate and direct it toward the second conveyor. On that conveyor, the can’s long axis lies across its direction of travel. It can roll along its curved side rather than continuing end first.",
-      "The design makes an assumption that matters: every container comes in with a known shape and orientation. The mechanism does not have to identify a loose object, read a label, or decide whether a can arrived backward. It is meant to repeat one physical handoff under the conditions described in the patent. The feed conveyor and the guides matter as much to that handoff as the rotating plate does.",
-      "That is the industrial lesson in the drawing. Where two machines meet, getting the part there is only half the job. The next machine needs it to arrive in a condition it can handle. Benner’s design addresses that problem at the boundary between conveyors, without asking either stage to accept the other’s way of moving the can.",
-      "The application was filed June 19, 1968. March 24, 1970 is the grant date, not evidence that a factory put the design into service. The patent describes a mechanism and its intended behavior; it does not establish a production installation or measured throughput."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4ed9d5ed-b5c4-d621-26a9-270d9c01a765.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
-      "verified": true,
-      "id": "4ed9d5ed-b5c4-d621-26a9-270d9c01a765"
-    }
-  },
-  {
-    "show": "machine-senses",
-    "show_name": "Machine Senses",
-    "key": "unmanned-planetary-observations-1970-03-11",
-    "lang": "en",
-    "title": "Before a Spacecraft Picks Its Sensors",
-    "description": "A March 1970 report for NASA starts with the observations an unmanned mission would need before choosing instruments.",
-    "original": "1970-03-11",
-    "published": "1970-03-11",
-    "source": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf",
-    "paragraphs": [
-      "A March 11, 1970 contractor report prepared for NASA starts with a question that comes before the choice of a camera or other instrument: What does an unmanned spacecraft need to find out?",
-      "North American Rockwell’s study separates broad exploration goals from the knowledge needed to achieve them, then works down to what an instrument would have to observe. The report treats imagery as one possible observation, alongside techniques that measure properties such as the distribution of light across different wavelengths.",
-      "To keep the growing list comparable, the researchers describe a standard data sheet and a computer program for compiling the entries into tables. The idea is to connect the reason for an observation to the quantity and quality of information a useful measurement would require.",
-      "This report covers the requirements phase. It leaves the evaluation and grouping of candidate instruments for later work. It records how the team is deciding what a useful observation would be, not the results of an instrument test or a flight."
-    ],
-    "audio": {
-      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3",
-      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
-      "verified": true,
-      "id": "804287f5-3312-3b8b-943f-2cc565ad9764"
-    }
-  },
-  {
-    "show": "warehouse-on-wheels",
-    "show_name": "Almacenes sobre ruedas",
-    "key": "overhead-crane-racks-1970-02-10",
-    "lang": "es",
-    "title": "Estanterías fuera del alcance de la grúa principal",
-    "description": "Una patente de 1970 propone un equipo dirigido por una persona para alcanzar estanterías que quedan fuera del alcance de la grúa principal.",
-    "original": "1970-02-10",
-    "published": "1970-02-10",
-    "source": "https://patents.google.com/patent/US3494488A/en",
-    "paragraphs": [
-      "Una patente estadounidense propone aprovechar una franja de un edificio industrial que queda dentro de sus paredes, pero fuera del alcance de la grúa principal. Los soportes de los carriles de la grúa pueden dejar espacio junto a la pared. El inventor propone colocar allí estanterías para piezas largas y atenderlas con un equipo distinto.",
-      "El diseño separa tres movimientos. Un bastidor se desplaza a lo largo de las estanterías. Un carro sube o baja dentro del bastidor para llegar a distintas alturas. Las horquillas del carro alcanzan las posiciones de almacenamiento. Eso permite entender por qué los movimientos no son intercambiables: llegar a la altura de una pieza no basta para sacarla de la estantería, y avanzar junto a la pared no acerca las horquillas al fondo de una posición.",
-      "El documento cita barras y tubos. Los dibujos muestran conjuntos de horquillas que dan apoyo a esas piezas largas durante el traslado entre la estantería y el carro. La patente también presenta una versión para alcanzar cargas en el suelo y otra ilustración en la que el bastidor sigue un recorrido curvo para atender estanterías en más de una pared. Son variantes del diseño, no ejemplos de instalaciones comprobadas.",
-      "La patente describe mandos para que una persona dirija el equipo. No atribuye a una computadora la elección de los destinos ni describe un almacén que funcione sin personal. La solicitud se presentó en agosto de 1968; el 10 de febrero de 1970 es la fecha de concesión, no la de la apertura de un almacén. El documento tampoco aporta cifras de espacio ahorrado ni resultados medidos de seguridad."
-    ],
-    "audio": null
   }
 ]
