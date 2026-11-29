@@ -718,6 +718,30 @@
     "audio": null
   },
   {
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "when-curiosity-came-back-into-contact-2023-11-29",
+    "lang": "en",
+    "title": "When Curiosity Came Back Into Contact",
+    "description": "How the Curiosity rover kept observing while the Sun interrupted new commands, and how its team began catching up on the data.",
+    "original": "2023-11-29",
+    "published": "2026-11-29",
+    "source": "https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-conjunction-2023/",
+    "paragraphs": [
+      "On November 29, 2023, NASA reported that contact was returning after a solar conjunction. Curiosity had continued observations while parked at its drill site, and the team expected more of the saved data to arrive.",
+      "The day's news is not that the rover has moved. It is that a team on Earth is getting back to the ordinary rhythm of sending work to a machine on Mars, and hearing what the machine did. The space agency reports that Mars has just come out from behind the sun as seen from Earth. For about three weeks the mission could not safely send new commands. The early assessment says the rover appears to have come through in good shape, but the data are still arriving.",
+      "The rover was already parked at its drill site before the pause. That location matters because it separates staying in place from standing idle. A plan sent before the interruption gave the rover observations to carry out for a run of martian days. On November 29 the team describes work carried out under that earlier plan and begins laying out new work. Sending a plan, doing the work, and receiving the results are separate events here. The sun's position affected those events differently.",
+      "Some of the work was aimed upwards. The rover's engineering cameras made images of the atmosphere. Another instrument measured argon. Those are two different ways of looking at conditions around the rover. The imaging produces something the team can inspect visually when it comes home. The argon measurements are a separate observation. The agency does not announce a new finding from either one on this date. It reports that the observations were made while the rover stayed at the site.",
+      "Now follow the record of that work. The rover was sending science and engineering data to satellites circling Mars. Those satellites serve as relays. Receiving data at a satellite is not the same as receiving it on Earth. Near the end of the conjunction, interference from the sun left some data arriving at Earth in pieces. A picture can arrive with blanks in it. That visible gap does not tell you that the camera missed the corresponding part of the view. It tells you that part of the record has not arrived.",
+      "The mission expects retransmission to fill the gaps as the alignment improves. That is a plan for recovering data, not an announcement that the blanks have all gone. The rover can be in reasonable health and the team can still have incomplete evidence of everything it did. If you were looking at one of those partly received pictures on the day of the update, you would know that you had part of the picture, and that a further copy was expected. You would not yet be looking at the complete view.",
+      "The new observing plan still spends time at the same site. The cameras are scheduled to make more observations of the sky, including clouds and dust, and the main camera is due to add photographs of the workspace. The team describes joining frames into a larger view. A wider view of the area near a parked rover is not the same as covering new ground. It is a different kind of progress, a better record of where the rover is and what it can see from there.",
+      "There is also work that looks back at subjects already observed. The plan calls for returning to the drill hole and a nearby target to look for changes. A repeat visit by a camera can matter even when a rover has not travelled an inch. The comparison needs evidence from more than one observation. The team also schedules a diagnostic for the camera's filter wheel. That is a check on an instrument, not a new result about the landscape. Both types of work are in the same update, but they answer different questions.",
+      "The team expects to finish more work at the drill site before driving away. The planned departure is still ahead. It is tempting to turn the first good word after a pause into a sweeping update that says the rover is fully back, the drive is complete, and all the data are home. This report says something more specific. The mission has renewed contact, the rover appears to be doing well, and the team has drawn up observations. None of that gives a result for the future drive.",
+      "That is why this moment is worth noticing on November 29. It shows how a rover and a team can work on different timelines. The machine follows a plan that was sent earlier. The results come in over a relay and can show up incomplete. The team can plan the next look while it is still waiting for parts of the last one. The milestone is not a single picture or a new distance travelled. It is the return of the cycle of asking the rover to look, seeing what came back, and deciding what to ask it next."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "when-a-two-arm-robot-family-got-a-single-arm-2017-11-29",
