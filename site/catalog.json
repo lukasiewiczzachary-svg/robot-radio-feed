@@ -814,7 +814,12 @@
       "A pair of chain conveyors carries several rocking units fitted with pairs of differently shaped rolls. A hopper releases fruit when a gap between carriers narrows. A device farther along helps hold fruit against the rotating rolls so they can grip the membranes.",
       "The grant identifies changes in fruit size and membrane hardness as problems for earlier machines. It describes how the proposed arrangement is meant to handle those differences, but it does not report comparative throughput, loss or finished-product quality."
     ],
-    "audio": null
+    "audio": {
+      "id": "7a419d87-bfa1-d6ef-f7c1-945226972b9f",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7a419d87-bfa1-d6ef-f7c1-945226972b9f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+      "verified": "2026-11-29T04:32:02.661978+00:00"
+    }
   },
   {
     "show": "pick-pack-sort",
@@ -1058,7 +1063,12 @@
       "The core problem arose from scanning resolution limits. When a character is scanned, its image occupies a grid of elemental areas. At typical resolution, a single printed line spans two to five areas across its width. Designers faced an impossible choice: narrow masks that precisely match one font style but reject any variation, or broad masks that accept variation but fail to recognize thin characters. No single mask design could satisfy both requirements.",
       "The solution uses logical OR gates to pool multiple elemental areas across the character's width. When a single elemental area or five elemental areas show ink, the OR gate produces identical output. This tolerates fonts that vary in size, style, and line thickness using one mask set where older machines required separate masks for each variation. Combined with AND gates for background negation, the design is intended to recognize more than one font with fewer masks and decision logic required."
     ],
-    "audio": null
+    "audio": {
+      "id": "31e0cca7-c246-4361-e80c-4839bba2606a",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31e0cca7-c246-4361-e80c-4839bba2606a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T04:32:02.629921+00:00"
+    }
   },
   {
     "show": "wearable-assistance",
