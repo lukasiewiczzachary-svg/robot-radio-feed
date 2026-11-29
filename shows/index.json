@@ -1000,6 +1000,19 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/a392ce03-5285-2d9a-7fce-5e8c3f746f03.mp3",
+     "audio_bytes": 3134736,
+     "audio_sha256": "a392ce0352852d9a7fce5e8c3f746f032eb6f61f3151be274a1308a79d11153b",
+     "event_id": "orbit-workshop-a-welding-test-heads-for-the-space-station-2026-11-29",
+     "guid": "a392ce03-5285-2d9a-7fce-5e8c3f746f03",
+     "locale": "en-us",
+     "source_ids": [
+      "3564043962be4698e3d7b4b1fe268890051bd2033119bde57863ffd1de3b8cba",
+      "5257e4b96b7100c003d21108ba6c91b4d227d13eff79b507a4794f8bd4feeccc"
+     ],
+     "source_url": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding"
+    },
+    {
      "audio": "audio/bedbc244-1106-0269-cb25-76999aed3bac.mp3",
      "audio_bytes": 2983226,
      "audio_sha256": "bedbc24411060269cb2576999aed3bac3f3781062f1e803206946b0fc55388cd",
