@@ -1113,6 +1113,31 @@
     }
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "when-the-label-meets-the-bottle-1970-07-28",
+    "lang": "en",
+    "title": "When the Label Meets the Bottle",
+    "description": "A 1970 patent proposes a bottle-labeling machine whose applicators pivot as they travel, changing the way each label makes contact with a moving bottle.",
+    "original": "1970-07-28",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf",
+    "paragraphs": [
+      "A patent issued July 28, 1970 proposes a bottle-labeling machine with applicators that pivot as they travel. The compound motion changes how each label approaches and makes contact with a moving article.",
+      "A filing from eighteen years earlier, continued and finally granted, describes a labeling machine built around one idea. The applicator that carries the label does not simply swing past the article on a fixed arc. It pivots.",
+      "As drawn in the figures, each applicator sits on a slide, and the slide sits on a block mounted to a shaft. A cam track controls the pivot of the block, and a second cam surface controls the slide's reach outward. Near the labeling station, the two motions combine. The applicator leaves its curved path around the central shaft and briefly travels in a straight line, matching the article's own straight line movement on the conveyor. The text describes this geometrically, tracing a perpendicular line through the pivot point as it swings from one side of the central axis to the other while the applicator covers that stretch.",
+      "This is proposed design, worked out through cam profiles and linkage described on paper. The document does not report a built machine running at a verified rate. The one number offered, two hundred articles per minute, appears only as an example to explain gear ratios for the feed screw, phrased as what would follow if the machine were set up that way. It is a design target expressed through the mechanism, not a measurement taken from a working line.",
+      "The kinematics are laid out in detail: how the pivot angle changes, how the slide advances under spring tension, how the combined path becomes rectilinear for roughly two to three inches. Separate from this are the claimed benefits. The document states that smoothing the applicator's motion in this way should allow higher speeds without excessive wear, and should reduce maintenance costs. Those are objectives stated in the introduction. The geometry that follows is offered as the means toward them, but the document itself does not present wear data or speed trials to confirm the claim. The two threads, the traced motion and the stated savings, are presented separately, one as mechanism and one as intention.",
+      "What changes as the applicator enters contact with the article is described precisely. Vacuum, which has held the label flat against the applicator's rubber face since pickup, is broken shortly after the applicator passes the point of initial contact. The label stays pressed to the article under sustained force through the straight line portion of travel, then the applicator pivots away again as it returns to its curved path. A compressible layer backing the label surface is mentioned as helping the initial pressing engagement.",
+      "The machine is built around a single source of label supply for each drum, one stack held in a hopper that oscillates in timed relation with the drum's rotation. The hopper's oscillation is linked by cam and shaft to the same drive that turns the applicators, so the terminal label in the stack and the approaching applicator move together for a moment, long enough for the label to be drawn off cleanly. The document states this single supply arrangement is meant to keep the machine simple, compared to designs needing separate feed paths.",
+      "On change parts, the applicators are described as flat and separable, bolted to their slides so they can be removed and replaced. The stated purpose is to let an operator fit the machine for a different label size without replacing the larger drum structure underneath, keeping the cost of adapting to a new label format lower than refitting the whole mechanism.",
+      "Adhesive is applied at a separate gluing station, where a pair of rolls meets the applicator as it passes. Here the cam surface is arranged so the applicator's outer face moves into tangency with the roll and holds that tangency across the width of the label, without any pivoting at this point, so the full label face can receive an even coating in one pass. A heated gas jet is mentioned as an alternative, for labels already carrying a dry adhesive layer that needs only to be activated rather than coated.",
+      "A safeguard is built in for when a label fails to transfer at pickup. A vacuum switch senses the drop in suction that occurs when an applicator's face is not covered by a label, and that signal raises a latch that blocks the applicator from following its usual cam path toward the glue roll, so an uncoated, bare applicator does not pick up adhesive with nothing to carry it.",
+      "The written description carries the reader through this latch and switch arrangement and the stations feeding into it, laying out the cam tracks, the shafts, and the timed drive connections between them. It stops there, in the mechanism and its safeguards, without extending into any account of articles labeled, speeds reached, or results observed once assembled."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "La célula robotizada",
     "key": "replaceable-mill-controls-1970-07-25",
