@@ -23,6 +23,23 @@
     }
   },
   {
+    "show": "subsea-infrastructure-robotics",
+    "show_name": "Subsea Infrastructure Robotics",
+    "key": "westinghouse-docking-1970-12-29",
+    "lang": "en",
+    "title": "A Docking Point for a Submersible",
+    "description": "A Westinghouse patent describes using an underwater structure to position a submersible for payload transfer.",
+    "original": "1970-12-29",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3550388",
+    "paragraphs": [
+      "A December 29, 1970 United States patent from Westinghouse describes how a submersible could locate and secure itself on a structure beneath the sea. The design was part of work on an offshore oil or gas facility. Its purpose was to position the vehicle so it could deliver or remove a payload, not merely approach the site.",
+      "The drawings show a sloping structure with recessed grooves and a vehicle with adjustable members that engage those grooves. One version shows the vehicle approaching the structure, engaging it and moving into position at the top. The structure itself helps locate the vehicle relative to the place where the transfer would take place.",
+      "The grant refers to a related filing that describes the larger offshore facility. The two documents address different parts of the same project: what sits on the seabed and how a vehicle would attach to it to work. Neither the drawings nor the grant establishes that this docking arrangement was installed or used at a working well."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "turner-baggage-routing-1970-07-14",
