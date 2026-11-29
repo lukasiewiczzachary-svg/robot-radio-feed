@@ -1990,7 +1990,12 @@
       "The patent is careful about the limits of this correction. The claims specify that spindle speed should not be allowed to wander more than about ten percent above or below its ordinarily programmed value, because pushing it further risks raising yarn tension enough to change the yarn's properties at that layer, which can later show up as a visible streak in woven fabric. The correction is also meant to be brief, affecting well under one percent of the total winding time for a package, so the broader winding program, built to manage other goals like steady balloon tension or compensating for yarn shrinkage over the life of the package, is not thrown off by the ridge correction layered on top of it.",
       "The limitation built into these claims is instructive. This is not a device that eliminates the mathematics of wind ratios. It cannot change the fact that simple ratios will occur as any package grows from empty core to full diameter. What it does is anticipate exactly when those ratios will arrive, based on known winding conditions, and intervene briefly and in one direction only, pushing through rather than retreating. The patent presents this as compatible with, and sometimes in tension with, other speed adjustments already programmed into a winding machine for separate purposes, acknowledging that a real winding apparatus has several demands on its spindle speed at once, and this ridge avoiding behavior has to fit alongside them without undoing them."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/aeb31f85-6e00-576e-a732-f21450255980.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T10:14:47.380351+00:00",
+      "id": "aeb31f85-6e00-576e-a732-f21450255980"
+    }
   },
   {
     "show": "machine-senses",
