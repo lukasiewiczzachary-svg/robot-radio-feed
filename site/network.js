@@ -20,10 +20,19 @@ for(const row of items){const box=el('article',null,'show-episode');const label=
 async function shows(){const index=await(await load('site/show-locales.json')).json();const rows=index[l]||{};const preferred=['robot-foundation-models','humanoid-dispatch','the-robot-cell','autonomous-delivery-vans','robotics-capital'];if(by('topic-links'))by('topic-links').replaceChildren(...preferred.filter(k=>rows[k]).map(k=>link(route('shows')+'?show='+k,rows[k].title,'chip')));for(const x of document.querySelectorAll('[data-show-label]'))if(rows[x.dataset.showLabel])x.textContent=rows[x.dataset.showLabel].title;
 if(!by('show-results'))return;if(show&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(show))return showDetail(show);
 const entries=Object.entries(rows).filter(([id,r])=>find(r.title+' '+r.description)).sort((a,b)=>a[1].title.localeCompare(b[1].title,l));by('show-results').replaceChildren(...(entries.length?entries.map(([id,r])=>{const card=el('article',null,'story-card');card.append(el('h3'),el('p',r.description,'muted'));card.firstChild.append(link(route(v==='listen'?'listen':'shows')+'?show='+id,r.title));card.append(link(B+'/'+feedOf(id),t.feed,'chip'));return card}):[el('p',t.empty,'muted')]))}
+const storyArts={
+ 'rancho-wheelchair-controls-1970-03-31':'wheelchair',
+ 'ohio-hb1034-introduced-2026-10-28':'autonomy',
+ 'turner-baggage-routing-1970-07-14':'baggage',
+ 'robbyant-robot-map-memory-2026-11-27':'mapping'
+};
+function deskArt(a,cls){if(cls!=='lead-story'&&cls!=='secondary-story')return null;const file=storyArts[a.key];if(!file)return null;
+ const figure=el('figure',null,'editorial-art');const img=el('img');img.src=B+'/site/editorial-'+file+'.svg';img.alt='';img.width=720;img.height=400;img.decoding='async';
+ figure.append(img,el('figcaption',t.illustration));img.addEventListener('error',()=>figure.remove());return figure;}
 async function stories(){if(!by('story-results'))return;const catalog=await(await load('site/catalog.json')).json(), picked=catalog.filter(a=>a.lang===l&&find(a.title+' '+a.description+' '+a.paragraphs.join(' ')));const make=(a,cls)=>{const x=el('article',null,cls);const k=el('p',a.show_name,'eyebrow');k.dataset.showLabel=a.show;
 const title=el('h3');title.append(link(article(a),a.title));const time=el('time',new Intl.DateTimeFormat(l,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(a.original+'T12:00:00Z')));time.dateTime=a.original;
 const meta=el('div',null,'story-meta');meta.append(time);if(a.audio)meta.append(el('span','·'),link(article(a)+'#listen',t.listen,'listen-link'));
-x.append(k,title,el('p',a.description,'summary'),meta);return x};
+const figure=deskArt(a,cls);if(figure)x.append(figure);x.append(k,title,el('p',a.description,'summary'),meta);return x};
 if(!picked.length)return msg('story-results','empty');if(v==='home'){const list=el('aside',null,'desk-rail headline-list');list.append(el('h2',t.rail));for(const a of picked.slice(3,9))list.append(make(a,'headline'));const lead=el('div',null,'front-stack');lead.append(make(picked[0],'lead-story'));const second=el('div',null,'front-secondaries');for(const a of picked.slice(1,3))second.append(make(a,'secondary-story'));by('story-results').replaceChildren(lead,second,list);if(picked.length>9){const more=el('div',null,'newswire-stream');for(const a of picked.slice(9,15))more.append(make(a,'headline'));by('story-results').after(more)}}else by('story-results').replaceChildren(...picked.map(a=>make(a,'story-card')))}
 const run=async()=>{try{await stories()}catch{msg('story-results','failed')}try{await shows()}catch{msg('show-results','failed')}};run();
 })();
