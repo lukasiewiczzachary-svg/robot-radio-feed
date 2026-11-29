@@ -1,5 +1,23 @@
 [
   {
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "ohio-hb1034-introduced-2026-10-28",
+    "lang": "en",
+    "title": "What Ohio’s Driverless Vehicle Bill Would Require",
+    "description": "An Ohio proposal addresses what driverless vehicles would do after a failure and how emergency responders would get information.",
+    "original": "2026-10-28",
+    "published": "2026-11-29",
+    "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/",
+    "paragraphs": [
+      "An Ohio House bill introduced October 28, 2026 proposes conditions for operating fully autonomous vehicles on public roads. House Bill 1034 is a proposal, not an enacted law.",
+      "For operation without a human driver, the introduced text addresses what should happen if the automated driving system fails and cannot perform the full driving task in its intended conditions. It would require the vehicle to be programmed to reach a condition intended to reduce collision risk.",
+      "The bill also proposes that manufacturers publish an interaction plan for fully autonomous vehicles intended to operate without a driver. The plan would cover access to fleet support, how to recognize autonomous mode and how to remove or tow the vehicle safely. Emergency responders would have access to that information inside and outside the vehicle, and the manufacturer would put it on its website.",
+      "The proposal distinguishes a human driver present to monitor and take over from a passenger in a vehicle that meets the proposed driverless conditions. The latter would not need a driver’s license or the ability to take immediate control. The introduced bill addresses roles as well as vehicle behavior. It does not itself grant permission to operate."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "turner-baggage-routing-1970-07-14",
