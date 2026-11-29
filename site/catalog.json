@@ -900,6 +900,29 @@
     ]
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "when-the-picker-and-robot-plan-together-2022-11-29",
+    "lang": "en",
+    "title": "When the Picker and Robot Plan Together",
+    "description": "A University of Missouri research team proposes a coordinated planning model for warehouses where human pickers and mobile transport robots work together, aiming to schedule batching, sequencing, and routing as one connected problem rather than two separate tasks.",
+    "original": "2022-11-29",
+    "published": "2026-11-29",
+    "source": "https://showme.missouri.edu/2022/making-transport-robots-smarter/",
+    "paragraphs": [
+      "Warehouses that rely on both human pickers and mobile robots often run into a basic coordination problem: the people picking items from shelves and the machines hauling those items away tend to be scheduled as if they belong to two separate operations. Workers get their pick lists. Robots get their routes. The two plans rarely talk to each other, and that gap can leave people waiting on a robot that is still finishing another task, or a robot idling near an empty shelf while a worker is still on the far side of the building.",
+      "Researchers at the University of Missouri set out to address that gap directly. Sharan Srinivas and Shitao Yu, publishing in the International Journal of Production Economics, proposed a model that treats order batching, item sequencing, and the routing of both pickers and robots as a single connected planning problem, rather than handling the human side and the robot side independently.",
+      "In the arrangement the researchers describe, people remain the ones doing the physical picking. Workers are stationed across different zones of the warehouse, and when an order calls for an item, a human picker pulls it from the shelf and places it onto a waiting mobile robot. The robot itself does not reach onto shelves or select merchandise; its role is to receive items from pickers and carry them onward to a designated drop-off point, where orders can be consolidated for the next stage of fulfillment.",
+      "The modeling challenge, as the university describes it, is in how to group orders into batches, decide the order in which items within a batch get picked, and plan routes for both the human workers and the robots so that the two sides meet up efficiently rather than working at cross purposes. Because a single order might include several items scattered across different shelf locations, the sequencing question is not trivial. A picker moving in one direction to collect items in a sensible order needs a robot that can be in the right place at roughly the right time, without requiring either side to simply wait around for the other.",
+      "To make that concrete: imagine an order that includes three or four items stored in different aisles. One approach would have a picker working methodically down a single aisle before doubling back for items elsewhere, with a robot following a fixed loop regardless of where the picker actually is. The model proposed by Srinivas and Yu instead treats the picker's path and the robot's path as parts of the same plan, so that the sequence in which items get picked and the route a robot takes toward a drop-off point are determined together. This is an illustration of the kind of problem the model addresses, not a measured outcome from an operating warehouse.",
+      "That kind of joint planning is also what separates this proposal from simpler forms of automation already common in warehouses. Conveyor belts and fixed sorting lines move items along a predetermined path with no real decision-making involved. Mobile robots introduce flexibility, since they can be redirected to different pickers or drop-off points as needed, but that flexibility only pays off if there is a planning layer deciding where each robot should go and when. The university's description frames this research as building out that planning layer, using mathematical modeling to work through batching, sequencing, and routing as one coordinated system rather than three separate decisions made in isolation.",
+      "It is worth being precise about what the research does and does not claim. The University of Missouri's release presents this as an academic modeling study published in a peer-reviewed economics and operations journal, not as a system already running in a working warehouse. There is no claim in the source material about specific speed gains, cost savings, fleet size, safety guarantees, or the replacement of warehouse workers. The researchers are proposing a planning framework and testing it mathematically, and the university frames the significance of the work in those terms.",
+      "The broader relevance is still apparent without those added claims. As more warehouses adopt mobile robots alongside human labor, the operational question shifts from whether to use robots at all toward how to plan human and robot work together so that neither side is left waiting on the other. Srinivas and Yu's model is offered as one answer to that planning question, grounded in order batching, sequencing, and joint routing, rather than in any single new piece of hardware.",
+      "Looking ahead, the university's framing suggests this kind of coordinated model could extend beyond the general warehouse setting the researchers studied, into other environments where picking and transport happen as linked but separately managed tasks. That remains a possible direction rather than a demonstrated result, and the researchers' published work centers on the model itself: a way of planning batches, sequences, and routes for pickers and robots as one problem instead of two."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "when-a-field-robot-is-sold-as-a-service-2022-11-29",
