@@ -1989,6 +1989,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/52050af0-4f4c-67cd-0994-825eaeb7d086.mp3",
+     "audio_bytes": 2670802,
+     "audio_sha256": "52050af04f4c67cd0994825eaeb7d086bc77b8631988983899aaef44c9629765",
+     "event_id": "the-robot-cell-putting-a-score-line-where-the-glass-needs-it-1970-06-02",
+     "guid": "52050af0-4f4c-67cd-0994-825eaeb7d086",
+     "locale": "en-us",
+     "source_ids": [
+      "d0c3d207a418f8a6356f61cb5461a29ec2be15458ec4e67324ec3163c24db285"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/72/fe/82/d5675b959152bd/US3515020.pdf"
+    },
+    {
      "audio": "audio/c544e67a-65e8-b61a-4763-9de1715a811b.mp3",
      "audio_bytes": 2798070,
      "audio_sha256": "c544e67a65e8b61a47639de1715a811b3f070e44a6a7dbd827ccd62da8101098",
