@@ -2812,6 +2812,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/68cca458-2c15-335e-8aa6-c678db11e891.mp3",
+     "audio_bytes": 2703612,
+     "audio_sha256": "68cca4582c15335e8aa6c678db11e8916e1f259cdd574cdd6f2b163eab7dfaf6",
+     "event_id": "wearable-assistance-why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29",
+     "guid": "68cca458-2c15-335e-8aa6-c678db11e891",
+     "locale": "en-us",
+     "source_ids": [
+      "ec61c85ef27f1cec44d4f7c8f8004bd857cedb30ee370800f86994ac2add1c12"
+     ],
+     "source_url": "https://news.panasonic.com/global/topics/5160"
+    },
+    {
      "audio": "audio/f0c09dbd-fa5e-28ee-f557-2116c0af8f6f.mp3",
      "audio_bytes": 2597032,
      "audio_sha256": "f0c09dbdfa5e28eef5572116c0af8f6f23acf2414109768432e5413e1dc4b3fb",
