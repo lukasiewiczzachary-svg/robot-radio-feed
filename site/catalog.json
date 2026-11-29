@@ -860,6 +860,31 @@
     }
   },
   {
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29",
+    "lang": "en",
+    "title": "Why a Steep Slope Changes the Job of a Wearable Robot",
+    "description": "Robot Radio script for November 29 2017 covering the public showcase of a forestry wearable power assist prototype at a Tokyo robotics exhibition, focused on how uphill and downhill walking demand different kinds of assistance, why the company reported numbers describe output rather than proven safety, and why sensing posture is not the same as replacing a worker's judgment.",
+    "original": "2017-11-29",
+    "published": "2026-11-29",
+    "source": "https://news.panasonic.com/global/topics/5160",
+    "paragraphs": [
+      "On November 29, 2017, Panasonic reported the first exhibition of ATOUN’s TABITO-03 forestry prototype in Tokyo. The same powered suit was designed to assist a step uphill and resist knee movement on the way downhill.",
+      "At a robotics exhibition in Tokyo this week, a public research booth gave visitors their first look at a wearable power assist suit built with forestry work in mind. It was not sitting on a sales floor. It was sitting in a research corner, presented as a prototype still being shaped by an ongoing development effort rather than something ready to walk out the door with a buyer.",
+      "The pitch behind the device is simple to state and harder to deliver. Forest workers spend long hours moving across uneven, sloped ground, often carrying tools or materials, and the physical toll of that terrain adds up across a shift. A wearable structure built around the hips and knees aims to take some of that toll off the body by adding power exactly where walking demands it.",
+      "What stood out in the showcase was the attention paid to the difference between walking uphill and walking downhill. Those are not mirror images of the same motion. Climbing asks the legs to generate lift, pushing the body upward against gravity with each step. Descending asks the legs to do something closer to the opposite, absorbing and controlling the body's downward momentum so a step does not turn into a stumble.",
+      "Because those two demands are so different, the exhibitor described assistance that is not a single constant push. Going uphill, the design is meant to help carry the leg through the lifting part of a step. Going downhill, the intent is to apply resistance at the knee, giving a measure of checked movement rather than added lift. The underlying idea is that a wearable assist has to change its behavior depending on which way the ground is sloping, not simply add strength in one direction.",
+      "To do that kind of switching, the suit relies on sensors placed underfoot to read pressure and sensors at the joints to read angle. Together those readings are meant to let onboard systems infer posture, broadly where the body is in a step and which direction the slope is pulling it, and time the motor assistance to match. Four motors, one at each hip side and one at each knee, were described as the units doing the physical work once that timing decision is made.",
+      "The numbers released alongside the showcase describe battery life of roughly three hours and a reduction in muscular load reported at up to seventeen percent. Those are figures the exhibitor is putting forward about its own prototype. A reported load reduction is a measured quantity, not a safety claim, and the distance between the two matters. A suit that measurably eases muscular effort in testing is not the same thing as a suit proven to make a given task safer in the varied, unpredictable conditions of actual forest terrain.",
+      "That gap is also why development status deserves its own mention, separate from the technology itself. The announcement tied to this showcase is around a consortium effort, and the stated target for commercial viability sits years out, not a release date on a shelf. A booth appearance at a trade exhibition is a milestone in a longer development arc. It is evidence of progress, not evidence of a product that workers are currently wearing on the job.",
+      "There is also a more basic point worth sitting with, apart from timelines and battery figures. Sensing posture is not the same thing as replacing the judgment of the person wearing the device. Pressure and angle sensors can tell a system roughly where a foot sits and how a joint is bent, and that information can inform when a motor engages. But reading a leg's position is a narrow slice of everything a human body is doing on a slope, and it says nothing about intent, footing choices, fatigue, or the countless small adjustments a person makes without thinking about them.",
+      "A wearable built this way is better understood as a tool that responds to a narrow signal, not a system that understands the task the way the wearer does. The distinction between assistance and judgment is worth holding onto as more of these devices move from research booths toward the field, long before anyone should treat sensor driven timing as a stand in for a person's own sense of the ground beneath them.",
+      "The contrast between pressure and angle also explains why the account spends time on sensing. Pressure at the sole tells the control system something about contact with the ground. An angle at the joint describes the position of a part of the body. Neither reading alone is a record of the entire step. The exhibitor describes using the two kinds of information to detect posture and time support. In that description the same set of motors has a different role going each way. That is a testable engineering idea, distinct from the much broader question of what the prototype would mean for a whole shift in the forest."
+    ],
+    "audio": null
+  },
+  {
     "show": "remote-hands",
     "show_name": "Remote Hands",
     "key": "when-the-operator-taught-the-robot-by-moving-2017-11-29",
