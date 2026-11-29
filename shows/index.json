@@ -1005,6 +1005,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3",
+     "audio_bytes": 2826492,
+     "audio_sha256": "66bc7ce77ba16e43a0dbe7e599b0a097ca0e97a6fd344de1608776756282bebb",
+     "event_id": "pick-pack-sort-how-a-collator-remembers-a-bad-book-1970-08-25",
+     "guid": "66bc7ce7-7ba1-6e43-a0db-e7e599b0a097",
+     "locale": "en-us",
+     "source_ids": [
+      "dbc9bf76fd9ee5d25ab81f536cd6dbecc67adc04cc90ebe672daa2917947ff69"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf"
+    },
+    {
      "audio": "audio/41555529-4c20-661a-89a4-b0f409a6b18e.mp3",
      "audio_bytes": 2618348,
      "audio_sha256": "415555294c20661a89a4b0f409a6b18e36e290d3cf7045d2168bb71abce6cb5e",

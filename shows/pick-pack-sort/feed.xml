@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg</url><title>Pick, Pack, Sort</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>How a Collator Remembers a Bad Book</title>
+<description>Robot Radio archival coverage, August 25, 1970: US Patent 3,525,516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>353</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf</link>
+<guid isPermaLink="false">66bc7ce7-7ba1-6e43-a0db-e7e599b0a097</guid>
+<pubDate>Sun, 29 Nov 2026 12:46:47 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3" length="2826492" type="audio/mpeg"/>
+</item>
+<item>
 <title>A Sorting Machine That Keeps the Wafer Map</title>
 <description>A civil industry Robot Radio archive episode from June eight, nineteen seventy one, describing a patented die sorting system that matches electrical test results to physical semiconductor dice by preserving wafer address through testing, division, and sorting.</description>
 <itunes:author>Robot Radio</itunes:author>
