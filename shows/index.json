@@ -2053,6 +2053,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/1672bdb0-c54e-f731-b03c-3b60d7f4e2cb.mp3",
+     "audio_bytes": 3279977,
+     "audio_sha256": "1672bdb0c54ef731b03c3b60d7f4e2cb939093d80f43670384d9e4759fdec342",
+     "event_id": "the-human-shift-when-robotics-labs-opened-their-doors-2011-11-29",
+     "guid": "1672bdb0-c54e-f731-b03c-3b60d7f4e2cb",
+     "locale": "en-us",
+     "source_ids": [
+      "b4e09a50104f40fb719c13d30cf6ef436340334dc3ed8aa4655b97ffba8675bf"
+     ],
+     "source_url": "https://old.eu-robotics.net/robotics_week/newsroom/press/europaeische-woche-der-robotik.html?changelang=4"
+    },
+    {
      "audio": "audio/cd1226f2-2df0-175a-0dc3-83b6acc9b311.mp3",
      "audio_bytes": 2131425,
      "audio_sha256": "cd1226f22df0175a0dc383b6acc9b3118f6e3c7652b62d100df1f2a858ad9420",
