@@ -1628,6 +1628,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/c61def82-9540-5814-4476-e7a37c2aa8c8.mp3",
+     "audio_bytes": 3058250,
+     "audio_sha256": "c61def82954058144476e7a37c2aa8c8343445f006af9bf2cdeb537714810d31",
+     "event_id": "robot-grippers-why-a-heavier-arm-changes-what-it-can-hold-2023-11-29",
+     "guid": "c61def82-9540-5814-4476-e7a37c2aa8c8",
+     "locale": "en-us",
+     "source_ids": [
+      "08c77b66844bb527d591d315379f1a8c8a19475a1d4e7f74528e3363a779170c"
+     ],
+     "source_url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-continues-its-innovation-journey-by-launching-new-30-kg-collaborative-robot/"
+    },
+    {
      "audio": "audio/e6858b8b-af2b-95d6-59f7-0f979d3beab5.mp3",
      "audio_bytes": 2585538,
      "audio_sha256": "e6858b8baf2b95d659f70f979d3beab5257971e343ba03874c4e2ff1d3ab80c6",
