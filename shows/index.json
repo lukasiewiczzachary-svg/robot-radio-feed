@@ -2565,6 +2565,18 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/37258a08-a322-62d0-2893-745939dc5fc1.mp3",
+     "audio_bytes": 2737257,
+     "audio_sha256": "37258a08a32262d02893745939dc5fc14eca3a9e971b6d49df1aeea74ce074c6",
+     "event_id": "the-shared-workcell-when-a-two-arm-robot-family-got-a-single-arm-2017-11-29",
+     "guid": "37258a08-a322-62d0-2893-745939dc5fc1",
+     "locale": "en-us",
+     "source_ids": [
+      "992b56b71196e16800d4895cfdf406eed3953cf7af5dc79f714859541e045a6a"
+     ],
+     "source_url": "https://resources.news.e.abb.com/attachments/published/2624/en-US/21268F9A3D92/ABB_unveils_newest_member_of_the_YuMi_family.pdf"
+    },
+    {
      "audio": "audio/2396b8ee-f7b1-c134-30b7-73b2cfd0aa6e.mp3",
      "audio_bytes": 2160474,
      "audio_sha256": "2396b8eef7b1c13430b773b2cfd0aa6e85912baa1207635629be68ef0be135f1",
