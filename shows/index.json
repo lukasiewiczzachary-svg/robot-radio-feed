@@ -1917,6 +1917,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/c2406384-7095-209f-9b06-63f309062575.mp3",
+     "audio_bytes": 2517829,
+     "audio_sha256": "c24063847095209f9b0663f3090625750f45ba67417a2430e50fbe037140f51a",
+     "event_id": "the-robot-cell-guiding-a-car-by-one-tire-1970-09-01",
+     "guid": "c2406384-7095-209f-9b06-63f309062575",
+     "locale": "en-us",
+     "source_ids": [
+      "c17847128b35a49b94fe06fd2eaa80620573928cede0622328bad08f3f247337"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/9f/89/a1/fdd0f165c66b02/US3526193.pdf"
+    },
+    {
      "audio": "audio/711dd5d3-98fb-5fd5-35c0-c26ce8555422.mp3",
      "audio_bytes": 2453254,
      "audio_sha256": "711dd5d398fb5fd535c0c26ce8555422775cff310fec17586ad8b29c59001369",
