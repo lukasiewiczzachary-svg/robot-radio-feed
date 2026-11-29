@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/ba31da18-be19-de2e-53ba-2af6811e60e6.mp3",
+     "audio_bytes": 2960238,
+     "audio_sha256": "ba31da18be19de2e53ba2af6811e60e656c395a968ba557f49c57a066e2b582a",
+     "event_id": "agricultural-robotics-when-a-field-robot-is-sold-as-a-service-2022-11-29",
+     "guid": "ba31da18-be19-de2e-53ba-2af6811e60e6",
+     "locale": "en-us",
+     "source_ids": [
+      "28e67f6b89b0f1c67c1f2d153cb6e76b5bdd66255a42f289526bfea6f668f1df"
+     ],
+     "source_url": "https://www.verdantrobotics.com/news/verdant-robotics-raises-46-5-million-to-reduce-ag-chemicals-improve-farm-profits"
+    },
+    {
      "audio": "audio/7ec5cc83-ca6c-c103-b911-de05c41e4ceb.mp3",
      "audio_bytes": 3065564,
      "audio_sha256": "7ec5cc83ca6cc103b911de05c41e4ceb453645ee59fde970c634ccc1d4831e96",
