@@ -72,7 +72,12 @@
       "The system lays out transport and test contacts as different jobs. The transport advances parts through stations. Electrical contacts make the connection needed for a measurement. The example uses diodes, but the patent describes a way of handling and testing small parts more generally.",
       "That difference matters when looking at a line that has to sort parts based on measurements, rather than merely route them by size or destination. The patent describes a proposed arrangement and a way to order the work. It does not establish how many parts a factory processed per hour or that any particular factory installed it."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T01:56:43.868544+00:00",
+      "id": "301e985a-db96-e2c2-dacc-fbc34996256f"
+    }
   },
   {
     "show": "recovery-machines",
