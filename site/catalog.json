@@ -876,6 +876,30 @@
     ]
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "ocean-instruments",
+    "show_name": "Ocean Instruments",
+    "key": "a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01",
+    "lang": "en",
+    "title": "A Robot Arm Meets the Scale of a Fish Farm",
+    "description": "Students visited a Norwegian fish farm while studying underwater robotics. The full-size net pens put the simulated arm and the surrounding observation tools in context.",
+    "original": "2025-12-01",
+    "published": "2025-12-01",
+    "source": "https://news.mit.edu/2025/aquaculture-shock-ai-and-autonomy-aquaculture-1201",
+    "paragraphs": [
+      "Two students visited a fish farm off Norway's coast, where round net pens extend below the water. What they could not see from a computer simulation was how large the site would feel beside an actual net. For one mechanical engineering student, that was part of the educational value of a research internship: a robot arm designed in a model was intended for a task on a physical structure in moving water. The visit brought the two views of the problem together.",
+      "The Massachusetts Institute of Technology's Sea Grant program described the visit in a story published December 1, 2025. That is the publication date of the account, not the date the students arrived at the farm or the date a robot carried out a repair. Sea Grant and its Scandinavian exchange partner arranged summer internships at SINTEF Ocean in Norway through a program called AquaCulture Shock. The host laboratory studies robotics and autonomous systems for offshore aquaculture. The students visited the Singsholmen farm off the island of Hitra to see the setting behind some of that work.",
+      "The mechanical engineering project used a simulation of a robotic arm associated with an underwater vehicle. MIT describes the project as research toward an underwater system that could navigate the farm and repair damaged nets. It does not say the student put a working arm in the sea or carried out a repair. A simulation is valuable for exploring a proposed system. It is also a different kind of evidence from a test on the water. In this account, the farm visit and the simulation are documented; a successful underwater repair is not.",
+      "That distinction helps explain why the size of the farm mattered to the students. MIT describes a site with round net pens that extend below the surface and are about fifty meters across. The dimensions convey the physical setting, not the reach of the proposed arm. An illustration of a single arm next to a net can make the two look commensurate. The story offers no evidence for assuming one vehicle could inspect a whole pen, reach every tear, or repair damage in a specified amount of time. It describes students learning about the size and conditions of the problem.",
+      "Robots were just one part of a much broader observation effort. A researcher at the host institute described environmental sensors for tracking oxygen, water temperature and currents. He also described cameras, acoustic instruments that send out sound to help locate fish, and tools for gathering and showing information to farm staff. These are examples of what researchers and operators can observe. The report does not claim that the students invented those instruments or that the simulated arm could use them all. The examples help explain why the work belongs in the same conversation as ocean instrumentation rather than as an announcement of one finished machine.",
+      "In engineering terms, sensing and acting are separate demands. A sensor can help describe the surroundings, but it does not move a robot arm. An arm can move in a model, but that does not independently establish what the vehicle can observe or how it will behave next to real netting. The distinction is especially useful when reading a short report about autonomy. The account here shows several kinds of work at the same site. It leaves open how a future system would combine them or how it would perform. That is a limitation of the public evidence, not a verdict on the research.",
+      "The report also points to an educational contrast within the internship. The students did not arrive with the same specialty. One worked on the underwater arm simulation; the other applied machine learning to a farm management question. MIT presents them as separate projects, not as one product supplied to the farm. The offshore visit provided shared context for both. In the published account, its value was in helping students see why an engineering problem studied in one setting may look different when they meet the people, structures and water involved in it.",
+      "A researcher in the account stresses that marine farming brings together technology and living animals, and that the setting is constantly moving. Those observations describe the research environment and the responsibility of working in it. They are not validation of an automated process or an instruction for changing how a farm is run. The host researchers also discuss welfare as a central concern for the field. The profile does not report a measured welfare effect, a productivity gain or a change in costs from these projects.",
+      "What MIT documented on December 1 was an internship combining a research model with a visit to an active farm. The interest here is not that an underwater robot was ready for sale or took over a task. It is that a student could come away with a more concrete sense of the thing a model was meant to represent. A laboratory can make a question easier to study. Getting close to the net can make it harder to underestimate."
+    ],
+    "audio": null
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "spiral-blue-forest-lidar-2025-09-29",

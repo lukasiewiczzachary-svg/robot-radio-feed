@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">A Robot Arm Meets the Scale of a Fish Farm</title><desc id="d">Original conceptual cross-section of a round offshore net pen, a small underwater vehicle with an articulated arm, and a coastal horizon. The illustration is not the real farm or prototype.</desc>
+<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#377f90"/><stop offset="1" stop-color="#153746"/></linearGradient><pattern id="net" width="20" height="21" patternUnits="userSpaceOnUse"><path d="M20 0H0v21" fill="none" stroke="#a6d6ce" opacity=".48"/></pattern></defs>
+<rect width="1040" height="585" fill="#15303b"/><rect x="25" y="24" width="990" height="403" fill="#d2e6e1"/><path d="M25 159q81-52 158-40l73-35 81 49 134-36 128 45 98-52 155 44 163-35v85H25" fill="#799493"/>
+<path d="M25 165q160 11 331-3t320 0 339-2v269H25Z" fill="url(#water)"/>
+<path d="M251 178q226 57 467 0l-36 168q-207 83-394 0z" fill="url(#net)" stroke="#9ad2c9" stroke-width="3"/>
+<ellipse cx="484" cy="178" rx="235" ry="39" fill="none" stroke="#d2e9d8" stroke-width="7"/><path d="M320 199q164 55 327 0m-317 34q159 62 309 0m-300 36q137 65 289 0" fill="none" stroke="#a9d8ce" opacity=".55"/>
+<path d="M314 361q147 36 334 0" fill="none" stroke="#cadcd2" stroke-dasharray="5 8" opacity=".8"/>
+<path d="M787 273h82v61h-82z" fill="#e3ad69" stroke="#273e49" stroke-width="4"/><path d="M778 270h20v68h-20zm78 0h20v68h-20z" fill="#526f79" stroke="#28464b" stroke-width="4"/>
+<path d="M791 317 730 348l-40-33-39 6m40-6-35-16" fill="none" stroke="#ffdb9d" stroke-width="7" stroke-linecap="round"/><circle cx="729" cy="348" r="9" fill="#537881" stroke="#ffe1ab" stroke-width="3"/>
+<text x="56" y="64" fill="#27505b" font-family="system-ui" font-size="15" letter-spacing="4">OCEAN INSTRUMENTS / DECEMBER 2025</text>
+<text x="55" y="466" fill="#f3f0dd" font-family="Georgia" font-size="41" font-weight="700">A robot arm meets the scale of a fish farm</text>
+<text x="57" y="510" fill="#9bd0c5" font-family="system-ui" font-size="18">Net-pen scale, underwater sensing, and a student’s simulation</text>
+<text x="57" y="551" fill="#efba7f" font-family="system-ui" font-size="14" letter-spacing="2">CONCEPT ILLUSTRATION / NOT A FIELD TEST</text></svg>
