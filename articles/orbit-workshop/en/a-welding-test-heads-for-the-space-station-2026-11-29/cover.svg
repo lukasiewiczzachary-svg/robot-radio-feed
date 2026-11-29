@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">A Welding Test Heads for the Space Station</title><desc id="d">Editorial concept illustration of an orbital station, a cargo silhouette and two sample coupons. Not a payload schematic, flight path or evidence of a completed test.</desc>
+<defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#111a31"/><stop offset="1" stop-color="#263c52"/></linearGradient><linearGradient id="earth" x2="0" y2="1"><stop stop-color="#4d9ab8"/><stop offset="1" stop-color="#274969"/></linearGradient><pattern id="cells" width="13" height="20" patternUnits="userSpaceOnUse"><path d="M13 0H0v20" fill="none" stroke="#8ca6bf" opacity=".45"/></pattern></defs>
+<rect width="1040" height="585" fill="url(#night)"/><circle cx="477" cy="751" r="478" fill="url(#earth)" stroke="#90c6d8" stroke-width="4"/>
+<g fill="#c8d4cb"><circle cx="98" cy="126" r="1.3"/><circle cx="344" cy="124" r="2"/><circle cx="617" cy="65" r="1.4"/><circle cx="711" cy="191" r="1.6"/><circle cx="947" cy="87" r="2"/><circle cx="871" cy="295" r="1.3"/></g>
+<path d="M85 321Q304 218 436 263T928 230" fill="none" stroke="#a4c0d1" stroke-width="2" stroke-dasharray="7 10" opacity=".68"/>
+<g transform="translate(420 106) rotate(-13 106 51)">
+<path d="M-50 51H291M13 12v83m190-84v84" stroke="#e6d5be" stroke-width="4"/><rect x="-30" y="6" width="88" height="80" fill="#446885" stroke="#c3d4d6"/><rect x="-30" y="6" width="88" height="80" fill="url(#cells)"/>
+<rect x="187" y="6" width="100" height="80" fill="#446885" stroke="#c3d4d6"/><rect x="187" y="6" width="100" height="80" fill="url(#cells)"/>
+<rect x="67" y="32" width="122" height="37" rx="16" fill="#dedbd2" stroke="#f4ead0"/><path d="M96 67v19h42V63m13-28V18h27v14" fill="#a5b1b5" stroke="#e0ddd3" stroke-width="4"/><circle cx="171" cy="52" r="9" fill="#697d89"/>
+</g>
+<g transform="translate(215 230) rotate(-14)"><rect x="-21" y="15" width="108" height="16" rx="7" fill="#a9b8bf"/><rect x="4" y="7" width="49" height="35" rx="9" fill="#ebd6b4"/><path d="M53 13h19v24H53z" fill="#b88053"/></g>
+<path d="M733 306h170v103H733z" fill="#233c4d" stroke="#7b9baa"/><path d="m755 350 38-19 29 17-38 20zm48 29 40-20 34 17-40 21z" fill="#d3b99a" stroke="#e5c9a6" stroke-width="2"/><text x="749" y="323" font-family="system-ui" font-size="12" fill="#d1decf" letter-spacing="2">SAMPLE TEST CONCEPT</text>
+<rect y="428" width="1040" height="157" fill="#16263a"/><text x="56" y="459" font-family="system-ui" font-size="14" fill="#e9b97f" letter-spacing="4">ORBIT WORKSHOP / NOVEMBER 2026</text><text x="55" y="515" font-family="Georgia" font-size="45" font-weight="700" fill="#f6edda">A welding test heads for the space station</text>
+<text x="57" y="551" font-family="system-ui" font-size="16" fill="#a9c1cd">Original concept illustration · launch is not a test result</text></svg>

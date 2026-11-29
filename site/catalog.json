@@ -122,6 +122,44 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "a-welding-test-heads-for-the-space-station-2026-11-29",
+    "lang": "en",
+    "title": "A Welding Test Heads for the Space Station",
+    "description": "A robotic welding experiment lifted off for the International Space Station. Its planned tests and inspections are still ahead.",
+    "original": "2026-11-29",
+    "published": "2026-11-29",
+    "source": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding",
+    "paragraphs": [
+      "A package of metal samples and robotic welding equipment is on its way to the International Space Station. Lockheed Martin says the experiment, called JOINS, rode to orbit on a cargo spacecraft that launched November 29, 2026. The launch is a real milestone. It is not the welding result. As of the company's announcement, the research still has to reach the station, be put in position and carry out the inspection and testing work it was built for.",
+      "NASA's November 24 mission overview had listed JOINS as a technology demonstration on the Northrop Grumman resupply mission. That earlier account put the experiment in the context of a cargo flight carrying research, equipment and supplies for the station. The later announcement from the company that developed the payload says the cargo spacecraft got off the ground. Read together, the two accounts describe a test that has moved toward its intended setting, rather than one that has already proven how well a joint performs.",
+      "The focus is on testing whether robots can join materials in space. For the planned demonstration, the experiment will use aluminum and stainless-steel samples. The program describes two approaches, laser beam welding and friction stir welding. Those are two distinct families of joining methods, not two names for the same operation. The story here is what the research plans to compare in the station environment. Neither source ranks a winner or describes a working production line, and the sample results were not available as of the launch announcement.",
+      "The company says the station's Bishop Airlock will serve as a staging and test location after the payload arrives. It describes a test in the exposed space environment. NASA's overview describes JOINS as a demonstration using the airlock and identifies the same two welding approaches and materials. That agreement helps establish what the payload is meant to do, but it is not independent confirmation that the airlock work has already happened. The path from the cargo spacecraft to the experiment's intended conditions is still part of the work.",
+      "The research has an inspection problem as well as a welding problem. According to the company, onboard equipment, including cameras, is intended to observe the welds and transmit information to mission control in Houston. Physical samples are expected to return to Earth for more detailed inspection. The observations made in space and the later examination of the metal are separate parts of the plan. An image can show what the on-orbit equipment records. A sample returned to a laboratory can support other checks. Neither kind of result appeared in the announcement.",
+      "That matters when reading claims about the next step in space construction. The reason to test joining in orbit is not hard to see: NASA notes that structures built after launch would not necessarily have to fit inside a launch vehicle as fully assembled objects. The company also points to repair as a possible future application. Those are reasons to investigate the technology. A sound joint in a test sample, if eventually demonstrated, would still not amount to a completed structure, a repair on a working spacecraft, or proof that these techniques are ready to use on the Moon.",
+      "There is a similar distinction between robotic work and autonomous capability. NASA describes the planned experiment as autonomous robotic welding. In that phrasing, autonomy is a property of the planned demonstration. It does not establish that a robot can select an arbitrary task, make a repair to an unfamiliar object, or work indefinitely without supervision. The documents describe specific sample materials and a specific testing effort. That narrow scope is a useful feature of an experiment: it gives researchers a bounded question to ask instead of assuming the answer applies to everything built in space.",
+      "The public timeline is equally important. NASA's overview described a mission still to launch. Lockheed Martin's update says the resupply flight lifted off on November 29. It places the planned welding demonstration in 2027 and describes a later return of test articles, rather than announcing an immediate follow-up result. We should not confuse those changing tenses. A launch can be confirmed on the day it happens. The experiment and its inspections have their own timelines, and the statements about them in these sources are plans or expectations.",
+      "The spacecraft carrying the payload is a Cygnus XL. The issuer identifies the November 29 flight as the twenty-fifth commercial resupply mission in the Northrop Grumman series. The essential point for this story is not a new spacecraft design. It is the separation between transporting a research package and producing evidence from that research. A successful launch answers whether the package started its trip; it tells us nothing on its own about how the samples will look at the end of the experiment.",
+      "There is one more difference between a report about an experiment and a promise about later use. The announcement identifies the samples and the kinds of observation researchers plan to make. It does not show whether the findings will carry over to larger structures or other materials. Reporting the planned inspection and return work helps preserve the distinction between what the team can watch and what it can ultimately claim.",
+      "Taken in that order, the story is less sweeping than the idea of building large structures in orbit, and more informative. The first public fact is a payload on its way to the station. The next question is whether the experiment can produce and observe the planned joints in its intended environment. The later question is what returned samples allow researchers to conclude. Nothing in these two sources as of November 29 answers those latter questions. That is the point of sending an experiment rather than sending up a construction crew."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Lockheed Martin-developed JOINS to Test Robotic In-Space Welding",
+        "url": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding",
+        "published": "2026-11-29"
+      },
+      {
+        "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
+        "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+        "published": "2026-11-24"
+      }
+    ]
+  },
+  {
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "a-city-road-trial-starts-with-one-car-2026-11-29",
