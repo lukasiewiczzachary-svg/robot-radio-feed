@@ -606,6 +606,42 @@
     "audio": null
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "two-ways-to-change-a-tool-1970-09-29",
+    "lang": "en",
+    "title": "Two Ways to Change a Tool",
+    "description": "Two September 1970 patents show different ways to exchange a cutter: move the magazine beneath the spindle, or move the tools through a turning transfer head.",
+    "original": "1970-09-29",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/3f/ea/43/b66ab9a1a9488a/US3530570.pdf",
+    "paragraphs": [
+      "Two patents issued in September 1970 describe different ways to exchange a cutting tool. The September 29 grant uses a turning transfer head; the September 1 grant moves a tool magazine beneath the spindle. Neither patent shows which arrangement performs better in a comparative test.",
+      "When a machine finishes one operation and needs a different cutter for the next one, it has to do more than turn its motor off. It needs a place to put the tool it has just used. It needs to bring the chosen replacement to the place where the spindle can accept it. And something must carry the tools between those places or bring the storage itself within reach. Two patents issued this month show how different those last two options can be. One brings a rotating tool magazine to the spindle. The other puts a separate transfer head between storage and the working position.",
+      "Start with the patent issued on September one. It describes a machine with a vertical spindle. The tools sit in holders along the outer edge of a magazine shaped like a disc. The disc can turn to put a selected holder in position. But turning the disc is only part of the move. The magazine itself is carried on a linkage, so it can swing from a storage position to a position below the spindle. The patent describes the end of that swing as substantially straight. Reaching the spindle and selecting which holder is aligned with it are separate jobs, even though the same magazine does both.",
+      "The return of the old tool illustrates the arrangement. The magazine brings a holder below the spindle to receive the tool that was there. It can then present a different holder containing the next tool. The spindle accepts that tool directly from the magazine. No separate arm is needed to carry it between the two. The patent also describes ways to keep a tool held in the magazine when it is meant to stay there and to release it when the spindle is ready to take it. A holder serves as storage for a tool, but at the change position it also acts as one side of the handoff.",
+      "Think of the relation between the storage position and the working position. The magazine shown on September one is mounted on the moving head of the machine. It stays near the spindle as part of that assembly, but it still has to get into the right position for an exchange. The disc turns to present a holder. Its linkage moves the magazine into or out of the exchange area. Those motions allow the spindle to deal with a holder directly. They do not make the magazine itself the spindle, or make the tool magazine part of the cutting motion. Its job is to hold and present tools.",
+      "The patent issued September 29, 1970 uses a different arrangement. There is still a magazine and there is still a spindle. But the tools in the magazine point toward the tools in the spindle. Taking a tool out of one place and setting it into the other is not simply a matter of moving it straight across. Its orientation has to change. In this design, grippers are mounted on a transfer head that can move in a straight line and can turn. The straight motion is used to engage or disengage the tools. The turn moves the tools end for end between the storage side and the spindle side.",
+      "The magazine in this design is not a disc swinging beneath a vertical spindle. It is a chain of separate tool receptacles. One run of that chain lies parallel to the direction in which the spindle can move. The transfer mechanism is arranged to move with the spindle. The patent explains that the chain can be controlled to bring a selected tool into the right relation with that mechanism even as the spindle position varies. This is the job of selecting and presenting the tool for the changer. It is distinct from the motion of the grippers once they are in position to carry out the transfer.",
+      "In that second arrangement, turn and reach have different purposes. The grippers first need to meet the tools in their existing positions. Then the turning head changes which way the tools face. The transfer is not just a turntable for storing several cutters at fixed locations. It is a way to hold and reorient tools during the change. The drawings and description separate how the spindle and magazine present the tools, how the grippers get hold of them, and how the head turns. That division matters because the tool holders face one another in the two places where the tools begin.",
+      "There is a common problem beneath the two designs. A cutting tool must sit securely while it is in use, and it must also sit securely when it is in storage. During the exchange, neither place can simply let go without the next part of the mechanism being in position to receive the tool. The September one design puts the storage holder directly at the spindle. The September twenty nine design uses grippers that have to reach both sides and carry the tools between them. One makes the magazine part of the direct handoff. The other gives the transfer its own moving head and a turning motion.",
+      "These are descriptions from two patents, not the results of running both machines beside one another. They cannot tell us which method changes a tool faster in a shop, or which costs less to maintain. What they do show is the mechanical choice facing the designers. A tool change can be built around bringing the storage to the work position. Or it can be built around a moving mechanism that bridges the gap and changes the tool's orientation. Either way, the cutter in the spindle is only the visible part of the problem. The rest is the path to get it there and the way to send the old one back."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Machine tool with automatic tool change facilities",
+        "url": "https://patentimages.storage.googleapis.com/3f/ea/43/b66ab9a1a9488a/US3530570.pdf",
+        "published": "1970-09-29"
+      },
+      {
+        "title": "Machine tool with tool changer",
+        "url": "https://patentimages.storage.googleapis.com/fb/fc/e8/e81f880be36bab/US3526033.pdf",
+        "published": "1970-09-01"
+      }
+    ]
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "photoelectric-bottle-shape-1970-09-15",

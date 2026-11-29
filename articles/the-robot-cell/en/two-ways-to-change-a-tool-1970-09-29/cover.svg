@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Two Ways to Change a Tool</title><desc id="desc">One schematic shows a magazine moving beneath a vertical spindle; the other shows a separate turning head between opposing tool holders.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#994539"/></marker></defs>
+<rect width="1200" height="675" fill="#eeebdf"/>
+<g fill="#24362f"><text x="61" y="92" font-family="Georgia,serif" font-size="62">Two Ways to Change a Tool</text><text x="66" y="134" font-family="system-ui,sans-serif" font-size="21" letter-spacing="3">THE ROBOT CELL / SEPTEMBER 1970</text></g>
+<path d="M66 169h1068M600 194v359M66 579h1068" stroke="#aebbab" stroke-width="2"/>
+<g fill="#24362f" font-family="Georgia,serif" font-size="32"><text x="68" y="231">Move the magazine</text><text x="637" y="231">Turn the tools</text></g>
+<g fill="#d1dfcb" stroke="#405e50" stroke-width="4">
+<path d="M341 283h128v66H341zM388 349h36v45h-36z"/><ellipse cx="305" cy="457" rx="159" ry="34"/><path d="M271 451h65m35 1h46m-220 0h46" />
+<rect x="651" y="363" width="94" height="72"/><rect x="1033" y="363" width="94" height="72"/><path d="M745 383h50l-20 31h-30zM1033 383h-50l20 31h30z"/>
+<circle cx="889" cy="400" r="49" fill="#ead2a6"/><path d="M866 401h-35m81 0h35"/>
+</g>
+<g fill="none" stroke="#994539" stroke-width="4" marker-end="url(#a)"><path d="M280 425c34-27 72-29 115-13"/><path d="M829 329c34-49 100-41 125 4"/></g>
+<g fill="#435a4d" font-family="system-ui,sans-serif" font-size="21"><text x="68" y="541">Sept. 1 · Direct exchange below the spindle</text><text x="637" y="541">Sept. 29 · Transfer head turns end for end</text><text x="68" y="625" font-size="18">ROBOT RADIO / MECHANISM NOTES</text><text x="1135" y="625" text-anchor="end" font-size="17">Schematics after two separate U.S. patents</text></g>
+</svg>
