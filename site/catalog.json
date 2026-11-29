@@ -223,7 +223,12 @@
       "That is the core lesson underneath this story. A company can respond quickly to a safety concern by changing where, when, and how its vehicles are permitted to operate, and that response can be meaningful. Fewer freeway miles driven under risky conditions likely does mean fewer chances to repeat the behavior described here. But permission to operate under narrower conditions is not the same claim as saying the problem is fixed. Listeners weighing any driverless vehicle recall should ask two separate questions: what has the company restricted today, and what has the company actually repaired. Those two answers can arrive months apart, and only one of them means the underlying defect is gone.",
       "This is Robot Radio."
     ],
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/225cf733-4eab-2683-6ab9-f8f30803f3c2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml",
+      "verified": "2026-11-29T14:34:34.506076+00:00",
+      "id": "225cf733-4eab-2683-6ab9-f8f30803f3c2"
+    },
     "sources": [
       {
         "title": "NHTSA: Recall acknowledgment 26E086",
