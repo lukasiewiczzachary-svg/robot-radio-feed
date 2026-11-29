@@ -491,7 +491,12 @@
       "The operator can decide which valves should run in one watering program and which should run in another. The controller can change programs between cycles rather than making someone walk through the greenhouse to change all the valve settings.",
       "The system is a proposal for coordinating a schedule. The timing mechanism can leave a valve off for part of a step, so the interval between steps need not equal the watering time. The operator can allow for the effect of a fertilizer injector if one is used. It is not described as making a direct measurement of every pot’s moisture or as proof that the proposed schedule improves yields."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9f9890a0-9d78-7bcc-cdac-6ec114d27fca.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+      "verified": "2026-11-29T03:21:26.137558+00:00",
+      "id": "9f9890a0-9d78-7bcc-cdac-6ec114d27fca"
+    }
   },
   {
     "show": "the-robot-cell",
