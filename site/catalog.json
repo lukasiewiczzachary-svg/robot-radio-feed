@@ -667,7 +667,12 @@
       "The attachment does not replace every part that already moves the cloth. In the example, there is a main lower feed and another lower feed with a different horizontal movement. The upper arm is linked to the main feed bar, not presented as a copy of every lower part. The drawing also keeps the usual presser foot in place. The inventor describes a separate way to lift the upper feed with a link to a foot control. That allows the operator to disengage this contact when its feed is not wanted. It is not a design that selects and presents fabric to the machine on its own.",
       "The patent describes incorporating the mechanism into a sewing machine or adding it as an attachment where the appropriate lower feed already exists. It does not give a production trial showing fewer spoiled seams or a particular increase in speed. What it shows is an attempt to put coordination into the motion of the machine itself. The top surface and the bottom surface each have their own contact point, and the movement along the work is tied to the movement of the lower feed while the lift is timed with the needle. The design question is not simply how to pull the material harder. It is when to move each layer, and when to let go so the next stitch can be made."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/6b648247-0b9f-8c15-eb5f-7406076bb16e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T07:05:48.214317+00:00",
+      "id": "6b648247-0b9f-8c15-eb5f-7406076bb16e"
+    }
   },
   {
     "show": "recovery-machines",
