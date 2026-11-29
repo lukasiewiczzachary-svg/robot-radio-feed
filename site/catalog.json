@@ -94,7 +94,12 @@
       "The drawings show rails on the cart meeting the warehouse rails at the entrance. That handoff lets the stacker enter an aisle without turning across the warehouse. The cart also has receiving stations where the stacker can pick up or deposit loads. The patent describes an operator starting programmed commands from a console.",
       "Clark Equipment’s design gives the two vehicles separate roles: one reaches between the racks, while the other moves across them. The stacker can also use a load station at an aisle end without the cart. The grant records an arrangement for sharing it across aisles, not a measured result from an operating warehouse."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/31d61640-a59b-3d88-9ace-9c53db17392a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+      "verified": "2026-11-29T01:23:40.264835+00:00",
+      "id": "31d61640-a59b-3d88-9ace-9c53db17392a"
+    }
   },
   {
     "show": "wearable-assistance",
