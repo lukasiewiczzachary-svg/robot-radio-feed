@@ -898,6 +898,18 @@
    "feed": "shows/ocean-instruments/feed.xml",
    "items": [
     {
+     "audio": "audio/fbd02a9c-ff3a-0213-c87f-5a7c4634f508.mp3",
+     "audio_bytes": 2885842,
+     "audio_sha256": "fbd02a9cff3a0213c87f5a7c4634f5087f0c4370795ffdc00a4b252f7bf8d006",
+     "event_id": "ocean-instruments-a-sampler-that-flushes-before-it-closes-1970-10-06",
+     "guid": "fbd02a9c-ff3a-0213-c87f-5a7c4634f508",
+     "locale": "en-us",
+     "source_ids": [
+      "aca77a238f0559082ee7006e2804792eccd0ff584eac6a4d6fed3cbf0dbc3d18"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/fd/74/64/6de048f56fe11d/US3531995.pdf"
+    },
+    {
      "audio": "audio/43098d9a-bf99-dd15-bc11-e5e19ef61685.mp3",
      "audio_bytes": 2054312,
      "audio_sha256": "43098d9abf99dd15bc11e5e19ef61685ed81b1cb6327c6d70c5dc887c00955f5",
