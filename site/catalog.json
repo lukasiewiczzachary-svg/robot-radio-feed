@@ -41,6 +41,23 @@
     "audio": null
   },
   {
+    "show": "recovery-machines",
+    "show_name": "Recovery Machines",
+    "key": "rancho-wheelchair-controls-1970-03-31",
+    "lang": "en",
+    "title": "Designing a Wheelchair Around the Whole Trip",
+    "description": "A 1970 NASA report records a rehabilitation program looking at the wheelchair as one part of a journey.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19700015144/downloads/19700015144.pdf?attachment=true",
+    "paragraphs": [
+      "A March 31, 1970 Southwest Research Institute report prepared for NASA records two related problems from the patient transportation program at Rancho Los Amigos Hospital in Downey, California. One concerned manual controls for powered mobility; the other concerned a power supply for a self-propelled wheelchair. The hospital submitted both problems on January 20. The entries record work through February 28, not the launch of a device.",
+      "The controls entry describes a shift from adapting earlier wheelchair designs toward evaluating patient transportation needs before developing equipment. It puts particular emphasis on how a person interacts with the controls and identifies comfort and suitability as intended results, not measured outcomes. The broader program considered the relationship between the bed, wheelchair and automobile as parts of a single journey.",
+      "The power entry sought design and performance information on fuel cells and rechargeable storage cells. The report says its team searched NASA literature and forwarded the findings to the program director. It submitted descriptions of the problems to NASA for approval to circulate them to research centers. Neither entry identifies a selected power system or reports results from a deployed device."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "key": "robbyant-robot-map-memory-2026-11-27",
