@@ -241,6 +241,18 @@
    "feed": "shows/care-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/31b8f595-d441-eada-6457-34344968f488.mp3",
+     "audio_bytes": 2470390,
+     "audio_sha256": "31b8f595d441eada645734344968f488331be95de39ba94b4c9920515598ebb2",
+     "event_id": "care-at-home-when-a-drum-makes-dots-1970-05-12",
+     "guid": "31b8f595-d441-eada-6457-34344968f488",
+     "locale": "en-us",
+     "source_ids": [
+      "033471a636ec971b55511c6315395faf8b36a1d04d0f2043de6a6b60e6497f95"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/8e/42/a4/bdae12e84b1839/US3510967.pdf"
+    },
+    {
      "audio": "audio/be5e04e6-ff27-7642-79c8-a21878d11bde.mp3",
      "audio_bytes": 2138322,
      "audio_sha256": "be5e04e6ff27764279c8a21878d11bdeed5f30fcedfa54b56ada967b9872d367",
