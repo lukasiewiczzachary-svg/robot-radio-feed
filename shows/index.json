@@ -1881,6 +1881,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/3319e100-4436-a88b-d078-9f6effa0906e.mp3",
+     "audio_bytes": 1921401,
+     "audio_sha256": "3319e1004436a88bd0789f6effa0906ea250a54dafb4c247159ecc0d73aa584c",
+     "event_id": "wearable-assistance-weight-responsive-artificial-leg-1970-12-15",
+     "guid": "3319e100-4436-a88b-d078-9f6effa0906e",
+     "locale": "en-us",
+     "source_ids": [
+      "b1a7371894dac42295f04749b7adde3a51fdb57a3122235335bb00fb1ecb3b24"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712"
+    },
+    {
      "audio": "audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3",
      "audio_bytes": 2192238,
      "audio_sha256": "2b906d0b4a28936e5f27265a07fad69f0c2052307b136e7da9ccaf5ad2fbe8cf",
