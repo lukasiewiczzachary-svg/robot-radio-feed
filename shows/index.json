@@ -1141,6 +1141,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/ab763a96-4e48-4ae2-5ce7-735d2542687f.mp3",
+     "audio_bytes": 2583239,
+     "audio_sha256": "ab763a964e484ae25ce7735d2542687fe1a17f8a2455a24a802e937134d48671",
+     "event_id": "pick-pack-sort-when-the-picker-and-robot-plan-together-2022-11-29",
+     "guid": "ab763a96-4e48-4ae2-5ce7-735d2542687f",
+     "locale": "en-us",
+     "source_ids": [
+      "70189f853c46552dcb01de2909f89f9eb2b72e671929f3b6e898c9731d158085"
+     ],
+     "source_url": "https://showme.missouri.edu/2022/making-transport-robots-smarter/"
+    },
+    {
      "audio": "audio/20d96ebf-9c51-7621-9a3f-53d003351f9b.mp3",
      "audio_bytes": 2799115,
      "audio_sha256": "20d96ebf9c5176219a3f53d003351f9bdac7fa5e2de7c4f7001b600e14fd62fa",
