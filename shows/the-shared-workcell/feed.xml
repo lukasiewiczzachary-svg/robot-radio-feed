@@ -14,7 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Two Arms, One Path Around a Shelf</title>
-<description>MIT researchers demonstrated a way to plan coordinated robot motion with two arms carrying a mug around a shelf. The experiment illustrates the difference between choosing a route and planning how the arms move along it.</description>
+<description>On November 30, 2023, MIT researchers described a motion-planning method and demonstrated it in the lab with two robot arms. The test used a mug and a shelf, not a deployed workcell.
+
+Picture a kitchen shelf crowded with dishes, and two mechanical arms reaching toward it from opposite sides, one of them holding a mug. Neither arm can simply swing wherever it wants. Each has to slip past the edges of the shelf, avoid the other arm, and still get the mug from one place to another without a collision. A university robotics lab says it has a new way to plan that kind of motion, and it showed the idea off with exactly that scene: two arms, a shelf, and a mug moved safely around the obstacle.
+
+The heart of the idea is a distinction between two different questions a machine has to answer when it moves through clutter. The first question is about regions: which general area should the arm pass through on its way to the goal, given that some areas are blocked by furniture or shelving and others are open. That is similar to choosing which streets to take across a city, picking a sequence of blocks rather than worrying yet about the exact line a car would trace down each one. The second question is about trajectory: once a rough region has been chosen, what is the smoothest, most efficient curve the arm should follow as it moves through that space, accounting for the angle of its joints and the path of whatever it happens to be carrying. That is closer to the steering, braking, and lane position a driver handles once the route is already picked.
+
+Older approaches to this problem tended to answer the first question with a fixed menu of safe stopping points, then force the robot to hop between them like stepping stones, which could mean needless detours even when a more direct path was available. The new method, built from a mathematical framework its authors call graphs of convex sets, tries to answer both questions at once. It treats the open spaces around an obstacle as a network of regions, searches that network the way a mapping service searches streets, and then, instead of only picking a sequence of stops, also works out a continuous and efficient path within and between the regions it selects. The result, according to the lab, is a plan that rounds a corner smoothly rather than snapping from one preset pose to the next.
+
+Pairing two arms makes the planning problem noticeably harder than it is for a single arm working alone. Each arm's own motion already has to be checked against the shelf and against the limits of its own joints, but now it also has to be checked against the other arm, since the two are sharing the same workspace and can collide with each other even when each one individually has a perfectly safe path around the furniture. The timing of the two arms matters as much as the shape of their paths, because an arm that is in the right place but at the wrong moment can still cause a problem. The lab describes the resulting coordinated movement as resembling a dance, with both arms swaying around the edges of the shelf in a way that keeps the mug steady while staying clear of each other.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/two-arms-one-path-around-a-shelf-2023-11-30/
+Original source: https://news.mit.edu/2023/new-optimization-framework-robot-motion-planning-1130</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>367</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -26,7 +37,22 @@
 </item>
 <item>
 <title>When a Two-Arm Robot Family Got a Single Arm</title>
-<description>Robot Radio for November 29, 2017: ABB's printed announcement previewing a single-arm addition to the existing dual-arm YuMi collaborative robot family, examined strictly through the stated specification, design, and timing claims in the release, with no safety, deployment, or performance claims added.</description>
+<description>On November 29, 2017, ABB previewed a single-arm addition to its YuMi family in Tokyo. The company described a smaller machine for small-parts work and planned the official launch for the following year.
+
+The maker ABB picked a robotics exhibition in Tokyo to preview a single arm addition to its YuMi family. It had introduced a dual arm model for small parts assembly in two thousand fifteen. The company now describes a smaller machine with one arm and says customer requests helped shape it. It is a preview, with the official launch planned for the following year.
+
+The specifications the company gave are limited and specific. The new arm carries a listed payload of five hundred grams. Payload is a stated capacity figure, a number from a specification sheet describing what the arm is rated to carry. It is not a measurement of how far the arm reaches, not a measurement of how precisely it positions one part, and not a measurement of how fast it completes one movement. Those are separate properties entirely, and the released material does not report them for this preview. Treat the payload number as one line of a specification, not as a summary of the machine's overall capability.
+
+the company also said the single-arm version has a smaller footprint than the dual-arm version. Footprint describes physical floor space, how much area the machine itself occupies on a line. It is not a statement about the part being handled, not a statement about workpiece size, and not a statement about how much the robot can lift. A smaller footprint is a claim about the equipment's own geometry sitting on a bench, something a plant layout drawing would show, not something a weight scale would show. Reducing the number of arms from two to one is the most direct way an engineer would expect footprint to shrink, since one arm assembly plus its mounting structure naturally takes up less bench area than two.
+
+The release also attributes this version to customer requests. the company states that requests from customers informed the direction of this particular machine. That is a company statement about where the design idea originated, not a claim about where the robot has been installed, not a claim about how many customers asked, and not a claim about any specific production line adopting it. It explains motivation for building a single-arm variant; it does not describe deployment.
+
+Lead-through programming is named as a feature of the new arm. Lead-through is a method of specifying motion: an operator moves the arm through the path it should repeat, and that path is recorded. It is a way of entering what movement is wanted. It is not a claim that the robot can decide which task to perform, not a claim about the robot sensing its surroundings, and not a description of an unattended capability. The term describes how a person communicates a route to the machine, nothing about the machine working independently once that route exists.
+
+the company says this single-arm model is meant to be useful on existing production lines. That is a design intention stated by the company about where this kind of machine is meant to fit, specifically lines that already exist rather than lines built new around it. The announcement does not identify any particular line, any installed unit, any certification process, any accident record, any cycle time, or any production rate. None of those categories of information appear in the printed material, and none should be assumed from the fact that a preview occurred at a trade show.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/when-a-two-arm-robot-family-got-a-single-arm-2017-11-29/
+Original source: https://resources.news.e.abb.com/attachments/published/2624/en-US/21268F9A3D92/ABB_unveils_newest_member_of_the_YuMi_family.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>342</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

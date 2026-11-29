@@ -14,7 +14,22 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>When a Robot Arm Had to Follow the Conveyor</title>
-<description>A 1970 patent described how a robot could repeat a programmed job even as a straight conveyor moved the destination. The key was keeping the belt's travel separate from the movement already programmed into the arm.</description>
+<description>A robot can be taught to reach a point on a floor that is not moving. A conveyor asks for something different: reach a point that belongs to a moving surface. A United States patent granted December 1, 1970, describes how a programmed robot arm could follow that surface without giving up its original instructions. The patent, number 3,543,910, names George C. Devol and Paul S. Martin. Its account of a moving work area is a useful way to understand why programming a robot and coordinating production are different problems.
+
+The patent describes a head at the end of an arm that can extend, retract and change its angles. The head can carry different tools; a set of gripping jaws is the example in the abstract. The program supplies the main instructions for how the head should move. That is enough when the position the robot has been told to work on stays in one place. When that position travels along a straight conveyor, the program needs a way to account for what moved independently of the arm.
+
+The approach in the document treats the conveyor's travel as extra information rather than replacing the programmed sequence. As the working area moves, a control changes where the head moves in relation to the stationary arm base. The programmed relationship to the moving area can stay the same. Imagine marking a spot on a sheet of paper and sliding the sheet across a table. The spot's position on the sheet has not changed, but your hand must reach a different position on the table to touch it. The sheet is an analogy; the patent describes a mechanism controlling a workhead in three dimensions.
+
+That difference becomes clearer in one of the patent's transfer examples. The head repeatedly takes an article from a stationary supply point. It then delivers the article to a point advancing with the conveyor. The head does not need to follow the conveyor while going back to the fixed pickup, so the additional control can take effect for the moving destination and then be removed. The distinction is not between two different robots. It is between two parts of one cycle that use different physical points as their reference.
+
+The patent discusses both incremental and continuous forms of the extra input. Its example for increments is pallet loading, where positions can be separated by discrete steps. The moving-conveyor example illustrates why the extra information might need to change continuously instead. The useful idea is not that every robot should move with a conveyor. It is that a robot program can keep instructions for the job separate from information about whether the place where it will do the job is standing still or moving.
+
+This also explains why following a straight belt does not mean the arm itself has only one simple change to make. The head is supported by an arm that extends and turns. A straight displacement measured along the conveyor may therefore require a combination of motions at the arm. The patent treats that as a problem for its control design. The geometric point is simple: the shape of the path at the tool and the pattern of movement in the parts that carry it are not always the same.
+
+There is a second useful distinction here: moving a part past a robot is not the same as having the robot follow one particular place on that moving part. The patent describes a relationship that can stay the same as the conveyor advances. In its example, the system needs information tied to the belt as well as information for the work itself. Calling both inputs a program can obscure the point. One says what the head is meant to do. The other says how the reference for that work has shifted since it was set.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/work-head-automatic-motions-controls-us3543910-1970-12-01/
+Original source: https://georgedevol.com/patents/3543910_-_1968_-_Work-Head_Automatic_Motions_Controls.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>342</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +40,20 @@
 </item>
 <item>
 <title>Moving the Largest Display Glass</title>
-<description>Yaskawa unveils MOTOMAN-CDL3000D, a dual-arm robot built to move tenth-generation LCD glass sheets measuring 2850 by 3050 millimeters.</description>
+<description>Yaskawa Electric Corporation, a Japanese industrial robot maker, announced on November 29, 2007, a new transfer robot built specifically to handle the largest category of liquid crystal display glass covered by the announcement, a size the industry designates as tenth generation. The company says the machine, called the MOTOMAN-CDL3000D, was designed to move glass substrate sheets measuring 2850 by 3050 millimeters. The announcement positions the robot as part of Yaskawa's ongoing line of glass-handling machines built for the flat panel display industry.
+
+According to the release, the new machine uses a pair of robot arms working together to support and move a single sheet of glass, with each arm rated to carry a payload of up to one hundred kilograms. The payload figure is a rating for each arm, not a claim about output from a complete production line. The company describes the arms as capable of a combined front-to-back stretching stroke of 5200 millimeters.
+
+A central feature of the design, the company says, is a new vertical lift mechanism built around a double-link column . Yaskawa states that this double-link column lift allows the arms to sag less when extended and carrying a full sheet of glass, and that it also allows the orientation of the hand, meaning the turning and twisting position used to grip the glass, to be adjusted through the movement of the linked columns. The vertical travel of the column is rated at 4000 millimeters, a specification for the lift itself, not a statement about the height of a processing line.
+
+Yaskawa also published a modeled handling sequence intended to illustrate how quickly the robot could complete one representative cycle of work under conditions the company itself defined. In this assumed sequence, the robot removes a sheet of glass from a cassette, moves it to another location, exchanges it with a different sheet, places that sheet into a second cassette, and returns to its starting position before beginning again. The company reports that this modeled sequence takes 37.4 seconds to complete from start to finish.
+
+It is important to note that this 37.4 second figure describes a single assumed cycle under the conditions specified by the company, and it is not a measured result drawn from an actual customer production line, nor is it an official statement of factory throughput or output volume. Yaskawa compares this modeled time to the handling times it has previously reported for its earlier machines built for the smaller eighth-generation glass, ; the comparison does not establish performance across the industry.
+
+The release also describes a transport feature aimed at reducing the difficulty of installing the robot inside a factory. Yaskawa says the assembled machine can be folded to reduce its overall height before it is shipped and moved into a facility, which the company says would avoid the need to assemble a tall fixed lift structure directly at the installation site. This is a more limited claim than saying the robot eliminates all on-site setup work; rather, it addresses the specific challenge of transporting a lift column tall enough to manage 4000 millimeters of vertical travel without building that structure inside the customer's building.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/moving-the-largest-display-glass-2007-11-29/
+Original source: https://www.yaskawa-global.com/newsrelease/product/4945</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>325</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +64,24 @@
 </item>
 <item>
 <title>When the Workpiece Stops Being Predictable</title>
-<description>Robot Radio episode on the Japanese manufacturer's announcement of a new robot family whose controller adds a judgment layer alongside motion control, aimed at work where the object and the task are not perfectly predictable, with a staged rollout beginning in December.</description>
+<description>On November 29, 2023, Yaskawa Electric announced MOTOMAN NEXT, an industrial robot family intended to judge changing conditions rather than follow a fixed sequence alone. The company plans to start rolling out the five models in December.
+
+A manufacturer put out a product news release on this date naming a new robot family, and the pitch at the center of it is almost philosophical before it is mechanical. Most arms on a factory floor are built around a comfortable assumption, that the part arriving in front of the gripper looks the same as the last one and the one before that. The company spent its announcement describing what happens when that assumption breaks down.
+
+The examples it points to are ordinary and a little unglamorous. A workpiece whose condition, size, or shape varies slightly from unit to unit. A task order that gets interrupted or resequenced on the fly. These are not exotic failures, they are the background noise of real production, and the company frames its new controller as an attempt to let a robot keep functioning through that noise rather than stopping and waiting for a person.
+
+The mechanism it describes is a second layer of control sitting beside the traditional one. Alongside the body control that moves the arm, there is what the company calls an autonomous control unit, and its job is not to move anything directly. It assesses the surroundings, it draws on spatial information gathered from sensors to help with motion planning, and it checks the state of the work as it proceeds. In plain terms, the robot is not only executing a path, it is also looking at what it is doing.
+
+That distinction, a plan versus checking the job, is where this release puts its weight. A fixed program tells an arm where to go regardless of what is actually in front of it. A system that checks the state of work is at least attempting to notice when the plan and the reality have drifted apart. The company does not report an error rate or a production count to back this up, and none was given, so the honest description is an architecture it has built, not a performance figure it has proven.
+
+On the body side, the company says it improved arm tracking using a motor it developed itself, with the goal of making the arm's actual position match its commanded position more closely. The reason given ties back to a digital twin, the idea that a virtual copy of the robot's motion should correspond closely to what the physical arm is doing. Dependable arm tracking is useful on its own, but it is also the foundation that any planning layer depends on, since judgment about the job means little if the arm cannot be trusted to go where it was told.
+
+It is worth pausing on a distinction the company itself does not blur. Opening the application development environment so customers and partners can build with their own expertise is not the same as handing over open source code, and it is not a guarantee that any given integration will work. An environment being available to develop in says nothing about whether a particular deployment at a particular site will succeed. That gap between environment and deployment is exactly why this remains an announcement rather than a demonstrated result.
+
+Imagine, purely as a hypothetical and not as something the company tested or reported, a line sorting mixed produce where each piece differs slightly in size and shape. A fixed program would struggle there because every item breaks the assumption it was built on. A system that checks the state of the work as it goes might, in principle, adapt within a run rather than stopping. That is a thought experiment about the kind of problem this architecture targets, not a claim about any verified outcome.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-the-workpiece-stops-being-predictable-2023-11-29/
+Original source: https://www.yaskawa.co.jp/newsrelease/product/1154379</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>348</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,7 +92,24 @@
 </item>
 <item>
 <title>Keeping Meaning When a Machine Goes Live</title>
-<description>Robot Radio covers the joint announcement that automation em el will become part of the o p c foundation effective January 1, 2027, examining what the change means for preserving engineering meaning from design through maintenance.</description>
+<description>The OPC Foundation posted a joint announcement on November 24, 2026, with a November 25 Brussels dateline. AutomationML is set to become part of the foundation on January 1, 2027. That is an organizational announcement, not a reported deployment.
+
+On november twenty four, the OPC Foundation posted a page about a change to its relationship with AutomationML. The statement on that page has a Brussels date line of november twenty five. Those are separate dates on a document. Neither is the date on which the change takes effect. The two organizations say their collaboration will move under one roof in the new year.
+
+The change itself has a single effective date, and it sits in the future relative to this announcement. Both organizations state that the engineering data group joining the foundation, along with the transfer of its technology assets, takes effect January 1, 2027. The notice puts the organizational change on that future date.
+
+It helps to separate two kinds of information that machinery carries. One kind is documented ahead of time, before a machine is ever commissioned: the engineering descriptions, the design intent, the structure of how a production system is supposed to work. The engineering data group has served that purpose, giving tools and domains a shared way to exchange that documented information even when those tools come from different vendors or different engineering disciplines.
+
+One way to see the problem is to imagine the person who only gets involved after the machine has begun running. They can see an operating value, but a value alone does not tell them which part of the machine it describes, how that part is arranged, or what the designer intended it to do. Engineering information supplies context of that kind. The announcement is about keeping that context available, not about making an operating value substitute for a design record.
+
+The other kind of information is what a machine produces once it is actually running. During operation, a system generates data about its own state, continuously and in real time. The foundation describes its unified architecture as providing standardized information models, meaning, and vendor-independent communication for that operational layer. So one side documents a system before it starts, and the other side carries what the system says about itself while it runs.
+
+Commissioning is a useful boundary to keep in mind. Before it, a description helps people put a system together and check what is supposed to be there. After it, an operating record can describe what is happening. Those records can be related without being identical. Preserving the relationship would let a person interpret an operating change without confusing it with a change to the original plan. The organizations describe continuity of meaning as a goal, rather than presenting a particular work cell where that goal has already been demonstrated.
+
+Why would anyone care about aligning those two sides? Because a machine's life does not end at commissioning. It moves into years of use, and eventually into maintenance, long after the engineers who built it have moved on to other projects. If the meaning behind the original engineering information survives that transition intact, the people doing maintenance later have something solid to work from, rather than having to reconstruct intent from whatever operational data happens to be available at the time. The organizations involved say that preserving meaning across that full lifespan, from design and commissioning through to use and maintenance, is part of what motivates this move.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/keeping-meaning-when-a-machine-goes-live-2026-11-24/
+Original source: https://opcfoundation.org/news/press-releases/automationml-to-join-the-opc-foundation/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>355</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -58,7 +120,24 @@
 </item>
 <item>
 <title>Before the Roughing Tool Touches a Shoe</title>
-<description>Robot Radio broadcast for July 7, 1970, examining US3518851: a shoe-roughing machine control that checks whether the clamped shoe and the mounted template agree before the roughing tool is permitted to move.</description>
+<description>A patent issued July 7, 1970 describes checking a left or right shoe against the controlling template before the guided roughing tool operates.
+
+The machine in question performs an irregular operation. A rotating tool moves along the overlasted margin of a shoe bottom, following a path that is not straight and not repeated identically from one shoe to the next. That path comes from a template, a cam-shaped guide mounted on a shaft above the carriage. The tool does not decide where to cut. The template decides, and the tool follows.
+
+But a shoe is not one shape repeated twice. A left shoe and a right shoe are mirror images, and the margin that must be roughened curves one way on one and the opposite way on the other. The disclosure accounts for this with a single flat template rather than two separate pieces. Turn the template one hundred eighty degrees on its shaft, and the opposite face is presented to the cam followers. One piece of tooling, two orientations, two shoes.
+
+This is the first of two separate choices described in the patent. The second choice belongs to the shoe itself. Somewhere in the clamping arrangement, a shoe is seated heel-first into a clamp that can itself pivot to two positions, one shown for a left shoe and one, in dotted outline, for a right. Behind that clamp sit a pair of spring-biased plungers, one for each clamp position, each resting against a small valve. The clamp and shoe are already in position when the mechanism distinguishes which side has been presented. That is a separate reading from the one taken at the template shaft.
+
+So there are two choices made independently of one another. The operator or the machine sets the template to one orientation. The shoe, by its own shape, forces the clamp into one position. Neither choice is told what the other one is.
+
+It would be reasonable to assume that once a template is in place, guiding the tool through its correct path, the identity of the workpiece no longer matters much. The tool is being steered by the cam, not by its own judgment. But the disclosure treats this as exactly the point at which an error becomes possible rather than impossible. A template set for a right shoe will trace a perfectly smooth, perfectly irregular path across whatever is clamped beneath it, including a left shoe. The motion will be exact. It will simply be exact in the wrong place, cutting past the margin where the sole is meant to cover the roughened leather, or leaving bare an area the sole will not reach. The template's precision does not know which shoe it is tracing. Only the separate identification of the workpiece carries that information forward.
+
+This is the structural reason the patent gives two sensing means rather than one. A single sensor confirming the template position tells the machine what path the tool will take. It says nothing about whether that path belongs to the object underneath it. The second sensor, reading the shoe's own clamp position, supplies the other half of the comparison. Only together do the two readings establish whether the tool is about to do the right thing to the right object.
+
+The disclosure sets those two readings against one another through a pneumatic circuit built from the cam-actuated valves already described: one pair on the template shaft, one pair tied to the heel clamp plungers. Each side of the template corresponds to one valve state. Each clamp position corresponds to another. The disclosure puts the two readings together as a check: when the shoe and template do not agree, the machine is not to operate. That condition is about choosing the correct pattern, not about certifying a general safety performance.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/before-the-roughing-tool-touches-a-shoe-1970-07-07/
+Original source: https://patentimages.storage.googleapis.com/05/42/89/82492d7f347075/US3518851.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>329</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -69,7 +148,18 @@
 </item>
 <item>
 <title>Breaking Ground on a Robot Factory in Vietnam</title>
-<description>A Vietnamese government leader marked the opening of an auto plant in Hung Yen province and the separate groundbreaking of first-phase robot and semiconductor chip factories nearby, framing the robot project as a step toward higher-technology manufacturing.</description>
+<description>On the morning of November 29, 2026, at Hung Phu Industrial Park in Hung Yen province, Permanent Deputy Prime Minister Pham Gia Tuc attended and spoke at a ceremony combining two distinct milestones: the inauguration of phase one of the Omoda and Jaecoo automobile factory along with its research and development center, and the groundbreaking of phase one of two separate component projects, a semiconductor chip factory and a robot factory.
+
+Pham Gia Tuc said the automobile factory, developed by Geleximco and China's Chery Group under the brand Omoda and Jaecoo, had been largely completed and brought into operation only thirteen months after groundbreaking. He contrasted this already-running output with the robot and chip projects, which had only broken ground that same morning and therefore had no production history of their own. Citing sector-wide figures rather than factory-specific ones, he noted that nationwide vehicle sales reached roughly 604,000 units in 2025, and that domestic auto production and assembly in the first ten months of 2026 reached about 468,000 vehicles, up 25.1 percent from the same period a year earlier.
+
+He tied that existing output to a separate concern about where value is actually created, pointing to Prime Ministerial Decision 929, which sets a target of 22 to 30 percent localization in the auto industry by 2030. He said new factories needed to be linked to development of domestic suppliers rather than remaining assembly sites dependent on imported components, and that the real measure was not how many factories exist but how much value, technology, pricing, and product design within each vehicle is actually created and controlled in Vietnam.
+
+Describing the newly groundbroken semiconductor and robot factories as still small in initial scale but significant in orientation, he said that if developed effectively, the area could form linkages among three complementary roles: automobiles as the output industry and customer base, semiconductors supplying electronic components and modules, and robotics and automation raising production productivity and quality. He distinguished these roles explicitly, asking that the semiconductor project define its specific products and technology stages and gradually raise design and testing capability rather than remaining limited to simple assembly, while asking that the robot project separately clarify its own product direction and integration capability.
+
+For the auto investors, he asked that the factory operate safely and stably, follow the committed investment roadmap for later phases, and publish a concrete localization roadmap with timelines, targets, and an evaluation mechanism for each stage, including a supplier-development program that first prioritizes component groups domestic firms can already produce before expanding into higher-technology parts. He also asked that Vietnamese engineers and managers gradually take on important roles in production, quality management, and factory administration, supported by the newly opened R&amp;D center.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/breaking-ground-on-a-robot-factory-in-vietnam-2026-11-29/
+Original source: https://www.vietnam.vn/lam-chu-cong-nghe-nang-cao-gia-tri-do-nguoi-viet-nam-tao-ra-trong-cac-du-an-dau-tu</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>363</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -80,7 +170,20 @@
 </item>
 <item>
 <title>Putting a Score Line Where the Glass Needs It</title>
-<description>A Robot Radio episode for June 2, 1970, explaining a patented glass-scoring apparatus that positions a bank of cutting tools along a traveling girder using combinations of fixed-stroke screw jacks, with each tool's travel zone overlapping its neighbors to cover the full width of the sheet.</description>
+<description>A patent issued June 2, 1970 describes a scoring beam whose tools are positioned by adding together the fixed movements of individual jacks.
+
+A sheet of glass moves along on rollers toward the breaking station, and above it waits a girder, a long beam set parallel to the line of travel. That girder can slide crosswise over the glass, from one edge to the other, carrying with it a whole row of scoring tools strung out along its length. The idea on the drafting table is simple to say and careful to build: put a tool wherever the glass wants a cut, and do it fast, in one pass of the beam.
+
+The patent at hand is not about finding the flaws in the glass. That job belongs to someone else, an operator who looks the sheet over beforehand and marks the trouble spots. By the time the sheet reaches this station, the plan for cutting it is already decided. What this apparatus does is carry out that plan, placing each tool at its assigned point along the beam so the breaking lines land exactly where the earlier inspection called for.
+
+Here is the clever part. Each tool sits on a small carriage, and that carriage cannot wander freely up and down the beam. Instead it is pushed by a set of screw jacks lined up end to end, body to rod, body to rod, like a short train of pistons threaded on a guide bar fixed to the girder. Every jack in that chain has one stroke length and one only, set in advance by a ring of calibrated thickness fitted inside the jack between its body and its head. A jack is either all the way out or not extended at all. There is no half measure, no creeping to a mark by trial.
+
+So how does a handful of fixed, all-or-nothing strokes let a carriage land on practically any point it needs to reach? By addition. If a set holds several jacks, each with its own stroke length, then firing some combination of them end to end adds their strokes together. Pick a different combination and the carriage stops at a different distance. With enough jacks of carefully chosen lengths in a set, the possible combinations cover every position needed inside that carriage's working zone, in fine steps, without any jack needing to be anything other than fully open or fully closed. The whole apparatus reduces to a problem of addition, which a keyboard worked by hand, or better yet an electronic data processor using the required pieces and the flaws already marked, can use to choose a combination and then fire the right jacks for every carriage at once.
+
+Each carriage only has to cover a fraction of the beam's full length, a zone sized to the reach of its own jack set. So the beam is handled as many short stretches rather than one tool trying to cover the whole width. But a sheet of glass does not care about the boundary between one carriage's zone and the next, and a cut has to be possible anywhere across the sheet, including right at those boundaries. That is why the zones of neighboring carriages are built to overlap at their ends. The last reachable point of one carriage's territory sits past the first reachable point of the next carriage's territory, so between the two of them there is no gap in coverage, no stretch of glass that no tool can reach. Line up every carriage's overlapping zone across the whole girder and the cutting lines can be dropped anywhere along the full width of the sheet.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/putting-a-score-line-where-the-glass-needs-it-1970-06-02/
+Original source: https://patentimages.storage.googleapis.com/72/fe/82/d5675b959152bd/US3515020.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>334</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -91,7 +194,20 @@
 </item>
 <item>
 <title>Lining Up a Piece of Cloth Before Sewing</title>
-<description>A patent-grounded Robot Radio segment on apparatus and methods for automatically registering limp fabric workpieces before a combining or sewing operation, using pulsating air jets and vibrating reed elements along with suction-holding movable heads, as disclosed in United States Patent 3,531,107, issued September twenty nine, nineteen seventy.</description>
+<description>A patent issued September 29, 1970 describes ways to position floppy fabric workpieces consistently before moving them into later assembly operations.
+
+The trouble with a limp piece of fabric is that it will not hold still and it will not hold its shape. A metal part can be gripped and carried and set down again in the same place every time. A piece of cloth slides, bunches, drags unevenly depending on how it was laid down, and resists being pushed around without wrinkling. Before two such pieces can be joined by stitching, each one has to be brought into a position that is known precisely, not roughly, so that when they are placed together their edges line up the way the finished seam requires.
+
+The approach shown in this filing is to let moving air do the pushing instead of a mechanical finger or a clamped edge. The workpiece rests on a smooth table surface. Beneath it, hidden under the cloth, air is made to flow out through small openings and travel along a path toward a fixed stop. The stop is simply a vertical surface set at a known place. If the edge of the cloth can be urged against that surface reliably, then the position of the whole piece becomes known the moment it touches.
+
+The air is not left running steadily. It is pulsed, cut on and off rapidly, or made to rise and fall in strength. The specification explains this choice carefully: a steady stream tends to let the fabric settle and drag against the table, while a pulsing stream keeps giving the cloth little shoves, each one moving it a bit farther toward the stop. Friction between cloth and table is described as the main obstacle to be overcome, and the pulsing is aimed directly at that problem rather than at moving the piece in one smooth continuous motion.
+
+To help overcome friction further, a reed element is placed near each air outlet. One end is fixed to the table, the other end is left free, hanging partly over the opening where the air comes out. As the pulsing air passes, this free end is described as flexing up and away from the opening and then dropping back, over and over, each time the air pulses. The drawings show this reed doing two jobs at once. It bends the air current so that it travels in the direction of the stop rather than straight up, and its own flutter taps gently against the underside of the cloth, lifting it slightly off the table so the air can get beneath it more easily. The filing is careful to describe this beating action as helpful rather than essential, noting that a stiffer or shorter reed that barely moves can still allow registration to occur, just perhaps less quickly for a heavier piece of goods.
+
+Multiple such air and reed units are shown arranged around a single registration spot, each one aimed toward a different stop surface, firing in sequence so that a workpiece with two edges meeting at a corner can be walked into both stops without one direction of push undoing the other. A separate drawing shows four such units arranged for a piece with edges meeting roughly at a right angle, two aimed toward one stop and two toward another, fed from alternating lines so that the piece is urged first one way and then the other until both edges rest against their respective surfaces.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/lining-up-a-piece-of-cloth-before-sewing-1970-09-29/
+Original source: https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead6645eda/US3531107.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>350</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -102,7 +218,20 @@
 </item>
 <item>
 <title>Keeping Yarn from Piling into Ridges</title>
-<description>The Robot Cell examines Johnson and Smith's winding patent, which fixes ridge and pattern defects in yarn packages by deliberately shifting the ratio of spindle to guide speed as the parcel's diameter grows.</description>
+<description>A patent issued January 13, 1970 describes changing the relationship between spindle speed and guide motion as a yarn package grows. It proposes ways to keep successive turns from repeatedly landing over the same path and building a ridge.
+
+Today's patent comes from two textile researchers. It describes controlling the way yarn is laid as the winding package grows. The subject is something almost nobody outside a textile mill thinks about: the winding of yarn into packages, and the strange flaw that can appear when the winding goes too smoothly for its own good.
+
+Picture a spindle turning a package of yarn while a guide moves back and forth, laying the yarn down in overlapping diagonal wraps. The angle those wraps make against the spindle axis is called the helix angle, and the patent is concerned with packages wound at a relatively high helix angle, over one degree, sometimes much more. A high helix angle is good for package stability. The crossing turns interlock and hold their shape. But it comes with a cost.
+
+The inventors describe something they call the wind ratio: the number of times the spindle turns for every one back and forth cycle of the traverse guide. As the yarn builds up and the package grows fatter, this ratio keeps changing, because the spindle speed is tied to the ratio of yarn delivery speed to the ever increasing package diameter. Most of the time the wind ratio sits at some awkward fractional value, and successive layers of yarn cross each other at different points around the package. That is what you want. But every so often, as the diameter grows, the wind ratio passes through a point where it equals a small whole number, or a simple ratio like two to one, three to two, five to three. At those moments the yarn in one layer lands directly on top of the yarn laid in the layer before it, instead of crossing at a new point. The patent calls this synchronization, and the visible result is a ridge, a hard raised band running around the package where too much yarn has piled on the same track.
+
+On packages with tapered ends, wound by over end methods using a ring and traveler device, the same mathematics produces a different symptom, not ridges but a patterning effect in the surface, where the sinusoidal waves of yarn merge together at matching ratios between traveler speed and winding on speed. The inventors treat the two problems, ridging on straight sided cheeses and patterning on tapered packages, as versions of the same underlying issue, and note that the fix for one works for the other.
+
+Their solution is not to slow things down or scramble the lay at random. It is to push the wind ratio forward, deliberately, right at the moments it would otherwise land on a small whole number or simple fraction. The claims describe a programming means, in one version a profiled cam that completes one rotation for every package wound, shaped to match the diameters where trouble would occur. The cam drives a potentiometer, which sends a signal to a synchronous motor controlling spindle speed. At the predicted trouble points, the spindle is sped up, nudging the wind ratio up and off the dangerous value before much yarn can stack onto the same track. In the cheese winding version, the claims instead call for slowing the traverse guide at those same predicted points, since guide and spindle are driven independently there. Either way, the principle is the same: increase the ratio rather than decrease it, so that each trouble point only has to be passed once per package, instead of being approached, backed away from, and approached again.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/keeping-yarn-from-piling-into-ridges-1970-01-13/
+Original source: https://patentimages.storage.googleapis.com/f9/e2/b1/7b7755274114fd/US3488938.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>342</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -113,7 +242,22 @@
 </item>
 <item>
 <title>Guiding a Car by One Tire</title>
-<description>A September 1970 vehicle conveyor puts a moving guide beside the tire, separate from the roller that pushes the vehicle forward.</description>
+<description>A patent issued September 1, 1970 describes a vehicle conveyor with one roller pushing a tire forward and a separate smooth wheel guiding it from the side. Both pieces travel with the powered chain.
+
+A conveyor can move a car without turning on its engine. The harder part is keeping the car on the intended line without making its tires rub against a fixed rail. A patent issued September 1, 1970 describes a conveyor that divides those jobs. One roller pushes against the rear of a tire. Another wheel moves alongside the tire and takes the sideways load. The guide, like the pusher, travels with the conveyor.
+
+The inventor is writing about places where vehicles need to pass through a series of operations without being driven. A car wash is one example. The patent also names an assembly line or a vehicular tunnel. The machine in the drawing does not pick the vehicle up or turn its steering wheel from the driver's seat. It pushes a road wheel from below and behind while the car rolls on the floor. It is a way to move the car along a prescribed path, not a system for driving it on a road.
+
+The patent distinguishes this approach from putting a hook on the car's bumper. It describes earlier conveyors that already pushed against a tire instead of using a bumper hook. The remaining difficulty was what to do when the tire wandered sideways. A stationary guide rail could receive the side of the tire while the tire rolled forward. The inventor warns that this can rub or cut the sidewall. He also points out that a more flexible sidewall can ride up over a guide. Simply putting a fixed line of steel alongside the tire does not settle the problem he is addressing.
+
+The forward push comes from a freely turning roller attached to a powered chain. The roller projects out from the chain far enough to meet the back of the selected tire. Small wheels supporting the roller axle run on tracks in the conveyor structure. They support the pusher while allowing its main roller to turn against the tire. As the chain moves forward, the pusher provides the force that rolls the vehicle along. The car does not have to supply power through that wheel.
+
+Now look a short distance ahead of the pusher. The chain carries another wheel with a smooth face. It sits where the side of the tire can meet it if the tire moves toward the conveyor channel. This is the part the inventor calls the side thrust compensator. Rather than leaving the sidewall to travel along a long fixed guide, the design puts a rolling point of contact alongside the tire. That wheel is free to turn, and the patent notes that the direction it turns can depend on the size of the tire. Its job is different from the job of the roller behind the tire.
+
+Both pieces travel in fixed relation to the chain, so the side guide stays ahead of its pusher as the pair advances. It is not a powered steering actuator. It is a moving restraint that takes the load if the sidewall comes against it. The patent argues that this arrangement can avoid some of the problems with rubbing against or climbing over a guide wall. It does not present tests across a range of tire designs or claim to measure the wear left on each tire after a run.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/guiding-a-car-by-one-tire-1970-09-01/
+Original source: https://patentimages.storage.googleapis.com/9f/89/a1/fdd0f165c66b02/US3526193.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>315</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -124,7 +268,24 @@
 </item>
 <item>
 <title>Putting a Speed Limit on the Yarn Guide</title>
-<description>A January 1970 patent links the speed setting of a yarn winder to a mechanical limit on its back-and-forth guide.</description>
+<description>A patent issued January 27, 1970 describes a mechanical link that limits the speed of a yarn guide without imposing the same ceiling on the winding coil. The guide has to reverse at both ends of the package, even while the coil keeps turning.
+
+A yarn winder asks two moving parts to do very different work. A coil turns in the same direction as it takes up yarn. Beside it, a guide moves from end to end, then has to turn around and come back. Take the coil faster and a fixed transmission can make the guide faster too. A patent issued January 27, 1970 describes a way to tie those two motions together without making the guide follow every increase in coil speed.
+
+The guide is what lays the yarn across the width of the coil. If a coil simply turns while the yarn comes in at one position, the yarn accumulates there. The guide shifts the incoming yarn across and back as the coil fills. That lays turns that run across one another on a cross wound package. Changing how fast the guide moves compared with how fast the coil turns changes the angle at which those turns cross. The machine needs to control the relationship, not only the rate at which it takes up yarn.
+
+There is a limit on how quickly the guide can work. At the end of each passage it must slow, reverse and head back. The inventor points to the forces that come with this repeated reversal. Above a certain guide speed, those forces can damage the machine. A winder that keeps a single chosen ratio as the coil speeds up has to respect that guide limit. That can restrict how fast the coil is allowed to run, even when the job calls for a smaller crossing angle and the coil could otherwise turn faster.
+
+The patent's drawing begins with one motor. A variable transmission links it to a shaft driving a roller, and that roller turns the yarn coil. The same shaft also feeds a second variable transmission for the guide. The second transmission turns a drum with a continuous guiding groove. One end of the yarn guide follows the groove, so the guide slides along a rail as the drum turns. The drum can rotate continuously even though the yarn guide that it moves has to go back and forth.
+
+There are two adjustments in that drawing. A crank changes the position of the pivoted motor, which changes the operating diameter of a belt on its variable pulley. This changes the speed of the drive for the take up coil. Another handle changes the tension and running position of a belt in the guide transmission, which changes how quickly the drum drives the guide. A scale by the handle shows the setting for the crossing angle. So the operator can select how the yarn should lie on the coil, within the limits of the mechanism.
+
+The extra part is a physical link between those adjustments. A lever moves with the pivoted motor. That lever moves a push rod running through an eye on the arm of the guide control. A disc on the end of the rod limits how far the guide handle can move in the direction that would make the guide faster. As the coil speed is increased, the connection can also move the guide handle toward a slower setting. The two adjustments are still distinct, but they are no longer free to put the guide beyond its permitted speed.
+
+That is different from holding the entire machine at one conservative speed. The point is to let the winding coil run faster where the angle and guide setting permit it. A small crossing angle can call for less guide travel per turn of the coil, which leaves more room to increase winding speed without asking the guide to reverse faster than it should. Where the operator asks for more guide motion, the limiting mechanism has a role again. It constrains the combination rather than treating either dial as the whole job.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/putting-a-speed-limit-on-the-yarn-guide-1970-01-27/
+Original source: https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d051d/US3491960.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>307</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -135,7 +296,24 @@
 </item>
 <item>
 <title>When a Car Wash Brush Turns Back</title>
-<description>A March 1970 patent uses the load on a car-wash brush to reverse it briefly as it meets a difficult front corner.</description>
+<description>A patent issued March 3, 1970 describes an automatic car-wash brush that reverses briefly when it meets a difficult front corner. The conveyor continues to move the car while the brush changes how it works against the surface.
+
+The hard part of an automatic car wash is not getting a brush to spin. It is getting a spinning brush to stay in useful contact with a car whose shape changes from front to side. A patent issued March 3, 1970 describes what happens when the brush reaches a difficult corner near the front bumper. If the effort needed to turn it rises enough, the machine reverses the brush for a short time. Then it restores the original direction after an adjustable delay.
+
+The patent starts with a car moving forward on a conveyor. A tall brush stands in its path. The brush turns about a vertical axis, and the arm that carries it can also swing sideways about a separate upright pivot. The distinction is important. The motor turns the brush itself, brushing the car. The pivot lets the whole brush assembly move across and away from the vehicle's center line. That movement lets the brush follow the outline of the front and then the side.
+
+The machine shown has more than one brush. A pair is arranged to start near the front center and work around opposing corners, while other brushes handle more of the sides and rear. The patent follows one of those front brushes to make the problem clear. It begins with the bristles working the front surface while the conveyor keeps moving the car. The brush can swing outward as the car pushes it aside, but the arm still constrains the path it can take.
+
+The problem becomes easier to see if the front surface has a recess or a sharp change in shape. At some points, the turning bristles can pull the brush in a direction that the arm will not let it go. The car keeps advancing, and the brush has to work harder to keep turning. The patent says different front shapes made that compromise harder, sometimes at the expense of useful contact and sometimes at the risk of damage. Simply setting the brush to avoid loading it heavily could keep it away from some of the surface it was meant to clean.
+
+The proposed system lets the drive itself tell the machine when the brush is working harder. The brush is driven by a hydraulic motor. When the load on that motor rises at the difficult part of the front contour, its oil supply pressure can rise too. In one version a pressure responsive valve detects a sufficient rise and starts a sequence of other valve changes. The last change reverses the direction of oil flow through the motor. That sends the brush around the other way.
+
+Changing rotation does not make the conveyor stop or pull the car back. It changes the way the bristles act where they touch the body. At the corner shown in the patent, the opposite rotation helps the brush move around the front corner and reach the side as the car continues to advance. The useful move is temporary. Once the brush has reached the side, the mechanism restores the original rotation so the brush can work along the side in the direction the designer intended.
+
+The timing matters because sensing the load and deciding when to return are two different jobs. The pressure rise tells the machine to change direction. It does not have to remain present for the entire reversal. The patent describes ways to hold the valve in its new state for a short interval, and an adjustment lets that interval be changed. When the interval expires, the valve returns and the motor goes back to its usual rotation. The machine has reacted to contact without needing a drawing of every front bumper it might meet.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-car-wash-brush-turns-back-1970-03-03/
+Original source: https://patentimages.storage.googleapis.com/53/9d/0a/74e3d69aa3748d/US3497894.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>331</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -146,7 +324,24 @@
 </item>
 <item>
 <title>Forming a Bottle in One Mold</title>
-<description>A September 1970 patent forms a threaded glass bottle in one split mold, then turns the closed mold to set the finished container upright.</description>
+<description>A patent issued September 15, 1970 describes a split glass mold that forms both the neck and body of a bottle at the first station. The arm moves the closed mold after the full shape is formed, then opens it to leave the container upright.
+
+A bottle mold normally does more than give glass a shape. It decides when the neck is formed, what holds the hot glass as it moves, and where the body gets its final dimensions. A patent issued September 15, 1970 to two inventors from the glass industry rearranges those jobs. Instead of carrying a piece of partly shaped glass from a blank mold to a finishing mold, the proposed machine forms the complete container at the first station. The arm still turns over, but it carries the whole mold, with the finished container still inside.
+
+To see what changed, start with the conventional cycle the inventors describe. A blank mold forms the first shape, also called a parison. When the blank mold opens, the partly formed glass is still held by its neck. An arm inverts it and takes it to a second mold. There, air expands it to the final shape. That means the glass goes through a transfer between its first and final shapes. The neck is the point that lets the machine keep hold of it during that transfer.
+
+The new arrangement puts the neck and body cavities in the same split mold. The drawings show two molds mounted together on the turning arm, each with its own cavity and neck pin. Each cavity opens at the top to receive glass. But what will become the bottle neck is at the bottom, around a pin that points up into the mold. The bottle is formed upside down. The drawings make more sense if you keep that orientation in mind all the way through the blowing steps.
+
+First, a funnel guides a charge of molten glass into the closed mold. A fitting rests on that funnel and directs compressed air through small passages. The air pushes the glass downward around the neck pin and into the area that forms the threads. This is the settle blow. At this point the pin occupies the space that will become the opening at the neck. The glass is not yet blown out against the entire body cavity.
+
+Then the tools above the mold change their arrangement. The fitting lifts and the funnel comes out. The fitting comes down again, this time against the mold itself. That position closes the little passages used for the first blow. The same fitting now closes the end of the cavity opposite the neck and provides the surface that shapes the bottle bottom. The machine has changed what happens inside the cavity without asking the glass to leave it.
+
+The neck pin retracts. Air supplied through passages in the pin enters the glass from the neck end and pushes it outward against the mold. This is the counter blow, and here it gives the container its final body and bottom. The written description calls for a pause in the usual pressure sequence so the glass that touched the neck pin can warm again before it expands. The inventors explain that this is intended to avoid uneven wall thickness. They do not give a measured wall thickness or a cycle time.
+
+The patent also describes a different way to settle the neck. Instead of relying on air pushing from above, small vacuum openings near the neck can draw the glass into that region. The description says the pin can then be withdrawn much sooner, because it need not stay in contact with the hot glass as long. In the arrangement described for that option, the pin's air passages are closed off while it is up, and withdrawing it opens the way for the counter blow. These are alternatives for forming in the same cavity, not two extra stations.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/forming-a-bottle-in-one-mold-1970-09-15/
+Original source: https://patentimages.storage.googleapis.com/fe/2c/dc/2a34e5379cab2b/US3528793.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>335</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -157,7 +352,22 @@
 </item>
 <item>
 <title>Why the Paint Fixture Turns Both Ways</title>
-<description>A 1970 patent describes a coating line that advances fixtures around a booth while two separate drive chains turn each part in opposite directions at successive spray positions.</description>
+<description>A patent issued May 26, 1970 describes a spray booth where the conveyor advances parts around a loop, but it is a separate set of drives that turns them. Two successive chain engagements give the same fixture opposite rotation at the spray area.
+
+Picture a round housing sitting on a spindle in front of a bank of spray guns. The guns can point at the outside of the housing, but the far face starts out hidden. You could try to place guns at more angles. A patent issued May 26, 1970 proposes a different division of work. The conveyor brings the housing to the booth. A separate drive turns the housing in front of the guns. As its fixture proceeds through the spray area, it meets a second drive that turns it the other way.
+
+The idea is easier to see if we separate three movements that happen on the same machine. The first carries the part around the booth. The second spins the part about its own upright axis. The third can lift or lower the guns when the height of the part calls for it. None of those movements has to substitute for the others. The conveyor can come to a stop without bringing the spindle to a stop, and the guns can change height without moving the part along the line.
+
+Start with the top view. The booth sits on a rectangular base. A double chain conveyor goes around the base, guided at the corners by sprockets. The conveyor carries bearing housings. Each housing supports an upright shaft, and the top of the shaft holds the article to be painted. If you could watch from underneath, you would see the shaft extend below the housing and end in a small sprocket. The housing travels with the conveyor. The shaft is free to turn inside it.
+
+That sprocket underneath is the connection between travel and rotation. At the front of the booth, a separate pair of driven chains lies at its height. When the shaft reaches the first chain, the teeth of its sprocket engage the moving chain. The chain turns the shaft and the article above it. Farther along, the shaft engages the second chain instead. A pair of meshing gears ties the two drives together so that the second chain runs in the opposite direction. The article therefore turns the opposite way on the next engagement.
+
+It matters that these are two locations. The arrangement does not require the conveyor to reverse, and it does not describe stopping each spindle and commanding it to reverse at the same spot. The fixture advances around the same loop. Its direction of rotation depends on which of the two driven chains its sprocket is engaging. A reader tracing that route on the drawing can tell when the spin changes without having to look for another motor on the fixture.
+
+The conveyor also has a timing cycle of its own. A motor drives an indexing mechanism through a clutch and brake. The clutch engages to move the conveyor forward by a step. At the end of that movement, the indexer operates a switch. The clutch releases and the brake holds the conveyor while a timer starts. The separate motor that drives the spin chains keeps running. A shaft in engagement can therefore keep turning with the conveyor parked. When the preset interval is over, the spraying stops and the conveyor can advance again.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/why-the-paint-fixture-turns-both-ways-1970-05-26/
+Original source: https://patentimages.storage.googleapis.com/50/a2/da/cbe7731d05e09a/US3513808.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>338</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -168,7 +378,22 @@
 </item>
 <item>
 <title>Moving Both Layers Through a Seam</title>
-<description>A September 1970 patent adds an upper fabric feed linked to the lower feed and timed by the sewing machine's needle drive.</description>
+<description>A patent issued September 29, 1970 describes a sewing machine that advances two layers of fabric with separate contacts. The lower feed provides the horizontal movement; the needle drive provides the timing for lifting the upper feed.
+
+A sewing machine can make the next stitch only after it has moved the material into the next position. When there are two layers of cloth, moving the bottom layer is not necessarily the same as moving the top layer. The lower layer is directly over the mechanism that normally advances the work. The upper layer rests on that layer. What the bottom mechanism does can therefore leave a separate job for the person working at the machine. A patent issued September 29, 1970 describes a way to give the top layer its own contact point, timed to move with the bottom.
+
+Look at the work surface described in the patent. Below the cloth is a metal plate with openings in it. Through those openings come small toothed pieces that the patent calls feed dogs. One is the main feed dog. It can rise to touch the underside of the material, move it along, then go down and return without carrying the material back. The needle makes a different motion. It goes through the material to form a stitch and then withdraws. Moving the cloth and making the stitch are different parts of a cycle. The proposed attachment takes a mechanical cue from each.
+
+The problem it addresses is the movement of one layer in relation to another. The patent describes an operator sometimes having to slow the lower layer and smooth the upper one to keep the cloth from gathering or stretching in unwanted ways. The new design brings a toothed surface to the top of the work. Rather than asking pressure between the layers to carry all the motion upward, the proposed upper feed can touch and move the top surface directly. It is placed opposite the main lower feed. The two surfaces are intended to act together where the fabric is advanced.
+
+That upper contact is made by the end of an arm. The arm is mounted so that it can pivot, and its mounting is carried by the bar that drives the main lower feed dog. That connection gives the end of the arm its general back and forth motion along the work. It does not, by itself, determine when the upper teeth should touch the cloth. An arm that stayed on the cloth for the whole trip back could pull the layer the wrong way. The design also needs to be able to lift its upper contact off and return it before the next advance.
+
+The patent supplies that timing from the stitching drive. It describes a shaped moving part, called a cam, under the upper feed arm. The cam moves with the drive that also moves the needle. A spring keeps the arm following the cam and provides pressure on the work when the upper feed is engaged. The two connections therefore answer different questions. Motion from the lower bar supplies the advance along the seam. Motion from the needle drive helps decide when the top feed is down on the material and when it is raised off it.
+
+The two drawings show different points in that cycle. At the end of the feeding motion, the lower teeth are up through the plate and the needle is out of the cloth. In the drawing showing the stitching stroke, the upper feed has been lifted off the work and the lower parts have dropped and started their return. As the needle withdraws again, the cam allows the upper arm to come back toward the work. The patent describes the upper and main lower feeds acting like two opposing faces during advance. What looks like one motion to someone watching the seam depends on several parts arriving in the correct order.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/moving-both-layers-through-a-seam-1970-09-29/
+Original source: https://patentimages.storage.googleapis.com/13/b7/3b/e3c4ecc06a9b3c/US3530809.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>314</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -179,7 +404,20 @@
 </item>
 <item>
 <title>Lifting a Wafer with Air</title>
-<description>An August 1970 patent separates three jobs in wafer handling: lifting the face with moving air, steering the wafer and locating it by an edge notch.</description>
+<description>A patent issued August 11, 1970 describes lifting a semiconductor wafer with moving air, then using a notch on the rim to fix its orientation. The carrier avoids contact on the face; the positioning design still makes contact at the edge.
+
+Holding a thin slice of material is one job. Turning it so that a mark on its edge ends up in a known position is another. A patent issued August 11, 1970 describes how a carrier might do both with moving air. Its intended work includes handling fragile semiconductor wafers. These are the kinds of objects whose surfaces can be marred by handling. The proposal is to keep a gap between the carrier and the broad face of the wafer, even while the carrier lifts it. Keeping that gap does not mean nothing ever touches the edge. That distinction becomes important when the design is used to find the wafer's orientation.
+
+The lifting arrangement starts with a plate above the wafer. The two are close to each other, but they are not pressed together. The plate has openings connected to a supply of air under pressure. Air enters the space between the plate and the wafer and then flows outward along the face of the plate. In the description, the air around the other side of the wafer is comparatively still. The stream through the gap lowers the pressure on the side facing the plate. The difference in pressure draws the wafer upward while leaving it spaced from the plate. The patent describes moving the carrier once the wafer is suspended, and stopping the flow of air to release it again.
+
+It is easy to see why the patent does not stop at lifting. A wafer that hangs below the plate can also move sideways. The inventor identifies stray currents or a jolt to the carrier as possible causes. If the wafer wanders too far from its intended position, the sideways flow between the surfaces can be disturbed, and the wafer can be released before it reaches its destination. Projections extending around the wafer help limit that motion. The description leaves routes through which the air can escape. The projections in one version also hold the plate off the surface when the carrier is first put above a wafer lying flat.
+
+So the edge of the wafer is not ignored. It gives the design somewhere to limit motion without using the plate to clamp the face. It can also tell the carrier how far the wafer still has to turn. For the positioning example, the patent uses a circular wafer with a notch cut into its edge. A projecting part of the carrier can fit into that notch. The notch makes one position on the rim different from the rest. The air does not have to read a mark or measure the angle. It has to move the wafer until that difference in shape determines where the movement ends.
+
+One arrangement describes separate streams for moving the wafer sideways and for turning it. The sideways movement brings the edge toward the projection. If an ordinary section of the round edge reaches the projection first, the notch has not yet arrived. The air turning the wafer can keep turning it until the notch reaches the projection and fits. The face of the wafer is still supported in a gap under the plate. The locating contact is at the edge. The design therefore uses airflow to move the part and a physical feature to define the final position.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/lifting-a-wafer-with-air-1970-08-11/
+Original source: https://patentimages.storage.googleapis.com/30/f1/39/3756d44b4408ff/US3523706.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>330</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -190,7 +428,20 @@
 </item>
 <item>
 <title>Two Ways to Change a Tool</title>
-<description>Two September 1970 patents show different ways to exchange a cutter: move the magazine beneath the spindle, or move the tools through a turning transfer head.</description>
+<description>Two patents issued in September 1970 describe different ways to exchange a cutting tool. The September 29 grant uses a turning transfer head; the September 1 grant moves a tool magazine beneath the spindle. Neither patent shows which arrangement performs better in a comparative test.
+
+When a machine finishes one operation and needs a different cutter for the next one, it has to do more than turn its motor off. It needs a place to put the tool it has just used. It needs to bring the chosen replacement to the place where the spindle can accept it. And something must carry the tools between those places or bring the storage itself within reach. Two patents issued this month show how different those last two options can be. One brings a rotating tool magazine to the spindle. The other puts a separate transfer head between storage and the working position.
+
+Start with the patent issued on September one. It describes a machine with a vertical spindle. The tools sit in holders along the outer edge of a magazine shaped like a disc. The disc can turn to put a selected holder in position. But turning the disc is only part of the move. The magazine itself is carried on a linkage, so it can swing from a storage position to a position below the spindle. The patent describes the end of that swing as substantially straight. Reaching the spindle and selecting which holder is aligned with it are separate jobs, even though the same magazine does both.
+
+The return of the old tool illustrates the arrangement. The magazine brings a holder below the spindle to receive the tool that was there. It can then present a different holder containing the next tool. The spindle accepts that tool directly from the magazine. No separate arm is needed to carry it between the two. The patent also describes ways to keep a tool held in the magazine when it is meant to stay there and to release it when the spindle is ready to take it. A holder serves as storage for a tool, but at the change position it also acts as one side of the handoff.
+
+Think of the relation between the storage position and the working position. The magazine shown on September one is mounted on the moving head of the machine. It stays near the spindle as part of that assembly, but it still has to get into the right position for an exchange. The disc turns to present a holder. Its linkage moves the magazine into or out of the exchange area. Those motions allow the spindle to deal with a holder directly. They do not make the magazine itself the spindle, or make the tool magazine part of the cutting motion. Its job is to hold and present tools.
+
+The patent issued September 29, 1970 uses a different arrangement. There is still a magazine and there is still a spindle. But the tools in the magazine point toward the tools in the spindle. Taking a tool out of one place and setting it into the other is not simply a matter of moving it straight across. Its orientation has to change. In this design, grippers are mounted on a transfer head that can move in a straight line and can turn. The straight motion is used to engage or disengage the tools. The turn moves the tools end for end between the storage side and the spindle side.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/two-ways-to-change-a-tool-1970-09-29/
+Original source: https://patentimages.storage.googleapis.com/3f/ea/43/b66ab9a1a9488a/US3530570.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>360</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -201,7 +452,30 @@
 </item>
 <item>
 <title>A Bridge Between Two Heights</title>
-<description>Herbert Bottomley's patented machine and conveyor assembly solves the problem of moving workpieces between surfaces at different heights by introducing an intermediate rotating carrier that absorbs height differences while allowing simultaneous load and unload operations.</description>
+<description>A United States patent issued March 24, 1970 sets out the machinery in this story. The grant describes a design, not a measurement of performance in a working plant.
+
+A patent issued on March twenty four describes a problem at the point where a conveyor meets a machine tool. The parts travel at one height. The machine takes them at another. The design separates the job of moving a part across from the job of changing its height. That leaves a transfer device with a simpler pair of positions while a second mechanism brings the part into line with the machine.
+
+The traditional approach required transfer arms that could operate at two different heights simultaneously or in sequence. First the finished part came off the machine. Then the new part went on. These steps took time, and while the machine waited idle for the parts to be swapped, production ground to a halt.
+
+The design introduces an elegant intermediate carrier between the conveyor and the machine. Think of it as a wheel or drum positioned between them. This carrier has receiving pockets or stations arranged around its circumference. As the carrier rotates or indexes into new positions, it brings these stations in turn to meet the arms from the transfer mechanism.
+
+Here is the cleverness: the pockets on this carrier are built to align with two distinct heights. Some pockets sit at the same level as the conveyor belt. Others, as the carrier rotates, align with the work station of the machine tool. The transfer arms, however, remain at a fixed height. They work only at the conveyor level.
+
+As the carrier rotates into position, two of its pockets arrive at the height where the transfer arms can reach them. These two pockets are spaced precisely the same distance apart as the two arms themselves. At this same moment, a third pocket on the carrier aligns with the headstock and tailstock of the machine. This third pocket holds the workpiece currently being processed.
+
+What makes this design valuable is what it allows to happen next. The transfer arms can now lower into those two pockets and perform two tasks at once. One arm picks up a finished piece from one pocket while the other arm sets a fresh workpiece into the adjacent pocket. All of this happens in a single motion. No wait for the first part to clear before the second part enters. No idle time between load and unload.
+
+The carrier itself is then indexed or rotated to the next position. When it stops, the pocket that held the fresh workpiece has rotated to present that piece directly to the machine tool at its working height. The finished piece has rotated away. The machine begins its work. Meanwhile, the transfer arms are already positioned at the carrier's conveyor-height pockets, ready to load the next piece and remove the next finished part when the carrier indexes again.
+
+This solves the height problem entirely without expensive modifications to the machine itself. The conveyor sits at its natural height. The machine sits at its natural height. The difference between them is absorbed by the rotation of the intermediate carrier.
+
+The design also solves a second problem: machine utilization. Because both arms move up and down together instead of moving separately in sequence, there is less standing time for the machine. The only idle moment is the brief instant when the carrier steps to its next position. Everything else can happen in parallel.
+
+If multiple machines of different heights need to be fed from a single conveyor, the same principle applies. Each machine gets its own intermediate carrier, sized and positioned for its particular height. The transfer mechanism remains unchanged. No complex reach, no awkward angles. The carrier does the work of adaptation.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/machine-conveyor-transfer-1970-03-24/
+Original source: https://patentimages.storage.googleapis.com/d7/41/46/eddf0966ee9d39/US3501870.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>332</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -212,7 +486,14 @@
 </item>
 <item>
 <title>A Computer for Robotic Welding</title>
-<description>A 1986 report describes software for passing welding robot programs between a workcell computer and a robot, with other routines intended to support later sensing work.</description>
+<description>A report dated May 8, 1986 documents software built for a computer in a robotic welding workcell. The computer is a separate part of the setup from the robot that carries out a motion. The report describes routines for transferring programs between the two and editing them at the computer.
+
+Other routines let the workcell computer communicate with a separate computer-aided design system. The pieces have different roles: one supports design work, another helps prepare and move the robot programs, and the robot executes a program in the cell.
+
+The report also describes access to robot functions that could support later work on seam tracking and control. It does not establish that the workcell already handles every weld automatically. Its practical contribution is to document a way for the existing parts to work together.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/nasa-welding-workcell-host-1986-05-08/
+Original source: https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>260</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -223,7 +504,16 @@
 </item>
 <item>
 <title>Programming the First Cut</title>
-<description>An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.</description>
+<description>A drawing tells a machinist what the finished part should look like. It doesn't tell the lathe how to make the first rough cut. An October 1970 abstract in the Journal of the Japan Society of Mechanical Engineers describes a computer program designed to help make that decision for a specific operation: lengthwise rough turning.
+
+The researchers drew on twelve years of test data. They describe breaking the decision into smaller routines, from classifying the material and checking which feed rates are available on the machine to considering the load and power required to make the cut.
+
+The program is meant to improve productivity while retaining a reasonable tool life. That is different from simply choosing the quickest possible pass. The abstract also describes checking for chatter, unwanted vibration during cutting, and choosing a chip breaker.
+
+The abstract reports no factory-wide savings or universal setting for a lathe. It describes how to turn test data and practical machine limits into programming decisions for one kind of work. It is a shift in what gets programmed: not just where the tool moves, but how the conditions for that move are chosen.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/jsme-rough-turning-1970-10-05/
+Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>255</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -234,7 +524,14 @@
 </item>
 <item>
 <title>From a clay car to a press die</title>
-<description>September 5, 1970: A Toyota engineer traces how a car design travels from clay models and drawings to the tools that will shape sheet metal.</description>
+<description>A car’s body begins with sketches and a clay model. The tools that will eventually shape the sheet metal have to carry that idea into the factory. A September 1970 report from a Toyota engineer follows the long chain between the two.
+
+The account describes design drawings being revised alongside clay models, until a full-size model can be reviewed and measured. The resulting master model is then divided into the parts that will need their own press tools. Toolmakers have to add information about how metal will form that the designer’s surface alone does not specify.
+
+The report gives computers and numerically controlled equipment specific jobs. A drawing machine can help record outlines, but the author notes that following a continuous line is different from finding the right path through a drawing with closely spaced lines. The report also describes tools being finished, matched, and tried out. Making the handoffs easier does not remove the need to check the result.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/clay-car-to-press-die-1970-09-05/
+Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>264</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
