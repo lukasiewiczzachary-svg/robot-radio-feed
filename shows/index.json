@@ -812,6 +812,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/c6198d67-945e-16d5-2b45-bc615e1665a8.mp3",
+     "audio_bytes": 2135605,
+     "audio_sha256": "c6198d67945e16d52b45bc615e1665a891f51be5e59cc06085e8d8eee1afcb57",
+     "event_id": "pick-pack-sort-document-feeding-1970-04-14",
+     "guid": "c6198d67-945e-16d5-2b45-bc615e1665a8",
+     "locale": "en-us",
+     "source_ids": [
+      "4a68177a8e082fec1d282718b94606e5c5ce76cb053363230926744885452caa"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf"
+    },
+    {
      "audio": "audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
      "audio_bytes": 2230064,
      "audio_sha256": "301e985adb96e2c2daccfbc34996256f46ccf713b16f5fa79770e0aabce99339",
