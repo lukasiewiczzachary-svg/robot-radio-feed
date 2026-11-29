@@ -132,7 +132,12 @@
       "Each pair of sensors straddles the position of an acceptable edge. As the bottle turns, an edge that moves too far inward or outward can change one of the sensor signals. The distance between the sensors sets the permitted amount of deviation at that point.",
       "The patent shows how that signal could operate an indicator or a reject gate. It is a proposal for gauging external shape, not proof of a production installation or a machine that detects every defect inside a bottle."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/63ae06cc-bb36-0978-5993-5637c0deb487.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T03:05:13.989918+00:00",
+      "id": "63ae06cc-bb36-0978-5993-5637c0deb487"
+    }
   },
   {
     "show": "agricultural-robotics",
