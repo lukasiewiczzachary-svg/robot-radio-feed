@@ -832,6 +832,31 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "driverless-transit",
+    "show_name": "Driverless Transit",
+    "key": "when-the-safety-driver-leaves-the-seat-2026-11-24",
+    "lang": "en",
+    "title": "When the Safety Driver Leaves the Seat",
+    "description": "Nuro, Lucid and Uber announced on November 24, 2026 that they have begun fully driverless testing on public roads in the San Francisco Bay Area, with no safety driver in the vehicle. The companies described employee rides starting soon and a possible public launch in early 2027, but no consumer ride service exists yet.",
+    "original": "2026-11-24",
+    "published": "2026-11-24",
+    "source": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads",
+    "paragraphs": [
+      "Nuro, Lucid and Uber said on November 24, 2026 that they have begun fully driverless testing on public roads in the San Francisco Bay Area. The announcement, distributed as a joint company release and also carried by Business Wire, marks a step in which the human safety driver is no longer present in the vehicle during road testing. The companies were explicit that this is a testing phase, not the start of a consumer ride-hailing service.",
+      "Under the arrangement, Nuro supplies the automated driving system that operates the vehicle, Lucid provides the vehicle itself, and Uber is positioned as the eventual partner that would connect riders to a public service through its network. Lucid supplies its Gravity vehicle for the robotaxi test program. As of this announcement, Uber's role remains forward-looking rather than active; no consumer bookings through Uber's app were described.",
+      "The initial driverless testing is confined to four cities in the South Bay area: Palo Alto, Mountain View, Los Altos and Sunnyvale. The companies said employee rides were expected to start soon, meaning rides for company personnel rather than the general public. A public launch was described as planned for the first quarter of 2027, but the release is explicit that this is a plan, not a milestone that has been reached.",
+      "The companies pointed to a broader body of work behind the announcement. Since December 2025, Nuro has said it tested Lucid Gravity vehicles on public roads in the Bay Area and in Houston, in each case with a safety driver present. Separately, the companies cited simulation testing and closed-course testing in Las Vegas as additional components of their safety case. These are three distinct evidence streams, cited by the company, rather than findings from an independent safety audit.",
+      "Analysis: the regulatory approvals named in the release are not interchangeable, and conflating them would overstate what has actually been authorized. California's Public Utilities Commission has approved a drivered pilot, in which passengers can ride with a safety operator aboard. The California DMV separately approved driverless testing, which permits testing without a human behind the wheel but does not constitute authorization for a commercial, fare-paying service. The companies did not announce clearance to run a public robotaxi service.",
+      "Analysis: the release also states that Lucid has delivered more than 100 vehicles into the program. That figure describes a cumulative production and delivery count over time. It does not indicate how many vehicles are operating driverless at any given moment, how many miles have been driven without a safety driver, or how many rides, if any, have occurred. Readers should treat it as a manufacturing milestone rather than a measure of current driverless operations.",
+      "Several details that would normally accompany a service milestone are absent from the announcement. There is no published pass-or-fail metric for the driverless testing phase, no disclosed operating hours or geofence boundaries at the driverless stage, and no indication that any member of the public has yet taken a ride. The safety claims in the release are company-reported assertions tied to the companies' own testing and simulation programs, not conclusions reached by an outside regulator or independent evaluator.",
+      "Even the phrase public roads can be easy to misread. It tells you the type of place involved in the test. It does not tell you who can book a ride. A company can take a development vehicle onto a street without offering anyone at the curb a trip. The four city names put this announcement on a real map, but they do not tell listeners that every road in each city is covered. Nor do they make the city of San Francisco itself one of the four locations named for this phase.",
+      "Consider what changes when a person is removed from the driver seat. In the earlier phase the company said there was a safety driver in the vehicle. That person was part of the conditions under which the vehicle was being tested. This announcement describes a test without that person in the vehicle. It is a meaningful change in the conditions, not a before and after report on every part of the program. The number of vehicles delivered does not show whether the conditions have been tested across the entire fleet.",
+      "The announcement also says different kinds of testing informed the decision. A closed course gives a company a place to repeat a case. A simulation gives it a different way to study performance. A public road test gives it evidence out on the road. That is an explanation of why the categories are different, not a claim that these tests cover every incident a rider might encounter. Without the detailed underlying evidence, the conclusion we can report is that the developer judged its testing ready to enter this phase."
+    ],
+    "audio": null
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "spiral-blue-forest-lidar-2025-09-29",
