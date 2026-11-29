@@ -2353,6 +2353,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/ac2d3405-982a-82a7-52cc-7b9c99c9b9c9.mp3",
+     "audio_bytes": 2602883,
+     "audio_sha256": "ac2d3405982a82a752cc7b9c99c9b9c9705324cd98c1c579920765fbf32250c3",
+     "event_id": "the-robot-cell-moving-the-largest-display-glass-2007-11-29",
+     "guid": "ac2d3405-982a-82a7-52cc-7b9c99c9b9c9",
+     "locale": "en-us",
+     "source_ids": [
+      "9a5302bb2b312f863a132fbcdd884687a79b962b2f6315d2f83ec2d25950dfe4"
+     ],
+     "source_url": "https://www.yaskawa-global.com/newsrelease/product/4945"
+    },
+    {
      "audio": "audio/3a849188-9bc5-6c8b-0f71-1cca62067453.mp3",
      "audio_bytes": 2784905,
      "audio_sha256": "3a8491889bc56c8b0f711cca620674536749067833e46ac22d3513c55845db07",
