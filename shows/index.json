@@ -1690,6 +1690,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/c2d8db59-0e91-13df-a634-c00b7862bf09.mp3",
+     "audio_bytes": 2500901,
+     "audio_sha256": "c2d8db590e9113dfa634c00b7862bf09d38cca9a9966eba1ce9e92457ab26d3a",
+     "event_id": "robot-grippers-where-the-pull-reaches-the-grip-2025-12-01",
+     "guid": "c2d8db59-0e91-13df-a634-c00b7862bf09",
+     "locale": "en-us",
+     "source_ids": [
+      "e292abe4d9ae241b71010b0c1f5b4d62fca06ba5926e8ceedd7cd00254bbd8be"
+     ],
+     "source_url": "https://news.mit.edu/2025/artificial-tendons-give-muscle-powered-robots-boost-1201"
+    },
+    {
      "audio": "audio/c61def82-9540-5814-4476-e7a37c2aa8c8.mp3",
      "audio_bytes": 3058250,
      "audio_sha256": "c61def82954058144476e7a37c2aa8c8343445f006af9bf2cdeb537714810d31",
