@@ -2517,6 +2517,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/689d5deb-344c-72c2-398e-0a884375b3f6.mp3",
+     "audio_bytes": 3314668,
+     "audio_sha256": "689d5deb344c72c2398e0a884375b3f659ff8c55f833968ef1025ad3c21eb20d",
+     "event_id": "warehouse-on-wheels-what-has-to-happen-before-a-thousand-humanoids-2026-11-12",
+     "guid": "689d5deb-344c-72c2-398e-0a884375b3f6",
+     "locale": "en-us",
+     "source_ids": [
+      "146e7bdc40359c657f23303c1a7a804ad970797d6cbdbd625d0d418c4d0a2267"
+     ],
+     "source_url": "https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/"
+    },
+    {
      "audio": "audio/107894e4-1507-8302-1cd5-7730543dcfcf.mp3",
      "audio_bytes": 3011647,
      "audio_sha256": "107894e4150783021cd57730543dcfcfc7da6768a4c4413294451a1edbb2dcfa",
