@@ -914,6 +914,29 @@
   },
   {
     "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "lifting-a-wafer-with-air-1970-08-11",
+    "lang": "en",
+    "title": "Lifting a Wafer with Air",
+    "description": "An August 1970 patent separates three jobs in wafer handling: lifting the face with moving air, steering the wafer and locating it by an edge notch.",
+    "original": "1970-08-11",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/30/f1/39/3756d44b4408ff/US3523706.pdf",
+    "paragraphs": [
+      "A patent issued August 11, 1970 describes lifting a semiconductor wafer with moving air, then using a notch on the rim to fix its orientation. The carrier avoids contact on the face; the positioning design still makes contact at the edge.",
+      "Holding a thin slice of material is one job. Turning it so that a mark on its edge ends up in a known position is another. A patent issued August 11, 1970 describes how a carrier might do both with moving air. Its intended work includes handling fragile semiconductor wafers. These are the kinds of objects whose surfaces can be marred by handling. The proposal is to keep a gap between the carrier and the broad face of the wafer, even while the carrier lifts it. Keeping that gap does not mean nothing ever touches the edge. That distinction becomes important when the design is used to find the wafer's orientation.",
+      "The lifting arrangement starts with a plate above the wafer. The two are close to each other, but they are not pressed together. The plate has openings connected to a supply of air under pressure. Air enters the space between the plate and the wafer and then flows outward along the face of the plate. In the description, the air around the other side of the wafer is comparatively still. The stream through the gap lowers the pressure on the side facing the plate. The difference in pressure draws the wafer upward while leaving it spaced from the plate. The patent describes moving the carrier once the wafer is suspended, and stopping the flow of air to release it again.",
+      "It is easy to see why the patent does not stop at lifting. A wafer that hangs below the plate can also move sideways. The inventor identifies stray currents or a jolt to the carrier as possible causes. If the wafer wanders too far from its intended position, the sideways flow between the surfaces can be disturbed, and the wafer can be released before it reaches its destination. Projections extending around the wafer help limit that motion. The description leaves routes through which the air can escape. The projections in one version also hold the plate off the surface when the carrier is first put above a wafer lying flat.",
+      "So the edge of the wafer is not ignored. It gives the design somewhere to limit motion without using the plate to clamp the face. It can also tell the carrier how far the wafer still has to turn. For the positioning example, the patent uses a circular wafer with a notch cut into its edge. A projecting part of the carrier can fit into that notch. The notch makes one position on the rim different from the rest. The air does not have to read a mark or measure the angle. It has to move the wafer until that difference in shape determines where the movement ends.",
+      "One arrangement describes separate streams for moving the wafer sideways and for turning it. The sideways movement brings the edge toward the projection. If an ordinary section of the round edge reaches the projection first, the notch has not yet arrived. The air turning the wafer can keep turning it until the notch reaches the projection and fits. The face of the wafer is still supported in a gap under the plate. The locating contact is at the edge. The design therefore uses airflow to move the part and a physical feature to define the final position.",
+      "There is also a version that combines those functions more closely. In that version one stream is introduced at an angle and away from the center. The patent describes using part of that flow for suspension, while the direction and position of the stream also make the wafer move sideways and rotate. The result it describes is still the same sequence at the edge. The wafer reaches the projection and then turns until the notch fits. These are alternative arrangements in the same grant. They are not separate inventions that would have to be installed next to one another to perform a single pickup.",
+      "The patent includes an example of how someone could control the air supply when handling the carrier by hand. Covering an opening directs the air to the carrier. Uncovering it gives the air another way out and lets the wafer be released. That example is useful because it keeps the account grounded. The invention addresses how a carrier holds and positions the wafer. It does not set out a whole automatic production line, and it does not show a measurement of how many wafers a factory could move in an hour. The proposed handling method is what the grant gives us.",
+      "The important separation is between support, movement and the final stop. A pressure difference supplies the lift. Different directions of air movement bring the wafer toward the correct place and make it turn. Finally an edge feature gives it a position that the air alone does not define. A broad face can be kept apart from a rigid plate while an edge makes the small contact that tells the mechanism where to stop. That is a more specific claim than saying that a wafer never touches anything. It is the difference between avoiding contact on the surface that needs protection and using contact where the design needs a reference."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-robot-cell",
     "show_name": "La célula robotizada",
     "key": "replaceable-mill-controls-1970-07-25",
     "lang": "es",
