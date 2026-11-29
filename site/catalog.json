@@ -1384,6 +1384,31 @@
   },
   {
     "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "keeping-newspapers-on-course-1970-05-12",
+    "lang": "en",
+    "title": "Keeping Newspapers on Course",
+    "description": "A May 1970 design lets a press operator steer a moving stream of folded newspapers by shifting the delivery roller sideways while the conveyor entrance stays fixed.",
+    "original": "1970-05-12",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf",
+    "paragraphs": [
+      "A patent issued May 12, 1970 gives press operators a way to steer a conveyor full of folded newspapers. The delivery roller moves sideways to correct drift, but the entry end continues receiving papers from the same place.",
+      "The daily paper can leave the folder in good order and still arrive at the stacker crooked. The trouble starts in the stretch of conveyor between the two. A patent issued May 12, 1970 describes a way to move the delivery end of that conveyor sideways while keeping its entry end in place. A press operator can use it to correct the line of overlapping newspapers before they make the turn to the floor above.",
+      "Picture the papers coming off the folding machine. Their folded edges run across the conveyor rather than along it, and each paper overlaps the one in front. They move in a continuous stream. The horizontal belts deliver the papers to a vertical conveyor, where wires hold them between opposing runs. The wires carry the papers around a right angle and up to stacking or handling equipment. A little sideways error at the bottom can become a much bigger problem by the time the upstairs machinery tries to take the papers.",
+      "The patent points out a nuisance peculiar to a press room. The paper is not necessarily the same load on every run. The number of pages changes with the day or the edition, and that changes the weight of the folded newspaper. The inventor says that this change can send the stream off to one side or the other. If the papers enter the vertical conveyor on the wrong line, they can climb at an angle and end up too far out of alignment to be handled. Then the trouble is no longer just at the conveyor. It can delay the printing operation.",
+      "The proposed correction takes place before the climb. Four belts run from the entry roller to the delivery roller in the drawing, although the description does not make the number of belts essential. The roller at the entry end turns freely. The roller at the delivery end is driven by a shaft. The two rollers have parallel axes, and when the machine is centered the belts travel at right angles to them. The novelty is that the driven roller can also slide left or right along its own axis.",
+      "The shaft has to keep driving the roller even when the roller slides. The drawing shows keys fitting into slots, so that the shaft and roller turn together while still allowing movement along the length of the shaft. Each belt runs between flanges on its pulley. As the driven roller slides sideways, the flanges take the delivery ends of the belts along with it. The pulley is not being tipped at an angle. Its position changes, and that changes the line the belts take as they approach the handoff.",
+      "At the other end, an aligning roller keeps the returning belts in their usual crosswise positions before they reach the entry roller. The belts therefore still meet the folder at the same place. They do not need to run along the same line on the return side that they follow on the delivery side. The return path bends around the aligning roller and a tensioning roller. A spring presses the tensioning roller against the belts. The adjustment can redirect one end of the working run without moving the feeder or sliding both ends together.",
+      "The mechanism is operated by a handwheel. A chain connects the wheel to a sprocket with a threaded center. The sprocket turns in its frame but stays in place along its axis. That lets its threads push or pull the shaft that connects to the shifting collar. The collar slides the driven roller without stopping it from turning. The drawing even provides a pointer and a reference mark, so the operator can see which side of the centered position the roller occupies.",
+      "If the stream of papers drifts left, the operator can adjust the roller to the right. Once the papers again follow the path to the vertical conveyor, the operator stops making the adjustment and leaves the roller there. If the next edition sends the stream too far the other way, the adjustment can be reversed, provided the roller still has room to move. For the six foot arrangement described in the patent, the inventor says two inches of movement to either side of center were adequate. That is a figure for that arrangement, not a promise for a conveyor of any length.",
+      "There is no automatic detector in the described handwheel arrangement. The system gives the operator a way to respond when the papers wander. It does not shuffle individual copies, change the pages, or sort them into separate streams. It corrects the path of the whole overlapping line before the receiving equipment takes it. The inventor reports that this prevented the stream from wandering beyond what the stacking machinery could handle, but does not give a count of stoppages or a production speed.",
+      "The striking detail is what stays fixed. The folder can discharge in its usual spot. The entry end of the belt stays on that line. At the other end, the handwheel lets the operator move the point of delivery enough to bring the newspapers back where they belong. On a line that works in a continuous stream, that matters more than simply making the belts turn faster. The paper needs to arrive at the right machine, facing the right way."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "chilton-temperature-testing-1970-05-12",
     "lang": "es",
