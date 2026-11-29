@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When Light Decides Which Sheet Moves On</title>
+<description>Robot Radio, October twenty, nineteen seventy. Machine Senses looks at a patent for inspecting and sorting sheet materials with photoelectric light. The show explains how a narrow beam crossing a moving web at a shallow angle can tell a normal weave hole apart from a real flaw, so a sorting line knows which sheet to pull.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>331</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf</link>
+<guid isPermaLink="false">a5c74b46-457f-b677-f721-6dcbbd6a5ff1</guid>
+<pubDate>Sun, 29 Nov 2026 12:27:22 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3" length="2644888" type="audio/mpeg"/>
+</item>
+<item>
 <title>Catching Light from a Moving Tube</title>
 <description>A 1970 optical reader measures moving glass tubes by pairing a timing beam with a circuit that captures and holds the useful peak in transmitted light.</description>
 <itunes:author>Robot Radio</itunes:author>

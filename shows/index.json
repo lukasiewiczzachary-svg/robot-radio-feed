@@ -655,6 +655,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3",
+     "audio_bytes": 2644888,
+     "audio_sha256": "a5c74b46457fb677f7216dcbbd6a5ff1e8469d58e0bfc94aee988d5f98261769",
+     "event_id": "machine-senses-when-light-decides-which-sheet-moves-on-1970-10-20",
+     "guid": "a5c74b46-457f-b677-f721-6dcbbd6a5ff1",
+     "locale": "en-us",
+     "source_ids": [
+      "70df713549d6671ddac6db35b0c3af33c84aa40b107a001d99cec4b02fabc356"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf"
+    },
+    {
      "audio": "audio/3e5b2397-042a-5f2f-5b9e-2819f2e37e40.mp3",
      "audio_bytes": 2556490,
      "audio_sha256": "3e5b2397042a5f2f5b9e2819f2e37e40f565c287de7079b10a91f0b2e93b62cb",
