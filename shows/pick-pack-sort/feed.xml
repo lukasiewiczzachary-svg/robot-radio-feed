@@ -12,6 +12,17 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg</url><title>Pick, Pack, Sort</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml</link></image>
 <item>
+<title>Test the Part, Not the Conveyor</title>
+<description>A 1970 patent proposes testing small electrical components at different temperatures without heating or cooling the whole conveyor.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>279</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369</link>
+<guid isPermaLink="false">301e985a-db96-e2c2-dacc-fbc34996256f</guid>
+<pubDate>Sun, 29 Nov 2026 01:52:18 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3" length="2230064" type="audio/mpeg"/>
+</item>
+<item>
 <title>Putting a Part Right Side Up</title>
 <description>A March 31, 1970 patent describes a transfer machine that checks whether a part is upside down, then aligns it for the next station.</description>
 <itunes:author>Robot Radio</itunes:author>

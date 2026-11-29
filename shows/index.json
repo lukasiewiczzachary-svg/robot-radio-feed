@@ -728,6 +728,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/301e985a-db96-e2c2-dacc-fbc34996256f.mp3",
+     "audio_bytes": 2230064,
+     "audio_sha256": "301e985adb96e2c2daccfbc34996256f46ccf713b16f5fa79770e0aabce99339",
+     "event_id": "pick-pack-sort-chilton-temperature-testing-1970-05-12",
+     "guid": "301e985a-db96-e2c2-dacc-fbc34996256f",
+     "locale": "en-us",
+     "source_ids": [
+      "d83a8e83c3f99deba2662897326e7fb4202ea701deb8a849b8137d6a7ef6dfd4"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3511369"
+    },
+    {
      "audio": "audio/dff122b4-9c17-777e-a2d5-160e1558774a.mp3",
      "audio_bytes": 1952957,
      "audio_sha256": "dff122b49c17777ea2d5160e1558774afc7f0c9fe61f5dce1f35faa28757d0a5",
