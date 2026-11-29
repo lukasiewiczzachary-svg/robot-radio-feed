@@ -1479,6 +1479,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/87cb27eb-19e7-7600-9a82-71be97f1e91b.mp3",
+     "audio_bytes": 2898589,
+     "audio_sha256": "87cb27eb19e776009a8271be97f1e91ba3ba19a6faa6b24fed5345e92b517d7b",
+     "event_id": "robotics-capital-lute-raises-twenty-million-dollars-across-two-early-rounds-2026-11-25",
+     "guid": "87cb27eb-19e7-7600-9a82-71be97f1e91b",
+     "locale": "en-us",
+     "source_ids": [
+      "e4bdee0b9ad309371708b42032958c0fe97f3e02c6df63955030031e0d5192b4"
+     ],
+     "source_url": "https://www.lute.one/news/seed/"
+    },
+    {
      "audio": "audio/afe415b3-0676-c5d0-a8ec-3dfa2e1fb4fd.mp3",
      "audio_bytes": 2343122,
      "audio_sha256": "afe415b30676c5d0a8ec3dfa2e1fb4fd173af4aec6d4a37e24809c73d266f7a7",
