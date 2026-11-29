@@ -667,7 +667,12 @@
       "The patent's drawing of a chair with moving tracks can suggest a machine that chooses its own path. That is not what the document describes. The user has controls for the movements, and the patent depicts those controls as part of the chair. The hydraulics change the frame positions; they do not read the shape of the stairs or pick a route. The motors provide power; they do not decide when it is safe to move. This is a powered mobility proposal whose mechanical parts can be repositioned by the person using it. An automated stair navigation system would be a different proposal.",
       "The useful design question is not whether a set of tracks can be attached to a chair. It is how the chair might move between two kinds of ground contact and account for a change in surface on the way. In this proposal, the large wheels, the position of the axle, and the two angled sections all play different roles. The drawing is an account of how the inventor thought those roles could fit together. It is not a claim that the design was tested against other chairs, put into use, or proven safe for particular users. What it gives us is a clear historical example of treating the transition from a floor to steps, and back to a floor, as its own engineering problem."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ace481e7-2f0b-6e9f-8794-09251ceb99cc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml",
+      "verified": "2026-11-29T06:46:14.416789+00:00",
+      "id": "ace481e7-2f0b-6e9f-8794-09251ceb99cc"
+    }
   },
   {
     "show": "machine-senses",
