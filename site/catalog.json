@@ -1166,7 +1166,12 @@
       "A separate matter addressed in the disclosure concerns what happens afterward, during the return of the sampler toward the surface. Once a volume of water is sealed inside the cylinder at depth, the fluid in that chamber is at the pressure of its surroundings when trapped. As the sampler is raised, the surrounding pressure drops, while the trapped sample does not equalize with it unless something allows it to. The specification notes this directly, observing that high differential pressures are to be expected once a sample taken at depth is brought upward. For this reason, the design includes a separate, spring-pressed check valve, described as permitting escape of high pressure liquid from the chamber. This valve is presented in the patent as independent of the purge-and-seal stroke; it belongs to the recovery phase of the device's operation rather than to the capture phase, and it is addressed as a distinct engineering problem with its own component, not folded into the piston mechanism already described.",
       "What the patent documents, then, is a set of mechanical relationships: an open condition maintained through descent, a single stroke that both purges and seals by virtue of two pistons fixed to one rod, a trigger whose role is limited to release, and a separate valve addressing a separate problem of pressure difference on the way back up. The document describes how these parts are built and connected to one another. It does not describe results obtained with any particular sampler, does not state a depth at which the device is meant to operate, and does not offer any assurance about the purity of what a flushed and sealed cylinder would in fact contain. The claims attached to the patent describe the apparatus, not its performance, and the disclosure should be read on those terms."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fbd02a9c-ff3a-0213-c87f-5a7c4634f508.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml",
+      "verified": "2026-11-29T14:53:24.184804+00:00",
+      "id": "fbd02a9c-ff3a-0213-c87f-5a7c4634f508"
+    }
   },
   {
     "show": "the-robot-cell",
