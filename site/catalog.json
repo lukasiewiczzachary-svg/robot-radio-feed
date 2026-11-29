@@ -2075,7 +2075,11 @@
       "There are limits to what can be said from this document. It describes ways the apparatus could be built and used; it is not a report from a factory that installed the design. It gives no basis here to say that a particular plant ran faster, that this was the first conveyor-tracking robot, or that later systems adopted this arrangement. The December date is the patent grant date, not a shipment, demonstration or production milestone. The document's value lies in seeing which problem the inventors chose to isolate.",
       "The practical question for anyone reading this patent is what the motion ought to be relative to. A supply fixture may sit in the same place on every cycle. A destination may travel. Giving the head a fixed routine cannot, on its own, make those two places behave alike. The patent keeps the distinction visible by making the programmed work and the conveyor displacement separate inputs. When the belt has to keep moving, the arm can still carry out the prescribed work relative to that moving space. That is the point of the proposal, and it is why the conveyor is more than a way of moving things past an otherwise ordinary arm."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c60bde30-f42b-e5d5-2915-2f51a026d106.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "id": "c60bde30-f42b-e5d5-2915-2f51a026d106"
+    }
   },
   {
     "show": "machine-senses",
