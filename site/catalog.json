@@ -1517,7 +1517,12 @@
       "Scoring is only one part of the cutting sequence. The patent starts with a sheet that has already been looked over for faults, and describes scoring across that sheet before it is broken along the lines. The pieces then move in a perpendicular direction for further scoring and breaking. A mark in the glass is therefore not the same as a finished cut. The purpose of the positioner is to set down the planned score lines at the right points in that sequence, rather than look for flaws or break the sheet itself.",
       "What the designer is after, as described in the filing, is speed married to coverage. The scoring has to happen in one movement of the beam across the sheet, in the brief span allowed before the next sheet arrives, and it has to be possible to place a score line at any point the earlier fault marking called for. Fixed strokes, summed in combination, and zones built to overlap, together give a bank of tools spread the width of a girder the ability to reach nearly any point on the glass below, all without a single tool needing to creep or hunt for its mark."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/52050af0-4f4c-67cd-0994-825eaeb7d086.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T12:23:24.609084+00:00",
+      "id": "52050af0-4f4c-67cd-0994-825eaeb7d086"
+    }
   },
   {
     "show": "machine-senses",
