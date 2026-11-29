@@ -20,7 +20,12 @@
       "There is a second distinction in the claim about cameras. The company describes camera independence for tracking the person wearing its sensors. It does not say that a robot will see the work area without cameras or that a later experiment would collect no images. A person can demonstrate an action, and a system can record a description of the motion, without either one establishing what surrounding conditions the robot would have to perceive. The press release is about the availability of that motion stream in a capture workflow, not a change to the sensors a robot needs on its own.",
       "So the net effect of this release, read carefully, is narrower than a headline might suggest. A company has described one more way to capture full body human motion without external cameras for that capture method, mapped that motion onto different bodies through retargeting, and connected the resulting data to familiar robotics software infrastructure. Attributed clearly to the company making it, this is a statement about demonstration data collection, not a statement about demonstrated robot capability. The distinction between those two things is the whole story here, and it is worth holding onto as more releases in this space continue to use the language of training data without always specifying what, precisely, has been trained."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2c475539-6d6b-969f-d0e4-735ddbf29b5a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml",
+      "verified": "2026-11-29T15:59:50.115112+00:00",
+      "id": "2c475539-6d6b-969f-d0e4-735ddbf29b5a"
+    }
   },
   {
     "show": "driver-assist-watch",
