@@ -1276,6 +1276,32 @@
     "audio": null
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-collator-remembers-a-bad-book-1970-08-25",
+    "lang": "en",
+    "title": "How a Collator Remembers a Bad Book",
+    "description": "Robot Radio archival coverage, August 25, 1970: US Patent 3,525,516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.",
+    "original": "1970-08-25",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf",
+    "paragraphs": [
+      "A patent issued August 25, 1970 describes keeping the conveyor moving while precisely tracking a defective book until it reaches a rejection point.",
+      "Patent number three million five hundred twenty five thousand five hundred sixteen was granted this day to describe a signature collating system, the kind of machine that gathers printed signatures from a row of feeders and assembles them into a complete book before it goes on to binding.",
+      "The patent opens by describing how collating lines have long worked. A series of feeders, each holding its own signature, deposits sheets in sequence onto a moving conveyor. A caliper at each feeder measures what passes through, checking for a missing sheet, an extra sheet, or some other delivery fault. In older designs, any single fault detected by any caliper stopped the whole line so an attendant could find and fix the problem by hand.",
+      "The inventors propose a different approach, one meant to keep the line running at full speed. Each feeder still gets its own caliper, but instead of halting the machine the moment a fault is caught, the fault is recorded as an electrical pulse and fed into a shift register, a chain of connected memory elements that advances one step every time the conveyor advances one station. Because the register moves in step with the physical book, the pulse representing the fault stays tied to the specific book that caused it as that book continues down the line.",
+      "When the marked book reaches a reject station positioned beyond the last feeder, the stored pulse reaches the end of the register and triggers a solenoid that kicks the imperfect book out of the delivery path. The patent is explicit that this ejection happens without any slowdown or stoppage of the conveyor. Other books on the line, undisturbed, continue straight through to binding.",
+      "This is presented as a proposed design rather than a report of results from a running installation. The document describes how the mechanism is meant to function, including gate logic and station spacing, without reporting measured production rates or field performance figures.",
+      "The patent separately addresses why calipering a finished book at the end of the line, rather than at each feeder, was found unreliable. Paper stock supplied to printers varies in thickness from sheet to sheet, and when several signatures are gathered into one book those small variations accumulate. The patent states that this cumulative thickness variation can exceed the thickness of a single signature, which means a caliper reading taken only at the end of the line cannot reliably tell a genuinely defective book from one that is simply built from thicker or thinner paper. That is the stated reason for putting a caliper at each individual feeder instead.",
+      "The design also distinguishes between a single transient fault and a pattern of repeated faults from the same feeder. One isolated malfunction signal from a given caliper results only in that one book being rejected downstream, with the conveyor continuing to run. But the patent describes a second monitoring path built from AND gates that watches for a train of malfunction signals coming from the same feeder's switch in direct succession. In the specific example given in the patent, two malfunction signals in a row from one feeder are treated as a gross malfunction, and that condition trips a relay that cuts power to the drive and stops the entire collating system, rather than simply ejecting another book.",
+      "The patent walks through two successive malfunction signals from the same detector as its worked example of how this second, stopping function operates, tying the AND gate inputs to the feeder switch itself and to the next shifting element in the register so that coincidence of the two signals produces the stop command.",
+      "Four points stand out in this filing. First, fault detection happens locally at each feeder's caliper rather than only at the end of the line. Second, the shift register's real job is to keep a bit of information attached to one specific book as that book physically moves through the system. Third, the design separates an individual transient fault, handled by quiet ejection downstream, from a pattern of repeated faults at one station, which is treated as cause to halt the machine. Fourth, it takes repeated faults from a single feeder, not just any one fault anywhere on the line, to bring the whole system to a stop.",
+      "Take two little errors arriving on the line from different places. Each feeder has its own detector, so the monitor does not have to treat those signals as a sequence of failures from one station. A separate piece of the system keeps track of repeated signals from the same switch. That distinction is the reason the machine can both reject books as they pass the outlet and stop to deal with a problem when a particular feeder keeps misbehaving. A momentary problem and a repeating one call for different responses.",
+      "The patent closes by noting that the specific components shown, the feeder type, the caliper type, and the reject mechanism, are not limiting, and that the inventive concept covers the monitoring and shift register arrangement regardless of which hardware carries it out."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Robótica agrícola",
     "key": "greenhouse-watering-circuit-1970-08-18",
