@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>A Computer for Robotic Welding</title>
+<description>A 1986 report describes software for passing welding robot programs between a workcell computer and a robot, with other routines intended to support later sensing work.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>260</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf</link>
+<guid isPermaLink="false">1ad2f169-78d4-5c2f-6389-d2740e9b387b</guid>
+<pubDate>Sun, 29 Nov 2026 03:45:48 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3" length="2083987" type="audio/mpeg"/>
+</item>
+<item>
 <title>Programming the First Cut</title>
 <description>An October 1970 research abstract shows how past tests and machine limits could guide the first rough cut on a lathe.</description>
 <itunes:author>Robot Radio</itunes:author>

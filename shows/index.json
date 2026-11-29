@@ -697,6 +697,18 @@
       "feed": "shows/orbit-workshop/feed.xml",
       "items": [
         {
+          "audio": "audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
+          "audio_bytes": 2136859,
+          "audio_sha256": "d7ef0b132a98f651dcd2b67389e288bbf1bc54d37f094fab33b9719ec89d4d5b",
+          "event_id": "orbit-workshop-nasa-crew-logistics-testbed-2024-12-10",
+          "guid": "d7ef0b13-2a98-f651-dcd2-b67389e288bb",
+          "locale": "en-us",
+          "source_ids": [
+            "5d61e0dc446795f99b41a25708852cf7f51ad033f6268f7a3298c2fb9788342e"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf"
+        },
+        {
           "audio": "audio/8b226dbe-079b-6d6c-4956-bb9ba7c5cfdc.mp3",
           "audio_bytes": 2160892,
           "audio_sha256": "8b226dbe079b6d6c4956bb9ba7c5cfdc4ab309dc297f9b3eee9468b38b699060",
@@ -1651,6 +1663,18 @@
     "the-robot-cell": {
       "feed": "shows/the-robot-cell/feed.xml",
       "items": [
+        {
+          "audio": "audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
+          "audio_bytes": 2083987,
+          "audio_sha256": "1ad2f16978d45c2f6389d2740e9b387bc8fd2717261940cddbacd3bdaa15d960",
+          "event_id": "the-robot-cell-nasa-welding-workcell-host-1986-05-08",
+          "guid": "1ad2f169-78d4-5c2f-6389-d2740e9b387b",
+          "locale": "en-us",
+          "source_ids": [
+            "8b38af97bff3451628f3a4c9521790fb55f176b1f6750ba22a9d68adf766f32d"
+          ],
+          "source_url": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf"
+        },
         {
           "audio": "audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3",
           "audio_bytes": 2037176,
