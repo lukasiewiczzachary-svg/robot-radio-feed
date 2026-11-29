@@ -710,6 +710,23 @@
     "audio": null
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "produce-traction-rollers-1970-07-07",
+    "lang": "en",
+    "title": "When Mud Gets on the Rollers",
+    "description": "A 1970 patent proposes using flexible traction rollers and graded openings to separate produce by size.",
+    "original": "1970-07-07",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129",
+    "paragraphs": [
+      "A U.S. patent issued July 7, 1970 describes a produce conveyor intended to keep working when the crop arrives with mud on it. It uses a bed of rotating rollers whose outer surfaces have flexible ribs and projections. As those parts bend in use, they can dislodge mud that might otherwise turn the rollers into smooth surfaces.",
+      "The rollers do more than move the crop forward. Their shape can guide a potato along a lane. In one grading arrangement, a potato that fits an opening between rollers can drop to a chute, while a larger one keeps moving until it reaches another opening.",
+      "The grant offers a design that can be used for conveying, removing undersized produce or grading by size. It explains the intended mechanics, not measured sorting accuracy, crop damage or performance on a working farm."
+    ],
+    "audio": null
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "mail-sack-midpoint-1970-06-02",
