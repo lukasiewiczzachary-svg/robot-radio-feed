@@ -63,6 +63,14 @@
       "articles": {
         "the-robot-cell/guiding-a-car-by-one-tire-1970-09-01": "/articles/the-robot-cell/en-gb/guiding-a-car-by-one-tire-1970-09-01/"
       }
+    },
+    {
+      "code": "en-au",
+      "label": "English (Australia)",
+      "flag": "🇦🇺",
+      "articles": {
+        "the-robot-cell/guiding-a-car-by-one-tire-1970-09-01": "/articles/the-robot-cell/en-au/guiding-a-car-by-one-tire-1970-09-01/"
+      }
     }
   ]
 }
