@@ -2615,6 +2615,33 @@
   {
     "show": "machine-senses",
     "show_name": "Machine Senses",
+    "key": "when-a-tool-sends-a-signal-you-can-feel-1970-02-24",
+    "lang": "en",
+    "title": "When a Tool Sends a Signal You Can Feel",
+    "description": "A Radio Robot episode on Machine Senses, dated February 24, 1970, examining a tactile control system for operator-guided machine tools, as described in U.S. patent 3,497,668.",
+    "original": "1970-02-24",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/f9/52/98/02b56aa19300c1/US3497668.pdf",
+    "paragraphs": [
+      "A U.S. patent granted February 24, 1970 describes giving a machine-tool operator tactile information about the tool’s interaction with a workpiece while the operator watches its position. It describes a feedback concept, not a measured production outcome.",
+      "A patent granted this day, number three million four hundred ninety seven thousand six hundred sixty eight, describes a tactile control system for a machine tool operated by a human hand. The proposed feedback is meant for the person operating the tool, not for a machine making a decision on its own. The idea concerns an ordinary civilian machine tool, the kind used to shape a workpiece on a bench, and how an operator comes to know what that tool is doing to the material it touches.",
+      "Picture the operator at the machine. He can see the tool. He can see its position against the workpiece, how far it has advanced, how much has been cut away. That part is visual, and it is available to him at a glance. But there is another quantity at work that the eye cannot easily catch, and that is the reaction force, the push back from the workpiece against the tool as material resists being removed.",
+      "The patent notes that in many such operations, the workpiece rests on the bench, or the tool's motion is governed automatically, and so the operator does not feel this pressure directly through his hands the way he might if he were holding a hand tool against solid resistance. The connection between hand and workpiece is indirect. The force is there, changing moment to moment, but it does not reach the operator's senses on its own.",
+      "So the system proposes to measure that force and hand it to the operator through touch instead of sight. Strain gages are placed on the shank of the tool itself. As the tool bends under load, however slightly, the strain in the shank changes, and that strain is proportional to the stress the tool is under. This gives a conceptual way to measure tool pressure, not by watching the workpiece, but by reading the tiny flex of the tool that is doing the cutting.",
+      "That measurement is then converted into a vibratory signal delivered to the operator, with higher frequency standing in for greater pressure. In some arrangements described in the patent, no signal is given at all until the pressure nears a critical level, at which point the vibration begins, acting as a fine warning before any failure of the tool or the operation.",
+      "Here is the distinction the patent draws out carefully. The eye, looking at the tool's position, sees where things stand at this instant, a displacement that has already happened. It does not readily sense a rate of change, the way pressure is climbing or falling as the cut proceeds. The tactile signal, by contrast, carries that rate forward in time. Rising pressure, and its speed of rise, hints at how much material will be removed as the process continues, a displacement still to come rather than one already made.",
+      "This is why the patent treats the added information as something distinct from the machine's own action. The machine simply advances the tool and cuts. The sensing system is a separate layer laid on top of that action, converting an otherwise invisible internal strain into a stimulus the operator's body can register without looking away from the task in front of him.",
+      "The document describes this general approach under the heading of quickening, a term for giving an operator immediate knowledge of the results of his own actions, so he is aware of consequences as they happen rather than afterward. By making that awareness tactile rather than visual, the system avoids asking the operator to divide his attention between the workpiece in front of him and a dial or gage elsewhere, which the patent suggests could otherwise disturb the steadiness of the work.",
+      "The patent frames this as useful for operations demanding close accuracy, where a part may be valuable and a slight overcut could not be undone. In such cases, knowing the pressure in advance of any visible displacement, through a signal felt rather than seen, offers the operator a way to anticipate and adjust before the cut goes too far.",
+      "That is the shape of the invention as described on this date, a vibratory channel added to a civilian machine tool, built from a measurement of strain at the tool shank, intended to give a working hand information that the eye, watching position alone, could not supply.",
+      "A visual position reading and a sensation tied to changing force are not different ways of giving the same measurement. Position tells the operator where the tool, or the material already moved by it, is now. The tactile signal is meant to call attention to a change in the interaction as the work is happening. That is why the grant discusses letting the operator keep looking at the job rather than having to watch a second visual reading at the same moment. It is a proposal about where information goes, and what kind of information a person has to interpret.",
+      "The grant also describes placing that measure at the tool, because the workpiece can sit on a bench and the person guiding the work may not directly feel the reaction force. The proposed signal closes that information gap. It does not make the cutting decision, say how much material has definitely been removed, or substitute for looking at the position of the work. Those are separate questions."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
     "key": "multifont-character-reading-1970-02-17",
     "lang": "en",
     "title": "When Print Uses More Than One Font",
