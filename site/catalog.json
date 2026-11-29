@@ -80,6 +80,23 @@
     }
   },
   {
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "burch-aisle-transfer-cart-1970-03-31",
+    "lang": "en",
+    "title": "A Cart That Changes Aisles",
+    "description": "A 1970 warehouse patent describes a transfer cart that carries a load-handling stacker from aisle to aisle.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/f4/1d/58/f10dd132067e2b/US3503530.pdf",
+    "paragraphs": [
+      "A U.S. patent issued March 31, 1970 describes a warehouse system in which one vehicle carries another between storage aisles. The stacker travels between the racks, lifts a load to the selected height and moves it into a bin. The transfer cart travels across aisle entrances and carries the stacker to the selected aisle.",
+      "The drawings show rails on the cart meeting the warehouse rails at the entrance. That handoff lets the stacker enter an aisle without turning across the warehouse. The cart also has receiving stations where the stacker can pick up or deposit loads. The patent describes an operator starting programmed commands from a console.",
+      "Clark Equipment’s design gives the two vehicles separate roles: one reaches between the racks, while the other moves across them. The stacker can also use a load station at an aisle end without the cart. The grant records an arrangement for sharing it across aisles, not a measured result from an operating warehouse."
+    ],
+    "audio": null
+  },
+  {
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "ioffe-artificial-arm-1970-01-27",
