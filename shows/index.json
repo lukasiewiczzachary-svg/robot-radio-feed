@@ -1917,6 +1917,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/8407e380-eac6-fa27-a17d-a36d0c9f5746.mp3",
+     "audio_bytes": 2649695,
+     "audio_sha256": "8407e380eac6fa27a17da36d0c9f5746c96823ab6506ca42cfcff2e344c73802",
+     "event_id": "the-robot-cell-when-a-car-wash-brush-turns-back-1970-03-03",
+     "guid": "8407e380-eac6-fa27-a17d-a36d0c9f5746",
+     "locale": "en-us",
+     "source_ids": [
+      "4adc3ac47ee12fcc08e0554a5869c174d44b1021db29a3af3a70f92eb58e5db9"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/53/9d/0a/74e3d69aa3748d/US3497894.pdf"
+    },
+    {
      "audio": "audio/4b0a2712-a0ba-77df-74d2-76f34e864124.mp3",
      "audio_bytes": 2681460,
      "audio_sha256": "4b0a2712a0ba77df74d276f34e86412433fa2ca5479ad6fb19b4b6566a251159",
