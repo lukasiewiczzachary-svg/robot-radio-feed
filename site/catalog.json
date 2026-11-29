@@ -718,6 +718,30 @@
     "audio": null
   },
   {
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "when-a-two-arm-robot-family-got-a-single-arm-2017-11-29",
+    "lang": "en",
+    "title": "When a Two-Arm Robot Family Got a Single Arm",
+    "description": "Robot Radio for November 29, 2017: ABB's printed announcement previewing a single-arm addition to the existing dual-arm YuMi collaborative robot family, examined strictly through the stated specification, design, and timing claims in the release, with no safety, deployment, or performance claims added.",
+    "original": "2017-11-29",
+    "published": "2026-11-29",
+    "source": "https://resources.news.e.abb.com/attachments/published/2624/en-US/21268F9A3D92/ABB_unveils_newest_member_of_the_YuMi_family.pdf",
+    "paragraphs": [
+      "On November 29, 2017, ABB previewed a single-arm addition to its YuMi family in Tokyo. The company described a smaller machine for small-parts work and planned the official launch for the following year.",
+      "The maker ABB picked a robotics exhibition in Tokyo to preview a single arm addition to its YuMi family. It had introduced a dual arm model for small parts assembly in two thousand fifteen. The company now describes a smaller machine with one arm and says customer requests helped shape it. It is a preview, with the official launch planned for the following year.",
+      "The specifications the company gave are limited and specific. The new arm carries a listed payload of five hundred grams. Payload is a stated capacity figure, a number from a specification sheet describing what the arm is rated to carry. It is not a measurement of how far the arm reaches, not a measurement of how precisely it positions one part, and not a measurement of how fast it completes one movement. Those are separate properties entirely, and the released material does not report them for this preview. Treat the payload number as one line of a specification, not as a summary of the machine's overall capability.",
+      "the company also said the single-arm version has a smaller footprint than the dual-arm version. Footprint describes physical floor space, how much area the machine itself occupies on a line. It is not a statement about the part being handled, not a statement about workpiece size, and not a statement about how much the robot can lift. A smaller footprint is a claim about the equipment's own geometry sitting on a bench, something a plant layout drawing would show, not something a weight scale would show. Reducing the number of arms from two to one is the most direct way an engineer would expect footprint to shrink, since one arm assembly plus its mounting structure naturally takes up less bench area than two.",
+      "The release also attributes this version to customer requests. the company states that requests from customers informed the direction of this particular machine. That is a company statement about where the design idea originated, not a claim about where the robot has been installed, not a claim about how many customers asked, and not a claim about any specific production line adopting it. It explains motivation for building a single-arm variant; it does not describe deployment.",
+      "Lead-through programming is named as a feature of the new arm. Lead-through is a method of specifying motion: an operator moves the arm through the path it should repeat, and that path is recorded. It is a way of entering what movement is wanted. It is not a claim that the robot can decide which task to perform, not a claim about the robot sensing its surroundings, and not a description of an unattended capability. The term describes how a person communicates a route to the machine, nothing about the machine working independently once that route exists.",
+      "the company says this single-arm model is meant to be useful on existing production lines. That is a design intention stated by the company about where this kind of machine is meant to fit, specifically lines that already exist rather than lines built new around it. The announcement does not identify any particular line, any installed unit, any certification process, any accident record, any cycle time, or any production rate. None of those categories of information appear in the printed material, and none should be assumed from the fact that a preview occurred at a trade show.",
+      "the company stated that an official launch is expected in two thousand eighteen. That is a forward-looking date for availability, not an announcement that the single-arm model was available, sold, or installed in November two thousand seventeen. The preview in Tokyo is the public introduction of the specification and intention; the launch is described as a separate, later event. The distinction between previewing a design and launching a product is the distinction between showing what a thing is meant to be and making it something a customer can actually buy and place on a floor.",
+      "The two products can also be compared without assuming that one succeeds the other. The earlier design remains the point of comparison for weight and layout. The new one is described as a smaller option, while its stated payload is the same. From those two statements, the important headline is not that a single arm lifts more. It is that the company is offering a different arrangement for work in the same small parts category.",
+      "Put together, what the company announced in this printed release is a single-arm variant sized and specified to sit inside an existing production line's footprint, carrying a stated capacity of five hundred grams, directed by customer requests, instructable through lead-through motion recording, and intended for a two thousand eighteen launch. Nothing about reach, accuracy, speed, installation count, or field performance appears in that material, and nothing in this report should be read as supplying those missing categories."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "what-a-tendon-does-in-a-robot-hand-2016-11-29",
