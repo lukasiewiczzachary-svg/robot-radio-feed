@@ -800,6 +800,23 @@
     "audio": null
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "citrus-processing-rollers-1970-06-02",
+    "lang": "en",
+    "title": "Removing Membranes from Citrus",
+    "description": "A 1970 patent proposes using shaped rolls, moving carriers and a timed hopper to remove membranes from prepared citrus.",
+    "original": "1970-06-02",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/7d/af/60/18af25b1286847/US3515188.pdf",
+    "paragraphs": [
+      "A U.S. patent issued June 2, 1970 describes equipment for a step in citrus canning that comes after removal of the outer peel. The apparatus is intended to remove the membranes still surrounding the segments. Its drawings use tangerines as the example, not as the only fruit it could handle.",
+      "A pair of chain conveyors carries several rocking units fitted with pairs of differently shaped rolls. A hopper releases fruit when a gap between carriers narrows. A device farther along helps hold fruit against the rotating rolls so they can grip the membranes.",
+      "The grant identifies changes in fruit size and membrane hardness as problems for earlier machines. It describes how the proposed arrangement is meant to handle those differences, but it does not report comparative throughput, loss or finished-product quality."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "chilton-temperature-testing-1970-05-12",
@@ -1023,6 +1040,23 @@
       "El estudio de North American Rockwell separa los grandes objetivos de exploración del conocimiento necesario para alcanzarlos, y de ahí desciende hasta lo que un instrumento tendría que observar. El informe trata la obtención de imágenes como una observación posible entre otras, junto a técnicas que miden propiedades como la distribución de la luz en distintas longitudes de onda.",
       "Para que la lista, cada vez más extensa, siga siendo comparable, los investigadores describen una hoja de datos normalizada y un programa informático que reúne las entradas en tablas. La idea es enlazar el motivo de cada observación con la cantidad y la calidad de información que exigiría una medición útil.",
       "Este informe abarca la fase de requisitos. Deja para trabajos posteriores la evaluación y la agrupación de los instrumentos candidatos. Documenta cómo decide el equipo qué sería una observación útil, no los resultados de una prueba instrumental ni de un vuelo."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "multifont-character-reading-1970-02-17",
+    "lang": "en",
+    "title": "When Print Uses More Than One Font",
+    "description": "A historical radio documentary examining the patent for multifont character recognition, granted February 17, 1970, explaining how pooled electronic mask logic solved the font tolerance problem in optical reading machines.",
+    "original": "1970-02-17",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/10/ae/8d/09043468342b23/US3496542.pdf",
+    "paragraphs": [
+      "Optical character reading machines had long required separate electronic masks for each character variation they could recognize. A large printed numeral two and a small printed two were treated as fundamentally different characters, requiring additional patterns as more variants were included.",
+      "The core problem arose from scanning resolution limits. When a character is scanned, its image occupies a grid of elemental areas. At typical resolution, a single printed line spans two to five areas across its width. Designers faced an impossible choice: narrow masks that precisely match one font style but reject any variation, or broad masks that accept variation but fail to recognize thin characters. No single mask design could satisfy both requirements.",
+      "The solution uses logical OR gates to pool multiple elemental areas across the character's width. When a single elemental area or five elemental areas show ink, the OR gate produces identical output. This tolerates fonts that vary in size, style, and line thickness using one mask set where older machines required separate masks for each variation. Combined with AND gates for background negation, the design is intended to recognize more than one font with fewer masks and decision logic required."
     ],
     "audio": null
   },
