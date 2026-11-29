@@ -513,7 +513,12 @@
       "After a patrol, the robot returns to its charging point and uploads what it collected, the photos and the point cloud data, so that people on the project can review it later. This is worth being precise about. The robot is performing an observation task, a routine recording of site conditions that supports the people doing the real engineering work. It is not making engineering judgments, it is not issuing instructions to crews, and it does not take over anyone's responsibility for safety management or for the decisions that affect how work proceeds. The company describes it as supporting the people who already carry that responsibility, by giving them a more current and more complete record to look at.",
       "It is also worth separating a few terms that sound similar but are not interchangeable. The company reports more than two thousand patrols run with multiple types of general purpose robot. A patrol is a single trip through a site. That is a very different number from a count of unique robots, and it is not a measure of how much work got done or how productive a site became. More than ten site deployments over roughly a year tells you how widely the approach has spread across locations, but it does not describe what happened at any one of those sites, and it is not a safety record. None of the material released describes accuracy figures, incident rates or any outcome that would let anyone call this system safer or less safe than existing practice. What has been described is a pattern of repeated use over several years, starting from an early partnership in twenty twenty three, continuing through an agreement in twenty twenty five meant to deepen that cooperation, and extending out to multiple active construction sites in japan. That is a story about scale and persistence, about a tool being tried, refined and expanded through real site use. It is not, on its own, a story about what the robot proves regarding safety, and nothing here should be read as a claim that the robots are handling all site work or replacing the judgment of the people who manage these projects."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a3d2e625-2620-f575-6dd4-a5cb82c52bce.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml",
+      "verified": "2026-11-29T16:57:59.059203+00:00",
+      "id": "a3d2e625-2620-f575-6dd4-a5cb82c52bce"
+    }
   },
   {
     "show": "permission-to-operate",
