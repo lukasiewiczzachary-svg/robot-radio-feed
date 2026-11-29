@@ -1478,6 +1478,29 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "an-industrial-wearable-earns-an-award-2020-12-01",
+    "lang": "en",
+    "title": "An Industrial Wearable Earns an Award",
+    "description": "Frost and Sullivan recognized Sarcos Robotics for an industrial wearable still in development. The award announcement did not report a shipment.",
+    "original": "2020-12-01",
+    "published": "2020-12-01",
+    "source": "https://www.prnewswire.com/news-releases/sarcos-robotics-named-company-of-the-year-by-frost--sullivan-for-its-potential-to-set-new-standards-of-productivity-and-safety-for-industrial-workforce-of-the-future-301179287.html",
+    "paragraphs": [
+      "An award for a company developing a powered industrial suit is not the same thing as a production release. On December 1, 2020, Frost and Sullivan gave its Company of the Year award to Sarcos Robotics after looking at the North American market for dexterous robots and exoskeletons. Its announcement centered on the Guardian XO, a full-body wearable machine for industrial work. The release referred to an alpha version already unveiled and said commercial availability was expected in 2021. It did not say the suit was shipping.",
+      "An exoskeleton is a different proposition from a robot that can work its way through a fixed series of movements without a person. The person wearing the suit is still there: seeing what needs to be moved, deciding where it should go, and doing the parts of the job that call for judgment. The powered equipment is intended to assist the physical work. In civilian factories and warehouses, that distinction is why the concept attracts attention. Some tasks change from one object or position to the next. The appeal is assistance that can go with the person when the task itself is not fixed.",
+      "Frost and Sullivan, which gave the award, described a battery-powered machine and promoted its potential to support physically demanding work. The research firm's announcement is evidence of what it recognized and what it expected. It is not a side-by-side study of workplaces with and without the suit. A reader weighing the story should separate the qualities highlighted by the award from evidence that those qualities held up during a real shift. That distinction matters more than any individual claim in an award announcement.",
+      "Consider two different questions a warehouse manager might ask. First, can the wearable help a person with the specific movement required at a station? Second, does its use improve the whole process once the person has to walk, stop, set down one object, adjust position, and start again? A single movement and a complete job are different units of work. An advantage in one could matter a great deal or very little to the other. The announcement points to the kinds of places where such questions might be worth testing; it does not answer those questions.",
+      "The same caution applies to injury claims. Reducing the effort associated with a movement and reducing injuries across a workforce are not interchangeable outcomes. A serious evaluation of the latter would need to consider how long people use the equipment, which jobs they do with it, what other changes happened at the same time, and what was recorded. Describing that evidence is not advice about how to use the device. It is a way to recognize why a design aspiration, a favorable review, and a measured change at work should be reported separately.",
+      "Facility teams would also have practical questions that an award cannot resolve. Who would maintain a suit between shifts? What is the procedure when a unit is unavailable? How do workers and supervisors find out when the equipment is appropriate to a job and when an existing aid is more suitable? The answers would depend on the task and the workplace. At this stage, they are sensible questions to bring to a pilot discussion, not claims about the device or its performance. The award does not name an operating site that supplies those answers.",
+      "The timeline offers a useful way to read the news. An alpha signals a development phase. A commercial forecast describes what the issuer expects will happen later. Actual delivery would be another event, as would a report from a facility about using the equipment through ordinary work. None of those steps can safely be inferred from the step before it. In this case the release records an award and discusses a direction for a product. The projected availability is worth recording, but it remains a projection as of this date.",
+      "The bigger point is not whether a wearable suit is more impressive on paper than conventional material handling equipment. It is which kind of assistance fits work that a person still has to direct. For a job repeated the same way all day, a fixture may address the problem directly. For a varied job, the question may be whether help can follow the person without creating a new burden elsewhere. Today's announcement raises that question clearly, but leaves the answer to later evidence. It recognizes a company pursuing one option. It does not by itself tell a factory or warehouse which option has proved best."
+    ],
+    "audio": null
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "buying-a-ride-to-the-moon-2018-11-29",
