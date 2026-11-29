@@ -20,7 +20,12 @@
       "The most concrete proposal for that test is a mechanism EngineAI calls CoRun. In the company’s description, a second team has to independently reproduce an existing result on physical hardware and deliver an incremental contribution that can be verified before the pair counts as a collaboration unit. That is a higher bar than watching the original team give a demonstration. The announcement sets out a definition, not a list of verified reproductions. Useful follow-up evidence would show what another team ran, which robot it used and which part actually improved. Those details would help distinguish the success of a particular set-up from a method others can adopt.",
       "Put those pieces together and the conference announcement is more than a pair of model names, but less than a demonstration that anyone can already use both models in a new setting. Awaken-HI is the bid to connect instructions with coordinated movement, and EngineAI-BFM is the bid to make more of that behaviour transferable. The access plans and the proposed reproduction mechanism provide ways to test those ideas if they materialise. On November 29 the useful dividing line is clear: the company has disclosed what it is trying to make reusable; an independent team still has to show what actually is."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ae3455b9-059c-f805-3db8-932591ab6196.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml",
+      "verified": "2026-11-29T13:18:33.848447+00:00",
+      "id": "ae3455b9-059c-f805-3db8-932591ab6196"
+    }
   },
   {
     "show": "the-robot-cell",
