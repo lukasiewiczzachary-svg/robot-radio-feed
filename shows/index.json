@@ -1078,6 +1078,18 @@
    "feed": "shows/recovery-machines/feed.xml",
    "items": [
     {
+     "audio": "audio/ace481e7-2f0b-6e9f-8794-09251ceb99cc.mp3",
+     "audio_bytes": 2605182,
+     "audio_sha256": "ace481e72f0b6e9f879409251ceb99cc4076b39a3e538f79a8c3e04f28a833c6",
+     "event_id": "recovery-machines-when-a-chair-switches-from-wheels-to-tracks-1970-09-22",
+     "guid": "ace481e7-2f0b-6e9f-8794-09251ceb99cc",
+     "locale": "en-us",
+     "source_ids": [
+      "c5309a680a9510530a8de0419b70d3953be3ce915cf5a8ad6bd34f02d44e95cf"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/fd/39/6f/063101d52238ee/US3529688.pdf"
+    },
+    {
      "audio": "audio/041e15d7-e9a0-4ee2-84d3-edc93aeeddbe.mp3",
      "audio_bytes": 2171340,
      "audio_sha256": "041e15d7e9a04ee284d3edc93aeeddbe6cf9a94dccd9dc69ddfe6ce38d84e9a9",
