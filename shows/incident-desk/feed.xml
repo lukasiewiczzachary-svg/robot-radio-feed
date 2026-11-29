@@ -3,7 +3,7 @@
 <channel>
 <title>Incident Desk</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/incident-desk/feed.xml</link>
-<description>Failures, recalls, and lessons from investigations</description>
+<description>Incident Desk follows failures, recalls and investigations in robotics and autonomy. We read original notices to find out what happened, which systems were affected and what the responsible organization asked operators to do. We separate the date a company first acted from the date a regulator went public, and an early account from a final finding. A software interruption, a confusing display or an unexpected handoff can tell different stories about how a failure unfolded. The point is to learn what the record establishes without speculating about injuries, causes or risks it cannot confirm.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>FDA posts a surgical robot console software recall</title>
-<description>June 4, 2025: The FDA lists a Class Two recall for a surgical robot console software version, describing a possible interrupted display and distinguishing the public posting from the manufacturer’s earlier action.</description>
+<description>On June 4, 2025, the U.S. Food and Drug Administration posted a Class II recall notice for a version of the software used in a surgical robot console. This episode examines recall Z-1905-2025. It identifies product MIRA-CAP-110 and console software version 4.0.3 and lists three units in commerce. The record gives April 23, 2025 as the date the company initiated its action. The April action and the June public posting are separate events, even though they refer to the same recall.
+
+The notice describes an interruption in displayed movement tied to timing between the controller and the robotic arm. The display is part of the operator’s view of the system, so an interruption can matter even when it is described as a software issue. The description in the record does not establish whether any particular patient was harmed. It is also not a statement that all versions of the system were affected. We stick to the product and software version that the FDA notice identifies and explain why those identifiers matter to someone checking an installed system against a recall record.
+
+The episode also explains how to read three separate pieces of a recall notice: the company’s action date, the regulator’s public posting date, and the description of the identified problem. None answers the other two questions. Keeping them apart helps explain what was known publicly at the time of the June posting, what a hospital could look up, and what cannot be concluded from the notice alone. The original FDA record is linked in this episode’s feed entry.</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>277</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -3,7 +3,7 @@
 <channel>
 <title>Warehouse on Wheels</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml</link>
-<description>AMRs, AGVs, and intralogistics</description>
+<description>Warehouse on Wheels follows the vehicles that move goods inside factories and warehouses: autonomous mobile robots, guided carts, pallet movers, cranes and stackers. We look at how they find their way, share aisles, hand off loads, reach storage racks and stop when conditions change. A patent can show how a design is supposed to work; an announced rollout can tell us what an operator plans to try. We separate both from what has actually been measured on the floor. For people who design, run or work alongside warehouse systems, this is the story of what happens between the dock and the rack.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -36,7 +36,11 @@
 </item>
 <item>
 <title>A Cart That Changes Aisles</title>
-<description>A 1970 warehouse patent describes a transfer cart that carries a load-handling stacker from aisle to aisle.</description>
+<description>One vehicle moves across a warehouse; the other moves between storage racks. A 1970 Clark Equipment patent turns that division into a practical question: how can one stacker reach several aisles without having to turn in the space in front of the racks? Its answer is a transfer cart that carries the stacker sideways between aisle entrances. Rails on the cart meet the warehouse rails when it reaches the selected aisle.
+
+We follow both machines from a load station to a rack. The stacker handles the vertical work and moves a load into the selected bin. The cart handles the cross-aisle journey and can serve as a pickup or drop-off point. The design also lets the stacker use a load station at the end of an aisle without the cart. The distinction matters: whether the cart is needed depends on where the next step in the job happens.
+
+The drawings and description show an operator entering programmed commands at a console. They describe an arrangement for sharing the stacker across several aisles, not a claimed operating speed or a measured improvement in warehouse throughput. The episode looks at the physical handoff that makes the arrangement possible and the questions the patent leaves open about running it through a full shift.</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>268</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
