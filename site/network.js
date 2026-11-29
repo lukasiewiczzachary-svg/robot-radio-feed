@@ -22,7 +22,8 @@ if(v==='article'&&!document.querySelector('meta[name=robots]')){
 const revision=a=>Date.parse((a.published||'')+'T00:00:00Z')||0;
 function discovery(rows){
  let mode=selectedMode, period=topWindow, topic=Object.hasOwn(window.RR_TOPICS,qs.get('topic'))?qs.get('topic'):'all', basis=qs.get('date')==='original'?'original':'site';
- const topics=by('story-topic'), dates=by('date-basis');
+ const topics=by('story-topic'), dates=by('date-basis'), filterBox=by('discovery-filter-toggle');
+ if(filterBox&&(period!=='all'||topic!=='all'||basis==='original'))filterBox.open=true;
  const topical={deployments:/\b(?:deployment|deploy(?:ed|s|ing)?|rollout|pilot|dispatch|despliegue|implementaci[oó]n)\b/i,fundraising:/\b(?:fundrais\w*|funding|capital raise|series [a-g]|financiaci[oó]n|levantamiento de capital)\b/i};
  function relevant(a){
   if(topic==='all')return true;
@@ -119,10 +120,19 @@ if(!picked.length){by('all-stories')?.setAttribute('hidden','');return msg('stor
 if(v==='home'||v==='news'){
  const photos=picked.filter(x=>storyPhotos[x.key]).slice(0,3);const front=[...photos,...picked.filter(x=>!photos.includes(x))].slice(0,3);
  const remaining=picked.filter(x=>!front.includes(x));const rail=el('aside',null,'desk-rail headline-list');
- rail.append(el('h2',t.latest));for(const a of remaining.slice(0,6))rail.append(makeStory(a,'headline'));
+ rail.append(el('h2',t.rail_v8));for(const a of remaining.slice(0,6))rail.append(makeStory(a,'headline'));
  const lead=el('div',null,'front-stack');lead.append(makeStory(front[0],'lead-story'));
  const second=el('div',null,'front-secondaries');for(const a of front.slice(1))second.append(makeStory(a,'secondary-story'));
- if(remaining.length)by('story-results').replaceChildren(lead,second,rail);else {by('story-results').replaceChildren(lead,second);by('story-results').classList.add('short-edition')}
+ const grid=by('story-results');
+ if(!remaining.length){
+  const lists=(await(await load('site/show-locales.json')).json())[l]||{};
+  for(const key of ['robot-foundation-models','orbit-workshop','robotics-capital','the-robot-cell','warehouse-on-wheels']){
+   const info=lists[key];if(!info)continue;
+   const row=el('article',null,'headline suggested-show'), title=el('h3');
+   title.append(link(route('shows')+'?show='+key,info.title));row.append(title,el('small',t.shows,'story-meta'));rail.append(row);
+  }
+ }
+ if(front.length===1){grid.classList.add('sparse-edition');grid.replaceChildren(lead,rail);}else grid.replaceChildren(lead,second,rail);
  discovery(picked);
 }else by('story-results').replaceChildren(...picked.map(a=>makeStory(a,'story-card')));}
 
