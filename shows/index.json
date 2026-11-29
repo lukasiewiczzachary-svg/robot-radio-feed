@@ -519,6 +519,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/f03fd9e0-8fa8-16b6-117a-6a21901084b4.mp3",
+     "audio_bytes": 2774456,
+     "audio_sha256": "f03fd9e08fa816b6117a6a21901084b49b35639a8a0dd2546681c051c69a5e9d",
+     "event_id": "humanoid-dispatch-naming-two-robots-one-bound-for-space-2012-11-29",
+     "guid": "f03fd9e0-8fa8-16b6-117a-6a21901084b4",
+     "locale": "en-us",
+     "source_ids": [
+      "5ed86a3ab6041e40bc8c0a5b1d6b90232c2bb531b5edcf02b0d420c2433ff10f"
+     ],
+     "source_url": "https://www.dentsu.co.jp/news/release/pdf-cms/2012119-1129.pdf"
+    },
+    {
      "audio": "audio/e3563855-e638-cbaf-4529-67ade25f1d0a.mp3",
      "audio_bytes": 1960062,
      "audio_sha256": "e3563855e638cbaf452967ade25f1d0ae854925ecfea86e3a2a22595a19ea86a",
