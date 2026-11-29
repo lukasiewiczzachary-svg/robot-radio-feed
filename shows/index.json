@@ -2427,6 +2427,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/c60bde30-f42b-e5d5-2915-2f51a026d106.mp3",
+     "audio_bytes": 2736839,
+     "audio_sha256": "c60bde30f42be5d529152f51a026d106929e413cd442576f0bdc86c6d5643eae",
+     "event_id": "the-robot-cell-work-head-automatic-motions-controls-us3543910-1970-12-01",
+     "guid": "c60bde30-f42b-e5d5-2915-2f51a026d106",
+     "locale": "en-us",
+     "source_ids": [
+      "1115adcd8a871e02b0ce764f6131efdea4beeddf84833632be7d48aec1d9e410"
+     ],
+     "source_url": "https://georgedevol.com/patents/3543910_-_1968_-_Work-Head_Automatic_Motions_Controls.pdf"
+    },
+    {
      "audio": "audio/ac2d3405-982a-82a7-52cc-7b9c99c9b9c9.mp3",
      "audio_bytes": 2602883,
      "audio_sha256": "ac2d3405982a82a752cc7b9c99c9b9c9705324cd98c1c579920765fbf32250c3",

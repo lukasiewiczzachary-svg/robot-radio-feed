@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Arm Had to Follow the Conveyor</title>
+<description>A 1970 patent described how a robot could repeat a programmed job even as a straight conveyor moved the destination. The key was keeping the belt's travel separate from the movement already programmed into the arm.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>342</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://georgedevol.com/patents/3543910_-_1968_-_Work-Head_Automatic_Motions_Controls.pdf</link>
+<guid isPermaLink="false">c60bde30-f42b-e5d5-2915-2f51a026d106</guid>
+<pubDate>Tue, 01 Dec 1970 00:00:00 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c60bde30-f42b-e5d5-2915-2f51a026d106.mp3" length="2736839" type="audio/mpeg"/>
+</item>
+<item>
 <title>Moving the Largest Display Glass</title>
 <description>Yaskawa unveils MOTOMAN-CDL3000D, a dual-arm robot built to move tenth-generation LCD glass sheets measuring 2850 by 3050 millimeters.</description>
 <itunes:author>Robot Radio</itunes:author>
