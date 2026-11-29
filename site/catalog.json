@@ -938,7 +938,11 @@
       "There is also a practical design question. If a link between the part that pulls and the part that moves can be treated as a separate component, a designer can examine those parts on their own instead of starting with a whole new hand every time. The team sees the connector as a potential building block for different robots. That is a direction for further work, not an outcome of this comparison. A different finger geometry or duty cycle could lead to different results. The useful measure in each case would still be how much motion and force arrives at the part doing the work.",
       "For a reader comparing robot grippers, the first thing to ask after seeing a striking headline number is what the comparison was. Next ask where the measurement was taken: was it at the drive, in the linkage, or at the grip? Last ask what the test did repeatedly, and whether that resembles the intended job. Those questions put a reported improvement in context without dismissing it. The MIT result has a particularly clear comparison: a small gripper, the same basic design, and a change in the connection from the actuator to the fingers. In that experiment, the connection made a measurable difference."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c2d8db59-0e91-13df-a634-c00b7862bf09.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml",
+      "id": "c2d8db59-0e91-13df-a634-c00b7862bf09"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
