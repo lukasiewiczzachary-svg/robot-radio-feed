@@ -14,7 +14,16 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When a Construction Site Changes Between Rounds</title>
-<description>A plain language explainer on how autonomous jobsite robots build and update maps across repeated rounds, why onsite processing differs from outside connection dependent systems, and why patrol counts and deployment numbers are not the same thing as safety performance.</description>
+<description>On November 5, 2026, Kajima said it had deployed construction-site patrol robots using FieldAI technology at more than ten sites in Japan. Their job is to record conditions as construction changes, not make engineering or safety decisions.
+
+A construction company has described how it moves a patrol robot across an active site, and the detail worth sitting with is not the robot itself but what happens between one trip around the site and the next. On a first pass through an area the robot has never seen, it builds a three dimensional map from scratch. It is working blind in the sense that it has no prior picture of the space, so that first map is really a baseline, a record of where walls, equipment, stockpiles and open ground sit at that moment. Every later pass is a different kind of task. The robot is not mapping from nothing anymore. It is comparing what it sees now to what it already recorded, and updating that map where the site has changed. A pile of material that moved, a wall that went up, a trench that got filled in, all of that shows up as a difference between the old map and the new pass. That distinction between first pass mapping and later pass updating matters because a construction site is not static. Crews move things, machines get repositioned, materials arrive and get used up, and a map that was accurate on a Monday can be stale by Thursday. A system that only mapped once and never checked back in would be describing a site that no longer exists. A system that rebuilds the whole map every single time, treating every pass as if nothing was known before, would be slower and would waste the work already done. Updating is the middle path. It keeps what is still true and revises what has changed.
+
+The sensing side of this is built from two very different kinds of input working together. Cameras supply images, the kind of visual detail a person would use to recognize an object or a hazard by sight. Laser ranging supplies something cameras cannot, which is precise spatial distance, a cloud of points that tells the system exactly how far away a surface is and what shape it has. Neither one by itself is enough. Images alone can be fooled by lighting, shadows or dust. Distance points alone do not tell you what an object actually is. Combining them gives the robot both a picture of the scene and an accurate sense of the physical space it is moving through.
+
+Where this becomes genuinely different from many remote controlled or connection dependent robots is that the navigation decisions are made on the device itself, not sent out to a server somewhere and sent back as an instruction. The company frames this as deliberate, because construction sites are exactly the kind of environment where satellite positioning can be blocked by structures overhead, and where a steady outside communication link cannot be guaranteed everywhere on a large or partly enclosed site. A robot that depended on a constant outside connection to make its next move would be stuck the moment that connection dropped. Processing onboard means the robot can keep navigating and keep recording even in a dead zone for outside signals.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/when-a-construction-site-changes-between-rounds-2026-11-05/
+Original source: https://www.kajima.co.jp/news/press/202611/5m1-j.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>354</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +34,22 @@
 </item>
 <item>
 <title>How a Crane Reduces Swing</title>
-<description>A 1970 crane patent proposes timing two same-direction changes in trolley acceleration half a swing period apart to reduce the sway of a hanging load.</description>
+<description>A patent issued June 30, 1970 proposes reducing the swing of a suspended crane load by shaping the trolley’s motion. Rather than asking the driver to time a second movement, the circuit calculates when to repeat the change in acceleration.
+
+A crane operator can stop the trolley and still have work to do. The steel or timber hanging below may be swinging long after the trolley has stopped. The difficulty is not simply getting the load to the other side of the bridge. It is getting the load to settle there. A patent issued June 30, 1970 proposes a way to change how the crane starts and stops. Divide a change in motion into two parts. Then time the second one so it opposes the swing set up by the first.
+
+Start with a bridge crane. A trolley moves sideways along the bridge. It carries a lifting device, and the load hangs below it on a cable or chain. The trolley and the load are not fixed together like two parts of one rigid frame. The trolley can begin to move while the load lags behind. The support above then draws the load along. The load can pass underneath and swing to the other side. Even after that first swing it can keep going back and forth unless something takes energy out of the motion or another movement opposes it.
+
+The proposal uses the timing of that motion. Picture the load swinging from one side to the other and back again. That complete cycle is its period. Half a period puts the load at the opposite phase of the swing. If a change in trolley acceleration starts one swing, the patent calls for an equal change in the same direction half a period later. The changes are in the same direction at the trolley, but the swings they set off are timed to oppose each other. Reversing the trolley for the second change would not be the same idea.
+
+One drawing shows how that works over a longer trip. The trolley first accelerates to half its intended running speed. After a delay, it accelerates to full speed using a second step of the same kind. That sequence has not eliminated the swing during the first step. The drawing shows why the contributions from the two steps can then oppose each other rather than reinforcing each other. The patent also divides the slowing at the other end of the trip into two coordinated steps. It is using the same principle to bring the load to rest as it used to get it moving.
+
+A short move needs a different treatment. Imagine tapping the button and letting go before the timed step would normally begin. In the version for short movements, releasing the button makes the trolley start to stop. But the circuit remembers how long the button was held. The timer later calls for another short movement in the same direction, matching the first. The operator does not have to press the button a second time. Instead, the circuit uses the brief command as an instruction it can reproduce at the appropriate point in the load's swing.
+
+There is a practical question in both versions. How does the mechanism know what delay to use? A longer suspension can make the swing slower. The patent describes taking a setting from the cable drum on the winch. That setting changes the starting voltage on a capacitor. The capacitor then discharges until it reaches a value that makes a relay act. The circuit thus uses the position of the lifting gear to set a delay, rather than assuming the same wait is right for every height of the hook.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/how-a-crane-reduces-swing-1970-06-30/
+Original source: https://patentimages.storage.googleapis.com/ce/a7/54/df386277e3fed6/US3517830.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>321</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +60,20 @@
 </item>
 <item>
 <title>A Machine Against the Building Face</title>
-<description>A March 1970 patent proposes a cable-suspended cleaning machine that adjusts different tools to windows, wall panels, beams and sills.</description>
+<description>A patent issued March 3, 1970 describes a suspended machine for cleaning building façades. Its tools reach different surfaces of the building, including recessed glass and projecting beams, while a separate hoist moves it vertically.
+
+A building face may look flat from across the street. From the point of view of a cleaning tool it is a succession of different surfaces. Glass can sit back from the wall. A window sill can project out. A vertical beam can interrupt a broad panel and present faces that are turned at a different angle. A patent issued March 3, 1970 describes a suspended machine that would approach those surfaces with different tools. It is not meant merely to hang a brush beside the building. The proposal is to control the relation between the machine and the wall as the work changes.
+
+The design starts with equipment outside the machine itself. Cables are used to raise and lower the unit alongside a building. The proposed cleaning unit also relies on outside electrical power. There need not be a person aboard to perform the cleaning operations described in the patent, but that is not the same as the machine doing every part of the job by itself. The suspension equipment still moves the unit along the building. What the patent puts inside the unit is the equipment for washing, brushing, and wiping, as well as controls for changing how those tools meet the surface.
+
+Position is an important part of that system. The patent describes clamping and locating equipment that can work with vertical beams on a building. The machine can be positioned inward or outward and from side to side in relation to those beams. That is different from using the hanging cables as the only reference for where the cleaners are. The beams are also surfaces that may need to be cleaned. The machine has rotary brushes for the beams and separately driven brushes for the broader outward facing surface. One structure is involved in locating the machine and is part of what the machine is meant to clean.
+
+For the larger surfaces, the description shows brushes that move back and forth rather than just turning in place. The inventor presents that movement as a way to reach portions of a window close to its top and bottom as well as the broad face of a wall panel. The proposed machine also carries a supply of washing liquid and a way to spray it. Delivering the liquid and moving a brush over a surface are distinct actions. The wall does not have to be treated as though it were all one continuous pane of glass.
+
+The glass has its own wiping equipment. The patent describes sponges and squeegees that can be moved horizontally toward the building or away from it. Giving those parts room to move matters when a window is recessed. A tool fixed at one distance from the housing could be out of reach of the glass or pressed against a surface that sticks farther out. The description calls for shifts in tool position in response to the contour the machine encounters. A control center sends signals to powered mechanisms to make these changes. The proposal separates vertical travel along the building from adjustment toward and away from the surface.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/a-machine-against-the-building-face-1970-03-03/
+Original source: https://patentimages.storage.googleapis.com/c8/01/5c/042a1972f81f8c/US3497902.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>325</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

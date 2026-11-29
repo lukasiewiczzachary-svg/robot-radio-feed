@@ -14,7 +14,22 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Naming Two Robots, One Bound for Space</title>
-<description>On November 29, 2012, the Kibo Robot Project asked the public to name two communication robots: one intended for space and one for Earth.</description>
+<description>On November 29, 2012, the Kibo Robot Project asked the public to name two planned communication robots. One was meant for the International Space Station and the other for ground outreach and backup.
+
+The space robot described today has not been given a public name. Neither has its counterpart on the ground. The organizers invite people to suggest names for the two robots together. One is meant to travel to the International Space Station and one will stay on Earth. Both are still plans. This is a decision about what the team wants to build and where one version is meant to go. It is not a report from a robot that has already arrived in space.
+
+The pair matters because the robots start from the same proposed specifications but have different work to do. The one going to the station is intended for an experiment in communication with a crew member. The other is meant to help explain the project to people on the ground and to serve as a backup. The organizers allow for differences in color, voice, or what the machines say. Similar hardware does not mean identical roles. The naming request makes those roles visible before either robot is finished.
+
+The station setting is specific. The project is intended for the Japanese experiment module, where the organizers plan an exchange between a person and a small robot. The notice says the robot is being developed for communication using a mix of autonomous action and remote operation. It does not say every exchange will be improvised or that a person on the ground will never be involved. The experiment is a chance to ask what communication with this machine can be like. The announcement cannot tell us how well it will go.
+
+The designers are not proposing a machine the size of a crew member. The specification puts it at about thirty four centimeters high and about a kilogram in weight. It is shaped like a person, but the project is about communication, not replacing the crew. Those dimensions describe the small object in the design announced now. The organizers leave open the possibility of changes. A design specification helps you picture what the crew might meet, without telling you what the robot can do in orbit.
+
+In the published specification, the robot is meant to speak Japanese. Listening, interpreting and replying are three different parts of that job. Speech recognition concerns the words the machine hears. Language processing concerns what it can make of those words. Speech synthesis concerns the voice the person hears in return. The notice lists all three. Listing those parts does not show that a machine will understand everything an astronaut might say. It describes the equipment the team proposes to bring to the experiment.
+
+Speech is not the only thing on the list. The notice also describes motions for communication and cameras for face recognition and recording. A motion and a spoken reply can both be part of an exchange. A camera that records the encounter has a different purpose from a camera listed for recognizing faces. A recording, for example, would let people look back at what the encounter was like. The announcement sets out those roles, not a measurement of how accurately the equipment will work in the station.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/humanoid-dispatch/en/naming-two-robots-one-bound-for-space-2012-11-29/
+Original source: https://www.dentsu.co.jp/news/release/pdf-cms/2012119-1129.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>347</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +40,16 @@
 </item>
 <item>
 <title>Volvo’s Humanoid Trial Starts With Two Fixtures</title>
-<description>Volvo Cars is training a Hexagon humanoid to place components in fixtures at its Ghent plant before a planned factory pilot.</description>
+<description>Volvo Cars says it is training Hexagon Robotics’ AEON humanoid at its Ghent factory in Belgium. The first task is precise placement of components into two fixtures. It is training for a planned pilot, not yet production use.
+
+The carmaker says the team is using imitation learning, teaching the robot by showing it how a task is done. The initial assignment gives it a specific outcome to assess. Volvo has not reported a success rate for that assignment, a verified improvement in throughput or a reduction in worker strain.
+
+The robot moves on wheels rather than on feet. Volvo frames it as a possible complement to fixed automation in jobs that call for more flexibility. In later training, the carmaker expects to try harder work such as handling more than one component, moving around the production area and interacting with existing automated systems.
+
+The company plans a pilot in the first half of 2027, with the goal of putting the robots into production from the middle of that year. The useful question is whether the robot can perform repeatably as the work gets harder, not just whether it can place a component in a demonstration.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/humanoid-dispatch/en/volvo-hexagon-ghent-2026-11-26/
+Original source: https://news.cision.com/volvo-car-uk/r/volvo-cars-trains-hexagon-robotics--humanoids-for-manufacturing%2Cc4429398</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>245</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

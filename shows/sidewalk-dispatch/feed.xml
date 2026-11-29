@@ -14,7 +14,26 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Why a Delivery Robot Is Testing the Weather</title>
-<description>DoorDash is testing its compact delivery robot Dot in Salt Lake City to learn how it handles rain and snow. Its announcement describes the pilot's purpose, not its results or a commercial launch.</description>
+<description>DoorDash announced a Salt Lake City weather pilot for its delivery robot, Dot, on November 10, 2026. The company says the work will focus on rain and snow. It describes the pilot as a way to learn what the robot can handle consistently before bringing that capability to more places.
+
+Dot itself is described in the announcement as a compact, fully electric ground delivery robot built to carry goods, not passengers. DoorDash says Dot already operates on ordinary roads and sidewalks in other cities, which the company frames as the baseline the Salt Lake City pilot is meant to extend.
+
+The stated purpose of the pilot, per the announcement, is learning. DoorDash says it wants to find out what weather conditions Dot can handle consistently before any broader use is considered. That framing puts the emphasis on testing and observation rather than on a finished, proven capability.
+
+It is worth being precise about what the announcement does not say. DoorDash's release does not report that Salt Lake City customers are currently receiving paying deliveries from Dot. It does not claim reliable performance through storms, and it does not publish pilot results, performance metrics, specific sensor configurations, or the operating thresholds that would define success or failure.
+
+Separating pilot intent from engineering evidence is useful here. A pilot announcement states what a company plans to test and why. It is a different kind of statement than a technical report showing how a system actually performed once exposed to real conditions. Those two categories should not be collapsed into one.
+
+More broadly, weather pilots of this kind tend to follow a recognizable pattern in outdoor robotics generally: repeated trials across a changing environment, careful observation of what was tried and what happened, and criteria that would eventually determine whether operation continues, is adjusted, or is paused. This description is general and illustrative. It is not a claim about DoorDash's specific undisclosed methods or internal decision rules for Dot.
+
+Weather is a useful example of a problem that can sound simpler in a launch headline than it is to evaluate. A label such as rain describes a broad condition. It doesn't tell a reader whether there was a brief shower, whether the pavement stayed wet after it cleared, or whether the same route changed over several outings. These are examples of what can vary outdoors, not accounts of runs Dot completed. They explain why the word consistently is more useful here than a single claim that a robot has operated in rain.
+
+Snow makes the distinction especially visible. Consider two hypothetical walks along the same block, one before a snowfall and one after. The addresses do not move, but the parts of the path that are easy to recognize or traverse can change. Neither walk tells you how every street in the city will look on a different day. For a ground robot that shares public space, a reader would want to know what the test actually included before taking its results to be representative. The announcement does not supply that breakdown.
+
+There is also a difference between a result about the machine and a result about the service. A record of how a robot handled part of a route would be evidence about that run. A claim that a service can reliably bring orders to customers on winter evenings would cover more than that: the handoff and completion of the trip matter as well as motion along the way. DoorDash identifies Dot as a device for bringing orders to a door, but this particular release does not report a completed Salt Lake City order or a measured service outcome.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sidewalk-dispatch/en/doordash-salt-lake-weather-pilot-2026-11-10/
+Original source: https://about.doordash.com/en-us/news/salt-lake-city-dot-weather-launch</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>317</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

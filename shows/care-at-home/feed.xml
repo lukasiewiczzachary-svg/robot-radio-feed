@@ -14,7 +14,22 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A Wheelchair Route to the Gate</title>
-<description>Zurich Airport says it will test four self-driving wheelchairs over three years, initially on designated routes from its accessible airside waiting area to Dock A, with personal assistance still available.</description>
+<description>Zurich Airport announced a three-year trial of four self-driving wheelchairs on November 16, 2026. Initially the chairs are to connect the airside waiting area for passengers with reduced mobility with the gates in Dock A. Passengers can still choose personal assistance.
+
+Think about the trip from the passenger's side. A staff member first introduces the chair and explains how to use it. The rider can then travel along a designated route to the gate. If someone prefers personal assistance, the airport says that choice remains available. There is no need to assume that sitting in a chair tells the airport everything about the help a person wants. A traveler can be comfortable with the equipment and still need assistance at another point in the journey, or decide that the equipment is not the right option at all.
+
+The route is one reason the trial can be described so precisely. The airport says these chairs will operate on designated paths in passenger areas where no boarding pass, security or passport checks are required. The first connection is between the airside waiting area and gates in the first dock named in the release. A second dock is planned for a later stage. That is not a promise that the chair can take a rider from the entrance of the airport through every checkpoint. The part of the journey under trial has a specific beginning and a specific destination.
+
+An airport path is not an empty track. Other people move through the same area, sometimes with bags and carts. The airport says each chair carries thirty sensors to monitor its surroundings and can detect obstacles and brake automatically when needed. That is a description of what the equipment is designed to do, not a measured result about how often a chair will get to a gate without stopping. The airport does not give a performance rate for particular obstacles or say that automatic braking replaces the need for staff to be available.
+
+There is also an explicit way for the passenger to call for help. The chair has an emergency help button. If a rider requests assistance during the journey, staff from the airport's existing service are meant to help on site. That connection between the machine and the people around it is part of the operating plan. The chair can handle the trip on its assigned path, but it cannot answer every question a person might have about what to do next. If the rider needs help, there must still be somebody to respond.
+
+The operator presents the trial as a way to learn about two things at once. One is whether the chairs let some passengers make this part of the trip more independently. The other is whether they reduce the routine demands on the assistance team. Those are not automatically the same outcome. A chair might be useful to a passenger even if staff spend time explaining it and helping when a route does not go as expected. Conversely, fewer routine journeys for the team would be no benefit if passengers felt they no longer had a real choice about accepting personal assistance.
+
+The airport says the assistance service is provided by its staff and is free of charge to eligible passengers. The wheelchairs are meant to complement that service, not replace it. That is important context when you see a new machine on the route to a gate. The trial is not simply about whether a chair can follow a route in an airport. It is also about whether people can use the service on their own terms and whether the team can still be there when someone needs more personal support.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/a-wheelchair-route-to-the-gate-2026-11-16/
+Original source: https://newsroom.flughafen-zuerich.ch/en/zurich-airport-ltd-tests-self-driving-wheelchairs/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>339</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +40,24 @@
 </item>
 <item>
 <title>When a Drum Makes Dots</title>
-<description>A 1970 patent proposes a refreshable Braille reader whose rotating pin drum translates cells already encoded on magnetic tape into a moving surface readers can feel.</description>
+<description>A patent issued May 12, 1970 proposes making a moving Braille surface from patterns already encoded on magnetic tape. A rotating drum carries reusable sets of pins past a writing station, the reader’s fingers, and a mechanical reset.
+
+Put a finger on a raised dot and it stays raised until you turn the page. That is one reason a page of Braille can be read by touch. It is also what makes the page a piece of physical material. A recorded signal on a strip of magnetic tape does not have that surface. A device described in a patent issued May 12, 1970 tries to supply it. It makes one group of dots after another on the edge of a rotating drum and carries them under the reader's fingertips.
+
+The inventors are not merely trying to make a single character appear. They point out that a reader can feel more than one cell while moving across a line. A machine showing one cell at a time does not offer the same succession of patterns. Their proposal is to use the rim of the drum like a short moving surface. One row of pin sets goes past the reading position. Each set changes before it comes around again.
+
+A cell in the system has six positions, represented by six separate metal pins. You can think of them as two columns of three. A pin at one of those positions can stick out far enough to feel, or sit flush with the surface and leave no raised dot. In the design shown, the wheel carries thirty six sets of these pins around its edge. That does not mean a reader can touch them all at once. Only part of the drum projects through the opening in the case. The exposed portion is where successive cells can pass beneath the fingers.
+
+Start with a set of pins coming around from its previous trip. The machine has reset the pins to their outward positions. It does not have to lift the desired dots one by one as the set passes the writing station. Instead, it uses the pattern from the tape to push inward the pins that are not to appear. The pins that stay out form the cell. That is a useful detail to watch for in the drawing: the new character appears by removing some raised dots from an already reset group.
+
+The part that changes the pattern is stationary. Six electrical actuators and their links sit close to the inside of the rim. The drum brings each group of pins to them in turn. The pins move inward or outward through the rim. A ring of material inside the drum grips the pins by friction. A pin can therefore stay in the position where it was left while its group moves away from the actuators and toward the reader. There is no need to carry a separate set of coils all the way around for every cell.
+
+Follow that same group past the reading position. The exposed dots travel under the fingers. Farther around the path, a roller inside the drum pushes back out the pins that were pressed inward. The old pattern is gone. The group can now go through exactly the same mechanical cycle with a different signal from the tape. The drum is doing two jobs at once: moving a sequence of readable cells past the person, and bringing their hardware back to be reused.
+
+The tape and the drum have to agree on which cell comes next. The tape has already been encoded with the cells. It advances in steps instead of running continuously. A motor turns the drum and also drives a timing wheel through gearing. The timing wheel operates switches. Those switches are part of a circuit that coordinates reading the tape with changing the pins. It matters that these operations happen in order. A pattern set at the wrong moment would leave the wrong impression at the reading point, no matter how precisely the individual pins moved.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/when-a-drum-makes-dots-1970-05-12/
+Original source: https://patentimages.storage.googleapis.com/8e/42/a4/bdae12e84b1839/US3510967.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>309</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
