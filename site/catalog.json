@@ -1784,7 +1784,12 @@
       "What happens when the pairing is incomplete is stated plainly and without elaboration in the disclosure: the machine is not operable until coincidence is present. The language is deliberately spare. It describes an interlock in terms of its outcome, not its internal wiring beyond the valve arrangement already laid out, and not in terms of what a person ought to do about it. The patent frames this as a safeguard against a particular failure already named in its background: an operator mounting a left shoe while a template remains set for a right, a pairing that would otherwise run to completion and either ruin the upper or overstress the machine.",
       "The inventors are careful to note that the shoe application is illustrative rather than exclusive. The same logic of paired sensing and withheld operation, they write, could apply to other irregular-pattern work, generating a design on a flat panel, or guiding a blade through stacked material. The shoe is the example chosen for the roughing machine at hand, but the underlying proposal concerns any arrangement where a template steers a tool and a separate check must confirm that the template and the workpiece agree before the cycle is allowed to run."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4acc3700-ed80-8fba-a00c-887e96521ed5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "verified": "2026-11-29T14:24:33.402991+00:00",
+      "id": "4acc3700-ed80-8fba-a00c-887e96521ed5"
+    }
   },
   {
     "show": "the-automated-jobsite",
