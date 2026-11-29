@@ -999,6 +999,30 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "guiding-a-car-by-one-tire-1970-09-01",
+    "lang": "en",
+    "title": "Guiding a Car by One Tire",
+    "description": "A September 1970 vehicle conveyor puts a moving guide beside the tire, separate from the roller that pushes the vehicle forward.",
+    "original": "1970-09-01",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/9f/89/a1/fdd0f165c66b02/US3526193.pdf",
+    "paragraphs": [
+      "A patent issued September 1, 1970 describes a vehicle conveyor with one roller pushing a tire forward and a separate smooth wheel guiding it from the side. Both pieces travel with the powered chain.",
+      "A conveyor can move a car without turning on its engine. The harder part is keeping the car on the intended line without making its tires rub against a fixed rail. A patent issued September 1, 1970 describes a conveyor that divides those jobs. One roller pushes against the rear of a tire. Another wheel moves alongside the tire and takes the sideways load. The guide, like the pusher, travels with the conveyor.",
+      "The inventor is writing about places where vehicles need to pass through a series of operations without being driven. A car wash is one example. The patent also names an assembly line or a vehicular tunnel. The machine in the drawing does not pick the vehicle up or turn its steering wheel from the driver's seat. It pushes a road wheel from below and behind while the car rolls on the floor. It is a way to move the car along a prescribed path, not a system for driving it on a road.",
+      "The patent distinguishes this approach from putting a hook on the car's bumper. It describes earlier conveyors that already pushed against a tire instead of using a bumper hook. The remaining difficulty was what to do when the tire wandered sideways. A stationary guide rail could receive the side of the tire while the tire rolled forward. The inventor warns that this can rub or cut the sidewall. He also points out that a more flexible sidewall can ride up over a guide. Simply putting a fixed line of steel alongside the tire does not settle the problem he is addressing.",
+      "The forward push comes from a freely turning roller attached to a powered chain. The roller projects out from the chain far enough to meet the back of the selected tire. Small wheels supporting the roller axle run on tracks in the conveyor structure. They support the pusher while allowing its main roller to turn against the tire. As the chain moves forward, the pusher provides the force that rolls the vehicle along. The car does not have to supply power through that wheel.",
+      "Now look a short distance ahead of the pusher. The chain carries another wheel with a smooth face. It sits where the side of the tire can meet it if the tire moves toward the conveyor channel. This is the part the inventor calls the side thrust compensator. Rather than leaving the sidewall to travel along a long fixed guide, the design puts a rolling point of contact alongside the tire. That wheel is free to turn, and the patent notes that the direction it turns can depend on the size of the tire. Its job is different from the job of the roller behind the tire.",
+      "Both pieces travel in fixed relation to the chain, so the side guide stays ahead of its pusher as the pair advances. It is not a powered steering actuator. It is a moving restraint that takes the load if the sidewall comes against it. The patent argues that this arrangement can avoid some of the problems with rubbing against or climbing over a guide wall. It does not present tests across a range of tire designs or claim to measure the wear left on each tire after a run.",
+      "There is also a carefully chosen way for the system to let go. The chain follows an endless path, but it would be undesirable to drag the pusher sideways across the face of the tire as the chain loops around at the discharge end. The drawing gives the pusher a pivoted connection and a way to move down a ramp. That lowers it before it comes around the end of the conveyor. On the return side it travels back along a track near floor level, rather than requiring a deep trench along the entire conveyor. The end transitions, though, still need space for the mechanism to descend and turn.",
+      "At the pickup point, the patent shows arrangements that let a roller rise into its working path. In one arrangement a movable ramp lets a roller pass below the pickup point if the vehicle is to wait. The conveyor can keep going, but not every passing roller has to pick up a car. The description still gives an attendant a role in spacing vehicles as they enter. The invention automates the movement and restraint once a vehicle is lined up; it does not describe an unattended system that decides every spacing question by itself.",
+      "The most useful feature is the split of a seemingly simple job in two. The tire needs a force from behind to move the car forward. It may also need a force from the side to stay on line. A stationary rail tries to take that second force while the tire travels past it. The proposal puts the side contact on a wheel that travels with the push. Forward motion and sideways guidance are still separate tasks, but both are carried along by the same chain."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Recoger, embalar y clasificar",
     "key": "miniature-chip-sorter-1970-08-25",
