@@ -839,6 +839,23 @@
     }
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Pick Pack Sort",
+    "key": "document-feeding-1970-04-14",
+    "lang": "en",
+    "title": "One Sheet at a Time",
+    "description": "An April 1970 patent describes a document feeder that starts with more grip, then gradually lets go so the next sheet stays put.",
+    "original": "1970-04-14",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf",
+    "paragraphs": [
+      "A U.S. patent issued April 14, 1970 describes a mechanism for taking individual sheets, cards, letters or booklets from a stack. The example takes the bottom document and moves it edgewise across a support plate. The rollers sit below the surface rather than riding on top of the stack.",
+      "Synchronized wheels carry high-friction shoes that project through openings in the plate. Several shoes make contact together at the start, when the document needs the most pull. Shoes drop out of contact in sequence as the document advances, reducing the feeding force.",
+      "The proposed timing is meant to finish one feed before starting the next, even though the wheels keep turning. The patent explains the design and the problems it is meant to solve. It does not establish a production speed or a measured rate of double feeding."
+    ],
+    "audio": null
+  },
+  {
     "show": "recovery-machines",
     "show_name": "Máquinas para la recuperación",
     "key": "rancho-wheelchair-controls-1970-03-31",
