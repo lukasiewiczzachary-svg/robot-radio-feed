@@ -1760,6 +1760,31 @@
     "audio": null
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-a-car-wash-brush-turns-back-1970-03-03",
+    "lang": "en",
+    "title": "When a Car Wash Brush Turns Back",
+    "description": "A March 1970 patent uses the load on a car-wash brush to reverse it briefly as it meets a difficult front corner.",
+    "original": "1970-03-03",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/53/9d/0a/74e3d69aa3748d/US3497894.pdf",
+    "paragraphs": [
+      "A patent issued March 3, 1970 describes an automatic car-wash brush that reverses briefly when it meets a difficult front corner. The conveyor continues to move the car while the brush changes how it works against the surface.",
+      "The hard part of an automatic car wash is not getting a brush to spin. It is getting a spinning brush to stay in useful contact with a car whose shape changes from front to side. A patent issued March 3, 1970 describes what happens when the brush reaches a difficult corner near the front bumper. If the effort needed to turn it rises enough, the machine reverses the brush for a short time. Then it restores the original direction after an adjustable delay.",
+      "The patent starts with a car moving forward on a conveyor. A tall brush stands in its path. The brush turns about a vertical axis, and the arm that carries it can also swing sideways about a separate upright pivot. The distinction is important. The motor turns the brush itself, brushing the car. The pivot lets the whole brush assembly move across and away from the vehicle's center line. That movement lets the brush follow the outline of the front and then the side.",
+      "The machine shown has more than one brush. A pair is arranged to start near the front center and work around opposing corners, while other brushes handle more of the sides and rear. The patent follows one of those front brushes to make the problem clear. It begins with the bristles working the front surface while the conveyor keeps moving the car. The brush can swing outward as the car pushes it aside, but the arm still constrains the path it can take.",
+      "The problem becomes easier to see if the front surface has a recess or a sharp change in shape. At some points, the turning bristles can pull the brush in a direction that the arm will not let it go. The car keeps advancing, and the brush has to work harder to keep turning. The patent says different front shapes made that compromise harder, sometimes at the expense of useful contact and sometimes at the risk of damage. Simply setting the brush to avoid loading it heavily could keep it away from some of the surface it was meant to clean.",
+      "The proposed system lets the drive itself tell the machine when the brush is working harder. The brush is driven by a hydraulic motor. When the load on that motor rises at the difficult part of the front contour, its oil supply pressure can rise too. In one version a pressure responsive valve detects a sufficient rise and starts a sequence of other valve changes. The last change reverses the direction of oil flow through the motor. That sends the brush around the other way.",
+      "Changing rotation does not make the conveyor stop or pull the car back. It changes the way the bristles act where they touch the body. At the corner shown in the patent, the opposite rotation helps the brush move around the front corner and reach the side as the car continues to advance. The useful move is temporary. Once the brush has reached the side, the mechanism restores the original rotation so the brush can work along the side in the direction the designer intended.",
+      "The timing matters because sensing the load and deciding when to return are two different jobs. The pressure rise tells the machine to change direction. It does not have to remain present for the entire reversal. The patent describes ways to hold the valve in its new state for a short interval, and an adjustment lets that interval be changed. When the interval expires, the valve returns and the motor goes back to its usual rotation. The machine has reacted to contact without needing a drawing of every front bumper it might meet.",
+      "Some cars would never set off that response in the first place. The patent points out that a front shape that does not oppose the turning brush very strongly may produce too little pressure rise to trigger the valves. The brush can keep turning in its usual direction. That is what makes the idea different from planning a reversal at the same point for every car. A timer determines how long to reverse after a trigger, but it is not what decides that a reversal is needed.",
+      "The document also shows an alternative that detects the load through a twisting element in the brush support and uses a switch to start the reversal. This is another way of noticing the same physical event, not a second step required on every car. Neither version needs the brush to identify the model of the vehicle. Both use an effect of the brush meeting the surface to decide whether the drive should change what it is doing.",
+      "There are operating examples in the patent, but they are not a test across every shape of car, and the document does not establish a measured improvement in cleaning quality. Its useful lesson is narrower. The working load is valuable information, not just something for the drive to endure. A short change in direction can let the brush negotiate the part of the job for which its ordinary direction is a poor fit. The conveyor keeps moving, but the brush does not have to do the same thing at every point along the car."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "a-machine-against-the-building-face-1970-03-03",
