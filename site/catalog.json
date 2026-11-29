@@ -118,6 +118,41 @@
     }
   },
   {
+    "show": "autonomous-surface-vessels",
+    "show_name": "Autonomous Surface Vessels",
+    "key": "the-next-step-for-autonomous-ships-2026-11-23",
+    "lang": "en",
+    "title": "The Next Step for Autonomous Ships",
+    "description": "A U.S. public meeting will prepare for the December maritime safety session. The agenda offers a look at what comes next for the IMO's non-mandatory autonomous-ship code.",
+    "original": "2026-11-23",
+    "published": "2026-11-29",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23817.htm",
+    "paragraphs": [
+      "The United States is preparing for a December discussion on the standards for autonomous ships. A Department of State notice printed on November 23 schedules a public teleconference on December 8. Its purpose is to prepare for an international committee meeting in London the following week. This is a notice about preparing for a meeting. It does not say the government has adopted a new rule, that international delegates have reached a new agreement, or that any ship has received permission to operate. For a listener following autonomous vessels, the useful news is what the discussion is expected to be about.",
+      "There is a wrinkle in the notice itself. Its heading names session 111 of the International Maritime Organization’s Maritime Safety Committee. The body describes preparations for session 112, scheduled for December 14 through 18 in London. The organization’s May announcement also identifies December’s session as 112 in its roadmap for autonomous ships. The body and the roadmap are the basis for describing the upcoming meeting. Those two events should also be kept separate: the December 8 call is a United States public preparation meeting, while the later session is the international one.",
+      "One agenda item is the development of an instrument for maritime autonomous surface ships. That is not a sign that the organization is starting from zero. In May the committee adopted a non-mandatory international safety code. That code took effect in July as a non-mandatory framework for relevant cargo ships. The international organization says the new code applies to cargo ships; the non-mandatory label describes the legal status of the new code itself. Neither point tells us that a particular vessel is authorized. The May briefing stresses that other applicable mandatory instruments still apply. An instrument becoming available for use is not the same thing as mandatory international rules coming into force.",
+      "The May briefing calls its approach goal-based. In plain terms, the intended level of safety still matters if a ship gets there with a different arrangement of people and equipment. The organization says the expected level of safety, security and environmental protection is that of conventional ships. The aim is not to specify that every ship use the same equipment. It is to describe the outcomes a different design and operating arrangement should support. Different equipment does not mean a different standard of care. The point is to ask how the whole arrangement meets the objective in practice.",
+      "The examples in the May briefing make that idea concrete. The code addresses navigation, connectivity and remote operations. It also covers such matters as fire safety and search and rescue. Those are not a list of new sensors to install. They are areas the arrangement must address if functions are moved, shared or automated. For instance, relocating a task from a ship to a remote centre changes who can see what and where they can act. It gives engineers a different design question. It does not make the original obligation to handle the task disappear.",
+      "The code also makes a distinction that can get lost in the word autonomous. The organization says the master retains overall responsibility for the ship, even if the master is not aboard. It identifies the integration of remote operations centres as one of the subjects of the framework. The mere existence of a connection to shore does not, by itself, describe how a ship is safely run. Who can see information, who can take action, and how responsibility is maintained remain part of the question. None of that requires treating humans and automation as an either-or choice.",
+      "The next step on the May roadmap is to work on a framework for an experience-building phase of the non-mandatory code. The organization expected the working group to be re-established in December for that purpose. The point of an experience-building phase is different from adopting a mandatory code. The May announcement says the results of that phase and the review by the relevant subcommittees are meant to inform later development. That is a plan for learning from the use of a framework. It is not evidence that the results are already known or that the December committee has made a decision.",
+      "The roadmap also gives a sense of the distance between the present discussion and binding rules. It describes work toward a mandatory code in 2028. It expects adoption by July 2030 and entry into force at the start of 2032. Those are dates expressed as plans and expectations in May, not guarantees made in the November notice. In particular, the last date is an expected entry into force, not the beginning of the experience-building phase. Keeping the dates in their separate boxes helps avoid turning an agenda item into an announcement of law.",
+      "For now, the two original notices do different jobs. The State Department announces when the United States plans to hold its preparatory discussion. The international organization’s May briefing explains the non-mandatory code, the safety outcomes it aims at, and an expected path to gather experience before writing binding rules. Read together, they explain why the topic is on the December agenda, not how the delegates will resolve it. The concrete thing to look for after the December session is what the committee actually records about the proposed experience-building work. That result is not in the November notice."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "U.S. Department of State public meeting notice, Federal Register document 2026-23817",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23817.htm",
+        "published": "2026-11-23"
+      },
+      {
+        "title": "IMO adopts first global Code for autonomous ships",
+        "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-mass-code.aspx",
+        "published": "2026-05-22"
+      }
+    ]
+  },
+  {
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "embo-seed-2026-11-23",
