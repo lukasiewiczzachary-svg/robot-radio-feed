@@ -810,6 +810,23 @@
     "audio": null
   },
   {
+    "show": "ocean-instruments",
+    "show_name": "Ocean Instruments",
+    "key": "multi-depth-water-sampler-1970-01-13",
+    "lang": "en",
+    "title": "Closing a Bottle at Depth",
+    "description": "A 1970 patent proposes collecting several water samples on one descent by closing bottles independently at selected depths.",
+    "original": "1970-01-13",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012",
+    "paragraphs": [
+      "A U.S. patent issued January 13, 1970 describes a device that can collect more than one water sample during a descent. It carries several open-ended bottles on one holder. As the instrument descends, water can pass through bottles not yet closed.",
+      "At a selected depth an electrical mechanism releases the line holding a pair of plugs away from one bottle’s ends. A resilient connection pulls the plugs into place, trapping the water that is then inside. Other bottles can remain open until their own sampling points.",
+      "The design separates moving the instrument through the water from deciding when to retain a sample. It shows a proposed mechanism for collecting samples at preselected depths, not a demonstration of laboratory results or a claim that the device measures depth by itself."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "key": "robbyant-robot-map-memory-2026-11-27",
