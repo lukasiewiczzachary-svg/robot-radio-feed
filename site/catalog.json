@@ -218,6 +218,23 @@
   },
   {
     "show": "machine-senses",
+    "show_name": "Los sentidos de las máquinas",
+    "key": "nasa-error-correction-1977-04-15",
+    "lang": "es",
+    "title": "Cuando un robot descubre que su predicción era incorrecta",
+    "description": "Un informe de 1977 propone que los robots comparen el resultado esperado de una acción con lo que después registran sus sensores.",
+    "original": "1977-04-15",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770017890.pdf",
+    "paragraphs": [
+      "Un informe del 15 de abril de 1977 describe una forma de que un robot aprenda de la diferencia entre el resultado que espera y lo que luego registran sus sensores. El diseñador proporciona categorías de resultados para acciones conocidas y define los patrones que permiten reconocerlos. El robot puede comparar su predicción con lo que observa durante una tarea.",
+      "El informe considera útil esa comparación incluso cuando se produce el resultado esperado. Un patrón hasta entonces desconocido puede asociarse con un resultado conocido. Si lo observado no encaja con la predicción, el mismo proceso puede ayudar a detectar un error mientras el robot ejecuta un plan.",
+      "El informe describe un modelo en proceso de implementación, no un sistema ya probado en distintas operaciones reales. La propuesta es que reconocer si una acción ha funcionado puede ser la base para incorporar información y decidir qué hacer cuando aparece una discrepancia."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "nasa-error-correction-1977-04-15",
     "lang": "en",
@@ -237,6 +254,23 @@
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
       "verified": "2026-11-29T03:38:12.903645+00:00"
     }
+  },
+  {
+    "show": "remote-hands",
+    "show_name": "Manos a distancia",
+    "key": "nasa-teleoperator-hand-controller-1973-06-25",
+    "lang": "es",
+    "title": "Un mando que permite guiar el brazo con la mano",
+    "description": "Un informe de 1973 describe un prototipo de mando para dirigir un manipulador a distancia.",
+    "original": "1973-06-25",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730018692.pdf",
+    "paragraphs": [
+      "Un informe del 25 de junio de 1973 describe un prototipo de mando manual para un manipulador a distancia. Sus diseñadores buscaban que los movimientos de la mano del operador se correspondieran con el trabajo que debía realizarse en el otro extremo. Desarrollaron un mando con tres ejes dispuestos en torno a la muñeca, en lugar de situarlos por delante de la empuñadura.",
+      "El informe compara este enfoque con el uso de un interruptor para cada actuador y con el de una palanca para dirigir el extremo de la herramienta. Cada alternativa le plantea al operador una tarea distinta. Con interruptores separados, debe ordenar movimientos individuales. Una interfaz orientada a la herramienta parte del movimiento que se quiere conseguir en el otro extremo.",
+      "Los investigadores describen un prototipo, sus reglas de control y posibles aplicaciones. El informe presenta un diseño y una forma de estudiarlo. No demuestra que el mando haya volado ni que una interfaz sea la mejor para todos los trabajos."
+    ],
+    "audio": null
   },
   {
     "show": "remote-hands",
