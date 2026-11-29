@@ -1572,6 +1572,30 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-camera-that-turns-as-it-slides-1970-03-31",
+    "lang": "en",
+    "title": "A Camera That Turns as It Slides",
+    "description": "A 1970 patent describes a film camera that slides on straight tracks and swivels with an adjustable guide, enabling it to keep facing the subject while recording different viewpoints.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/4a/4c/f2/c084dceaeab06f/US3503316.pdf",
+    "paragraphs": [
+      "A patent issued March 31, 1970 sets out a camera that turns as it travels along straight tracks. An adjustable guide keeps the lens facing the center of the subject, while a screen shifts relative to the film inside the camera.",
+      "Imagine moving a camera from your left to your right while keeping it aimed at a small object on a table. If you only slide the camera sideways, its lens will start pointing past the object. You need to turn the camera a little as you go. A patent issued March 31, 1970 shows a way to couple those two motions. The camera rides on a straight track. A separate guide turns it as the carriage travels, so it can keep facing the center of the scene.",
+      "The inventors are interested in making pictures that give a sense of depth. For their design, the camera needs to record the scene from a series of viewpoints. Objects are seen from slightly different directions as the camera moves. Those differences are part of what a picture made for this purpose has to preserve. The proposal is not to move the object to several locations in turn. It is to move the camera while the center of the object remains the point the camera faces.",
+      "An older arrangement described in the patent put the camera on a fixed curved path. That path could carry it around the center of the subject. But the curve was chosen for a particular distance. If you wanted to move the subject closer or farther away, the fixed shape of the path limited what you could do. The inventors propose a straight track with an adjustable way of turning the camera. That separates the support that carries the camera from the setting that determines how it points.",
+      "Look at the base of the apparatus first. Two straight parallel tracks run along the sides. Rotating screws move the carriage along those tracks. A motor and gears turn the screws together. The camera sits on an upper plate that can rotate relative to the moving support. In other words, the carriage and the camera do not have to point in the same direction. The carriage follows the tracks. The plate allows the camera to turn on top of it.",
+      "The guiding rail is another part of the arrangement. A pin attached to the upper plate follows that rail as the carriage moves. The rail can be set at an angle. The distance the pin moves sideways relative to the carriage then changes as the carriage travels along its straight path. The pin is attached to the plate, so that sideways displacement rotates the camera. Set the guide for the required distance and the camera has a different pointing correction without needing a different pair of tracks. The operator has not been asked to steer it by looking through the lens at every step.",
+      "There is also movement inside the camera. The patent describes a screen immediately in front of the film. It has a set of narrow cylindrical lenses side by side. The screen can shift relative to the film while the camera travels. The description calls for shifting by the distance of one screen line from one end of the camera's travel to the other. That movement is synchronized with the travel of the camera. The screen mechanism is a separate job from keeping the whole camera aimed at the subject: it concerns how different views are recorded across the film.",
+      "This is what makes the order of operations matter. There is the movement of the carriage, which changes the viewpoint. There is the angle of the camera, which keeps the subject in the direction of view. There is the small shift at the film, which accompanies the change in viewpoint. Making any one of those movements does not take care of the other two. The invention puts each on its own mechanical path and coordinates them in the same apparatus.",
+      "The inventors describe portability and adjustment as reasons for the design. They say earlier equipment could be bulky and difficult to use outdoors. We can see why the guide setting would be useful if the subject is not the same distance away every time. But the document does not establish that an operator could take every kind of scene with it or give a comparison of finished photographs from a broad range of locations. The plans show the movement the camera is intended to make. They do not measure how well every picture would work.",
+      "Now follow the camera across the tracks again. The object stays where it was. The carriage moves sideways. The adjustable guide nudges the upper plate through a turn so the camera can continue looking toward the object. Inside the camera the narrow lens screen shifts by a small amount relative to the film. Nothing in this example needs a camera that recognizes the subject on its own. What matters is that a change in viewing direction has been built into a machine that is otherwise moving in a straight line. The camera moves, but the center it faces does not."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "machine-conveyor-transfer-1970-03-24",
