@@ -55,6 +55,23 @@
   },
   {
     "show": "robotics-capital",
+    "show_name": "Capital para la robótica",
+    "key": "fort-listing-disclosure-2026-11-16",
+    "lang": "es",
+    "title": "FORT Robotics crece en ventas mientras su fusión pasa a revisión pública",
+    "description": "FORT Robotics informó un alza en sus ventas de nueve meses, en tanto que la fusión propuesta y su salida a bolsa siguen sujetas a aprobaciones.",
+    "original": "2026-11-16",
+    "published": "2026-11-29",
+    "source": "https://www.fortrobotics.com/news/fort-robotics-reports-strong-2026-momentum-as-company-progresses-towards-a-public-listing-in-partnership-with-newbury-street-ii-acquisition-corp",
+    "paragraphs": [
+      "FORT Robotics registró ingresos por 12,5 millones de dólares en los primeros nueve meses de 2026, un 52,5 % más que en el mismo periodo del año anterior. La compañía y su socio en la fusión propuesta, Newbury Street II Acquisition Corp., dieron a conocer las cifras el 16 de noviembre, después de presentar públicamente la declaración de registro de la operación.",
+      "FORT comercializa tecnología para controlar y supervisar las funciones de seguridad de las máquinas. Su margen bruto declarado subió a 67,6 %, frente al 66,6 % del periodo equivalente anterior. Esas cifras retratan el desempeño del negocio durante el periodo informado; no anuncian una fusión consumada ni una cotización ya efectiva en Nasdaq.",
+      "A la fecha del anuncio, la declaración de registro aún no había sido declarada efectiva. Las empresas señalaron que el cierre todavía dependía de la aprobación de los accionistas, de que concluyera la revisión del regulador de valores, del visto bueno para cotizar en Nasdaq y de otras condiciones. Para una empresa de robótica que busca salir a bolsa, la distinción que importa es entre lo que ya ha vendido y la operación que aún le falta concretar."
+    ],
+    "audio": null
+  },
+  {
+    "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "fort-listing-disclosure-2026-11-16",
     "lang": "en",
@@ -67,6 +84,24 @@
       "FORT Robotics reported $12.5 million in revenue for the first nine months of 2026, up 52.5% from the same period a year earlier. The company and its proposed merger partner, Newbury Street II Acquisition Corp., announced the numbers on November 16, after publicly filing a registration statement for the transaction.",
       "FORT sells technology for controlling and monitoring safety functions on machines. Its reported gross margin rose to 67.6% from 66.6% in the year-earlier period. Those figures describe the business over the reported period; they do not announce a completed merger or a completed Nasdaq listing.",
       "The registration statement had not been declared effective as of the announcement. The companies said a closing still depended on shareholder approval, completion of the securities regulator’s review, Nasdaq listing approval and other conditions. The relevant distinction for a robotics company seeking a public listing is between what it has already sold and the transaction it still needs to complete."
+    ],
+    "audio": null
+  },
+  {
+    "show": "permission-to-operate",
+    "show_name": "Permiso para operar",
+    "key": "ohio-hb1034-introduced-2026-10-28",
+    "lang": "es",
+    "title": "Qué exigiría el proyecto de ley de vehículos sin conductor de Ohio",
+    "description": "Una propuesta en Ohio aborda qué harían los vehículos sin conductor tras una falla y cómo obtendrían información los servicios de emergencia.",
+    "original": "2026-10-28",
+    "published": "2026-11-29",
+    "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/",
+    "paragraphs": [
+      "Un proyecto presentado el 28 de octubre de 2026 en la Cámara de Representantes de Ohio plantea condiciones para operar vehículos totalmente autónomos en vías públicas. El Proyecto de Ley 1034 de la Cámara es una propuesta, no una ley promulgada.",
+      "Para la operación sin conductor humano, el texto presentado aborda qué debería ocurrir si el sistema de conducción automatizada falla y no puede ejecutar la tarea completa de conducción en las condiciones para las que fue previsto. Exigiría que el vehículo esté programado para alcanzar un estado orientado a reducir el riesgo de colisión.",
+      "El proyecto también propone que los fabricantes publiquen un plan de interacción para los vehículos totalmente autónomos destinados a operar sin conductor. El plan cubriría el acceso al soporte de la flota, cómo reconocer el modo autónomo y cómo retirar o remolcar el vehículo de forma segura. Los servicios de emergencia tendrían acceso a esa información dentro y fuera del vehículo, y el fabricante la publicaría en su sitio web.",
+      "La propuesta distingue entre un conductor humano presente para supervisar y asumir el control y un pasajero en un vehículo que cumple las condiciones de operación sin conductor planteadas. Este último no necesitaría licencia de conducir ni capacidad para tomar el control de inmediato. El proyecto presentado regula tanto los roles como el comportamiento del vehículo. Por sí mismo, no concede permiso para operar."
     ],
     "audio": null
   },
@@ -92,6 +127,23 @@
       "verified": "2026-11-29T00:16:31.000878+00:00",
       "id": "a23b373a-5b6d-bdba-8c92-95b4570d10b7"
     }
+  },
+  {
+    "show": "warehouse-on-wheels",
+    "show_name": "Almacenes sobre ruedas",
+    "key": "maersk-puma-network-2026-09-24",
+    "lang": "es",
+    "title": "¿Quién opera ahora los almacenes automatizados de PUMA?",
+    "description": "Maersk afirma haber asumido la operación de tres almacenes AutoStore existentes de PUMA, con planes de compartir la capacidad de Torrance a partir de 2027.",
+    "original": "2026-09-24",
+    "published": "2026-11-29",
+    "source": "https://www.maersk.com.cn/news/articles/2026/09/24/maersk-puma-expand-partnership-us-distribution-network",
+    "paragraphs": [
+      "El 24 de septiembre de 2026, Maersk informó que había comenzado a gestionar tres grandes centros de distribución de PUMA en Estados Unidos. Los almacenes se ubican en Torrance, California; Phoenix, Arizona; y Whitestown, Indiana. Los tres emplean equipos de AutoStore. El anuncio se refiere a un traspaso de operación, no a la apertura de tres almacenes nuevos.",
+      "La compañía describe un sistema que traslada los contenedores de inventario desde una cuadrícula de almacenamiento hasta los empleados en sus puestos de trabajo. Allí, el personal sigue preparando y empacando los pedidos. Maersk señala que la red abastece a tiendas, clientes mayoristas y compradores en línea.",
+      "En Torrance, Maersk indica que prevé aprovechar la capacidad disponible para atender a otras marcas a partir de 2027. El anuncio lo describe como un plan. No establece que una segunda marca ya esté despachando a través del sitio. El cambio tiene que ver con quién opera la infraestructura existente y con cómo podría compartirse esa capacidad."
+    ],
+    "audio": null
   },
   {
     "show": "warehouse-on-wheels",
@@ -166,6 +218,23 @@
   },
   {
     "show": "subsea-infrastructure-robotics",
+    "show_name": "Robótica de infraestructura submarina",
+    "key": "westinghouse-docking-1970-12-29",
+    "lang": "es",
+    "title": "Un punto de atraque para un sumergible",
+    "description": "Una patente de Westinghouse describe cómo aprovechar una estructura submarina para situar un sumergible y realizar la transferencia de una carga.",
+    "original": "1970-12-29",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3550388",
+    "paragraphs": [
+      "Una patente estadounidense de Westinghouse, concedida el 29 de diciembre de 1970, describe cómo un sumergible podría localizar una estructura en el fondo del mar y fijarse a ella. El diseño formaba parte de los trabajos en torno a una instalación costa afuera de petróleo o gas. Su finalidad era colocar el vehículo en posición para entregar o retirar una carga, y no simplemente aproximarse al lugar.",
+      "Los dibujos muestran una estructura inclinada con ranuras practicadas en su superficie y un vehículo dotado de elementos ajustables que encajan en esas ranuras. Una de las variantes muestra al vehículo acercándose a la estructura, engranando en ella y desplazándose hasta quedar situado en la parte superior. La propia estructura ayuda a orientar el vehículo respecto del punto donde se llevaría a cabo la transferencia.",
+      "La concesión remite a una solicitud relacionada que describe la instalación costa afuera en su conjunto. Ambos documentos abordan partes distintas de un mismo proyecto: lo que se asienta en el lecho marino y el modo en que un vehículo se acoplaría a ello para trabajar. Ni los dibujos ni la concesión acreditan que este sistema de atraque llegara a instalarse o a emplearse en un pozo en funcionamiento."
+    ],
+    "audio": null
+  },
+  {
+    "show": "subsea-infrastructure-robotics",
     "show_name": "Subsea Infrastructure Robotics",
     "key": "westinghouse-docking-1970-12-29",
     "lang": "en",
@@ -178,6 +247,23 @@
       "A December 29, 1970 United States patent from Westinghouse describes how a submersible could locate and secure itself on a structure beneath the sea. The design was part of work on an offshore oil or gas facility. Its purpose was to position the vehicle so it could deliver or remove a payload, not merely approach the site.",
       "The drawings show a sloping structure with recessed grooves and a vehicle with adjustable members that engage those grooves. One version shows the vehicle approaching the structure, engaging it and moving into position at the top. The structure itself helps locate the vehicle relative to the place where the transfer would take place.",
       "The grant refers to a related filing that describes the larger offshore facility. The two documents address different parts of the same project: what sits on the seabed and how a vehicle would attach to it to work. Neither the drawings nor the grant establishes that this docking arrangement was installed or used at a working well."
+    ],
+    "audio": null
+  },
+  {
+    "show": "wearable-assistance",
+    "show_name": "Asistencia corporal",
+    "key": "weight-responsive-artificial-leg-1970-12-15",
+    "lang": "es",
+    "title": "Una pierna artificial que responde a cada paso",
+    "description": "Una patente de 1970 propone emplear el peso que recae sobre el talón para modificar el margen de movimiento de la rodilla y el tobillo de una pierna artificial.",
+    "original": "1970-12-15",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3546712",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 15 de diciembre de 1970 propone una pierna artificial cuya rodilla y cuyo tobillo pueden alternar entre dos estados a medida que el usuario carga el peso sobre el talón y lo descarga. Una varilla alojada en la parte inferior de la pierna vincula lo que ocurre en el talón con lo que ocurre en la rodilla. Se trata de un diseño mecánico.",
+      "En una de las posiciones, el talón mantiene la varilla donde esta puede encajar en un alojamiento situado en la rodilla, lo que restringe el movimiento de ambas articulaciones. En la otra, el talón deja que la varilla salga de ese alojamiento, de modo que las articulaciones pueden flexionarse. Lo notable no es un nuevo tipo de motor, sino el uso del propio paso como señal.",
+      "La concesión describe un mecanismo propuesto y la forma en que se supone que funcionan sus piezas. No acredita cómo se comportó el diseño en quienes lo llevaran puesto ni en distintas condiciones de marcha."
     ],
     "audio": null
   },
@@ -205,6 +291,23 @@
   },
   {
     "show": "the-human-shift",
+    "show_name": "El turno humano",
+    "key": "fridley-orchard-workstation-1970-11-03",
+    "lang": "es",
+    "title": "Un puesto de trabajo que recorre el huerto",
+    "description": "Una patente de 1970 muestra cómo un vehículo de huerto desplaza a los operarios y traslada la fruta recogida hasta las cajas, sin seleccionar él mismo la fruta.",
+    "original": "1970-11-03",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 3 de noviembre de 1970 describe un vehículo que avanza entre dos hileras de árboles frutales. Las personas siguen recogiendo la fruta a mano. La máquina cambia la manera de alcanzarla y el destino que tiene una vez recogida.",
+      "Dos escaleras regulables sitúan a los recolectores a distintas alturas. El vehículo puede acercar o alejar esas escaleras de las hileras de árboles. A los costados, unas cintas transportadoras reciben la fruta de los operarios y la entregan a una cinta central. En la disposición propuesta, la máquina recoge las cajas por delante y las va dejando atrás a medida que avanza.",
+      "La patente plantea la distribución del huerto y la de la máquina como un mismo problema de diseño. Describe una forma mecánica de desplazar a los operarios, la fruta y las cajas a lo largo de una hilera, no un sistema que decida qué fruta recoger ni una medición independiente de la productividad."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "fridley-orchard-workstation-1970-11-03",
     "lang": "en",
@@ -224,6 +327,41 @@
       "verified": "2026-11-29T02:34:51.691372+00:00",
       "id": "cd1226f2-2df0-175a-0dc3-83b6acc9b311"
     }
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "La célula robotizada",
+    "key": "jsme-rough-turning-1970-10-05",
+    "lang": "es",
+    "title": "Programar el primer corte",
+    "description": "Un resumen de investigación de octubre de 1970 muestra cómo los ensayos previos y los límites de la máquina podían guiar el primer desbaste en un torno.",
+    "original": "1970-10-05",
+    "published": "2026-11-29",
+    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja",
+    "paragraphs": [
+      "Un plano le dice al tornero cómo debe quedar la pieza terminada, pero no le indica al torno cómo dar el primer corte de desbaste. Un resumen publicado en octubre de 1970 en la revista de la Sociedad Japonesa de Ingenieros Mecánicos describe un programa informático concebido para ayudar a tomar esa decisión en una operación concreta: el torneado longitudinal de desbaste.",
+      "Los investigadores se apoyaron en doce años de datos de ensayos. Describen cómo dividieron la decisión en rutinas más pequeñas, desde clasificar el material y comprobar qué velocidades de avance ofrece la máquina hasta considerar la carga y la potencia necesarias para efectuar el corte.",
+      "El programa busca mejorar la productividad conservando una vida útil razonable de la herramienta. Eso es distinto de limitarse a elegir la pasada más rápida posible. El resumen también describe cómo se verifica la aparición de vibración no deseada durante el corte, el llamado traqueteo, y cómo se escoge un rompevirutas.",
+      "El resumen no reporta ahorros generalizados en toda una fábrica ni un ajuste universal para el torno. Describe cómo convertir datos de ensayos y límites prácticos de la máquina en decisiones de programación para un tipo de trabajo. Supone un cambio en aquello que se programa: ya no solo adónde se desplaza la herramienta, sino cómo se eligen las condiciones de ese desplazamiento."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Los sentidos de las máquinas",
+    "key": "photoelectric-bottle-shape-1970-09-15",
+    "lang": "es",
+    "title": "Lo que la sombra de una botella puede revelar",
+    "description": "Una patente de 1970 coloca sensores de luz emparejados a ambos lados del borde previsto para comprobar la forma de una botella que gira.",
+    "original": "1970-09-15",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 15 de septiembre de 1970 describe una estación de inspección que se vale del borde de la sombra de una botella para verificar su forma. Una cinta transportadora hace avanzar los recipientes de vidrio en fila india. En la estación, una correa hace girar cada botella sobre su eje vertical mientras un haz de luz proyecta su perfil sobre un conjunto de sensores.",
+      "Cada par de sensores se sitúa a uno y otro lado de la posición que correspondería a un borde admisible. A medida que la botella gira, un borde que se desplace demasiado hacia dentro o hacia fuera puede alterar la señal de alguno de los sensores. La distancia entre los sensores fija cuánta desviación se tolera en ese punto.",
+      "La patente muestra cómo esa señal podría accionar un indicador o una compuerta de rechazo. Se trata de una propuesta para medir la forma exterior, no de la prueba de una instalación en producción ni de una máquina capaz de detectar todos los defectos del interior de una botella."
+    ],
+    "audio": null
   },
   {
     "show": "machine-senses",
@@ -249,6 +387,23 @@
   },
   {
     "show": "agricultural-robotics",
+    "show_name": "Robótica agrícola",
+    "key": "hops-picker-1970-09-08",
+    "lang": "es",
+    "title": "Una cosechadora de lúpulo que sostiene la planta",
+    "description": "Una patente de 1970 muestra cómo unos bastidores de recolección inclinados pueden sostener las plantas mientras unos dedos móviles desprenden el lúpulo.",
+    "original": "1970-09-08",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 8 de septiembre de 1970 describe una máquina que desprende el lúpulo de las plantas directamente en el campo. El diseño emplea bancadas enfrentadas de dedos de recolección en movimiento. La inclinación del bastidor ayuda a mantener la planta extendida y sostenida mientras los dedos arrancan la cosecha.",
+      "Las bancadas no son idénticas. La exterior es más estrecha que la interior, y la separación entre ambas es mayor en la parte superior que en la inferior. La máquina trata las plantas y el lúpulo desprendido como dos flujos de material distintos. Una cinta transportadora lleva el lúpulo recolectado hacia su separación y limpieza. Las plantas ya despojadas quedan en el suelo.",
+      "El diseño muestra cómo una cosechadora puede valerse de la forma y la disposición de sus piezas móviles para guiar un material flexible. La patente deja constancia de una propuesta, no de pruebas sobre rendimiento, adopción o velocidad de operación."
+    ],
+    "audio": null
+  },
+  {
+    "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "hops-picker-1970-09-08",
     "lang": "en",
@@ -270,6 +425,78 @@
     }
   },
   {
+    "show": "the-robot-cell",
+    "show_name": "La célula robotizada",
+    "key": "clay-car-to-press-die-1970-09-05",
+    "lang": "es",
+    "title": "De un coche de arcilla a una matriz de estampación",
+    "description": "5 de septiembre de 1970: un ingeniero de Toyota describe el recorrido del diseño de un automóvil, desde los modelos de arcilla y los planos hasta las herramientas que darán forma a la chapa.",
+    "original": "1970-09-05",
+    "published": "2026-11-29",
+    "source": "https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf",
+    "paragraphs": [
+      "La carrocería de un coche nace de unos bocetos y de un modelo de arcilla. Las herramientas que acabarán conformando la chapa tienen que llevar esa idea hasta la fábrica. Un informe de septiembre de 1970, firmado por un ingeniero de Toyota, sigue la larga cadena que une ambos extremos.",
+      "El relato describe cómo los planos de diseño se revisan en paralelo con los modelos de arcilla, hasta poder examinar y medir un modelo a tamaño real. El modelo maestro resultante se divide luego en las piezas que necesitarán su propia herramienta de estampación. Los matriceros han de añadir información sobre cómo se comportará el metal al conformarse, algo que la sola superficie definida por el diseñador no especifica.",
+      "El informe asigna tareas concretas a los ordenadores y a los equipos de control numérico. Una máquina de dibujo puede ayudar a registrar contornos, pero el autor advierte que seguir una línea continua no es lo mismo que encontrar el trazado correcto en un plano de líneas muy próximas entre sí. El informe también describe cómo se acaban, ajustan y prueban las herramientas. Facilitar las transiciones no suprime la necesidad de comprobar el resultado."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "miniature-chip-sorter-1970-08-25",
+    "lang": "es",
+    "title": "El clasificador que sabe esperar",
+    "description": "Un diseño de 1970 permite que un clasificador de componentes prepare la siguiente pieza sin entorpecer una prueba que ya está en curso.",
+    "original": "1970-08-25",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf",
+    "paragraphs": [
+      "Una patente concedida el 25 de agosto de 1970 describe un clasificador que somete a prueba componentes pequeños antes de enviarlos al receptáculo que les corresponde. Aborda un problema que no se resuelve con solo acelerar el brazo de transferencia: cada prueba puede llevar un tiempo distinto.",
+      "Un diseño anterior mantenía el brazo de transferencia en un ciclo fijo, que debía reservar tiempo suficiente para la prueba más larga prevista. La patente también describe problemas de una versión que apagaba y encendía el motor una y otra vez. Según el inventor, esos cortes podían interferir con las señales electrónicas de prueba y de encaminamiento.",
+      "El diseño propuesto mantiene el motor en marcha, pero dota al brazo de un embrague. Así, el brazo puede acercar una nueva pieza hasta media distancia de la plataforma de prueba y esperar allí mientras se clasifica la pieza en curso. La siguiente pieza queda más cerca cuando la plataforma vuelve a estar libre, sin llegar antes de que haya sitio para ella.",
+      "La patente describe además la posibilidad de compartir el equipo de prueba entre varias estaciones. Ambas ideas atacan el mismo problema: una parte de la máquina suele terminar antes que la otra. La patente plantea maneras de aprovechar ese tiempo, en lugar de informar cuánto ahorró una fábrica concreta."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "La célula robotizada",
+    "key": "replaceable-mill-controls-1970-07-25",
+    "lang": "es",
+    "title": "Un accionamiento de tren de laminación pensado para repararse por partes",
+    "description": "Un informe técnico de Hitachi describe unidades de control de motor normalizadas e intercambiables para trenes de laminación, algo distinto de las pruebas destinadas a reducir fallos.",
+    "original": "1970-07-25",
+    "published": "2026-11-29",
+    "source": "https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf",
+    "paragraphs": [
+      "Un tren de laminación exige de sus controles de motor algo más que precisión en la velocidad. También necesita una vía para volver a producir si esos controles fallan. En un informe técnico de julio de 1970, los autores de Hitachi trataron ambas cuestiones como problemas separados y diseñaron sus controles atendiendo a los dos.",
+      "El primer problema era reducir la probabilidad de fallos electrónicos. Los autores describieron el cuidado puesto en la calidad de los componentes y en su ensayo. El segundo problema empezaba después de un fallo. Incluso componentes bien probados pueden fallar, y una avería del control puede detener el equipo que gobierna. Los autores propusieron construir el control a partir de unidades normalizadas e intercambiables, de modo que una avería no obligara necesariamente a sustituir todo el sistema de control.",
+      "Normalizar las unidades no significaba dar a cada motor los mismos controles. El ejemplo del informe era un equipo de laminación en frío, donde los rodillos trabajan el metal y las bobinadoras manejan la banda. Los ingenieros mostraron cómo combinar las unidades de distinta forma según la tarea. Una unidad podía tener una función definida y un diseño común sin imponer cómo debía disponerse el resto del equipo.",
+      "El trabajo también comparó controles de velocidad con y sin una etapa aparte para regular la corriente del motor. Esa parte del informe se ocupaba de cómo responde el accionamiento, no de cuánto tiempo puede quedar parado un tren durante una reparación. Los autores presentaron análisis y ejemplos de los controles en funcionamiento, pero no informaron cuántas horas de parada ahorraban las unidades intercambiables ni si los trenes sostenían una producción más alta con el tiempo.",
+      "La distinción sigue haciendo que valga la pena leer el informe. Probar los componentes atiende a la probabilidad de que ocurra una avería. Diseñar el sistema con unidades reemplazables atiende a lo que afrontan las personas una vez ocurre. Ninguna de las dos cosas hace que el tren se repare solo. Lo que ofrecían los autores era una forma de convertir la avería de una parte del control en un problema menor para quienes tenían que volver a poner el equipo en marcha."
+    ],
+    "audio": null
+  },
+  {
+    "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "turner-baggage-routing-1970-07-14",
+    "lang": "es",
+    "title": "Cuando la maleta lleva escrito su destino",
+    "description": "Una patente de 1970 propone usar una etiqueta de radio para indicarle a una cinta de equipajes cuándo desviar la maleta por el ramal correcto.",
+    "original": "1970-07-14",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf",
+    "paragraphs": [
+      "Una patente estadounidense del 14 de julio de 1970 describe una forma de encaminar el equipaje una vez que las maletas de varios destinos de vuelo se han reunido sobre una misma cinta transportadora. En lugar de apoyarse en el orden en que llegan las maletas, la propuesta asigna a cada una una etiqueta capaz de responder a una consulta por radio.",
+      "Un lector asociado a un ramal de la cinta emite una interrogación. Si una maleta responde con información que corresponde a ese ramal, el equipo puede accionar un desviador y enviarla por la ruta elegida.",
+      "La idea separa tres tareas: asignar el destino, reconocerlo en el punto de clasificación y desplazar la maleta. Una lectura correcta no garantiza una transferencia exitosa, y el sistema no puede corregir por sí solo un destino mal asignado en el mostrador de facturación.",
+      "La patente describe un diseño, no una implementación en un aeropuerto concreto. Su planteamiento es que el equipaje de distintos vuelos puede compartir una misma cinta llevando consigo la información que permite al equipo volver a separar las maletas."
+    ],
+    "audio": null
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "turner-baggage-routing-1970-07-14",
@@ -284,6 +511,23 @@
       "A reader associated with a conveyor branch asks for a response. If a bag replies with information corresponding to that branch, the equipment can operate a diverter and send the bag down the selected path.",
       "The idea separates three jobs: assigning the destination, recognizing it at the sorting point and moving the bag. A correct read does not prove a successful transfer, and the system cannot independently correct a wrong destination assigned at check-in.",
       "The patent describes a design, not a deployment at a named airport. Its point is that baggage for different flights can share a conveyor while carrying information that lets the equipment separate the bags again."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Los sentidos de las máquinas",
+    "key": "mail-sack-midpoint-1970-06-02",
+    "lang": "es",
+    "title": "Cómo hallar el centro de una saca de correo en movimiento",
+    "description": "Una patente de 1970 describe el uso de un haz de luz y un contador electrónico para localizar el punto medio de las sacas de correo en movimiento.",
+    "original": "1970-06-02",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/4f/9b/5b/f0387cffc31f64/US3515254.pdf",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 2 de junio de 1970 describe un método para seguir el centro de una saca de correo sobre una cinta transportadora. Una fuente de luz y una fotocélula se enfrentan a ambos lados de la cinta. Al pasar, la saca interrumpe la luz; la interrupción y el posterior restablecimiento de la señal permiten al sistema distinguir la parte delantera de la trasera.",
+      "El diseño se vale de esas dos observaciones para estimar la posición situada a mitad de la saca en el sentido de avance. Esa posición no coincide con el centro de masa de la saca. Lo que ofrece al control de la cinta es una referencia menos sujeta a que la carga sea corta o larga que la que daría atender únicamente a su borde delantero.",
+      "La patente se ocupa de cómo localizar y seguir el centro de una carga para su clasificación. No demuestra que la fotocélula pueda leer una dirección ni elegir un destino. Tampoco la concesión acredita resultados obtenidos en una instalación postal en funcionamiento."
     ],
     "audio": null
   },
@@ -383,6 +627,40 @@
     }
   },
   {
+    "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "devol-right-side-up-1970-03-31",
+    "lang": "es",
+    "title": "Poner una pieza del lado correcto",
+    "description": "Una patente del 31 de marzo de 1970 describe una máquina de transferencia que comprueba si una pieza está boca abajo y luego la alinea para la siguiente estación.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/9f/72/e4/94682ecd3a78e2/US3503527.pdf",
+    "paragraphs": [
+      "Una pieza que llega boca abajo requiere una corrección distinta de la que está del lado correcto pero girada en la dirección equivocada. La patente de George Devol del 31 de marzo de 1970 describe un aparato de transferencia que trata ambos casos como problemas separados.",
+      "La máquina de la patente toma un objeto y lo lleva a una estación que comprueba qué cara queda hacia arriba. Si el objeto está invertido, puede hacerlo pasar por un soporte que le da la vuelta y luego volver a tomarlo. Una estación aparte se ocupa de la alineación angular, de modo que el objeto se entregue en una posición determinada.",
+      "Es una transferencia más selectiva que la de una cinta transportadora que gira todos los objetos de la misma manera. La patente describe la disposición y las decisiones que está pensada para tomar. No demuestra que pueda reconocer piezas cualesquiera, ni informa con qué frecuencia la transferencia tiene éxito, ni acredita que una fábrica la haya usado."
+    ],
+    "audio": null
+  },
+  {
+    "show": "warehouse-on-wheels",
+    "show_name": "Almacenes sobre ruedas",
+    "key": "cotton-crane-punched-card-1970-03-31",
+    "lang": "es",
+    "title": "Una grúa que lee una tarjeta perforada",
+    "description": "Una patente de 1970 describe una grúa apiladora que emplea tarjetas perforadas para almacenar una carga y retirar otra en un mismo recorrido.",
+    "original": "1970-03-31",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf",
+    "paragraphs": [
+      "Una patente del 31 de marzo de 1970 describe una grúa de almacén capaz de depositar una carga y recoger otra en un mismo viaje. El operario dicta las órdenes desde un puesto fijo mediante tarjetas perforadas. Un lector recibe la orden de almacenamiento; otro, la orden de retiro.",
+      "La grúa debe traducir cada orden en varios movimientos. Un puente recorre el almacén a lo largo, un carro se desplaza transversalmente sobre él y un polipasto lleva la horquilla hasta el nivel que corresponde. La patente describe marcas de posición codificadas y lectores que informan al controlador de dónde se encuentran esas piezas. Al comparar la posición real con la deseada, el controlador obtiene la dirección y la distancia que resta por recorrer.",
+      "Una tarjeta puede indicar la ubicación de destino, pero no confirma que la horquilla esté alineada ni que un artículo esté listo para ser transferido. La patente distingue entre el destino, la posición y las condiciones que habilitan el siguiente movimiento. Presenta un diseño para hacer ambas tareas en un solo recorrido, no la prueba de una instalación en un almacén concreto ni una mejora medida del rendimiento."
+    ],
+    "audio": null
+  },
+  {
     "show": "warehouse-on-wheels",
     "show_name": "Almacenes sobre ruedas",
     "key": "burch-aisle-transfer-cart-1970-03-31",
@@ -420,6 +698,43 @@
       "verified": "2026-11-29T01:23:40.264835+00:00",
       "id": "31d61640-a59b-3d88-9ace-9c53db17392a"
     }
+  },
+  {
+    "show": "pick-pack-sort",
+    "show_name": "Recoger, embalar y clasificar",
+    "key": "conveyor-can-transfer-1970-03-24",
+    "lang": "es",
+    "title": "Cómo una cinta transportadora pasaba las latas de costado",
+    "description": "Una patente de 1970 describe cómo un relevo entre transportadores gira las latas cilíndricas para que puedan rodar hacia la etapa siguiente.",
+    "original": "1970-03-24",
+    "published": "2026-11-29",
+    "source": "https://patents.google.com/patent/US3502195A/en",
+    "paragraphs": [
+      "Una lata que avanza con la base por delante no puede seguir rodando en esa misma disposición. En una patente concedida el 24 de marzo de 1970, William R. Benner propuso una máquina para salvar ese desfase: recibir un recipiente cilíndrico por su base, sujetarlo durante el traspaso y entregarlo de costado para que pueda rodar hacia la etapa siguiente.",
+      "El dibujo coloca un plato giratorio entre dos transportadores. El primero presenta la base cerrada del recipiente contra el plato. Un mecanismo de retención mantiene el recipiente apoyado en el plato mientras este se mueve. Unas guías lo apartan luego del plato y lo encaminan hacia el segundo transportador. Sobre esa cinta, el eje longitudinal de la lata queda atravesado respecto a la dirección de avance. Así puede rodar sobre su cara curva en lugar de seguir con la base por delante.",
+      "El diseño parte de un supuesto que no es menor: cada recipiente llega con una forma y una orientación conocidas. El mecanismo no tiene que identificar un objeto suelto, leer una etiqueta ni decidir si una lata llegó al revés. Está pensado para repetir un único traspaso físico bajo las condiciones que describe la patente. El transportador de alimentación y las guías pesan tanto en ese traspaso como el propio plato giratorio.",
+      "Esa es la lección industrial que encierra el dibujo. Donde se encuentran dos máquinas, llevar la pieza hasta allí es solo la mitad del trabajo. La máquina siguiente necesita que llegue en un estado que pueda manejar. El diseño de Benner aborda ese problema justo en la frontera entre transportadores, sin pedir a ninguna de las dos etapas que acepte la forma de mover la lata de la otra.",
+      "La solicitud se presentó el 19 de junio de 1968. El 24 de marzo de 1970 es la fecha de concesión, no la prueba de que una fábrica llevara el diseño a la práctica. La patente describe un mecanismo y el comportamiento que se espera de él; no acredita una instalación en producción ni un rendimiento medido."
+    ],
+    "audio": null
+  },
+  {
+    "show": "machine-senses",
+    "show_name": "Los sentidos de las máquinas",
+    "key": "unmanned-planetary-observations-1970-03-11",
+    "lang": "es",
+    "title": "Antes de que una nave elija sus sensores",
+    "description": "Un informe de marzo de 1970 para la NASA parte de las observaciones que una misión no tripulada necesitaría antes de escoger sus instrumentos.",
+    "original": "1970-03-11",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf",
+    "paragraphs": [
+      "Un informe de contratista fechado el 11 de marzo de 1970 y preparado para la NASA arranca con una pregunta que precede a la elección de una cámara o de cualquier otro instrumento: ¿qué necesita averiguar una nave espacial no tripulada?",
+      "El estudio de North American Rockwell separa los grandes objetivos de exploración del conocimiento necesario para alcanzarlos, y de ahí desciende hasta lo que un instrumento tendría que observar. El informe trata la obtención de imágenes como una observación posible entre otras, junto a técnicas que miden propiedades como la distribución de la luz en distintas longitudes de onda.",
+      "Para que la lista, cada vez más extensa, siga siendo comparable, los investigadores describen una hoja de datos normalizada y un programa informático que reúne las entradas en tablas. La idea es enlazar el motivo de cada observación con la cantidad y la calidad de información que exigiría una medición útil.",
+      "Este informe abarca la fase de requisitos. Deja para trabajos posteriores la evaluación y la agrupación de los instrumentos candidatos. Documenta cómo decide el equipo qué sería una observación útil, no los resultados de una prueba instrumental ni de un vuelo."
+    ],
+    "audio": null
   },
   {
     "show": "wearable-assistance",
