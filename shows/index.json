@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/a11900ac-3248-a531-3d6e-fe89515903e7.mp3",
+     "audio_bytes": 2556281,
+     "audio_sha256": "a11900ac3248a5313d6efe89515903e78252156712c40c775ba6dde3aa795f3c",
+     "event_id": "agricultural-robotics-a-mat-that-catches-the-fruit-1970-10-27",
+     "guid": "a11900ac-3248-a531-3d6e-fe89515903e7",
+     "locale": "en-us",
+     "source_ids": [
+      "6f1188f8815769f059f3670f058460f92373af5dd67ec056bc51e21b468ba0f3"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/2f/56/f0/4f6d15ee9a2bdd/US3535864.pdf"
+    },
+    {
      "audio": "audio/51181eee-880e-c722-74fa-d996ac8ee0de.mp3",
      "audio_bytes": 2478749,
      "audio_sha256": "51181eee880ec72274fad996ac8ee0de711b792dda5d9ed40040800e102c5cf6",
