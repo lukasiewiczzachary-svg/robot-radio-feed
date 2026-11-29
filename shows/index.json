@@ -1025,6 +1025,18 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/56514a15-c665-03c1-8719-6dee9b15cea6.mp3",
+     "audio_bytes": 2780934,
+     "audio_sha256": "56514a15c66503c187196dee9b15cea6d373d354616dd10ee7e6f8c8376c1b39",
+     "event_id": "permission-to-operate-north-carolina-delivery-device-rule-2026-07-07",
+     "guid": "56514a15-c665-03c1-8719-6dee9b15cea6",
+     "locale": "en-us",
+     "source_ids": [
+      "8710249a1953607eee7d40d962c2995495f5a6a080e6a70e0cad65f6c7e26277"
+     ],
+     "source_url": "https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-46.html"
+    },
+    {
      "audio": "audio/225cf733-4eab-2683-6ab9-f8f30803f3c2.mp3",
      "audio_bytes": 3142887,
      "audio_sha256": "225cf7334eab26836ab9f8f30803f3c228409961804fd7af728c6a811bb2b239",
