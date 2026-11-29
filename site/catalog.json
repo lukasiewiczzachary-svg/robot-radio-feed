@@ -809,6 +809,33 @@
     }
   },
   {
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "when-light-decides-which-sheet-moves-on-1970-10-20",
+    "lang": "en",
+    "title": "When Light Decides Which Sheet Moves On",
+    "description": "Robot Radio, October twenty, nineteen seventy. Machine Senses looks at a patent for inspecting and sorting sheet materials with photoelectric light. The show explains how a narrow beam crossing a moving web at a shallow angle can tell a normal weave hole apart from a real flaw, so a sorting line knows which sheet to pull.",
+    "original": "1970-10-20",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf",
+    "paragraphs": [
+      "A patent issued October 20, 1970 describes shining light at a shallow angle so ordinary openings in a moving sheet can be distinguished from larger holes.",
+      "Today we look at a patent for checking sheet material as it runs past a light. Think of paper, thin cloth, or fine mesh moving fast on rollers. The maker wants to catch bad spots, holes that should not be there, or lumps, or creases. He does this without ever touching the sheet.",
+      "The method holds a section of the material flat and taut between two rollers. A lamp sends a beam of light across that flat section at a slight slant, not straight down. On the other side, a photocell waits to catch whatever light gets through. If nothing unusual is there, the photocell should see very little light, because the beam is aimed so shallow that it should not pass through the small normal openings in the weave.",
+      "Here is the heart of the idea. Many sheet materials are not solid all over. A piece of filter paper or fine cloth has tiny gaps built into it by its own weave or structure. Those gaps are supposed to be there. They are not flaws. But if you shine a light straight through, a photocell cannot easily tell a normal tiny gap from a real defect gap, because both let some light through.",
+      "The answer here is the angle. The inventor found that if you tilt the beam low enough, just right for the thickness of the material and the size of its normal openings, the light will not sneak through the small natural gaps at all. It gets blocked by the surrounding solid parts of the sheet, even though the gap itself is open, because the beam is coming in sideways rather than straight on.",
+      "A true flaw is different. A real defect hole is bigger than the normal weave gaps. Because it is bigger, the same slanted beam can pass through it even at that shallow angle. So the photocell sees almost nothing during normal passage, then a spike of light the moment a genuine larger hole goes by. That spike is the signal. That spike tells the system something is wrong with this part of the sheet.",
+      "The patent gives a simple way to pick the right angle. Take the thickness of the material. Divide it by the size of the largest normal gap in the unblemished sheet. That ratio sets the angle to use. Thicker material allows a wider angle and more light gets through a real defect, so sensitivity goes up. Thinner material needs a narrower angle, and detection gets harder, because there is less material to block the beam in the first place.",
+      "Thickness is part of the calculation, not a detail that can be ignored once the light is set. If two sheets have the same usual opening sizes but one is thicker, the patent says the thicker sheet can allow a steeper angle while still blocking light through its ordinary openings. A larger defect can then let more light reach the detector. With very thin tissue, the required angle is much shallower, and the description says that sensitivity suffers. The proposed setting has to suit the particular material, rather than work the same way for every roll.",
+      "The same setup catches more than holes. If a lump or a crease passes over one of the rollers, it changes the shape of that flat stretched section of material. That change also shifts how the light travels through at the critical angle. So the same beam and same photocell can pick up a raised spot or a fold, not just a torn or missing bit of material.",
+      "The write up also notes earlier work using ultraviolet light to get a sharp, clean signal and reduce the effect of ordinary room light. This newer method can work with that ultraviolet source, or with plain visible light if the material blocks ultraviolet on its own. Either way, the key improvement is the angle, not just the color of light.",
+      "Why does this matter for sorting. A line moving sheet material fast cannot have a person look at every inch. A light and a photocell can watch constantly, cheaply, and without slowing anything down. When the signal from the photocell crosses from its normal low level to a spike, that is the cue to flag the material, mark it, or route it for removal. Ordinary gaps give a steady quiet reading. A true defect gives a clear change. That difference is what makes the sorting possible.",
+      "The patent is careful to say this is about reading transmitted light through a flat, tensioned stretch of material, not about touching it with a feeler or any mechanical probe. The beam itself is kept narrow in the direction the sheet travels, so that it reads a small area at a time and catches small flaws rather than averaging them away over a wide patch.",
+      "That is the idea on the table today. A slanted beam of light, a careful angle set by the material thickness and its normal hole size, and a photocell reading the difference between a quiet signal and a spike. That is how light tells a sorting line which sheet needs attention and which one simply moves on."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "La célula robotizada",
     "key": "jsme-rough-turning-1970-10-05",
