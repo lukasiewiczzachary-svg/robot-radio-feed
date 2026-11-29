@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 585" role="img" aria-labelledby="t d">
+<title id="t">Two Arms, One Path Around a Shelf</title><desc id="d">Original conceptual diagram of two articulated lab arms and dashed motion paths around a shelf with a mug; geometry is illustrative.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#8eaaa9" opacity=".24"/></pattern><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="m0 0 8 4-8 4z" fill="#f5b954"/></marker></defs>
+<rect width="1040" height="585" fill="#12282e"/><rect x="26" y="23" width="988" height="538" fill="url(#grid)" stroke="#3d575a"/>
+<text x="56" y="70" fill="#f5b954" font-size="17" letter-spacing="4" font-family="system-ui">THE SHARED WORKCELL   /   NOVEMBER 2023</text>
+<path d="M422 192h193v153H422z" fill="#344b4d" stroke="#9ab4aa" stroke-width="2"/><path d="M415 240h208M415 309h208" stroke="#dce4c9" stroke-width="11"/><path d="M419 230h200m-200 70h200" stroke="#272f2b" opacity=".8"/>
+<path d="M153 346 235 224 305 295 367 235M866 353 796 205 728 272 663 222" fill="none" stroke="#0c1b1d" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M153 346 235 224 305 295 367 235M866 353 796 205 728 272 663 222" fill="none" stroke="#67b2af" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#14292a" stroke="#acd1c3" stroke-width="3"><circle cx="235" cy="224" r="17"/><circle cx="305" cy="295" r="15"/><circle cx="796" cy="205" r="17"/><circle cx="728" cy="272" r="15"/></g>
+<path d="M111 365h85M822 365h85" stroke="#6e8b89" stroke-width="13" stroke-linecap="round"/>
+<path d="M378 225C396 129 468 113 533 119 597 124 625 151 649 208" fill="none" stroke="#f5b954" stroke-width="5" stroke-dasharray="8 10" marker-end="url(#tip)"/>
+<path d="M505 191h33v29a6 6 0 01-6 6h-21a6 6 0 01-6-6zM539 198h7a7 7 0 010 14h-7" fill="none" stroke="#f0d7a6" stroke-width="4"/>
+<path d="M57 414H984" stroke="#4a686b"/><text x="56" y="467" fill="#f0ecdd" font-family="Georgia" font-size="44" font-weight="700">Two arms, one path around a shelf</text>
+<text x="56" y="507" fill="#9bc3b8" font-family="system-ui" font-size="20">MIT laboratory motion planning • mug-and-shelf demonstration</text>
+<text x="56" y="543" fill="#e3b654" font-family="system-ui" font-size="14" letter-spacing="2">CONCEPT DIAGRAM / NOT THE EXPERIMENTAL SETUP</text></svg>
