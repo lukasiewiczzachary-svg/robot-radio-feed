@@ -711,6 +711,23 @@
   },
   {
     "show": "agricultural-robotics",
+    "show_name": "Robótica agrícola",
+    "key": "produce-traction-rollers-1970-07-07",
+    "lang": "es",
+    "title": "Cuando el barro cubre los rodillos",
+    "description": "Una patente de 1970 propone clasificar productos agrícolas por tamaño con rodillos de tracción flexibles y aberturas graduadas.",
+    "original": "1970-07-07",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 7 de julio de 1970 describe un transportador de rodillos concebido para seguir funcionando cuando la cosecha llega cubierta de barro. Los rodillos giran y tienen nervaduras y salientes flexibles en la superficie. Al doblarse durante el funcionamiento, estas piezas pueden desprender el barro que, de otro modo, dejaría lisos los rodillos.",
+      "Además de hacer avanzar el producto, la forma de los rodillos puede guiar una patata por un carril. En una de las configuraciones, si la patata cabe por una abertura entre los rodillos, cae en un conducto. Si es más grande, sigue avanzando hasta otra abertura.",
+      "La patente presenta un diseño para transportar productos agrícolas, retirar las piezas que no alcanzan un tamaño mínimo o separarlas por tamaño. Explica cómo debería funcionar el mecanismo, pero no aporta mediciones de precisión, daños al producto ni rendimiento en una explotación agrícola."
+    ],
+    "audio": null
+  },
+  {
+    "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "produce-traction-rollers-1970-07-07",
     "lang": "en",
