@@ -2257,6 +2257,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/cea9f847-261b-3b29-638e-0e642a8c08fe.mp3",
+     "audio_bytes": 2843837,
+     "audio_sha256": "cea9f847261b3b29638e0e642a8c08feb5970865f9e7d604b93564bc9d63e8bf",
+     "event_id": "the-robot-cell-keeping-meaning-when-a-machine-goes-live-2026-11-24",
+     "guid": "cea9f847-261b-3b29-638e-0e642a8c08fe",
+     "locale": "en-us",
+     "source_ids": [
+      "24ec79bd7f810e3a887b104bbdfd5ae72e08d1036e361dbffd72297f97a9dd5c"
+     ],
+     "source_url": "https://opcfoundation.org/news/press-releases/automationml-to-join-the-opc-foundation/"
+    },
+    {
      "audio": "audio/4acc3700-ed80-8fba-a00c-887e96521ed5.mp3",
      "audio_bytes": 2634230,
      "audio_sha256": "4acc3700ed808fbaa00c887e96521ed5eb623106d8108956ba3914d9236dbe71",
