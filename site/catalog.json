@@ -1235,6 +1235,43 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "from-vineyard-pilot-to-first-customer-2022-12-01",
+    "lang": "en",
+    "title": "From Vineyard Pilot to First Customer",
+    "description": "Monarch announced the first commercial batch of its electric, driver-optional tractor. NVIDIA named Constellation Brands as the initial customer and described the onboard computing.",
+    "original": "2022-12-01",
+    "published": "2022-12-01",
+    "source": "https://www.youtube.com/watch?v=mLfJVfnARoU",
+    "paragraphs": [
+      "An electric tractor designed to work with or without a driver is moving out of pilot testing and into its first commercial batch. In its December 1, 2022 launch video, Monarch Tractor introduced the MK-V as a commercially available machine. NVIDIA, the supplier of its onboard computing platform, reported the same day that the first of six Founder Series tractors were coming off Monarch's production line in Livermore, California. It identified Constellation Brands as the first customer expected to receive the keys at the launch event.",
+      "That makes this a story about a manufacturer's move into production, not a report on what the tractors achieved after a season on a farm. Announcing a customer helps set it apart from an exhibition of a prototype. It still leaves practical questions unanswered: how the tractors will fit into a working farm, which tasks operators will choose to automate, and whether results observed later can be generalized. The two launch accounts do not answer those questions.",
+      "The immediate history at this point was not the same as the commercial announcement. NVIDIA said Monarch had introduced pilot test tractors at Wente Vineyards in 2021. The 2022 launch story, by contrast, named an initial customer and described a Founder Series production batch. The difference matters because an earlier farm trial and a sale show different things. A trial gives a company a place to test a working idea. A production batch establishes that it is offering a particular machine to a customer. Neither, by itself, establishes what another farm would achieve with it.",
+      "The tractor's electrical drive and its automation are related features, but they are not interchangeable. Electrics describe how the machine is powered. The driver's role concerns who is carrying out or supervising work. A buyer interested in the first does not have to make the same decisions as one interested in the second. Monarch's phrase driver optional is a description of the announced product. It does not tell us that every operation is being carried out without people, or that all the equipment a farm already owns can perform its job unattended.",
+      "NVIDIA's account gives a sense of why a computing supplier was involved. It describes the tractor using onboard Jetson modules, and describes cameras providing information for its automation. That is a supplier's description of the hardware, not an independent finding about the system's performance. The idea of onboard computation is that some decisions about operating functions can be made at the machine, using what its equipment observes. The source does not turn the configuration into an audited guarantee of protection. No benchmark from the initial customer's fields was available in either announcement.",
+      "The sources also distinguish the tractor from the implements it can work with. Monarch's leadership described it as a platform that could support equipment used for different tasks. That is a useful way to understand why an agricultural tractor is not only a vehicle. It is often part of a job carried out with another piece of equipment. Making a vehicle electrically powered or giving it cameras does not make every job technically identical. The launch account can describe the platform and the sorts of work the company has in mind without proving how each possible pairing will perform.",
+      "Several commercial questions remain separate from the description of the machine. NVIDIA reported that Monarch expected deliveries to other customers to follow. That is an expectation on December 1, not a count of machines already delivered or of farms that already relied on them. Likewise, the fact that the first batch has six tractors does not show how many the company can build in a month, what portion of farming demand it can serve, or how its support operation will work. For this episode, six refers to the announced first batch.",
+      "We should be equally careful with the language of benefits. A manufacturer and a computing supplier have reasons to make a strong case for a launch. Their accounts tell us what the companies think will matter to customers. They are not a controlled comparison that follows the first tractors into service. A claim about a capability, an expectation about cost, and an observation from a farm are three different kinds of information. Putting them in the same story does not make their evidence equally strong.",
+      "The two sources also illustrate why attribution matters. The manufacturer issued the product launch, and the computing supplier described the first batch and the hardware it helped supply. That makes each account useful for a different question. The first tells us what Monarch chose to announce. The second tells us which equipment the computing company says it helped bring to the machine, and what it reported about the initial customer. Neither has followed a production fleet over time. At this date, read the accounts as announcements from the companies involved, rather than as independent performance results.",
+      "The change that can be reported today is comparatively simple. Monarch is offering an electric, driver-optional tractor and describing the first production batch. Constellation Brands is named as the first customer. For a program that had already been tried in pilot form, the announcement sets up a different phase, in which a customer can decide where the machine fits in ordinary work. Those decisions and their results are not yet in the record. This is the moment the tractor is introduced as a commercial product, not the moment every question about its use has been answered."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Monarch Tractor MK-V Launch Video",
+        "url": "https://www.youtube.com/watch?v=mLfJVfnARoU",
+        "published": "2022-12-01"
+      },
+      {
+        "title": "NVIDIA’s December 1, 2022 Monarch Tractor launch coverage",
+        "url": "https://blogs.nvidia.com/blog/mondavi-monarch-smart-electric-jetson-tractor/",
+        "published": "2022-12-01"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "one-game-board-many-robots-2022-11-30",
