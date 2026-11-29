@@ -570,7 +570,12 @@
       "There is an older alternative in the background of the patent. A flat sided sample holder makes the light path more predictable, but the inventors describe that kind of holder as more costly. They also discuss how readings can change when a round tube is turned and its glass walls are not perfectly concentric. Their proposal uses the focusing behavior of a round tube instead of assuming that every point along its curved wall is equally useful. It does not say that a round tube has stopped bending light. It uses the change in that bending as the rack moves.",
       "The digital meter is a readout for the amplitude the circuit kept. The patent describes a method of reading a signal, not a table of verified measurement errors or operating speeds. The part to remember is how the mechanical motion and electrical reading are tied together. A locating hole says where to look. The measuring beam supplies the value. The capacitor holds the peak until it is read. The reset leaves the circuit ready for the next tube. Each of those steps solves a different problem, though the rack can keep moving through all of them."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3e5b2397-042a-5f2f-5b9e-2819f2e37e40.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "verified": "2026-11-29T08:47:07.038898+00:00",
+      "id": "3e5b2397-042a-5f2f-5b9e-2819f2e37e40"
+    }
   },
   {
     "show": "agricultural-robotics",
