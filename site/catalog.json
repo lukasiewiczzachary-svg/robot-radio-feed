@@ -811,6 +811,23 @@
   },
   {
     "show": "ocean-instruments",
+    "show_name": "Instrumentos oceánicos",
+    "key": "multi-depth-water-sampler-1970-01-13",
+    "lang": "es",
+    "title": "Cerrar una botella a la profundidad elegida",
+    "description": "Una patente de 1970 describe cómo tomar varias muestras de agua en un mismo descenso.",
+    "original": "1970-01-13",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3489012",
+    "paragraphs": [
+      "Una patente estadounidense concedida el 13 de enero de 1970 describe un instrumento para tomar varias muestras de agua durante un mismo descenso. Lleva varias botellas abiertas por ambos extremos en un solo soporte. Mientras el instrumento baja, el agua puede circular por las botellas que todavía no se han cerrado.",
+      "A la profundidad seleccionada, un mecanismo eléctrico libera el cabo que mantiene alejados los dos tapones de una de las botellas. Una unión elástica lleva los tapones hasta sus aberturas y encierra el agua que hay en ese momento. Las demás botellas pueden seguir abiertas hasta sus respectivos puntos de muestreo.",
+      "El diseño distingue entre desplazar el instrumento por el agua y decidir cuándo conservar una muestra. La patente propone un mecanismo para recoger muestras a profundidades seleccionadas de antemano. No presenta resultados de laboratorio ni afirma que el instrumento mida por sí solo la profundidad."
+    ],
+    "audio": null
+  },
+  {
+    "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "multi-depth-water-sampler-1970-01-13",
     "lang": "en",
