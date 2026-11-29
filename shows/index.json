@@ -1018,6 +1018,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/0a6d9f30-454c-786f-9a50-4f2ff6dc28f7.mp3",
+     "audio_bytes": 2898172,
+     "audio_sha256": "0a6d9f30454c786f9a504f2ff6dc28f705cb6e9e87e90694b1fc7d498b0b2e2f",
+     "event_id": "pick-pack-sort-when-two-bottles-get-stuck-together-1970-11-10",
+     "guid": "0a6d9f30-454c-786f-9a50-4f2ff6dc28f7",
+     "locale": "en-us",
+     "source_ids": [
+      "b0cba105d68390194f630676d37a21df4fae659687c049410e1fe0dfe34c540e"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/d7/5c/db/c4d38c0a13c6e1/US3538991.pdf"
+    },
+    {
      "audio": "audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3",
      "audio_bytes": 3060549,
      "audio_sha256": "58eb961e5e8a1753bf54be36ea2dceb0704498baf2cbc06f5cd30489725ec942",
