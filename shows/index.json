@@ -1581,6 +1581,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/0f1202fc-f825-832b-0be7-3ec4b091a766.mp3",
+     "audio_bytes": 2564849,
+     "audio_sha256": "0f1202fcf825832b0be73ec4b091a766cbd77f53b63649a6b6bedd92f5c032b0",
+     "event_id": "the-automated-jobsite-how-a-crane-reduces-swing-1970-06-30",
+     "guid": "0f1202fc-f825-832b-0be7-3ec4b091a766",
+     "locale": "en-us",
+     "source_ids": [
+      "47d473d70d52f1b1c30ea54d5b7290c58b2234dc73b031afaba63fbd85d5c38f"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/ce/a7/54/df386277e3fed6/US3517830.pdf"
+    },
+    {
      "audio": "audio/bcb75651-26ac-81a1-910f-c0f8767f4297.mp3",
      "audio_bytes": 2599749,
      "audio_sha256": "bcb7565126ac81a1910fc0f8767f4297ebd995f4fb48b622b4ec29eadad5d3cf",
