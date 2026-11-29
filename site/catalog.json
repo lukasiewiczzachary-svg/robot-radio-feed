@@ -57,6 +57,23 @@
     "audio": null
   },
   {
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "fridley-orchard-workstation-1970-11-03",
+    "lang": "en",
+    "title": "Moving the Orchard Workstation",
+    "description": "A 1970 patent shows how an orchard vehicle moves workers and carries picked fruit to bins without choosing the fruit itself.",
+    "original": "1970-11-03",
+    "published": "2026-11-29",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3537236",
+    "paragraphs": [
+      "A U.S. patent issued November 3, 1970 describes a vehicle that moves between two rows of fruit trees. People still pick the fruit by hand. The machine changes how they reach it and where it goes after they pick it.",
+      "Two adjustable stairways carry the pickers at different heights. The vehicle can bring those stairways closer to or farther from the hedgerows. At the sides, conveyors receive the fruit from the workers and hand it off to a central conveyor. In the proposed arrangement, the machine takes in bins at the front and leaves them behind as it advances.",
+      "The patent puts the layout of the orchard and the layout of the machine in the same design problem. It describes a mechanical way to move workers, fruit and bins through a row, not a system that decides which fruit to pick or an independent measurement of productivity."
+    ],
+    "audio": null
+  },
+  {
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "hops-picker-1970-09-08",
