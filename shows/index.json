@@ -435,6 +435,18 @@
    "feed": "shows/driverless-transit/feed.xml",
    "items": [
     {
+     "audio": "audio/8a890244-5370-a726-e66b-4c6cb757cb8f.mp3",
+     "audio_bytes": 2736630,
+     "audio_sha256": "8a8902445370a726e66b4c6cb757cb8fee5b9c2a1ccbac8bfdd1d5a36ec4da9b",
+     "event_id": "driverless-transit-when-the-safety-driver-leaves-the-seat-2026-11-24",
+     "guid": "8a890244-5370-a726-e66b-4c6cb757cb8f",
+     "locale": "en-us",
+     "source_ids": [
+      "8c74bd3c2796f012fdef6e851c3ca973d63ff8befcd91b6aaa634b057067aad2"
+     ],
+     "source_url": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads"
+    },
+    {
      "audio": "audio/702fde61-e5af-0218-baa8-98fe5aa9e61b.mp3",
      "audio_bytes": 2081061,
      "audio_sha256": "702fde61e5af0218baa898fe5aa9e61bbdf271134cc52bcdc904560227c5b6f5",
