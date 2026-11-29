@@ -730,6 +730,29 @@
     }
   },
   {
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-mat-that-catches-the-fruit-1970-10-27",
+    "lang": "en",
+    "title": "A Mat That Catches the Fruit",
+    "description": "Robot Radio for October 27, 1970 reports on a patent for a fruit catching frame whose ground drape rolls up over a roller to hand fruit directly onto a conveyor, as a proposed design rather than a described field deployment.",
+    "original": "1970-10-27",
+    "published": "2026-11-29",
+    "source": "https://patentimages.storage.googleapis.com/2f/56/f0/4f6d15ee9a2bdd/US3535864.pdf",
+    "paragraphs": [
+      "A patent issued October 27, 1970 describes an orchard catcher whose mat rolls up to move fruit to a conveyor after a separate shaking operation.",
+      "A patent filed back in February of nineteen sixty nine and issued October 27, 1970 lays out a design for gathering fruit once it has been shaken down from a tree. The paper does not claim the device has been built and sent out to groves, and it does not claim to be first with this idea. It reads as a proposal, a set of drawings and written claims, meant to cover a way of putting parts together.",
+      "The heart of the design is a drape, a wide sheet of material that a crew would pull out flat on the ground under a tree before the shaking begins. The sheet has a slot cut into one edge so it can be worked around the trunk, with the tree ending up near the middle of the spread cloth. Along the top of the drape, running in lines parallel to each other, are raised ridges called cleats, made of a springy rubber like material tucked inside a stitched channel. These ridges stand up about an inch high and are spaced roughly one and a half to two feet apart.",
+      "The paper is careful to keep the shaking itself as a separate step that happens first. A tree shaker, a different machine entirely, is brought up and clamped onto the trunk, and it is that shaker which knocks the fruit loose so it falls onto the waiting drape. Only after the fruit has come down and settled onto the cloth does the apparatus described in this patent do its work.",
+      "That work is the rolling up. The drape is attached along one edge to a roller, and that roller sits above a long conveyor belt mounted inside a towed frame. When the roller turns, it draws the drape up off the ground and over its own top surface. As the cloth is pulled in this way, the cleats act as little walls that push against the fruit lying between them, carrying the apples or oranges along rather than letting them roll free or slip backward. The fruit rides up with the drape, passes over the curve of the roller, and tips off onto the conveyor below, which then carries it along to a bin at the back of the frame.",
+      "The patent sets out two versions of this drape. One is a simple sheet of woven material with the cleats sewn onto it. The other is an air filled cushion, made of two layers of rubber coated cloth joined by internal webbing so that when air is blown in, the whole sheet puffs up into a cushioned pad. The cushion version has a hose connection so a blower, mounted on the frame, can inflate it once it is spread under the tree, and small flap cut vents along the underside let the air escape again as the cushion is wound up, so it flattens down into a tidy roll rather than staying puffed out.",
+      "There is an extra step when the operator uses the air cushion. The hose is attached while the mat lies flat and the blower fills it. The description allows the air supply to be stopped after the cushion is partly full, while it still holds some pressure for the falling fruit. After the fruit has landed, the operator unhooks the hose before turning the winding roll. That lets the mat move without twisting or dragging the hose around the roller. The plain sheet skips this connection and uses the same winding motion.",
+      "The frame itself carries more than the roller. There is a sloped panel hinged to one side that can be lowered to the ground, forming a ramp so the loaded drape slides smoothly up toward the roller as it is reeled in, and that same panel can be lifted clear of the dirt when the whole rig is towed from one tree to the next. The conveyor runs the length of the frame and climbs at the back end to drop fruit into a bin, and a nozzle blows a stream of air across the falling fruit to clear away loose leaves and twigs. All of these motions, the steering, the rolling of the drape, the conveyor belt, the blower, and the tilting forks that slide a full bin off and bring an empty one into place, are run from a single hydraulic pump, with separate valves letting an operator steer the frame from the towing tractor while controlling the roller and conveyor from a station near the back.",
+      "The patent is specific about what this configuration is meant to solve, which is the handling of fruit once it has already been caught, moving it out from under the tree and into a bin with as little separate carrying or lifting as possible. It does not offer figures on how many trees such a unit could serve in a day, nor does it compare the cost of building one against other catching frames already in use among growers. It also does not describe this rig as something already working in an actual field; the drawings and the written description present a configuration proposed for others to build, tied to specific claims about the roller, the cleats, and the sliding ramp, rather than an account of the device after it left the shop."
+    ],
+    "audio": null
+  },
+  {
     "show": "the-robot-cell",
     "show_name": "La célula robotizada",
     "key": "jsme-rough-turning-1970-10-05",
