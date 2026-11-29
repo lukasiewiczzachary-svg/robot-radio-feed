@@ -707,7 +707,12 @@
       "For vertical position, switches are mounted along the column. A part on the moving vehicle operates them as it passes the positions associated with them. The earlier patent describes comparing the signals for the selected position with signals from the moving equipment. When the selected and sensed positions agree, the drive can stop. Once the vehicle is alongside the chosen module, a container can transfer between the opening and the receiving space in the vehicle. In the example system, an operator calls for a container at a work station, and transport equipment takes it there from the retrieval vehicle. It can later be returned to storage.",
       "One record asks how to share a route among two kinds of work. The other asks how to tell that a retrieval machine has arrived at an individual opening, not merely at the right aisle. The distinction is visible in what is moving. In the newer account, a platform carries an entire vehicle from aisle to aisle. In the earlier account, the whole column travels along a row while the smaller vehicle takes the height of a particular shelf. Neither patent describes a joint installation. Neither tells us how the two systems would have performed in the same building. The comparison is narrower and useful for that reason. Assigning the right machine to a load is one problem. Knowing where its moving parts have stopped is another."
     ],
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/107894e4-1507-8302-1cd5-7730543dcfcf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+      "verified": "2026-11-29T05:41:36.741147+00:00",
+      "id": "107894e4-1507-8302-1cd5-7730543dcfcf"
+    },
     "sources": [
       {
         "title": "Storage and order picking system",
