@@ -199,6 +199,23 @@
     "audio": null
   },
   {
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "nasa-crew-logistics-testbed-2024-12-10",
+    "lang": "en",
+    "title": "Where Robots Can Rehearse Work Inside a Habitat",
+    "description": "A December 2024 NASA facility report describes an Earth-based testbed for rehearsing robotic work inside a space habitat.",
+    "original": "2024-12-10",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf",
+    "paragraphs": [
+      "A NASA facility report dated December 10, 2024 describes a testbed where teams can try out robotic work intended for the inside of a habitat, rover cabin, or station module. The facility offers physical mockups, including hatches, stowage fixtures and cargo bags, as well as robots and simulations.",
+      "Teams can work from a separate operator station. The lab can vary the quality of the connection and expose a test to delays or interruptions. A local demonstration may show that a machine can move an object cleanly; a remote test asks whether the operator can still supervise the same task when information reaches them late or not at all.",
+      "The report describes a ground test facility, not an announcement that a robot completed a job in space. It distinguishes simulations already available from work planned to make simulated behavior closer to what hardware does."
+    ],
+    "audio": null
+  },
+  {
     "show": "aerial-survey-robotics",
     "show_name": "Cartografía con drones",
     "key": "orca-research-drones-2024-10-12",
@@ -213,6 +230,23 @@
       "El equipo revisó imágenes de 35 vuelos sobre orcas residentes del sur y orcas de Bigg. Recogió 19 muestras del aliento y analizó 1.133 segmentos de comportamiento observado de cerca. Esos segmentos no correspondían todos a orcas distintas ni a vuelos separados.",
       "Dos o más revisores coincidieron en que se producía una respuesta visible en nueve segmentos. Ocho correspondían a orcas que giraban sobre sí mismas sin cambiar de velocidad ni de rumbo. Uno correspondía a una residente del sur que cambiaba de dirección. Un giro puede deberse a otras causas, de modo que no toda respuesta aparente podía atribuirse a la aeronave. El estudio encontró indicios más sólidos de respuestas entre los intentos de muestreo que durante la recogida en sí.",
       "Los autores señalan que la aeronave permitió al barco de investigación mantenerse más lejos que con la recogida desde la embarcación. El hallazgo es prometedor para la investigación de fauna con permiso, pero no demuestra que no hubiera estrés, ni establece una distancia de vuelo universal, ni autoriza al público a acercarse a las orcas."
+    ],
+    "audio": null
+  },
+  {
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "nasa-welding-workcell-host-1986-05-08",
+    "lang": "en",
+    "title": "A Computer for Robotic Welding",
+    "description": "A 1986 report describes software for passing welding robot programs between a workcell computer and a robot, with other routines intended to support later sensing work.",
+    "original": "1986-05-08",
+    "published": "2026-11-29",
+    "source": "https://ntrs.nasa.gov/api/citations/19860018962/downloads/19860018962.pdf",
+    "paragraphs": [
+      "A report dated May 8, 1986 documents software built for a computer in a robotic welding workcell. The computer is a separate part of the setup from the robot that carries out a motion. The report describes routines for transferring programs between the two and editing them at the computer.",
+      "Other routines let the workcell computer communicate with a separate computer-aided design system. The pieces have different roles: one supports design work, another helps prepare and move the robot programs, and the robot executes a program in the cell.",
+      "The report also describes access to robot functions that could support later work on seam tracking and control. It does not establish that the workcell already handles every weld automatically. Its practical contribution is to document a way for the existing parts to work together."
     ],
     "audio": null
   },
