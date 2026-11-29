@@ -1405,7 +1405,12 @@
       "There is no automatic detector in the described handwheel arrangement. The system gives the operator a way to respond when the papers wander. It does not shuffle individual copies, change the pages, or sort them into separate streams. It corrects the path of the whole overlapping line before the receiving equipment takes it. The inventor reports that this prevented the stream from wandering beyond what the stacking machinery could handle, but does not give a count of stoppages or a production speed.",
       "The striking detail is what stays fixed. The folder can discharge in its usual spot. The entry end of the belt stays on that line. At the other end, the handwheel lets the operator move the point of delivery enough to bring the newspapers back where they belong. On a line that works in a continuous stream, that matters more than simply making the belts turn faster. The paper needs to arrive at the right machine, facing the right way."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4e78d86c-6c48-6790-4981-728c55f8b1e5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T08:42:24.758203+00:00",
+      "id": "4e78d86c-6c48-6790-4981-728c55f8b1e5"
+    }
   },
   {
     "show": "pick-pack-sort",
