@@ -181,6 +181,18 @@
    "feed": "shows/autonomous-surface-vessels/feed.xml",
    "items": [
     {
+     "audio": "audio/30042fea-19d2-02a7-b52e-be509196a6bc.mp3",
+     "audio_bytes": 2612914,
+     "audio_sha256": "30042fea19d202a7b52ebe509196a6bc40138b256a95e57fe019fa3b156d6991",
+     "event_id": "autonomous-surface-vessels-how-a-ship-holds-position-1970-04-28",
+     "guid": "30042fea-19d2-02a7-b52e-be509196a6bc",
+     "locale": "en-us",
+     "source_ids": [
+      "bf4e7d07cd7c85cd1d5a1fb5e217c7ceca379c0ed3573d1773887d774ff051e7"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/74/d2/df/200d34bf5c29e7/US3508512.pdf"
+    },
+    {
      "audio": "audio/5d617b27-1d14-d157-4654-fe1b91141247.mp3",
      "audio_bytes": 2225675,
      "audio_sha256": "5d617b271d14d1574654fe1b91141247c0e9fe443812296e6de2aa54da628b9f",
