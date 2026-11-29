@@ -1341,7 +1341,12 @@
       "For a sorter with several stations, the disclosure describes putting the slotted wheels in phase. That is why the timing check need not be an entirely different question at every station. The idea is to establish a shared timing relationship for the wheels and adjust a document before it reaches them. The disclosure does not claim that the phase check identifies an envelope or reads an address. It describes a way for a chosen wheel to receive a sheet cleanly.",
       "As with any patent record, what is on file here is the inventors' account of a mechanism, a stacker and sorter built around a slotted wheel, a phase-sensing circuit tied to the wheel's rotation, and a short speed adjustment to correct mistimed sheets. The grant is the published description of that design. It does not by itself say how many of these machines were built, installed, or run in daily service, or how they performed under real volumes of paper. Confirming that a design worked as described in ordinary use is a separate question from what the patent record establishes."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fd70f4fa-877b-16b4-4098-a919afff68d8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+      "verified": "2026-11-29T15:13:18.617799+00:00",
+      "id": "fd70f4fa-877b-16b4-4098-a919afff68d8"
+    }
   },
   {
     "show": "recovery-machines",
