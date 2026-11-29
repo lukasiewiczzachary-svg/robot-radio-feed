@@ -13,6 +13,17 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg</url><title>Robot Training Data</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When Human Motion Becomes Training Data</title>
+<description>j-mex Inc. issued a release, datelined Hsinchu on November 27, 2026, and carried by PR Newswire APAC with a visible outlet timestamp of November 29, 2026 at 23:13 in Taiwan (+08:00), describing a plugin that company says is supported in NVIDIA Isaac Capture, positioned as another option for collecting full-body human motion data and teleoperation demonstrations for robotics use.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>346</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://en.prnasia.com/releases/global/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-558455.shtml</link>
+<guid isPermaLink="false">2c475539-6d6b-969f-d0e4-735ddbf29b5a</guid>
+<pubDate>Sun, 29 Nov 2026 15:54:47 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2c475539-6d6b-969f-d0e4-735ddbf29b5a.mp3" length="2770694" type="audio/mpeg"/>
+</item>
+<item>
 <title>A virtual room is only useful to a robot if it behaves like a real one</title>
 <description>July 13, 2026: An MIT research announcement describes creating interactive rooms to give robots more varied training environments.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -1663,6 +1663,18 @@
    "feed": "shows/robot-training-data/feed.xml",
    "items": [
     {
+     "audio": "audio/2c475539-6d6b-969f-d0e4-735ddbf29b5a.mp3",
+     "audio_bytes": 2770694,
+     "audio_sha256": "2c4755396d6b969fd0e4735ddbf29b5a01ca1797f11b645b560c186c59d36ecd",
+     "event_id": "robot-training-data-when-human-motion-becomes-training-data-2026-11-29",
+     "guid": "2c475539-6d6b-969f-d0e4-735ddbf29b5a",
+     "locale": "en-us",
+     "source_ids": [
+      "a4b3ba10307e28536b4b9a01be94c4e45808edd242f0a45bd34e0e2063b9715f"
+     ],
+     "source_url": "https://en.prnasia.com/releases/global/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-558455.shtml"
+    },
+    {
      "audio": "audio/1c12fcfe-4da7-772c-9056-424ac42f0b58.mp3",
      "audio_bytes": 2252216,
      "audio_sha256": "1c12fcfe4da7772c9056424ac42f0b5800ed30d9fcb18c160e1e87200cf489c7",
