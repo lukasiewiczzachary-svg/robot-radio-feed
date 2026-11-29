@@ -12,6 +12,17 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
 <item>
+<title>A Hop Picker That Supports the Vine</title>
+<description>A 1970 patent shows how inclined picking frames can support vines while moving fingers strip hops.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42091a/US3527036.pdf</link>
+<guid isPermaLink="false">37a19e1d-05ab-8e26-ea54-0081fa4e1095</guid>
+<pubDate>Sun, 29 Nov 2026 02:11:54 +0000</pubDate>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/37a19e1d-05ab-8e26-ea54-0081fa4e1095.mp3" length="2130798" type="audio/mpeg"/>
+</item>
+<item>
 <title>A farm machine uses a light beam to space seedlings</title>
 <description>May 19, 1970: A patent describes using light detection and timed control to thin crops along a row. The design is not plant identification or an autonomous tractor. Correction: a second seedling passing while the beam is off does not start another cycle.</description>
 <itunes:author>Robot Radio</itunes:author>
