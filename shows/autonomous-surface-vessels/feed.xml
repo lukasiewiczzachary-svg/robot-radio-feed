@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>The Next Step for Autonomous Ships</title>
-<description>A U.S. public meeting will prepare for the December maritime safety session. The agenda offers a look at what comes next for the IMO's non-mandatory autonomous-ship code.</description>
+<description>The United States is preparing for a December discussion on the standards for autonomous ships. A Department of State notice printed on November 23 schedules a public teleconference on December 8. Its purpose is to prepare for an international committee meeting in London the following week. This is a notice about preparing for a meeting. It does not say the government has adopted a new rule, that international delegates have reached a new agreement, or that any ship has received permission to operate. For a listener following autonomous vessels, the useful news is what the discussion is expected to be about.
+
+There is a wrinkle in the notice itself. Its heading names session 111 of the International Maritime Organization’s Maritime Safety Committee. The body describes preparations for session 112, scheduled for December 14 through 18 in London. The organization’s May announcement also identifies December’s session as 112 in its roadmap for autonomous ships. The body and the roadmap are the basis for describing the upcoming meeting. Those two events should also be kept separate: the December 8 call is a United States public preparation meeting, while the later session is the international one.
+
+One agenda item is the development of an instrument for maritime autonomous surface ships. That is not a sign that the organization is starting from zero. In May the committee adopted a non-mandatory international safety code. That code took effect in July as a non-mandatory framework for relevant cargo ships. The international organization says the new code applies to cargo ships; the non-mandatory label describes the legal status of the new code itself. Neither point tells us that a particular vessel is authorized. The May briefing stresses that other applicable mandatory instruments still apply. An instrument becoming available for use is not the same thing as mandatory international rules coming into force.
+
+The May briefing calls its approach goal-based. In plain terms, the intended level of safety still matters if a ship gets there with a different arrangement of people and equipment. The organization says the expected level of safety, security and environmental protection is that of conventional ships. The aim is not to specify that every ship use the same equipment. It is to describe the outcomes a different design and operating arrangement should support. Different equipment does not mean a different standard of care. The point is to ask how the whole arrangement meets the objective in practice.
+
+The examples in the May briefing make that idea concrete. The code addresses navigation, connectivity and remote operations. It also covers such matters as fire safety and search and rescue. Those are not a list of new sensors to install. They are areas the arrangement must address if functions are moved, shared or automated. For instance, relocating a task from a ship to a remote centre changes who can see what and where they can act. It gives engineers a different design question. It does not make the original obligation to handle the task disappear.
+
+The code also makes a distinction that can get lost in the word autonomous. The organization says the master retains overall responsibility for the ship, even if the master is not aboard. It identifies the integration of remote operations centres as one of the subjects of the framework. The mere existence of a connection to shore does not, by itself, describe how a ship is safely run. Who can see information, who can take action, and how responsibility is maintained remain part of the question. None of that requires treating humans and automation as an either-or choice.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/autonomous-surface-vessels/en/the-next-step-for-autonomous-ships-2026-11-23/
+Original source: https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23817.htm</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>393</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,22 @@
 </item>
 <item>
 <title>How a Ship Holds Position</title>
-<description>A 1970 patent proposes an extra thrust response for a ship or floating installation that has drifted beyond its position limit, so it can move back rather than merely stop drifting.</description>
+<description>A patent issued April 28, 1970 proposes taking a floating vessel back toward a selected position after wind or current pushes it away. Its controller adds a change in thrust after drift passes a chosen distance limit.
+
+A ship can stop moving and still be in the wrong place. A steady crosswind can push it away from the point where it was meant to stay. If the ship's propellers produce just enough force to cancel the wind after that drift, the ship can settle at the new point instead of returning to the old one. A patent issued April 28, 1970 proposes a way to make the correction continue long enough to bring a ship or floating platform back toward its intended position.
+
+The patent calls this dynamic anchoring. The equipment uses propulsion to oppose the motion of the floating installation. Its target is a position, rather than a course to the next port. The description takes as its starting point a system with at least two propulsion units that can change their thrust. It then treats the movement of the installation and the action required from the propellers as two things that must be joined by a controller.
+
+To see the problem, consider a simple response. Suppose the correction is proportional to the distance from the desired point. A small drift produces a small correction, and a large drift produces a larger one. If the wind keeps pushing with the same force, there can be a point where the correction finally equals that force. The installation stops drifting. But it stops at the distance needed for the controller to keep producing that correction. If it moved all the way back, the distance error would disappear, and the proportional correction would disappear with it. The wind would still be there.
+
+The proposed arrangement adds another response when that distance exceeds a selected limit. A comparator picks up the fact that the permitted amount of drift has been exceeded. Its output in the illustrated design has a fixed size and a sign. The sign says which way the installation has moved. The fixed size means the added action does not simply get larger because the instantaneous distance is larger. That output sets in motion a change that increases the return effort with time. It supplies a way to change the thrust command while the outside force persists.
+
+There are two versions of the rule for when to stop increasing that part of the command. In one, the progressive change stops when the position error falls back inside the selected limit. In the other, it stops increasing once the installation is no longer moving farther away. If an installation is still past the limit but has stopped drifting outward, those are different moments. One rule is concerned with getting back inside the distance boundary. The other uses the moment at which the outward movement ceases.
+
+That intervention has to begin with an estimate of position. In one example, the patent describes a taut line from a fixed point on the bottom to the floating installation. A device can measure the tilt of the line to provide signals for the deviation along two directions. That line is part of the measuring example. The equipment is not described as pulling the hull back to its target by taking up that line. Separate propulsion units do the corrective work. The document also says the heading can be measured against a reference heading if the arrangement needs to account for it.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/autonomous-surface-vessels/en/how-a-ship-holds-position-1970-04-28/
+Original source: https://patentimages.storage.googleapis.com/74/d2/df/200d34bf5c29e7/US3508512.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>327</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

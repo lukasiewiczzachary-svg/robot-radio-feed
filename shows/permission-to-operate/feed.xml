@@ -14,7 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Where North Carolina Places Delivery Devices</title>
-<description>Independent plain-language review of Section 20 of North Carolina Session Law 2026-46, enacted July 7, 2026, covering personal delivery device definitions, pedestrian and bicycle duty rules, human monitoring and equipment requirements, and the December 1, 2026 effective date.</description>
+<description>North Carolina enacted Session Law 2026-46 on July 7, 2026. Its personal delivery device amendments are scheduled to take effect December 1. This is a report on the statute, not guidance for a specific operation.
+
+Lawmakers in North Carolina enacted a new section of the state's transportation code on July seventh, twenty twenty six. It is labeled section twenty, and it rewrites two existing statutes dealing with what the law calls a personal delivery device. Before going further, one date matters more than any other. This section does not take effect until December first, twenty twenty six. Until that date arrives, the rewritten language is not operative law. Nothing in this report describes a rule that currently governs conduct on the ground.
+
+Start with the definition, because it draws the boundary of everything that follows. A personal delivery device is an electrically powered device built to carry cargo. It uses automated driving technology, and that technology may run with or without a remote human providing support. The law then sets three physical limits. The device may not weigh more than five hundred pounds, not counting whatever cargo it carries. It may not exceed fifty five inches in length. And it may not exceed thirty six inches in width. Any device outside those three numbers falls outside this definition entirely, and this report does not extend to it.
+
+The statute then separates where a device may be operated into two conceptual buckets, and it borrows existing legal categories to do it. In a pedestrian area, the device is given the rights and duties of a pedestrian. In other areas, including a highway shoulder, bicycle lane, or parking lot, it is given the rights and duties of an operator of a bicycle. That borrowing is not absolute. The statute carves out two exceptions. First, any pedestrian or bicycle duty that by its nature cannot apply to a machine does not apply. Second, any duty that would place an unreasonable burden on operating the device also does not apply. Both exceptions are judgment calls built into the statutory text itself, not blanket exemptions, and the law does not list which specific duties qualify.
+
+Two provisions sit at the center of how the law expects these devices to be supervised and recognized. The first is the human monitoring and control provision. It states that a human operator shall be able to monitor and exercise remote control over the navigation and operation of the device. Read plainly, that is a capability requirement. It addresses whether a human can intervene, not whether a human is watching every moment, and not how that monitoring is implemented in practice. The second is the equipment list. A device must carry a marker showing the owner's name, contact information, and a unique identification number. It must have a braking system capable of bringing it to a controlled stop. And if it operates at night, it must carry front and rear lights visible from at least five hundred feet in normal conditions. Together, these two provisions are aimed at the same underlying concern, accountability and recognizability, so that a device can be identified, reached, and stopped if something goes wrong.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/permission-to-operate/en/north-carolina-delivery-device-rule-2026-07-07/
+Original source: https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-46.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>348</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +36,20 @@
 </item>
 <item>
 <title>What a Freeway Restriction Can Do</title>
-<description>A plain-language look at Waymo's November 2026 freeway closed-lane software recall, distinguishing the company's filing from the federal acknowledgment, the affected-unit count from actual incidents, and the current interim restriction from the still-unfinished final remedy.</description>
+<description>This is Robot Radio. November twenty three, twenty twenty six. On permission to operate today, what a freeway restriction can do.
+
+Here's the stake for riders and nearby drivers alike. When a company narrows where and when a driverless system is allowed to operate, that can genuinely reduce the chance of running into a specific hazard. But a narrower set of operating conditions is a temporary shield, not a fix. An interim restriction limits exposure. It does not mean the underlying software problem has been solved. That distinction matters for anyone trying to understand what today's filing actually promises, and what it does not.
+
+The issue comes with two separate paper trails worth telling apart. One is a safety recall filing that waymo itself submitted, under federal reporting rules, describing in its own words what went wrong, how many vehicles are involved, and what the company has done so far. The other is a short acknowledgment letter sent back by federal highway safety regulators, confirming they received that filing and will be tracking it. Receiving an acknowledgment is a procedural step. It is not a government stamp of approval, and it is not a finding that the problem has been resolved.
+
+The issue itself centers on software built into two generations of waymo's automated driving system. According to the company's own description, that software could let a vehicle enter a closed freeway lane and keep driving at speed, instead of recognizing the closure and steering clear of it. Driving into a lane that has been shut down for construction, an incident, or a traffic break raises the odds of a crash. This is the only matter being covered in this report. Robot Radio is not describing any other recall or investigation involving waymo here, and this account does not touch on any other software campaign the company may have underway.
+
+It helps to keep two very different kinds of numbers apart. The company reports that a little under four thousand five hundred vehicles are potentially affected, meaning that is the full pool of vehicles running the software in question. That figure is not a count of incidents. It is a count of exposure. According to the company's own account of events, a small handful of vehicles, fewer than a dozen all together, actually entered a closed freeway lane across a span of several weeks in October and November. The overwhelming majority of the potentially affected vehicles never did anything of the sort. Treating the larger number as if it describes actual crashes or near misses would badly misread what the filing says.
+
+waymo states plainly that none of the described events involved a collision or an injury. Vehicles drove into lanes marked closed by cones, by highway patrol during a traffic break, or by construction equipment, and in every one of those cases there was no crash and nobody was hurt, according to the company's own account. That fact does not make the underlying software behavior acceptable, but it is worth stating accurately rather than letting listeners assume the worst about what actually happened on the road.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/permission-to-operate/en/what-a-freeway-restriction-can-do-2026-11-23/
+Original source: https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>393</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +60,22 @@
 </item>
 <item>
 <title>A City Road Trial Starts With One Car</title>
-<description>Gwangju's autonomous driving pilot moves from weeks of preparation to its first real-road trial, with one government-supervised test vehicle starting Monday, November 30, while broader rollout targets remain works in progress.</description>
+<description>This is Robot Radio. November twenty nine, twenty twenty six. On permission to operate today, a city road trial starts with one car.
+
+The Ministry of Land, Infrastructure and Transport announced Sunday that it will send out the first test vehicle for a pilot autonomous driving program in Gwangju starting Monday, November 30. The announcement marks a shift from weeks of behind-the-scenes preparation to an actual vehicle operating on public streets, even though it is only a single car to start.
+
+Two weeks earlier, on November 16, the ministry described a city still getting ready. At that point, 67 software-defined vehicles had been delivered by Hyundai Motor to companies retrofitting them with sensors and autonomous systems, and RideFlux had just filed for a temporary operating permit on its first vehicle. The ministry was still reviewing paperwork and running vehicle evaluations, a joint operations office had not yet opened, and safety drills involving police and fire departments were still being planned. That earlier update was about setting up systems, not about cars driving on real roads.
+
+By the November 29 report, the count of delivered vehicles had risen to 105, spread across Hyundai Motor, Autonomous A2Z and RideFlux, all undergoing the same retrofitting and inspection process described two weeks before. That is real progress from the 67 vehicles noted on November 16, but it is still short of the government's own target of 120 vehicles on the road by the end of this year, and further still from the 200-vehicle goal set for January. Those numbers are stated ambitions, not accomplishments, and the gap between them and the current count is a measure of how much retrofitting and permitting work remains.
+
+The distinction between preparation and an actual road trial matters because the two involve very different kinds of work. Retrofitting means installing sensors and self-driving software onto vehicles that were originally built as conventional software-defined cars. Inspection means checking that each modified vehicle meets safety requirements before it is allowed anywhere near traffic. Temporary permits are government approvals granted case by case, confirming that a specific vehicle has passed review. None of that is the same as a vehicle actually driving itself down a public street, which is what begins on Monday with a single car.
+
+Initial trials will concentrate on major roads around Gwangju Songjeong Station, Pyeongdong Industrial Complex and Cheomdan Area, before the program expands into other parts of the city. Through the first half of next year, safety drivers will stay on board every vehicle, ready to take control during emergencies. Alongside the self-driving cars, manually driven vehicles will also gather traffic data outside the designated test zones, feeding into standardization guidelines developed jointly by the ministry and the Korea Transportation Safety Authority.
+
+That authority, known as KOTSA, has also been adjusting to the pace of the rollout. On November 18, it launched a temporary task force dedicated to processing permit requests, expanding its safety verification staff from two people to five. With autonomous vehicle operations nationwide projected to reach 3,000 vehicles next year, the ministry says it plans to streamline permit procedures for vehicles sharing identical specifications, rather than reviewing each one from scratch.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/permission-to-operate/en/a-city-road-trial-starts-with-one-car-2026-11-29/
+Original source: https://www.koreatimes.co.kr/business/companies/20261129/gwangju-to-launch-real-road-autonomous-car-trial</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>394</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,7 +86,16 @@
 </item>
 <item>
 <title>What Ohio’s Driverless Vehicle Bill Would Require</title>
-<description>An Ohio proposal addresses what driverless vehicles would do after a failure and how emergency responders would get information.</description>
+<description>An Ohio House bill introduced October 28, 2026 proposes conditions for operating fully autonomous vehicles on public roads. House Bill 1034 is a proposal, not an enacted law.
+
+For operation without a human driver, the introduced text addresses what should happen if the automated driving system fails and cannot perform the full driving task in its intended conditions. It would require the vehicle to be programmed to reach a condition intended to reduce collision risk.
+
+The bill also proposes that manufacturers publish an interaction plan for fully autonomous vehicles intended to operate without a driver. The plan would cover access to fleet support, how to recognize autonomous mode and how to remove or tow the vehicle safely. Emergency responders would have access to that information inside and outside the vehicle, and the manufacturer would put it on its website.
+
+The proposal distinguishes a human driver present to monitor and take over from a passenger in a vehicle that meets the proposed driverless conditions. The latter would not need a driver’s license or the ability to take immediate control. The introduced bill addresses roles as well as vehicle behavior. It does not itself grant permission to operate.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/permission-to-operate/en/ohio-hb1034-introduced-2026-10-28/
+Original source: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>268</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

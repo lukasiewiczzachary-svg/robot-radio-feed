@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Two Models for Humanoid Robot Developers</title>
-<description>At its first developer conference in Shenzhen, EngineAI described two humanoid robot models and set out plans for developer access and independent reproduction.</description>
+<description>Two new models were the headline at EngineAI’s first Worldwide Developer Conference in Shenzhen. The company’s November 29 announcement describes one model for coordinating how a humanoid moves and handles objects, and a broader behaviour model that is supposed to carry actions from one robot to another. Those aims are related, but they are not the same. One asks how to connect a direction with a useful movement. The other asks how much of that movement is reusable when the machine or the situation changes. Whether either delivers on those ambitions depends on what developers can reproduce.
+
+EngineAI calls the first model Awaken-HI. It describes it as a vision-language-action model for humanoid loco-manipulation, the problem of moving the body and manipulating something as part of the same job. According to the release, one action component predicts human motion and translates it into motion a robot can perform. That distinction matters. The movement that makes sense for a person is not necessarily the movement a robot can execute. Human movement is the starting point in the account, not a guarantee that every motion can or should be transferred verbatim.
+
+EngineAI says it pretrained this model on a data set representing fifty thousand hours of whole-body human motion. It also reports a ninety percent success rate on combinations of instructions the model had not seen before. The number is a result the company reports, not a result that this announcement allows a reader to independently reproduce. The release does not give the list of tasks, the number of attempts or a precise definition of a successful run. It would be a mistake to read success on that evaluation as a general reliability number for humanoid robots.
+
+What makes a new combination different from a new operation? Imagine hearing a direction that combines familiar ideas in an unfamiliar order. That is not the same as learning an entirely new move. The company’s choice of benchmark wording leaves room for that distinction. It says the combinations of instructions were new, not that every constituent movement or physical condition was new. Without the individual test cases, the announcement gives us a direction to investigate, not a way to know how far these results carry beyond the evaluation. The next question is what changes when another team tries it.
+
+The second model, EngineAI-BFM, addresses a wider range of behaviour. The company describes it as combining dynamic movements of the whole body with fine manipulation. It also claims that behaviours can be adapted across robots, and that the model can account for physical forces in contact. For a developer, that promise raises a practical question: how much of an action comes from the model, and how much must be adjusted for the machine doing it? The release describes the joint ambition, but it does not specify how much adaptation developers will have to do on each platform.
+
+The announcement also sets out plans to open the behaviour model’s weights and a human-motion component, alongside access to motion-control and obstacle-avoidance interfaces. The language is forward-looking. It does not establish that independent teams can download all of these components now, that they can train them from scratch, or that every component will carry the same terms. We also should not confuse an interface with a distributable model. An interface allows developers to ask for a function; access to weights provides a different opportunity to examine or run a model. Details of availability will matter to actual use.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-foundation-models/en/engineai-brings-two-models-to-its-developer-conference-2026-11-29/
+Original source: https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>398</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +38,16 @@
 </item>
 <item>
 <title>A robot map that can correct its own memory</title>
-<description>November 27, 2026: Robbyant releases mapping and navigation models that help robots correct their maps and remember places between tasks. The company reports benchmark results, not fleet deployment.</description>
+<description>A robot can pass the same cabinet on two different assignments. If it remembers the first trip, the second assignment starts with a promising destination rather than a fresh search. The cabinet is an illustration, not a demonstration the company reported. Remembering places between tasks is the problem Robbyant set out to tackle on November 27 with two software models for mapping and navigation.
+
+The mapping model updates its internal representation when it corrects a position estimate. On one urban route just over five kilometers long, the company reported about 31 meters of average trajectory error with its previous model and under five meters with the new one. That is a result from one benchmark, not a guarantee for another route.
+
+The navigation model can use the stored map to retrieve places and objects from earlier tasks. The company’s end-to-end tests reported about 56 percent success on one benchmark and about 32 percent on a separate dataset built from scenes it captured. The drop is a reminder that a robot can remember a place and still fail to reach it.
+
+Robbyant has released technical reports, code, and specified model weights. Those materials let other teams inspect the approach. The announcement does not show that a fleet could rely on it through an ordinary shift.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-foundation-models/en/robbyant-robot-map-memory-2026-11-27/
+Original source: https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?lang=en&amp;publisherId=259167</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

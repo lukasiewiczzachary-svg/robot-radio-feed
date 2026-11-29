@@ -14,7 +14,20 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When Human Motion Becomes Training Data</title>
-<description>j-mex Inc. issued a release, datelined Hsinchu on November 27, 2026, and carried by PR Newswire APAC with a visible outlet timestamp of November 29, 2026 at 23:13 in Taiwan (+08:00), describing a plugin that company says is supported in NVIDIA Isaac Capture, positioned as another option for collecting full-body human motion data and teleoperation demonstrations for robotics use.</description>
+<description>On November 29, 2026, PR Newswire APAC posted a release from j-mex, datelined November 27. The company says that AgileMaster is supported in NVIDIA Isaac Capture, adding another way to collect motion demonstrations. That is an integration announcement, not a reported deployment result.
+
+Two dates matter here. The release from j-mex carries a date of November twenty seven. The wire service posted it in Taiwan on November twenty nine. The company says its AgileMaster system is now supported by NVIDIA Isaac Capture. The dates do not tell us when any particular robot began using it. What the company has announced is another route for recording the motions a person makes during a demonstration.
+
+Turning to what the company itself claims. The release says a plugin called AgileMaster is supported in a system named NVIDIA Isaac Capture. That is a compatibility statement, and it is attributed to the company making it, not to en vid ee uh. The release does not say that en vid ee uh has validated any outcome, confirmed any performance figure, or endorsed any result produced using the plugin. What the company describes is narrower: the plugin is presented as another option for collecting full body motion data and teleoperation demonstrations. That is a data collection claim, not a claim about what any robot later did with that data.
+
+The release also describes how the motion itself gets captured. It says wearable inertial sensors record body movement without relying on external cameras, for that particular motion tracking workflow. That is a statement about one capture method, not a claim that cameras are absent from robots generally, or absent from training environments broadly. The release is specific to the tracking system it describes, and extending that statement beyond its stated scope would not be supported by the release.
+
+From there, the release describes a process called retargeting, where the recorded human motion is mapped onto a different body, meaning a robot's body rather than the human demonstrator's own proportions. The company also mentions connectivity to robot operating system two, and gives examples drawn from humanoid and robotic arm workflows. Taken together, these pieces describe a pipeline: a human moves, wearable sensors record that movement, the plugin and capture system handle the data, and retargeting adapts it to a different skeletal structure before it reaches a robotics software environment.
+
+Consider the difference between observing a movement and issuing a robot command. The movement record is about the human body. The eventual command must apply to the machine body. That distinction is why the announcement mentions motion retargeting separately from motion capture. The release discusses both humanoid machines and robot arms. An arm is not a whole human body, and a humanoid is still not a person. Data collected from a person does not remove those differences. A workflow that can receive the movements gives developers an input they can work with. It does not show that the input is suited to every task, nor whether any later training will learn the part of the demonstration that matters.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-training-data/en/when-human-motion-becomes-training-data-2026-11-29/
+Original source: https://en.prnasia.com/releases/global/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-558455.shtml</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>346</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -14,7 +14,24 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When a Rescue Drone Shows Up on the Display</title>
-<description>Robot Radio reports on the November 26, 2026 announcement describing a September test in which a drone maker's medical-response drone was made electronically visible on the navigation display of an air ambulance helicopter, operated by an emergency aviation operator, in Stockholm airspace.</description>
+<description>On November 26, 2026, Everdrone said a September test with the air-ambulance operator Avincis showed its civilian emergency-response drone on a compatible helicopter navigation display. That establishes what the companies reported seeing on the test, not general separation assurance.
+
+A drone maker that builds autonomous aircraft for emergency medical response and an operator that flies air ambulance helicopters have announced the outcome of a test meant to help the helicopter crew see the drone on its display in Stockholm.
+
+The announcement came out today, but the test itself happened earlier, on September eleventh. That gap matters. What is new this week is not a new flight. It is the public confirmation, and the detail, of what that earlier test actually showed.
+
+Here is the distinction worth holding onto. The drone was made electronically visible. That is different from saying the drone was authorized for routine flying alongside helicopters, and different again from saying this setup is now proven safe for everyday use. A single successful test of visibility is a demonstration, not a standing capability.
+
+So what actually happened. The medical drone, which is normally used to rush equipment like defibrillators to people in the middle of a medical emergency, broadcast a signal carrying its position. That signal was picked up by a feature inside the helicopter, a feature now built into a screen the pilot already uses as part of normal flying. Before this test, similar position information could be shared with piloted aircraft, but only through separate, bolt-on tools. The shift here is that the drone's position could appear on a system the pilot was already looking at, instead of on a second screen competing for attention.
+
+Why would that matter to an air ambulance crew. Picture a pilot flying toward an emergency, already managing weather, terrain, and a tight approach. Adding a brand new screen to monitor is its own kind of burden. Folding a new type of traffic into a display the crew is already trained on, already trusts, and already glances at by habit, is a very different proposition. The point was to put the information in a place the crew already uses. The announcement did not measure pilot workload.
+
+That is the idea behind the phrase shared awareness. It does not mean the drone and the helicopter are coordinating a maneuver, and it does not mean either aircraft is reacting to the other. It means the crew has one more piece of information available, in the place they already look, about what else might be nearby. For a crew whose job already includes constant scanning, every additional bit of visibility folded into a familiar display is one less thing competing for a split second of attention.
+
+The organizations involved were careful in how they described this. The head of flight operations for the helicopter side said flight safety is always the top priority, and that the organizations could not help the patients who need them if the helicopter's safety could not be assured. The chief executive of the drone maker said the goal from the start has been for drones to be a visible, integrated part of the airspace they share with piloted aircraft, rather than a separate system running alongside it.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/shared-skies/en/when-a-rescue-drone-shows-up-on-the-display-2026-11-26/
+Original source: https://news.cision.com/everdrone-ab/r/everdrone-and-avincis-test-new-technology-to-enable-safer-operations-between-drones-and-air-ambulanc%2Cc4429286</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>354</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
