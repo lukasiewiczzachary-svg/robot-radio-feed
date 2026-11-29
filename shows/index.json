@@ -1484,6 +1484,18 @@
    "feed": "shows/remote-hands/feed.xml",
    "items": [
     {
+     "audio": "audio/cad5ea31-9fff-fcfd-1e28-104b4b95a477.mp3",
+     "audio_bytes": 2938714,
+     "audio_sha256": "cad5ea319ffffcfd1e28104b4b95a4778118aaf4a315a1b24c302890ff7e8012",
+     "event_id": "remote-hands-when-the-operator-taught-the-robot-by-moving-2017-11-29",
+     "guid": "cad5ea31-9fff-fcfd-1e28-104b4b95a477",
+     "locale": "en-us",
+     "source_ids": [
+      "b005f2912f43f1f9bce9b1d020cb381cc3be01834d83764e0c3dd35aa3c59075"
+     ],
+     "source_url": "https://global.kawasaki.com/en/corp/newsroom/news/detail/?f=20171129_0725"
+    },
+    {
      "audio": "audio/66d92841-3c2f-4033-5a5a-1dde22eb45f3.mp3",
      "audio_bytes": 3197639,
      "audio_sha256": "66d928413c2f40335a5a1dde22eb45f34ceb01aa5403c68096b1a557ca101a77",
