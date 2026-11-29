@@ -49,6 +49,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/9f9890a0-9d78-7bcc-cdac-6ec114d27fca.mp3",
+     "audio_bytes": 2180954,
+     "audio_sha256": "9f9890a09d787bcccdac6ec114d27fca74085319905a2302578322e851ab311e",
+     "event_id": "agricultural-robotics-greenhouse-watering-circuit-1970-08-18",
+     "guid": "9f9890a0-9d78-7bcc-cdac-6ec114d27fca",
+     "locale": "en-us",
+     "source_ids": [
+      "9c96bc857198da5da7ab37e984f3b7d86535fea0a968ac0701365e9d0b29b71a"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3524471"
+    },
+    {
      "audio": "audio/37a19e1d-05ab-8e26-ea54-0081fa4e1095.mp3",
      "audio_bytes": 2130798,
      "audio_sha256": "37a19e1d05ab8e26ea540081fa4e10952ae2803ec94b5d515056577d3d99c475",
