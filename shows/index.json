@@ -299,6 +299,19 @@
    "feed": "shows/below-the-surface/feed.xml",
    "items": [
     {
+     "audio": "audio/a63b8f5e-75ac-6bdf-08d9-30f0518ca0af.mp3",
+     "audio_bytes": 3085626,
+     "audio_sha256": "a63b8f5e75ac6bdf08d930f0518ca0afbf5c1f2e6cada45ecbebb484e5db9b41",
+     "event_id": "below-the-surface-the-student-robot-that-reached-lake-ontarios-bottom-2006-11-30",
+     "guid": "a63b8f5e-75ac-6bdf-08d9-30f0518ca0af",
+     "locale": "en-us",
+     "source_ids": [
+      "013a93972627cdf5d11aea6bfc4c85ac83bcdfc4acf72f26654af6f87306b59b",
+      "273ef5a8288d5d3d0a647eff51e672b83c924298fe64e4299878949ff69e6400"
+     ],
+     "source_url": "https://www.rit.edu/news/student-built-explorer-unlocks-lake-ontario-secrets"
+    },
+    {
      "audio": "audio/650a3183-5bac-d27e-ff67-5a80e7c77531.mp3",
      "audio_bytes": 2083360,
      "audio_sha256": "650a31835bacd27eff675a80e7c775312a8625cc8895bb0e4ffb13e5811e409f",
