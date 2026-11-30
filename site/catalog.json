@@ -1789,6 +1789,32 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "before-a-hand-reached-2022-12-01",
+    "lang": "en",
+    "title": "Before a Hand Reached",
+    "description": "What can a robot learn before a person reaches? A December 1, 2022 paper from a Hamburg research team compares three ways of coordinating a person and a robot at one table. The Shared Workcell looks at what an earlier cue changed, why block counts and separation told different stories, and where the predictions fell short.",
+    "original": "2022-12-01",
+    "published": "2022-12-01",
+    "source": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.1068274/full",
+    "paragraphs": [
+      "The work on the table was simple. Touch a wooden block, then move to another one. The harder part was deciding what to do when a person might reach for the same block. In a paper published December 1, 2022 in Frontiers in Neurorobotics, Jianzhi Lyu, Alexander Maÿe and colleagues at the University of Hamburg and University Medical Center Hamburg-Eppendorf tested whether a robot could benefit from a cue about where someone was about to reach, instead of waiting for the hand to move.",
+      "Seventeen participants shared a laboratory table with a robot arm. Both had blocks to touch. They were not assembling products, and the participants were cued to reach for one of five known locations. A training session let the researchers learn how each participant’s brain activity responded when looking at targets on that table. The signal gave the robot a prediction about where someone was looking. The team also tested a separate estimate of visual attention from the same recording. Neither told the robot what a person was thinking.",
+      "The researchers compared three conditions: tracking the arm after it moved, using the earlier target prediction, and using that prediction while adjusting the robot’s speed in response to the attention estimate. The third condition produced the most robot touches on average. The study measured separation independently. The earlier target prediction alone produced the largest average closest distances; adding adaptive speed did not make that difference statistically clear between the two prediction conditions. Both kept more distance on average than tracking the arm alone in this test.",
+      "The study also shows what an early cue could not do. In the first session after training, median target prediction accuracy was 88 percent, but individual accuracy could be as low as 50 percent. The authors also found instances in which the arms moved closer than intended. In the subset they examined, quick movements by participants accounted for most of those cases. The table experiment shows why an earlier cue can help a robot make room, and why it still needs to be treated as a guess, not as a safeguard."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Lyu and colleagues, Frontiers in Neurorobotics: Coordinating human-robot collaboration by EEG-based human intention prediction and vigilance control, December 1, 2022",
+        "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.1068274/full",
+        "published": "2022-12-01"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "fleet-control",
     "show_name": "Fleet Control",
     "key": "when-private-freight-became-a-subscription-2022-11-30",
