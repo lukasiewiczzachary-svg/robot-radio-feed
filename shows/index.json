@@ -3225,6 +3225,20 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/1d7cc134-a5ed-9c34-48d9-f9e55bf03b71.mp3",
+     "audio_bytes": 6149685,
+     "audio_sha256": "1d7cc134a5ed9c3448d9f9e55bf03b71a737e63ffb65c021271feebb81548f7a",
+     "event_id": "the-shared-workcell-when-practice-had-a-partner-2021-12-02",
+     "guid": "1d7cc134-a5ed-9c34-48d9-f9e55bf03b71",
+     "locale": "en-us",
+     "source_ids": [
+      "223f1e2f6d9adf453819daac6a165add8cae58dd7736d73f1877209c8bbfaec5",
+      "4d160ed3c5b49ed532b6f9fec9378c93ca7870733f4ee52463d1721869c9acda",
+      "f9d2a6e0724cda0413a7307ad826e12eb73e9183189d97d51d358875eb83881c"
+     ],
+     "source_url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2021.760132/full"
+    },
+    {
      "audio": "audio/1b80b336-52a7-3937-fd28-bffb7e42a18d.mp3",
      "audio_bytes": 2784487,
      "audio_sha256": "1b80b33652a73937fd28bffb7e42a18d9df569e2cfdd670e595f4b8d83a42932",
