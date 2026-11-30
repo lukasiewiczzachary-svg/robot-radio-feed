@@ -1264,6 +1264,44 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "the-robot-above-the-plants-2023-12-01",
+    "lang": "en",
+    "title": "The Robot Above the Plants",
+    "description": "In a December 1, 2023 paper, researchers modeled a greenhouse robot that could change how its tool was suspended above a planting bed. Agricultural Robotics compares that modeled reach with ETH Zurich’s real field observation platform and UC Berkeley’s AlphaGarden trials, where covering the ground, growing a mix of plants, and using less water were three different outcomes.",
+    "original": "2023-12-01",
+    "published": "2023-12-01",
+    "source": "https://www.mdpi.com/2218-6581/12/6/165",
+    "paragraphs": [
+      "From above a planting bed, a sensor can look down on leaves without taking up an aisle. A tool suspended in the same place might have a different job: it needs to reach close enough to tend the plants. On December 1, 2023, researchers from the University of Ibagué and the University of Castilla-La Mancha published AgroCableBot, a greenhouse and urban-farming robot design that asked how much space a cable-suspended tool could actually use.",
+      "Andrés García-Vanegas and colleagues compared a version with fixed supports to one that could change where its support cables entered the working space. In the model, the fixed arrangement lost usable room as the tool descended. Moving the supports enlarged the modeled workspace. It changed the cable forces even when the simulated tool followed much the same square path. The paper used measurements of components to inform the model, but the agricultural trajectories were simulations. The authors left physical validation with actual planting, irrigation and crop monitoring for future work.",
+      "An earlier Swiss project put a cable-suspended machine to a different use. In a report published June 27, 2016, ETH Zurich described the Field Phenotyping Platform that its crop scientists had launched June 10 at Lindau-Eschikon. Inspired by suspended sports cameras, it carried instruments over research plots without driving over the ground beneath them. The scientists intended to follow plant growth and flowering in varieties of crops including wheat, soy and maize. Visible and infrared images, spectra and measurements of structure offered different views of the same plants. None of those views, by itself, showed why a given patch was growing differently.",
+      "At the University of California, Berkeley, the AlphaGarden project put observation and tending in the same testbed. Rishi Parikh’s May 11, 2023 technical report describes a gantry rather than a suspended cable system, and a physical indoor garden growing several plant types together. A camera and soil sensors helped researchers estimate what was happening in the beds. A simulation tested decisions about growth, pruning and watering; the researchers then evaluated decisions in the physical garden. The model represented a plant with a center and radius, a useful simplification for experimenting, but not an exact account of leaf shape, shade or the conditions in a field.",
+      "The Berkeley report separates the amount of ground covered by leaves from how evenly that cover was shared among plant types. A garden can score well on one and poorly on the other. In two side-by-side comparisons of human-tended and robot-system-tended beds, the report found broadly comparable canopy cover and diversity on the final day. The human comparison involved professional horticulturalists from Berkeley’s Oxford Tract Greenhouse. One comparison recorded 413.5 liters for the human-tended bed and 260.6 liters for the robot-system bed, about 37 percent less for the latter. In the other, a malfunction on one meter and a reset of the other meant the robot’s water use had to be estimated and the human bed’s total was only a lower bound. The report’s roughly 44 percent figure in that case is not an equally direct measurement. It is not a greenhouse-wide promise. Some work on the robot side also required people.",
+      "These are three different answers to a question that starts with the same view. AgroCableBot modeled where a tool might be able to go. The ETH system collected observations without travelling through the plants. The Berkeley tests asked how particular care decisions played out in physical, mixed-crop beds. An open space above a plant makes each of those jobs possible in a different way. It does not make one job evidence for the next."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "García-Vanegas and colleagues, Robotics: AgroCableBot: Reconfigurable Cable-Driven Parallel Robot for Greenhouse or Urban Farming Automation, December 1, 2023",
+        "url": "https://www.mdpi.com/2218-6581/12/6/165",
+        "published": "2023-12-01"
+      },
+      {
+        "title": "Peter Rüegg, ETH Zurich: Eye in the sky to monitor crops, June 27, 2016",
+        "url": "https://ethz.ch/en/news-and-events/eth-news/news/2016/06/eye-in-the-sky-to-monitor-crops.html",
+        "published": "2016-06-27"
+      },
+      {
+        "title": "Rishi Parikh, UC Berkeley EECS: AlphaGarden: Leveraging Simulation in Developing an Autonomous Real-Sim-Real Pipeline for Polyculture Gardening, May 11, 2023",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-120.html",
+        "published": "2023-05-11"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-road-image-looked-real-2023-11-30",
