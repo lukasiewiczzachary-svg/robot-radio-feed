@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg</url><title>Aerial Survey Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>Reading a Forest Road From Above</title>
+<description>On November 30, 2023, Joon-Kyu Park and Keun-Wang Lee reported how a drone laser survey became a set of cross sections and a three-dimensional view of a South Korean forest project. Aerial Survey Robotics compares their measurements with earlier field checks in California and network mapping in Spain, where a map could be mostly right about the roads it showed and still miss many of the roads on the ground.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>1161</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.kais99.org/jkais/journal/Vol24No11/vol24no11p006.pdf</link>
+<guid isPermaLink="false">65adbd6c-9ff5-93f7-455f-18c4c3059ea6</guid>
+<pubDate>Thu, 30 Nov 2023 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/65adbd6c-9ff5-93f7-455f-18c4c3059ea6-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/65adbd6c-9ff5-93f7-455f-18c4c3059ea6.mp3" length="9287932" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>On November 30, 2023, Joon-Kyu Park and Keun-Wang Lee reported how a drone laser survey became a set of cross sections and a three-dimensional view of a South Korean forest project. Aerial Survey Robotics compares their measurements with earlier field checks in California and network mapping in Spain, where a map could be mostly right about the roads it showed and still miss many of the roads on the ground.</p><p>Original sources:</p><ul><li><a href="https://www.kais99.org/jkais/journal/Vol24No11/vol24no11p006.pdf">Park and Lee, KAIS: Usability Evaluation of Laser Scanning Technology in Establishing Forest Geospatial Information for Forest Road Construction, November 30, 2023</a></li><li><a href="https://iforest.sisef.org/contents/?id=ifor2989-012">Prendes and colleagues, iForest: Large scale semi-automatic detection of forest roads from low density LiDAR data on steep terrain in Northern Spain, July 5, 2019</a></li><li><a href="https://www.mdpi.com/2072-4292/2/4/1120">White and colleagues, Remote Sensing: Forest Roads Mapped Using LiDAR in Steep Forested Terrain, April 15, 2010</a></li></ul>]]></content:encoded></item>
+<item>
 <title>What Whales Do When a Research Drone Flies Over</title>
 <description>A drone can collect breath samples from killer whales without bringing the research boat as close. But the aircraft is still near a wild animal. A study published online in Marine Mammal Science on October 12, 2024 examined what the whales did while researchers flew overhead.
 

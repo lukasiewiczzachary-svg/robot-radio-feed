@@ -7,6 +7,20 @@
    "feed": "shows/aerial-survey-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/65adbd6c-9ff5-93f7-455f-18c4c3059ea6.mp3",
+     "audio_bytes": 9287932,
+     "audio_sha256": "65adbd6c9ff593f7455f18c4c3059ea65538c44ad27084158705cdc65fea8972",
+     "event_id": "aerial-survey-robotics-reading-a-forest-road-from-above-2023-11-30",
+     "guid": "65adbd6c-9ff5-93f7-455f-18c4c3059ea6",
+     "locale": "en-us",
+     "source_ids": [
+      "2ac99d91959dcf2461cfac43f3a8b887d17f0b363a8721dd50f7a36108e107c7",
+      "a1adbc99fc2bfe8b20955838d8355a80c12f466ca57a95893769e4e175cbfb38",
+      "e1d0b673b49a1870059dacecdffccced84df021565da55ed519ceea5483079ef"
+     ],
+     "source_url": "https://www.kais99.org/jkais/journal/Vol24No11/vol24no11p006.pdf"
+    },
+    {
      "audio": "audio/2cfc5136-bc0d-f5f7-648c-1ab3369c985a.mp3",
      "audio_bytes": 2078345,
      "audio_sha256": "2cfc5136bc0df5f7648c1ab3369c985ab20ca3f8125179fc8d5f3f93a112e46f",
