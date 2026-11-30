@@ -1043,6 +1043,45 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "vienna-robotics",
+    "show_name": "Vienna Robotics",
+    "key": "what-a-washbasin-taught-a-vienna-robot-2024-12-25",
+    "lang": "en",
+    "title": "What a Washbasin Taught a Vienna Robot",
+    "description": "In the IEEE IROS proceedings dated December 25, 2024, Christoph Unger, Christian Hartl-Nesic, Minh Nhat Vu and Andreas Kugi describe ProSIP, a study from TU Wien's Automation and Control Institute and the AIT Austrian Institute of Technology. Vienna Robotics looks at the instrumented sponge, what the robot carried over to differently curved sink edges, and what the lab tests didn't establish.",
+    "original": "2024-12-25",
+    "published": "2024-12-25",
+    "source": "https://publications.ait.ac.at/en/publications/prosip-probabilistic-surface-interaction-primitives-for-learning-/",
+    "paragraphs": [
+      "A sponge sliding along the curved front lip of a bathroom sink seems like an unremarkable chore. For a robotics lab, though, that curve is a demanding test of whether a machine can keep a tool pressed against a changing surface without losing contact. Researchers at the Automation and Control Institute, known as ACIN, at TU Wien, working with colleagues at the Austrian Institute of Technology, used exactly this everyday object to study that problem. TU Wien described the laboratory work in a university article published November 7, 2024. The underlying scientific paper was presented at the IEEE/RSJ International Conference on Intelligent Robots and Systems in Abu Dhabi in October 2024, and the official proceedings record carries a publication date of December 25, 2024. That December date marks when the electronic proceedings entry was published, not a new demonstration or a product release.",
+      "To teach the robot, a person repeatedly wiped the front edge of a sink using a sponge fitted with tracking markers that a motion-capture system could follow. The robot did not learn by watching video of the person; instead, the research team recorded the sponge's position and orientation directly, frame by frame, as it moved along the sink's edge. Those recordings, combined with a detailed three dimensional model of the sink's surface, became the raw material from which the team built a mathematical description of how a tool should move while staying in contact with a curved edge. It's worth separating two things that can get blurred: a person naturally varies how much pressure they apply while demonstrating a task, but the method described in the paper models tool position and orientation along the surface, not forces or torques. TU Wien says the demonstration tool included force sensors. That is separate from the inputs modeled in the paper, which lists incorporating force and torque signals as future work.",
+      "One technical choice stands out because two demonstrations of the same cleaning motion rarely take the same amount of time, and two sinks rarely have edges of the same length. The researchers describe motion relative to the contact points along a surface path. The model responds to local surface features, rather than using elapsed time or percentage of the route as the input that determines that response. A slow pass and a fast pass can therefore contribute examples of the same contact behavior without needing their timestamps to match.",
+      "The method separates what the robot can carry over from a demonstration and what a person or a separate process still has to supply. Carried over: local information about how the edge curves at a given point, paired with the recorded tool pose relative to that curve. Supplied each time: the path to follow on a new object's surface, meaning where to clean, which in the published simulations was specified by researchers who marked points on the three dimensional mesh and connected them along the surface, and in physical trials used a calibrated setup linking the sink's position to the robot's frame of reference. Generalizing to a similarly shaped edge on a different sink is different from a robot deciding on its own what needs cleaning; the paper covers only the former.",
+      "The evidence behind the model is modest by design: four series of recorded demonstrations covering left-to-right and right-to-left wiping motions at different tool orientations, totaling forty-five individual trials and roughly two hundred thousand recorded data points along the front edge of one bathroom sink. Each series trained its own model of that cleaning style, and a fifth, combined model was trained on all the trials together, intended to help the system generalize better to sink shapes it had not seen in training. This is forty-five repeated passes over one physical object recorded in a lab, not forty-five different sinks, households, or users.",
+      "Two separate evaluations followed. In a computer simulation, the team generated new cleaning paths on sink shapes with varying curvature, including a path that turned a corner and a deliberately distorted digital sink used to test transfer. A physics engine checked whether the simulated sponge's contact area stayed pressed against the simulated sink's surface throughout the motion, without colliding with its own mounting hardware — a geometric consistency check, not a test involving people, water, or germs. Separately, on the actual nine-degrees-of-freedom robot arm built from a collaborative arm and two linear axes, the team drew marks with a whiteboard marker on real sinks and ran the generated tool motions to see whether the marks were removed. The removal of test marks shows the robot's motion kept the sponge in useful contact with the surface; it does not establish anything about hygiene, disinfection, or completeness of cleaning in a practical sense.",
+      "What the washbasin experiment demonstrates is a reproducible way to study continuous tool-to-surface contact on a shape ordinary enough to matter but curved enough to be genuinely hard to model by hand. The authors note that the same approach could, in principle, apply to tasks like drawing, polishing, or sanding, since those share the basic structure of a tool tracking a contact point across a surface — but none of those uses was tested in this study. The paper lists its own open items for future work: building models that handle different categories of surface features such as flat regions, edges, and corners within one system, adding other measured signals like force and torque, and developing more automatic ways to calibrate the setup. The paper identifies those items as future work rather than as results.",
+      "Read narrowly, the results support a specific claim: a model trained on a handful of demonstrated sponge motions along one sink's edge can generate plausible tool motions for other, geometrically similar edges, verified in simulation and corroborated in limited physical trials that erased test marks. They don't show a robot operating on its own judgment, a system that has been safety-certified, cleaning validated across many surface types, or a device ready for home or workshop use. The work, credited to Christoph Unger, Christian Hartl-Nesic, Minh Nhat Vu, and Andreas Kugi from TU Wien’s ACIN, with Vu and Kugi also affiliated with AIT, appears in the IEEE IROS 2024 electronic proceedings, dated December 25, 2024."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3f03d61e-bf4d-48d8-d243-bb34e1ec9860.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/feed.xml",
+      "duration": 1200.0
+    },
+    "sources": [
+      {
+        "title": "ProSIP: Probabilistic Surface Interaction Primitives for Learning of Robotic Cleaning of Edges",
+        "url": "https://publications.ait.ac.at/en/publications/prosip-probabilistic-surface-interaction-primitives-for-learning-/",
+        "published": "2024-12-25"
+      },
+      {
+        "title": "TU Wien: Robot Learns How to Clean a Washbasin",
+        "url": "https://www.tuwien.at/en/all-news/news/roboter-lernt-waschbeckenputzen",
+        "published": "2024-11-07"
+      }
+    ]
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Taller orbital",
     "key": "nasa-crew-logistics-testbed-2024-12-10",
@@ -2028,6 +2067,40 @@
       "The different measurements in the announcement answer different questions. The rectangle described for the glass is a size for the material being handled. The up and down travel describes how far the lift moves, not how thick or tall the glass is. The front to back stroke describes a reach of the mechanism, not a speed or a count of jobs finished. An arm payload, in turn, is a rating for one arm; the release reports it that way. These numbers should not be combined to infer how much a real line can move in a shift. The company has described a particular handling machine and an assumed cycle, not all the other operations needed to make a display.",
       "There is also a separate adjustment in the description. The company gives a maximum height from the floor to the glass on the bottom step in a cassette. It says that height is adjustable up to one thousand three hundred sixty millimeters. The reference points matter. This is about where the machine meets the cassette, not about how far the lift can travel over a complete motion or how fast the glass moves. It is another reason to read the specifications one at a time.",
       "This is Robot Radio."
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-the-milling-platform-moved-1995-11-30",
+    "lang": "en",
+    "title": "When the Milling Platform Moved",
+    "description": "On November 30, 1995, the National Institute of Standards and Technology reported that a manufacturing research facility had opened in Gaithersburg, Maryland. The team had been benchmarking an Ingersoll Milling Machine Co. hexapod since June. Pratt & Whitney joined the effort to assess parallel machine tools, and an open controller was planned for testing on the hexapod.",
+    "original": "1995-11-30",
+    "published": "1995-11-30",
+    "source": "https://www.nist.gov/news-events/news/1995/11/new-commerce-department-collaborative-facility-focuses-emerging-parallel",
+    "paragraphs": [
+      "Gaithersburg, Maryland, November 30, 1995 - The National Institute of Standards and Technology reported the opening of a new manufacturing research facility focused on an emerging category of machine tools known as parallel kinematic machines. The report says researchers had been benchmarking a machine since June. Their work centered on a hexapod built by the Ingersoll Milling Machine Co., a design that uses six movable struts acting together to position a working platform rather than relying on the stacked, serial arrangement of axes found in conventional milling machines.",
+      "The hexapod under study is configured in an octahedral arrangement, with its struts forming a geometric support structure around the moving platform. According to the report, NIST researchers wanted to understand whether this strut-based approach could offer advantages over conventional machine tool designs in areas such as accuracy, stiffness, and speed, though the report is careful to frame these as open questions under investigation rather than conclusions already reached.",
+      "Pratt & Whitney has joined NIST researchers in assessing the industrial usefulness of the parallel machine tool concept, the report states. The involvement of an established manufacturer alongside the federal laboratory reflects an effort to ground the research in practical measures of what the technology might mean for production environments, rather than treating it purely as a laboratory exercise.",
+      "As part of the collaboration, NIST planned to develop measurement methods and standard performance tests for machines of this kind. The report notes that no agreed-upon way existed yet to characterize or compare the performance of parallel machine tools against one another or against conventional equipment, and that establishing such tests was a goal of the work at the Gaithersburg facility.",
+      "Separately, NIST planned to supply an open-architecture enhanced machine tool controller for use with the octahedral hexapod. The controller itself was already being tested at a General Motors factory. The report does not say the Ingersoll hexapod was being tested there. The next step at Gaithersburg was to install the controller on the hexapod, where standardized interfaces could make experimental features easier to change.",
+      "The research takes place under the National Advanced Manufacturing Testbed, described in the report as a setting intended to give NIST and its industrial partners a shared place to study the parallel machine tool concept. The testbed is also described as a venue for developing open interfaces, suggesting an interest in standards that would allow different parties' equipment and software to work together.",
+      "The report frames remote collaboration among partners studying the testbed as a planned future activity, separate from the initial investigation already under way at the facility. This distinction matters for understanding the stage of the work: the hexapod examination and strut-based positioning study were active as of the report, while broader remote collaboration arrangements were still being planned.",
+      "No claims of demonstrated production advantage accompany the report. Instead, the questions raised, about accuracy, stiffness, speed, and how such machines might be used differently than conventional tools, are presented as the subject of ongoing assessment by NIST researchers and their industrial partners, including Pratt & Whitney, at the new Gaithersburg facility."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/82e4ec66-fbbf-d5ff-27bf-6729b8c0a213.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
+      "id": "82e4ec66-fbbf-d5ff-27bf-6729b8c0a213"
+    },
+    "sources": [
+      {
+        "title": "National Institute of Standards and Technology, Original report",
+        "url": "https://www.nist.gov/news-events/news/1995/11/new-commerce-department-collaborative-facility-focuses-emerging-parallel",
+        "published": "1995-11-30"
+      }
     ]
   },
   {
