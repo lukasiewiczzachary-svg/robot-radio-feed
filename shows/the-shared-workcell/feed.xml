@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg</url><title>The Shared Workcell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Before a Hand Reached</title>
+<description>What can a robot learn before a person reaches? A December 1, 2022 paper from a Hamburg research team compares three ways of coordinating a person and a robot at one table. The Shared Workcell looks at what an earlier cue changed, why block counts and separation told different stories, and where the predictions fell short.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>348</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.1068274/full</link>
+<guid isPermaLink="false">1b80b336-52a7-3937-fd28-bffb7e42a18d</guid>
+<pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/1b80b336-52a7-3937-fd28-bffb7e42a18d-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b80b336-52a7-3937-fd28-bffb7e42a18d.mp3" length="2784487" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>What can a robot learn before a person reaches? A December 1, 2022 paper from a Hamburg research team compares three ways of coordinating a person and a robot at one table. The Shared Workcell looks at what an earlier cue changed, why block counts and separation told different stories, and where the predictions fell short.</p><p>Original sources:</p><ul><li><a href="https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.1068274/full">Lyu and colleagues, Frontiers in Neurorobotics: Coordinating human-robot collaboration by EEG-based human intention prediction and vigilance control, December 1, 2022</a></li></ul>]]></content:encoded></item>
+<item>
 <title>Who Leads When Two Move Together?</title>
 <description>What makes two people partners when they move the same object? On November 30, 2012, Nathanaël Jarrassé, Themistoklis Charalambous and Etienne Burdet published a framework for telling shared work apart from assistance and competition. We trace the question from a physical experiment by Kyle Reed and Michael Peshkin, where a robot passed as human but failed to reproduce the human pairs’ speed gains, to Daniel Braun, Pedro Ortega and Daniel Wolpert’s experiments on the division of effort. The framework offers a way to interpret those contrasts; it is not an industrial deployment or a safety result.</description>
 <itunes:author>Robot Radio</itunes:author>

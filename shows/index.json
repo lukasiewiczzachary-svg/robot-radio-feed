@@ -3163,6 +3163,18 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/1b80b336-52a7-3937-fd28-bffb7e42a18d.mp3",
+     "audio_bytes": 2784487,
+     "audio_sha256": "1b80b33652a73937fd28bffb7e42a18d9df569e2cfdd670e595f4b8d83a42932",
+     "event_id": "the-shared-workcell-before-a-hand-reached-2022-12-01",
+     "guid": "1b80b336-52a7-3937-fd28-bffb7e42a18d",
+     "locale": "en-us",
+     "source_ids": [
+      "0ca69af2dd4f66c5d59a59b437888140ddb99e6b9218a757a7ea47b29102b7b8"
+     ],
+     "source_url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.1068274/full"
+    },
+    {
      "audio": "audio/d3e3b6b2-39b8-60c5-c48f-d692513e2e0e.mp3",
      "audio_bytes": 6655625,
      "audio_sha256": "d3e3b6b239b860c5c48fd692513e2e0e10a9a41605646e88629dc50d8b2f25f9",
