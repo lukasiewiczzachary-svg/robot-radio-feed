@@ -1185,6 +1185,33 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-the-robots-position-changed-its-energy-use-2024-12-01",
+    "lang": "en",
+    "title": "When the Robot’s Position Changed Its Energy Use",
+    "description": "One physical ABB arm and several computer models helped researchers ask whether a workstation’s layout changes how much energy a robot uses. The December 1, 2024 study found that cycle times and energy figures told different stories, partly because the two energy readings did not include the same equipment.",
+    "original": "2024-12-01",
+    "published": "2024-12-01",
+    "source": "https://www.mdpi.com/2504-4494/8/6/276",
+    "paragraphs": [
+      "Two workstations can ask the same industrial arm to complete the same job and still draw different amounts of electricity. The difference may be where the work sits relative to the robot. On December 1, 2024, Roman Ruzarovsky, Tibor Horak and Robert Bocak of the Slovak University of Technology in Bratislava published a study of that question. They compared one physical ABB IRB 120 arm with its simulation and used computer models to examine other ABB robots.",
+      "The physical robot was the check on what the simulation could measure. The researchers compared task times and energy figures across a series of work heights. The timing figures were close: most deviations in the paper’s table were around one or two percent. The energy comparison was different. The recorded and simulated values followed broadly similar trends, but the simulation reported higher values.",
+      "One reason, the authors explained, was that the two figures counted different equipment. The physical energy reading was for the robot and excluded its control cabinet. The simulation included cabinet consumption. The comparison does not tell us how much of the difference would remain if both readings covered exactly the same equipment. It does show why matching cycle times does not, on its own, establish that two energy numbers are interchangeable.",
+      "The wider comparison covered six related industrial arms in simulation, not six other physical installations. The authors evaluated 274 paths and retained 173 under their study criteria. Changing the relative position of the task and robot affected both energy and time in the model. A position with a lower modeled energy demand did not always finish the task sooner. The results did not establish a universal placement rule; the tested arms shared a manufacturer and a general design, and the model runs did not test different tool or payload demands.",
+      "The practical question is narrower than where every factory should put a robot. Positions that are all reachable are not necessarily equivalent, and a useful comparison needs to say what the energy number includes. The study exposes two choices that can otherwise be mistaken for one: where an arm does its work, and where the measurement draws the line around the equipment doing it."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Ruzarovsky, Horak and Bocak, Evaluating Energy Efficiency and Optimal Positioning of Industrial Robots in Sustainable Manufacturing, December 1, 2024",
+        "url": "https://www.mdpi.com/2504-4494/8/6/276",
+        "published": "2024-12-01"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "when-remembering-a-route-in-order-helped-2024-12-01",
