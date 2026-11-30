@@ -2083,6 +2083,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-pallet-that-located-the-workpiece-1970-12-01",
+    "lang": "en",
+    "title": "The Pallet That Located the Workpiece",
+    "description": "A December 1970 patent proposes separating two jobs on a machine-shop floor: conveyors carry pallets between tools, while each station locates and holds the work for its own cut. The patent describes a design, not a documented factory installation.",
+    "original": "1970-12-01",
+    "published": "1970-12-01",
+    "source": "https://patentimages.storage.googleapis.com/4c/82/17/7e75f0d6a7da67/US3543392.pdf",
+    "paragraphs": [
+      "A conveyor can deliver a metal part to a machine tool. But delivery and positioning are different jobs. A milling or drilling station must know where the metal sits relative to its cutter. U.S. Patent 3,543,392, granted December 1, 1970, proposes a way to give each job to a different part of the system. The conveyor carries the load across the shop; the receiving station locates the work for machining.",
+      "The grant names Charles B. Perry, Raymond L. Bomkamp and Kendall F. Bone. It describes a group of machine tools connected by conveyors. A piece of material can travel on a pallet fitted to hold it. Some stops along the way are places where a machine can work on it; that does not mean every pallet must make the same stops. The patent discusses moving work through the available stations and provides for storage and staging alongside the machine group. Its subject is the relationship between a part, its carrier and the stations that receive it.",
+      "That relationship matters because a piece of metal rarely offers the same convenient place to hold it at every step. As an illustration, imagine a casting with an irregular side that is difficult to locate directly; this is not a documented workpiece. Attaching it to a carrier gives the machine a recognizable object to receive. The carrier does not turn an irregular piece into a regular one. It provides a consistent way to place and hold that particular piece in the machine. The shape of the part and the shape by which a station locates it do not have to be the same.",
+      "The patent treats location as a separate operation. On the conveyor the carrier is freight. At the machine tool it becomes part of the arrangement that holds the work. What matters in the second setting is the relation between the carrier and the machine. If a cutting operation is laid out against a known reference, simply getting the work close to the machine is not enough. The station has to receive it in a repeatable position. The grant’s approach makes that precision a local responsibility rather than asking the length of the conveyor to establish it.",
+      "This is a different problem from following a workpiece that is still in motion. Here the work reaches a place where it can be located and held for machining. The transportation system can link machines whose operations differ while each machine has its own responsibility for placing the work. Milling and drilling are examples in the patent, not a claim that a carrier could make every machine interchangeable. A station still has to perform the cut for which it is equipped.",
+      "That separation also helps explain why the document pictures more than a line of machines. Once a carrier can leave the transport system for a particular operation, the rest of the layout must handle decisions about where it goes next or where it waits. The grant describes staging and paths around parts of the layout. Those features make sense in a shop that does not treat every job as an identical piece moving through an identical sequence. The drawings illustrate one arrangement; they do not establish that any plant ran it on the date of the grant.",
+      "Not everything changes just because work can travel to a different station. The part still needs a way to be attached to its pallet, and the cut still depends on a reliable position. What changes is where those responsibilities sit. Moving material through the shop no longer has to be the same problem as finding the position from which it will be machined. That is the useful idea in the proposal.",
+      "The document records a granted design, not a factory report. It does not establish a production date, installation, cycle time or throughput improvement. What it shows is a way to separate a long journey through a shop from the small, exact relationship between a piece of metal and a machine tool."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-port",
     "show_name": "The Automated Port",
     "key": "how-a-container-changed-cranes-at-the-dock-1970-12-01",
