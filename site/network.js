@@ -115,12 +115,13 @@ function deskArt(a,cls){if(!['lead-story','secondary-story','archive-story'].inc
  const img=el('img');img.src=B+'/site/photo-'+r.file+'.jpg';img.alt=r[l];img.width=r.width||1180;img.height=r.height||664;img.decoding='async';img.loading=cls==='lead-story'?'eager':'lazy';if(cls==='lead-story')img.fetchPriority='high';
  const cap=el('figcaption');cap.append(document.createTextNode(r[l]+' '),link(r.page,r.credit));
  if(r.license)cap.append(document.createTextNode(' · '),link(r.license,r.licenseName),document.createTextNode(l==='es'?' · recorte':' · cropped'));
- if(a.key==='fort-listing-disclosure-2026-11-16'&&r.file==='industrial-stop'){
-  const credits=el('details',null,'photo-credit-disclosure');
-  const toggle=el('summary',l==='es'?'Foto de archivo · Créditos de la foto':'File photo · Photo credits');
-  const attribution=el('div');attribution.append(...Array.from(cap.childNodes));
-  credits.append(toggle,attribution);cap.append(credits);
- }
+ const creditDisclosure=el('details',null,'photo-credit-disclosure');
+ const archival=/\bfile photo\b|,\s*not\b/i.test(r.en||'')||/\bfoto de archivo\b|,\s*no\b/i.test(r.es||'');
+ const creditLabel=l==='es'?'Créditos de la foto':'Photo credits';
+ const fileLabel=l==='es'?'Foto de archivo':'File photo';
+ const creditToggle=el('summary',archival?fileLabel+' · '+creditLabel:creditLabel);
+ const attribution=el('div');attribution.append(...Array.from(cap.childNodes));
+ creditDisclosure.append(creditToggle,attribution);cap.append(creditDisclosure);
  const cover=link(article(a),null,'photo-link');cover.setAttribute('aria-label',t.read+': '+a.title);cover.append(img);figure.append(cover,cap);img.addEventListener('error',()=>figure.remove());return figure;}
 function makeStory(a,cls){const x=el('article',null,cls);const k=el('p',a.show_name,'eyebrow');k.dataset.showLabel=a.show;
 const title=el('h3');title.append(link(article(a),a.title));const time=el('time',new Intl.DateTimeFormat(l,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(a.original+'T12:00:00Z')));time.dateTime=a.original;
