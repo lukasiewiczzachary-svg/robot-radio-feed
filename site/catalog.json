@@ -2678,6 +2678,43 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Below the Surface",
+    "key": "the-student-robot-that-reached-lake-ontarios-bottom-2006-11-30",
+    "lang": "en",
+    "title": "The Student Robot That Reached Lake Ontario’s Bottom",
+    "description": "Rochester Institute of Technology’s Dan Scoville and his student team took a remotely operated vehicle from a campus pool to Lake Ontario. Below the Surface follows their return to a known schooner, the wrecks their camera could not name, and how Woods Hole’s separate Jason II project brought underwater observations to scientists ashore.",
+    "original": "2006-11-30",
+    "published": "2006-11-30",
+    "source": "https://www.rit.edu/news/student-built-explorer-unlocks-lake-ontario-secrets",
+    "paragraphs": [
+      "The first trip that showed the student robot could see in Lake Ontario was not a search for a missing ship. It was a return to a wreck one of its builders already knew. On November 30, 2006, Rochester Institute of Technology reported that a vehicle built for a senior design project had gone from a campus pool to the bottom of the lake. On that first Lake Ontario outing, the team revisited the schooner St. Peter. Later outings showed why an underwater camera can help you document a wreck without necessarily telling you which ship you found.",
+      "The vehicle was remotely operated. A person at the surface controlled it and watched live video and readings from its sensors. The machine could put a camera somewhere its pilot was not, but it did not decide which object was worth a second look or whether a glimpse of timber was evidence of a ship’s identity. Those judgments remained with the people. The distinction matters even when the pictures are good: an underwater robot can extend what its operator sees, without replacing the operator’s interpretation.",
+      "Dan Scoville, who led the student team, already had experience exploring wrecks as a diver. Matt Paluch was among the students who built the vehicle. The university’s report shows the pair preparing a pool test, before this account takes us to the lake. The project spanned two academic quarters. The students wrote the control software, designed the interface, and built most of the circuit boards themselves. This was not a department dropping its name onto a finished commercial vehicle. The students had to connect the work of several disciplines into one machine that someone could actually operate.",
+      "The known schooner gave them a useful first subject. The report says Scoville was already familiar with it. He told the university that the water was clear enough that they did not need artificial light on that visit and that the vehicle’s systems worked as expected. That is a report from the person on the controls, not a promise about visibility throughout the lake. A point of reference made the first trip useful even without a new discovery: he could concentrate on what the live picture showed and how the machine behaved instead of trying to figure out whether it was pointed at the right ship.",
+      "Later, Scoville and fellow explorer Jim Kennard saw a different wooden schooner. Its masts were still standing, which gave them something striking to record. It was not the ship they had been looking for, and the university account did not name it. They also observed a wreck that had broken up, where the scene was much harder to read. Those are two different outcomes from the same general kind of work. A recognizable shape can tell you where to look next. A jumbled picture can still document what lies there, even if it does not settle how every piece fits together.",
+      "There was another useful distinction at another wreck. An intact schooner had already been found with sonar by other explorers. Getting camera images of the wreck did not make the student team its discoverers. A sonar detection had indicated a physical object. The camera let the explorers see features such as the upright hull and the wheel. Finding an object, recording its condition and identifying it from historical evidence are three different jobs. A report can be valuable when it explains which of those jobs was actually done.",
+      "What the team chose not to claim matters as much as the images. The university article describes a possible future arm and possible greater diving capability. Neither was needed to make the reported Lake Ontario observations, and neither was demonstrated by them. The vehicle’s success was narrower: it carried the builders’ camera and readings into the lake and brought information back to the people operating it. The machine did not have to bring a piece of a wreck back to the surface to make the trip useful.",
+      "Four years earlier, Woods Hole Oceanographic Institution had reported its own experience with a very different remotely operated vehicle. Jason II completed its first science cruise in September 2002 aboard the research vessel Atlantis. In its October announcement, Woods Hole described a vehicle intended for ocean science and a system that could also send images and measurements to researchers on shore. The surface crew and the scientists on land did not all have to see the instrument in person to look at evidence from its work. That arrangement was a feature of the ocean research project, not a capability the RIT team claimed.",
+      "Put the two accounts next to one another and the common feature is not depth or size. It is the usefulness of a view that can be shared with people who cannot be next to the instrument underwater. In the lake, an operator could look at an unfamiliar wreck and recognize that it was not the one he sought. In the ocean project, a wider scientific team could examine data from a research voyage. The vehicles, crews and settings were different, so one account cannot substantiate the performance of the other. What they show together is that the result of using an underwater robot can be a better observation, not a thing lifted from the bottom.",
+      "The date on the Rochester Institute of Technology story is November 30, 2006. It is the day the university reported on the work, not the day the robot first went into the lake. The account describes outings in the preceding spring and summer. The student project answered a basic question from those trips: could the team use the machine to see and document a place the pilot could not be? The pictures mattered. So did how carefully the explorers described what those pictures could, and could not, establish."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Student-built explorer unlocks Lake Ontario secrets",
+        "url": "https://www.rit.edu/news/student-built-explorer-unlocks-lake-ontario-secrets",
+        "published": "2006-11-30"
+      },
+      {
+        "title": "New Generation Deep Ocean Vehicle Begins Science Operations for U.S. Researchers",
+        "url": "https://www.whoi.edu/press-room/news-release/new-generation-deep-ocean-vehicle-begins-science-operations-for-u-s-researchers/",
+        "published": "2002-10-31"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-the-milling-platform-moved-1995-11-30",
