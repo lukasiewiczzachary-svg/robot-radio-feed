@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>The Robot Above the Plants</title>
+<description>In a December 1, 2023 paper, researchers modeled a greenhouse robot that could change how its tool was suspended above a planting bed. Agricultural Robotics compares that modeled reach with ETH Zurich’s real field observation platform and UC Berkeley’s AlphaGarden trials, where covering the ground, growing a mix of plants, and using less water were three different outcomes.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>1160</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.mdpi.com/2218-6581/12/6/165</link>
+<guid isPermaLink="false">aea24231-55ac-2f80-3eca-df500ccb6299</guid>
+<pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/aea24231-55ac-2f80-3eca-df500ccb6299-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/aea24231-55ac-2f80-3eca-df500ccb6299.mp3" length="9283334" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>In a December 1, 2023 paper, researchers modeled a greenhouse robot that could change how its tool was suspended above a planting bed. Agricultural Robotics compares that modeled reach with ETH Zurich’s real field observation platform and UC Berkeley’s AlphaGarden trials, where covering the ground, growing a mix of plants, and using less water were three different outcomes.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/2218-6581/12/6/165">García-Vanegas and colleagues, Robotics: AgroCableBot: Reconfigurable Cable-Driven Parallel Robot for Greenhouse or Urban Farming Automation, December 1, 2023</a></li><li><a href="https://ethz.ch/en/news-and-events/eth-news/news/2016/06/eye-in-the-sky-to-monitor-crops.html">Peter Rüegg, ETH Zurich: Eye in the sky to monitor crops, June 27, 2016</a></li><li><a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-120.html">Rishi Parikh, UC Berkeley EECS: AlphaGarden: Leveraging Simulation in Developing an Autonomous Real-Sim-Real Pipeline for Polyculture Gardening, May 11, 2023</a></li></ul>]]></content:encoded></item>
+<item>
 <title>From Vineyard Pilot to First Customer</title>
 <description>An electric tractor designed to work with or without a driver is moving out of pilot testing and into its first commercial batch. In its December 1, 2022 launch video, Monarch Tractor introduced the MK-V as a commercially available machine. NVIDIA, the supplier of its onboard computing platform, reported the same day that the first of six Founder Series tractors were coming off Monarch's production line in Livermore, California. It identified Constellation Brands as the first customer expected to receive the keys at the launch event.
 
