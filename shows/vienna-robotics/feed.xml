@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Vienna Robotics</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/feed.xml</link>
+<description>Focus on the Vienna laboratory and its proposed robotics experiment. Independent Robot Radio coverage; not affiliated with any research institution.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What a Washbasin Taught a Vienna Robot</title>
+<description>In the IEEE IROS proceedings dated December 25, 2024, Christoph Unger, Christian Hartl-Nesic, Minh Nhat Vu and Andreas Kugi describe ProSIP, a study from TU Wien's Automation and Control Institute and the AIT Austrian Institute of Technology. Vienna Robotics looks at the instrumented sponge, what the robot carried over to differently curved sink edges, and what the lab tests didn't establish.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>1200</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://publications.ait.ac.at/en/publications/prosip-probabilistic-surface-interaction-primitives-for-learning-/</link>
+<guid isPermaLink="false">3f03d61e-bf4d-48d8-d243-bb34e1ec9860</guid>
+<pubDate>Wed, 25 Dec 2024 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/3f03d61e-bf4d-48d8-d243-bb34e1ec9860-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3f03d61e-bf4d-48d8-d243-bb34e1ec9860.mp3" length="9600565" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>
