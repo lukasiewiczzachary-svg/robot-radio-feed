@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg</url><title>The Shared Workcell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Who Leads When Two Move Together?</title>
+<description>What makes two people partners when they move the same object? On November 30, 2012, Nathanaël Jarrassé, Themistoklis Charalambous and Etienne Burdet published a framework for telling shared work apart from assistance and competition. We trace the question from a physical experiment by Kyle Reed and Michael Peshkin, where a robot passed as human but failed to reproduce the human pairs’ speed gains, to Daniel Braun, Pedro Ortega and Daniel Wolpert’s experiments on the division of effort. The framework offers a way to interpret those contrasts; it is not an industrial deployment or a safety result.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>832</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0049945</link>
+<guid isPermaLink="false">d3e3b6b2-39b8-60c5-c48f-d692513e2e0e</guid>
+<pubDate>Fri, 30 Nov 2012 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/d3e3b6b2-39b8-60c5-c48f-d692513e2e0e-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d3e3b6b2-39b8-60c5-c48f-d692513e2e0e.mp3" length="6655625" type="audio/mpeg"/>
+</item>
+<item>
 <title>Two Arms, One Path Around a Shelf</title>
 <description>On November 30, 2023, MIT researchers described a motion-planning method and demonstrated it in the lab with two robot arms. The test used a mug and a shelf, not a deployed workcell.
 

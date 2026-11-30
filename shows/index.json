@@ -2921,6 +2921,20 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/d3e3b6b2-39b8-60c5-c48f-d692513e2e0e.mp3",
+     "audio_bytes": 6655625,
+     "audio_sha256": "d3e3b6b239b860c5c48fd692513e2e0e10a9a41605646e88629dc50d8b2f25f9",
+     "event_id": "the-shared-workcell-who-leads-when-two-move-together-2012-11-30",
+     "guid": "d3e3b6b2-39b8-60c5-c48f-d692513e2e0e",
+     "locale": "en-us",
+     "source_ids": [
+      "51f8a137dd71fade8e62ec2624da07941070cd6a54fa76c7fb14248c23f6ba4a",
+      "57668842ff0bc8e59db8c3bc0134fe459148aeb6fba583b6b359390d547276e1",
+      "7ac74bae8cc436e24e013acb7d91582220df418f44c5912774ffae971fc24d57"
+     ],
+     "source_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0049945"
+    },
+    {
      "audio": "audio/8b89ebd9-809e-3107-82f5-9316bab5f7f6.mp3",
      "audio_bytes": 2939132,
      "audio_sha256": "8b89ebd9809e310782f59316bab5f7f61b080fe806b8d80b428cf22aaffaa85c",
