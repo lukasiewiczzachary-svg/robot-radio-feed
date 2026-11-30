@@ -2166,6 +2166,20 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/5d82c854-4389-50da-09f7-984b8709b1c6.mp3",
+     "audio_bytes": 3644229,
+     "audio_sha256": "5d82c854438950da09f7984b8709b1c626b095bfdb3d44c428e44dd8df01d25d",
+     "event_id": "sim-to-real-when-a-road-image-looked-real-2023-11-30",
+     "guid": "5d82c854-4389-50da-09f7-984b8709b1c6",
+     "locale": "en-us",
+     "source_ids": [
+      "2f67160866daa831099b8675662a60cbad3807b99fe8e5d615e1be75bb698d39",
+      "43b6ea5be6d77ac17b879590a53673ab07279d7b1ce8f6d9d97a754e9321b9d0",
+      "c7b2e8db0742750e346c2e9112d65cb79e2fba56e5a68e6a2b8f25e6bbd2b3c1"
+     ],
+     "source_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0293978"
+    },
+    {
      "audio": "audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3",
      "audio_bytes": 3237763,
      "audio_sha256": "32b617b06bbdecc82ee6ae4344147fc5e2f67cadad420e076ca333955b7501ae",
