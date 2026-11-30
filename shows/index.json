@@ -582,6 +582,25 @@
    ],
    "title": "Hospital Rounds"
   },
+  "houston-robotics": {
+   "feed": "shows/houston-robotics/feed.xml",
+   "items": [
+    {
+     "audio": "audio/4c1f2f9f-efa7-a169-5210-7cdbac475085.mp3",
+     "audio_bytes": 3358554,
+     "audio_sha256": "4c1f2f9fefa7a16952107cdbac475085af6ac00992b8b1b70b1c824aa4389855",
+     "event_id": "houston-robotics-houston-and-the-robot-not-yet-in-orbit-2010-04-14",
+     "guid": "4c1f2f9f-efa7-a169-5210-7cdbac475085",
+     "locale": "en-us",
+     "source_ids": [
+      "2de56f3def6ca9c4879727e778666fdb1042896f2671007cb03284a3fafd6861",
+      "5e5ea196b5a63a907e9a4355db25047bc4565f827d674eb006e47d1e434dde09"
+     ],
+     "source_url": "https://www.nasa.gov/news-release/nasa-to-launch-human-like-robot-to-join-space-station-crew/"
+    }
+   ],
+   "title": "Houston Robotics"
+  },
   "humanoid-dispatch": {
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [

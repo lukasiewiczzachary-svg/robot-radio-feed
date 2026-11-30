@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Houston Robotics</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/houston-robotics/feed.xml</link>
+<description>Report the local role of Houston’s Johnson Space Center, not a rewrite of the national mission story. Independent Robot Radio coverage; not affiliated with any research institution.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/houston-robotics/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/houston-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Houston and the Robot Not Yet in Orbit</title>
+<description>On April 14, 2010, NASA said it planned to send Robonaut 2, a prototype developed with General Motors and engineers from Houston’s Oceaneering Space Systems, aboard Space Shuttle Discovery. Houston Robotics looks at the local development work, Johnson Space Center’s connection, and what the planned tests in the International Space Station’s Destiny laboratory could establish. This was a flight plan, not a launch report.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>420</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nasa.gov/news-release/nasa-to-launch-human-like-robot-to-join-space-station-crew/</link>
+<guid isPermaLink="false">4c1f2f9f-efa7-a169-5210-7cdbac475085</guid>
+<pubDate>Wed, 14 Apr 2010 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/houston-robotics/4c1f2f9f-efa7-a169-5210-7cdbac475085-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4c1f2f9f-efa7-a169-5210-7cdbac475085.mp3" length="3358554" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>

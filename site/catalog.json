@@ -1948,6 +1948,46 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "houston-robotics",
+    "show_name": "Houston Robotics",
+    "key": "houston-and-the-robot-not-yet-in-orbit-2010-04-14",
+    "lang": "en",
+    "title": "Houston and the Robot Not Yet in Orbit",
+    "description": "On April 14, 2010, NASA said it planned to send Robonaut 2, a prototype developed with General Motors and engineers from Houston’s Oceaneering Space Systems, aboard Space Shuttle Discovery. Houston Robotics looks at the local development work, Johnson Space Center’s connection, and what the planned tests in the International Space Station’s Destiny laboratory could establish. This was a flight plan, not a launch report.",
+    "original": "2010-04-14",
+    "published": "2010-04-14",
+    "source": "https://www.nasa.gov/news-release/nasa-to-launch-human-like-robot-to-join-space-station-crew/",
+    "paragraphs": [
+      "A tool made for an astronaut already has a certain shape. It has a handle a person can grip and a working end that has to meet something else. If you want a robot to use that same tool, you can redesign the equipment around the robot, or you can try to give the robot hands that work with equipment people already use. Robonaut 2 takes the second path. On April 14, 2010, NASA announced a plan to send the prototype to the International Space Station. From Houston, the interesting part is not a launch that has yet to happen. It is the engineering work needed to move a machine built on the ground into a much narrower role aboard the station.",
+      "The Houston contribution was already on record before the flight plan. On March 2, NASA's Robotics Alliance Project reported that engineers from Oceaneering Space Systems of Houston helped NASA and General Motors develop and build Robonaut 2. That account places local engineers directly in the development team, not just in the audience for a national space announcement. NASA’s April release also identifies Johnson Space Center in Houston as one of the release contacts. The joint agreement between NASA and General Motors had a broader goal: build a robotic assistant that could work alongside people, whether those people were astronauts or manufacturing workers. That was an engineering aim, not evidence that a plant or a spacecraft was already using the machine in normal operations.",
+      "The object in that April announcement was quite specific. NASA described a prototype weighing three hundred pounds, with a head, a torso, two arms, and two hands. The arms and hands were designed to let it handle the same tools crew members use. That is an argument for keeping the tool familiar, not an assertion that every familiar task has already been mastered. A tool can fit into a hand without the hand yet being able to do everything the crew needs it to do. The grip has to be controlled, the end of the tool has to stay where the work is, and a machine must behave predictably near the person doing the rest of the job. These are examples of the questions the design invites, not measurements from a flight test.",
+      "Consider a simple distinction. Picking up a tool on a bench shows that the robot can manage a particular object in a particular arrangement. Using it beside a person adds another set of demands. The person may need access to the same space, and the machine’s choice of how to reach for the tool matters to the other worker. One reason for starting with an existing human tool is that the object is not a new variable. A familiar handle gives the engineers something known to build around. It does not remove the need to establish how the robot will work near people. NASA’s announcement described a prototype and a test program, not a finished answer to those questions.",
+      "This is where Houston’s part of the story and the planned station work meet. NASA reported that the prototype was undergoing vibration, vacuum and radiation testing as part of flight preparation. Those tests address the environment the hardware may encounter. They are different from showing how the robot works in weightlessness, and different again from showing how a crew member can rely on it to do a task. The April report says engineers would monitor how it operated once aboard the station. That is the purpose of sending an experimental machine to a new place: you do not have to pretend that a result on the ground has already answered a question about orbit.",
+      "NASA's plan at the time was to send Robonaut 2 on the space shuttle Discovery, on the mission designated STS-133 and then planned for September. The announcement describes what NASA intended to do, not an actual launch on that date. And even if the prototype reaches the station as planned, its assigned area is narrower than the idea of a robot working all over it. NASA says the initial operations would be confined to the Destiny laboratory. Staying inside the laboratory is not a small detail. It defines the situation in which engineers expect to learn about operation in microgravity and about how the machine might work alongside people.",
+      "The Destiny plan also gives us a way to read the announcement's more ambitious possibilities. NASA discusses future machines that might go beyond the laboratory, or someday assist with difficult and dangerous tasks. It also says this prototype did not have the protection it would need to work outside the station. Those statements are not at odds. A prototype can help answer one set of questions now while pointing to other work that would require changes to the machine. A ground-built torso that can manipulate familiar tools is a particular research object. It is not, just by looking like part of a person, a qualified astronaut substitute.",
+      "General Motors had its own reason to care about the same hardware. The company said it intended to apply technologies from the project to vehicle safety systems and manufacturing work in the future. It did not say a Robonaut 2 had taken over a plant job. The shared work was to develop an assistant and expose the design to demanding checks. Seeing it through the local engineering lens makes the story more concrete. A team in which Houston engineers had participated built a real prototype. A federal agency and an automaker could then ask different questions about it without treating an intended use as a result.",
+      "So as of April 14, there are two things worth keeping separate. One is the prototype and the ground work that made it possible, including the Houston contribution documented in NASA’s March account. The other is a planned flight and a set of limited operations that may produce new evidence. The early question for this robot is not whether it can do every job a person does. It is whether a machine built to use some of the same tools can begin to prove that it belongs in the same working space."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4c1f2f9f-efa7-a169-5210-7cdbac475085.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/houston-robotics/feed.xml",
+      "duration": 419.757
+    },
+    "sources": [
+      {
+        "title": "NASA: Robonaut 2 flight announcement (April 14, 2010)",
+        "url": "https://www.nasa.gov/news-release/nasa-to-launch-human-like-robot-to-join-space-station-crew/",
+        "published": "2010-04-14"
+      },
+      {
+        "title": "NASA Robotics Alliance Project: Robonaut 2 development (March 2, 2010)",
+        "url": "https://robotics.nasa.gov/nasa-and-gm-partner-to-create-robonaut-2/",
+        "published": "2010-03-02"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "moving-the-largest-display-glass-2007-11-29",
