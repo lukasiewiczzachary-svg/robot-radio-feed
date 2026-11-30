@@ -36,11 +36,16 @@ Original source: https://patents.google.com/patent/US3491369A/en</description>
 <link>https://patents.google.com/patent/US3491369A/en</link>
 <guid isPermaLink="false">eb9508bd-2160-755f-aea1-3320ee47e3ff</guid>
 <pubDate>Tue, 20 Jan 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/eb9508bd-2160-755f-aea1-3320ee47e3ff-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eb9508bd-2160-755f-aea1-3320ee47e3ff.mp3" length="2127037" type="audio/mpeg"/>
 </item>
 <item>
 <title>A robotic lab checks its work after moving the mirrors</title>
-<description>September 17, 2026: An MIT optics lab demonstrates automated assembly, alignment, and recovery after a disturbance.</description>
+<description>On September 17, 2026 MIT reported a robotic laboratory for setting up and running optics experiments. An arm places mirrors, lenses and other parts in a chosen arrangement; tuners then adjust their positions and angles to get the intended light path. The system can dismantle one setup and arrange the equipment for another.
+
+The episode follows what happens after the parts are moved. A mirror being in roughly the right place does not prove the beam is passing where it should. Checking and adjusting the setup is part of the experiment, not an optional last step. The research describes the system the team built and tested, rather than claiming it can run every kind of lab experiment.
+
+Original source: https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>261</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

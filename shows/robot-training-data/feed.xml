@@ -39,7 +39,11 @@ Original source: https://en.prnasia.com/releases/global/j-mex-agilemaster-joins-
 </item>
 <item>
 <title>A virtual room is only useful to a robot if it behaves like a real one</title>
-<description>July 13, 2026: An MIT research announcement describes creating interactive rooms to give robots more varied training environments.</description>
+<description>On July 13, 2026 MIT described SceneSmith, a research system that uses several software agents to build virtual indoor environments. The agents put together rooms, objects and other scene details so a robot can practice tasks in more than one arrangement without someone physically rebuilding a room each time.
+
+The episode looks at what counts as useful training material. The objects in a scene matter not only because they look convincing, but because a robot may need to approach, recognize or interact with them. The system addresses producing varied environments for practice; the account does not establish that every skill learned in those scenes will work in a real room.
+
+Original source: https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-to-help-robots-get-crucial-training-data-0713</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>281</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

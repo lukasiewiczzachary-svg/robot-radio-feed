@@ -14,13 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Taking the test driver out of the driving seat</title>
-<description>November 7, 2017: Waymo says a subset of vehicles will test on public roads around Phoenix without anyone in the driver’s seat. It describes testing, not a general paid service.</description>
+<description>Waymo announced November 7, 2017 that it was testing vehicles on public roads in Arizona without a person in the driver’s seat. This was a change from its previous public-road tests, which had used a test driver at the wheel. The statement described a testing milestone, not a commercial passenger service already open to everyone.
+
+The episode treats the empty driver’s seat as one specific change in the operation. It matters who is in the vehicle, where the test takes place, and what sort of ride is being offered or studied. Removing a person from that seat is not the same as expanding the geographic area or establishing that any member of the public can take a ride.
+
+Original source: https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://waymo.com/blog/2017/11/waymos-fully-self-driving-vehicles-are/</link>
 <guid isPermaLink="false">98789156-86cb-61e4-084a-87e1c5d37262</guid>
 <pubDate>Tue, 07 Nov 2017 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/98789156-86cb-61e4-084a-87e1c5d37262-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3" length="2174057" type="audio/mpeg"/>
 </item>
 </channel>

@@ -337,7 +337,11 @@ Original source: https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterit
 </item>
 <item>
 <title>Tiny robots that sense and signal to their neighbors</title>
-<description>December 2, 2008: The European Commission’s research news service reports on how small research robots could use infrared to sense or signal near their neighbors. It distinguishes individual capabilities from the project’s larger target.</description>
+<description>The EU’s CORDIS account, dated December 2, 2008, describes I-SWARM experiments in which small robots sensed their surroundings and exchanged signals with nearby robots. Infrared was used for local communication. An observation could pass from one machine to the next without each machine having a full picture of the surroundings.
+
+The episode follows that transfer of information, not a claim that the group had already done a space mission. Detecting a barrier, telling a neighbor and coordinating a group action are different jobs. The project also highlighted the limits of powering very small machines. It showed research prototypes; space and other applications were possibilities rather than deployments.
+
+Original source: https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>262</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
