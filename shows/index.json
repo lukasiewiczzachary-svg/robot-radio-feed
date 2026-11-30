@@ -2361,6 +2361,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/df5269e2-4c25-a481-a17f-07e4bec84d96.mp3",
+     "audio_bytes": 2675608,
+     "audio_sha256": "df5269e24c25a481a17f07e4bec84d962967dcac1159da5c7b0d7315e82fa7d4",
+     "event_id": "the-manipulation-lab-the-little-robot-that-folded-itself-2012-11-30",
+     "guid": "df5269e2-4c25-a481-a17f-07e4bec84d96",
+     "locale": "en-us",
+     "source_ids": [
+      "8a81a0f2436f81b70340114bc0a5db208d549ae497865fbfb1fe63e226b62c7b"
+     ],
+     "source_url": "https://news.mit.edu/2012/reconfigurable-robots-turn-into-anything-1130"
+    },
+    {
      "audio": "audio/efa23243-b788-78ff-c09e-1aa641020ea5.mp3",
      "audio_bytes": 2211047,
      "audio_sha256": "efa23243b78878ffc09e1aa641020ea5d2fb7ddd5b26fc0893c94933228e5cd3",

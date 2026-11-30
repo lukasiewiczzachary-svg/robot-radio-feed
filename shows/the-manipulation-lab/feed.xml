@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>The Little Robot That Folded Itself</title>
+<description>On November 30, 2012, MIT News reported that Neil Gershenfeld, Ara Knaian, and Kenneth Cheung at MIT’s Center for Bits and Atoms had developed the milli-motein, a centimeter-scale self-folding robot chain. Electropermanent motors let its linked joints hold their position without continuous power. This episode separates what the four-link prototype tested from what remained a theoretical possibility.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>334</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2012/reconfigurable-robots-turn-into-anything-1130</link>
+<guid isPermaLink="false">df5269e2-4c25-a481-a17f-07e4bec84d96</guid>
+<pubDate>Fri, 30 Nov 2012 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/df5269e2-4c25-a481-a17f-07e4bec84d96-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/df5269e2-4c25-a481-a17f-07e4bec84d96.mp3" length="2675608" type="audio/mpeg"/>
+</item>
+<item>
 <title>A research robot reads the drawing and looks for the parts</title>
 <description>The November 25, 1970 issue of Hitachi Review describes the company’s HIVIP Mk.1 research robot. One part of the system read an assembly drawing for information about the parts and how they fit. Another looked at physical pieces to identify which ones it needed and how they were positioned.
 
