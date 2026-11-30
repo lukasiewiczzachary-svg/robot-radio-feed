@@ -2160,6 +2160,44 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "ocean-instruments",
+    "show_name": "Ocean Instruments",
+    "key": "when-a-glider-measured-a-spring-bloom-2021-12-01",
+    "lang": "en",
+    "title": "When a Glider Measured a Spring Bloom",
+    "description": "A North Sea glider watched one spring bloom by measuring dissolved oxygen and two forms of nitrogen. The paper, published December 1, 2021, shows how those readings became estimates of biological production. Earlier field studies in the Norwegian Sea and at Ocean Station Papa reveal what a drifting sensor or a current can add to the same calculation.",
+    "original": "2021-12-01",
+    "published": "2021-12-01",
+    "source": "https://bg.copernicus.org/articles/18/6167/2021/",
+    "paragraphs": [
+      "An ocean glider crossing the central North Sea in April 2019 carried two instruments that could follow the same spring bloom from different sides. One measured dissolved oxygen. The other measured nitrate and nitrite together, two forms of dissolved nitrogen. As the bloom drew down that nitrogen supply near the surface, the water was releasing oxygen to the air. In a paper published on December 1, 2021, in Biogeosciences, Tom Hull and colleagues used the two records to estimate the rate of net biological production from a single autonomous vehicle.",
+      "The survey ran north of Dogger Bank, where seasonally stratified water meets shallower water that remains more thoroughly mixed. Light and nutrients change with depth and through the spring, so a surface reading cannot describe the whole bloom. The glider followed the transition between the upper layer and deeper water. The team focused its nitrogen estimate on April 6 to 18, 2019, when the surface inventory fell from a measurable stock to near zero. This was a particular interval in one shelf sea, not a yearly average or a claim about every spring bloom.",
+      "The oxygen measurements answer a different question. Oxygen in a column of water depends on how much life produces and consumes, but also on exchange with the atmosphere and movement of the water. The authors estimated that oxygen was leaving the sea throughout the mission. Their biological estimates therefore did not simply track dissolved oxygen concentration. The estimated oxygen-to-nitrogen ratio for newly produced organic matter was close to an established reference near the surface. The apparent ratio for the full water column was lower. The authors proposed that processes breaking organic matter back down below the sunlit layer could help explain the difference; the ratio did not identify one unique process.",
+      "An April 30, 2021, Ocean Science paper led by Luca Possenti followed a separate 2014 Seaglider deployment in the Norwegian Sea. It compared estimates based on dissolved oxygen and on dissolved inorganic carbon inferred with help from a prototype carbon dioxide sensor. The prototype drifted and responded slowly, so its record had to be corrected and compared with nearby discrete water samples. The two biological estimates diverged in the first of two periods of increased chlorophyll and were closer, though not the same, in the second. This was useful evidence about the instrument and the sea, not proof that the two estimates could stand in for each other.",
+      "An earlier North Pacific study showed another way a chemically sound reading can lead to a poor biological estimate. Noel Pelland and colleagues used repeated Seaglider surveys around the NOAA mooring at Ocean Station Papa. The final paper appeared online September 12, 2018. At that site, omitting horizontal transport would have overestimated annual net community production in the upper 120 meters by about half. That was an estimate for a particular depth and survey, not a correction to apply everywhere. The measurements exposed how water carrying oxygen into or out of a study area can be mistaken for a local change in production.",
+      "These projects make the instruments’ complementarity concrete. The North Sea work put two chemical records alongside one another for the same event. The Norwegian work exposed how much interpretation a new sensor needed before its signal could support a biological estimate. The Pacific work showed why following changes through time at one spot can miss changes arriving from somewhere else. Research ships, moorings and gliders supplied different evidence in all three cases; the autonomous observations made the comparison possible without making those other observations obsolete."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Biogeosciences (Dec 1, 2021): oxygen and nitrogen measurements from the 2019 North Sea survey",
+        "url": "https://bg.copernicus.org/articles/18/6167/2021/",
+        "published": "2021-12-01"
+      },
+      {
+        "title": "Ocean Science (Apr 30, 2021): prototype carbon dioxide sensor in the Norwegian Sea",
+        "url": "https://os.copernicus.org/articles/17/593/2021/",
+        "published": "2021-04-30"
+      },
+      {
+        "title": "Journal of Geophysical Research: Oceans (Sep 12, 2018): oxygen transport at Ocean Station Papa (PDF via NOAA)",
+        "url": "https://repository.library.noaa.gov/view/noaa/21070/noaa_21070_DS1.pdf",
+        "published": "2018-09-12"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "learning-to-drive-a-robot-on-delay-2021-12-01",
