@@ -64,6 +64,22 @@
           }
         }
       }
+    },
+    "the-shared-workcell": {
+      "en-us": {
+        "title": "The Shared Workcell",
+        "links": {
+          "spotify": "https://open.spotify.com/show/2xscA6IxCY3XJQ68K1dZGf"
+        },
+        "episodes": {
+          "1d7cc134-a5ed-9c34-48d9-f9e55bf03b71": {
+            "title": "When Practice Had a Partner",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7hSCfb5Dm3FmowDcvHgz88"
+            }
+          }
+        }
+      }
     }
   }
 }
