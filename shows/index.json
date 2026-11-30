@@ -3491,6 +3491,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/b36ba6a5-6cea-819e-d113-56a9b3343f8d.mp3",
+     "audio_bytes": 2629424,
+     "audio_sha256": "b36ba6a56cea819ed11356a9b3343f8dbb3f131ebb834f26338fc64158dc8d26",
+     "event_id": "wearable-assistance-when-a-wrist-interface-was-tested-on-the-bench-2021-12-02",
+     "guid": "b36ba6a5-6cea-819e-d113-56a9b3343f8d",
+     "locale": "en-us",
+     "source_ids": [
+      "cd4ba8eefd7ef83474ccef9759492a8d3e6e03a0805ef6bd1df7c419a827843c"
+     ],
+     "source_url": "https://www.mdpi.com/1424-8220/21/23/8073"
+    },
+    {
      "audio": "audio/e232d9aa-4891-223b-7a20-7ab9e84e8c09.mp3",
      "audio_bytes": 2573417,
      "audio_sha256": "e232d9aa4891223b7a207ab9e84e8c09d4c6eb7c0968b3f8f53cea3a92cf74d4",

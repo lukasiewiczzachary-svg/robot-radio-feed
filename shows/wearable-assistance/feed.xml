@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg</url><title>Wearable Assistance</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Wrist Interface Was Tested on the Bench</title>
+<description>A December 2, 2021 study by Jaeyong Lee, Hyungjoo Kim and Woosung Yang examined how a prototype wrist interface moved, applied torque and responded to change. The bench results and simulation did not assess how a wearer would experience the device.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>329</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.mdpi.com/1424-8220/21/23/8073</link>
+<guid isPermaLink="false">b36ba6a5-6cea-819e-d113-56a9b3343f8d</guid>
+<pubDate>Thu, 02 Dec 2021 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/b36ba6a5-6cea-819e-d113-56a9b3343f8d-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b36ba6a5-6cea-819e-d113-56a9b3343f8d.mp3" length="2629424" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 2, 2021 study by Jaeyong Lee, Hyungjoo Kim and Woosung Yang examined how a prototype wrist interface moved, applied torque and responded to change. The bench results and simulation did not assess how a wearer would experience the device.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/1424-8220/21/23/8073">Development of Wrist Interface Based on Fully Actuated Coaxial Spherical Parallel Mechanism for Force Interaction</a></li></ul>]]></content:encoded></item>
+<item>
 <title>An Industrial Wearable Earns an Award</title>
 <description>An award for a company developing a powered industrial suit is not the same thing as a production release. On December 1, 2020, Frost and Sullivan gave its Company of the Year award to Sarcos Robotics after looking at the North American market for dexterous robots and exoskeletons. Its announcement centered on the Guardian XO, a full-body wearable machine for industrial work. The release referred to an alpha version already unveiled and said commercial availability was expected in 2021. It did not say the suit was shipping.
 
