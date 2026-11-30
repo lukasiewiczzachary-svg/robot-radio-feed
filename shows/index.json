@@ -2439,6 +2439,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/cb393b09-b903-a70b-3997-9b47e37aa937.mp3",
+     "audio_bytes": 2527024,
+     "audio_sha256": "cb393b09b903a70b39979b47e37aa937081169a8edd19b0013eecf5727f5864f",
+     "event_id": "the-robot-cell-the-pallet-that-located-the-workpiece-1970-12-01",
+     "guid": "cb393b09-b903-a70b-3997-9b47e37aa937",
+     "locale": "en-us",
+     "source_ids": [
+      "272ef16cdd28763f2750045631b3bc04e6638c498418353c58da3079356ac83d"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/4c/82/17/7e75f0d6a7da67/US3543392.pdf"
+    },
+    {
      "audio": "audio/c60bde30-f42b-e5d5-2915-2f51a026d106.mp3",
      "audio_bytes": 2736839,
      "audio_sha256": "c60bde30f42be5d529152f51a026d106929e413cd442576f0bdc86c6d5643eae",

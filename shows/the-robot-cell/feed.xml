@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>The Pallet That Located the Workpiece</title>
+<description>A December 1970 patent proposes separating two jobs on a machine-shop floor: conveyors carry pallets between tools, while each station locates and holds the work for its own cut. The patent describes a design, not a documented factory installation.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>316</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://patentimages.storage.googleapis.com/4c/82/17/7e75f0d6a7da67/US3543392.pdf</link>
+<guid isPermaLink="false">cb393b09-b903-a70b-3997-9b47e37aa937</guid>
+<pubDate>Tue, 01 Dec 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cb393b09-b903-a70b-3997-9b47e37aa937-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cb393b09-b903-a70b-3997-9b47e37aa937.mp3" length="2527024" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Robot Arm Had to Follow the Conveyor</title>
 <description>A robot can be taught to reach a point on a floor that is not moving. A conveyor asks for something different: reach a point that belongs to a moving surface. A United States patent granted December 1, 1970, describes how a programmed robot arm could follow that surface without giving up its original instructions. The patent, number 3,543,910, names George C. Devol and Paul S. Martin. Its account of a moving work area is a useful way to understand why programming a robot and coordinating production are different problems.
 
