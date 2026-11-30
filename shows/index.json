@@ -742,6 +742,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/9460e8fb-dcef-c078-d4df-6863795b71f0.mp3",
+     "audio_bytes": 2460777,
+     "audio_sha256": "9460e8fbdcefc078d4df6863795b71f049a7bfa3bbe66717b784fa71695fd66d",
+     "event_id": "machine-senses-when-insights-camera-looked-past-its-cover-2018-11-30",
+     "guid": "9460e8fb-dcef-c078-d4df-6863795b71f0",
+     "locale": "en-us",
+     "source_ids": [
+      "b96d9a2bf160720cd5a7c38f29974d3832405f5dd94af04f98f10b237127a4b5"
+     ],
+     "source_url": "https://science.nasa.gov/missions/insight/mars-new-home-a-large-sandbox/"
+    },
+    {
      "audio": "audio/a8a1005b-30cc-2985-8b1d-731448ab9ee1.mp3",
      "audio_bytes": 2850524,
      "audio_sha256": "a8a1005b30cc29858b1d731448ab9ee11bc172c39c2200ecf4dba3f27c5cc1f4",

@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When InSight’s Camera Looked Past Its Cover</title>
+<description>On November 30, 2018, NASA and the Jet Propulsion Laboratory published a new view from the InSight lander on Mars. Its Instrument Context Camera had opened its lens cover at Elysium Planitia. The fisheye view shows a curved horizon and lingering dust and gives engineers a better look at the ground where they plan to place the seismometer and heat-flow probe.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>308</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://science.nasa.gov/missions/insight/mars-new-home-a-large-sandbox/</link>
+<guid isPermaLink="false">9460e8fb-dcef-c078-d4df-6863795b71f0</guid>
+<pubDate>Fri, 30 Nov 2018 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/9460e8fb-dcef-c078-d4df-6863795b71f0-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9460e8fb-dcef-c078-d4df-6863795b71f0.mp3" length="2460777" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Tool Sends a Signal You Can Feel</title>
 <description>A U.S. patent granted February 24, 1970 describes giving a machine-tool operator tactile information about the tool’s interaction with a workpiece while the operator watches its position. It describes a feedback concept, not a measured production outcome.
 
