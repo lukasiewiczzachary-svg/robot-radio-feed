@@ -3095,6 +3095,24 @@
    ],
    "title": "The Shared Workcell"
   },
+  "tu-wien-robotics": {
+   "feed": "shows/tu-wien-robotics/feed.xml",
+   "items": [
+    {
+     "audio": "audio/61869d70-84ff-3333-0f66-df0e6804dcae.mp3",
+     "audio_bytes": 2613123,
+     "audio_sha256": "61869d7084ff33330f66df0e6804dcaeee6ec6ac60049e9dbc0bfd8540c6b5ef",
+     "event_id": "tu-wien-robotics-why-tu-wien-wants-a-robot-to-measure-materials-2026-09-03",
+     "guid": "61869d70-84ff-3333-0f66-df0e6804dcae",
+     "locale": "en-us",
+     "source_ids": [
+      "0d590c812bfec963af79a0cd62f48c84529d568f8da5b379631ca5bdec81c503"
+     ],
+     "source_url": "https://www.tuwien.at/en/all-news?cHash=30b5741954d3cb2ef4156f41b7ffe9f9&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=214615"
+    }
+   ],
+   "title": "TU Wien Robotics Report"
+  },
   "vertical-flight": {
    "feed": "shows/vertical-flight/feed.xml",
    "items": [
