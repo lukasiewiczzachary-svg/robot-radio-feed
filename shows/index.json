@@ -2747,6 +2747,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/cbdda70a-8f8f-bafd-95ca-45c2a56a8cd3.mp3",
+     "audio_bytes": 2768604,
+     "audio_sha256": "cbdda70a8f8fbafd95ca45c2a56a8cd30885f87a0c30e86b9849f00047447cc5",
+     "event_id": "the-robot-cell-when-the-robots-position-changed-its-energy-use-2024-12-01",
+     "guid": "cbdda70a-8f8f-bafd-95ca-45c2a56a8cd3",
+     "locale": "en-us",
+     "source_ids": [
+      "3e61c9e4806afe5fdf371235264e37017fdc33afd15d10df087477a86c146438"
+     ],
+     "source_url": "https://www.mdpi.com/2504-4494/8/6/276"
+    },
+    {
      "audio": "audio/58c2f7bf-12ef-a419-9d0f-b9b431d0bedd.mp3",
      "audio_bytes": 2720121,
      "audio_sha256": "58c2f7bf12efa4199d0fb9b431d0bedda846d175680024f0100dc8a47fe3f342",
