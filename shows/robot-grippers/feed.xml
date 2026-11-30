@@ -91,7 +91,11 @@ Original source: https://ntrs.nasa.gov/api/citations/20160014462/downloads/20160
 </item>
 <item>
 <title>A patent describes predicting where a robot finger will meet an object</title>
-<description>June 30, 2015: A newly granted patent describes calculating finger contact in a proposed grasp using inputs about the hand and object. It does not establish real-world performance.</description>
+<description>A NASA archive record dated June 30, 2015 describes a patented method for predicting contact in a serial robot. Given a commanded grasp and information about the robot and object, the controller estimates where the links will meet the object. In the account, those contact points are used to calculate how the joint should move.
+
+The episode follows the difference between telling a robot what shape of grasp to make and working out how it will actually touch the part. The proposal uses a two-dimensional calculation as part of handling a three-dimensional object. The patent explains the planned calculation and control action; it does not report the success rate of every grasp or a field deployment.
+
+Original source: https://ntrs.nasa.gov/citations/20150012208</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>259</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

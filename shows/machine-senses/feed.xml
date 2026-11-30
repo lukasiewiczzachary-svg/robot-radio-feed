@@ -316,11 +316,16 @@ Original source: https://patents.google.com/patent/US3502880A/en</description>
 <link>https://patents.google.com/patent/US3502880A/en</link>
 <guid isPermaLink="false">605dddf7-d85c-bfb4-f60f-cc046bbcfe5d</guid>
 <pubDate>Tue, 24 Mar 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/605dddf7-d85c-bfb4-f60f-cc046bbcfe5d.mp3" length="2120558" type="audio/mpeg"/>
 </item>
 <item>
 <title>A fingertip sensor helps a robot line up a dangling plug</title>
-<description>September 19, 2014: A camera and gel in a fingertip help a research robot align a connector more precisely. This experiment does not establish general dexterity.</description>
+<description>MIT’s September 19, 2014 report describes using a GelSight sensor on a robot gripper to grasp a hanging USB cable and insert its plug. The sensor uses light inside its housing to measure the shape of the surface pressed against it. That gives the controller local information about how the plug is held.
+
+The episode separates getting hold of the cable from lining up the plug with the port. A cable can twist or hang at an inconvenient angle even after the robot closes its fingers. Tactile measurements help the system see the contact it actually made. The demonstration documents this handling task, not the reliability of the same gripper for every connector or workspace.
+
+Original source: https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterity-0919</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>254</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -339,6 +344,7 @@ Original source: https://patents.google.com/patent/US3502880A/en</description>
 <link>https://cordis.europa.eu/article/id/30198-life-on-mars-it-may-come-faster-for-robots</link>
 <guid isPermaLink="false">c06b587d-3d28-1fdc-a47c-3feb9568bedd</guid>
 <pubDate>Tue, 02 Dec 2008 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/c06b587d-3d28-1fdc-a47c-3feb9568bedd-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c06b587d-3d28-1fdc-a47c-3feb9568bedd.mp3" length="2098616" type="audio/mpeg"/>
 </item>
 <item>
@@ -354,6 +360,7 @@ Original source: https://patents.google.com/patent/US3613080A/en</description>
 <link>https://patents.google.com/patent/US3613080A/en</link>
 <guid isPermaLink="false">07cd5bd2-17fa-c796-1794-1cf0a2f98a87</guid>
 <pubDate>Tue, 12 Oct 1971 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/07cd5bd2-17fa-c796-1794-1cf0a2f98a87-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3" length="2106348" type="audio/mpeg"/>
 </item>
 </channel>

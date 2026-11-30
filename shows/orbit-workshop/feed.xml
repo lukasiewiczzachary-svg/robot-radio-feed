@@ -104,7 +104,11 @@ Original source: https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETR
 </item>
 <item>
 <title>A flying assistant inside the space station</title>
-<description>August 31, 2015: A new research paper proposes a free-flying assistant for use inside the space station. Planned tasks are not evidence of operational deployment.</description>
+<description>A NASA paper dated August 31, 2015 describes the early Astrobee project, a free-flying robot being developed to work inside the International Space Station. The authors saw a place for machines in jobs that take time but do not always require an astronaut’s hands, including environmental surveys and routine sensor readings.
+
+The episode follows the distinction between designing an assistant and proving it can carry out every job on orbit. The paper sets out objectives, an initial design and a proposed way of operating. It identifies the problems an indoor spacecraft robot would have to solve without treating a development report as evidence that the station had already put those tasks on a robot’s schedule.
+
+Original source: https://ntrs.nasa.gov/citations/20150018250</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>270</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -123,6 +127,7 @@ Original source: https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETR
 <link>https://ntrs.nasa.gov/citations/19710004657</link>
 <guid isPermaLink="false">dae9adfd-daf6-02d5-d43a-67b694e37f0d</guid>
 <pubDate>Tue, 03 Feb 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/dae9adfd-daf6-02d5-d43a-67b694e37f0d-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dae9adfd-daf6-02d5-d43a-67b694e37f0d.mp3" length="2012725" type="audio/mpeg"/>
 </item>
 </channel>

@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A robot learns when to adjust its grasp</title>
-<description>June 28, 2018: The research team explains how a robot learned to adjust its grasp using a large dataset and reports performance in a separate experiment.</description>
+<description>Google researchers reported QT-Opt on June 28, 2018, an approach to learning grasps from many attempts on real robots. The work used visual information to choose actions during the grasp rather than simply selecting a target once and replaying a fixed movement. The system could update its action in response to what it observed as the attempt progressed.
+
+The episode looks at what can change between reaching toward an object and actually picking it up. An adjustment during that interval is part of the skill being tested. The researchers reported results for their setup and objects; those results do not establish safe or reliable handling for every item or workplace.
+
+Original source: https://research.google/blog/scalable-deep-reinforcement-learning-for-robotic-manipulation/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>269</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A robot simulation makes its programmers question how to describe behavior</title>
-<description>June 15, 1972: A research report describes how a simulated robot prompted an inquiry into ways to write the same routine. It does not demonstrate a new physical robot or measured speed improvement.</description>
+<description>A research report dated June 15, 1972 describes work on a robot computer problem-solving system. In addition to discussing results, it asks what a theory of behavioral organization would need to explain. A useful description has to say more than what the robot did in one particular example.
+
+The episode focuses on this shift from recording one outcome to describing the rules and context behind it. A simulation gives researchers somewhere to try out a description and see where it is too narrow or too vague. The archive record presents theoretical research and its questions, not a claim that the resulting system can reproduce all physical robot behavior.
+
+Original source: https://ntrs.nasa.gov/citations/19720020547</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +29,11 @@
 </item>
 <item>
 <title>What a robot learns in a simulated world</title>
-<description>October 31, 2017: The October 2017 author account compares simulated examples and recorded real grasps, and explains what did and did not transfer.</description>
+<description>Google’s researchers wrote on October 31, 2017 about training robot skills in simulation and the obstacles to using that training on real equipment. A simulated environment can produce examples more readily and attach labels automatically. The problem is that the images and the physical interactions it produces do not perfectly match a real site.
+
+The episode looks at the gap rather than treating simulation as a shortcut that works on its own. When a learner relies on clues that only appear in the simulated setting, success there can overstate its usefulness elsewhere. The work studies ways to improve the transfer and tests particular conditions; it is not a claim that every robot skill can be acquired without work on physical hardware.
+
+Original source: https://research.google/blog/closing-the-simulation-to-reality-gap-for-deep-robotic-learning/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>296</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

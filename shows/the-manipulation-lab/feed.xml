@@ -25,7 +25,11 @@
 </item>
 <item>
 <title>A report asks how to move robot software between labs</title>
-<description>September 15, 1972: A lab report describes what might transfer from one robot research setup to another, and what still needs adapting. It does not certify that the transfer was complete.</description>
+<description>A September 15, 1972 first-phase report for JPL considers adapting a hand-eye software system from Stanford’s Artificial Intelligence Laboratory. It describes work on compilers and assemblers at Caltech and also considers another computing environment. The goal was not merely to copy a program, but to work out whether the parts it depended on would be available in the new setting.
+
+The episode follows software as part of the equipment needed to make a robot work. The same instructions can depend on different tools and hardware at each lab. The report documents installation work and prepared guidelines. It does not say the complete robot system had already transferred without further changes.
+
+Original source: https://ntrs.nasa.gov/citations/19720025542</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>271</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

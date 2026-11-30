@@ -259,6 +259,7 @@ Original source: https://patents.google.com/patent/US3512587A/en</description>
 <link>https://patents.google.com/patent/US3512587A/en</link>
 <guid isPermaLink="false">3162a467-c055-a5f6-ffbe-19cb8a9a4740</guid>
 <pubDate>Tue, 19 May 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/3162a467-c055-a5f6-ffbe-19cb8a9a4740-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dc724ef4-6327-8ce8-9228-a9c62f964b7c.mp3" length="2057447" type="audio/mpeg"/>
 </item>
 <item>
@@ -275,7 +276,11 @@ Original source: https://patents.google.com/patent/US3512587A/en</description>
 </item>
 <item>
 <title>An orchard tractor adds another way to see between the trees</title>
-<description>January 6, 2025: John Deere’s announcement contrasts the sensing choices for an open-field tillage tractor and an orchard tractor intended for repetitive spraying.</description>
+<description>John Deere announced an autonomous version of its 5ML orchard tractor on January 6, 2025 during CES. The tractor was presented for air-blast spraying, a task performed among dense rows of trees. Deere said the autonomy package added lidar to address the thick canopies found in orchards.
+
+The episode follows what changes about perception when farm machinery leaves an open field and travels between trees. Another way to measure the surroundings may provide information a camera alone will not always make clear. This was a manufacturer announcement about a model and its intended task, not a comparison of measured performance across orchards or seasons.
+
+Original source: https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>260</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

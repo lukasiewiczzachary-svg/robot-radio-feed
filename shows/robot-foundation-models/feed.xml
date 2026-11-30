@@ -58,7 +58,11 @@ Original source: https://via.tt.se/pressmeddelande/4660319/robbyant-open-sources
 </item>
 <item>
 <title>A model connects camera images and words to robot actions</title>
-<description>July 28, 2023: The research team combines previously learned visual and language patterns with data from robot demonstrations to predict actions.</description>
+<description>Google DeepMind announced RT-2 on July 28, 2023. The model uses images and a language instruction to choose an action and combines training from web material with examples collected from robots. The announcement describes a vision-language-action model, not a language system merely describing what the robot should do for someone else to program later.
+
+The episode follows the step between recognizing an object or instruction and issuing the next action on the machine. Web examples can give the model a way to interpret a concept it has not seen in a robot demonstration. They do not give a physical arm new movements or guarantee that it can finish every task in an unfamiliar room.
+
+Original source: https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>265</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

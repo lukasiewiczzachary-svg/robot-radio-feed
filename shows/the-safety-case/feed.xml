@@ -59,7 +59,11 @@ Original source: https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024</descr
 </item>
 <item>
 <title>A safety problem is not closed just because someone wrote it down</title>
-<description>March 6, 1970: The NASA system safety volume describes carrying hazard analysis, verification, and residual risk information through an aerospace program.</description>
+<description>NASA’s archive dates this volume of its System Safety Manual to March 6, 1970. The manual sets out a program for identifying hazards and assessing risks in aerospace hardware so the people responsible for a system can understand the risks that remain.
+
+The episode looks at the distinction between writing a concern down and finding out whether it has been dealt with. A hazard entry describes what needs attention; the evidence supporting a decision has to address what was done and what remains. This is a historical look at how the manual organized those decisions, not advice that its old requirements govern a system today.
+
+Original source: https://ntrs.nasa.gov/citations/19940003975</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -43,24 +43,34 @@ Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-con
 </item>
 <item>
 <title>Radio tracking draws a separate map of an Apollo rover trip</title>
-<description>November 16, 1972: A timing meeting wraps up with a distinct way to map an Apollo 16 rover trip: using Earth-based radio observations and comparing the result with the rover's onboard readings.</description>
+<description>A report dated November 16, 1972 describes using radio observations to track lunar rovers during Apollo 16 and Apollo 17. It discusses very long baseline interferometry and includes a separate map of the Apollo 16 rover’s track. The charts show motion in increments during the mission.
+
+The episode explains the value of an independently drawn track. The rover’s navigation instruments, crew observations and a route reconstructed through radio measurements do not answer the position question in exactly the same way. The report documents what the radio tracking team could reconstruct; it does not turn the derived map into a substitute for every observation made from the surface.
+
+Original source: https://ntrs.nasa.gov/citations/19750003186</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://ntrs.nasa.gov/citations/19750003186</link>
 <guid isPermaLink="false">0bd5a085-64f1-26c7-ce42-0036f7db0e89</guid>
 <pubDate>Thu, 16 Nov 1972 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/0bd5a085-64f1-26c7-ce42-0036f7db0e89-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0bd5a085-64f1-26c7-ce42-0036f7db0e89.mp3" length="2126619" type="audio/mpeg"/>
 </item>
 <item>
 <title>Three landmarks give a lunar rover a backup navigation proposal</title>
-<description>June 25, 1971: NASA proposes a way to estimate a lunar rover's position using three landmark observations, with crew observations and work on the ground. It does not claim the method was used.</description>
+<description>A report dated June 25, 1971 describes a proposed way to calculate the Apollo 15 lunar rover’s position from three landmarks. The method uses the difference between the direction of each landmark and the direction of the Sun, measured with a sun compass. The readings would be relayed by voice for Mission Control to process.
+
+The episode looks at the division of work between observations on the surface and calculations on the ground. A landmark is useful only if the crew can identify it and describe its direction consistently. The document supplies a procedure for finding a position from those observations; it should not be read as a report that the crew used it on a particular drive.
+
+Original source: https://ntrs.nasa.gov/citations/19720007017</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>267</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://ntrs.nasa.gov/citations/19720007017</link>
 <guid isPermaLink="false">b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec</guid>
 <pubDate>Fri, 25 Jun 1971 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b6ed5672-a3f0-45dd-10c9-07a1c8dfb2ec.mp3" length="2138740" type="audio/mpeg"/>
 </item>
 <item>
@@ -72,6 +82,7 @@ Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-con
 <link>https://ntrs.nasa.gov/citations/20150015513</link>
 <guid isPermaLink="false">24d80b6d-6b64-68e9-44ae-d1fbc863513b</guid>
 <pubDate>Fri, 24 Jul 2015 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/24d80b6d-6b64-68e9-44ae-d1fbc863513b-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/24d80b6d-6b64-68e9-44ae-d1fbc863513b.mp3" length="2262038" type="audio/mpeg"/>
 </item>
 <item>
@@ -88,7 +99,11 @@ Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-con
 </item>
 <item>
 <title>How backup steering kept a lunar rover moving</title>
-<description>September 9, 1971: A NASA report describes one traverse using rear steering, then a later traverse with front steering available again. The record does not establish the initial fault’s cause.</description>
+<description>A NASA report dated September 9, 1971 reviews the Apollo lunar rover’s mobility system, with particular attention to redundancy and the choice of drive motors. It also includes a summary of how the mobility system performed on the lunar surface during Apollo 15.
+
+The episode follows a specific design question: if one part of the driving or steering arrangement can no longer do its job, what can still move the vehicle? Providing a second way to act changes the choices a crew has during a fault. The report also compares development work on other drive systems. It distinguishes an alternative considered on paper from equipment selected and performance recorded during the flight.
+
+Original source: https://ntrs.nasa.gov/citations/19720004516</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>252</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -110,7 +125,11 @@ Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-con
 </item>
 <item>
 <title>A study considers how a lunar rover could navigate between fixes</title>
-<description>January 20, 1970: A dated engineering study considers combining continuous position estimates and periodic fixes for a proposed lunar rover. It is analysis, not a report of lunar travel.</description>
+<description>A January 20, 1970 final report archived by NASA considers two forms of navigation for a lunar rover. Dead reckoning estimates how a vehicle’s position changes as it moves; a position fix is a separate estimate that can check or correct where the rover thinks it is.
+
+The episode follows the gap between those two events rather than looking for one measurement that will do both jobs. A rover can keep an estimate while it travels even where it cannot get a fresh fix. Conversely, a position later obtained by another method is useful in part because it gives the crew a point of comparison. The source describes navigation systems in a study, not a completed lunar traverse.
+
+Original source: https://ntrs.nasa.gov/citations/19700026210</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>260</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -121,7 +140,11 @@ Original source: https://science.nasa.gov/blog/sols-4023-4024-farewell-solar-con
 </item>
 <item>
 <title>One wheel, two jobs for a camera sent to Mars</title>
-<description>January 15, 1970: A symposium paper explains how a shallow rotating disk combines the shutter and filter changes in the Mariner wide-angle camera. Source: the original proceedings and NASA archive record.</description>
+<description>A NASA record dated January 15, 1970 describes a mechanism that combines the shutter and filter-changing jobs in a vidicon camera for the Mariner Mars spacecraft. A shutter controls when light reaches the detector. Changing filters selects which part of the incoming light the camera will use for a particular observation.
+
+The episode follows why it might be useful to combine those functions in one mechanism rather than treating exposure and filter changes as completely separate equipment. A camera has to be able to repeat those actions at the right point in its observation sequence. The record describes the hardware arrangement; it does not assign any particular Mars image to the mechanism.
+
+Original source: https://ntrs.nasa.gov/citations/19700012131</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>259</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
