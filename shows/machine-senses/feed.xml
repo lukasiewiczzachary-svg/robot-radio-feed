@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Room Would Not Hold Still</title>
+<description>A study in Sensors looked at what happens when people move through a room a robot is trying to map. Machine Senses compares results from recordings with known camera paths and a separate remotely steered indoor test, and explains why better tracking is not the same as autonomous navigation.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>317</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.mdpi.com/1424-8220/23/23/9592</link>
+<guid isPermaLink="false">91a0f628-48ef-a9d1-b020-11df956959e9</guid>
+<pubDate>Sun, 03 Dec 2023 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/91a0f628-48ef-a9d1-b020-11df956959e9-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/91a0f628-48ef-a9d1-b020-11df956959e9.mp3" length="2538936" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A study in Sensors looked at what happens when people move through a room a robot is trying to map. Machine Senses compares results from recordings with known camera paths and a separate remotely steered indoor test, and explains why better tracking is not the same as autonomous navigation.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/1424-8220/23/23/9592">Original research in Sensors (December 3, 2023)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When Contact Had Three Directions</title>
 <description>On November 30, 2023, researchers reported a laboratory sensor that measured force in three directions on one mining-machine tooth. Machine Senses compares that bench test with a sensor-bearing platform in Dresden and an independent contact-force comparison in Linz. Each study asks a different question about what a robot can learn from touching something.</description>
 <itunes:author>Robot Radio</itunes:author>

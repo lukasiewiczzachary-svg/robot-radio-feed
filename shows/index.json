@@ -878,6 +878,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/91a0f628-48ef-a9d1-b020-11df956959e9.mp3",
+     "audio_bytes": 2538936,
+     "audio_sha256": "91a0f62848efa9d1b02011df956959e9386213b66873fa5b7738d54788e1cd7c",
+     "event_id": "machine-senses-when-a-room-would-not-hold-still-2023-12-03",
+     "guid": "91a0f628-48ef-a9d1-b020-11df956959e9",
+     "locale": "en-us",
+     "source_ids": [
+      "cb6759774fe60a99b65e3f8d682743a556d61951dd490f44222b460084113337"
+     ],
+     "source_url": "https://www.mdpi.com/1424-8220/23/23/9592"
+    },
+    {
      "audio": "audio/7a0e63f5-0bd6-78dd-6787-8799525ecbd0.mp3",
      "audio_bytes": 6541313,
      "audio_sha256": "7a0e63f50bd678dd67878799525ecbd0c1c3c535f95d14294d039c8e86cba76b",
