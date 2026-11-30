@@ -2359,6 +2359,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/a0d61678-95be-f912-0124-0c8df6096db8.mp3",
+     "audio_bytes": 2507380,
+     "audio_sha256": "a0d6167895bef91201240c8df6096db85cec8f42e4e4c19d82f8f4c1a01a7dae",
+     "event_id": "the-automated-jobsite-when-a-dozer-operator-left-the-cab-2023-11-30",
+     "guid": "a0d61678-95be-f912-0124-0c8df6096db8",
+     "locale": "en-us",
+     "source_ids": [
+      "27ce16710e8cc9bfdc738320ed3b00cc1896d8d4ec2e8a16a2d0e4b8a022fbb1"
+     ],
+     "source_url": "https://www.liebherr.com/shared/media/corporate/news/news-2023/11/30/lwt/liebherr-press-release-remote-control-system.pdf"
+    },
+    {
      "audio": "audio/a3d2e625-2620-f575-6dd4-a5cb82c52bce.mp3",
      "audio_bytes": 2828581,
      "audio_sha256": "a3d2e6252620f5756dd4a5cb82c52bceb5d2dd3c7a2fd9cd062517c4423e13df",
