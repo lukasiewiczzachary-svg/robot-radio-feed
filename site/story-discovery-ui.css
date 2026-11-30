@@ -1,0 +1,19 @@
+/* Provider marks are unmodified brand files. The control, not the mark, receives focus and hover decoration. */
+.rr-provider-links { display:inline-flex; align-items:center; flex-wrap:wrap; gap:.3rem; vertical-align:middle; margin-inline-start:.35rem; }
+.rr-provider-links > .rr-provider-link.btn.rr-provider-mark { display:inline-grid; place-items:center; box-sizing:border-box; inline-size:44px; block-size:44px; padding:0; margin:0; border:1px solid #c8cbc8; border-radius:10px; background:#fff; box-shadow:none; }
+.rr-provider-links > .rr-provider-link.btn.rr-provider-mark:hover { background:#f3f4f2; border-color:#737c75; }
+.rr-provider-links > .rr-provider-link.btn.rr-provider-mark:focus-visible,.rr-topic-chips a:focus-visible { outline:3px solid #185a9d; outline-offset:2px; }
+.rr-provider-link.rr-provider-mark img { display:block; inline-size:22px; block-size:22px; object-fit:contain; border-radius:0; margin:0; }
+.rr-story-topics { display:flex; align-items:baseline; flex-wrap:wrap; gap:.35rem .6rem; margin:.6rem 0 0; }
+.rr-topic-label { font:650 .78rem/1.35 system-ui,sans-serif; color:var(--ink,#222); }
+.rr-topic-chips { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:.35rem; }
+.rr-topic-chips li { margin:0; padding:0; }
+.rr-topic-chips .rr-topic-chip { display:inline-flex; align-items:center; min-height:34px; padding:.2rem .65rem; border:1px solid #c8cbc8; border-radius:1rem; background:#f5f6f4; color:#28372f; text-decoration:none; font:600 .78rem/1.25 system-ui,sans-serif; }
+.rr-topic-chips .rr-topic-chip:hover { background:#e9ede8; text-decoration:underline; }
+.rr-related-cards { display:grid; gap:1rem; }
+.rr-related-item { display:grid; grid-template-columns:minmax(78px, 29%) minmax(0,1fr); align-items:start; gap:.75rem; padding-block:.55rem; border-block-end:1px solid #e3e4e2; }
+.rr-related-item h3 { margin:0 0 .25rem; font-size:1rem; }
+.rr-related-item p { margin:0; font-size:.86rem; color:var(--ink,#252525); line-height:1.38; }
+.rr-related-thumb { display:block; }
+.rr-related-thumb img { display:block; inline-size:100%; block-size:auto; aspect-ratio:16/9; object-fit:cover; border-radius:5px; }
+@media(max-width:450px) { .rr-topic-chips .rr-topic-chip { min-height:36px; } .rr-related-item { grid-template-columns:minmax(72px,27%) minmax(0,1fr); } }
