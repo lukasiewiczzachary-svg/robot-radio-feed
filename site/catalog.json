@@ -2236,6 +2236,39 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-peg-the-hole-and-the-robots-map-2017-12-01",
+    "lang": "en",
+    "title": "The Peg, the Hole, and the Robot’s Map",
+    "description": "On December 1, 2017, the National Institute of Standards and Technology published a laboratory study about a deceptively simple task: putting a peg in a hole. The Robot Cell looks at why two coordinate systems can disagree, what the researchers measured separately, and why a better alignment did not eliminate failed insertions.",
+    "original": "2017-12-01",
+    "published": "2017-12-01",
+    "source": "https://www.nist.gov/publications/improving-automated-insertion-applications-restoring-rigid-body-condition-point-based",
+    "paragraphs": [
+      "A robot can move where it was told and still miss the hole. The instruction has to name the same place in the robot’s coordinates that the measuring system sees in its own. A National Institute of Standards and Technology report published on December 1, 2017, tested how much that translation mattered when a robot arm tried to insert a peg.",
+      "Geraldine S. Cheok, Marek Franaszek, Karl Van Wyk and Jeremy A. Marvel compared conventional point-based registration with a method that adjusts the locations used to align the two coordinate systems. Registration is what lets a position described relative to a worktable be expressed relative to the robot. The adjustment accounts for departures from the geometry expected of a rigid object. It does not change the physical hole or make the arm move more precisely on its own.",
+      "The test separated the positions used to establish the relationship between the two frames from 80 other positions where the team checked the result. The researchers had independently recorded where those target holes were in the robot’s coordinates, but did not supply those locations to the two translations. The recorded positions gave them a separate reference against which to compare the estimates, and a third set of attempts to show what happened when the robot used the directly recorded positions instead.",
+      "The two metrics answered different questions. Target registration error measured how far a translated position was from the study’s reference. The insertion test asked whether the robot actually got the peg into the hole. Early trials with a conical peg could pass despite a visible misalignment, because the shape could guide it in. The team used a flatter-ended peg in the subsequent experiments. So a pass did not, on its own, settle how closely the frames agreed, and geometry alone was not a substitute for the insertion result.",
+      "In the third experiment, with the tested angles fixed, conventional registration averaged 51.0 percent failed insertions at the target positions. The adjusted method averaged 13.2 percent. Attempts using the directly recorded robot positions averaged 6.4 percent failures in the same comparison. That third figure is a separate reference, not what the authors mean by conventional registration. The adjusted result was better in this particular test, but it did not make the operation error-free.",
+      "Failures also tended to increase over successive runs. The report discusses drift in the robot, sensors or mechanics as a possible explanation but does not establish which component was responsible. This was a controlled laboratory comparison, not evidence about factory throughput, long-term reliability or safety. For an assembly audience, the useful distinction is the one the team measured: better agreement about where a part is can help, but the physical fit still has to be tested."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "National Institute of Standards and Technology: Improving Automated Insertion Applications by Restoring Rigid-Body Condition in Point-Based Registration (Dec. 1, 2017)",
+        "url": "https://www.nist.gov/publications/improving-automated-insertion-applications-restoring-rigid-body-condition-point-based",
+        "published": "2017-12-01"
+      },
+      {
+        "title": "NIST IR 8198 original report PDF (same study)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2017/NIST.IR.8198.pdf",
+        "published": "2017-12-01"
+      }
+    ]
+  },
+  {
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29",
