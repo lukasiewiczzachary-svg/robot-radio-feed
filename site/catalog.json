@@ -2250,6 +2250,44 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "when-practice-had-a-partner-2021-12-02",
+    "lang": "en",
+    "title": "When Practice Had a Partner",
+    "description": "In a December 2, 2021 laboratory study, people used linked handles to move a simulated object. The Shared Workcell compares what beginners did alone, what changed with a different practice partner, and why two earlier tracking studies disagree about improvement that lasts after the connection is removed.",
+    "original": "2021-12-02",
+    "published": "2021-12-02",
+    "source": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2021.760132/full",
+    "paragraphs": [
+      "Two people in separate rooms moved handles, but the object they were moving existed only on a screen. Each could feel changes in force when the other moved. On December 2, 2021, Ozge Ozlem Saracbasi, William Harwin, Toshiyuki Kondo and Yoshikatsu Hayashi reported what happened when beginners practiced this task alone, with another beginner, or with a person already trained at it. The researchers were affiliated with the University of Reading and Tokyo University of Agriculture and Technology. They used the apparatus to compare how people learned to move a simulated mass, not to evaluate a robot working in a factory.",
+      "The paper separated a person's performance alone from the pair's performance together. Before practicing, participants in the two paired groups tried the task both individually and with an assigned novice partner. For practice, the beginner pairs switched partners, and the other paired group practiced with the expert. Afterward, they returned to the partners from their first paired test, then tried the task alone again. A partner was therefore different from the person they had practiced with, but not new to them at the final test. Of 23 beginners, 12 practiced with beginners, eight with the expert, and three on their own.",
+      "In the beginner-pair group, participants reached the target faster alone after practice. The authors also reported shorter paths and a lower measure of applied effort in that solo comparison. In the separate paired test, their average time fell from about 3.5 to 2.2 seconds and their paths shortened. The researchers did not find the same statistically clear changes in the expert-practice group; they did not find a clear paired effort change in either group. The three-person solo reference improved too, but the group was small and did not follow the same practice schedule. Those results cannot establish a universal ranking among practice alone, working with a peer, and working with an expert.",
+      "A January 23, 2014, Scientific Reports paper by G. Ganesh and colleagues tested a different task. Two people each tracked a moving target with their own cursor. A compliant link transmitted forces between them in some trials, though participants did not know a human partner was connected. The team found less tracking error during interaction and reported better individual tracking across practice for participants who were intermittently linked than for a separate solo group. Playing back previously recorded forces or a partner's recorded trajectory did not reproduce the same benefit during a connected trial. The experiments pointed to a live partner's ability to respond as one important distinction from a recording.",
+      "On November 16, 2020, Niek Beckers, Edwin van Asseldonk and Herman van der Kooij reported a different result in Scientific Reports. They studied whether people learned a changed mapping between their hand and a moving cursor better after time spent physically connected to another person. The researchers found no clear individual learning advantage over solo practice, including in the conditions with more time connected or a stronger connection. Tracking could still improve during connected trials, particularly with a better-performing partner. The distinction is between a gain while help is available and a gain that remains on a later trial without it.",
+      "For The Shared Workcell, the comparison turns on what was actually measured: keeping up with a moving target while connected, showing improvement alone, and working effectively with someone other than the practice partner. The studies used real people and real force-feedback hardware, but these are separate laboratory outcomes. None establishes how a robot should guide someone on a job or whether the effect lasts beyond the tests."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Saracbasi, Harwin, Kondo and Hayashi, Frontiers in Neurorobotics: Mutual Skill Learning and Adaptability to Others via Haptic Interaction, December 2, 2021",
+        "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2021.760132/full",
+        "published": "2021-12-02"
+      },
+      {
+        "title": "Ganesh and colleagues, Scientific Reports: Two is better than one: Physical interactions improve motor performance in humans, January 23, 2014",
+        "url": "https://www.nature.com/articles/srep03824",
+        "published": "2014-01-23"
+      },
+      {
+        "title": "Beckers, van Asseldonk and van der Kooij, Scientific Reports: Haptic human–human interaction does not improve individual visuomotor adaptation, November 16, 2020",
+        "url": "https://www.nature.com/articles/s41598-020-76706-x",
+        "published": "2020-11-16"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "when-a-glider-measured-a-spring-bloom-2021-12-01",
