@@ -1470,6 +1470,33 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "when-private-freight-became-a-subscription-2022-11-30",
+    "lang": "en",
+    "title": "When Private Freight Became a Subscription",
+    "description": "On November 30, 2022, eve autonomy introduced a subscription for moving freight inside factories, warehouses and private yards in Japan. Fleet Control looks at what Yamaha Motor and TIER IV brought to the service, why it included maintenance and map support, and what the supplier’s nine-site figure does and does not tell us.",
+    "original": "2022-11-30",
+    "published": "2022-11-30",
+    "source": "https://global.yamaha-motor.com/news/2022/1130/corporate.html",
+    "paragraphs": [
+      "In a factory, the trip between two buildings can be just as important as the work that happens inside them. A vehicle that moves boxes down a warehouse aisle may have to cross an open yard to finish the same trip. On November 30, 2022, Yamaha Motor published an announcement from eve autonomy that made this sort of transfer the subject of a commercial subscription in Japan.",
+      "Called eve auto, the service combined a compact electric vehicle developed by Yamaha Motor with automated-driving software from TIER IV. The company presented it for factories, warehouses and similar sites, with both indoor and outdoor travel in mind. Public roads were expressly excluded. Crossing a yard between buildings is a different proposition from delivering freight to another address across town.",
+      "The package included more than the vehicle and software. Eve autonomy described periodic maintenance, map editing and after-sales support as part of the subscription, along with dedicated insurance for the autonomous-driving system provider from Sompo Japan Insurance. The notice did not disclose the price, contract terms or what specific losses the policy covered. Its significance was that ordinary work after the vehicle arrived, such as maintaining it and updating its map, was part of what the supplier offered.",
+      "The announcement put the commercial offer in the context of earlier use. Eve autonomy said it had started operating an autonomous transport fleet at Yamaha Motor's Hamakita factory around the summer of 2020. It reported operation at nine sites by the date of the announcement, including three Yamaha factories, Panasonic's cold-chain plant in Oizumi and Japan Logistic Systems' Ageo Center. That is a count of operating locations from the supplier, not a count of paying customers, vehicles or facilities that started on launch day.",
+      "For facility managers, the distinction is between buying a vehicle and buying continuing support for moving freight on a specific site. A subscription can put maintenance and map changes inside the same commercial offer. It does not, by itself, show how dependable a trip will be on a particular floor or loading yard. The launch did not provide comparative figures for delivery times, labor costs or injuries. Its clearest contribution was to show what a supplier was prepared to package together for private-site freight."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Yamaha Motor, eve autonomy’s private-site freight launch",
+        "url": "https://global.yamaha-motor.com/news/2022/1130/corporate.html",
+        "published": "2022-11-30"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "one-game-board-many-robots-2022-11-30",
