@@ -1185,6 +1185,33 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "when-remembering-a-route-in-order-helped-2024-12-01",
+    "lang": "en",
+    "title": "When Remembering a Route in Order Helped",
+    "description": "Two views can look alike and still point to different turns. A December 1, 2024 University of Sussex simulation used a scanned ant habitat to test when remembering a route in order helped, and when a narrow search left the traveler looking at the wrong part of its memory.",
+    "original": "2024-12-01",
+    "published": "2024-12-01",
+    "source": "https://www.mdpi.com/2313-7673/9/12/731",
+    "paragraphs": [
+      "On December 1, 2024, Efstathios Kagioulis, James Knight, Paul Graham, Thomas Nowotny and Andrew Philippides reported a counterintuitive result from a University of Sussex navigation simulation: a traveler that compared its current view with fewer remembered images sometimes followed a route better than one that compared it with every image. The difference was whether the program made use of the order in which it originally saw those images.",
+      "The team used a digital reconstruction of a desert-ant habitat based on scans of a site near Seville, Spain. The ants inspired the question, but this experiment did not track live animals or run a physical robot. Instead, the program's chosen direction determined the next view it received in the simulation. The researchers ran 20 routes using three starting positions per route, matched across the versions compared. They recorded detours beyond the test's allowed distance and failures to make progress, repositioning the traveler after failures rather than treating each run as an uninterrupted trip.",
+      "The team showed one route that crossed itself. The version that searched all views took a shortcut at the crossing. It did not register as a failure under the paper's test rules because it stayed near the route and kept moving. A version that searched a narrower stretch of the memory followed the loop. In another example, grass blocked part of the current view. An image from farther away looked more similar overall because it was obscured in a similar way. A closer image matched the landmarks that remained visible, but was a weaker match as a whole. Limiting the search to a plausible stretch of the journey could help it find the more useful image.",
+      "The reverse error was also possible. A very narrow search could fall behind the traveler's actual position. In one simulated encounter with grass, the view cleared on the far side, but useful memories from that side were no longer within reach of the search. The program kept matching earlier scenes. A version with an adjustable search range recovered at that point. It did not do best everywhere.",
+      "Across the experiments, several intermediate fixed ranges performed well, while the full search and some of the narrowest and widest fixed ranges did worse. The restricted searches also used less computing time in the test. None of the versions was completely successful, and the simulation did not include collision avoidance. There is no claim that this is how ants actually organize their memories or that the program can guide a physical robot through a field. What the study shows is how sequence can turn a familiar picture into useful evidence, and how that evidence can fail when the program is wrong about where it is in the sequence."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Kagioulis and colleagues, Adaptive Route Memory Sequences for Insect-Inspired Visual Route Navigation, December 1, 2024",
+        "url": "https://www.mdpi.com/2313-7673/9/12/731",
+        "published": "2024-12-01"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "teaching-a-robot-to-pour-piece-by-piece-2024-12-01",
