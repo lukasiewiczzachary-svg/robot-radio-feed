@@ -1,5 +1,25 @@
 [
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "verne-unveils-ardan-for-everyday-work-2026-11-30",
+    "lang": "en",
+    "title": "Verne Unveils Ardan for Everyday Work",
+    "description": "Verne Robotics unveiled the compact Ardan robot at AWS re:Invent and says it expects customer deliveries in 2027. The Shared Workcell looks at its workplace design, subscription plan and picking-and-packing pitch, and separates Verne’s earlier pilot reports from what remains unproven for Ardan.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.roboticstomorrow.com/news/2026/11/30/verne-robotics-introduces-ardan-the-robot-youll-want-to-hug-pairing-approachable-design-with-frontier-physical-ai/27450/",
+    "paragraphs": [
+      "Verne Robotics unveiled Ardan on November 30, 2026, at AWS re:Invent. The Silicon Valley company wants to sell businesses a compact robot they can place at an existing workstation, rather than build a new line around it. Ardan is designed for jobs such as picking and packing, and Verne expects to start delivering it to customers in 2027. The unveiling was not a report of customer deployments of this model.",
+      "Verne developed Ardan’s appearance with the industrial design consultancy Heirloom. Heirloom founder Jack Godfrey Wood said the team chose a softer outline, textured finishes and warm colors instead of a conventional industrial or humanlike form. Neil Nie, Verne’s co-founder and chief executive, tied that choice to the company’s pitch: this is a machine employees would encounter in an ordinary workspace. A friendlier-looking machine is a design choice, not evidence that it can safely work beside people in a particular setting.",
+      "Verne says staff can demonstrate a task for its learning system. The idea is to capture how a business’s own workers do the job rather than ask the business to supply a robotics engineering team. Verne also says it designed the machine to be serviced on site and plans to sell a subscription that combines the hardware, software and service. The announcement did not give a price or show that those arrangements remove the need to adapt a workstation.",
+      "Verne identified Delphon, a specialty-materials supplier to the semiconductor industry, as a pilot customer for Verne robots. Delphon chief operating officer Pradeep Mishra said the machines were handling some processes at the company. The release does not identify those machines as Ardan. It separately quoted Adrian Mifsud, founder and chief executive of apparel brands À main levée and Kynd Society, about interest in Ardan and changing assortments. Mifsud said Verne was helping with repetitive picking and packing after his team brought fulfillment in-house. The release did not announce that Ardan had arrived at those businesses.",
+      "The company said it had released its V0.5 research model on November 4 and cited results from tests in simulation. Those results are separate from what a store or manufacturer would need to know: whether a particular installation can handle the actual mix of work, what staff have to do when the work changes, and how the machine fits around people already there. As of November 30, the company had shown a new robot, described earlier pilots without naming the model, and put Ardan deliveries on its 2027 calendar as an expectation."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "when-human-motion-becomes-training-data-2026-11-29",
