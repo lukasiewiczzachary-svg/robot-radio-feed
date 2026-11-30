@@ -2589,6 +2589,20 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/a42e0ab4-4d02-2809-4748-f777b9f2557f.mp3",
+     "audio_bytes": 9600565,
+     "audio_sha256": "a42e0ab44d0228094748f777b9f2557f765c54f891e9d02bff43a66562241225",
+     "event_id": "the-robot-cell-what-a-five-bar-robot-proved-in-simulation-2020-11-30",
+     "guid": "a42e0ab4-4d02-2809-4748-f777b9f2557f",
+     "locale": "en-us",
+     "source_ids": [
+      "1bf26dc7f4c80e868e93aa0c1568826a6b37b7b5ba89c8922594ef02e1ed5354",
+      "76f95f1732fe18d0cba25af91fedb1631d8e887da390c6e351d96503aac23198",
+      "b682679de3e4f7ee275e7103191956829005c0ce4d7408236a7f05927ddf66f6"
+     ],
+     "source_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0242613"
+    },
+    {
      "audio": "audio/82e4ec66-fbbf-d5ff-27bf-6729b8c0a213.mp3",
      "audio_bytes": 4257166,
      "audio_sha256": "82e4ec66fbbfd5ff27bf6729b8c0a213f5150e1c8282915ff7c37caf4ad290f2",

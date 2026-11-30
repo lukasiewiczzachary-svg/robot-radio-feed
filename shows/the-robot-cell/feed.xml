@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>What a Five-Bar Robot Proved in Simulation</title>
+<description>What can a computer model show about a robot with two driven branches and one working point? In a November 30, 2020 PLOS ONE study, Amir Parnianifard and colleagues used a simulated five-bar linkage to compare how controller designs coped with a shifting target and imperfect feedback. Earlier French prototype tests and a separate structural design study show why a promising simulation is not the same as a physical test.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>1200</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0242613</link>
+<guid isPermaLink="false">a42e0ab4-4d02-2809-4748-f777b9f2557f</guid>
+<pubDate>Mon, 30 Nov 2020 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/a42e0ab4-4d02-2809-4748-f777b9f2557f-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a42e0ab4-4d02-2809-4748-f777b9f2557f.mp3" length="9600565" type="audio/mpeg"/>
+</item>
+<item>
 <title>When the Milling Platform Moved</title>
 <description>On November 30, 1995, the National Institute of Standards and Technology reported that a manufacturing research facility had opened in Gaithersburg, Maryland. The team had been benchmarking an Ingersoll Milling Machine Co. hexapod since June. Pratt &amp; Whitney joined the effort to assess parallel machine tools, and an open controller was planned for testing on the hexapod.</description>
 <itunes:author>Robot Radio</itunes:author>
