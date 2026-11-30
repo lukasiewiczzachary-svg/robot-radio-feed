@@ -1336,6 +1336,43 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "when-contact-had-three-directions-2023-11-30",
+    "lang": "en",
+    "title": "When Contact Had Three Directions",
+    "description": "On November 30, 2023, researchers reported a laboratory sensor that measured force in three directions on one mining-machine tooth. Machine Senses compares that bench test with a sensor-bearing platform in Dresden and an independent contact-force comparison in Linz. Each study asks a different question about what a robot can learn from touching something.",
+    "original": "2023-11-30",
+    "published": "2023-11-30",
+    "source": "https://www.mdpi.com/1424-8220/23/23/9521",
+    "paragraphs": [
+      "The metal tooth on a mining machine can be pushed in several directions during a cut. A measurement of the overall load can tell a researcher how hard that tooth was working, but it can conceal where the force was directed. In a November 30, 2023 paper in Sensors, Bing Miao and colleagues at the China University of Mining and Technology in Beijing described a sensor for measuring those directions separately. They tested it on one tooth mounted on a physical stand-in for a mining drum, using a manufactured sample on a laboratory bench. The paper does not report an underground deployment.",
+      "The team tested whether a known load applied in one direction would also change the reported value in another. They wanted a useful response on the intended channel without mistaking part of it for a load somewhere else. The authors used a computer model to study how the sensor would deform, then tested the manufactured sensor and recorded forces in actual bench cuts. The model, the calibration results and the bench traces answer different questions. None shows how long a fleet of these sensors would remain calibrated in a mine.",
+      "Christian Friedrich and Steffen Ihlenfeldt at TU Dresden approached a different measurement problem in their May 19, 2021 Sensors paper. Individual sensors were built into a six-strut tool platform. Their readings included effects from the platform itself, such as gravity and movement, that could be mistaken for contact with something outside it. The team checked its interpretation against known loads. Taking readings at nearly stationary positions gave less noisy results under load, while the faster moving approach could also estimate inertia. The study illustrates why the motions that make a property easier to measure can make other parts of the signal noisier.",
+      "In Mechanical Sciences on April 21, 2022, Stefan Gadringer, Hubert Gattringer and Andreas Mueller of Johannes Kepler University Linz asked how closely two systems held a requested contact force during surface-finishing tests. They put a separate reference sensor beneath the workpiece to compare the built-in force control of a Universal Robots UR10e with a FerRobotics active contact flange. The flange generally handled the more dynamic scenarios better in that comparison. On a straight track, the team also observed a slightly smaller force offset for the robot’s built-in control after movement ended. FerRobotics supplied the flange; the authors called for tests spanning more systems before drawing broader conclusions.",
+      "A tooth-mounted sensor, a sensor-bearing platform and a reference underneath a workpiece each tell a different part of the story. The first shows how a local load can be split into directions. The second shows why the machine’s own weight and motion must be considered. The third gives researchers an independent way to check what reached a surface. That is a more useful way to read these studies than asking which machine had the smallest number. Each number describes a different measurement."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Sensors, MDPI: Design and Experimental Results of a Three-Dimensional Force Sensor for Shearer Cutting Pick Force Monitoring, November 30, 2023",
+        "url": "https://www.mdpi.com/1424-8220/23/23/9521",
+        "published": "2023-11-30"
+      },
+      {
+        "title": "Sensors, MDPI: Model Calibration for a Rigid Hexapod-Based End-Effector with Integrated Force Sensors, May 19, 2021",
+        "url": "https://www.mdpi.com/1424-8220/21/10/3537",
+        "published": "2021-05-19"
+      },
+      {
+        "title": "Mechanical Sciences: Assessment of Force Control for Surface Finishing, April 21, 2022",
+        "url": "https://ms.copernicus.org/articles/13/361/2022/ms-13-361-2022.html",
+        "published": "2022-04-21"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-road-image-looked-real-2023-11-30",
