@@ -4,9 +4,15 @@
 .rr-history h1{font:700 clamp(2.5rem,7vw,5rem)/1.02 Georgia,serif;letter-spacing:-.04em;margin:.4rem 0}
 .rr-history-deck{font:1.3rem/1.45 Georgia,serif;margin:.7rem 0}
 .rr-history-note{font-size:.92rem;line-height:1.5;max-width:44rem}
-#rr-history-picker{display:flex;flex-wrap:wrap;align-items:end;gap:.8rem;padding:1.15rem 0;border-bottom:1px solid #ccc}
-#rr-history-picker label{display:grid;gap:.25rem;font-size:.85rem;font-weight:bold}
-#rr-history-picker select,#rr-history-picker button{font:inherit;min-height:44px;padding:.45rem .75rem;border:1px solid #777;background:white;color:#111;border-radius:4px}
+#rr-history-picker{display:grid;grid-template-columns:minmax(0,11.75rem) minmax(0,5.25rem) max-content;align-items:end;gap:clamp(.4rem,2vw,.75rem);padding:1.05rem 0 1.15rem;border-bottom:1px solid var(--line,#dededc);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+#rr-history-picker label{display:grid;gap:.32rem;min-width:0;font-size:.78rem;font-weight:600;line-height:1.25;color:#52525b}
+#rr-history-picker select,#rr-history-picker button{box-sizing:border-box;min-block-size:44px;margin:0;padding:.5rem .68rem;font-family:inherit;font-size:1rem;line-height:1.2;font-weight:500;color:#242426;background:#f5f5f7;border:1px solid #d3d3d8;border-radius:10px;cursor:pointer}
+#rr-history-picker select{appearance:none;display:block;inline-size:100%;padding-inline-end:1.85rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2.5 4.5 3.5 3 3.5-3' fill='none' stroke='%2352525b' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .64rem center}
+#rr-history-picker button{padding-inline:.78rem;color:#285346;font-weight:650}
+#rr-history-picker select:hover,#rr-history-picker button:hover{background-color:#ededf0}
+#rr-history-picker select:focus-visible,#rr-history-picker button:focus-visible{outline:2px solid #185a9d;outline-offset:2px}
+@media(max-width:450px){#rr-history-picker{grid-template-columns:minmax(0,1fr) minmax(3.9rem,25%) max-content}#rr-history-picker select{padding-inline-start:.5rem;padding-inline-end:1.55rem;background-position:right .47rem center}#rr-history-picker button{padding-inline:.59rem}}
+@media(forced-colors:active){#rr-history-picker select{appearance:auto;background-image:none;padding-inline-end:.5rem}}
 .rr-history :focus-visible{outline:3px solid #185a9d;outline-offset:3px}
 #rr-history-date{font:700 1.9rem/1.2 Georgia,serif;margin:1.5rem 0 .6rem}
 .rr-history-year{font-size:.8rem;letter-spacing:.13em;padding-top:1.2rem;border-top:1px solid #ccc}
