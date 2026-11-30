@@ -1352,7 +1352,11 @@
     "original": "2022-11-30",
     "published": "2022-11-30",
     "source": "https://www.cs.cmu.edu/news/2022/sim-to-real-transfer",
-    "audio": null,
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml",
+      "id": "32b617b0-6bbd-ecc8-2ee6-ae4344147fc5"
+    },
     "date_policy": "editorial-date-v1",
     "paragraphs": [
       "A robot arm closes its fingers around an object. Will the grip hold, or will the object slip free a moment later? That question, deceptively simple to a human hand, is difficult for a machine to answer reliably, especially when the robot has only learned from simulated practice rather than real contact. A research highlight published by Carnegie Mellon University's School of Computer Science on November 30, 2022, describes work from the university's Robotics Institute aimed at closing that gap.",
@@ -1362,6 +1366,33 @@
       "The distinction matters because grasp stability and successful grasping are not the same thing. A model can be highly accurate at predicting whether a given grip will hold, which is what was measured here, while the broader pipeline of perceiving an object, planning a motion, and executing it remains a separate engineering problem. The research highlight frames the contribution as a step in estimating stability through combined contact, tactile, and dynamics modeling, not as a finished system for autonomous manipulation.",
       "The paper, Grasp Stability Prediction With Sim-to-Real Transfer From Tactile Sensing, was presented in October at the 2022 International Conference on Intelligent Robots and Systems in Kyoto, Japan. The Carnegie Mellon team included RoboTouch Lab director Wenzhen Yuan and Robotics Institute doctoral students Zilin Si and Arpit Agarwal. Their co-authors included Tsinghua University undergraduate Zirui Zhu and Meta research engineer Stuart Anderson. The highlight itself marks when Carnegie Mellon publicized the work rather than when the research began or when it was first presented.",
       "The authors point to more complex manipulation tasks as a direction for future study, treating broader applications as an open opportunity rather than a demonstrated result. Nothing in the highlight describes a deployed system, and no further outcomes beyond the reported accuracy figure are claimed. For now, the result stands as a laboratory measurement of how well a jointly trained model can carry grasp stability judgments from simulation into physical testing, with harder manipulation problems left for later work."
+    ],
+    "reader_transcript": [
+      "This is Robot Radio. November thirtieth, twenty twenty two. On sim to real today, grasp stability from touch.",
+      "Picture a robot hand closing around an object sitting on a table. The fingers come together, the grip seems set, and then, a fraction of a second later, the object slips. Knowing in advance whether a grip will hold is one of those problems that looks trivial to a human and turns out to be genuinely hard for a machine.",
+      "A university robotics research highlight, published on this date, describes an attempt to make that prediction more reliable by training a model that understands grasp stability before the robot ever touches anything in the real world.",
+      "The idea rests on bringing together three things that are often handled separately in robotics research.",
+      "The first is the dynamics of the robot itself, how its arm and gripper move and respond to forces as they act.",
+      "The second is a vision based form of tactile sensing, meaning contact information read through optical means rather than through traditional pressure sensors pressed against the skin of a gripper.",
+      "The third is a model of contact physics, the forces and frictions that occur at the exact point where a gripper meets an object.",
+      "Instead of treating these three pieces as separate modules bolted together, the researchers modeled them jointly, training a single estimator that learns how dynamics, touch, and contact forces interact to produce a stable or unstable grip.",
+      "That joint training happened in simulation, where a robot can practice thousands of grips without wearing out a single real finger.",
+      "The harder step, and the one this work is really about, is taking a model trained entirely on simulated physics and having it perform well once it meets a real robot and real objects.",
+      "That crossing from simulated training conditions to real testing conditions is known in the field as sim to real transfer, and it is one of the most persistent sources of failure in robot learning.",
+      "A model can look excellent inside a simulator and then stumble once it meets real friction, real material softness, and sensor noise that no simulation fully captures.",
+      "Why does this crossing matter so much. Because a grasp stability estimate is only useful if it still holds true outside the tidy world where it was trained, and many promising simulated systems quietly fall apart exactly at that boundary.",
+      "The result reported by the research team is ninety point seven percent accuracy in evaluating grasp stability across objects of differing shapes and physical properties.",
+      "It is worth pausing on what that number actually describes. It is not a claim that robots now succeed at grasping nine times out of ten in everyday use, and it is not a general benchmark of robotic manipulation.",
+      "It is specifically the accuracy of the model's predictions about whether a given grasp will remain stable, under the conditions the researchers tested.",
+      "That distinction between accuracy and a generic grasping score matters, because predicting stability and actually completing a successful grasp are two different problems. A model can be very good at the first while the full task of perceiving, planning, and executing a grasp remains its own separate challenge.",
+      "Consider, as a hypothetical example only, a grasp on a smooth rounded object versus one with an irregular edge. The contact cue each produces differs, and a model trained on dynamics, touch, and contact physics together is meant to read that difference consistently once it moves from simulation into physical testing, not simply to recognize one shape it memorized.",
+      "The researchers had already presented the underlying paper at an international robotics conference in October. This date marks when the university published its highlight, not when the study began or when the paper was first shown.",
+      "The team describes more complex manipulation tasks as an opportunity for future study, not as something already demonstrated. Nothing in the highlight points to a deployed robot or a finished product.",
+      "There is a practical difference between a sensor simply registering that contact occurred and a model estimating whether that contact will hold. Registering touch is a matter of detection, a signal present or absent. Estimating stability asks the harder question of what that signal implies about forces, friction, and the seconds just ahead. The research highlighted here is squarely about that second task, prediction built on top of raw sensing rather than sensing alone.",
+      "Simulation and physical testing differ in ways that are easy to state and hard to close. A simulated contact follows equations chosen in advance, clean and repeatable. A real contact carries friction that shifts with surface wear, softness that varies by material, and sensor readings with their own noise. The value of this work lies in whether a model trained on the orderly version can still read the messier one, which is a different and tougher test than performing well inside the simulator alone.",
+      "It is worth being precise about what the reported accuracy covers. It describes performance across a range of object shapes and physical properties within the evaluation the researchers ran, not a general statement about every object a gripper might encounter or every setting a robot might work in. Stability estimation and successful task completion also remain distinct questions, and this result speaks only to the former, leaving the broader picture of real-world grasping still open.",
+      "What stands today is a laboratory result, a measurement of how well a jointly trained model carries its sense of grasp stability from simulated practice into physical testing, with harder manipulation problems left for later work.",
+      "This is Robot Radio."
     ]
   },
   {
