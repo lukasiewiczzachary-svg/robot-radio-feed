@@ -40,7 +40,11 @@ Original source: https://t2.auto/news/2026/1021.pdf</description>
 </item>
 <item>
 <title>A self-driving truck takes on a real freight load in a supervised pilot</title>
-<description>March 9, 2018: Waymo announces a supervised freight pilot using self-driving trucks in the Atlanta area.</description>
+<description>On March 9, 2018, Waymo announced that a pilot in Atlanta would begin the following week, carrying freight bound for Google data centers. The truck program drew on work with self-driving passenger cars, but Waymo highlighted that a loaded truck and trailer behave differently when braking or turning and have different blind spots.
+
+The episode follows what was announced that day: a freight pilot after road testing in California and Arizona, not a nationwide commercial rollout. Freight is a useful test of the entire workflow because a load has to be picked up and reach the right destination even when only part of the trip is automated. The scheduled pilot and eventual operation are separate claims.
+
+Original source: https://waymo.com/blog/2018/03/same-driver-different-vehicle-bringing/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>244</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

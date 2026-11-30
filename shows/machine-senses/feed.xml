@@ -38,6 +38,7 @@ Original source: https://patentimages.storage.googleapis.com/f9/52/98/02b56aa193
 <link>https://patentimages.storage.googleapis.com/f9/52/98/02b56aa19300c1/US3497668.pdf</link>
 <guid isPermaLink="false">a8a1005b-30cc-2985-8b1d-731448ab9ee1</guid>
 <pubDate>Tue, 24 Feb 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/a8a1005b-30cc-2985-8b1d-731448ab9ee1-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a8a1005b-30cc-2985-8b1d-731448ab9ee1.mp3" length="2850524" type="audio/mpeg"/>
 </item>
 <item>
@@ -68,6 +69,7 @@ Original source: https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7
 <link>https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf</link>
 <guid isPermaLink="false">a5c74b46-457f-b677-f721-6dcbbd6a5ff1</guid>
 <pubDate>Tue, 20 Oct 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/a5c74b46-457f-b677-f721-6dcbbd6a5ff1-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a5c74b46-457f-b677-f721-6dcbbd6a5ff1.mp3" length="2644888" type="audio/mpeg"/>
 </item>
 <item>
@@ -253,6 +255,7 @@ Original source: https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700
 <link>https://ntrs.nasa.gov/api/citations/19700023775/downloads/19700023775.pdf</link>
 <guid isPermaLink="false">804287f5-3312-3b8b-943f-2cc565ad9764</guid>
 <pubDate>Wed, 11 Mar 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/804287f5-3312-3b8b-943f-2cc565ad9764-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/804287f5-3312-3b8b-943f-2cc565ad9764.mp3" length="2056820" type="audio/mpeg"/>
 </item>
 <item>
@@ -302,7 +305,11 @@ Original source: https://www.spiralblue.space/news/spiral-blue-awarded-3-million
 </item>
 <item>
 <title>An optical scanner follows a curve without moving its internal optics</title>
-<description>March 24, 1970: A patent describes a moving head that follows a drawn curve while optical components stay fixed within the head. The document gives a proposal, not a demonstrated production performance result.</description>
+<description>A patent published March 24, 1970 describes a device for following a drawn curve with a sensing head whose internal parts do not move relative to one another. The head produces different electrical signals when the curve lies on opposite sides of its reference. The control system uses those signals to keep the scan following the line.
+
+The episode distinguishes movement of the scanner from movement inside it. A curve can change direction even if the optics in the head stay fixed; the system still has to work out which correction to make. The patent documents a proposed arrangement for tracing a line and converting deviations into commands, not a general claim that it can read all marks on a drawing.
+
+Original source: https://patents.google.com/patent/US3502880A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>265</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -336,7 +343,11 @@ Original source: https://www.spiralblue.space/news/spiral-blue-awarded-3-million
 </item>
 <item>
 <title>A machine can recognize a letter by asking smaller questions first</title>
-<description>October 12, 1971: A character recognition patent describes extracting local features as a scanned pattern moves through a window.</description>
+<description>A character-recognition patent published October 12, 1971 describes breaking the problem of reading a symbol into smaller decisions. The system stores a scanned pattern and looks at particular regions rather than asking one comparison to explain the whole character. Separate masks respond to different features in the stored pattern.
+
+The episode follows what that arrangement lets a reader do: build an identification from clues about where marks appear instead of storing an exact picture for every variation. That matters when the same letter arrives with small differences from one sample to the next. The patent establishes how the inventors proposed to organize those checks, not a measured accuracy result on every typeface.
+
+Original source: https://patents.google.com/patent/US3613080A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>263</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

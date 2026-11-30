@@ -14,13 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A mobile robot collects new examples as it works</title>
-<description>May 9, 2024: A 2024 technical report describes a research prototype that gathers fresh examples for navigation and manipulation, not a general autonomy claim.</description>
+<description>A UC Berkeley technical report dated May 9, 2024 describes CAMo, a mobile-manipulation research system that gathers additional examples in the environments where it works. The authors were addressing a familiar weakness: behavior learned in a structured lab may not transfer when objects, rooms, and disturbances differ from its training examples.
+
+CAMo sends collected data for later model adjustment rather than treating each encounter as a self-contained problem. The report also describes human intervention data used to help improve navigation. The episode draws a line between collecting new examples without constant supervision and being able to do every task without help. They are different tests of independence.
+
+Original source: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>286</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html</link>
 <guid isPermaLink="false">fccc28f4-8583-a8f8-220f-0d0e1ee14490</guid>
 <pubDate>Thu, 09 May 2024 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mobile-manipulation/fccc28f4-8583-a8f8-220f-0d0e1ee14490-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fccc28f4-8583-a8f8-220f-0d0e1ee14490.mp3" length="2285652" type="audio/mpeg"/>
 </item>
 </channel>

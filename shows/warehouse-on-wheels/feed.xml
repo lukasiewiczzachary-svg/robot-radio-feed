@@ -94,7 +94,11 @@ Original source: https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb
 </item>
 <item>
 <title>Reaching the racks an overhead crane misses</title>
-<description>February 10, 1970: An issued patent describes a separate handling machine that could reach long-parts racks beyond an overhead crane’s usual working area.</description>
+<description>A patent published February 10, 1970 starts with a warehouse layout problem: the rail supports for an overhead crane leave a strip along the wall that the crane itself cannot reach. The design puts storage racks there and adds a separate handling mechanism that moves beside the wall to reach the rack positions.
+
+The episode asks what happens when storage space exists but the main lifting equipment cannot serve it. Changing the mechanism at the edge of the building changes which locations can be used, without requiring the overhead crane to perform every move. The patent explains a proposed layout and handling system. It does not say where a warehouse installed it or how much it improved daily work.
+
+Original source: https://patents.google.com/patent/US3494488A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>241</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -105,7 +109,11 @@ Original source: https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb
 </item>
 <item>
 <title>A warehouse carrier that moves another vehicle between aisles</title>
-<description>October 27, 1970: An issued patent describes a cart designed to carry a separate stacker between warehouse aisles and provide two receiving stations. It is a proposal, not a report of actual plant results.</description>
+<description>In a patent published October 27, 1970, a warehouse transfer vehicle carries a second vehicle between aisles. The second, a stacker, can leave the transfer vehicle to retrieve or place material in storage positions on either side of the aisle. The proposal also gives the transfer vehicle places where it can carry material for the stacker to pick up.
+
+The episode follows the division of work at each handoff. One machine connects aisles, while the other handles material at the racks. That saves the stacker from doing every part of the trip, but makes its meeting point with the carrier important. The patent describes the arrangement rather than reporting how many loads it moved in a shift.
+
+Original source: https://patents.google.com/patent/US3536209A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>240</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -116,7 +124,11 @@ Original source: https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb
 </item>
 <item>
 <title>Sideways loading for narrow warehouse aisles</title>
-<description>June 30, 1970: An issued patent describes a carriage intended to load or retrieve goods on either side of a warehouse aisle without turning. The patent is not evidence of deployment or measured efficiency.</description>
+<description>A patent published June 30, 1970 describes a carriage that transfers goods sideways into stacked storage. A conveyor bed first brings the load to a position where extendable supports can take it farther to the side. The two parts then work together to move the load into the rack without turning the carriage to face it.
+
+The episode treats the narrow aisle as part of the machinery problem. When there is little room to turn, the load and supports have to change position while the carriage remains aligned with the aisle. The patent explains how its designers proposed to carry out that transfer. It does not establish the clearance or rate achieved in a specific building.
+
+Original source: https://patents.google.com/patent/US3517845A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>251</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -127,7 +139,11 @@ Original source: https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb
 </item>
 <item>
 <title>A floor wire tells a driverless cart where to go, but not when to stop</title>
-<description>February 17, 1970: An original guidance patent combines a floor-embedded conductor and coded signals at stations and branches for unmanned vehicles.</description>
+<description>A guidance patent published February 17, 1970 describes an automated cart that follows a path defined by a floor wire. Staying on that path is not enough to decide when the cart has reached its assigned station. The proposal uses separate location codes and compares the station it encounters with the destination it was given.
+
+The episode looks at why these two signals serve different jobs. One answers where to steer; the other answers whether to stop or continue. A line on a floor can be a useful reference without carrying every instruction for the trip. The patent gives the proposed controls, not an account of a fleet operating unattended in a warehouse.
+
+Original source: https://patents.google.com/patent/US3495677A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>253</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

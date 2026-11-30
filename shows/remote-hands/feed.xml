@@ -85,7 +85,11 @@ Original source: https://ntrs.nasa.gov/api/citations/19730018692/downloads/19730
 </item>
 <item>
 <title>A remote gripper gets a wrist covering that leaves more room to move</title>
-<description>December 1, 1970: A patent describes moving part of a remote gripper's protective boundary into the wrist to free movement and reduce visual obstructions. It does not report measured results.</description>
+<description>A patent published December 1, 1970 describes a covered wrist joint for a remotely operated manipulator. The wrist has to pass motion on to the tongs while allowing a flexible covering to fit around the joint. The proposed arrangement puts the seals in locations intended to interfere less with twisting, raising, and tool movement.
+
+The episode looks at the compromise a remote operator might notice immediately: a covering can protect the mechanism but also resist the motions needed to do the job. The designers describe a way to keep those constraints from fighting each other as much. The patent documents a wrist design for a manipulator working at a distance, not evidence that an operator could do every task through it.
+
+Original source: https://patents.google.com/patent/US3543592A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>262</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

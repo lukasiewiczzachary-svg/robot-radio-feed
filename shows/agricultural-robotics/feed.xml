@@ -205,6 +205,7 @@ Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPd
 <link>https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3519129</link>
 <guid isPermaLink="false">f2e17078-caed-e439-979a-73f55fea9214</guid>
 <pubDate>Tue, 07 Jul 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/f2e17078-caed-e439-979a-73f55fea9214-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f2e17078-caed-e439-979a-73f55fea9214.mp3" length="2004993" type="audio/mpeg"/>
 </item>
 <item>
@@ -247,7 +248,11 @@ Original source: https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42
 </item>
 <item>
 <title>A farm machine uses a light beam to space seedlings</title>
-<description>May 19, 1970: A patent describes using light detection and timed control to thin crops along a row. The design is not plant identification or an autonomous tractor. Correction: a second seedling passing while the beam is off does not start another cycle.</description>
+<description>A patent published on May 19, 1970 describes a machine for thinning a row of young plants. It was not enough to cut at a fixed interval if plants had not emerged evenly. The proposal uses an optical signal to help select individual plants to keep and a separate mechanism to remove others, with the goal of leaving a more regular stand.
+
+The episode focuses on the step between seeing a plant and deciding whether it should stay. Detecting one stem does not determine the useful spacing by itself; the machine must make that decision while traveling down the row. The patent describes the design and the result its inventor wanted. It does not establish how the machine performed across different soils or crops.
+
+Original source: https://patents.google.com/patent/US3512587A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>00:04:17</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -265,6 +270,7 @@ Original source: https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42
 <link>https://www.naro.go.jp/publicity_report/press/laboratory/brain/046905.html</link>
 <guid isPermaLink="false">6020e2c0-111c-4ddf-5912-afd265e8a59d</guid>
 <pubDate>Tue, 04 Jun 2013 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/6020e2c0-111c-4ddf-5912-afd265e8a59d-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/6020e2c0-111c-4ddf-5912-afd265e8a59d.mp3" length="2069567" type="audio/mpeg"/>
 </item>
 <item>
@@ -276,6 +282,7 @@ Original source: https://patentimages.storage.googleapis.com/8b/3d/7a/c9b0cb2c42
 <link>https://www.deere.com/r2-homepage/our-company/news/john-deere-reveals-new-autonomous-machines-and-technology-at-ces-2025--295518</link>
 <guid isPermaLink="false">850797b3-8aca-fae5-cd89-e4e588330c50</guid>
 <pubDate>Mon, 06 Jan 2025 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/850797b3-8aca-fae5-cd89-e4e588330c50-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3" length="2081897" type="audio/mpeg"/>
 </item>
 </channel>

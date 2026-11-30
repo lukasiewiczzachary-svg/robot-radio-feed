@@ -75,7 +75,11 @@ Original source: https://resources.news.e.abb.com/attachments/published/2624/en-
 </item>
 <item>
 <title>A collaborative robot guides motion that starts with a person</title>
-<description>September 14, 1999: An original collaborative robot patent describes using adjustable transmission and programmable boundaries to guide a person's motion.</description>
+<description>A patent published September 14, 1999 describes a collaborative robot that guides motion a person starts. Rather than treating the machine as the source of every movement, the design uses computer-controlled transmission elements to steer or redirect the motion of the person and the load they are handling.
+
+That choice changes the work split. The operator supplies movement while the machine can help shape the path according to a constraint defined in software. The episode explains how that idea differs from a powered arm moving on its own. The patent documents one early concept for collaboration; it is not proof that every application of the concept is safe or ready to put into service.
+
+Original source: https://patents.google.com/patent/US5952796A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>271</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -90,6 +90,7 @@ Original source: https://www.yaskawa.co.jp/newsrelease/product/1154379</descript
 <link>https://www.yaskawa.co.jp/newsrelease/product/1154379</link>
 <guid isPermaLink="false">3a849188-9bc5-6c8b-0f71-1cca62067453</guid>
 <pubDate>Wed, 29 Nov 2023 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/3a849188-9bc5-6c8b-0f71-1cca62067453-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3a849188-9bc5-6c8b-0f71-1cca62067453.mp3" length="2784905" type="audio/mpeg"/>
 </item>
 <item>
@@ -118,6 +119,7 @@ Original source: https://opcfoundation.org/news/press-releases/automationml-to-j
 <link>https://opcfoundation.org/news/press-releases/automationml-to-join-the-opc-foundation/</link>
 <guid isPermaLink="false">cea9f847-261b-3b29-638e-0e642a8c08fe</guid>
 <pubDate>Sun, 29 Nov 2026 16:31:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cea9f847-261b-3b29-638e-0e642a8c08fe-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cea9f847-261b-3b29-638e-0e642a8c08fe.mp3" length="2843837" type="audio/mpeg"/>
 </item>
 <item>
@@ -218,6 +220,7 @@ Original source: https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead664
 <link>https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead6645eda/US3531107.pdf</link>
 <guid isPermaLink="false">c544e67a-65e8-b61a-4763-9de1715a811b</guid>
 <pubDate>Tue, 29 Sep 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/c544e67a-65e8-b61a-4763-9de1715a811b-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c544e67a-65e8-b61a-4763-9de1715a811b.mp3" length="2798070" type="audio/mpeg"/>
 </item>
 <item>
@@ -298,6 +301,7 @@ Original source: https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d
 <link>https://patentimages.storage.googleapis.com/7f/b0/6e/a4c417410d051d/US3491960.pdf</link>
 <guid isPermaLink="false">711dd5d3-98fb-5fd5-35c0-c26ce8555422</guid>
 <pubDate>Tue, 27 Jan 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/711dd5d3-98fb-5fd5-35c0-c26ce8555422-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/711dd5d3-98fb-5fd5-35c0-c26ce8555422.mp3" length="2453254" type="audio/mpeg"/>
 </item>
 <item>
@@ -534,6 +538,7 @@ Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ000030
 <link>https://www.jstage.jst.go.jp/article/jsmemag/73/621/73_KJ00003076513/_pdf/-char/ja</link>
 <guid isPermaLink="false">0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1</guid>
 <pubDate>Mon, 05 Oct 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0c1427e2-c0d8-9cbe-eab3-df0675d3bbd1.mp3" length="2037176" type="audio/mpeg"/>
 </item>
 <item>
@@ -552,6 +557,7 @@ Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ000030
 <link>https://www.jstage.jst.go.jp/article/jsmemag/73/620/73_KJ00003076349/_pdf</link>
 <guid isPermaLink="false">9ba4a012-c4a7-8710-ecaa-d4f67ab21655</guid>
 <pubDate>Sat, 05 Sep 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/9ba4a012-c4a7-8710-ecaa-d4f67ab21655-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ba4a012-c4a7-8710-ecaa-d4f67ab21655.mp3" length="2115125" type="audio/mpeg"/>
 </item>
 <item>
@@ -600,7 +606,11 @@ Original source: https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf</de
 </item>
 <item>
 <title>A welding machine measures the seam as it moves</title>
-<description>September 22, 1970: A patent describes how contact measurements can help a welding machine follow a seam it has been set up to track. No factory deployment or weld-quality results are claimed.</description>
+<description>A patent published September 22, 1970 describes a welding head that follows a seam as it moves. A probe rides in the seam close to the tool; when the seam changes position, the probe’s movement is converted into signals the control can use to adjust the head.
+
+The episode looks at the gap between a route specified in advance and the joint the machine actually encounters. A seam can curve or shift relative to the tool. Using the nearby probe gives the controller a reference that moves with the joint. The patent records the tracing mechanism and its intended purpose, not weld quality results from a particular production line.
+
+Original source: https://patents.google.com/patent/US3530273A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>255</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

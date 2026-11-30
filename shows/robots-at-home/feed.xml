@@ -29,7 +29,11 @@ Original source: https://news.mit.edu/2015/algorithm-for-better-robot-object-rec
 </item>
 <item>
 <title>Teaching a household robot to reject a bad plan early</title>
-<description>July 14, 2023: An MIT lab tests a way to rank household robot plans before spending time checking whether each one can be carried out.</description>
+<description>On July 14, 2023, MIT reported research on helping a robot decide earlier whether a household plan is likely to work. A plan might make sense as a sequence of actions and still fail once the robot has to reach a particular object or move through a specific room. Fully working out each bad plan can take time away from checking better options.
+
+The episode concentrates on that screening step: using available information to rule out some choices before treating every candidate as equally promising. The aim was to reduce planning time, not to dispense with checking whether the eventual action is physically possible. The work describes research in tested settings, not a guarantee that a home robot will choose correctly in every unfamiliar room.
+
+Original source: https://news.mit.edu/2023/ai-helps-household-robots-cut-planning-time-half-0714</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>310</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

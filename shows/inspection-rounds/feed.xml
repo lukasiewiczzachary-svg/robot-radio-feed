@@ -21,11 +21,16 @@
 <link>https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja</link>
 <guid isPermaLink="false">df806084-293d-52cb-78d1-3f2ac881613a</guid>
 <pubDate>Wed, 25 Nov 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/df806084-293d-52cb-78d1-3f2ac881613a-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3" length="2125783" type="audio/mpeg"/>
 </item>
 <item>
 <title>An optical inspection patent gives the scanner a way to skip selected regions</title>
-<description>February 29, 1972: An issued patent describes comparing two optical patterns and using a separate control pattern to identify regions intentionally excluded from comparison. No factory use or performance is claimed. Correction: the two patterns can be on the same substrate or on different substrates.</description>
+<description>A patent published February 29, 1972 describes an optical inspection system that compares two patterns as it scans. A third sensing path reads a separate control pattern. When that path detects a mark, it suspends the comparison prescribed for the other two channels.
+
+The episode asks why an inspection system might deliberately leave some regions out. The design separates the job of looking for differences from deciding where a comparison is useful. That makes the control pattern part of the inspection instructions, not a defect report in its own right. The patent sets out the mechanism; it does not say which defects a factory found with it or promise that every area on a part would be checked.
+
+Original source: https://patents.google.com/patent/US3645626A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>00:04:26</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,7 +41,11 @@
 </item>
 <item>
 <title>A passive robot listens for signs of a water pipe leak</title>
-<description>July 17, 2017: The July 2017 MIT report describes passive leak inspection and repeated test passes, not a general detection threshold or full deployment.</description>
+<description>A July 17, 2017 report from MIT describes a small robot that moved with the flow inside a water pipe, logged its position, and registered pressure changes at the edge of a flexible skirt. The proposed workflow was to insert it at one hydrant and recover it from another rather than dig down to the pipe.
+
+What makes the signal useful is not simply that it changes. Bends and differences in a pipe’s shape or surface can also change what a sensor reads. The researchers reported distinguishing an artificial leak from other pressure variations in their tests. The episode separates that result from a claim that the device will detect every leak in a working network.
+
+Original source: https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>279</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

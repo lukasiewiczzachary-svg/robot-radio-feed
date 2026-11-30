@@ -102,7 +102,11 @@ Original source: https://ntrs.nasa.gov/api/citations/20160014462/downloads/20160
 </item>
 <item>
 <title>A mechanical hand that changes its grip when it touches an object</title>
-<description>May 5, 1970: A patented mechanical hand uses local contact sensing to adjust individual finger joints while the operator chooses the firmness of the grip.</description>
+<description>A patent published on May 5, 1970 describes an electromechanical hand with pressure sensors at points where its hinged fingers can touch a load. Instead of controlling the grip only from the starting position of the fingers, the proposal gives the mechanism information about contact while the grasp forms.
+
+The episode asks what that change buys a manipulator: objects of different shapes may touch different parts of a finger, and sensing there can help a system respond to the contact it actually made. The patent discusses manipulator and prosthetic applications. It is a description of a device and its intended behavior, not evidence that a particular user or production task benefited.
+
+Original source: https://patents.google.com/patent/US3509583A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>255</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

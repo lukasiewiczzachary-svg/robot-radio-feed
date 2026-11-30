@@ -25,13 +25,18 @@
 </item>
 <item>
 <title>What a few demonstrations teach a robot about picking up objects</title>
-<description>April 25, 2022: An MIT study uses three-dimensional shape and human demonstrations to help a robot grasp familiar kinds of objects in unfamiliar positions.</description>
+<description>On April 25, 2022, MIT described research on teaching pick-and-place skills with a small set of demonstrations. Rather than replaying an exact movement, the method used the three-dimensional geometry of objects to find where the demonstrated grasp belonged when an object’s position or orientation changed.
+
+The team reported tests in simulation and on a physical arm with mugs, bowls, and bottles, using ten demonstrations in its setup. The episode explains the distinction between recognizing the equivalent part of a related object and learning a wholly new kind of handling. The method was tested within object categories; the findings do not mean an arm taught to pick up mugs can automatically handle headsets or boxes.
+
+Original source: https://news.mit.edu/2022/teach-pick-robots-new-task-0425</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>261</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://news.mit.edu/2022/teach-pick-robots-new-task-0425</link>
 <guid isPermaLink="false">74aa44de-ff84-38d1-a3f7-a5b18e15c43b</guid>
 <pubDate>Mon, 25 Apr 2022 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/74aa44de-ff84-38d1-a3f7-a5b18e15c43b-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3" length="2085241" type="audio/mpeg"/>
 </item>
 </channel>

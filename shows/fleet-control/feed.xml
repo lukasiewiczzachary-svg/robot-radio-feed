@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Three campus robots report a thousand kilometers indoors</title>
-<description>November 25, 2014: A university reports that three campus robots collectively logged a thousand kilometers indoors, distinguishing the team's operations evidence from a general claim of autonomy.</description>
+<description>Carnegie Mellon University reported on November 25, 2014 that its CoBots had reached a combined 1,000 kilometers of indoor autonomous travel on November 18. The group had spent about three years moving through campus buildings on tasks such as running errands and guiding visitors.
+
+The episode treats the milestone as a fleet observation, not a speed figure or a per-robot record. The total shows how far the robots travelled collectively across repeated work in a changing environment. It does not tell us on its own how often each robot needed help, how long a typical task took, or how the same system would behave in another building. Those are separate questions for operating a fleet.
+
+Original source: https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>274</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -26,7 +30,11 @@
 </item>
 <item>
 <title>A virtual warehouse puts fleet changes to the test</title>
-<description>January 6, 2025: A vendor blueprint models a warehouse fleet so changes to missions and routes can be studied before deployment.</description>
+<description>NVIDIA introduced the Mega reference architecture on January 6, 2025 as a way to test industrial robot fleets in a digital representation of a facility. The announced system coordinates activity across a simulated site and produces sensor data so operators can compare routes, task assignments, and changes before deploying them on physical equipment.
+
+The episode considers a fleet-level problem: a route that looks fine for one machine may compete with other traffic when the site is busy. A virtual trial makes such conflicts easier to study. The announcement described tools for testing, not evidence that a particular warehouse had solved those conflicts or that simulation can replace checking a deployment.
+
+Original source: https://blogs.nvidia.com/blog/mega-omniverse-blueprint/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>270</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

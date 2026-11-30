@@ -48,7 +48,11 @@
 </item>
 <item>
 <title>A mechanical gripper for removing metal castings</title>
-<description>August 4, 1970: An issued patent describes a gripper intended to remove a casting and hand it off after the die opens. It does not establish factory adoption, cycle time or realized cost reductions.</description>
+<description>A patent published August 4, 1970 describes a device for taking a metal casting out of an open die-casting machine. A slide moves a set of jaws into position, the jaws take hold of the casting, and the slide withdraws it so the next piece of equipment can receive it.
+
+The episode follows the handoff instead of presenting the gripper as a general-purpose hand. To do this job, it has to reach into a particular opening, remove the part and release it somewhere that the next step can use. The inventors were proposing a compact alternative to removing castings by hand or with bulkier equipment. The document does not supply a factory performance record.
+
+Original source: https://patents.google.com/patent/US3522838A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>248</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -59,7 +63,11 @@
 </item>
 <item>
 <title>Keeping a robot tool pointed as its arm moves</title>
-<description>December 1, 1970: A newly granted patent describes a design for coordinating where an arm moves and where its tool points. A patent is not evidence of factory adoption or demonstrated performance.</description>
+<description>A patent published December 1, 1970 describes a tool head that can keep its orientation as the arm carrying it swings. In one mode, the head can turn independently. In the other, its control counteracts the arm’s movement so the direction of the tool stays constant relative to its surroundings.
+
+That distinction matters when getting the tool to the right place is not the same as pointing it correctly. The episode looks at those two choices and at the difference between movements entered by an operator and those called for by a program. The patent gives examples of possible tasks, but does not document production results for any of them.
+
+Original source: https://patents.google.com/patent/US3543947A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>243</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

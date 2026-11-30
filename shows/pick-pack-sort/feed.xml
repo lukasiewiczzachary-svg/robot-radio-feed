@@ -140,6 +140,7 @@ Original source: https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d
 <link>https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf</link>
 <guid isPermaLink="false">58eb961e-5e8a-1753-bf54-be36ea2dceb0</guid>
 <pubDate>Tue, 04 Aug 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/58eb961e-5e8a-1753-bf54-be36ea2dceb0-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3" length="3060549" type="audio/mpeg"/>
 </item>
 <item>
@@ -168,6 +169,7 @@ Original source: https://patentimages.storage.googleapis.com/20/56/86/34d9097471
 <link>https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf</link>
 <guid isPermaLink="false">66bc7ce7-7ba1-6e43-a0db-e7e599b0a097</guid>
 <pubDate>Tue, 25 Aug 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/66bc7ce7-7ba1-6e43-a0db-e7e599b0a097.mp3" length="2826492" type="audio/mpeg"/>
 </item>
 <item>
@@ -256,6 +258,7 @@ Original source: https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd3
 <link>https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf</link>
 <guid isPermaLink="false">4e78d86c-6c48-6790-4981-728c55f8b1e5</guid>
 <pubDate>Tue, 12 May 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/4e78d86c-6c48-6790-4981-728c55f8b1e5-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4e78d86c-6c48-6790-4981-728c55f8b1e5.mp3" length="2687938" type="audio/mpeg"/>
 </item>
 <item>
@@ -406,7 +409,11 @@ Original source: https://patents.google.com/patent/US3502195A/en</description>
 </item>
 <item>
 <title>How a small code can send an object down the right conveyor exit</title>
-<description>March 27, 1973: A conveyor sorting patent describes pairing a moving object with a code carrier that selects its discharge position.</description>
+<description>In a patent published March 27, 1973, a conveyor article is associated with a carrier that holds a code. Instead of identifying the article again at every point along the route, the system sets the code in advance. As the article and carrier move along the conveyor, that code activates discharge at the selected exit.
+
+The episode looks at what has been separated: the decision about where an object should go and the mechanism that moves it off the line. That separation puts value on keeping the code associated with the right article. The patent sets out a proposed sorting arrangement. It does not report that a particular warehouse installed it or that it achieved any given throughput.
+
+Original source: https://patents.google.com/patent/US3722425A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>245</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -25,7 +25,11 @@
 </item>
 <item>
 <title>An early lab machine tries to give each liquid sample a clear ending</title>
-<description>January 20, 1970: A patent describes an automated liquid dispenser that treats the end of delivery as a separate part of the job. It proposes a design, not measured instrument outcomes.</description>
+<description>A patent published January 20, 1970 proposes a way to dispense small measured quantities of liquid and end each delivery cleanly. A metering pump supplies the sample. When the machine detects that the intended quantity has been dispensed, it changes the flow at the outlet to clear residual liquid.
+
+The episode follows the last moment of a dispensing cycle, when a drop that continues to fall can change the amount that ends up in the container. Measuring the sample and stopping the flow are separate jobs in this design. The patent documents an approach intended to improve repeatability; it does not report how a particular clinical or research laboratory performed after adopting it.
+
+Original source: https://patents.google.com/patent/US3491369A/en</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
