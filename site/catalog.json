@@ -1184,6 +1184,32 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "teaching-a-robot-to-pour-piece-by-piece-2024-12-01",
+    "lang": "en",
+    "title": "Teaching a Robot to Pour, Piece by Piece",
+    "description": "In a December 1, 2024 study, researchers from Waterloo and Tokyo taught a robot to pour in two ways: from a full demonstration, or from three separate pieces. Both worked on the bench. Robot Imitation Learning looks at why the pieces yielded closer average motions on held-out examples and how much extra work went into deciding where to cut.",
+    "original": "2024-12-01",
+    "published": "2024-12-01",
+    "source": "https://www.mdpi.com/2075-1702/12/12/872",
+    "paragraphs": [
+      "Before a robot can pour a glass of water, it has to get to the pitcher. After it finishes pouring, it has to put the pitcher back and move clear. On December 1, 2024, Geoffrey Hanks, Gentiane Venture and Yue Hu published a study in Machines that asked whether a robot should learn those motions together or in separate pieces. The team, from the University of Waterloo and the University of Tokyo, tried both with the same tabletop task. Both approaches could pour on the physical robot. The difference was in how closely the predicted movements followed the examples and what people had to do to teach them.",
+      "Four people demonstrated the task for the training set, using different pitcher positions and amounts of water. The researchers held out another set with different layouts and water levels. One set of models learned the movement from beginning to end. The other learned three parts: reaching for the pitcher, moving it to pour and put it back, and returning the empty hand. Software suggested the boundaries, but a person familiar with the task approved or moved them. The paper reports about two extra weeks to develop and supervise that process in this project. It does not establish a cost that would carry over to another lab or task.",
+      "The models trained on pieces produced lower average position and orientation errors on the held-out trajectories. That did not mean every result was better. One split in the evaluation showed a different ordering for orientation, and an individual trajectory could follow the example more closely with the full-demonstration model. Nor was the trajectory error a measure of how much water made it into the glass. The researchers evaluated that closeness separately from demonstrating both approaches on a Franka Emika Panda arm.",
+      "The experiment gave the models information about the containers and their starting positions. It did not test a vision system finding a pitcher in an unfamiliar kitchen. The authors also described possible reuse of individual motions, but they did not demonstrate transfer to other tasks. The result is narrower and more useful: cutting one demonstration into pieces improved some measurements, but someone still had to decide where to make the cuts."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Hanks, Venture and Hu, Machines: Comparing Skill Transfer Between Full Demonstrations and Segmented Sub-Tasks for Neural Dynamic Motion Primitives, December 1, 2024",
+        "url": "https://www.mdpi.com/2075-1702/12/12/872",
+        "published": "2024-12-01"
+      }
+    ]
+  },
+  {
     "show": "aerial-survey-robotics",
     "show_name": "Cartografía con drones",
     "key": "orca-research-drones-2024-10-12",
