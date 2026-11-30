@@ -1145,6 +1145,20 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/8be9362e-e1e7-0128-6aa7-c45fdf710f83.mp3",
+     "audio_bytes": 3810994,
+     "audio_sha256": "8be9362ee1e701286aa7c45fdf710f833a7b641d5d888601d7441dd4982189aa",
+     "event_id": "orbit-workshop-learning-to-drive-a-robot-on-delay-2021-12-01",
+     "guid": "8be9362e-e1e7-0128-6aa7-c45fdf710f83",
+     "locale": "en-us",
+     "source_ids": [
+      "4bf4acffd181029ef3de455b9a15b5959174f9280a471e5f44e944aee663c4c5",
+      "557bd0a2cccf08984b37a8a4d0ee167f63afdf11283490efb7fbb0a93e99a2f5",
+      "986d71084f5eb8e2460a8e2833674b2277a35dbea37809facd9440245b4871d1"
+     ],
+     "source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.747917/full"
+    },
+    {
      "audio": "audio/e4891050-df87-5ca8-c02e-ff7e6f639af3.mp3",
      "audio_bytes": 2541443,
      "audio_sha256": "e4891050df875ca8c02eff7e6f639af3e3f7ef4be5f0746cb277266cc7d5e10c",

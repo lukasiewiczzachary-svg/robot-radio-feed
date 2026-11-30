@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg</url><title>Orbit Workshop</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Learning to Drive a Robot on Delay</title>
+<description>How do you guide a robot when its picture arrives late? Orbit Workshop starts with a Johns Hopkins laboratory paper published December 1, 2021, then compares two earlier NASA and European Space Agency experiments that put the operator in orbit and the rover on Earth. The three studies separate what people could see, how hard they had to work, and what the robots actually completed.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>476</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.747917/full</link>
+<guid isPermaLink="false">8be9362e-e1e7-0128-6aa7-c45fdf710f83</guid>
+<pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/8be9362e-e1e7-0128-6aa7-c45fdf710f83-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8be9362e-e1e7-0128-6aa7-c45fdf710f83.mp3" length="3810994" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>How do you guide a robot when its picture arrives late? Orbit Workshop starts with a Johns Hopkins laboratory paper published December 1, 2021, then compares two earlier NASA and European Space Agency experiments that put the operator in orbit and the rover on Earth. The three studies separate what people could see, how hard they had to work, and what the robots actually completed.</p><p>Original sources:</p><ul><li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.747917/full">Kazanzides and colleagues, Frontiers in Robotics and AI: Teleoperation and Visualization Interfaces for Remote Intervention in Space, December 1, 2021</a></li><li><a href="https://ntrs.nasa.gov/citations/20150007985">Bualat and colleagues, NASA Ames Research Center: Results from Testing Crew-Controlled Surface Telerobotics on the International Space Station, June 17, 2014</a></li><li><a href="https://www.esa.int/articles/astronaut-luca-feeling-the-force-to-advance-rover-control">European Space Agency: Astronaut Luca feeling the force, to advance rover control, November 29, 2019</a></li></ul>]]></content:encoded></item>
+<item>
 <title>A Work Pod That Could Move</title>
 <description>What if a space station moved the workplace instead of asking a crew member to go outside for every job? On November 30, 1987, the Johnson Research Center at the University of Alabama in Huntsville, Pace &amp; Waite, and Wyle Laboratories described just that in a NASA contractor report. Their Human Occupied Space Teleoperator would move a pressurized work pod around a space station while a flexible tunnel gave crew members a way to reach it without a spacewalk on the way in.
 
