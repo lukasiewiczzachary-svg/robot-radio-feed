@@ -20,6 +20,28 @@
     "audio": null
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "microvision-and-vueron-plan-roadside-sensing-collaboration-2026-11-30",
+    "lang": "en",
+    "title": "MicroVision and Vueron Plan Roadside Sensing Collaboration",
+    "description": "MicroVision and Vueron Technology announced plans to combine roadside lidar and perception software with Blue-Band’s infrastructure platform. Machine Senses separates the proposed package from an independent Utah field study and a Seoul purchase record, and explains what each source can actually establish.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://ir.microvision.com/news/press-releases/detail/492/microvision-and-vueron-announce-collaboration-to-deliver",
+    "paragraphs": [
+      "MicroVision announced a memorandum of understanding with Seoul-based Vueron Technology on November 30, 2026. They aim to offer roadside sensing as a package for transportation agencies. The announcement sets out which companies would do what, but does not name an agency receiving the combined system under the memorandum or report how it performs on a public road.",
+      "MicroVision would supply lidar sensors, Vueron would supply its LookOut software to interpret the readings, and Blue-Band, already a strategic alliance partner of MicroVision, would supply the infrastructure software. Those layers address different questions: what the sensor measures, what the software thinks is happening on the road, and what information an agency receives. The release illustrates a possible warning involving a truck approaching a bridge. It does not report a warning from a field trial.",
+      "An unrelated Utah field study helps explain why it matters to distinguish the layers. The August 2025 final report was prepared for the Utah Department of Transportation by researchers from the University of Utah, the University of Texas at Arlington and the University of Maryland. Its researchers used a separate setup to examine whether lidar could identify traffic conflicts at signalized intersections. In one hour of vehicle identification, the team observed 145 vehicles and the software reported 144. The report gives an average identification latency of about 0.13 seconds for the vehicles the software identified. Those are figures from that sample, not scores for the new partnership or a measure of the time to warn anyone.",
+      "The Utah team also compared the system’s reports of close calls with synchronized camera footage. A lane shared by through traffic and right turns complicated the interpretation of what appeared to be red-light running. Vehicles sometimes blocked the view of people crossing, and confirmed pedestrian-involved cases were too few for meaningful statistical analysis. The comparison could check the reports the system had generated, including false alarms, but could not tell researchers how many close calls it had missed.",
+      "The Utah project also planned to demonstrate a change to how a turn signal responds around people crossing. Repeated sensor failures prevented the researchers from completing that demonstration as planned. The distinction is important: the project produced field measurements and examples of near-miss detection, not a completed demonstration that the proposed signal change worked.",
+      "Seoul offers a different kind of evidence. A Seoul Facilities Corporation procurement register entry dated November 20, 2024 names Vueron Technology for the purchase of a lidar traffic-information collection system. That is an earlier buyer-side record for the company, not an evaluation of its equipment or a milestone for the November 2026 collaboration. It does not report a commissioning date or results.",
+      "The November announcement therefore describes a new commercial plan, not a new field result. Utah shows what an independent team could measure, what it could not verify, and where hardware kept it from finishing. Seoul shows what a public buyer recorded buying. Neither establishes how the new combination would perform."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "when-human-motion-becomes-training-data-2026-11-29",
