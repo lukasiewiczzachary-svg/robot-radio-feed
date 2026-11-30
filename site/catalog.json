@@ -1808,6 +1808,51 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "first-response-robotics",
+    "show_name": "First Response Robotics",
+    "key": "when-the-rescue-robot-warned-its-driver-2014-11-30",
+    "lang": "en",
+    "title": "When the Rescue Robot Warned Its Driver",
+    "description": "On November 30, 2014, Soichiro Suzuki, Satoshi Hasegawa and Masayuki Okugawa reported controlled trials with Scott I, a tracked rescue robot developed at Aichi Institute of Technology and Daiichi System Engineering. The machine warned its remote operator rather than taking over. How did ten operators respond with different camera views or a warning, and what happened when more caution meant turning back? Earlier Kenaf and Sinbad research helps explain the differences between a warning, shared control and sensing contact with the ground.",
+    "original": "2014-11-30",
+    "published": "2014-11-30",
+    "source": "https://link.springer.com/article/10.1186/s40648-014-0020-9",
+    "paragraphs": [
+      "On November 30, 2014, a study in ROBOMECH Journal reports what happened when a small rescue robot warned its driver instead of making the decision itself. Researchers at Aichi Institute of Technology and Daiichi System Engineering tested a tracked prototype called Scott I. Their question was not simply whether the machine could cross a step. It was whether a person who could not see the machine directly would make a better decision with a warning than with camera views alone.",
+      "Scott I had a main set of tracks and smaller auxiliary tracks at the ends. The smaller tracks could change angle as they met the ground. They were passive in that sense: their angles were not independently commanded by the operator. That distinction matters. It did not mean that those tracks were disconnected from the robot's drive, or that the machine was entirely unpowered. It meant that the person steering it did not have to manage each auxiliary track as a separate action. Direction and speed were the controls the study was concerned with.",
+      "Simplifying those controls put a different burden on the person holding them. A driver could not use an independent track-angle command to change the robot's posture. If the machine got stuck, the authors describe less scope for recovery than with a remotely adjustable design. Watching a small camera screen was therefore not the same as standing alongside the machine and seeing where it touched the ground. The prototype's front view could change as its nose rose, sometimes letting the edge of the obstacle slip out of sight just when the operator wanted to know more about it.",
+      "Soichiro Suzuki, Satoshi Hasegawa and Masayuki Okugawa tried to make that missing information visible without taking control away from the driver. Their proposal layered a stability warning onto the remote-control interface. The warning concerned the selected route and the robot's posture. It did not choose a new route or automatically steer the tracks away. In their account, a person remained responsible for reading the warning and making the choice. That is a narrower job for automation than driving the robot, and it is the central idea of the paper.",
+      "The researchers tried separately staged situations in which the robot might tip forward or to the side. Those examples show how a warning could arrive in time for a test operator to respond. They also show why the warning should not be described as a guarantee. In a demonstration where the warning was not acted on, the robot still fell. The authors were unable to establish the value of one further alert-timing element in those short trials. Their evidence concerns the prototype and the conditions they arranged, not the behavior of the same system inside a collapsed building.",
+      "The paper then compares operators rather than just machine postures. Ten people took part, half experienced with the controls and half classed as beginners. They had three different kinds of help: an image looking forward, a view looking down from above, or the warning interface. The researchers assessed judgments about a staged step. A failure to cross might be counted differently depending on whether the step actually could have been crossed. That choice of measurement makes an important point: avoiding a fall by turning back and completing a route are not the same outcome.",
+      "For beginners facing the step the machine could not cross, the warning condition produced fewer wrong decisions than either camera-only condition. The authors observed that the warning encouraged caution. But some of that caution came at a cost at the edge of what the robot could do. People often withdrew even where the test classified the step as traversable. Among experienced operators the story was not simply that more information always won. They sometimes judged effectively from the overhead view. The paper also notes practice and test ordering as a reason to be careful about comparing the views.",
+      "Those findings would have meant something different in a study that automatically intervened. In 2010, Yoshito Okada, Keiji Nagatani and colleagues reported a separate project with a tracked test vehicle called Kenaf. Their operator still directed the main tracks, but the system positioned its adjustable auxiliary tracks. That was shared control, not a warning-only interface. The authors compared a new approach that used more of the terrain around the vehicle with an earlier version that could miss features lying between the auxiliary tracks. They report test runs on rough terrain arranged to resemble a disaster area, not use in a live rescue.",
+      "The Kenaf work is useful here not because it tells us which control method wins. The two papers are asking different things. Kenaf's researchers tried to reduce the work an operator needed to do by handing off some physical adjustments. Scott's team used hardware in which those angle adjustments were already passive, then asked how to tell the operator if the route looked problematic. The equipment was different, the way it sensed the surroundings was different, and the studies were not designed as a head-to-head comparison. Their results cannot be combined into a ranking.",
+      "A 2008 paper led by Daisuke Inoue at Tohoku University brings out a third question: how can a machine know which part of itself is actually supported by the ground? Its team built a research crawler called Sinbad, with adjustable auxiliary tracks. They documented a tendency to roll in some circumstances and proposed using contact sensing to recognize the risk. The distinction is not just a choice between two camera positions. A picture can reveal what is ahead; contact measurements tell a researcher something about where the machine is bearing on the surface. The paper describes a proposed protection strategy and initial research evaluation, not certified prevention of rollovers.",
+      "The three papers therefore put the decisions in different places. One asks an operator to judge an alert. A second gives some adjustments to the machine. A third studies the clues the machine could use to recognize a risk in the first place. Combining the ideas is tempting, but the evidence does not describe one machine that does all of them. It shows how sharply the task can change when designers move a decision from the operator to the robot, or simply give the person a different clue.",
+      "For Scott I, the most useful observation might be the difference between a warning that prevents a confident mistake and one that induces a cautious stop. They can look identical in a count of falls because the machine stays upright in either case. They look quite different in a count of completed routes. That matters when interpreting a test of assistance. Better warning behavior under the study's controlled conditions is not a claim that more people would be rescued, or that moving a remote robot through rubble is now straightforward.",
+      "That is why the paper ends on the question of what assistance an operator needs rather than declaring the machine ready for a scene. An experienced operator and a beginner may not need the same form of support. A warning can add a useful piece of information; it cannot turn a short laboratory test into knowledge about every surface or every person at the controls. What Scott I puts in view on November 30 is how much the interface matters when the person making the choice is somewhere else."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Suzuki, Hasegawa and Okugawa, ROBOMECH Journal",
+        "url": "https://link.springer.com/article/10.1186/s40648-014-0020-9",
+        "published": "2014-11-30"
+      },
+      {
+        "title": "Okada, Nagatani and colleagues, IEEE/RSJ IROS (author-hosted original)",
+        "url": "https://k-nagatani.org/pdf/2010-IROS-OKA-online.pdf",
+        "published": "2010-10"
+      },
+      {
+        "title": "Inoue, Ohno, Nakamura and Tadokoro, JSME proceedings",
+        "url": "https://www.jstage.jst.go.jp/article/jsmermd/2008/0/2008__2P2-A04_1/_pdf",
+        "published": "2008-06-06"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "who-leads-when-two-move-together-2012-11-30",
