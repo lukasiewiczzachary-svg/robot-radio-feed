@@ -1119,6 +1119,20 @@
    "feed": "shows/ocean-instruments/feed.xml",
    "items": [
     {
+     "audio": "audio/a25213cc-8fa9-200d-c5f0-88212c3eddec.mp3",
+     "audio_bytes": 6319167,
+     "audio_sha256": "a25213cc8fa9200dc5f088212c3eddece9ef77426af0bdd563e7184bb6e0e27a",
+     "event_id": "ocean-instruments-when-a-glider-measured-a-spring-bloom-2021-12-01",
+     "guid": "a25213cc-8fa9-200d-c5f0-88212c3eddec",
+     "locale": "en-us",
+     "source_ids": [
+      "67acc171009e7adc1a54aa765acadb3e40062676a7d1432e95600d15936f6ff8",
+      "73ba30f174d0cd4e4cd1053c5b61c566e94172aa907f08d6458340768d145034",
+      "7a22d1eb2c723fa7b4880752a346cd00bac6da0b421b42f9e4810bad2b3fe937"
+     ],
+     "source_url": "https://bg.copernicus.org/articles/18/6167/2021/"
+    },
+    {
      "audio": "audio/4fac8157-a944-9624-c8be-06ac5aa029d3.mp3",
      "audio_bytes": 2894410,
      "audio_sha256": "4fac8157a9449624c8be06ac5aa029d3395e6e010946c6346b705a673d37ce49",
