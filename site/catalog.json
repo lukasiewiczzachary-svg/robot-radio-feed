@@ -1185,6 +1185,34 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "when-curiositys-arm-stayed-put-2024-12-02",
+    "lang": "en",
+    "title": "When Curiosity’s Arm Stayed Put",
+    "description": "When a weekend drive ended early and confirmation images were missing, Curiosity’s planners left its arm-mounted instruments off the Thanksgiving schedule. NASA’s December 2, 2024 update describes the planned camera work, rock observations and repeated ripple images that could offer clues about the wind.",
+    "original": "2024-12-02",
+    "published": "2024-12-02",
+    "source": "https://science.nasa.gov/blog/sols-4375-4381-a-stuffed-holiday-plan/",
+    "paragraphs": [
+      "On December 2, 2024, NASA published a Curiosity mission update about an unusually full holiday plan with one notable omission: the rover's arm-mounted instruments. The weekend drive had ended a little early, and the team hadn't received all the images it needed to confirm that all six wheels were firmly planted. That was a gap in confirmation, not a finding that any wheel was unstable. The report didn't establish why the drive ended early.",
+      "Planetary geologist Catherine O’Connell-Cooper of the University of New Brunswick described a planning session held on Earth on November 25. The team had drawn up seven Martian days of activity to cover the U.S. Thanksgiving period. It left out the two arm-mounted contact science instruments for that plan. The update explained the scale behind the decision: the roughly 2,000-pound rover is about the size of a large car, and the extended arm adds roughly another seven feet of reach.",
+      "The arm decision changed the lineup, not the questions. The team still wanted to understand how thin, dark-toned layers, small rounded nodules and raised polygonal ridges fit into the paler bedrock around the rover. An existing November image already showed raised ridges. The plan called for a broader mosaic of the nearby workspace to put those features in context, and a separate mosaic at Saurian Crest to look at changes in bedding. These were proposed observations, not new identifications or evidence that the ridges formed in any particular way.",
+      "At a wider scale, the team set aside more than five hours of planned camera activity. A mosaic of Texoli butte and its surroundings had grown large enough that planners divided it into two activities. That wide view served a different purpose from the nearby workspace images: one could show the broader outcrop, while the other could help locate small features relative to the layers around them. The report lists a separate plan to sample selected nodules and one ridge with ChemCam from a distance. That could add measurements of specific targets, but it wasn't the same work as placing the arm-mounted instruments against the surface.",
+      "Other planned observations depended on time rather than reach. Planners wanted to photograph two areas where ripples converged on three different Martian days. A set of images taken at intervals could show whether the pattern changed in ways that might tell the team about the wind. The update also listed sky observations for atmospheric dust and camera sequences to look for dust devils. It did not report that the ripples moved or that the rover saw a dust devil.",
+      "The sixth Martian day called for another drive and a hoped-for change of workspace. The report did not document that drive's completion. What it did document was a useful distinction in running a rover on another planet: the team could defer an observation that depended on evidence it didn't have while staying busy with ones that didn't. The resulting plan left the missing confirmation unresolved and still offered several ways to learn from the same patch of Mars."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Sols 4375-4381: A Stuffed Holiday Plan",
+        "url": "https://science.nasa.gov/blog/sols-4375-4381-a-stuffed-holiday-plan/",
+        "published": "2024-12-02"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-the-robots-position-changed-its-energy-use-2024-12-01",
