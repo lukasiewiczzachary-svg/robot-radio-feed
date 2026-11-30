@@ -81,7 +81,7 @@ document.querySelectorAll('[data-player]').forEach(player);
 // Only published, provider-specific destinations, keyed by canonical show edition and RSS GUID.
 const rrProviderLocales={en:'en-us',es:'es', 'en-us':'en-us', 'es-es':'es-es','es-mx':'es-mx','en-au':'en-au','en-gb':'en-gb','en-ie':'en-ie','en-za':'en-za','de-de':'de-de','fr-ca':'fr-ca','fr-fr':'fr-fr','it-it':'it-it','pt-br':'pt-br','pt-pt':'pt-pt'};
 const rrProviderNames={spotify:'Spotify',pocketcasts:'Pocket Casts',amazon:'Amazon Music',apple:'Apple Podcasts'};
-const rrProviderMarks={spotify:'spotify.png',pocketcasts:'pocketcasts.png'};
+const rrProviderMarks={spotify:'spotify.png',pocketcasts:'pocketcasts.png',amazon:'amazon.png'};
 const rrDiscoveryStyle=el('link');rrDiscoveryStyle.rel='stylesheet';rrDiscoveryStyle.href=B+'/site/story-discovery-ui.css?v=1';document.head.append(rrDiscoveryStyle);
 const rrUuid='[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}',rrSlug='[a-z0-9]+(?:-[a-z0-9]+)*';
 const rrSpotify='/[A-Za-z0-9]{22}',rrPocket='/podcast/'+rrSlug+'/'+rrUuid;
