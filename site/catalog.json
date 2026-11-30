@@ -1505,6 +1505,29 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "when-insights-camera-looked-past-its-cover-2018-11-30",
+    "lang": "en",
+    "title": "When InSight’s Camera Looked Past Its Cover",
+    "description": "On November 30, 2018, NASA and the Jet Propulsion Laboratory published a new view from the InSight lander on Mars. Its Instrument Context Camera had opened its lens cover at Elysium Planitia. The fisheye view shows a curved horizon and lingering dust and gives engineers a better look at the ground where they plan to place the seismometer and heat-flow probe.",
+    "original": "2018-11-30",
+    "published": "2018-11-30",
+    "source": "https://science.nasa.gov/missions/insight/mars-new-home-a-large-sandbox/",
+    "paragraphs": [
+      "A camera below NASA’s InSight lander deck opened its lens cover and photographed the Martian ground on November 30, 2018. In the view released by NASA and the Jet Propulsion Laboratory that day, the horizon curves, a footpad occupies a corner, and dust is still visible on the lens. The image is not the first photograph InSight took on Mars. It is a new view from the lander’s Instrument Context Camera after the cover was opened.",
+      "For an instrument headed to the surface of another planet, a clear picture is not simply a matter of looking at the ground. The camera needed protection from dust during landing. Keeping that protection in place came with a trade-off: the team could begin looking around before it had its best picture, but the cover was reducing the detail those earlier images could show. Opening it changes the view without changing the ground beneath the spacecraft.",
+      "The curve in the horizon is another reminder that the image is a measurement made by a particular camera. NASA attributes that curve to the wide fisheye view. It is not a picture of the lander perched on a curved ridge. The frame can capture the ground close to the spacecraft and the horizon beyond it, but its geometry is not the same as a view through an ordinary narrow lens. The team needs to interpret what is in the picture, not simply take its shapes at face value.",
+      "On November 26, the lander touched down in Elysium Planitia. By the time NASA reported on the new image, the team described the spacecraft as resting slightly tilted in a shallow, sandy hollow. Its preliminary reading of the immediate landing area suggested few rocks. That was encouraging for placing instruments on the surface, but it was not a final assessment of where they would go. A picture can make a small patch of ground look inviting without proving that the patch is suitable.",
+      "That difference matters for the planned work. InSight is staying in one place rather than driving around. The mission plans to study the interior of Mars with instruments that include a seismometer and a heat-flow probe. Before the instruments can be put to work, the team needs to choose their sites on the ground nearby. The photos reduce uncertainty about the place in which the arm will work; they do not show the instruments installed on November 30.",
+      "One earlier action was separate. The robotic arm had already been unlatched on November 27, the day after landing. The imagery NASA released on November 30 included a comparison showing that earlier change, but the new context-camera image marked a different milestone. An unlatching step is not instrument placement, and a camera seeing more detail does not mean the arm has already completed its work.",
+      "The footpad is a useful landmark in the newly published camera view. It ties the broad field of view back to the spacecraft body, so it is not just a distant row of rocks or an attractive horizon. Dust remains visible, which is the other half of the lesson: opening a cover was a change the team could confirm, not a guarantee of pristine optics.",
+      "On November 30 the camera changed what the team could see. That is a smaller claim than saying InSight had finished setting up, but it is also more useful. The ground could now be assessed with a new piece of evidence. The question still ahead was how best to put the instruments on it."
+    ],
+    "audio": null
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "buying-a-ride-to-the-moon-2018-11-29",
