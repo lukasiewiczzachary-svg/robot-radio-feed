@@ -1942,6 +1942,18 @@
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
     {
+     "audio": "audio/5e0f82b7-6343-c158-33fa-390c37611bfa.mp3",
+     "audio_bytes": 2846345,
+     "audio_sha256": "5e0f82b76343c15833fa390c37611bfa272b764bdf7dde31d3a6b95ed87ce55f",
+     "event_id": "robot-imitation-learning-teaching-a-robot-to-pour-piece-by-piece-2024-12-01",
+     "guid": "5e0f82b7-6343-c158-33fa-390c37611bfa",
+     "locale": "en-us",
+     "source_ids": [
+      "8b933245dd0db70c9e21378c6a4c4226efed3933d942151741d3583bfbde8d89"
+     ],
+     "source_url": "https://www.mdpi.com/2075-1702/12/12/872"
+    },
+    {
      "audio": "audio/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57.mp3",
      "audio_bytes": 2123066,
      "audio_sha256": "8c19bbbe85fa1a90509ad6e63ae0ad57f2cbdbf5213614670127524b8ea746a2",
