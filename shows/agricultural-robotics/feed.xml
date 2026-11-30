@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Followed Rows of Peppers</title>
+<description>A December 2, 2024 field study by Weikang Han and colleagues compares planned route length, travel time and how close a robot came to its target between chili rows. Two earlier studies show why finding a row in a picture, staying near its center and reaching a target are three different tests.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>458</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.mdpi.com/2073-4395/14/12/2872</link>
+<guid isPermaLink="false">afaef150-5b91-ce67-521f-af2cf033ef52</guid>
+<pubDate>Mon, 02 Dec 2024 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/afaef150-5b91-ce67-521f-af2cf033ef52-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/afaef150-5b91-ce67-521f-af2cf033ef52.mp3" length="3665127" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 2, 2024 field study by Weikang Han and colleagues compares planned route length, travel time and how close a robot came to its target between chili rows. Two earlier studies show why finding a row in a picture, staying near its center and reaching a target are three different tests.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/2073-4395/14/12/2872">Design of Chili Field Navigation System Based on Multi-Sensor and Optimized TEB Algorithm</a></li><li><a href="https://link.springer.com/article/10.1007/s11119-024-10157-6">Enhancing visual autonomous navigation in row-based crops with effective synthetic data generation</a></li><li><a href="https://arxiv.org/abs/2209.04278v2">Deep learning-based Crop Row Detection for Infield Navigation of Agri-Robots (author manuscript v2)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>The Robot Above the Plants</title>
 <description>In a December 1, 2023 paper, researchers modeled a greenhouse robot that could change how its tool was suspended above a planting bed. Agricultural Robotics compares that modeled reach with ETH Zurich’s real field observation platform and UC Berkeley’s AlphaGarden trials, where covering the ground, growing a mix of plants, and using less water were three different outcomes.</description>
 <itunes:author>Robot Radio</itunes:author>

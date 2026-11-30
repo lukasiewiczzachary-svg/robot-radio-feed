@@ -63,6 +63,20 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/afaef150-5b91-ce67-521f-af2cf033ef52.mp3",
+     "audio_bytes": 3665127,
+     "audio_sha256": "afaef1505b91ce67521faf2cf033ef52202a4399eaa31febbe0ff1a3c0da48a9",
+     "event_id": "agricultural-robotics-when-a-robot-followed-rows-of-peppers-2024-12-02",
+     "guid": "afaef150-5b91-ce67-521f-af2cf033ef52",
+     "locale": "en-us",
+     "source_ids": [
+      "c3064f8fc3672d0fa860a88ba772496e3b44794ec8580dff845fab8a231139a4",
+      "d42fe3e88e2fec3b33929d5bfffac46981d1f45fddbaff1a7f66798e5d9167a5",
+      "e6dd35e0fe1e81bca92aa19bd99bc73d32d26cf6ba9512c5fa51646943db2404"
+     ],
+     "source_url": "https://www.mdpi.com/2073-4395/14/12/2872"
+    },
+    {
      "audio": "audio/aea24231-55ac-2f80-3eca-df500ccb6299.mp3",
      "audio_bytes": 9283334,
      "audio_sha256": "aea2423155ac2f803ecadf500ccb6299c1ccaa7c1c4c1f4c0badd2895a575904",
