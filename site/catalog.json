@@ -2370,6 +2370,33 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "when-a-wrist-interface-was-tested-on-the-bench-2021-12-02",
+    "lang": "en",
+    "title": "When a Wrist Interface Was Tested on the Bench",
+    "description": "A December 2, 2021 study by Jaeyong Lee, Hyungjoo Kim and Woosung Yang examined how a prototype wrist interface moved, applied torque and responded to change. The bench results and simulation did not assess how a wearer would experience the device.",
+    "original": "2021-12-02",
+    "published": "2021-12-02",
+    "source": "https://www.mdpi.com/1424-8220/21/23/8073",
+    "paragraphs": [
+      "On December 2, 2021, Jaeyong Lee, Hyungjoo Kim and Woosung Yang reported a prototype wrist interface in Sensors. The researchers, affiliated with Kwangwoon University and Hyundai Motor Company, wanted the moving part to turn around the wrist without having to carry the motors. The motors stayed on the fixed base. The question was not whether the device helped someone recover movement. It was whether the prototype could move through a useful range and respond to changing commands on a test bench.",
+      "The team considered three directions of rotation and evaluated range and torque separately. A mechanism can reach a position without being able to deliver the same torque everywhere, and a machine with a large range does not necessarily respond quickly when the movement changes. The paper compares the device’s range with published human movement references and its torque capability with published human strength figures. Those values are reference points, not evidence that the device performed daily activities or should exert those forces on a wearer.",
+      "In the bench force test, a mechanical device stood in for the user. The researchers compared torque estimates from a handle sensor with estimates from the motors’ electrical readings. They broadly agreed. That comparison addressed whether the prototype transmitted turning force as expected, not whether the force felt natural to someone wearing it.",
+      "The researchers compared simulated and physical responses. The hardware did not match the model on every axis, and the authors identified friction and other features of the mechanism as possible explanations. They also estimated the inertia of the moving parts, a measure of how strongly they resist changes in motion. They reported lower values than several comparable devices listed in the paper. That comparison is about the machinery; it does not tell us how much effort a wearer would feel.",
+      "The paper shows how the prototype fit around a hand and wrist and illustrates some positions. It does not report a user evaluation of comfort, acceptability or the sensation of force. The authors identified that work as a next step. Their result was an engineering characterization of a prototype, not a clinical assessment."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Development of Wrist Interface Based on Fully Actuated Coaxial Spherical Parallel Mechanism for Force Interaction",
+        "url": "https://www.mdpi.com/1424-8220/21/23/8073",
+        "published": "2021-12-02"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "when-a-glider-measured-a-spring-bloom-2021-12-01",
