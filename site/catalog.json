@@ -919,6 +919,38 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "hexagon-robotics",
+    "show_name": "Hexagon Robotics Report",
+    "key": "how-aeon-moves-sensor-data-2026-10-21",
+    "lang": "en",
+    "title": "How AEON Moves Sensor Data",
+    "description": "Hexagon Robotics says it changed how AEON brings camera, depth and motion data from its head to its main computer. Its October 21, 2026 engineering article describes synchronized capture, an optical link and early processor measurements. Hexagon Robotics Report explains what changed and why those measurements do not establish how well the humanoid performs at work.",
+    "original": "2026-10-21",
+    "published": "2026-10-21",
+    "source": "https://robotics.hexagon.com/aeon-perception-capabilities-nvidia-holoscan/",
+    "paragraphs": [
+      "Before a robot can act on what it sees, its computer has to bring observations from different sensors together. On October 21, 2026, Hexagon Robotics software engineer Mathis Först described how the company changed that part of its AEON humanoid. The report is about how data gets from the head to the main computer. It was not a notice that a new model had shipped or that a factory pilot had started.",
+      "Hexagon says its previous design used all twelve direct sensor ports across two computing units. Camera images went through a mix of image transformations and computer-vision software, while depth images took a separate route between processes. The two units also had to exchange sensor data. Adding another sensor meant more than making space for it: the design had to accommodate its connection and keep its observations aligned with the others. Routing the cables through a rotating neck made the physical layout another constraint.",
+      "In the redesign, a board Hexagon built uses programmable logic to coordinate when cameras and depth sensors capture frames. Aligning those observations helps the perception software compare what those sensors saw at the same moment. The board then sends the data over an optical link to a custom receiver on the NVIDIA Jetson Thor computer. Hexagon uses NVIDIA Holoscan and its Sensor Bridge components for the shared sensor pipeline, while its own board and receiver do parts of the work that depend on AEON’s physical design.",
+      "Hexagon reported that in its initial tests, each sensor stream used less than one percent of the central processor. The company said camera processing did not use the graphics processor and time-of-flight sensors still needed a small amount of graphics processing. It described one hundred gigabits per second as a peak network capability, not a rate it demonstrated for an entire robot. Those are preliminary measurements of the data path as the company configured it. They do not show how fast AEON detects an object, how reliably it grasps a part, or how much work it can do on a production line.",
+      "The change matters because designing a sensor pipeline is not only a software problem. If different sensors record the same scene at different times, faster cables do not make their observations agree. If signaling and camera processing occupy resources needed elsewhere, adding computing power does not simplify cable routing through a moving joint. Hexagon’s report is useful because it describes how the engineers approached those problems together and states which measurements they took. Whether it improves the robot’s work would require separate evidence.",
+      "Hexagon Robotics Report is independent Robot Radio coverage. It is not affiliated with or endorsed by Hexagon Robotics or NVIDIA."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e12e43c0-9107-57d8-4162-d658938581b7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/feed.xml",
+      "duration": 316.215
+    },
+    "sources": [
+      {
+        "title": "AEON is making another leap in perception capabilities with NVIDIA Holoscan",
+        "url": "https://robotics.hexagon.com/aeon-perception-capabilities-nvidia-holoscan/",
+        "published": "2026-10-21"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "where-the-pull-reaches-the-grip-2025-12-01",
