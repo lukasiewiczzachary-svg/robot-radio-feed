@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Control Barrier Functions</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/feed.xml</link>
+<description>Explain what the safety boundary constrains, what was tested, and which assumptions remain. Independent Robot Radio coverage; not affiliated with any research institution.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>When Two Robots Need the Same Space</title>
+<description>On January 31, 2025, MIT News reported on GCBF+, a graph control barrier function method developed by Songyuan Zhang, Oswin So, Kunal Garg, and Chuchu Fan. The study used small Crazyflie drones and moving TurtleBots in controlled tests, and larger groups in simulation. A warehouse aisle illustrates why a robot’s destination and the clearance it needs are separate questions.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>341</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2025/mit-engineers-help-multirobot-systems-stay-safety-zone-0131</link>
+<guid isPermaLink="false">c71dbd29-36ab-faae-5fc9-e5f02f5c8e52</guid>
+<pubDate>Fri, 31 Jan 2025 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/c71dbd29-36ab-faae-5fc9-e5f02f5c8e52-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c71dbd29-36ab-faae-5fc9-e5f02f5c8e52.mp3" length="2730779" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>

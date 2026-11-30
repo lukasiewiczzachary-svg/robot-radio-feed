@@ -365,6 +365,24 @@
    ],
    "title": "Care at Home"
   },
+  "control-barrier-functions": {
+   "feed": "shows/control-barrier-functions/feed.xml",
+   "items": [
+    {
+     "audio": "audio/c71dbd29-36ab-faae-5fc9-e5f02f5c8e52.mp3",
+     "audio_bytes": 2730779,
+     "audio_sha256": "c71dbd2936abfaae5fc9e5f02f5c8e520fde82b982f6d6e8d171e32eae19c217",
+     "event_id": "control-barrier-functions-when-two-robots-need-the-same-space-2025-01-31",
+     "guid": "c71dbd29-36ab-faae-5fc9-e5f02f5c8e52",
+     "locale": "en-us",
+     "source_ids": [
+      "fb8eb3635bd003475528906115c7e810d9b535090323212c622560fd4aea4751"
+     ],
+     "source_url": "https://news.mit.edu/2025/mit-engineers-help-multirobot-systems-stay-safety-zone-0131"
+    }
+   ],
+   "title": "Control Barrier Functions"
+  },
   "defense-autonomy-brief": {
    "feed": "shows/defense-autonomy-brief/feed.xml",
    "items": [

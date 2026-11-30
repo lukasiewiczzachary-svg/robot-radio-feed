@@ -1,1 +1,462 @@
-{"en":{"aerial-survey-robotics":{"title":"Aerial Survey Robotics","description":"Aerial inspection, mapping, and environmental survey"},"agricultural-robotics":{"title":"Agricultural Robotics","description":"Agricultural robots, precision weeding, and harvest automation"},"autonomous-delivery-vans":{"title":"Autonomous Delivery Vans","description":"Road-going autonomous local delivery vehicles"},"autonomous-surface-vessels":{"title":"Autonomous Surface Vessels","description":"Autonomous surface vessels"},"below-the-surface":{"title":"Below the Surface","description":"Subsea robots, ROVs, and AUV operations"},"care-at-home":{"title":"Care at Home","description":"Elder care and accessible assistive robots"},"defense-autonomy-brief":{"title":"Defense Autonomy Brief","description":"Public procurement, testing, and oversight"},"delivery-by-air":{"title":"Delivery by Air","description":"Commercial drone delivery networks"},"driver-assist-watch":{"title":"Driver Assist Watch","description":"Consumer ADAS and partial automation"},"driverless-transit":{"title":"Driverless Transit","description":"Autonomous shuttles, buses, and campus fleets"},"first-response-robotics":{"title":"First Response Robotics","description":"Disaster response, firefighting, and search and rescue"},"fleet-control":{"title":"Fleet Control","description":"Mapping, dispatch, remote support, and uptime for road fleets"},"hospital-rounds":{"title":"Hospital Rounds","description":"Clinical supply and specimen transport"},"humanoid-dispatch":{"title":"Humanoid Dispatch","description":"Full-body humanoids moving from demo to deployment"},"incident-desk":{"title":"Incident Desk","description":"Failures, recalls, and lessons from investigations"},"inspection-rounds":{"title":"Inspection Rounds","description":"Ground robots inspecting plants, utilities, and infrastructure"},"legged-field-robots":{"title":"Legged Field Robots","description":"Quadrupeds and other legged field robots"},"long-haul-autonomy":{"title":"Long Haul Autonomy","description":"Autonomous freight trucking and transfer hubs"},"machine-senses":{"title":"Machine Senses","description":"Cameras, lidar, radar, and sensor fusion"},"mobile-manipulation":{"title":"Mobile Manipulation","description":"Mobile manipulators working across a facility"},"ocean-instruments":{"title":"Ocean Instruments","description":"Marine science, mapping, and robotic observing"},"orbit-workshop":{"title":"Orbit Workshop","description":"Satellite servicing, assembly, and in-space manufacturing"},"orbital-traffic":{"title":"Orbital Traffic","description":"Space situational awareness, debris, and collision avoidance policy"},"permission-to-operate":{"title":"Permission to Operate","description":"Autonomy laws, regulators, and public policy"},"pick-pack-sort":{"title":"Pick, Pack, Sort","description":"Fulfillment, piece-picking, sorting, and palletizing"},"planetary-rovers":{"title":"Planetary Rovers","description":"Lunar and planetary rovers, landers, and field science"},"recovery-machines":{"title":"Recovery Machines","description":"Rehabilitation and physical therapy robots"},"remote-hands":{"title":"Remote Hands","description":"Teleoperation, remote assistance, and operator tools"},"robot-foundation-models":{"title":"Robot Foundation Models","description":"Foundation models and vision-language-action systems"},"robot-grippers":{"title":"Robot Grippers","description":"Grippers, tactile hardware, and robotic hands"},"robot-imitation-learning":{"title":"Robot Imitation Learning","description":"Imitation learning and human demonstrations"},"robot-radio":{"title":"Robot Radio","description":"The most consequential robotics developments across the network"},"robot-reinforcement-learning":{"title":"Robot Reinforcement Learning","description":"Reinforcement learning and robot trial-and-error"},"robot-training-data":{"title":"Robot Training Data","description":"Real-world data collection, labeling, and provenance"},"robotaxi-report":{"title":"Robotaxi Report","description":"Driverless passenger service, city by city"},"robotics-capital":{"title":"Robotics Capital","description":"Funding, public listings, and business models"},"robotics-m-a":{"title":"Robotics M&A","description":"Robotics M&A and strategic partnerships"},"robots-at-home":{"title":"Robots at Home","description":"Household robots and consumer deployments"},"secure-by-design":{"title":"Secure by Design","description":"Defensive cybersecurity for connected robots and fleets"},"shared-skies":{"title":"Shared Skies","description":"Drone traffic management, airspace, and operating approvals"},"sidewalk-dispatch":{"title":"Sidewalk Dispatch","description":"Last-mile delivery robots on sidewalks"},"sim-to-real":{"title":"Sim to Real","description":"Simulation, digital twins, and transfer to physical robots"},"subsea-infrastructure-robotics":{"title":"Subsea Infrastructure Robotics","description":"Subsea cable, pipeline, and offshore infrastructure work"},"synthetic-worlds":{"title":"Synthetic Worlds","description":"Generated training footage and simulated datasets"},"the-automated-jobsite":{"title":"The Automated Jobsite","description":"Construction robots and autonomous earthmoving"},"the-automated-pharmacy":{"title":"The Automated Pharmacy","description":"Medication dispensing and pharmacy workflows"},"the-automated-port":{"title":"The Automated Port","description":"Port equipment, terminal automation, and ship operations"},"the-autonomous-lab":{"title":"The Autonomous Lab","description":"Experiments, assays, and lab automation"},"the-human-shift":{"title":"The Human Shift","description":"Worker impact, training, and adoption"},"the-manipulation-lab":{"title":"The Manipulation Lab","description":"Dexterity benchmarks and difficult handling tasks"},"the-robot-cell":{"title":"The Robot Cell","description":"Industrial arms, welding, painting, and machine tending"},"the-robotic-or":{"title":"The Robotic OR","description":"Surgical platforms and procedure rollouts"},"the-safety-case":{"title":"The Safety Case","description":"Standards, validation, and certification"},"the-shared-workcell":{"title":"The Shared Workcell","description":"Collaborative robots and human handoffs"},"vertical-flight":{"title":"Vertical Flight","description":"eVTOL aircraft, certification, and commercial rollout"},"warehouse-on-wheels":{"title":"Warehouse on Wheels","description":"AMRs, AGVs, and intralogistics"},"wearable-assistance":{"title":"Wearable Assistance","description":"Prosthetics, orthotics, and powered exosuits"}},"es":{"aerial-survey-robotics":{"title":"Cartografía con drones","description":"Robótica aérea para medir, cartografiar y explorar el terreno, de Robot Radio."},"agricultural-robotics":{"title":"Robótica agrícola","description":"Máquinas y robots en el campo, y qué demuestran las pruebas, de Robot Radio."},"autonomous-delivery-vans":{"title":"Furgonetas autónomas de reparto","description":"Vehículos autónomos para el reparto de mercancías."},"autonomous-surface-vessels":{"title":"Embarcaciones autónomas de superficie","description":"Embarcaciones sin tripulación y sus misiones en superficie."},"below-the-surface":{"title":"Bajo la superficie","description":"Robots, instrumentos y trabajo científico bajo el mar, de Robot Radio."},"care-at-home":{"title":"Cuidados en casa","description":"Robótica y tecnologías de apoyo para la vida cotidiana en casa, de Robot Radio."},"defense-autonomy-brief":{"title":"Informe de autonomía para defensa","description":"Sistemas autónomos en defensa y sus aplicaciones."},"delivery-by-air":{"title":"Entregas por aire","description":"Drones y entregas: qué transportan, dónde dejan el paquete y cómo se supervisa el servicio, de Robot Radio."},"driver-assist-watch":{"title":"Asistencia a la conducción","description":"Sistemas de asistencia al conductor y automatización parcial."},"driverless-transit":{"title":"Transporte automatizado","description":"Vehículos automatizados y servicios de movilidad compartida, de Robot Radio."},"first-response-robotics":{"title":"Robótica de emergencias","description":"Robots para incendios, rescates y respuesta ante desastres."},"fleet-control":{"title":"Control de flotas","description":"Cómo se asignan, coordinan y prueban tareas para flotas de robots, de Robot Radio."},"hospital-rounds":{"title":"Rondas del hospital","description":"Lo que sabemos sobre el uso de robots en el trabajo hospitalario, de Robot Radio."},"humanoid-dispatch":{"title":"Crónica humanoide","description":"Prototipos humanoides y las decisiones de diseño que les dan forma, de Robot Radio."},"incident-desk":{"title":"Mesa de incidentes","description":"Incidentes, retiradas de productos y lecciones de seguridad en robótica."},"inspection-rounds":{"title":"Rondas de inspección","description":"Robots de inspección y evidencia sobre lo que pueden detectar, de Robot Radio."},"legged-field-robots":{"title":"Robots de campo con patas","description":"Cuadrúpedos y otras máquinas con patas en terreno real, de Robot Radio."},"long-haul-autonomy":{"title":"Transporte autónomo de larga distancia","description":"Camiones autónomos de carga y centros de transferencia."},"machine-senses":{"title":"Los sentidos de las máquinas","description":"Cómo los robots perciben su entorno y comparten información, de Robot Radio."},"mobile-manipulation":{"title":"Manipulación móvil","description":"Robots que combinan desplazamiento y manipulación, de Robot Radio."},"ocean-instruments":{"title":"Instrumentos oceánicos","description":"Instrumentos autónomos de medición y observación del océano."},"orbit-workshop":{"title":"Taller orbital","description":"Instrumentos y control de naves espaciales en órbita, de Robot Radio."},"orbital-traffic":{"title":"Tráfico orbital","description":"Seguimiento de objetos, congestión y residuos en órbita."},"permission-to-operate":{"title":"Permiso para operar","description":"Qué autorizan las reglas y qué queda por demostrar en robótica, de Robot Radio."},"pick-pack-sort":{"title":"Recoger, embalar y clasificar","description":"Preparación de pedidos, recogida de piezas, clasificación y paletización, de Robot Radio."},"planetary-rovers":{"title":"Vehículos planetarios","description":"Diseño y navegación de vehículos para la exploración de otros mundos, de Robot Radio."},"recovery-machines":{"title":"Máquinas para la recuperación","description":"Robótica para rehabilitación y medición del movimiento, de Robot Radio."},"remote-hands":{"title":"Manos a distancia","description":"Control a distancia y el trabajo de quienes manejan robots, de Robot Radio."},"robot-foundation-models":{"title":"Modelos base para robots","description":"Modelos de visión, lenguaje y acción para la robótica, de Robot Radio."},"robot-grippers":{"title":"Pinzas robóticas","description":"Pinzas, dedos y mecanismos de agarre para robots."},"robot-imitation-learning":{"title":"Robots que aprenden por imitación","description":"Robots que aprenden tareas a partir de demostraciones humanas, de Robot Radio."},"robot-reinforcement-learning":{"title":"Aprendizaje por refuerzo para robots","description":"Robótica que aprende de las consecuencias de sus acciones, de Robot Radio."},"robot-training-data":{"title":"Datos de entrenamiento para robots","description":"Cómo se obtienen y usan los datos para entrenar robots."},"robotaxi-report":{"title":"Informe sobre robotaxis","description":"Servicios de transporte de pasajeros sin conductor, ciudad por ciudad."},"robotics-capital":{"title":"Capital para la robótica","description":"Inversión y financiación en el sector de la robótica."},"robotics-m-a":{"title":"Fusiones y adquisiciones en robótica","description":"Operaciones empresariales, fusiones y adquisiciones en robótica."},"robots-at-home":{"title":"Robots en casa","description":"Robots domésticos y las tareas que realizan en el hogar."},"secure-by-design":{"title":"Seguridad desde el diseño","description":"Ciberseguridad integrada en el diseño de robots."},"shared-skies":{"title":"Cielos compartidos","description":"Coordinación del espacio aéreo y evidencia de pruebas con aeronaves no tripuladas, de Robot Radio."},"sidewalk-dispatch":{"title":"Reparto por la acera","description":"Robots de reparto y su operación en aceras y espacios peatonales."},"sim-to-real":{"title":"De la simulación al mundo real","description":"Trasladar a robots físicos lo que aprenden en simulación."},"subsea-infrastructure-robotics":{"title":"Robótica de infraestructura submarina","description":"Robots, equipos científicos y mantenimiento en el fondo del mar, de Robot Radio."},"synthetic-worlds":{"title":"Mundos sintéticos","description":"Datos generados y simulaciones para el aprendizaje robótico, de Robot Radio."},"the-automated-jobsite":{"title":"La obra automatizada","description":"Robótica, automatización y nuevas herramientas en la construcción, de Robot Radio."},"the-automated-pharmacy":{"title":"La farmacia automatizada","description":"Robots, procesos y revisión humana en el trabajo de farmacia, de Robot Radio."},"the-automated-port":{"title":"El puerto automatizado","description":"Grúas, vehículos, contenedores y el trabajo que los conecta, de Robot Radio."},"the-autonomous-lab":{"title":"El laboratorio autónomo","description":"Instrumentos, investigación y automatización de laboratorio, de Robot Radio."},"the-human-shift":{"title":"El turno humano","description":"Personas que aprenden y trabajan con máquinas automatizadas, de Robot Radio."},"the-manipulation-lab":{"title":"El laboratorio de manipulación","description":"Brazos robóticos, herramientas y el control de sus movimientos, de Robot Radio."},"the-robot-cell":{"title":"La célula robotizada","description":"Brazos industriales para soldadura, pintura y manipulación de máquinas."},"the-robotic-or":{"title":"El quirófano robótico","description":"Robótica quirúrgica, decisiones regulatorias y evidencia clínica en Robot Radio."},"the-safety-case":{"title":"El expediente de seguridad","description":"Cómo documentar y demostrar la seguridad de sistemas robóticos."},"the-shared-workcell":{"title":"La estación compartida","description":"Robots, personas y el trabajo que comparten en la fábrica, de Robot Radio."},"vertical-flight":{"title":"Vuelo vertical","description":"Aeronaves de despegue y aterrizaje vertical y sus misiones."},"warehouse-on-wheels":{"title":"Almacenes sobre ruedas","description":"Vehículos y sistemas de movimiento de mercancías en almacenes, de Robot Radio."},"wearable-assistance":{"title":"Asistencia corporal","description":"Robótica de asistencia y el trabajo de la persona que usa el dispositivo, de Robot Radio."}}}
+{
+  "en": {
+    "aerial-survey-robotics": {
+      "title": "Aerial Survey Robotics",
+      "description": "Aerial inspection, mapping, and environmental survey"
+    },
+    "agricultural-robotics": {
+      "title": "Agricultural Robotics",
+      "description": "Agricultural robots, precision weeding, and harvest automation"
+    },
+    "autonomous-delivery-vans": {
+      "title": "Autonomous Delivery Vans",
+      "description": "Road-going autonomous local delivery vehicles"
+    },
+    "autonomous-surface-vessels": {
+      "title": "Autonomous Surface Vessels",
+      "description": "Autonomous surface vessels"
+    },
+    "below-the-surface": {
+      "title": "Below the Surface",
+      "description": "Subsea robots, ROVs, and AUV operations"
+    },
+    "care-at-home": {
+      "title": "Care at Home",
+      "description": "Elder care and accessible assistive robots"
+    },
+    "defense-autonomy-brief": {
+      "title": "Defense Autonomy Brief",
+      "description": "Public procurement, testing, and oversight"
+    },
+    "delivery-by-air": {
+      "title": "Delivery by Air",
+      "description": "Commercial drone delivery networks"
+    },
+    "driver-assist-watch": {
+      "title": "Driver Assist Watch",
+      "description": "Consumer ADAS and partial automation"
+    },
+    "driverless-transit": {
+      "title": "Driverless Transit",
+      "description": "Autonomous shuttles, buses, and campus fleets"
+    },
+    "first-response-robotics": {
+      "title": "First Response Robotics",
+      "description": "Disaster response, firefighting, and search and rescue"
+    },
+    "fleet-control": {
+      "title": "Fleet Control",
+      "description": "Mapping, dispatch, remote support, and uptime for road fleets"
+    },
+    "hospital-rounds": {
+      "title": "Hospital Rounds",
+      "description": "Clinical supply and specimen transport"
+    },
+    "humanoid-dispatch": {
+      "title": "Humanoid Dispatch",
+      "description": "Full-body humanoids moving from demo to deployment"
+    },
+    "incident-desk": {
+      "title": "Incident Desk",
+      "description": "Failures, recalls, and lessons from investigations"
+    },
+    "inspection-rounds": {
+      "title": "Inspection Rounds",
+      "description": "Ground robots inspecting plants, utilities, and infrastructure"
+    },
+    "legged-field-robots": {
+      "title": "Legged Field Robots",
+      "description": "Quadrupeds and other legged field robots"
+    },
+    "long-haul-autonomy": {
+      "title": "Long Haul Autonomy",
+      "description": "Autonomous freight trucking and transfer hubs"
+    },
+    "machine-senses": {
+      "title": "Machine Senses",
+      "description": "Cameras, lidar, radar, and sensor fusion"
+    },
+    "mobile-manipulation": {
+      "title": "Mobile Manipulation",
+      "description": "Mobile manipulators working across a facility"
+    },
+    "ocean-instruments": {
+      "title": "Ocean Instruments",
+      "description": "Marine science, mapping, and robotic observing"
+    },
+    "orbit-workshop": {
+      "title": "Orbit Workshop",
+      "description": "Satellite servicing, assembly, and in-space manufacturing"
+    },
+    "orbital-traffic": {
+      "title": "Orbital Traffic",
+      "description": "Space situational awareness, debris, and collision avoidance policy"
+    },
+    "permission-to-operate": {
+      "title": "Permission to Operate",
+      "description": "Autonomy laws, regulators, and public policy"
+    },
+    "pick-pack-sort": {
+      "title": "Pick, Pack, Sort",
+      "description": "Fulfillment, piece-picking, sorting, and palletizing"
+    },
+    "planetary-rovers": {
+      "title": "Planetary Rovers",
+      "description": "Lunar and planetary rovers, landers, and field science"
+    },
+    "recovery-machines": {
+      "title": "Recovery Machines",
+      "description": "Rehabilitation and physical therapy robots"
+    },
+    "remote-hands": {
+      "title": "Remote Hands",
+      "description": "Teleoperation, remote assistance, and operator tools"
+    },
+    "robot-foundation-models": {
+      "title": "Robot Foundation Models",
+      "description": "Foundation models and vision-language-action systems"
+    },
+    "robot-grippers": {
+      "title": "Robot Grippers",
+      "description": "Grippers, tactile hardware, and robotic hands"
+    },
+    "robot-imitation-learning": {
+      "title": "Robot Imitation Learning",
+      "description": "Imitation learning and human demonstrations"
+    },
+    "robot-radio": {
+      "title": "Robot Radio",
+      "description": "The most consequential robotics developments across the network"
+    },
+    "robot-reinforcement-learning": {
+      "title": "Robot Reinforcement Learning",
+      "description": "Reinforcement learning and robot trial-and-error"
+    },
+    "robot-training-data": {
+      "title": "Robot Training Data",
+      "description": "Real-world data collection, labeling, and provenance"
+    },
+    "robotaxi-report": {
+      "title": "Robotaxi Report",
+      "description": "Driverless passenger service, city by city"
+    },
+    "robotics-capital": {
+      "title": "Robotics Capital",
+      "description": "Funding, public listings, and business models"
+    },
+    "robotics-m-a": {
+      "title": "Robotics M&A",
+      "description": "Robotics M&A and strategic partnerships"
+    },
+    "robots-at-home": {
+      "title": "Robots at Home",
+      "description": "Household robots and consumer deployments"
+    },
+    "secure-by-design": {
+      "title": "Secure by Design",
+      "description": "Defensive cybersecurity for connected robots and fleets"
+    },
+    "shared-skies": {
+      "title": "Shared Skies",
+      "description": "Drone traffic management, airspace, and operating approvals"
+    },
+    "sidewalk-dispatch": {
+      "title": "Sidewalk Dispatch",
+      "description": "Last-mile delivery robots on sidewalks"
+    },
+    "sim-to-real": {
+      "title": "Sim to Real",
+      "description": "Simulation, digital twins, and transfer to physical robots"
+    },
+    "subsea-infrastructure-robotics": {
+      "title": "Subsea Infrastructure Robotics",
+      "description": "Subsea cable, pipeline, and offshore infrastructure work"
+    },
+    "synthetic-worlds": {
+      "title": "Synthetic Worlds",
+      "description": "Generated training footage and simulated datasets"
+    },
+    "the-automated-jobsite": {
+      "title": "The Automated Jobsite",
+      "description": "Construction robots and autonomous earthmoving"
+    },
+    "the-automated-pharmacy": {
+      "title": "The Automated Pharmacy",
+      "description": "Medication dispensing and pharmacy workflows"
+    },
+    "the-automated-port": {
+      "title": "The Automated Port",
+      "description": "Port equipment, terminal automation, and ship operations"
+    },
+    "the-autonomous-lab": {
+      "title": "The Autonomous Lab",
+      "description": "Experiments, assays, and lab automation"
+    },
+    "the-human-shift": {
+      "title": "The Human Shift",
+      "description": "Worker impact, training, and adoption"
+    },
+    "the-manipulation-lab": {
+      "title": "The Manipulation Lab",
+      "description": "Dexterity benchmarks and difficult handling tasks"
+    },
+    "the-robot-cell": {
+      "title": "The Robot Cell",
+      "description": "Industrial arms, welding, painting, and machine tending"
+    },
+    "the-robotic-or": {
+      "title": "The Robotic OR",
+      "description": "Surgical platforms and procedure rollouts"
+    },
+    "the-safety-case": {
+      "title": "The Safety Case",
+      "description": "Standards, validation, and certification"
+    },
+    "the-shared-workcell": {
+      "title": "The Shared Workcell",
+      "description": "Collaborative robots and human handoffs"
+    },
+    "vertical-flight": {
+      "title": "Vertical Flight",
+      "description": "eVTOL aircraft, certification, and commercial rollout"
+    },
+    "warehouse-on-wheels": {
+      "title": "Warehouse on Wheels",
+      "description": "AMRs, AGVs, and intralogistics"
+    },
+    "wearable-assistance": {
+      "title": "Wearable Assistance",
+      "description": "Prosthetics, orthotics, and powered exosuits"
+    },
+    "control-barrier-functions": {
+      "title": "Control Barrier Functions",
+      "description": "Explain what the safety boundary constrains, what was tested, and which assumptions remain. Independent Robot Radio coverage; not affiliated with any research institution."
+    }
+  },
+  "es": {
+    "aerial-survey-robotics": {
+      "title": "Cartografía con drones",
+      "description": "Robótica aérea para medir, cartografiar y explorar el terreno, de Robot Radio."
+    },
+    "agricultural-robotics": {
+      "title": "Robótica agrícola",
+      "description": "Máquinas y robots en el campo, y qué demuestran las pruebas, de Robot Radio."
+    },
+    "autonomous-delivery-vans": {
+      "title": "Furgonetas autónomas de reparto",
+      "description": "Vehículos autónomos para el reparto de mercancías."
+    },
+    "autonomous-surface-vessels": {
+      "title": "Embarcaciones autónomas de superficie",
+      "description": "Embarcaciones sin tripulación y sus misiones en superficie."
+    },
+    "below-the-surface": {
+      "title": "Bajo la superficie",
+      "description": "Robots, instrumentos y trabajo científico bajo el mar, de Robot Radio."
+    },
+    "care-at-home": {
+      "title": "Cuidados en casa",
+      "description": "Robótica y tecnologías de apoyo para la vida cotidiana en casa, de Robot Radio."
+    },
+    "defense-autonomy-brief": {
+      "title": "Informe de autonomía para defensa",
+      "description": "Sistemas autónomos en defensa y sus aplicaciones."
+    },
+    "delivery-by-air": {
+      "title": "Entregas por aire",
+      "description": "Drones y entregas: qué transportan, dónde dejan el paquete y cómo se supervisa el servicio, de Robot Radio."
+    },
+    "driver-assist-watch": {
+      "title": "Asistencia a la conducción",
+      "description": "Sistemas de asistencia al conductor y automatización parcial."
+    },
+    "driverless-transit": {
+      "title": "Transporte automatizado",
+      "description": "Vehículos automatizados y servicios de movilidad compartida, de Robot Radio."
+    },
+    "first-response-robotics": {
+      "title": "Robótica de emergencias",
+      "description": "Robots para incendios, rescates y respuesta ante desastres."
+    },
+    "fleet-control": {
+      "title": "Control de flotas",
+      "description": "Cómo se asignan, coordinan y prueban tareas para flotas de robots, de Robot Radio."
+    },
+    "hospital-rounds": {
+      "title": "Rondas del hospital",
+      "description": "Lo que sabemos sobre el uso de robots en el trabajo hospitalario, de Robot Radio."
+    },
+    "humanoid-dispatch": {
+      "title": "Crónica humanoide",
+      "description": "Prototipos humanoides y las decisiones de diseño que les dan forma, de Robot Radio."
+    },
+    "incident-desk": {
+      "title": "Mesa de incidentes",
+      "description": "Incidentes, retiradas de productos y lecciones de seguridad en robótica."
+    },
+    "inspection-rounds": {
+      "title": "Rondas de inspección",
+      "description": "Robots de inspección y evidencia sobre lo que pueden detectar, de Robot Radio."
+    },
+    "legged-field-robots": {
+      "title": "Robots de campo con patas",
+      "description": "Cuadrúpedos y otras máquinas con patas en terreno real, de Robot Radio."
+    },
+    "long-haul-autonomy": {
+      "title": "Transporte autónomo de larga distancia",
+      "description": "Camiones autónomos de carga y centros de transferencia."
+    },
+    "machine-senses": {
+      "title": "Los sentidos de las máquinas",
+      "description": "Cómo los robots perciben su entorno y comparten información, de Robot Radio."
+    },
+    "mobile-manipulation": {
+      "title": "Manipulación móvil",
+      "description": "Robots que combinan desplazamiento y manipulación, de Robot Radio."
+    },
+    "ocean-instruments": {
+      "title": "Instrumentos oceánicos",
+      "description": "Instrumentos autónomos de medición y observación del océano."
+    },
+    "orbit-workshop": {
+      "title": "Taller orbital",
+      "description": "Instrumentos y control de naves espaciales en órbita, de Robot Radio."
+    },
+    "orbital-traffic": {
+      "title": "Tráfico orbital",
+      "description": "Seguimiento de objetos, congestión y residuos en órbita."
+    },
+    "permission-to-operate": {
+      "title": "Permiso para operar",
+      "description": "Qué autorizan las reglas y qué queda por demostrar en robótica, de Robot Radio."
+    },
+    "pick-pack-sort": {
+      "title": "Recoger, embalar y clasificar",
+      "description": "Preparación de pedidos, recogida de piezas, clasificación y paletización, de Robot Radio."
+    },
+    "planetary-rovers": {
+      "title": "Vehículos planetarios",
+      "description": "Diseño y navegación de vehículos para la exploración de otros mundos, de Robot Radio."
+    },
+    "recovery-machines": {
+      "title": "Máquinas para la recuperación",
+      "description": "Robótica para rehabilitación y medición del movimiento, de Robot Radio."
+    },
+    "remote-hands": {
+      "title": "Manos a distancia",
+      "description": "Control a distancia y el trabajo de quienes manejan robots, de Robot Radio."
+    },
+    "robot-foundation-models": {
+      "title": "Modelos base para robots",
+      "description": "Modelos de visión, lenguaje y acción para la robótica, de Robot Radio."
+    },
+    "robot-grippers": {
+      "title": "Pinzas robóticas",
+      "description": "Pinzas, dedos y mecanismos de agarre para robots."
+    },
+    "robot-imitation-learning": {
+      "title": "Robots que aprenden por imitación",
+      "description": "Robots que aprenden tareas a partir de demostraciones humanas, de Robot Radio."
+    },
+    "robot-reinforcement-learning": {
+      "title": "Aprendizaje por refuerzo para robots",
+      "description": "Robótica que aprende de las consecuencias de sus acciones, de Robot Radio."
+    },
+    "robot-training-data": {
+      "title": "Datos de entrenamiento para robots",
+      "description": "Cómo se obtienen y usan los datos para entrenar robots."
+    },
+    "robotaxi-report": {
+      "title": "Informe sobre robotaxis",
+      "description": "Servicios de transporte de pasajeros sin conductor, ciudad por ciudad."
+    },
+    "robotics-capital": {
+      "title": "Capital para la robótica",
+      "description": "Inversión y financiación en el sector de la robótica."
+    },
+    "robotics-m-a": {
+      "title": "Fusiones y adquisiciones en robótica",
+      "description": "Operaciones empresariales, fusiones y adquisiciones en robótica."
+    },
+    "robots-at-home": {
+      "title": "Robots en casa",
+      "description": "Robots domésticos y las tareas que realizan en el hogar."
+    },
+    "secure-by-design": {
+      "title": "Seguridad desde el diseño",
+      "description": "Ciberseguridad integrada en el diseño de robots."
+    },
+    "shared-skies": {
+      "title": "Cielos compartidos",
+      "description": "Coordinación del espacio aéreo y evidencia de pruebas con aeronaves no tripuladas, de Robot Radio."
+    },
+    "sidewalk-dispatch": {
+      "title": "Reparto por la acera",
+      "description": "Robots de reparto y su operación en aceras y espacios peatonales."
+    },
+    "sim-to-real": {
+      "title": "De la simulación al mundo real",
+      "description": "Trasladar a robots físicos lo que aprenden en simulación."
+    },
+    "subsea-infrastructure-robotics": {
+      "title": "Robótica de infraestructura submarina",
+      "description": "Robots, equipos científicos y mantenimiento en el fondo del mar, de Robot Radio."
+    },
+    "synthetic-worlds": {
+      "title": "Mundos sintéticos",
+      "description": "Datos generados y simulaciones para el aprendizaje robótico, de Robot Radio."
+    },
+    "the-automated-jobsite": {
+      "title": "La obra automatizada",
+      "description": "Robótica, automatización y nuevas herramientas en la construcción, de Robot Radio."
+    },
+    "the-automated-pharmacy": {
+      "title": "La farmacia automatizada",
+      "description": "Robots, procesos y revisión humana en el trabajo de farmacia, de Robot Radio."
+    },
+    "the-automated-port": {
+      "title": "El puerto automatizado",
+      "description": "Grúas, vehículos, contenedores y el trabajo que los conecta, de Robot Radio."
+    },
+    "the-autonomous-lab": {
+      "title": "El laboratorio autónomo",
+      "description": "Instrumentos, investigación y automatización de laboratorio, de Robot Radio."
+    },
+    "the-human-shift": {
+      "title": "El turno humano",
+      "description": "Personas que aprenden y trabajan con máquinas automatizadas, de Robot Radio."
+    },
+    "the-manipulation-lab": {
+      "title": "El laboratorio de manipulación",
+      "description": "Brazos robóticos, herramientas y el control de sus movimientos, de Robot Radio."
+    },
+    "the-robot-cell": {
+      "title": "La célula robotizada",
+      "description": "Brazos industriales para soldadura, pintura y manipulación de máquinas."
+    },
+    "the-robotic-or": {
+      "title": "El quirófano robótico",
+      "description": "Robótica quirúrgica, decisiones regulatorias y evidencia clínica en Robot Radio."
+    },
+    "the-safety-case": {
+      "title": "El expediente de seguridad",
+      "description": "Cómo documentar y demostrar la seguridad de sistemas robóticos."
+    },
+    "the-shared-workcell": {
+      "title": "La estación compartida",
+      "description": "Robots, personas y el trabajo que comparten en la fábrica, de Robot Radio."
+    },
+    "vertical-flight": {
+      "title": "Vuelo vertical",
+      "description": "Aeronaves de despegue y aterrizaje vertical y sus misiones."
+    },
+    "warehouse-on-wheels": {
+      "title": "Almacenes sobre ruedas",
+      "description": "Vehículos y sistemas de movimiento de mercancías en almacenes, de Robot Radio."
+    },
+    "wearable-assistance": {
+      "title": "Asistencia corporal",
+      "description": "Robótica de asistencia y el trabajo de la persona que usa el dispositivo, de Robot Radio."
+    }
+  }
+}

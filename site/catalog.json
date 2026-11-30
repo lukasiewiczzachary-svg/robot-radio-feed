@@ -1016,6 +1016,33 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "control-barrier-functions",
+    "show_name": "Control Barrier Functions",
+    "key": "when-two-robots-need-the-same-space-2025-01-31",
+    "lang": "en",
+    "title": "When Two Robots Need the Same Space",
+    "description": "On January 31, 2025, MIT News reported on GCBF+, a graph control barrier function method developed by Songyuan Zhang, Oswin So, Kunal Garg, and Chuchu Fan. The study used small Crazyflie drones and moving TurtleBots in controlled tests, and larger groups in simulation. A warehouse aisle illustrates why a robot’s destination and the clearance it needs are separate questions.",
+    "original": "2025-01-31",
+    "published": "2025-01-31",
+    "source": "https://news.mit.edu/2025/mit-engineers-help-multirobot-systems-stay-safety-zone-0131",
+    "paragraphs": [
+      "Picture two inventory carts approaching the same corner from different aisles. Each has a reasonable destination. If one cart moves first and the other continues as planned, the routes may meet in the same patch of floor. Neither cart needs to give up its delivery to avoid that meeting. At least one of them needs to change how it gets there. The warehouse corner is an example, not the site of an experiment. It gives us a way into a question raised in a January 31, 2025 MIT News report: what should a robot do when its task still makes sense, but a movement that serves that task is no longer an acceptable choice?",
+      "The research, led by Songyuan Zhang with Oswin So, Kunal Garg, and Chuchu Fan, describes a method called GCBF+, short for Graph Control Barrier Function Plus. A control barrier function is a mathematical description of which situations count as safe for the system being modeled. Think of it as a distinction between states a controller may enter and states it must avoid. In the aisle, a stripe on the floor never moves. The separation that matters to the two carts, on the other hand, depends on where they are and how they are moving. The margin changes as the encounter changes. It is not a new stripe painted around either machine.",
+      "The destination and the margin do different jobs. The destination expresses what the robot is trying to do. The margin restricts what it can do in the moment. A fixed itinerary can be useful when the surroundings are predictable. But another machine may turn or stop in a way the itinerary did not account for. The idea in the MIT report is to keep the task while allowing the immediate motion to change in response to the surroundings. That distinction is the point: the robot need not be told that its destination has changed just because the original way of reaching it is no longer appropriate.",
+      "The word graph is about relationships, not a picture that every robot carries of the whole building. The researchers focus on interactions within what a robot can observe nearby. For a cart at our corner, the other cart is an immediate concern. A cart several aisles away, with no part in that encounter, need not enter the same local decision. If the distant cart later joins the immediate area, it becomes a different situation. This is a way to reason about the growing number of interactions as more machines are added without treating every interaction as equally relevant at every instant. It does not give the robots information about things their sensors cannot observe.",
+      "The report also describes the role of simulations. The researchers used computer models of the machines and their physical limits to develop the method, then examined how the trained approach behaved at different scales. The models matter because they define which situations the safety claim addresses. Reasoning about a machine that can see its neighbors is not the same as demonstrating how it behaves when its view is blocked. A model can help make the assumptions explicit. It does not make a sensor more reliable or prove that an assumption will hold on a factory floor.",
+      "To understand what had actually been shown, it helps to keep the experiments and simulations apart. MIT News describes controlled hardware demonstrations with eight small Crazyflie drones changing positions, and another test involving drones landing on moving TurtleBots. These were specific tasks with small groups. The report also describes testing much larger groups in simulation. The larger experiments exercised the idea at a different scale, but they were not additional physical flights. A result in a simulated setting is evidence about the simulated conditions. It is not evidence that the same number of machines operated safely together in an occupied building or that the approach has already been installed in a working warehouse.",
+      "Back at our imagined aisle, the first question is what the carts can actually see. Shelves can hide a machine that is getting closer. A second question is whether the model describes how the carts move with the loads they are carrying. A third is how the larger system handles a reading it cannot trust. These are questions for evaluating a possible application, not faults reported in the MIT experiment. They also show why an improvement in local robot behavior is not a substitute for checking the actual installation. The responsibility for that check does not pass to a mathematical expression.",
+      "That gives us a useful way to read the January report. The researchers did not need each robot to follow a single route chosen in advance for every encounter. They examined a model in which the motion could respond to nearby machines while remaining subject to a safety constraint. The contribution is not a promise that any fleet will be safe. It is a way to keep the question of where a robot may move separate from the question of where it wants to end up."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/c71dbd29-36ab-faae-5fc9-e5f02f5c8e52.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/feed.xml",
+      "duration": 341.286
+    }
+  },
+  {
     "show": "orbit-workshop",
     "show_name": "Taller orbital",
     "key": "nasa-crew-logistics-testbed-2024-12-10",
