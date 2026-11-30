@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When Remembering a Route in Order Helped</title>
+<description>Two views can look alike and still point to different turns. A December 1, 2024 University of Sussex simulation used a scanned ant habitat to test when remembering a route in order helped, and when a narrow search left the traveler looking at the wrong part of its memory.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>340</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.mdpi.com/2313-7673/9/12/731</link>
+<guid isPermaLink="false">02b23d16-9496-1c1c-e31e-38f285dae31b</guid>
+<pubDate>Sun, 01 Dec 2024 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/02b23d16-9496-1c1c-e31e-38f285dae31b-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/02b23d16-9496-1c1c-e31e-38f285dae31b.mp3" length="2721375" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Two views can look alike and still point to different turns. A December 1, 2024 University of Sussex simulation used a scanned ant habitat to test when remembering a route in order helped, and when a narrow search left the traveler looking at the wrong part of its memory.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/2313-7673/9/12/731">Kagioulis and colleagues, Adaptive Route Memory Sequences for Insect-Inspired Visual Route Navigation, December 1, 2024</a></li></ul>]]></content:encoded></item>
+<item>
 <title>The Terrain That Shaped a Robot</title>
 <description>Allan Zhao and colleagues at MIT tested whether changing the terrain in simulation could change what a promising robot looked like. Their RoboGrammar project tried bodies and movement together on level ground, ridges, steps, slippery surfaces, gaps and a model with obstacles. Earlier physical experiments by Hod Lipson and Jordan Pollack show why a design that can be built is not yet a design whose motion has been verified.</description>
 <itunes:author>Robot Radio</itunes:author>

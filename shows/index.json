@@ -2309,6 +2309,18 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/02b23d16-9496-1c1c-e31e-38f285dae31b.mp3",
+     "audio_bytes": 2721375,
+     "audio_sha256": "02b23d1694961c1ce31e38f285dae31ba86d58ea34ed8a57ee50ec359a3019e5",
+     "event_id": "synthetic-worlds-when-remembering-a-route-in-order-helped-2024-12-01",
+     "guid": "02b23d16-9496-1c1c-e31e-38f285dae31b",
+     "locale": "en-us",
+     "source_ids": [
+      "4d1cbb1ea94da973cc3165ebe734aec7e2995facaf9028a1705a8c9dfc5279e8"
+     ],
+     "source_url": "https://www.mdpi.com/2313-7673/9/12/731"
+    },
+    {
      "audio": "audio/71f67a89-f26b-342f-43d2-9c1109fea20b.mp3",
      "audio_bytes": 9454697,
      "audio_sha256": "71f67a89f26b342f43d29c1109fea20b009a80d8e8737d9c646eebfba86c45ae",
