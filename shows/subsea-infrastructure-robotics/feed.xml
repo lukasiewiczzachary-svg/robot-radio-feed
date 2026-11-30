@@ -14,13 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>An upgrade helps a research robot work on the seafloor</title>
-<description>March 29, 2016: The March 2016 research institution report describes increased lifting capability for Jason and a simpler operating configuration for some observatory work.</description>
+<description>On March 29, 2016, Woods Hole Oceanographic Institution described an overhaul of Jason, its tethered research vehicle. The upgrade was meant to let crews handle heavier instruments and samples at the seafloor, including equipment associated with ocean observatories. WHOI reported that the system’s lifting capacity rose from 400 pounds to two tons in the upgraded configuration.
+
+For some of that work, crews could send Jason without Medea, a smaller companion vehicle previously used with it. The change affects operations on deck as well as underwater: a stronger tether, modified winch, and redesigned launch and recovery equipment support the heavier load. The announcement did not say Medea would disappear from every mission. The episode identifies which job the upgrade addressed and why more lift changes what a surface team can plan.
+
+Original source: https://www.whoi.edu/press-room/news-release/jason-upgrade/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>280</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www.whoi.edu/press-room/news-release/jason-upgrade/</link>
 <guid isPermaLink="false">543350a5-9cfe-5558-89a6-40d96da9becf</guid>
 <pubDate>Tue, 29 Mar 2016 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/subsea-infrastructure-robotics/543350a5-9cfe-5558-89a6-40d96da9becf-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3" length="2238005" type="audio/mpeg"/>
 </item>
 </channel>

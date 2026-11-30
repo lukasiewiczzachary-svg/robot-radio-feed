@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Why a robot practices in a copy of the room it will work in</title>
-<description>July 31, 2024: An MIT demonstration uses scans of physical rooms to build practice environments, then brings the learned tasks back to the real robot.</description>
+<description>On July 31, 2024, MIT reported on RialTo, a research system that made a digital version of a physical workspace and used it to practise robot tasks. Human demonstrations supplied initial examples. The researchers then trained and tested the resulting behaviour in simulation and checked how it performed on a physical robot in the workspace.
+
+The team looked at tasks such as opening a drawer and placing a mug on a shelf, then varied object positions or introduced distractions and physical disturbances. The episode separates adaptation to one particular setting from generalising to every room. MIT reported advantages in its tests, but also described lengthy training and difficulty simulating some materials. A digital copy is therefore part of the method, not proof that a robot will work in an unfamiliar home.
+
+Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>413</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

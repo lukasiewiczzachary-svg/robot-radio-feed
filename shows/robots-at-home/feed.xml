@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A household robot vision study makes the case for a second look</title>
-<description>January 12, 2015: A research team evaluates recognizing objects from multiple viewpoints in clutter. The result is a perception experiment, not a deployed household robot.</description>
+<description>On January 12, 2015, MIT described research on recognizing objects from more than one view. A robot looking around a room can see a different outline when it moves, and one object can hide part of another. The problem is deciding which observations correspond to the same object without slowing down to compare every possible combination.
+
+The researchers’ method kept several possible matches in play and sampled them to look for agreement across views. It made many comparisons simpler by evaluating likely matches for individual objects, then checking for contradictions such as two things being assigned to the same detection. The episode explains why a second view can help and what the algorithm has to do to make use of it. The study describes object recognition research, not a household robot ready to perform chores.
+
+Original source: https://news.mit.edu/2015/algorithm-for-better-robot-object-recognition-0112</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>269</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

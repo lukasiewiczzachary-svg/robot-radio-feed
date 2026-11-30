@@ -3,7 +3,7 @@
 <channel>
 <title>The Robotic OR</title>
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml</link>
-<description>Surgical platforms and procedure rollouts</description>
+<description>The Robotic OR covers surgical platforms, documented uses, and the decisions public regulators make about specific systems. The archive includes a European conformity-mark announcement for a robotic catheter system and an FDA decision about a particular surgical device. Episodes distinguish what the record says about a named system from wider claims about robotic surgery or patient outcomes. The reporting asks who operates the equipment, what part of a procedure the source describes, and where the evidence stops. It does not give advice about individual care.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:type>episodic</itunes:type>
@@ -25,7 +25,11 @@
 </item>
 <item>
 <title>The FDA clears a specific robotic surgical system</title>
-<description>March 14, 2024: The FDA lists a substantial equivalence decision for a specific robotic surgical system and associated equipment. The record is not a comparison of patient outcomes.</description>
+<description>The FDA’s public record for 510(k) submission K232610 lists a March 14, 2024 decision of substantial equivalence. Intuitive Surgical submitted the application, and the record identifies the general and plastic surgery review panel. The decision applies to the device in that specific submission. It is not a statement about all robotic surgical systems or all procedures.
+
+The episode reads the record as a sequence of distinct events. The submission was received in August 2023; that date is not the date of the decision. The public entry also links to the review summary, where the scope of the device can be checked. A regulatory finding, a hospital choosing to use the device, and evidence about patient outcomes answer different questions. This episode is about the first of those and does not provide medical advice.
+
+Original source: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232610</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>264</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
