@@ -1601,6 +1601,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/b933639b-5a01-3f33-6bfb-9a9c8ba91630.mp3",
+     "audio_bytes": 2546250,
+     "audio_sha256": "b933639b5a013f336bfb9a9c8ba916300f9e62ff498b4a9447388745ff6a7a84",
+     "event_id": "planetary-rovers-when-curiositys-arm-stayed-put-2024-12-02",
+     "guid": "b933639b-5a01-3f33-6bfb-9a9c8ba91630",
+     "locale": "en-us",
+     "source_ids": [
+      "1e66af99b80a244d06840d5cb7c25f900efa691572883492a1a2ff63500c3dd7"
+     ],
+     "source_url": "https://science.nasa.gov/blog/sols-4375-4381-a-stuffed-holiday-plan/"
+    },
+    {
      "audio": "audio/7eb7ecf5-ba4a-2f69-ee0a-dc227db6fabe.mp3",
      "audio_bytes": 2414175,
      "audio_sha256": "7eb7ecf5ba4a2f69ee0adc227db6fabe330fc93c50e6638b50f9e738925bc894",
