@@ -55,7 +55,7 @@
      const patent=el('article','','rr-history-story rr-history-milestone');
      patent.append(el('h4',t('Patent granted for a tendon-driven robotic hand','Patente concedida para una mano robótica accionada por tendones')));
      patent.append(el('p',t('Event date: ','Fecha del acontecimiento: ')+date(m,d,2016,{dateStyle:'long'}),'rr-history-meta'));
-     patent.append(el('p',t('U.S. Patent 9,505,134 documents a lower robotic arm with fingers driven by tendons. This is the grant date, not a deployment date.','La patente estadounidense 9,505,134 documenta un antebrazo robótico con dedos accionados por tendones. Es la fecha de concesión, no la de su puesta en servicio.')));
+     patent.append(el('p',t('U.S. Patent 9505134 documents a lower robotic arm with fingers driven by tendons. This is the grant date, not a deployment date.','La patente estadounidense 9505134 documenta un antebrazo robótico con dedos accionados por tendones. Es la fecha de concesión, no la de su puesta en servicio.')));
      patent.append(a('https://ntrs.nasa.gov/citations/20160014462',t('NASA patent record','Registro de la patente en la NASA')));out.append(patent);
    }
    if(!matches.length){status.textContent=showMilestone?'':t('No published archive stories in this language for this date. Try another day.','No hay historias publicadas en este idioma para esta fecha. Prueba con otro día.');return}
