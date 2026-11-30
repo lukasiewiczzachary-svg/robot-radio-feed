@@ -2655,6 +2655,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/58c2f7bf-12ef-a419-9d0f-b9b431d0bedd.mp3",
+     "audio_bytes": 2720121,
+     "audio_sha256": "58c2f7bf12efa4199d0fb9b431d0bedda846d175680024f0100dc8a47fe3f342",
+     "event_id": "the-robot-cell-the-peg-the-hole-and-the-robots-map-2017-12-01",
+     "guid": "58c2f7bf-12ef-a419-9d0f-b9b431d0bedd",
+     "locale": "en-us",
+     "source_ids": [
+      "d88922db841b966dbe2155517887a66e0a431062bc4a6c7f574b86218ea025ba"
+     ],
+     "source_url": "https://www.nist.gov/publications/improving-automated-insertion-applications-restoring-rigid-body-condition-point-based"
+    },
+    {
      "audio": "audio/a42e0ab4-4d02-2809-4748-f777b9f2557f.mp3",
      "audio_bytes": 9600565,
      "audio_sha256": "a42e0ab44d0228094748f777b9f2557f765c54f891e9d02bff43a66562241225",
