@@ -120,7 +120,11 @@ Original source: https://ntrs.nasa.gov/citations/20150018250</description>
 </item>
 <item>
 <title>Keeping a spacecraft pointed without firing a jet for every correction</title>
-<description>February 3, 1970: A spacecraft pointing patent describes how three gyroscope units, sensors and a guidance computer can hold an instrument on target, with jets available when the gyroscopes reach a limit. Source: United States patent 3,493,194 and NASA archival record.</description>
+<description>A NASA patent record dated February 3, 1970 describes a system for pointing experiments and controlling the attitude of a spacecraft. Keeping an experiment aimed and controlling the orientation of the larger spacecraft are related but distinct tasks. The proposal explored using gyroscopic control instead of relying on a propulsive correction for every change.
+
+The episode follows the reason to distinguish a change in direction from a change in where the spacecraft travels. An instrument needs a stable aim to observe its target even when the spacecraft experiences disturbances. The archive identifies a patent and its intended purpose, not a report that a particular mission flew or tested the system.
+
+Original source: https://ntrs.nasa.gov/citations/19710004657</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>252</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

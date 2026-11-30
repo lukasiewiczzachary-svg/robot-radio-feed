@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>What a weld image can and cannot show</title>
-<description>November 25, 1970: An engineering study uses known defects in test pieces to ask what an image can reveal about a welded joint, and where the evidence stops.</description>
+<description>A November 25, 1970 paper in the Japan Society of Mechanical Engineers’ journal examines radiographic inspection of welded T-joints in fire-tube boilers. The researchers made test pieces using the same kind of joint and compared how it appeared under different imaging conditions. Different parts of the weld presented different thicknesses to the image, so one exposure did not necessarily make every region equally clear.
+
+The episode distinguishes what the image shows from what an inspector can conclude about the joint. A useful image can make features visible where the method works, but a less legible area is not proof that the weld is sound or defective. The paper describes this particular study and its test pieces, not a universal inspection rule.
+
+Original source: https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

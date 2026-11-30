@@ -66,13 +66,18 @@ Original source: https://patentimages.storage.googleapis.com/74/d2/df/200d34bf5c
 </item>
 <item>
 <title>A tanker navigation experiment leaves the final maneuver to the crew</title>
-<description>September 25, 1970: Two participants describe a planned tanker trial for navigation support. Automated advice is not the final maneuver, which remains with the crew.</description>
+<description>A September 25, 1970 paper from the Japan Institute of Navigation reviews work on integrated control for merchant ships. Some of the proposed navigation system had reached experimentation aboard the tanker Seikō Maru. The paper describes calculations for the voyage and information presented on a display, including parts that still depended on input from people.
+
+The episode focuses on the handoff between assistance and the crew’s own decisions. A computer can calculate a route or present a warning without having authority to make the final maneuver. The report describes a stage in a research program on a named vessel, not a tanker sailing independently of its crew.
+
+Original source: https://doi.org/10.18949/jinnavib.32.0_28</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>278</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://doi.org/10.18949/jinnavib.32.0_28</link>
 <guid isPermaLink="false">5d617b27-1d14-d157-4654-fe1b91141247</guid>
 <pubDate>Fri, 25 Sep 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/5d617b27-1d14-d157-4654-fe1b91141247-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5d617b27-1d14-d157-4654-fe1b91141247.mp3" length="2225675" type="audio/mpeg"/>
 </item>
 <item>

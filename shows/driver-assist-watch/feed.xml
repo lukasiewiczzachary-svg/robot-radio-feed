@@ -35,7 +35,11 @@ Original source: https://english.news18a.com/news/english_319460.html</descripti
 </item>
 <item>
 <title>What happens when speed control has to keep a gap?</title>
-<description>February 1, 1970: Joseph Crow and Robert Parker describe a system that extends speed control to vehicle spacing, and evaluate it with trial runs on an equipped car.</description>
+<description>SAE lists February 1, 1970 as the publication date for a paper on automatic headway control, presented at its January engineering congress. The proposed system built on ordinary speed control by considering the spacing between the vehicle and traffic ahead. Maintaining a selected speed is one task; responding when keeping that speed would close a gap is another.
+
+The episode examines that added control problem and how the authors tried to judge potential benefits using road-test comparisons they considered analogous. The paper is a historical proposal and comparison. It does not show that the system was a production option or that a particular modern feature behaves the same way.
+
+Original source: https://saemobilus.sae.org/papers/automatic-headway-control-automatic-vehicle-spacing-system-700086</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>246</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

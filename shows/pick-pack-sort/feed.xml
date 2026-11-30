@@ -398,13 +398,18 @@ Original source: https://patents.google.com/patent/US3502195A/en</description>
 </item>
 <item>
 <title>The mail sorter that read handwritten numbers</title>
-<description>July 5, 1970: Two engineers describe a Japanese mail sorter that reads handwritten postal codes rather than full addresses, and explain how it handles uncertain readings.</description>
+<description>A July 5, 1970 article in the Japan Society of Mechanical Engineers’ journal describes machinery for automating postal work. One part of that story is a sorter designed to read handwritten numbers. Reading the marking is a separate task from orienting an envelope, applying a postmark or sending it to the correct lane.
+
+The episode looks at what the sorter needs from the information written on a piece of mail. A number can give a routing decision only if the machine first recognizes it reliably enough. The article places that recognition step among other stages of postal processing. It does not show that every style of handwriting could be read or that sorting no longer needed people.
+
+Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076136/_pdf/-char/ja</link>
 <guid isPermaLink="false">6425ca2f-c678-caf7-c6dd-726324e27538</guid>
 <pubDate>Sun, 05 Jul 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/6425ca2f-c678-caf7-c6dd-726324e27538-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/6425ca2f-c678-caf7-c6dd-726324e27538.mp3" length="2178237" type="audio/mpeg"/>
 </item>
 <item>

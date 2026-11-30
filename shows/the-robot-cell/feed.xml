@@ -585,18 +585,27 @@ Original source: https://www.hitachihyoron.com/jp/pdf/1970/07/1970_07_03.pdf</de
 </item>
 <item>
 <title>Why a yarn winder needs more than one speed</title>
-<description>March 25, 1970: A published engineering report explains why a yarn winder uses separate motors to draw the thread, move the guide, and drive the spool.</description>
+<description>A March 25, 1970 Hitachi Review article discusses controlling the speed of alternating-current motors and includes a yarn take-up machine. The example follows several parts of the process: drawing the yarn onward, moving a guide so the yarn is laid across a bobbin, and turning the package as it grows. The article describes separate drives for different parts of the machine.
+
+The episode looks at why one speed setting cannot describe every movement in that job. The winding motion and the guide motion have distinct purposes and must be coordinated to build the package. The report discusses a design and its controls, not output from every mill using the same machinery.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>244</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www.hitachihyoron.com/jp/pdf/1970/03/1970_03_13.pdf</link>
 <guid isPermaLink="false">9123a9e3-7b17-d19e-188e-7848bd6759bd</guid>
 <pubDate>Wed, 25 Mar 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/9123a9e3-7b17-d19e-188e-7848bd6759bd-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9123a9e3-7b17-d19e-188e-7848bd6759bd.mp3" length="1954002" type="audio/mpeg"/>
 </item>
 <item>
 <title>On an automated car door line, welding is only part of the work</title>
-<description>May 5, 1970: A Japanese engineering article uses an automated car door welding line to show how fixtures, transport and part flow interact. Its stated capacity is specific to the example.</description>
+<description>An article in the May 5, 1970 issue of the Japan Society of Mechanical Engineers’ journal reviews welding equipment as manufacturers turned to more automation. It discusses resistance spot welding for thin sheet products such as car bodies. The vehicle body comes together from many individual stamped pieces, not from one operation at a single tool.
+
+The episode follows the work around the weld on a car-door line. Parts have to reach the station in an arrangement the equipment can use, remain in position while the joints are made, and continue to the next operation. The article puts automatic welding into that production context rather than showing that welding was the only operation that mattered.
+
+Original source: https://doi.org/10.1299/jsmemag.73.616_727</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>274</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -618,11 +627,16 @@ Original source: https://patents.google.com/patent/US3530273A/en</description>
 <link>https://patents.google.com/patent/US3530273A/en</link>
 <guid isPermaLink="false">9f1c487a-81e0-d64b-cf46-315d30c07114</guid>
 <pubDate>Tue, 22 Sep 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/9f1c487a-81e0-d64b-cf46-315d30c07114-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9f1c487a-81e0-d64b-cf46-315d30c07114.mp3" length="2041355" type="audio/mpeg"/>
 </item>
 <item>
 <title>When the part is turned, can a factory robot tell?</title>
-<description>January 5, 1970: Masakazu Ejiri describes the limits of fixed-motion factory robots and why industrial vision and object recognition matter for handling, inspection and assembly.</description>
+<description>A January 5, 1970 engineering article examines object recognition for industrial robots. It distinguishes recognizing a piece’s shape from finding its position and orientation. A part can be the same part after it turns, while moving the gripper along the old path can still be wrong.
+
+The episode follows the decision between repeating a movement that worked before and deciding where to act based on what the machine sees now. The article discusses examples such as inspecting metal or finding the orientation of components for assembly. It describes a research problem and proposed uses, not proof that a system could identify every kind of part under all lighting or viewing conditions.
+
+Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ00003075416/_article/-char/ja/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>258</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

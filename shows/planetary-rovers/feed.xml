@@ -75,7 +75,11 @@ Original source: https://ntrs.nasa.gov/citations/19720007017</description>
 </item>
 <item>
 <title>A rover instrument proposal asks how old a rock is</title>
-<description>July 24, 2015: A new presentation describes a proposed instrument for estimating rock ages on a future planetary mission. Laboratory comparisons are not evidence of a deployed instrument.</description>
+<description>A presentation archived by NASA and dated July 24, 2015 describes KArLE, a proposed instrument for estimating the ages of rocks during robotic planetary missions. The idea was to make measurements relevant to potassium-argon dating where the rock is found, rather than assuming the sample could be returned to a laboratory on Earth.
+
+The episode distinguishes measuring a property of a rock from deciding what age that measurement represents. The authors discuss measurement resolution and the need to test assumptions about the sample before interpreting a result. This was a proposal and a report on instrument development, not an announcement that a rover had already used the instrument on another planet.
+
+Original source: https://ntrs.nasa.gov/citations/20150015513</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>283</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -114,17 +118,23 @@ Original source: https://ntrs.nasa.gov/citations/19720004516</description>
 <link>https://ntrs.nasa.gov/citations/19720004516</link>
 <guid isPermaLink="false">0659d1ba-e79a-c372-4c06-c2468e50aa83</guid>
 <pubDate>Thu, 09 Sep 1971 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/0659d1ba-e79a-c372-4c06-c2468e50aa83-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0659d1ba-e79a-c372-4c06-c2468e50aa83.mp3" length="2019830" type="audio/mpeg"/>
 </item>
 <item>
 <title>Mapping hazards for a lunar rover</title>
-<description>March 23, 1970: A dated study maps potential surface hazards for a proposed lunar rover using observations of one area. The study does not demonstrate a completed lunar route.</description>
+<description>A March 23, 1970 contractor report archived by NASA considers maneuvering a lunar rover that could be operated in more than one mode. Its archive summary describes digital maps of hazards to movement. The purpose was not only to picture the terrain but to represent features that could matter to the decision about how to drive across it.
+
+The episode follows the difference between recording where the land changes and deciding which of those changes might prevent a rover from moving as planned. A hazard map is one input to that judgment. The record identifies a study and its mapping work, not a report that the same maps guided an Apollo crew on a completed traverse.
+
+Original source: https://ntrs.nasa.gov/citations/19700028123</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>256</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://ntrs.nasa.gov/citations/19700028123</link>
 <guid isPermaLink="false">cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2</guid>
 <pubDate>Mon, 23 Mar 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cc1bc5dd-d39f-0bc6-7841-ca24a7be4eb2.mp3" length="2046162" type="audio/mpeg"/>
 </item>
 <item>
@@ -140,6 +150,7 @@ Original source: https://ntrs.nasa.gov/citations/19700026210</description>
 <link>https://ntrs.nasa.gov/citations/19700026210</link>
 <guid isPermaLink="false">69d06445-79a7-8fcf-fb45-1b45e23f52d3</guid>
 <pubDate>Tue, 20 Jan 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/69d06445-79a7-8fcf-fb45-1b45e23f52d3-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/69d06445-79a7-8fcf-fb45-1b45e23f52d3.mp3" length="2077927" type="audio/mpeg"/>
 </item>
 <item>
@@ -155,6 +166,7 @@ Original source: https://ntrs.nasa.gov/citations/19700012131</description>
 <link>https://ntrs.nasa.gov/citations/19700012131</link>
 <guid isPermaLink="false">bae70984-5248-f56f-367a-87e032e24131</guid>
 <pubDate>Thu, 15 Jan 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/bae70984-5248-f56f-367a-87e032e24131-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bae70984-5248-f56f-367a-87e032e24131.mp3" length="2069567" type="audio/mpeg"/>
 </item>
 </channel>

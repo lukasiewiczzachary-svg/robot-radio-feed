@@ -106,7 +106,11 @@ Original source: https://www.hitachihyoron.com/jp/pdf/1970/06/1970_06_16.pdf</de
 </item>
 <item>
 <title>A screen between the computer and the crew</title>
-<description>August 25, 1970: A published process-display design shows how a steel mill crew could read information from a central computer and send information back. It does not establish measured staffing or safety outcomes.</description>
+<description>The August 25, 1970 issue of Hitachi Review describes the H-7830 process display, a screen that could show text, diagrams and trends using information from a computer or a keyboard. The paper uses a steel-production example to show how a screen might connect people at different operating desks with information that was becoming harder to fit on fixed panels.
+
+The episode looks at that display as part of the work. Showing a changing value to a crew is not the same as choosing the response for them. The design offered ways to present and exchange information, including modes for local and computer-connected work. It did not eliminate the people doing the monitoring.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/08/1970_08_01.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>264</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -128,6 +132,7 @@ Original source: https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-offic
 <link>https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-official-opening-of-tuas-port/</link>
 <guid isPermaLink="false">f8c038b5-722f-74eb-f151-4935afabe9b0</guid>
 <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/f8c038b5-722f-74eb-f151-4935afabe9b0-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3" length="2134978" type="audio/mpeg"/>
 </item>
 </channel>

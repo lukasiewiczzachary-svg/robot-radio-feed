@@ -283,24 +283,34 @@ Original source: https://www.spiralblue.space/news/spiral-blue-awarded-3-million
 </item>
 <item>
 <title>A magnetic switch that detects motion</title>
-<description>November 25, 1970: A published engineering report shows how a reed switch lets a machine detect that a moving part reached a particular position, without tracking its entire path.</description>
+<description>The November 25, 1970 issue of Hitachi Review considers using a reed switch with a permanent magnet. As a mechanism moves, the magnet changes the field at the switch. The contacts can close or reopen, converting motion into an electrical indication without having the moving component directly press a switch contact exposed to the surroundings.
+
+The episode follows the difference between detecting that something reached a point and tracking its entire movement. A keyboard is one of the uses discussed in the paper. The designers still had to consider when the contact changed state and how consistently it did so. The article reports characteristics of the switch and magnet arrangement, not a general motion-tracking solution.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>241</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_09.pdf</link>
 <guid isPermaLink="false">a989bd20-4166-c411-9526-6721e81ba87c</guid>
 <pubDate>Wed, 25 Nov 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/a989bd20-4166-c411-9526-6721e81ba87c-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a989bd20-4166-c411-9526-6721e81ba87c.mp3" length="1930805" type="audio/mpeg"/>
 </item>
 <item>
 <title>Reading a small difference in air pressure</title>
-<description>September 25, 1970: A published sensor design turns a small pressure difference into an electrical reading. Its tests show how response, zero drift, and tilt affect the measurement, not how a plant was controlled.</description>
+<description>The September 25, 1970 issue of Hitachi Review describes a transmitter for measuring small differences in air pressure. The engineers paired a synthetic rubber diaphragm with a displacement sensor whose strain gauge was sealed inside a metal bellows assembly. The diaphragm responds to the pressure difference, while the gauge turns its small movement into a signal.
+
+The episode follows why that small difference matters when controlling pressure in a furnace or measuring ventilation flow. The design avoids the liquid sealing arrangement used in some instruments of the period. The paper gives the design and the performance its authors reported, not a reason to assume every pressure application can use the same instrument.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>261</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <link>https://www.hitachihyoron.com/jp/pdf/1970/09/1970_09_01.pdf</link>
 <guid isPermaLink="false">54e8af10-c6ff-f4c8-f1e3-50b58bfe2972</guid>
 <pubDate>Fri, 25 Sep 1970 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/54e8af10-c6ff-f4c8-f1e3-50b58bfe2972.mp3" length="2089838" type="audio/mpeg"/>
 </item>
 <item>

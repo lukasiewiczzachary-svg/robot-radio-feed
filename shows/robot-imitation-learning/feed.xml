@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A robot arm learns by watching a human operator</title>
-<description>July 17, 1970: July 17, 1970: A newspaper reports a research arm observing a person arrange blocks and then taking over parts of that task. Medical applications are possibilities rather than demonstrated outcomes.</description>
+<description>The July 17, 1970 issue of the Rhode Island Jewish Herald reported on Amos Freedy’s research into an arm that could learn from a human operator. In the example described by the newspaper, Freedy used a joystick to move a manipulator and arrange blocks in a pattern. The arm and claw were connected to a computer as part of the research setup.
+
+The episode takes that demonstration as an early example of using a person’s movements as information for a machine. Arranging the particular blocks in a test is not the same as acquiring a general ability to imitate. The source is a contemporary account of the research and its demonstration, not a modern technical evaluation.
+
+Original source: https://www.rijha.org/wp-content/uploads/voiceandherald/1967/1970-7-17.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>265</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -133,7 +133,11 @@ Original source: https://ntrs.nasa.gov/citations/19700033701</description>
 </item>
 <item>
 <title>How a remote manipulator can send force back to the operator</title>
-<description>July 23, 1970: A patent disclosure shows how a remote operator might feel the load at the far end of a mechanical manipulator.</description>
+<description>A German patent published July 23, 1970 describes a remote manipulator that sends some of the force at the working end back to the operator’s control. A person can send movement commands to a distant mechanism; the proposal adds a return signal so the person has some indication of the force the mechanism is applying.
+
+The episode follows what that return path is meant to add to a remote task. Seeing that a tool has moved does not necessarily tell an operator what it touched or how hard it is pressing. Force feedback is a different kind of information from the picture. The patent describes a mechanism for conveying it, not a measured outcome for a particular job.
+
+Original source: https://patents.google.com/patent/DE2000013A1/de</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>296</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

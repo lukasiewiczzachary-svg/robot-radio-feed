@@ -129,11 +129,16 @@ Original source: https://ntrs.nasa.gov/citations/20150001646</description>
 <link>https://ntrs.nasa.gov/citations/20150001646</link>
 <guid isPermaLink="false">2b906d0b-4a28-936e-5f27-265a07fad69f</guid>
 <pubDate>Tue, 13 Jan 2015 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/2b906d0b-4a28-936e-5f27-265a07fad69f-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2b906d0b-4a28-936e-5f27-265a07fad69f.mp3" length="2192238" type="audio/mpeg"/>
 </item>
 <item>
 <title>A powered artificial arm needs both a command and a power source</title>
-<description>October 30, 1970: An original biomedical engineering review compares ways of powering and controlling artificial limbs and orthotic devices.</description>
+<description>An October 30, 1970 review looks at externally powered artificial arms and related devices. It distinguishes the energy source that moves a mechanism from the signal that tells it what to do. The author reviews myoelectric control based on muscle activity and compares different ways to supply power, while noting practical limits involving electrodes, size and weight.
+
+The episode follows that separation between control and movement. A motor can supply force, but it still needs a usable command and a way to respond to the person. The review describes work and limitations known at the time, not a recommendation for any particular prosthesis or person.
+
+Original source: https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>291</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Comparing two wavelengths in one sample</title>
-<description>November 25, 1970: An engineering report compares two colors of light through one sample. It distinguishes recording an optical difference from interpreting what it means.</description>
+<description>In the November 25, 1970 issue of Hitachi Review, engineers describe a spectrophotometer that can compare light at two wavelengths passing through the same sample. The paper contrasts that with an arrangement that uses the same wavelength on a sample and a separate reference. The difference or ratio between the two readings is useful when following small changes in a cloudy sample.
+
+The episode asks what counts as the reference in each setup. Light scattered by a sample can change what the detector sees, so two readings taken through the same material offer a different comparison. The report describes the design and test examples rather than a method that works unchanged for every sample.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_07.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>280</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -52,6 +56,7 @@ Original source: https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-o
 <link>https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917</link>
 <guid isPermaLink="false">36e7816b-cb06-91d0-2b0a-19110e874015</guid>
 <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/36e7816b-cb06-91d0-2b0a-19110e874015-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/36e7816b-cb06-91d0-2b0a-19110e874015.mp3" length="2089420" type="audio/mpeg"/>
 </item>
 </channel>

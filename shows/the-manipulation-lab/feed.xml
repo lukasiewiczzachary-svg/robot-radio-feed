@@ -14,7 +14,11 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A research robot reads the drawing and looks for the parts</title>
-<description>November 25, 1970: Hitachi announces a research prototype that interprets an assembly drawing, finds physical parts, and plans handling within a limited class of shapes. This is not factory deployment.</description>
+<description>The November 25, 1970 issue of Hitachi Review describes the company’s HIVIP Mk.1 research robot. One part of the system read an assembly drawing for information about the parts and how they fit. Another looked at physical pieces to identify which ones it needed and how they were positioned.
+
+The episode follows the gap between reading instructions and finding something to act on. A drawing can describe an assembly without showing the machine where its pieces have been left. The report presents a research system that was designed to connect those problems. It does not document a robot interpreting arbitrary drawings or assembling everything it saw.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/11/1970_11_00_news.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>276</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -36,6 +40,7 @@ Original source: https://ntrs.nasa.gov/citations/19720025542</description>
 <link>https://ntrs.nasa.gov/citations/19720025542</link>
 <guid isPermaLink="false">8751f942-243c-647f-2649-063ec8ee4bc7</guid>
 <pubDate>Fri, 15 Sep 1972 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/8751f942-243c-647f-2649-063ec8ee4bc7-cover.jpg"/>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8751f942-243c-647f-2649-063ec8ee4bc7.mp3" length="2168624" type="audio/mpeg"/>
 </item>
 <item>
@@ -86,7 +91,11 @@ Original source: https://patents.google.com/patent/US3543947A/en</description>
 </item>
 <item>
 <title>Teaching a computer-controlled hand to work by contact</title>
-<description>July 5, 1970: An original engineering paper describes practical experiments with a computer-controlled artificial hand and contact sensing.</description>
+<description>An article published July 5, 1970 describes computer control of an artificial hand and examines work that depends on what the tool touches. Its examples include bringing a pin to a hole and moving a crank. In each case the object or mechanism constrains where the hand can go after it makes contact.
+
+The episode compares telling the hand to reach a position with letting contact help determine its next motion. A fixed movement can be enough in free space and still be wrong when the tool meets another part. The article reports a research approach and practical examples, not a general claim that the hand could adapt to every assembly.
+
+Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ00003076129/_article/-char/ja/</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>394</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

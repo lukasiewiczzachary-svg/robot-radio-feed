@@ -37,7 +37,11 @@ Original source: https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024</descr
 </item>
 <item>
 <title>A computer follows the sequence while operators keep control</title>
-<description>December 25, 1970: An engineering report describes a power-station computer monitoring an operating sequence while human operators retain control. It does not establish a measured safety benefit.</description>
+<description>A December 25, 1970 Hitachi Review article describes a computer system that monitored startup and shutdown sequences at Kansai Electric Power’s Kainan station. The machine checked conditions, displayed steps and could alert staff to unexpected actions. Operators still carried out the controls that the process required.
+
+The episode follows why sequence monitoring and automatic operation are not the same job. A computer can help the crew keep track of which conditions have been met without taking over the decision or the physical action. The article describes the particular monitoring arrangement and its intended purpose, not present-day operating instructions.
+
+Original source: https://www.hitachihyoron.com/jp/pdf/1970/12/1970_12_03.pdf</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>263</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -48,7 +52,11 @@ Original source: https://www.nexcom.com.tw/news/Detail/nexcobot-irex-2024</descr
 </item>
 <item>
 <title>A crane failure report asks what changed before the break</title>
-<description>January 5, 1970: An engineering journal examines fracture evidence from a crane support connection and separates the observed break from the proposed explanation. Not a robot incident or safety advice.</description>
+<description>A January 5, 1970 paper in the Japan Society of Mechanical Engineers’ journal examines machinery failures from a materials and safety perspective. Its cases include the collapse of a crane. The paper uses examples to ask how investigators and manufacturers can learn from what preceded a failure rather than stopping at the fact that a part broke.
+
+The episode distinguishes the visible result from the conditions that an investigation has to reconstruct. Loads, design assumptions and the circumstances of use may matter, but none should be substituted for evidence about a particular event. The paper is a historical review of selected cases, not a replacement for inspecting or investigating current equipment.
+
+Original source: https://doi.org/10.1299/jsmemag.73.612_67</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
