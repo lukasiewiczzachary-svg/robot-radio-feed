@@ -951,6 +951,37 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "tu-wien-robotics",
+    "show_name": "TU Wien Robotics Report",
+    "key": "why-tu-wien-wants-a-robot-to-measure-materials-2026-09-03",
+    "lang": "en",
+    "title": "Why TU Wien Wants a Robot to Measure Materials",
+    "description": "On September 3, 2026, TU Wien announced that Jiří Pavelec at its Institute of Applied Physics received a European Research Council Starting Grant for RoboCat. TU Wien Robotics Report examines why a proposed laboratory robot would collect experimental measurements for computer-assisted catalyst research, why those measurements need to remain comparable, and what the university had not yet demonstrated.",
+    "original": "2026-09-03",
+    "published": "2026-09-03",
+    "source": "https://www.tuwien.at/en/all-news?cHash=30b5741954d3cb2ef4156f41b7ffe9f9&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=214615",
+    "paragraphs": [
+      "On September 3, 2026, TU Wien announced a research plan that turns the order of a familiar robotics story around. Jiří Pavelec, a senior scientist at the university’s Institute of Applied Physics, wants to build a laboratory robot for a project called RoboCat. Rather than asking a machine to pick a promising material, he wants it to help collect measurements that a computer can use to make better-informed comparisons. The European Research Council awarded him a Starting Grant for the project. The announcement describes a funded effort to build the system, not a robot already at work.",
+      "The proposed work starts with a gap in the data available to the people designing catalysts. Computer calculations help narrow down possibilities, but they cannot by themselves show that a particular predicted value is accurate. TU Wien’s report distinguishes calculated entries from measurements on real samples. When a model depends heavily on the accuracy of an entry, a number that looks precise on screen can still point the search in the wrong direction. More computing power does not resolve that uncertainty by itself.",
+      "The Institute of Applied Physics already has experience making carefully controlled laboratory measurements. The problem, as TU Wien describes it, is the time those measurements take. RoboCat would try to automate enough of the repeated work to gather a much larger collection of experimental results. The important comparison is not a person against a robot in a single task. It is whether the laboratory can increase the number of measurements it can compare without making those comparisons less reliable.",
+      "That gives the grant two different jobs. One is to turn a research plan into working laboratory equipment. The other is to show that its results are still useful for scientific comparison when the process is repeated at a larger scale. A planned increase in capacity is not a measurement of actual performance. The university did not report a finished robot, a demonstrated rate of measurement, an operating deployment, or a catalyst found by the proposed robot.",
+      "What makes the announcement worth following is the choice of bottleneck. Pavelec is starting with the evidence a computer would need, not with a promise that a new search program will find an answer. If the project moves forward as planned, one useful question will be whether results collected at higher volume can be checked against measurements the lab already trusts. That is a more concrete question than asking whether RoboCat will make a discovery, and it is one the September announcement leaves open."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/61869d70-84ff-3333-0f66-df0e6804dcae.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/tu-wien-robotics/feed.xml",
+      "duration": 326.566
+    },
+    "sources": [
+      {
+        "title": "A Robot Teaching Computers to Find Better Catalysts",
+        "url": "https://www.tuwien.at/en/all-news?cHash=30b5741954d3cb2ef4156f41b7ffe9f9&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=214615",
+        "published": "2026-09-03"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "where-the-pull-reaches-the-grip-2025-12-01",
