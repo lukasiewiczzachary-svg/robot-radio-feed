@@ -1647,6 +1647,30 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "the-little-robot-that-folded-itself-2012-11-30",
+    "lang": "en",
+    "title": "The Little Robot That Folded Itself",
+    "description": "On November 30, 2012, MIT News reported that Neil Gershenfeld, Ara Knaian, and Kenneth Cheung at MIT’s Center for Bits and Atoms had developed the milli-motein, a centimeter-scale self-folding robot chain. Electropermanent motors let its linked joints hold their position without continuous power. This episode separates what the four-link prototype tested from what remained a theoretical possibility.",
+    "original": "2012-11-30",
+    "published": "2012-11-30",
+    "source": "https://news.mit.edu/2012/reconfigurable-robots-turn-into-anything-1130",
+    "paragraphs": [
+      "On November 30, 2012, MIT News described a small robot that changes shape by folding the connected links of its own body. The prototype, called the milli-motein, resembles a short chain of metal rings and strips. A photograph published with the report shows four segments, each on a one-centimeter module pitch. That small piece of hardware is the result on the bench. The much bigger idea is to make a long strip of jointed material that can take on different forms under computer control.",
+      "Start with the decision to make the pieces stay together. If a robot is made from loose modules, each piece needs some way to get into the right place and connect to a neighbor. The links in a chain already have neighbors. The machine does not begin by searching a workspace for parts and it does not have to create a new connection every time it bends. In the MIT team's view, a continuous strip could also simplify how power and control signals reach its joints. Those are reasons for choosing a chain, not evidence that designing or controlling the whole machine has already become easy.",
+      "The name borrows an idea from proteins: a sequence whose links start in a line can end up as a three-dimensional object. The resemblance is a way of thinking about the shape, not about how the prototype is made. The robot in the report changes the orientation of metal links using miniature motors. A short strip can show how the links turn. It does not make every shape that the idea might eventually allow. The report also includes a computer simulation of folding, which is separate from the physical prototype.",
+      "A small motor poses a problem even after it has finished moving. If the joint needs power just to maintain its position, holding a shape becomes an ongoing demand rather than a single action. MIT describes an electropermanent motor that needs electricity when its magnetic state changes, but not simply to remain in either state. In the miniature assembly, permanent magnets and electromagnets act on a steel ring. The arrangement allows the joint to hold its position with the power switched off. It does not mean the robot operates without electricity or runs for a measured number of hours on a battery. The distinction is between changing a position and staying there.",
+      "That is an especially useful distinction when thinking about a chain of many joints. Suppose a few links have already taken their intended positions and the others still have to move. A joint that can keep its position without continuous power does not have to draw electricity just to stay put while the rest of the chain changes. This illustrates why the holding behavior matters. It does not establish how much energy a finished robot would use, or how well it would hold complex shapes with a weight attached.",
+      "The report also describes earlier mathematical work. The researchers showed that a sufficiently long string of identical units could be folded to reproduce a desired three-dimensional shape in their construction. They found practical ways of planning folding sequences, but did not establish a way to find the optimal sequence every time. A sequence is a separate problem from the target shape. It is one thing to name the end positions of the joints. It is another to decide which joint should move when, and whether more than one joint should move together.",
+      "That difference is visible in an everyday act like folding a strip of stiff card. Knowing where the folds should end up is not quite the same as knowing how to get there. One part of the strip can be in the way of another, and moving several parts together changes what the whole strip has to support at a given moment. The card is only an analogy. In the MIT account, the researchers discuss simultaneous joint movement as a way to distribute loads, not a demonstrated solution that works for every shape.",
+      "The line between a demonstration and a design ambition is useful here. The four-link chain shows an approach to building small, connected joints and leaving them in position without keeping a motor powered. The theory concerns a much longer chain, and the report presents other scales and possible uses as areas to explore. It offers no evidence of a robot changing into a functioning tool on demand or doing useful work on a shop floor. The immediate result is simpler: rather than building a separate body for each possible job, MIT is testing what happens when the body itself can change.",
+      "For The Manipulation Lab, that is the interesting reversal. A conventional machine may reshape something it picks up. Here the thing being shaped is the mechanism itself. The first demonstration does not settle how far that idea can go. It gives the researchers a small connected machine with which to ask the question."
+    ],
+    "audio": null
+  },
+  {
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "key": "naming-two-robots-one-bound-for-space-2012-11-29",
