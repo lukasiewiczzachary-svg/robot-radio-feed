@@ -1055,6 +1055,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/e4891050-df87-5ca8-c02e-ff7e6f639af3.mp3",
+     "audio_bytes": 2541443,
+     "audio_sha256": "e4891050df875ca8c02eff7e6f639af3e3f7ef4be5f0746cb277266cc7d5e10c",
+     "event_id": "orbit-workshop-a-work-pod-that-could-move-1987-11-30",
+     "guid": "e4891050-df87-5ca8-c02e-ff7e6f639af3",
+     "locale": "en-us",
+     "source_ids": [
+      "7d7c674723021b9f76e6803a258fd2ecdc320fc1642652c11cb882b302f5d635"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/19880005814"
+    },
+    {
      "audio": "audio/a392ce03-5285-2d9a-7fce-5e8c3f746f03.mp3",
      "audio_bytes": 3134736,
      "audio_sha256": "a392ce0352852d9a7fce5e8c3f746f032eb6f61f3151be274a1308a79d11153b",
