@@ -2202,6 +2202,19 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/71f67a89-f26b-342f-43d2-9c1109fea20b.mp3",
+     "audio_bytes": 9454697,
+     "audio_sha256": "71f67a89f26b342f43d29c1109fea20b009a80d8e8737d9c646eebfba86c45ae",
+     "event_id": "synthetic-worlds-the-terrain-that-shaped-a-robot-2020-11-30",
+     "guid": "71f67a89-f26b-342f-43d2-9c1109fea20b",
+     "locale": "en-us",
+     "source_ids": [
+      "1dc3b9c68f93a3e841d2113417c484fb696826da2a0bac0d0289a3bd0f17e982",
+      "3473a8cb47f63fa5c87b09ff4cc821d9bc5421a2c35a8b4a49ca5239702feaca"
+     ],
+     "source_url": "https://news.mit.edu/2020/computer-aided-robot-design-1130"
+    },
+    {
      "audio": "audio/091104c3-6d21-e2d1-5e93-4eacacac019c.mp3",
      "audio_bytes": 2178446,
      "audio_sha256": "091104c36d21e2d15e934eacacac019c061731019c0ad8558e6480fb54d3323c",

@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>The Terrain That Shaped a Robot</title>
+<description>Allan Zhao and colleagues at MIT tested whether changing the terrain in simulation could change what a promising robot looked like. Their RoboGrammar project tried bodies and movement together on level ground, ridges, steps, slippery surfaces, gaps and a model with obstacles. Earlier physical experiments by Hod Lipson and Jordan Pollack show why a design that can be built is not yet a design whose motion has been verified.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>1182</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://news.mit.edu/2020/computer-aided-robot-design-1130</link>
+<guid isPermaLink="false">71f67a89-f26b-342f-43d2-9c1109fea20b</guid>
+<pubDate>Mon, 30 Nov 2020 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/71f67a89-f26b-342f-43d2-9c1109fea20b-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/71f67a89-f26b-342f-43d2-9c1109fea20b.mp3" length="9454697" type="audio/mpeg"/>
+</item>
+<item>
 <title>A robot simulation makes its programmers question how to describe behavior</title>
 <description>A research report dated June 15, 1972 describes work on a robot computer problem-solving system. In addition to discussing results, it asks what a theory of behavioral organization would need to explain. A useful description has to say more than what the robot did in one particular example.
 
