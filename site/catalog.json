@@ -1231,6 +1231,43 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "when-a-robot-followed-rows-of-peppers-2024-12-02",
+    "lang": "en",
+    "title": "When a Robot Followed Rows of Peppers",
+    "description": "A December 2, 2024 field study by Weikang Han and colleagues compares planned route length, travel time and how close a robot came to its target between chili rows. Two earlier studies show why finding a row in a picture, staying near its center and reaching a target are three different tests.",
+    "original": "2024-12-02",
+    "published": "2024-12-02",
+    "source": "https://www.mdpi.com/2073-4395/14/12/2872",
+    "paragraphs": [
+      "On December 2, 2024, Weikang Han, Qihang Gu, Huaning Gu, Rui Xia, Yuan Gao, Zhenbao Zhou, Kangya Luo, Xipeng Fang and Yali Zhang published a study about guiding a wheeled robot through a chili field in Guangdong. Their August field experiments used narrow, sloping crop rows, where nearby plants could make it hard to determine which features were useful for locating the robot. The team evaluated four navigation schemes; its headline comparison was between the baseline and the combined approach. It did not test crop production or a full agricultural operation.",
+      "Across ten sets of comparison tests, the researchers reported average reductions of 0.58 meters in planned path length, 2.55 seconds in travel time, and 4.3 centimeters in offset from the target. Those figures are changes from the comparison approach, not absolute accuracies. A shorter planned route, a faster trip and a closer finish are distinct results. The tests did not establish how much of the change came from any one component, or what would happen in other fields.",
+      "In June 2024, a separate team in Italy reported a study that used generated crop images to train a system to distinguish planted rows from their surroundings. The researchers tested image recognition, ran simulated navigation trials, and then used a physical robot in crops including vineyards and orchards. Adding some labeled real photos helped, particularly for apple and pear trees. Lavender was harder, and the authors noted both the small plants and poorer collection conditions. In the physical trials, they estimated how far the vehicle was from the center between two rows during the trip. That was not the same measurement as the chili robot’s position relative to its final target.",
+      "A team including University of Lincoln researchers reported another distinction in the August 10, 2023 version of its paper. The group tested crop-row detection on real sugar beet images with different growing stages, lighting, curves, gaps and weed densities. The test of following the row took place in a simulation. Real field images made the recognition task concrete without turning the simulated drive into a field trial.",
+      "Taken together, the studies help distinguish recognizing a row from staying near its center and reaching a target. The chili experiment offers a measured comparison in one physical field. The earlier studies explain what different evidence can be collected before or during a drive, not which of the systems is best."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Design of Chili Field Navigation System Based on Multi-Sensor and Optimized TEB Algorithm",
+        "url": "https://www.mdpi.com/2073-4395/14/12/2872",
+        "published": "2024-12-02"
+      },
+      {
+        "title": "Enhancing visual autonomous navigation in row-based crops with effective synthetic data generation",
+        "url": "https://link.springer.com/article/10.1007/s11119-024-10157-6",
+        "published": "2024-06-11"
+      },
+      {
+        "title": "Deep learning-based Crop Row Detection for Infield Navigation of Agri-Robots (author manuscript v2)",
+        "url": "https://arxiv.org/abs/2209.04278v2",
+        "published": "2023-08-10"
+      }
+    ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-the-robots-position-changed-its-energy-use-2024-12-01",
