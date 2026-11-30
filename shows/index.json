@@ -540,6 +540,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/8cb31b5f-b5c6-7489-5f50-f215433db530.mp3",
+     "audio_bytes": 2548131,
+     "audio_sha256": "8cb31b5fb5c674895f50f215433db530ca67256dbddb1a2142f3a9ed3b4f2fff",
+     "event_id": "fleet-control-when-private-freight-became-a-subscription-2022-11-30",
+     "guid": "8cb31b5f-b5c6-7489-5f50-f215433db530",
+     "locale": "en-us",
+     "source_ids": [
+      "2b2bbe42de6ac357fa1950b5ad5250a1278dfaf5b1d1b5f3a9992474e38bf8e5"
+     ],
+     "source_url": "https://global.yamaha-motor.com/news/2022/1130/corporate.html"
+    },
+    {
      "audio": "audio/14f633d0-d492-6333-93d3-78344cf1dc4c.mp3",
      "audio_bytes": 2190776,
      "audio_sha256": "14f633d0d492633393d378344cf1dc4c4abcf4e983c625b7f2540f0ff738e168",
