@@ -2210,6 +2210,25 @@
    ],
    "title": "Synthetic Worlds"
   },
+  "texas-robotics": {
+   "feed": "shows/texas-robotics/feed.xml",
+   "items": [
+    {
+     "audio": "audio/d6f25b83-7f26-d176-dad5-f6021992cfa6.mp3",
+     "audio_bytes": 3205789,
+     "audio_sha256": "d6f25b837f26d176dad5f6021992cfa6401026695a3529f209e973ae602b29af",
+     "event_id": "texas-robotics-two-ways-to-automate-a-texas-warehouse-2024-07-10",
+     "guid": "d6f25b83-7f26-d176-dad5-f6021992cfa6",
+     "locale": "en-us",
+     "source_ids": [
+      "208e5088c6ecbe65490453e8ee7c8cb3d68dea98bc0943509fe080596dd7d8ef",
+      "7e47d4610a6771767f4b0cac5318e492c5d7a3811cabeb66dc89df0f574b2617"
+     ],
+     "source_url": "https://corporate.walmart.com/news/2024/07/10/walmarts-grocery-network-transformation-the-next-steps-on-our-supply-chain-modernization-journey"
+    }
+   ],
+   "title": "Texas Robotics Report"
+  },
   "the-automated-jobsite": {
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [

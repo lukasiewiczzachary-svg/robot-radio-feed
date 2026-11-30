@@ -1162,6 +1162,44 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "texas-robotics",
+    "show_name": "Texas Robotics Report",
+    "key": "two-ways-to-automate-a-texas-warehouse-2024-07-10",
+    "lang": "en",
+    "title": "Two Ways to Automate a Texas Warehouse",
+    "description": "In its July 10, 2024 grocery report, Walmart said a new automated center in Lancaster was ramping up. Its earlier report from Palestine described a completed retrofit in an existing East Texas distribution center. Texas Robotics Report compares the two facility designs, how they build store-ready pallets, and what Walmart's reports do and don't establish about the work.",
+    "original": "2024-07-10",
+    "published": "2024-07-10",
+    "source": "https://corporate.walmart.com/news/2024/07/10/walmarts-grocery-network-transformation-the-next-steps-on-our-supply-chain-modernization-journey",
+    "paragraphs": [
+      "On July 10, 2024, Walmart said its new automated grocery distribution center in Lancaster, Texas, was ramping up. Less than two years earlier, the company had reported finishing a robotics retrofit in Palestine in East Texas. Both projects changed how merchandise travels through a warehouse. They started from different places: Lancaster was a new building for perishable groceries, while Palestine was an existing regional distribution center.",
+      "For Lancaster, Walmart's July report describes a grocery system that inspects arriving cases and takes them off the pallets they came in on. Cases go into automated storage in a temperature-controlled environment and are retrieved when a particular store order is assembled. The company describes storage nearly 80 feet tall as part of its high-tech perishable-center model. Its report says the Lancaster site was ramping; it does not provide a separate site test of capacity or say it was already running at full volume.",
+      "The way a pallet is built matters as much downstream as the way a case goes into storage. Walmart says its perishable system groups the outbound cases by store department. Fragile items such as eggs or fruit go higher on the pallet rather than beneath heavier cases. The point is to send a load arranged for the people unloading it at the store, not just to get cases out of the warehouse quickly.",
+      "On October 26, 2022, Walmart reported completion of the retrofit at its 1.2-million-square-foot regional distribution center in Palestine. The company describes robotics, software and automation working together to sort, store, retrieve and palletize merchandise. The outbound result is organized by store and aisle. In this instance, Walmart was updating a building that had already been part of its East Texas distribution network for decades.",
+      "This is a useful contrast because a warehouse is more than its storage racks. A new perishable center can build temperature control and automated case handling into the same facility from the start. A retrofit has to fit new work into an existing building and distribution network. That describes the different starting conditions. Neither Walmart release lays out how equipment was installed while a site was running, or offers a side-by-side comparison of the two sites' costs or reliability.",
+      "The reports give a closer view of the jobs than the word automation does. Walmart identifies cell operators and maintenance technicians in its Palestine account. For its high-tech grocery facilities, it describes roles in operating equipment and monitoring or maintaining the system. Those examples show which kinds of work the company expected or identified at these facilities. They do not establish how many positions a particular site added, or whether a worker's experience at one building predicts what happened at another.",
+      "Walmart sees both projects as part of its national supply chain modernization. The Texas comparison is narrower. One East Texas facility had reached a retrofit milestone by October 2022. In North Texas, a new facility for perishables was still ramping up in July 2024. By that date, the public evidence was strong enough to describe the two designs and their intended handoff to stores. It was not strong enough to rank the sites by speed, safety or staffing, or to call the projects a rollout across the state."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d6f25b83-7f26-d176-dad5-f6021992cfa6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/texas-robotics/feed.xml",
+      "duration": 400.661
+    },
+    "sources": [
+      {
+        "title": "Walmart's Grocery Network Transformation: The Next Steps on Our Supply Chain Modernization Journey",
+        "url": "https://corporate.walmart.com/news/2024/07/10/walmarts-grocery-network-transformation-the-next-steps-on-our-supply-chain-modernization-journey",
+        "published": "2024-07-10"
+      },
+      {
+        "title": "Walmart Transforms Regional Distribution Center in Palestine, Texas into High-Tech Facility",
+        "url": "https://corporate.walmart.com/news/2022/10/26/walmart-transforms-regional-distribution-center-in-palestine-texas-into-high-tech-facility",
+        "published": "2022-10-26"
+      }
+    ]
+  },
+  {
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "two-arms-one-path-around-a-shelf-2023-11-30",
