@@ -2389,6 +2389,20 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/57a18ae1-bd41-e379-8122-4bade5749255.mp3",
+     "audio_bytes": 5028092,
+     "audio_sha256": "57a18ae1bd41e37981224bade57492556be620e025cd1ec9eb6f9385354186d6",
+     "event_id": "the-human-shift-when-workers-feared-automation-2020-11-30",
+     "guid": "57a18ae1-bd41-e379-8122-4bade5749255",
+     "locale": "en-us",
+     "source_ids": [
+      "4f264e1027d1a759048f23440dd60e0b5ca08a7e1fe697b253a7dd1f477798e5",
+      "b622f4998c6db3d81b4cce26e85c6c230bb76aff0b9695157618c7831b28b601",
+      "f956c322a115c22dca0377fcc1e3eecab94a606b4af9e2e11a2c9df1fa7dd6a2"
+     ],
+     "source_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0242929"
+    },
+    {
      "audio": "audio/009be74b-63e4-da39-065a-201a10365c15.mp3",
      "audio_bytes": 2722211,
      "audio_sha256": "009be74b63e4da39065a201a10365c15448cfa6bf0af647ea0caa5de14e6484f",
