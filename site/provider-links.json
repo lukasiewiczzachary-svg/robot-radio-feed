@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "shows": {
+    "robot-imitation-learning": {
+      "en-us": {
+        "title": "Robot Imitation Learning",
+        "links": {
+          "spotify": "https://open.spotify.com/show/10MUa6BzKvCOZGu5Lyi23w"
+        },
+        "episodes": {
+          "5e0f82b7-6343-c158-33fa-390c37611bfa": {
+            "title": "Teaching a Robot to Pour, Piece by Piece",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5pwatPQJQP50yzpDkewQ1N"
+            }
+          }
+        }
+      }
+    },
+    "synthetic-worlds": {
+      "en-us": {
+        "title": "Synthetic Worlds",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5BCgqPmexS4XSsGDeAWwxR"
+        },
+        "episodes": {
+          "02b23d16-9496-1c1c-e31e-38f285dae31b": {
+            "title": "When Remembering a Route in Order Helped",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4kbHQKbs3aTI0p6GZzqI77"
+            }
+          }
+        }
+      }
+    },
+    "ocean-instruments": {
+      "en-us": {
+        "title": "Ocean Instruments",
+        "links": {
+          "spotify": "https://open.spotify.com/show/3XKAgYP6DGcvILMX0SXE5a"
+        },
+        "episodes": {
+          "a25213cc-8fa9-200d-c5f0-88212c3eddec": {
+            "title": "When a Glider Measured a Spring Bloom",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1ZYA3973uxYs1s914k7WOi"
+            }
+          }
+        }
+      }
+    },
+    "subsea-infrastructure-robotics": {
+      "en-us": {
+        "title": "Subsea Infrastructure Robotics",
+        "links": {
+          "pocketcasts": "https://pocketcasts.com/podcast/subsea-infrastructure-robotics/20e23740-cd55-013f-5fec-0effd344c7f3"
+        },
+        "episodes": {
+          "543350a5-9cfe-5558-89a6-40d96da9becf": {
+            "title": "An upgrade helps a research robot work on the seafloor",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/subsea-infrastructure-robotics/20e23740-cd55-013f-5fec-0effd344c7f3/an-upgrade-helps-a-research-robot-work-on-the-seafloor/4d295ff0-eaa3-4372-873e-9f3e606b7f06"
+            }
+          }
+        }
+      }
+    }
+  }
+}
