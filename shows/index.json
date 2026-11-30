@@ -2073,6 +2073,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3",
+     "audio_bytes": 3237763,
+     "audio_sha256": "32b617b06bbdecc82ee6ae4344147fc5e2f67cadad420e076ca333955b7501ae",
+     "event_id": "sim-to-real-grasp-stability-from-touch-2022-11-30",
+     "guid": "32b617b0-6bbd-ecc8-2ee6-ae4344147fc5",
+     "locale": "en-us",
+     "source_ids": [
+      "057c12a15fbc5c710bd96dbe52f0a90ab45688a64f2eaf846dfcd6c20d24cde2"
+     ],
+     "source_url": "https://www.cs.cmu.edu/news/2022/sim-to-real-transfer"
+    },
+    {
      "audio": "audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3",
      "audio_bytes": 3301084,
      "audio_sha256": "e618616a9fa796dec5da5078e6e7d9c173d4666287a53ee28f6fc1819783bf88",

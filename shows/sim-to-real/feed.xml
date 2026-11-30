@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg</url><title>Sim to Real</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Grasp Stability From Touch</title>
+<description>Carnegie Mellon University's School of Computer Science highlighted a Robotics Institute study on November 30, 2022. Wenzhen Yuan and colleagues combined vision-based tactile sensing, robot dynamics and contact physics, then transferred a grasp stability model from simulation to physical testing. Carnegie Mellon reported 90.7 percent accuracy within the evaluation. The team had presented the work in Kyoto in October.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>405</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.cs.cmu.edu/news/2022/sim-to-real-transfer</link>
+<guid isPermaLink="false">32b617b0-6bbd-ecc8-2ee6-ae4344147fc5</guid>
+<pubDate>Wed, 30 Nov 2022 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3" length="3237763" type="audio/mpeg"/>
+</item>
+<item>
 <title>Why a robot practices in a copy of the room it will work in</title>
 <description>On July 31, 2024, MIT reported on RialTo, a research system that made a digital version of a physical workspace and used it to practise robot tasks. Human demonstrations supplied initial examples. The researchers then trained and tested the resulting behaviour in simulation and checked how it performed on a physical robot in the workspace.
 
