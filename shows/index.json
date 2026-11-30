@@ -864,6 +864,20 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/7a0e63f5-0bd6-78dd-6787-8799525ecbd0.mp3",
+     "audio_bytes": 6541313,
+     "audio_sha256": "7a0e63f50bd678dd67878799525ecbd0c1c3c535f95d14294d039c8e86cba76b",
+     "event_id": "machine-senses-when-contact-had-three-directions-2023-11-30",
+     "guid": "7a0e63f5-0bd6-78dd-6787-8799525ecbd0",
+     "locale": "en-us",
+     "source_ids": [
+      "688de807fc8a0fd0dcde5aaacf0e3a3d7dee30265195098a0d90a64f3394fd6e",
+      "a029821d2abf9e6c46178bb8db6e006c95d2eb4c80370d91164c933d10390571",
+      "c7b109afb9d42d31d7febd43827c8a8a15cf0dde18b90ef6a71bbe8cde4b6514"
+     ],
+     "source_url": "https://www.mdpi.com/1424-8220/23/23/9521"
+    },
+    {
      "audio": "audio/9460e8fb-dcef-c078-d4df-6863795b71f0.mp3",
      "audio_bytes": 2460777,
      "audio_sha256": "9460e8fbdcefc078d4df6863795b71f049a7bfa3bbe66717b784fa71695fd66d",
