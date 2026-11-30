@@ -1343,6 +1343,28 @@
     ]
   },
   {
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "grasp-stability-from-touch-2022-11-30",
+    "lang": "en",
+    "title": "Grasp Stability From Touch",
+    "description": "Carnegie Mellon University's School of Computer Science highlighted a Robotics Institute study on November 30, 2022. Wenzhen Yuan and colleagues combined vision-based tactile sensing, robot dynamics and contact physics, then transferred a grasp stability model from simulation to physical testing. Carnegie Mellon reported 90.7 percent accuracy within the evaluation. The team had presented the work in Kyoto in October.",
+    "original": "2022-11-30",
+    "published": "2022-11-30",
+    "source": "https://www.cs.cmu.edu/news/2022/sim-to-real-transfer",
+    "audio": null,
+    "date_policy": "editorial-date-v1",
+    "paragraphs": [
+      "A robot arm closes its fingers around an object. Will the grip hold, or will the object slip free a moment later? That question, deceptively simple to a human hand, is difficult for a machine to answer reliably, especially when the robot has only learned from simulated practice rather than real contact. A research highlight published by Carnegie Mellon University's School of Computer Science on November 30, 2022, describes work from the university's Robotics Institute aimed at closing that gap.",
+      "The approach combines three elements that are usually treated separately: the physics of how a robot arm and gripper move, a vision-based form of tactile sensing that reads contact through optical means rather than traditional pressure sensors, and models of the contact forces themselves. By training a grasp stability estimator on all three together inside a simulated environment, the researchers built a system that could then be carried over to a physical robot without starting its learning from scratch.",
+      "That transfer step, often called sim to real, is one of the persistent obstacles in robot learning. A model tuned entirely on simulated physics can behave in unexpected ways once it meets real friction, real material softness, and real sensor noise. The crossing from training conditions to test conditions is where many promising simulated systems quietly fail. Addressing contact and dynamics jointly, rather than bolting a tactile signal onto a generic motion planner afterward, is the core modeling choice the highlight credits with easing that crossing.",
+      "Carnegie Mellon reports that the resulting model reached 90.7 percent accuracy in its evaluation, assessed across objects of differing shapes and physical properties. It is worth being precise about what that figure measures. It is not a general claim that the robot succeeds at grasping nine times out of ten in ordinary use, and it is not a benchmark of task completion across robotics broadly. It is the accuracy of the model's predictions about grasp stability in the conditions the study examined, a narrower and more specific claim than a blanket grasping score.",
+      "The distinction matters because grasp stability and successful grasping are not the same thing. A model can be highly accurate at predicting whether a given grip will hold, which is what was measured here, while the broader pipeline of perceiving an object, planning a motion, and executing it remains a separate engineering problem. The research highlight frames the contribution as a step in estimating stability through combined contact, tactile, and dynamics modeling, not as a finished system for autonomous manipulation.",
+      "The paper, Grasp Stability Prediction With Sim-to-Real Transfer From Tactile Sensing, was presented in October at the 2022 International Conference on Intelligent Robots and Systems in Kyoto, Japan. The Carnegie Mellon team included RoboTouch Lab director Wenzhen Yuan and Robotics Institute doctoral students Zilin Si and Arpit Agarwal. Their co-authors included Tsinghua University undergraduate Zirui Zhu and Meta research engineer Stuart Anderson. The highlight itself marks when Carnegie Mellon publicized the work rather than when the research began or when it was first presented.",
+      "The authors point to more complex manipulation tasks as a direction for future study, treating broader applications as an open opportunity rather than a demonstrated result. Nothing in the highlight describes a deployed system, and no further outcomes beyond the reported accuracy figure are claimed. For now, the result stands as a laboratory measurement of how well a jointly trained model can carry grasp stability judgments from simulation into physical testing, with harder manipulation problems left for later work."
+    ]
+  },
+  {
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "when-the-picker-and-robot-plan-together-2022-11-29",
