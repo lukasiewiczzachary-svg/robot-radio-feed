@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/cover.jpg</url><title>First Response Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When the Rescue Robot Warned Its Driver</title>
+<description>On November 30, 2014, Soichiro Suzuki, Satoshi Hasegawa and Masayuki Okugawa reported controlled trials with Scott I, a tracked rescue robot developed at Aichi Institute of Technology and Daiichi System Engineering. The machine warned its remote operator rather than taking over. How did ten operators respond with different camera views or a warning, and what happened when more caution meant turning back? Earlier Kenaf and Sinbad research helps explain the differences between a warning, shared control and sensing contact with the ground.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>504</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://link.springer.com/article/10.1186/s40648-014-0020-9</link>
+<guid isPermaLink="false">e82ab5c8-86f4-2005-01e1-591d258d0b8e</guid>
+<pubDate>Sun, 30 Nov 2014 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/first-response-robotics/e82ab5c8-86f4-2005-01e1-591d258d0b8e-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e82ab5c8-86f4-2005-01e1-591d258d0b8e.mp3" length="4028751" type="audio/mpeg"/>
+</item>
+<item>
 <title>Keeping track of aircraft in a simulated wildfire response</title>
 <description>NASA published March 25, 2025 about a field exercise using a portable airspace management system for wildland firefighting. The exercise used a simulated fire zone in California to test whether teams in different locations could keep track of aircraft and plan flights when visibility was limited.
 
