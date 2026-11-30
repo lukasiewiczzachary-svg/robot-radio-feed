@@ -1465,6 +1465,33 @@
     ]
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "when-a-dozer-operator-left-the-cab-2023-11-30",
+    "lang": "en",
+    "title": "When a Dozer Operator Could Leave the Cab",
+    "description": "On November 30, 2023, Liebherr described a crawler dozer driven from a separate workstation, not an autonomous machine. The Automated Jobsite looks at what changes when the operator no longer rides with the blade: the view, the sound, and the judgment the job still needs.",
+    "original": "2023-11-30",
+    "published": "2023-11-30",
+    "source": "https://www.liebherr.com/shared/media/corporate/news/news-2023/11/30/lwt/liebherr-press-release-remote-control-system.pdf",
+    "paragraphs": [
+      "A crawler dozer is usually driven from a seat on the machine. In a November 30, 2023 announcement from Telfs, Austria, construction equipment maker Liebherr described a different arrangement: the operator would still drive, but from a separate workstation. The proposal did not turn the dozer into an autonomous machine. It would move the person making decisions.",
+      "From a cab, the person looking across the work is in the same place as the blade, the tracks and the engine. The remote arrangement depends on views captured by cameras and sound relayed from the machine. Liebherr described several viewpoints and a main display. A camera can give the operator a view they could not get through a cab window, but each view has an edge. Seeing the surface immediately in front of a blade is not the same thing as knowing how the rest of the site is changing around it. The announcement did not measure that difference.",
+      "Liebherr also listed a person-detection system as an option. That was a feature the supplier described, not evidence that it could replace an operator’s judgment or prevent accidents in a particular workplace. The two claims are different: an equipment maker can say a feature is offered without establishing what happens when people use it on a busy site. The release did not report an independent evaluation of the feature or a comparison of injury rates, productivity or sustained performance.",
+      "The company distinguished work from a location at the jobsite from a future option for operation from farther away. It argued that a separate workstation could change how operators take over from one another because the seat would no longer travel with the machine. That is an example of how the location of a worker can change a job, not evidence of an actual customer rollout or of a faster shift change.",
+      "The announcement is about moving the operator without removing the operator. Its most useful question is what the person can still see and hear once their seat and the machine no longer occupy the same place. Liebherr described a way to send that information back to a workstation. It did not establish how well that arrangement would work across different jobsites."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Liebherr-Werk Telfs GmbH: Workplace of the Future: Liebherr Remote Control for Crawler Dozers, November 30, 2023",
+        "url": "https://www.liebherr.com/shared/media/corporate/news/news-2023/11/30/lwt/liebherr-press-release-remote-control-system.pdf",
+        "published": "2023-11-30"
+      }
+    ]
+  },
+  {
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "two-arms-one-path-around-a-shelf-2023-11-30",
