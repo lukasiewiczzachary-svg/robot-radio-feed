@@ -1367,6 +1367,48 @@
     ]
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "aerial-survey-robotics",
+    "show_name": "Aerial Survey Robotics",
+    "key": "reading-a-forest-road-from-above-2023-11-30",
+    "lang": "en",
+    "title": "Reading a Forest Road From Above",
+    "description": "On November 30, 2023, Joon-Kyu Park and Keun-Wang Lee reported how a drone laser survey became a set of cross sections and a three-dimensional view of a South Korean forest project. Aerial Survey Robotics compares their measurements with earlier field checks in California and network mapping in Spain, where a map could be mostly right about the roads it showed and still miss many of the roads on the ground.",
+    "original": "2023-11-30",
+    "published": "2023-11-30",
+    "source": "https://www.kais99.org/jkais/journal/Vol24No11/vol24no11p006.pdf",
+    "paragraphs": [
+      "A forest road does not look the same from a surveyor’s notebook, a photograph or a drawing that cuts across the hillside. A line in a network map says where a road runs. A road profile shows how it rises and falls. A cross section shows how the road sits between the slope above it and the slope below. Those are different descriptions of the same place, and they come with different ways of checking whether they are right.",
+      "On November 30, 2023, the Journal of the Korea Academia-Industrial Cooperation Society published a study by Joon-Kyu Park of Seoil University and Keun-Wang Lee of Chungwoon University. They used a drone-mounted laser scanner to survey a forested project area in Gyeonggi Province, South Korea. The paper joins two earlier studies from California and northern Spain in showing what airborne measurements can tell us about a forest road, depending on the question.",
+      "Park and Lee covered a project area roughly two kilometers by one. They produced a color point cloud: a set of individual three-dimensional measurements with color for visual context. From the points representing the ground, they drew a series of cross sections spaced 20 meters apart. They also generated a three-dimensional drawing for part of the site, which they compared with existing two-dimensional design drawings. This was an example of what the survey data could represent, not a report that a road had been completed or that construction went better because of the scan.",
+      "The researchers compared coordinates from the scan with coordinates independently measured at ten ground points using satellite navigation equipment. Table 2 reports the differences separately in northing, easting and height. That comparison tells readers how closely the two measurements agreed at the points checked. It does not certify the accuracy of every patch of ground between them. Nor does it show that the same drone would achieve the same agreement in any forest.",
+      "In April 2010, Russell White and colleagues at California Polytechnic State University published a different test in *Remote Sensing*. They compared a map made from airborne lidar with a field survey of the Little Creek haul road at Swanton Pacific Ranch, in California’s Santa Cruz Mountains. In the aerial photograph used for comparison, only 15 percent of the target road was directly visible. The laser-based terrain surface made more of its shape visible after returns from trees and other above-ground objects had been set aside.",
+      "The researchers compared the traced centerline, its length and its grades with the survey on the ground. For the target road, 95 percent of the mapped length lay within 1.5 meters of the surveyed centerline. The two estimates of total length differed by about 0.2 percent. Grades were compared across 125 segments; the average absolute difference in grade was 0.53 percentage points. An overall result like that can still hide particular stretches with larger differences. And although the team mapped other roads and trails, only the target road went through that same ground survey. This was validation on one road, not proof of equally accurate mapping everywhere.",
+      "Covadonga Prendes and colleagues asked a larger-scale question in *iForest* in July 2019: how much of an existing road network could be recovered from lower-density airborne lidar already available for a steep area in northern Spain? The team compared two methods against road centerlines collected in the field. In one method, the classification worked on individual image cells. In the other, it worked on groups of cells. These were both ways of interpreting captured spatial data, not different flights.",
+      "The field reference contained about 24 kilometers of forest roads. The researchers reported that the two approaches detected about 60 to 65 percent of the network, even though about 90 percent of what they detected represented real roads. Correctness asks whether a line drawn on the map is a road. Completeness asks whether the map includes the road lines present on the ground. A map can answer the first question well and still leave out a material part of the network. The researchers also observed better detection of wider roads and where vegetation did not obscure the road. Differences between the two methods on the tested quality measures were not statistically significant.",
+      "The three studies did not run a common competition. The Korean study compared selected locations and used the resulting surface to draw across a project area. The California study checked the shape of a target road that was already known. The Spanish team tried to recover a network from an existing regional survey, where a missing road was as important as a misplaced line.",
+      "Aerial mapping adds something that a photograph cannot always show: a measured idea of the ground beneath the trees. The useful result is not a universal accuracy number. It is a map or drawing suited to a specific question, with enough evidence to say which parts were checked and which remain uncertain."
+    ],
+    "audio": null,
+    "sources": [
+      {
+        "title": "Park and Lee, KAIS: Usability Evaluation of Laser Scanning Technology in Establishing Forest Geospatial Information for Forest Road Construction, November 30, 2023",
+        "url": "https://www.kais99.org/jkais/journal/Vol24No11/vol24no11p006.pdf",
+        "published": "2023-11-30"
+      },
+      {
+        "title": "Prendes and colleagues, iForest: Large scale semi-automatic detection of forest roads from low density LiDAR data on steep terrain in Northern Spain, July 5, 2019",
+        "url": "https://iforest.sisef.org/contents/?id=ifor2989-012",
+        "published": "2019-07-05"
+      },
+      {
+        "title": "White and colleagues, Remote Sensing: Forest Roads Mapped Using LiDAR in Steep Forested Terrain, April 15, 2010",
+        "url": "https://www.mdpi.com/2072-4292/2/4/1120",
+        "published": "2010-04-15"
+      }
+    ]
+  },
+  {
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "why-a-heavier-arm-changes-what-it-can-hold-2023-11-29",
