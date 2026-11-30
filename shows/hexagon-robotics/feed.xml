@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Hexagon Robotics Report</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/feed.xml</link>
+<description>Independent Robot Radio reporting on Hexagon Robotics' engineering, products and industrial programs; not affiliated with or endorsed by Hexagon, Volvo Cars or NVIDIA.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How AEON Moves Sensor Data</title>
+<description>Hexagon Robotics says it changed how AEON brings camera, depth and motion data from its head to its main computer. Its October 21, 2026 engineering article describes synchronized capture, an optical link and early processor measurements. Hexagon Robotics Report explains what changed and why those measurements do not establish how well the humanoid performs at work.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>316</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://robotics.hexagon.com/aeon-perception-capabilities-nvidia-holoscan/</link>
+<guid isPermaLink="false">e12e43c0-9107-57d8-4162-d658938581b7</guid>
+<pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/e12e43c0-9107-57d8-4162-d658938581b7-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e12e43c0-9107-57d8-4162-d658938581b7.mp3" length="2530367" type="audio/mpeg"/>
+<content:encoded><![CDATA[<p>Hexagon Robotics says it changed how AEON brings camera, depth and motion data from its head to its main computer. Its October 21, 2026 engineering article describes synchronized capture, an optical link and early processor measurements. Hexagon Robotics Report explains what changed and why those measurements do not establish how well the humanoid performs at work.</p><p>Source:</p><ul><li><a href="https://robotics.hexagon.com/aeon-perception-capabilities-nvidia-holoscan/">AEON is making another leap in perception capabilities with NVIDIA Holoscan</a></li></ul>]]></content:encoded>
+</item>
+</channel>
+</rss>

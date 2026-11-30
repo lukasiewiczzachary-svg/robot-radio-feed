@@ -566,6 +566,24 @@
    ],
    "title": "Fleet Control"
   },
+  "hexagon-robotics": {
+   "feed": "shows/hexagon-robotics/feed.xml",
+   "items": [
+    {
+     "audio": "audio/e12e43c0-9107-57d8-4162-d658938581b7.mp3",
+     "audio_bytes": 2530367,
+     "audio_sha256": "e12e43c0910757d84162d658938581b794c262b52bc99861916647440d73bf42",
+     "event_id": "hexagon-robotics-how-aeon-moves-sensor-data-2026-10-21",
+     "guid": "e12e43c0-9107-57d8-4162-d658938581b7",
+     "locale": "en-us",
+     "source_ids": [
+      "96812444971fa6d64afc28ed1ea5fe11aa97880905a3033c5022a8a9e46ff2cf"
+     ],
+     "source_url": "https://robotics.hexagon.com/aeon-perception-capabilities-nvidia-holoscan/"
+    }
+   ],
+   "title": "Hexagon Robotics Report"
+  },
   "hospital-rounds": {
    "feed": "shows/hospital-rounds/feed.xml",
    "items": [
