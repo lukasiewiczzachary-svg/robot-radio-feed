@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg</url><title>Inspection Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When Synthetic Images Trained a Weld Inspector</title>
+<description>A Sensors study trained a visual classifier on rendered weld images and tested it on real photos. Inspection Rounds explains what its precision and recall say about those images, why locating a flaw was harder, and what the results don’t tell us about weld strength or production use.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>398</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;identifier=oai%3Apubmedcentral.nih.gov%3A12693759&amp;metadataPrefix=pmc</link>
+<guid isPermaLink="false">eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a</guid>
+<pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a.mp3" length="3184683" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A Sensors study trained a visual classifier on rendered weld images and tested it on real photos. Inspection Rounds explains what its precision and recall say about those images, why locating a flaw was harder, and what the results don’t tell us about weld strength or production use.</p><p>Original sources:</p><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;identifier=oai:pubmedcentral.nih.gov:12693759&amp;metadataPrefix=pmc">Jonathan Zender, Stefan Maier, Alois Herkommer and Michael Layh: original Sensors article (December 1, 2025), publisher full-text deposit in NIH PubMed Central, DOI 10.3390/s25237301</a></li></ul>]]></content:encoded></item>
+<item>
 <title>What a weld image can and cannot show</title>
 <description>A November 25, 1970 paper in the Japan Society of Mechanical Engineers’ journal examines radiographic inspection of welded T-joints in fire-tube boilers. The researchers made test pieces using the same kind of joint and compared how it appeared under different imaging conditions. Different parts of the weld presented different thicknesses to the image, so one exposure did not necessarily make every region equally clear.
 

@@ -776,6 +776,18 @@
    "feed": "shows/inspection-rounds/feed.xml",
    "items": [
     {
+     "audio": "audio/eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a.mp3",
+     "audio_bytes": 3184683,
+     "audio_sha256": "eb0fc4f52cc3b46c00f24a4694e0123a29f9aaf8b0c3a8625d6281c639ee37e1",
+     "event_id": "inspection-rounds-when-synthetic-images-trained-a-weld-inspector-2025-12-01",
+     "guid": "eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a",
+     "locale": "en-us",
+     "source_ids": [
+      "c59a97e25102ac46ff091a5b8ac01d67b839031dc7e5dcd78c2deca10c388539"
+     ],
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A12693759&metadataPrefix=pmc"
+    },
+    {
      "audio": "audio/df806084-293d-52cb-78d1-3f2ac881613a.mp3",
      "audio_bytes": 2125783,
      "audio_sha256": "df806084293d52cb78d13f2ac881613ab425e732c72c0ecdebd9a33b708e0cd7",
