@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-a-digital-twin-checked-a-robots-work-2026-11-30",
+    "lang": "en",
+    "title": "When a Digital Twin Checked a Robot’s Work",
+    "description": "Auburn University and the Korea Institute of Industrial Technology tested a digital twin that checks whether a robot completed its task. The Robot Cell separates the improvement in simulation from what the researchers observed on a physical arm and what their local data checks established.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://eng.auburn.edu/news/2026/11/auburn-south-korean-researchers-advance-ai-powered-manufacturing-systems.html",
+    "paragraphs": [
+      "A robot can finish moving without finishing the job. In a November 30, 2026 report, Auburn University described work with the Korea Institute of Industrial Technology on a digital twin that checks a robot’s actual movements against what the task calls for. The model can return three verdicts: success, failure, or further evaluation needed. If an attempt fails, the robot can use that feedback to correct its movements.",
+      "The team reported its clearest improvement in simulation. With feedback from the model guiding corrections, task success rose from 82% to 99.5%. Tests on a physical arm showed close agreement between the machine and its digital counterpart, Auburn said, but the report does not give the physical arm a 99.5% task-success rate or specify the size of that agreement.",
+      "Auburn also reported no incorrect verification verdicts across 800 trials on the test robot under the conditions studied. The team considered circumstances such as communication delays, lost messages, interruptions and changing mechanical conditions. A correct verdict can identify a failed attempt, so the verification result does not mean every task succeeded. Nor does a run with no reported errors establish that the checker will always be right outside the test.",
+      "The group separately tested how the system exchanges information. Its interface implemented Asset Administration Shell 3.0, MTConnect 2.3 and OPC Unified Architecture. Auburn said the interface passed 22 local conformance checks and exchanged more than 1.34 million data values without loss during testing. Those checks are about exchanging information, not about whether the arm made the right move or how the interface would behave at a customer site.",
+      "The Korean institute contributed research in robot control and fault diagnosis. Auburn’s Interdisciplinary Center for Advanced Manufacturing Systems worked on the twin and verification, with associate professor Konstantinos Mykoniatis leading Auburn’s work. Auburn traced the partnership to a January 2025 workshop where Mykoniatis met Korea Institute of Industrial Technology researcher Kyungchan Jin. Its report says the collaboration had produced two accepted papers, without identifying or linking them.",
+      "The results make a distinction that matters in a robot cell: movement, a credible verdict about the work, and the exchange of data supporting that verdict are not the same thing. Auburn reported laboratory evidence for parts of that chain, not a production installation, a safety certification, or an assurance that the same results would hold on a factory line."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "verne-unveils-ardan-for-everyday-work-2026-11-30",
