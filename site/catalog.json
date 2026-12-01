@@ -3128,6 +3128,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "when-change-5-landed-on-the-moon-2020-12-01",
+    "lang": "en",
+    "title": "When Chang’e-5 Landed on the Moon",
+    "description": "China’s space agency announced on December 1, 2020, that Chang’e-5 had landed on the Moon and transmitted images. The agency’s earlier launch announcement explains why those pictures mattered and what they could not show: sample collection, return to Earth and laboratory work were still ahead at the time.",
+    "original": "2020-12-01",
+    "published": "2020-12-01",
+    "source": "https://www.cnsa.gov.cn/n6758823/n6758838/c6810683/content.html",
+    "paragraphs": [
+      "On December 1, 2020, the China National Space Administration announced that Chang’e-5 had landed on the Moon and sent back landing images. The agency published views taken during the approach and after touchdown. The photographs documented an arrival. They did not show that a sample had been collected or that any lunar material was on its way back to Earth.",
+      "Chang’e-5 was an uncrewed sample-return mission. The agency’s November 24 launch announcement described four parts with different jobs: an orbiter, a return capsule, a lander and a vehicle intended to leave the lunar surface. The component that touched down was a lander, not a rover sent to drive across the Moon. The immediate plan after landing was to check the spacecraft and begin work at the site, with about two days of surface work envisaged.",
+      "The scientific plan was to connect two kinds of evidence. At the landing site, researchers wanted information about the surrounding terrain and the geological setting of the material they hoped to collect. Back on Earth, they planned long-term laboratory study of the material’s structure, physical properties and composition. The agency wanted those measurements to help investigate the Moon’s origin and history. It was describing the research it hoped to do, not announcing findings on December 1. The November announcement named the National Astronomical Observatories of the Chinese Academy of Sciences as responsible for the ground science system, including receiving and managing the data and samples.",
+      "The landing images illustrate why the distinction matters. A camera can show researchers what surrounds the craft and preserve a record of the terrain. A returned sample would let a laboratory ask other questions, such as what the material is made of. The sample’s context would help researchers judge what an answer meant beyond that individual piece of rock or soil.",
+      "The two announcements mark separate milestones. The November release described a launch and the mission’s purpose. The December release reported a landing and pictures from the Moon. For China’s first attempt to bring back material from another celestial body, that was an important step, not the end of the work."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "an-industrial-wearable-earns-an-award-2020-12-01",
