@@ -873,6 +873,18 @@
    "feed": "shows/long-haul-autonomy/feed.xml",
    "items": [
     {
+     "audio": "audio/7920ca3b-74f9-11a8-6491-89e1377c4ebf.mp3",
+     "audio_bytes": 2514694,
+     "audio_sha256": "7920ca3b74f911a8649189e1377c4ebf7646246e4c5cb9cea91bf53dbc3b057d",
+     "event_id": "long-haul-autonomy-when-kodiak-published-its-trucking-safety-report-2026-12-01",
+     "guid": "7920ca3b-74f9-11a8-6491-89e1377c4ebf",
+     "locale": "en-us",
+     "source_ids": [
+      "0f2dd6d2a19052ce78943f84606c2d41a248c29c6976f2cec65a1746ff574ce2"
+     ],
+     "source_url": "https://kodiak.ai/news/2026-safety-self-assessment"
+    },
+    {
      "audio": "audio/c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383.mp3",
      "audio_bytes": 2800369,
      "audio_sha256": "c8fe37f5bfc3c4e3ef4a2fd55b4d53830cf2850435f745b6f8e5d67a24fe76aa",
