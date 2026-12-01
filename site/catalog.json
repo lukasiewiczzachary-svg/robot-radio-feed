@@ -1,6 +1,25 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "ifr-opens-its-global-robotics-award-2026-12-01",
+    "lang": "en",
+    "title": "IFR Opens Its Global Robotics Award",
+    "description": "The International Federation of Robotics opened applications for its 2027 Global Robotics Award. Robot Radio looks at what the federation says it will assess, who can apply, and when it plans to announce a winner. No finalist, winner or financing was announced.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://ifr.org/ifr-press-releases/news/ifr-launches-the-ifr-global-robotics-award-2027",
+    "paragraphs": [
+      "The International Federation of Robotics opened applications on December 1, 2026, for its 2027 Global Robotics Award. The trade federation says it will recognize a company whose robotics work delivers measurable benefits in practice. The call is open to startups and established companies worldwide, including robot manufacturers, system integrators, component suppliers and AI or software providers. Applications close January 31, 2027.",
+      "The federation lists five criteria: practical impact and value, deployment and maturity, innovation, the potential to scale or transfer a solution, and contribution to the wider robotics value chain. That makes the award about more than the design of a robot. The call includes the businesses that make components or software and those that put several parts of a system together. It names manufacturing, logistics, healthcare, sustainability and service robotics as possible areas, not as separate award categories.",
+      "Applicants must submit a PDF of up to five pages and may also provide a video of up to three minutes. The federation says it plans to invite three to five finalists to pitch online on April 19, 2027. It plans to announce and honor the winner at IFR Executive Night in Munich on June 21, on the eve of the automatica trade show.",
+      "What changed on December 1 was the opening of the application window. The notice did not identify finalists or a winner, announce financing or a cash prize, or independently verify any system’s performance. The published criteria describe what the federation says it will assess, not results a company has already demonstrated to the public."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-a-digital-twin-checked-a-robots-work-2026-11-30",
