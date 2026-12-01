@@ -2046,7 +2046,20 @@
   },
   "robot-radio": {
    "feed": "shows/robot-radio/feed.xml",
-   "items": [],
+   "items": [
+    {
+     "audio": "audio/2e94d1e8-4321-37e8-4ea3-4604b117e6a7.mp3",
+     "audio_bytes": 2745616,
+     "audio_sha256": "2e94d1e8432137e84ea34604b117e6a7aa8e14c995bfab85f474b792e12d66e6",
+     "event_id": "robot-radio-ifr-opens-its-global-robotics-award-2026-12-01",
+     "guid": "2e94d1e8-4321-37e8-4ea3-4604b117e6a7",
+     "locale": "en-us",
+     "source_ids": [
+      "dcd29a6298162c8fa3d30ed646f8d333e179e8397bedaf8a7f939ca3cc87a25c"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/ifr-launches-the-ifr-global-robotics-award-2027"
+    }
+   ],
    "title": "Robot Radio"
   },
   "robot-reinforcement-learning": {
