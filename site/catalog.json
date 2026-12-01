@@ -2928,6 +2928,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "when-webb-opened-its-solar-array-2021-12-25",
+    "lang": "en",
+    "title": "When Webb Opened Its Solar Array",
+    "description": "On December 25, 2021, NASA confirmed the James Webb Space Telescope’s solar array had opened and was supplying power. Launch reports and an earlier sunshield test show why that first milestone was distinct from making the observatory ready for science.",
+    "original": "2021-12-25",
+    "published": "2021-12-25",
+    "source": "https://science.nasa.gov/blogs/webb/2021/12/25/solar-array-deployed/",
+    "paragraphs": [
+      "NASA confirmed on December 25, 2021, that the James Webb Space Telescope had fully opened its solar array and was producing more power than it was using at that point. The array began to open about half an hour after launch. The bulletin from NASA’s Webb mission team was about one piece of equipment that had opened in space and the power that piece was supplying. The telescope itself was not yet ready to observe the sky.",
+      "Webb had lifted off on an Ariane 5 rocket from Europe’s Spaceport in French Guiana. NASA and the European Space Agency both reported the launch and separation. ESA said the mission operations center in Baltimore had confirmed that the solar array opened and that the spacecraft was in good condition. That confirmation mattered because a successful rocket launch and a spacecraft generating its own power are different observations. One does not stand in for the other.",
+      "The array was not the sunshield. The array provides electricity. The sunshield is designed to keep the observatory’s optics and science instruments away from heat and light that could interfere with its infrared work. NASA had reported a significant test of the shield on Earth in October 2019. The shield was opened with the telescope in place above it, so the test gave the team evidence about how those parts of the observatory worked together. That was a different piece of evidence from the array opening in space two years later.",
+      "Size made folding part of the mission design rather than a convenience. ESA explained that Webb had to travel folded to fit inside the rocket. NASA’s earlier ground-test account also described folding the shield back from its open shape to prepare it for flight. The packed form made launch possible; the open form was needed for the shield’s job. Neither agency said the shield had opened in space in its December 25 launch report.",
+      "Webb was a partnership among NASA, ESA and the Canadian Space Agency. The partners intended to use it to study infrared light, including light from early galaxies and from worlds around other stars. NASA expected a period of roughly six months before the first images, and ESA separately described the commissioning work as including turning on and testing instruments. Those were expectations in the launch reports, not achievements the agencies were announcing that day.",
+      "The December 25 evidence was specific: the observatory separated from the rocket, opened its solar array and had power from it. The hardware tests on Earth, the first confirmation in space and the later work of making a telescope ready for science each answered a different question. The first power report mattered without having to stand in for the rest of the mission."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "when-practice-had-a-partner-2021-12-02",
