@@ -2659,6 +2659,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "vertical-flight",
+    "show_name": "Vertical Flight",
+    "key": "when-a-robot-perched-like-a-bird-2021-12-01",
+    "lang": "en",
+    "title": "When a Robot Perched Like a Bird",
+    "description": "A Science Robotics study showed a bird-inspired prototype coming to rest on branches and recording temperature and humidity in an Oregon forest. Vertical Flight separates its controlled tests, pilot-flown demonstration and possible environmental use.",
+    "original": "2021-12-01",
+    "published": "2021-12-01",
+    "source": "https://pure.rug.nl/ws/files/809915800/scirobotics.abj7562.pdf",
+    "paragraphs": [
+      "On December 1, 2021, a paper in *Science Robotics* described a research robot that could land and rest on a tree branch. W. R. T. Roderick, M. R. Cutkosky and D. Lentink, with affiliations at Stanford University and the University of Groningen, took inspiration from birds. They focused on a problem a hovering aircraft does not have to solve: how to go from moving in the air to being supported by an uneven surface. Their prototype, called SNAG, was not presented as a working forest survey service.",
+      "In controlled laboratory tests, the researchers examined what happened at contact and as the robot came to rest. Some of the paper’s comparisons show how the motion resembled that of smaller birds, but the authors note that the robot and the birds differed substantially in mass. A resemblance in the sequence is not a claim that the robot behaved like a bird in every respect. The paper’s comparison of two bird-inspired foot arrangements found only small differences in the conditions tested. The authors do not treat perching alone as an explanation for the diversity of birds’ feet.",
+      "What counted as a successful landing depended on the particular experiment. For the foot comparison, reaching rest was enough under the study’s definition. The authors say two landings counted as successes even though the robot later fell. That distinction matters when reading the results: coming to rest and staying on a branch long enough for a separate task are different outcomes.",
+      "The researchers also flew the prototype under human control in an Oregon forest. The paper documents an actual landing on a branch from a fallen Douglas fir and a landing-to-takeoff sequence. It distinguishes those trials from illustrative photographs that show the robot placed on branches by hand. The paper separately illustrates that a perched instrument could record temperature and humidity. The figure showing those readings is from a hand-placed setup, not evidence that the same recorded landing-and-takeoff sequence produced them. The study did not establish that the prototype could find branches on its own, carry out routine monitoring across a forest, or reliably produce a long-term environmental record.",
+      "The work provided three different pieces of evidence: controlled comparisons of a prototype coming to rest, examples of it perching on a real branch, and an example of it collecting environmental readings. Each adds something the others cannot establish. None makes the research prototype a substitute for a bird or proof of everyday field operation."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "when-a-glider-measured-a-spring-bloom-2021-12-01",
