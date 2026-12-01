@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg</url><title>Orbit Workshop</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When Webb Opened Its Solar Array</title>
+<description>On December 25, 2021, NASA confirmed the James Webb Space Telescope’s solar array had opened and was supplying power. Launch reports and an earlier sunshield test show why that first milestone was distinct from making the observatory ready for science.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>335</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://science.nasa.gov/blogs/webb/2021/12/25/solar-array-deployed/</link>
+<guid isPermaLink="false">1afcac84-c131-575b-335e-0ad89fc1f724</guid>
+<pubDate>Tue, 01 Dec 2026 23:55:42 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/1afcac84-c131-575b-335e-0ad89fc1f724-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1afcac84-c131-575b-335e-0ad89fc1f724.mp3" length="2683758" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>On December 25, 2021, NASA confirmed the James Webb Space Telescope’s solar array had opened and was supplying power. Launch reports and an earlier sunshield test show why that first milestone was distinct from making the observatory ready for science.</p><p>Original sources:</p><ul><li><a href="https://science.nasa.gov/blogs/webb/2021/12/25/solar-array-deployed/">NASA Webb Mission Team · Solar Array Deployed · December 25, 2021</a></li><li><a href="https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds/">NASA · Webb launch and commissioning plans · December 25, 2021</a></li><li><a href="https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_liftoff_on_Ariane_5_to_unlock_secrets_of_the_Universe">European Space Agency · Webb launch and power confirmation · December 25, 2021</a></li><li><a href="https://www.nasa.gov/universe/nasas-james-webb-space-telescope-clears-critical-sunshield-deployment-testing/">NASA · Sunshield ground-test milestone · October 21, 2019</a></li></ul>]]></content:encoded></item>
+<item>
 <title>Learning to Drive a Robot on Delay</title>
 <description>How do you guide a robot when its picture arrives late? Orbit Workshop starts with a Johns Hopkins laboratory paper published December 1, 2021, then compares two earlier NASA and European Space Agency experiments that put the operator in orbit and the rover on Earth. The three studies separate what people could see, how hard they had to work, and what the robots actually completed.</description>
 <itunes:author>Robot Radio</itunes:author>

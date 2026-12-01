@@ -1250,6 +1250,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/1afcac84-c131-575b-335e-0ad89fc1f724.mp3",
+     "audio_bytes": 2683758,
+     "audio_sha256": "1afcac84c131575b335e0ad89fc1f7245ec66a3cee556839d81e3cbafd58534a",
+     "event_id": "orbit-workshop-when-webb-opened-its-solar-array-2021-12-25",
+     "guid": "1afcac84-c131-575b-335e-0ad89fc1f724",
+     "locale": "en-us",
+     "source_ids": [
+      "27b760920930290e503b87ac2086bb6ef1cf71804ecea0d728742a41f517aa13"
+     ],
+     "source_url": "https://science.nasa.gov/blogs/webb/2021/12/25/solar-array-deployed/"
+    },
+    {
      "audio": "audio/8be9362e-e1e7-0128-6aa7-c45fdf710f83.mp3",
      "audio_bytes": 3810994,
      "audio_sha256": "8be9362ee1e701286aa7c45fdf710f833a7b641d5d888601d7441dd4982189aa",
