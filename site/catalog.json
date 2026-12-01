@@ -167,6 +167,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "how-remote-demonstrations-became-robot-training-data-2026-11-30",
+    "lang": "en",
+    "title": "How Remote Demonstrations Became Robot Training Data",
+    "description": "Amazon Web Services reported a way to record human-led robot demonstrations in virtual reality and render new views of the same movements. Robot Imitation Learning explains why changing the lighting, background or viewpoint can add visual variety without giving a robot more behaviors to learn.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
+    "paragraphs": [
+      "A person can guide a robot through a task once. A camera can make that same motion look different every time. In a November 30, 2026, article for Amazon Web Services, Mona Fathollahi described how those two ideas could be separated to create training examples for robot imitation learning. The source shows how to record and redraw a demonstration. It does not show a robot learning the task independently.",
+      "In the example, a person moved a physical SO-101 leader arm to guide its simulated counterpart in virtual reality. The task was a simple pick and place. The record kept the robot’s state, the movements it was asked to make, the objects’ positions and the timing. The result was a record that could be replayed, not just footage of what the person saw. The workflow kept completed demonstrations that met its task-specific success condition. A failed attempt did not automatically become a training example.",
+      "Later, the recorded movement was used to make new images in Blender. Backgrounds, lighting, surface appearance, clutter and the camera view could change without altering the robot’s action or the timing of the episode. The article shows two views of the same work: one that takes in the workspace and one that moves with the robot’s gripper. These are different observations of an action, not records of two separately performed demonstrations.",
+      "That distinction matters when describing what a dataset contains. More views of one successful attempt can expose a learning system to more of the ways that attempt might look. They do not show different ways to solve the task, or how a demonstrator recovers after a mistake. The article described generating observations. It deferred packaging a training-ready dataset and testing a learned policy to follow-up work. Nothing in the report establishes that the example transferred to a physical robot or made it safer to operate."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "embraer-announces-brazilian-certification-for-automatic-takeoff-2026-11-30",
