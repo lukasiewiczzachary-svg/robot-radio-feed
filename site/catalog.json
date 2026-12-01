@@ -1195,6 +1195,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "when-yaskawa-and-softbank-proposed-a-physical-ai-partnership-2025-12-01",
+    "lang": "en",
+    "title": "When Yaskawa and SoftBank Proposed a Physical AI Partnership",
+    "description": "SoftBank Corp. and Yaskawa Electric signed a memorandum on physical AI and developed an office demonstration around retrieving a particular smartphone. The partners divided the task between building information and robot action, using a virtual building system rather than reporting a working office installation.",
+    "original": "2025-12-01",
+    "published": "2025-12-01",
+    "source": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251201_02/",
+    "paragraphs": [
+      "Two phones can look alike on an office shelf. Which one a robot is supposed to retrieve is a different question from whether it can reach the shelf. SoftBank Corp. and Yaskawa Electric Corporation used that distinction in a December 1, 2025 announcement about a signed memorandum of understanding on physical AI. The companies said they had developed an office use case. They planned to show it at Yaskawa Electric’s booth at the International Robot Exhibition, scheduled for December 3–6 at Tokyo Big Sight.",
+      "The proposed setup assigned different jobs to the building software and the robot. SoftBank said its vision-language model would turn information about the surroundings and the building into a task for the robot. Yaskawa Electric said it would supply the robot and a vision-language-action model that translated the task into physical action. The example was identifying and retrieving a particular smartphone. The announcement described a virtual building-management system made for the demonstration, not an integration with an occupied office’s existing system.",
+      "That distinction makes the shelf more than an object-recognition exercise. A camera might help identify a phone, but it cannot answer, by itself, why that phone is the one needed. A building record might help settle the question without showing whether the object is physically where the system expects it to be. The companies were proposing one way to bring those two kinds of information together. The shelf example did not establish that the same robot could move between unrelated office jobs or use the records of a different building.",
+      "The companies cited Japan’s labor shortages and the challenges of automating spaces with many people. Those were reasons for pursuing the project, not results of it. As of the announcement, it described a signed agreement, a specific scenario and a scheduled exhibition. It did not report a workplace installation, measured performance, a reduction in staffing needs or a demonstration that people could safely share a working space with the robot."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "inspection-rounds",
     "show_name": "Inspection Rounds",
     "key": "when-synthetic-images-trained-a-weld-inspector-2025-12-01",
