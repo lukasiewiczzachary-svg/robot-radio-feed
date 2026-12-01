@@ -1318,6 +1318,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "when-a-lander-rehearsed-on-earth-2024-12-03",
+    "lang": "en",
+    "title": "When a Lander Rehearsed on Earth",
+    "description": "NASA’s December 2024 report closed out lander autonomy research, not a mission. Synthetic Worlds compares an Illinois team’s physical sampling trials at the Jet Propulsion Laboratory with NASA Ames’s simulated fault tests, and asks what each rehearsal could actually prove.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/towards-autonomous-surface-missions-on-ocean-worlds/",
+    "paragraphs": [
+      "NASA’s December 3, 2024 report closed out a set of research projects on how a future robot might work on an icy moon when Earth cannot guide every move. It described two places to test those ideas: the physical Ocean Worlds Lander Autonomy Testbed at the Jet Propulsion Laboratory in Pasadena, and the virtual OceanWATERS facility at NASA Ames Research Center in Silicon Valley. NASA reported that all six funded teams used the virtual facility and three also used the physical one. No lander reached Europa in these tests.",
+      "The physical testbed turns one part of the problem into something a robot arm can actually do. An arm and camera face a workspace filled with materials chosen as stand-ins for part of an unfamiliar surface. The moving stand represents some of the motion a lander might experience at lower gravity. The arm moves, and a tool contacts real material. Earth’s gravity and the lab’s choice of material are still facts of the experiment.",
+      "A January 2024 AIAA paper led by Pranay Thangeda at the University of Illinois Urbana-Champaign examined what happened when a sampling method, developed on a simpler Illinois bench, met new test materials at the Jet Propulsion Laboratory. The researchers compared it with two baselines over three prepared terrain scenarios, giving each run five attempts. They measured collected mass. The adaptive method averaged 63.9 grams across the scenarios, compared with 22.0 for the non-adaptive method and 1.9 for the method that favored collecting the most material based on the shape of the ground. These results apply to the bench setup and the comparisons tested, not to a surface on another world.",
+      "The case illustrates why the shape of a promising patch and its suitability for sampling are different things. In a representative run shown in the paper, the adaptive method initially tried a part of the setup that yielded little. It then shifted to mounds in the scoopable material. The non-adaptive method also tried scoopable mounds, but the paper says it later made ineffective attempts elsewhere and could not change its approach in light of what it had observed. The example helps explain the mass comparison. It is not a record of how every run unfolded.",
+      "The separate July 29, 2024 public-distribution paper from NASA Ames, led by K. Michael Dalal, describes a virtual lander and a different kind of experiment. A software experiment can distinguish a simulated part failure from a failure to reach a goal. A modeled arm can fall short of its intended position without a broken component. The Ames researchers describe simple conditions the simulator can report and warn that subtle or intermittent faults, or a convincing explanation of their cause, would require more than those built-in checks. The planned communications model was not usable at the end of the project as described by the paper. Estimates of power used by communications or sample analysis should not be mistaken for simulations of those operations themselves.",
+      "A common set of software inputs and reports made it easier to bring similar autonomy work to the two facilities. The Ames paper describes a large overlap, not identical machines or identical facilities. A model can help researchers test what software does as its picture of the situation changes. A physical bench can show what happens when one tool meets one prepared material. NASA’s December report recorded progress on both kinds of rehearsal, without turning either into evidence that a lander could finish the same work far from Earth."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "when-curiositys-arm-stayed-put-2024-12-02",
