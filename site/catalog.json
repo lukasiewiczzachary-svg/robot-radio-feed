@@ -1,6 +1,26 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "when-serve-robots-talked-with-soccer-fans-2026-12-01",
+    "lang": "en",
+    "title": "When Serve Robots Talked With Soccer Fans",
+    "description": "Serve Robotics and NVIDIA reported on December 1, 2026, that small delivery robots greeted guests and played sports trivia at the home of the LA Galaxy. The limited field trial showed a different use for sidewalk robots, not a scheduled service or a measure of fan satisfaction.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "paragraphs": [
+      "Serve Robotics said its robots greeted guests and played sports trivia with fans before an event at Dignity Health Sports Park in Carson, California, home of the LA Galaxy. In reports published December 1, 2026, Serve and NVIDIA described the encounter as a field trial. The companies did not say the demonstration took place on the day they reported it.",
+      "For a company known for sidewalk delivery, the change was what the robot was there to do. In a delivery, the person is expecting something the robot is carrying. In this trial, the exchange itself was the point. Serve said fans talked with the robots. It gave a specific example of what the conversation involved: a sports trivia game, with a familiar subject and a limited task.",
+      "The trial involved Serve Robotics, NVIDIA, T-Mobile and Nokia, with venue owner and operator AEG. The partners were examining whether a robot could take part in a conversation in a live event setting. The company accounts describe a demonstration with guests. They do not establish that the robots answered general venue questions, displaced event staff or were installed as a regular service.",
+      "Sports trivia offers a useful distinction. It can show that people had a back-and-forth with a machine. It does not show what the machine would do with a question it was not prepared to answer. Asking for a score in a quiz is a different exchange from asking for directions, and the December reports made no claim about the robots providing directions. A record of the first interaction is not evidence for the second.",
+      "What happened in Carson was narrower than a rollout and more concrete than a concept. According to the companies, actual guests interacted with the robots during the trial. The reports did not offer a representative account of fan satisfaction or show that the experience would work the same way at another event. For Serve, the public demonstration was a test of a different role for a sidewalk robot, not proof that it was ready to become a regular part of a venue."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "ifr-opens-its-global-robotics-award-2026-12-01",
