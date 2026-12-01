@@ -259,6 +259,26 @@
     "audio": null
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "autonomous-delivery-vans",
+    "show_name": "Autonomous Delivery Vans",
+    "key": "brussels-began-testing-autonomous-delivery-vans-2026-11-30",
+    "lang": "en",
+    "title": "Brussels Began Testing Autonomous Delivery Vans",
+    "description": "Brussels began a twelve-month trial of two autonomous electric delivery vans. The city is testing how the vehicles might fit alongside cargo bikes for deliveries and waste collection. The announcement describes the launch and the questions officials want to answer, not results from a permanent service.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://anais-maes.prezly.com/bruxelles-lance-un-projet-pilote-de-camionnettes-autonomes-pour-la-logistique-urbaine",
+    "paragraphs": [
+      "On November 30, 2026, the office of Brussels mobility alderwoman Anaïs Maes announced the start of AutoLog, a City of Brussels pilot using two autonomous electric delivery vans. The partners planned to test the Neolix vehicles over twelve months in central Brussels. The pilot concerns local deliveries and waste collection. The city describes the vans as a possible addition to STALEM’s existing cargo-bike work, not as a replacement for it.",
+      "The announcement distinguishes the launch from the work still ahead. The partners presented both vans to reporters and showed a supervised drive on a public road. That was a demonstration at the launch, not evidence of a regular delivery service. An initial technical validation phase comes first. The cabinet said further testing would examine how the vehicles fare in ordinary traffic, with human oversight during the trial. It did not report results from those later tests.",
+      "There were also distinct decisions before the launch. Belgium’s federal mobility authority granted permission to operate the prototype vehicles in October, the cabinet reported. The Brussels-Capital Region and the City of Brussels gave their agreement in November after considering issues including public space, other road users and access for emergency services. These were approvals for the pilot, not findings that the vehicles were safer or ready for general use.",
+      "Each partner brings a different part of the project. Brussels mobility consultancy Espaces-Mobilités coordinates the project and the work with authorities. Neolix supplies the autonomous vehicles and technology. The Brussels nonprofit STALEM coordinates local logistics activity and already uses cargo bikes and trailers for deliveries and waste collection. The people organizing the work, the vehicle supplier and the authorities approving the trial are answering different questions.",
+      "The cabinet called the historic center a demanding setting because the streets are narrow, pedestrian activity is high and public space is limited. It set out questions about whether the pilot could help avoid some unnecessary trips and reduce congestion, emissions or noise. It also said it would involve residents, businesses and transport professionals. Those are aims and plans, not benefits the announcement measured. The test began with two vans and a defined period, not a decision to introduce the service permanently across Brussels."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "when-human-motion-becomes-training-data-2026-11-29",
