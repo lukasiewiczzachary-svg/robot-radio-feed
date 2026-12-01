@@ -2107,6 +2107,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/513b0ca9-6498-de1f-4a39-e9bb31dd48ef.mp3",
+     "audio_bytes": 2673936,
+     "audio_sha256": "513b0ca96498de1f4a39e9bb31dd48efb83ede87c5306878dff429ff4295c991",
+     "event_id": "robotics-capital-massrobotics-opens-applications-for-a-third-physical-ai-fellowship-2026-11-30",
+     "guid": "513b0ca9-6498-de1f-4a39-e9bb31dd48ef",
+     "locale": "en-us",
+     "source_ids": [
+      "0511de8bced9d45597d7af3321f2b964c8b9b94086e2e71ff81f46d7ccdc0e72"
+     ],
+     "source_url": "https://www.massrobotics.org/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia/"
+    },
+    {
      "audio": "audio/dba63acb-0c6c-9b31-dd57-e5a57d53c066.mp3",
      "audio_bytes": 2774665,
      "audio_sha256": "dba63acb0c6c9b31dd57e5a57d53c06671d1fcb6c3f802ce0dfc5031277c1b9b",
