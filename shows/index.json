@@ -1898,6 +1898,18 @@
    "feed": "shows/robot-foundation-models/feed.xml",
    "items": [
     {
+     "audio": "audio/cfbc9f9a-f428-a7df-3587-eecc49cb6687.mp3",
+     "audio_bytes": 3132856,
+     "audio_sha256": "cfbc9f9af428a7df3587eecc49cb668711bf5948e47d42f1580de63784a8fb7d",
+     "event_id": "robot-foundation-models-what-x-square-robots-shenzhen-hackathon-showed-2026-11-30",
+     "guid": "cfbc9f9a-f428-a7df-3587-eecc49cb6687",
+     "locale": "en-us",
+     "source_ids": [
+      "91e07a082b5e4c21b167502ce22b63df13d4626edf0bb539c8f01520ccd0fc6d"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/wall-api-1-0-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon-302952570.html"
+    },
+    {
      "audio": "audio/ae3455b9-059c-f805-3db8-932591ab6196.mp3",
      "audio_bytes": 3186772,
      "audio_sha256": "ae3455b9059cf8053db8932591ab61960b5cbe7147048f2a9d0c7c73e499a8b3",

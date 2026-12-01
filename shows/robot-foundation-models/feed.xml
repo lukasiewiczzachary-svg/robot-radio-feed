@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/cover.jpg</url><title>Robot Foundation Models</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>What X Square Robot’s Shenzhen Hackathon Showed</title>
+<description>X Square Robot reported that most Shenzhen hackathon finalists chose its foundation-model interface. Robot Foundation Models looks at what teams demonstrated, how the organizer described testing them, and why a choice made at an event is not a measure of model success.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>392</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.prnewswire.com/news-releases/wall-api-1-0-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon-302952570.html</link>
+<guid isPermaLink="false">cfbc9f9a-f428-a7df-3587-eecc49cb6687</guid>
+<pubDate>Tue, 01 Dec 2026 11:04:29 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/cfbc9f9a-f428-a7df-3587-eecc49cb6687-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cfbc9f9a-f428-a7df-3587-eecc49cb6687.mp3" length="3132856" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>X Square Robot reported that most Shenzhen hackathon finalists chose its foundation-model interface. Robot Foundation Models looks at what teams demonstrated, how the organizer described testing them, and why a choice made at an event is not a measure of model success.</p><p>Original sources:</p><ul><li><a href="https://www.prnewswire.com/news-releases/wall-api-1-0-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon-302952570.html">X Square Robot · Organizer’s Shenzhen hackathon report, distributed by PR Newswire · November 30, 2026</a></li></ul>]]></content:encoded></item>
+<item>
 <title>Two Models for Humanoid Robot Developers</title>
 <description>Two new models were the headline at EngineAI’s first Worldwide Developer Conference in Shenzhen. The company’s November 29 announcement describes one model for coordinating how a humanoid moves and handles objects, and a broader behaviour model that is supposed to carry actions from one robot to another. Those aims are related, but they are not the same. One asks how to connect a direction with a useful movement. The other asks how much of that movement is reusable when the machine or the situation changes. Whether either delivers on those ambitions depends on what developers can reproduce.
 
