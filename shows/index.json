@@ -2785,6 +2785,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/1f441d15-8e9e-1c0a-af9d-413112c7588a.mp3",
+     "audio_bytes": 2704029,
+     "audio_sha256": "1f441d158e9e1c0aaf9d413112c7588a03a2fe19e26c9190e039699d75b79797",
+     "event_id": "the-robot-cell-when-a-digital-twin-checked-a-robots-work-2026-11-30",
+     "guid": "1f441d15-8e9e-1c0a-af9d-413112c7588a",
+     "locale": "en-us",
+     "source_ids": [
+      "023f9f9ae2fabc08e51af5b5d88bbf15fd3f9f25b4957fda86050240cc611d59"
+     ],
+     "source_url": "https://eng.auburn.edu/news/2026/11/auburn-south-korean-researchers-advance-ai-powered-manufacturing-systems.html"
+    },
+    {
      "audio": "audio/cbdda70a-8f8f-bafd-95ca-45c2a56a8cd3.mp3",
      "audio_bytes": 2768604,
      "audio_sha256": "cbdda70a8f8fbafd95ca45c2a56a8cd30885f87a0c30e86b9849f00047447cc5",

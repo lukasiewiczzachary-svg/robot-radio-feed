@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Digital Twin Checked a Robot’s Work</title>
+<description>Auburn University and the Korea Institute of Industrial Technology tested a digital twin that checks whether a robot completed its task. The Robot Cell separates the improvement in simulation from what the researchers observed on a physical arm and what their local data checks established.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>338</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://eng.auburn.edu/news/2026/11/auburn-south-korean-researchers-advance-ai-powered-manufacturing-systems.html</link>
+<guid isPermaLink="false">1f441d15-8e9e-1c0a-af9d-413112c7588a</guid>
+<pubDate>Tue, 01 Dec 2026 05:12:04 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/1f441d15-8e9e-1c0a-af9d-413112c7588a-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1f441d15-8e9e-1c0a-af9d-413112c7588a.mp3" length="2704029" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Auburn University and the Korea Institute of Industrial Technology tested a digital twin that checks whether a robot completed its task. The Robot Cell separates the improvement in simulation from what the researchers observed on a physical arm and what their local data checks established.</p><p>Original sources:</p><ul><li><a href="https://eng.auburn.edu/news/2026/11/auburn-south-korean-researchers-advance-ai-powered-manufacturing-systems.html">Auburn University Samuel Ginn College of Engineering: Auburn–Korea Institute of Industrial Technology manufacturing research report (November 30, 2026)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When the Robot’s Position Changed Its Energy Use</title>
 <description>One physical ABB arm and several computer models helped researchers ask whether a workstation’s layout changes how much energy a robot uses. The December 1, 2024 study found that cycle times and energy figures told different stories, partly because the two energy readings did not include the same equipment.</description>
 <itunes:author>Robot Radio</itunes:author>
