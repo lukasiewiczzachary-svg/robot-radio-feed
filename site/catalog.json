@@ -2487,6 +2487,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "when-trelleborg-completed-a-pipe-repair-robotics-deal-2022-12-01",
+    "lang": "en",
+    "title": "When Trelleborg Completed a Pipe-Repair Robotics Deal",
+    "description": "Trelleborg announced in December 2022 that it had acquired a German sewer and drainage rehabilitation operation. Its earlier agreement notice puts robotics alongside machinery and liners, while the completion notice separates the operation’s past sales from the purchase price it did not disclose.",
+    "original": "2022-12-01",
+    "published": "2022-12-01",
+    "source": "https://view.news.eu.nasdaq.com/view?id=b23b80ceeca888dc29b702edfe0488202&lang=en",
+    "paragraphs": [
+      "Trelleborg announced on December 1, 2022, that it had completed the acquisition of a sewer and drainage pipe rehabilitation operation. The operation was part of Innovative Sewer Technologies, a privately owned German company. Trelleborg did not say it had bought the entire parent company. The industrial group had described the operation in its October 11 agreement announcement as a maker of machinery, robotics and liners for trenchless pipe repairs.",
+      "The two notices answer different questions. The October release identified what Trelleborg intended to buy. The December release confirmed completion and said the acquisition added technology and materials to the buyer’s existing repair offerings. It gave November 30 as the date from which the transaction would be consolidated in the group accounts. That accounting date is neither the publication date of the December notice nor a precise legal closing timestamp disclosed by the issuer.",
+      "The acquired operation was an existing business, not a stand-alone robot project. Trelleborg said its headquarters and manufacturing were in Bochum, Germany. It also named sales offices in Europe and North America and an independent distributor network. The company put the operation’s 2021 sales at about SEK 200 million. That figure described sales, not the amount Trelleborg paid. The December notice did not disclose a purchase price.",
+      "The robotics angle is what the buyer acquired alongside the machines. The operation sold equipment and materials for the same class of repair, and it already had a way to get products to market. For an industrial buyer entering or expanding in a specialized category, buying an operation can mean adding people, manufacturing and routes to customers as well as technology. The announcement does not specify how particular staff, partners or contracts were treated, or how the combined business would sell and support the products.",
+      "Trelleborg’s rationale was to broaden the range of repair products it could offer, not to claim it had invented a new repair category. The December notice documents a completed acquisition. It is not evidence that customers took up the combined offering, that a robot performed better, or that repairs cost less. Those would be different kinds of news, with different evidence."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "from-vineyard-pilot-to-first-customer-2022-12-01",
