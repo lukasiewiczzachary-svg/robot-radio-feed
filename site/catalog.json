@@ -37,6 +37,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "long-haul-autonomy",
+    "show_name": "Long Haul Autonomy",
+    "key": "when-kodiak-published-its-trucking-safety-report-2026-12-01",
+    "lang": "en",
+    "title": "When Kodiak Published Its Trucking Safety Report",
+    "description": "Kodiak AI’s December 1, 2026 voluntary safety report explains how the company evaluates its plans for driverless highway trucking. This episode distinguishes its internal readiness measure and earlier industrial service from an actual highway launch or an independent safety finding.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://kodiak.ai/news/2026-safety-self-assessment",
+    "paragraphs": [
+      "Kodiak AI published its 2026 Voluntary Safety Self-Assessment on December 1. The 42-page report explains how the company makes and reviews its safety argument for driverless trucking. Kodiak said it was still completing that work for unsupervised commercial operations on public highways and was aiming to begin by the end of 2026. The disclosure did not announce that the service had started.",
+      "Kodiak frames the report around a question it says has changed since its first assessment in 2020. Back then, the company was explaining how it would test autonomous trucks with safety drivers. This time, it is explaining what it thinks would justify commercial highway operations without a person in the cab. Kodiak also reports that its customers have used driverless trucks in a separate industrial setting since December 2024. That earlier operation is part of the company’s account of what it has learned, not evidence that the newly planned public-highway service had opened.",
+      "The center of the report is a safety case: an argument for why Kodiak believes its system is acceptably safe within a defined set of conditions. The report divides that argument into six areas. They include engineering but also manufacturing quality, safety management and what the company learns from monitoring vehicles in use. That scope matters. A test result can tell a reader something about a function of a truck; it cannot by itself tell them whether that result carries across a fleet or how the company will handle new evidence after vehicles are in use.",
+      "Kodiak said its Autonomy Readiness Measure for long-haul operations had reached 99 percent at the end of October. The company defines the number as the share of claims and supporting evidence in that safety case it considers materially complete. It is not the share of miles driven without an incident, the probability of a safe trip, or a grade from a regulator. The percentage also does not identify the work that remained. Kodiak said it would not start the planned highway service until its safety case was complete.",
+      "The report also describes a way the company invites internal criticism of its highway safety case. Staff can submit written arguments against a claim. The response and its evidence go forward with the claim for internal review. Kodiak says that an objection can leave a claim open. This is a description of how the company handles challenges to its argument, not a record of an outside review or of how every objection was resolved.",
+      "An appendix maps the report to voluntary safety topics identified by the National Highway Traffic Safety Administration. That makes it easier to find what Kodiak says about a particular subject. It does not mean the agency evaluated or endorsed the evidence in the report. Likewise, the company’s description of simulation explains one category of evidence it uses, without making a simulated event an observed outcome on a public road.",
+      "The news on December 1 was the publication of Kodiak’s account of how it was preparing for commercial driverless highway operations. Its earlier industrial service, the state of its internal review and the planned highway launch are three different milestones. The report makes those distinctions more visible; it does not supply operating results for the planned service."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "ifr-opens-its-global-robotics-award-2026-12-01",
