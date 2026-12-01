@@ -69,6 +69,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "what-x-square-robots-shenzhen-hackathon-showed-2026-11-30",
+    "lang": "en",
+    "title": "What X Square Robot’s Shenzhen Hackathon Showed",
+    "description": "X Square Robot reported that most Shenzhen hackathon finalists chose its foundation-model interface. Robot Foundation Models looks at what teams demonstrated, how the organizer described testing them, and why a choice made at an event is not a measure of model success.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.prnewswire.com/news-releases/wall-api-1-0-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon-302952570.html",
+    "paragraphs": [
+      "At a robotics hackathon, a team can choose which task to attempt instead of taking the same test as everyone else. That makes room for different ideas, but it also changes what the scores can tell us. X Square Robot’s November 30, 2026, report offers a case in point. The company says the Shenzhen, China, event was part of its second BRIGHT Global Embodied Agent Hackathon and ended November 29. More than 1,000 teams applied and 30 were selected as finalists, according to the company. The company’s participant list included developers from Tsinghua University, Peking University and the Shenzhen Institutes of Advanced Technology.",
+      "The company supplied physical robots, technical support and access to WALL-API-1.0, which it said drew on its WALL-OSS-1.0 foundation model. Teams were free to choose their own models. More than 90% selected the organizer’s interface for their final evaluations, the company reported. That is a count of what teams chose, not how often their robots succeeded. The organizer’s account also does not establish why teams chose it.",
+      "The event’s format differed from the company’s first BRIGHT hackathon in March, when it says participants collected data and trained models at the event. In Shenzhen, a team could start with an existing model and spend more of its time on the task it wanted to demonstrate. One project focused on fitting differently shaped puzzle pieces into matching slots. Recognizing a match and actually placing a piece were different parts of the challenge. The release described the project, not a measured rate of success on unfamiliar puzzles.",
+      "The organizer says teams proposed their own tasks and that judges assessed their difficulty before the competition. Its account describes six test conditions per task, changes in the scene and separate development and final leaderboards. Scoring considered both task difficulty and execution. A score on a self-selected task under those event conditions is not a controlled comparison of competing models.",
+      "The company also cited an earlier evaluation of 312 open-ended tasks. It reported a 55.1% success rate in that separate evaluation without fine-tuning for those tasks. That separate, company-reported evaluation was not a Shenzhen event result. The release’s broader count of more than 100 tasks likewise spans several events, not just Shenzhen. The useful distinction is between a model being available for teams to try, a particular team demonstrating a task, and independent evidence that the same system works reliably elsewhere."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sidewalk-dispatch",
     "show_name": "Sidewalk Dispatch",
     "key": "what-just-eats-delivery-robot-survey-found-2026-11-30",
