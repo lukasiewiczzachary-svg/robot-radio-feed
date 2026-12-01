@@ -1178,7 +1178,11 @@
       "The best synthetic-trained classifier reported 0.94 precision and 0.99 recall on the real-image test. Precision describes how many of the views it flagged were labeled defective; recall describes how many of the views labeled defective it flagged. Neither figure is a percentage of whole batteries correctly approved. The separate detector, asked to locate defects rather than just flag an image, fell short of the study’s target for direct production use.",
       "The result suggests a team could explore a visual-inspection model before collecting a large training set of real defects. It does not show how the system would perform on different products or under a different camera setup. A promising label on a photograph is not a measurement of whether a weld will hold, and the paper does not qualify the tool for routine production."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml",
+      "id": "eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
