@@ -133,6 +133,26 @@
     ]
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "embraer-announces-brazilian-certification-for-automatic-takeoff-2026-11-30",
+    "lang": "en",
+    "title": "Embraer Announces Brazilian Certification for Automatic Takeoff",
+    "description": "Embraer says Brazil certified an automatic takeoff function for the crewed E195-E2. Permission to Operate compares that announcement with an earlier FAA proposal and explains why neither is evidence of airline rollout or measured safety gains.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.embraer.com/media-center/en/?detail=34115&mediatype=NEWS",
+    "paragraphs": [
+      "Embraer said on November 30, 2026, that Brazil’s National Civil Aviation Agency, ANAC, had certified the company’s Auto Takeoff System for its E195-E2. The announcement concerns an automatic function on a crewed commercial airplane. It does not say an airline has put the feature into routine service, or that the aircraft can operate without pilots.",
+      "Embraer says the software is intended to make takeoffs more consistent and reduce crew workload. The manufacturer also claims potential benefits for payload and range at airports with performance constraints. Those are the company’s claims about the feature. The announcement does not present comparable fleet data on safety, report a reduction in incidents, or identify when an airline will use it. It quotes ANAC director-president Tiago Faierstein describing the agency’s technical assessment. The quote appears in Embraer’s release, not in a separate certification document for this story.",
+      "An October 27, 2026 Federal Register notice offers a separate view of the certification question in the United States. The FAA called its document a notice of proposed special conditions for the Embraer ERJ 190-400’s Enhanced Takeoff System. It said existing airworthiness rules did not adequately address the novel automatic feature and proposed additional conditions intended to establish a level of safety equivalent to that of existing standards. The notice invited public comment through November 27 and said Embraer had applied for the design change in December 2021. It is not a final U.S. approval or evidence that the Brazilian certificate applies in the United States.",
+      "The U.S. notice also describes a flight crew with continuing responsibilities. The underlying question is how to evaluate a specific function when software takes over some actions that older standards assumed a pilot would perform. That is different from deciding whether a commercial aircraft needs a crew. It is also different from measuring effects in routine airline use.",
+      "The two documents describe different regulatory steps. Brazil’s certification was reported by the manufacturer on November 30; the U.S. document set out proposed requirements in October. A reported certification, a proposed condition in another jurisdiction and an airline putting equipment into service are three separate claims. These documents establish the first two in their respective contexts, not the third."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "when-human-motion-becomes-training-data-2026-11-29",
