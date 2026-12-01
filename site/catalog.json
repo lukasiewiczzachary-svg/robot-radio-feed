@@ -1162,6 +1162,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "inspection-rounds",
+    "show_name": "Inspection Rounds",
+    "key": "when-synthetic-images-trained-a-weld-inspector-2025-12-01",
+    "lang": "en",
+    "title": "When Synthetic Images Trained a Weld Inspector",
+    "description": "A Sensors study trained a visual classifier on rendered weld images and tested it on real photos. Inspection Rounds explains what its precision and recall say about those images, why locating a flaw was harder, and what the results don’t tell us about weld strength or production use.",
+    "original": "2025-12-01",
+    "published": "2025-12-01",
+    "source": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai:pubmedcentral.nih.gov:12693759&metadataPrefix=pmc",
+    "paragraphs": [
+      "A December 1, 2025 paper in Sensors asked whether a model trained on computer-generated pictures could flag visible flaws in real photographs of laser welds for lithium-ion batteries. Jonathan Zender, Stefan Maier, Alois Herkommer and Michael Layh studied the question during an early production ramp-up, when relatively few flawed components were available to photograph. The work tested image inspection, not weld strength or the safety of a finished battery.",
+      "The researchers had 50 defective components. Cropping their photographs produced 1,671 views labeled as defective before the data were rebalanced, with far fewer views of missing welds than of holes. Several views could come from one recording, so 1,671 images did not mean 1,671 independently produced faulty components. The team prepared balanced image sets for its comparisons; those sets were not a count of how often flaws occurred in production.",
+      "The model that gave each image a binary defect label was trained on synthetic images and evaluated on real photos. That does not mean the whole study was free of real data. The researchers used comparisons with real images when calibrating the appearance of the rendered scenes, and trained separate real-image models as benchmarks. They selected and compared models within the study, rather than validating a finished system on a new production line.",
+      "The best synthetic-trained classifier reported 0.94 precision and 0.99 recall on the real-image test. Precision describes how many of the views it flagged were labeled defective; recall describes how many of the views labeled defective it flagged. Neither figure is a percentage of whole batteries correctly approved. The separate detector, asked to locate defects rather than just flag an image, fell short of the study’s target for direct production use.",
+      "The result suggests a team could explore a visual-inspection model before collecting a large training set of real defects. It does not show how the system would perform on different products or under a different camera setup. A promising label on a photograph is not a measurement of whether a weld will hold, and the paper does not qualify the tool for routine production."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01",
