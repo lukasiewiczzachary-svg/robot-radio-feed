@@ -98,6 +98,26 @@
     "audio": null
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "massrobotics-opens-applications-for-a-third-physical-ai-fellowship-2026-11-30",
+    "lang": "en",
+    "title": "MassRobotics Opens Applications for a Third Physical AI Fellowship",
+    "description": "MassRobotics opened applications for a virtual fellowship with Amazon Web Services and NVIDIA Inception. Robotics Capital explains what the program offers selected startups, why a ceiling on cloud credits is not funding, and what the organizers' examples from earlier cohorts do and do not show.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.massrobotics.org/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia/",
+    "paragraphs": [
+      "MassRobotics opened applications on November 30, 2026, for the third round of its Physical AI Fellowship with Amazon Web Services (AWS) and NVIDIA Inception. The virtual program is open to startups worldwide working in robotics, embodied AI or other intelligent physical systems. Applications are due January 29, 2027, and the program is scheduled to run April 5 to June 8. The announcement opens the application window; it does not name the new fellows.",
+      "For a robotics startup, the offer is technical help and access to computing resources, not a check. MassRobotics says selected companies will work with AWS scientists and solutions architects, use AWS AI tools and NVIDIA robotics software, and receive one-to-one mentoring from NVIDIA experts. Fellows are eligible for up to $200,000 in AWS credits and dedicated support channels. The dollar amount is a ceiling on credits, not cash, an investment, or a guaranteed amount for each fellow. The organizer also describes access to its network of robotics partners, investors and customers, and an opportunity to showcase work at the Robotics Summit & Expo on June 2 and 3. Those are opportunities, not commitments from investors or customers.",
+      "MassRobotics says the program has worked with nearly 20 companies since its 2025 launch. It describes previous fellows working on company-specific engineering projects, including model development, simulation and running software on or near the machines that use it. Those projects help explain how the partners say the fellowship works: participating teams bring a technical problem and get help addressing it. The announcement does not establish a uniform result for all participating companies.",
+      "The announcement points to Tutor Intelligence and Bedrock Robotics as alumni examples. The partners describe Tutor’s subsequent funding and Bedrock’s work bringing autonomous excavators to active construction sites. Jason Bennett, AWS’s global head of startups and venture capital, cited more than $500 million in new funding behind fellowship companies. That figure is the partner’s account of what companies raised, not program funding, and the announcement provides no comparison that would show how much the fellowship contributed. MassRobotics Executive Director Tom Ryden framed the program around the step from an experiment to a deployment with a paying customer. That is the stated aim, not an outcome of this application round.",
+      "The distinction is useful because funding and technical support solve different problems. Credits can offset eligible computing bills; they cannot pay for hardware or give a startup a customer. An engineer’s time may help a team examine a specific problem, but it is not evidence that the product is ready to run outside a test. What changed on November 30 was that another group of startups could apply for that help. Selection, individual credit allocations and what the companies eventually build were still ahead."
+    ],
+    "audio": null
+  },
+  {
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "when-human-motion-becomes-training-data-2026-11-29",
