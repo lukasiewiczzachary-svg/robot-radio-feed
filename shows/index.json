@@ -327,6 +327,19 @@
    "feed": "shows/below-the-surface/feed.xml",
    "items": [
     {
+     "audio": "audio/f47f3779-6402-e78a-b4af-a1d9f3d8bd7f.mp3",
+     "audio_bytes": 3022723,
+     "audio_sha256": "f47f37796402e78ab4afa1d9f3d8bd7f99291ce42b9c595a60ae702d349bf316",
+     "event_id": "below-the-surface-when-a-robot-was-designed-to-help-protect-shipwrecks-2025-12-01",
+     "guid": "f47f3779-6402-e78a-b4af-a1d9f3d8bd7f",
+     "locale": "en-us",
+     "source_ids": [
+      "dc104716e2c5d128b3abc7dc06c0537e19435bd6af0b87bba83b7cd99339f4c0",
+      "f1ff3a386b9feac0ecea90bca2fca4bed16681a0b3583e6f70c0fd7f6be58199"
+     ],
+     "source_url": "https://www.whoi.edu/oceanus/feature/new-england-robot-rescue-historic-shipwrecks-from-debris/"
+    },
+    {
      "audio": "audio/a63b8f5e-75ac-6bdf-08d9-30f0518ca0af.mp3",
      "audio_bytes": 3085626,
      "audio_sha256": "a63b8f5e75ac6bdf08d930f0518ca0afbf5c1f2e6cada45ecbebb484e5db9b41",
