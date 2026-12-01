@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/cover.jpg</url><title>Vertical Flight</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Perched Like a Bird</title>
+<description>A Science Robotics study showed a bird-inspired prototype coming to rest on branches and recording temperature and humidity in an Oregon forest. Vertical Flight separates its controlled tests, pilot-flown demonstration and possible environmental use.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>461</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://pure.rug.nl/ws/files/809915800/scirobotics.abj7562.pdf</link>
+<guid isPermaLink="false">5574a5dd-a214-bf0a-f8fc-9765759f2f36</guid>
+<pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/5574a5dd-a214-bf0a-f8fc-9765759f2f36-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5574a5dd-a214-bf0a-f8fc-9765759f2f36.mp3" length="3684771" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A Science Robotics study showed a bird-inspired prototype coming to rest on branches and recording temperature and humidity in an Oregon forest. Vertical Flight separates its controlled tests, pilot-flown demonstration and possible environmental use.</p><p>Original sources:</p><ul><li><a href="https://pure.rug.nl/ws/files/809915800/scirobotics.abj7562.pdf">Science Robotics: Bird-inspired dynamic grasping and perching in arboreal environments (December 1, 2021, publisher PDF of record via University of Groningen)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>A field mission asks one aircraft to fly for a day and land without a runway</title>
 <description>A NASA Langley paper published August 24, 2010, considered how a small uncrewed aircraft might spend a full day carrying science equipment and still take off and land without a runway. The design requirements called for a 25-pound science payload, room for satellite communications equipment, and operation at elevations up to 15,000 feet without human intervention at takeoff and landing.
 

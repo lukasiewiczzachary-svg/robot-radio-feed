@@ -3401,6 +3401,18 @@
    "feed": "shows/vertical-flight/feed.xml",
    "items": [
     {
+     "audio": "audio/5574a5dd-a214-bf0a-f8fc-9765759f2f36.mp3",
+     "audio_bytes": 3684771,
+     "audio_sha256": "5574a5dda214bf0af8fc9765759f2f36fbba3d53563c1eff7c63a3114733788d",
+     "event_id": "vertical-flight-when-a-robot-perched-like-a-bird-2021-12-01",
+     "guid": "5574a5dd-a214-bf0a-f8fc-9765759f2f36",
+     "locale": "en-us",
+     "source_ids": [
+      "8fa077e0f6d9d0798925253ef958a9d2bfc677670382f54f75ebb5b0b9f7eefa"
+     ],
+     "source_url": "https://pure.rug.nl/ws/files/809915800/scirobotics.abj7562.pdf"
+    },
+    {
      "audio": "audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3",
      "audio_bytes": 2084614,
      "audio_sha256": "007fbdb79f7297a719104e0c12f417cda3f4c4bc82d0473a2c972c2c0e42df04",
