@@ -1331,6 +1331,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Below the Surface",
+    "key": "when-a-robot-was-designed-to-help-protect-shipwrecks-2025-12-01",
+    "lang": "en",
+    "title": "When a Robot Was Designed to Help Protect Shipwrecks",
+    "description": "Woods Hole Oceanographic Institution’s December 1, 2025, report describes why damage to a New England steamship wreck prompted engineers to consider a new role for ResQ. An earlier NOAA account of Pixel documents what an imaging robot had already done, and why surveying a wreck is not the same as proving a cleanup can protect it.",
+    "original": "2025-12-01",
+    "published": "2025-12-01",
+    "source": "https://www.whoi.edu/oceanus/feature/new-england-robot-rescue-historic-shipwrecks-from-debris/",
+    "paragraphs": [
+      "When Woods Hole Oceanographic Institution biologist Kirstin Meyer-Kaiser revisited a historic steamship wreck in 2019, she was looking for marine life. She had come to see communities that researchers had previously found on the Portland, a nineteenth-century steamship. The institution’s December 1, 2025, Oceanus report describes what she found instead: the stern structure that once held unusual anemones and glass sponges was gone, and abandoned fishing nets had gathered around the wreck. The wreck was both a historical record and habitat. Damage to one could also mean damage to the other.",
+      "Woods Hole Oceanographic Institution engineer Robin Littlefield and his colleagues had been developing a remotely operated vehicle to help recover larger research robots that became stuck underwater. The report describes a second intended use for that vehicle, called the Rescue Robot or ResQ: helping conservation teams inspect and clear derelict fishing gear from historic wrecks. The institution and sanctuary officials were identifying possible shallow sites where it could practice. Oceanus did not report a completed cleanup or a demonstrated reduction in damage.",
+      "The distinction matters in waters where poor visibility and strong currents can make a clear picture hard to get. Littlefield pointed out that debris can shift relative to both wreck and vehicle, leaving the robot itself at risk of entanglement. Seeing a net from one side does not establish what it touches or what might move with it. For conservation, the question is not simply whether the robot can move debris. It is whether work can protect what remains of the wreck and its habitat. That was a question for future tests, not a finding of the December report.",
+      "An earlier robot showed what documentation can contribute without answering the cleanup question. In a June 4, 2021, NOAA Ocean Exploration feature, Evan Kovacs of Marine Imaging Technology described Pixel, a remotely operated imaging vehicle. He reported that it had been the main exploration vehicle on a NOAA project that surveyed the Portland and other wrecks in the sanctuary. The purpose was to document what was present. Those surveys did not test whether ResQ could safely remove debris. Oceanus also described a future effort to use ResQ for scans that might yield museum models. A record can let people revisit a site without going underwater; it cannot restore structure or habitat already lost.",
+      "Together the reports show why surveying and cleanup need different evidence. Pixel’s work documented wrecks. ResQ’s proposed conservation role would require showing that an intervention can protect them, not merely that a vehicle can reach them. As of December 1, 2025, the first was reported field work and the second was a project in development."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "ocean-instruments",
     "show_name": "Ocean Instruments",
     "key": "a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01",
