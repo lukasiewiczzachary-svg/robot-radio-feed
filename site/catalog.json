@@ -1851,6 +1851,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "when-people-learned-to-guide-a-collaborative-robot-2023-12-01",
+    "lang": "en",
+    "title": "When People Learned to Guide a Collaborative Robot",
+    "description": "A Johns Hopkins lab study compared structured lessons with open practice for people learning to guide a collaborative robot arm. The Shared Workcell explains what the groups did, what the study measured, and why finding no statistically significant advantage does not make two teaching approaches equivalent.",
+    "original": "2023-12-01",
+    "published": "2023-12-01",
+    "source": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai:pubmedcentral.nih.gov:10691692&metadataPrefix=pmc",
+    "paragraphs": [
+      "Physically guiding a robot arm can spare someone from writing a program line by line. It still leaves the person with a skill to learn. In a PLOS ONE paper published December 1, 2023, Johns Hopkins University researchers Gopika Ajaykumar, Gregory D. Hager and Chien-Ming Huang asked whether structured lessons helped beginners with that skill more than open-ended practice.",
+      "The researchers recruited 28 students and analyzed the 27 who completed both sessions. In the first session, 14 took the researchers’ curriculum and 13 practiced on their own. The groups had the same learning time. The curriculum addressed moving the arm, grasping and planning as distinct skills. The other group used its time to work on a block tower. The next day, both groups faced the same four new tasks, including putting blocks in a shape sorter and pouring screws into a container. The study tested what the participants could demonstrate, not whether a robot learned the tasks autonomously.",
+      "The researchers expected the curriculum group to outperform the practice group. They did not find a statistically significant advantage for the curriculum on the measures they reported. The groups did not differ significantly in task progress, unsuccessful demonstrations, completion time or reported confidence. The researchers also found no significant difference on their measures of movement quality. All participants in the practice group finished the four tasks; one curriculum participant did not complete the last task. That single difference did not establish that open practice was better, just as the overall result did not prove the learning approaches were equivalent.",
+      "The interviews offered a different view of how people learned. Participants in both groups described trial and error as helpful. Some who practiced on their own wanted more explanation of how the arm moved. Several participants in the curriculum group said they used strategies from the lessons on the later tasks. One said they had forgotten most of the curriculum by the next day. Those accounts help explain what learners noticed. They do not measure what would happen with different learners or longer training.",
+      "The study followed young adult students for two one-hour sessions with one model of robot arm, the UR5. Many participants already had technical experience, even though none had used this kind of hands-on teaching before. The narrow comparison did not establish that people could use the system safely in a workplace or that either teaching approach would work better on a factory floor."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-robot-could-not-trust-its-model-2023-12-01",
