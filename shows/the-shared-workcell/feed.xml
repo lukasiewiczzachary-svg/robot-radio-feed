@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/cover.jpg</url><title>The Shared Workcell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When People Learned to Guide a Collaborative Robot</title>
+<description>A Johns Hopkins lab study compared structured lessons with open practice for people learning to guide a collaborative robot arm. The Shared Workcell explains what the groups did, what the study measured, and why finding no statistically significant advantage does not make two teaching approaches equivalent.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>323</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;identifier=oai%3Apubmedcentral.nih.gov%3A10691692&amp;metadataPrefix=pmc</link>
+<guid isPermaLink="false">00d92e4a-3a56-bed3-03c3-0376134413dc</guid>
+<pubDate>Fri, 01 Dec 2023 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/00d92e4a-3a56-bed3-03c3-0376134413dc-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/00d92e4a-3a56-bed3-03c3-0376134413dc.mp3" length="2584284" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A Johns Hopkins lab study compared structured lessons with open practice for people learning to guide a collaborative robot arm. The Shared Workcell explains what the groups did, what the study measured, and why finding no statistically significant advantage does not make two teaching approaches equivalent.</p><p>Original sources:</p><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;identifier=oai:pubmedcentral.nih.gov:10691692&amp;metadataPrefix=pmc">Gopika Ajaykumar, Gregory D. Hager and Chien-Ming Huang · original PLOS ONE article (December 1, 2023), publisher full-text deposit in NIH PubMed Central · DOI 10.1371/journal.pone.0294786</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When Practice Had a Partner</title>
 <description>In a December 2, 2021 laboratory study, people used linked handles to move a simulated object. The Shared Workcell compares what beginners did alone, what changed with a different practice partner, and why two earlier tracking studies disagree about improvement that lasts after the connection is removed.</description>
 <itunes:author>Robot Radio</itunes:author>

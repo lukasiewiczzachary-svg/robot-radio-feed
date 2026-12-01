@@ -3326,6 +3326,18 @@
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
     {
+     "audio": "audio/00d92e4a-3a56-bed3-03c3-0376134413dc.mp3",
+     "audio_bytes": 2584284,
+     "audio_sha256": "00d92e4a3a56bed303c30376134413dc6d0299a9f0833cba32a17f434fbf80b1",
+     "event_id": "the-shared-workcell-when-people-learned-to-guide-a-collaborative-robot-2023-12-01",
+     "guid": "00d92e4a-3a56-bed3-03c3-0376134413dc",
+     "locale": "en-us",
+     "source_ids": [
+      "5b89c739ecd2542cca13fe4b08be76eacf5fdde1cb5c39a4f0a98c5c99edf74e"
+     ],
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A10691692&metadataPrefix=pmc"
+    },
+    {
      "audio": "audio/1d7cc134-a5ed-9c34-48d9-f9e55bf03b71.mp3",
      "audio_bytes": 6149685,
      "audio_sha256": "1d7cc134a5ed9c3448d9f9e55bf03b71a737e63ffb65c021271feebb81548f7a",
