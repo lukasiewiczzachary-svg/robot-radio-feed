@@ -2343,6 +2343,18 @@
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/7e2f2c8d-7f91-695c-15aa-77584fdb4592.mp3",
+     "audio_bytes": 2423579,
+     "audio_sha256": "7e2f2c8d7f91695c15aa77584fdb45920b32df0a98b13101826aee28410a9bd8",
+     "event_id": "sidewalk-dispatch-when-serve-robots-talked-with-soccer-fans-2026-12-01",
+     "guid": "7e2f2c8d-7f91-695c-15aa-77584fdb4592",
+     "locale": "en-us",
+     "source_ids": [
+      "a0301e55837439a5c8d3d5d3188a4ef3140decd1f98c81ff4c2de2e5cef18471"
+     ],
+     "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+    },
+    {
      "audio": "audio/f1d3fdac-3725-49f2-05d2-19f5f910b984.mp3",
      "audio_bytes": 2533084,
      "audio_sha256": "f1d3fdac372549f205d219f5f910b98480a9195b07fb40fa6a6462b130428f3e",
