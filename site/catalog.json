@@ -1797,6 +1797,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "when-a-robot-could-not-trust-its-model-2023-12-01",
+    "lang": "en",
+    "title": "When a Robot Could Not Trust Its Model",
+    "description": "Ellis Ratner’s UC Berkeley report examined what happens when a robot’s model gets its surroundings wrong. A lab arm, NASA’s Earth-based Astrobee tests, and a controlled pedestrian trial separate three questions: noticing a mismatch, making progress without explaining it, and allowing for a person to do something unexpected.",
+    "original": "2023-12-01",
+    "published": "2023-12-01",
+    "source": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-243.html",
+    "paragraphs": [
+      "A robot arm can get the same instruction twice and behave differently the second time. Touching a table changes how an object moves; a joint that cannot turn changes where the arm can reach. In a technical report published by UC Berkeley’s Department of Electrical Engineering and Computer Sciences on December 1, 2023, Ellis Ratner used failures like these to ask a question about planning: when does a robot’s model stop being a useful guide to what will happen next? The report presents dissertation research completed earlier, not trials run on the publication date.",
+      "One set of hardware tests used a Kinova JACO arm to examine whether the robot could tell which kind of situation it was in. A temporarily immobilized joint was easier to distinguish from normal movement while the arm was trying to move. When the arm stopped, the same observations no longer distinguished the two explanations. Contact with a table took longer to recognize. Ratner pointed to effects the simple model did not capture well, including friction and movement of the object within the gripper. The tests made a distinction between observing a mismatch and knowing what caused it.",
+      "A different set of tests asked whether the robot could still complete a task without a complete explanation of the mismatch. In simulations of NASA’s Astrobee robot, the report compared three scenarios: an unexpected wire, airflow near an obstacle, and a combination of airflow and a wire. Ratner’s approach finished sooner than one comparison method in those simulations, even though an individual planning pass took longer. The simplest wire case did not show a clear distance advantage over that comparison. On Earth, Ratner also tested a physical Astrobee in a NASA lab, not in orbit. The physical wire could catch the robot and flex, unlike the rigid obstruction in the simulation. The report describes the robot eventually finding a route around it. It does not establish that the simulation’s timings carry over to the hardware.",
+      "The report also describes a controlled test with a TurtleBot and a pedestrian. In the selected example, the person walked toward a destination missing from the robot’s model. One comparison took such a wide detour that it left the test area. Another relied on its prediction too heavily and collided with the pedestrian. Ratner reports that an approach that left more room for a person to behave differently reached the goal without contact in that example. The dissertation presents this as a comparison on a test course, not a validated safeguard for robots working around people.",
+      "The experiments expose three different questions behind the phrase “the model was wrong.” Could the robot identify what had changed? Could it make progress without knowing the cause? Could its predictions leave room for a person to do something unexpected? The answers came from different experiments, and their limits matter just as much as the results."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "the-robot-above-the-plants-2023-12-01",
