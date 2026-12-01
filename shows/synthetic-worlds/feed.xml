@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Lander Rehearsed on Earth</title>
+<description>NASA’s December 2024 report closed out lander autonomy research, not a mission. Synthetic Worlds compares an Illinois team’s physical sampling trials at the Jet Propulsion Laboratory with NASA Ames’s simulated fault tests, and asks what each rehearsal could actually prove.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>912</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/towards-autonomous-surface-missions-on-ocean-worlds/</link>
+<guid isPermaLink="false">ac1ed69a-80a4-a215-2342-3323407cb08e</guid>
+<pubDate>Tue, 03 Dec 2024 00:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/ac1ed69a-80a4-a215-2342-3323407cb08e-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ac1ed69a-80a4-a215-2342-3323407cb08e.mp3" length="7296983" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>NASA’s December 2024 report closed out lander autonomy research, not a mission. Synthetic Worlds compares an Illinois team’s physical sampling trials at the Jet Propulsion Laboratory with NASA Ames’s simulated fault tests, and asks what each rehearsal could actually prove.</p><p>Original sources:</p><ul><li><a href="https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/towards-autonomous-surface-missions-on-ocean-worlds/">NASA Science: Towards Autonomous Surface Missions on Ocean Worlds (December 3, 2024)</a></li><li><a href="https://motion.cs.illinois.edu/papers/AIAAScitech2024_CoDeGa_Deployment.pdf">University of Illinois-led AIAA research: Learning and Autonomy for Extraterrestrial Terrain Sampling (January 2024, PDF)</a></li><li><a href="https://ntrs.nasa.gov/citations/20240008979">NASA Ames: Autonomous Ocean World Exploration: Advancement of a Software Testbed (NASA public distribution July 29, 2024)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When Remembering a Route in Order Helped</title>
 <description>Two views can look alike and still point to different turns. A December 1, 2024 University of Sussex simulation used a scanned ant habitat to test when remembering a route in order helped, and when a narrow search left the traveler looking at the wrong part of its memory.</description>
 <itunes:author>Robot Radio</itunes:author>

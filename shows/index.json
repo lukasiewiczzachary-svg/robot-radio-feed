@@ -2373,6 +2373,20 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/ac1ed69a-80a4-a215-2342-3323407cb08e.mp3",
+     "audio_bytes": 7296983,
+     "audio_sha256": "ac1ed69a80a4a21523423323407cb08ea2544d22ca3f2b0f87131b5ef27480fe",
+     "event_id": "synthetic-worlds-when-a-lander-rehearsed-on-earth-2024-12-03",
+     "guid": "ac1ed69a-80a4-a215-2342-3323407cb08e",
+     "locale": "en-us",
+     "source_ids": [
+      "2fcd9820cc45ed89828340b8ff739578883bcdfe1fc55145e9a4ea8efec13dd7",
+      "728635da4d3f62686bbc44f2d8200559f2dda57522e31c6ed732a07a6f01ae81",
+      "d99a5f25869d91feaf9ebbbbd8bc001abb2a582c3e62b53c07201672478ba044"
+     ],
+     "source_url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/towards-autonomous-surface-missions-on-ocean-worlds/"
+    },
+    {
      "audio": "audio/02b23d16-9496-1c1c-e31e-38f285dae31b.mp3",
      "audio_bytes": 2721375,
      "audio_sha256": "02b23d1694961c1ce31e38f285dae31ba86d58ea34ed8a57ee50ec359a3019e5",
