@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/cover.jpg</url><title>Robot Imitation Learning</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>How Remote Demonstrations Became Robot Training Data</title>
+<description>Amazon Web Services reported a way to record human-led robot demonstrations in virtual reality and render new views of the same movements. Robot Imitation Learning explains why changing the lighting, background or viewpoint can add visual variety without giving a robot more behaviors to learn.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>328</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/</link>
+<guid isPermaLink="false">292f1b28-867e-8e3d-9b99-5214adb0f5ef</guid>
+<pubDate>Tue, 01 Dec 2026 10:08:41 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/292f1b28-867e-8e3d-9b99-5214adb0f5ef-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3" length="2624199" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Amazon Web Services reported a way to record human-led robot demonstrations in virtual reality and render new views of the same movements. Robot Imitation Learning explains why changing the lighting, background or viewpoint can add visual variety without giving a robot more behaviors to learn.</p><p>Original sources:</p><ul><li><a href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/">Amazon Web Services · Mona Fathollahi, From VR Teleoperation to Scalable Physical-AI Data Generation · November 30, 2026</a></li></ul>]]></content:encoded></item>
+<item>
 <title>Teaching a Robot to Pour, Piece by Piece</title>
 <description>In a December 1, 2024 study, researchers from Waterloo and Tokyo taught a robot to pour in two ways: from a full demonstration, or from three separate pieces. Both worked on the bench. Robot Imitation Learning looks at why the pieces yielded closer average motions on held-out examples and how much extra work went into deciding where to cut.</description>
 <itunes:author>Robot Radio</itunes:author>

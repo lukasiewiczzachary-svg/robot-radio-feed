@@ -2006,6 +2006,18 @@
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
     {
+     "audio": "audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3",
+     "audio_bytes": 2624199,
+     "audio_sha256": "292f1b28867e8e3d9b995214adb0f5ef48035d27249cea68d9d131c4a2c19aee",
+     "event_id": "robot-imitation-learning-how-remote-demonstrations-became-robot-training-data-2026-11-30",
+     "guid": "292f1b28-867e-8e3d-9b99-5214adb0f5ef",
+     "locale": "en-us",
+     "source_ids": [
+      "04878592c6795689e2aa0f3e57c548093e87c72f596d6cc86122d4c1492e0d39"
+     ],
+     "source_url": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/"
+    },
+    {
      "audio": "audio/5e0f82b7-6343-c158-33fa-390c37611bfa.mp3",
      "audio_bytes": 2846345,
      "audio_sha256": "5e0f82b76343c15833fa390c37611bfa272b764bdf7dde31d3a6b95ed87ce55f",
