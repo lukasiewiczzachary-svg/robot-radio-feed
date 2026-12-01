@@ -1546,6 +1546,26 @@
     "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
+    "key": "when-robot-simulation-came-to-aws-g6e-2024-12-03",
+    "lang": "en",
+    "title": "When Robot Simulation Came to AWS G6e",
+    "description": "NVIDIA announced on December 3, 2024, that developers could run Isaac Sim on AWS G6e cloud instances. The announcement opened another way to compare virtual robots and make synthetic examples, without showing that a physical robot had performed better or was ready for deployment.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://blogs.nvidia.com/blog/physical-ai-robotics-isaac-sim-aws/",
+    "paragraphs": [
+      "On December 3, 2024, NVIDIA announced that Isaac Sim was available on Amazon Web Services’ EC2 G6e cloud instances. Isaac Sim lets developers model robots and test their behavior in virtual environments. The announcement was about where teams could run the simulator. It did not describe a new robot or show that any robot had performed better outside a simulation.",
+      "One use NVIDIA emphasized was repeating a virtual test. A team can return to the same modeled scene and compare how different versions of a robot behave. Think of an arm reaching toward a box on a workbench. A test can ask whether the simulated arm reaches the box without touching a nearby object. That is a useful comparison under the conditions the team modeled, not evidence that an actual arm would behave the same way on a factory floor.",
+      "NVIDIA also described producing synthetic data for perception. A scene can provide examples of what an object might look like from different viewpoints, rather than relying only on images from a camera in the field. That gives a team another source of examples, not a guarantee that those examples reflect real conditions. The company distinguished the simulator from Isaac Lab, a robot-learning framework built on it. A simulated example, a learned behavior and the result of a physical test are different things.",
+      "The announcement listed robotics companies as examples of how the simulator was being used. It said Cohesive Robotics had incorporated Isaac Sim into its software for developing workcells and described Standard Bots as using it to simulate and evaluate a manufacturing robot. These were examples reported by NVIDIA, not independent comparisons or evidence that the G6e announcement had changed what the robots could do.",
+      "The useful distinction is between access and evidence. The announcement gave teams another place to run virtual experiments. The experiments could help decide what deserved a closer look. They could not, by themselves, establish that a design worked in the physical world or had been cleared for use there."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
     "key": "when-a-lander-rehearsed-on-earth-2024-12-03",
     "lang": "en",
     "title": "When a Lander Rehearsed on Earth",
