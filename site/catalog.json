@@ -1415,6 +1415,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
+    "lang": "en",
+    "title": "When a Balancing Robot Reached the Test Bench",
+    "description": "A December 3, 2025 Sensors study compared a two-wheeled robot’s modeled balance with its measured response on a test bench. Maciej Salwa and Izabela Krzysztofik reported more consistent timing, lower accumulated error after a series of changes, and a faster recovery in one controlled comparison. The findings apply to the tested lab robot, not to field use or safety certification.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07353/article_deploy/sensors-25-07353.pdf",
+    "paragraphs": [
+      "A two-wheeled robot can balance on a computer model and still respond differently on a test bench. In a study published December 3, 2025 in *Sensors*, Maciej Salwa and Izabela Krzysztofik of Kielce University of Technology in Poland compared several versions of the system that kept one lab robot upright. The researchers were interested in what the physical machine actually did, not just how the modeled response looked.",
+      "The team used a computer-based analysis to establish a reference and then measured the robot while it balanced on its own controller. The first physical tests showed natural variation between runs, and the intervals between some measurements were not perfectly regular. An updated computing platform and software made the timing more consistent, but the paper describes only a slight improvement in the measures of balance at that stage.",
+      "The difference grew when the researchers changed how the system obtained and handled sensor readings. The team measured how far the robot was from its upright target over an interval, counting departures in either direction. Averaged over ten trials, that score fell to about half the original reference after one stage of changes. It was a little under a quarter of the reference once further changes were tested together. That was a reduction in measured error on one robot, not a percentage of successful tests.",
+      "The paper also reports a comparison that did not go well. When the researchers transferred one change from the improved setup back into the older system, the robot could not stay upright in that test. A change that was useful as part of one tested setup was not automatically useful in another. The study did not isolate one part as the universal winner.",
+      "A separate trial looked at response to a controlled external disturbance. In the example published by the researchers, the modified version returned toward upright faster and showed a much smaller swing back the other way. That is a finding about the trace shown, not evidence that the robot could handle every disturbance or operate safely outside the laboratory.",
+      "The study does not say to skip simulation. It shows why the real-machine comparison matters. A model can help researchers choose which behavior to investigate. The bench is where they found out what the whole system, including sensors and computing, actually did."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "where-the-pull-reaches-the-grip-2025-12-01",
