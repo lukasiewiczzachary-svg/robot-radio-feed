@@ -3399,6 +3399,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/e8a9c696-3f63-a383-fb78-db76dd8c72da.mp3",
+     "audio_bytes": 3616852,
+     "audio_sha256": "e8a9c6963f63a383fb78db76dd8c72da01a6da491611da3ce4f0d58f91b927d7",
+     "event_id": "the-robotic-or-when-a-study-measured-posture-at-a-surgical-console-2024-12-03",
+     "guid": "e8a9c696-3f63-a383-fb78-db76dd8c72da",
+     "locale": "en-us",
+     "source_ids": [
+      "8dee95246afe3db446faeb3895b27b45cac89dc2eed0b80c11eaa3473cd75e1d"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-07721/article_deploy/sensors-24-07721.pdf"
+    },
+    {
      "audio": "audio/67c354cd-9a96-99c9-dc6b-297af93ced8e.mp3",
      "audio_bytes": 2095481,
      "audio_sha256": "67c354cd9a9699c9dc6b297af93ced8e3ba4a4ef9511e32cd5483599a6c8ccd5",
