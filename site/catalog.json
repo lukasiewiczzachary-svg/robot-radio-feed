@@ -1521,6 +1521,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "when-an-inventory-robot-started-scanning-a-columbus-warehouse-2025-12-03",
+    "lang": "en",
+    "title": "When an Inventory Robot Started Scanning a Columbus Warehouse",
+    "description": "On December 3, 2025, Dexory reported deploying an inventory-scanning robot at an ODW Logistics distribution center in Columbus, Ohio, with Raymond Storage Concepts. Warehouse on Wheels distinguishes supplier-reported scan coverage, visual observations and rental-pallet auditing from the work employees still do to resolve discrepancies. The release did not establish an independent accuracy rate or quantified labor saving.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://www.dexory.com/insights/odw-logistics-and-raymond-storage-concepts-enhances-warehouse-performance-with-dexorys-real-time-data-and-automation",
+    "paragraphs": [
+      "On December 3, 2025, Dexory said its robot had been deployed at an ODW Logistics distribution center in Columbus, Ohio, through a partnership with Raymond Storage Concepts. The robot’s job was to observe the inventory, not move it. Warehouse staff still handled discrepancies after the software helped make them visible.",
+      "Dexory described a robot repeatedly scanning storage positions and feeding those observations into its DexoryView software. Employees could review visual records of locations and see changes over time. The supplier reported that the system captured and analyzed more than 20,000 storage locations per mission and made full-facility scans several times a week. Those figures describe the stated scope and frequency of scans, not the number of uniquely identified items or a measured accuracy rate.",
+      "The deployment also supported rental-pallet auditing. The issuer’s distributed copy named CHEP and PECO pallets as examples. Pallets can be worth tracking separately from the goods they support. Both accounts came from the same December announcement, so the distributor’s copy is context for the claim, not an independent assessment.",
+      "ODW senior inventory manager Kayla Watson said the observations helped her team respond to discrepancies faster. Dexory described the changes in similarly positive terms. The announcement did not give a before-and-after discrepancy rate, a measured labor saving, or an independently checked accuracy comparison. The news was that a specific distribution center was collecting observations automatically and using them to inform decisions people still made."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
