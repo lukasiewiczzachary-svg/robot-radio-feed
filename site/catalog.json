@@ -4100,6 +4100,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "when-hayabusa2-called-home-2014-12-03",
+    "lang": "en",
+    "title": "When Hayabusa2 Called Home",
+    "description": "On December 3, 2014, Japan’s space agency reported that NASA’s Goldstone ground station in California had heard from Hayabusa2. Orbit Workshop follows the separate evidence for launch, separation, radio contact, opened solar panels and the planned trajectory, and explains what the agency still had to establish during early checkout.",
+    "original": "2014-12-03",
+    "published": "2014-12-03",
+    "source": "https://www.jaxa.jp/press/2014/12/20141203_hayabusa2_j.html",
+    "paragraphs": [
+      "On December 3, 2014, Japan’s space agency reported that a NASA ground station in California had received a signal from Hayabusa2 after launch. The Japan Aerospace Exploration Agency (JAXA) said the asteroid explorer’s solar panels had opened, the spacecraft had acquired the Sun, and it was on the planned trajectory. The agency reported that the spacecraft was healthy at that point. Its initial checkout period was still open.",
+      "JAXA and Mitsubishi Heavy Industries issued a separate account of the launch and the confirmed separation of the spacecraft from its launch vehicle. That announcement and the later status update covered different milestones. The launch report confirmed that the probe was on its own. The status report identified the receiving station, NASA’s Goldstone facility, and told readers what JAXA knew about the spacecraft after separation.",
+      "A signal and a status report answer different questions. A radio signal establishes contact. Confirmation that the solar panels had opened tells you something about the state of the spacecraft, and confirmation of the planned trajectory tells you something about its course. None of those findings constitutes an arrival at the asteroid.",
+      "JAXA’s update also explained why early checkout continued. The purpose of the checkout period was to establish the health of the spacecraft and its supporting systems, including the functions that control where the spacecraft points and the ground equipment used to track it. JAXA said it planned to report when that initial period ended. Its December 3 announcement was evidence of a working start, not a report of science results."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "first-response-robotics",
     "show_name": "First Response Robotics",
     "key": "when-the-rescue-robot-warned-its-driver-2014-11-30",
