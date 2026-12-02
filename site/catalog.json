@@ -1884,6 +1884,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "when-a-robot-harvested-oolong-tea-in-two-seasons-2024-12-03",
+    "lang": "en",
+    "title": "When a Robot Harvested Oolong Tea in Two Seasons",
+    "description": "A December 3, 2024 Agriculture study by Ruidong Yu and colleagues reported two field trials of an oolong tea harvesting robot in Wuyi Mountain, China. Agricultural Robotics compares the April and September harvest counts, explains the difference between intact and usable buds, and separates recorded-view tests from what the machine actually gathered in the garden.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://mdpi-res.com/d_attachment/agriculture/agriculture-14-02213/article_deploy/agriculture-14-02213.pdf",
+    "paragraphs": [
+      "A robot harvested oolong tea in the same Chinese garden in spring and autumn 2024. In a paper published December 3 in Agriculture, Ruidong Yu and colleagues reported that a somewhat greater share of the harvest was intact in September, even as a slightly smaller share of those intact buds was judged suitable for making tea. The two measures counted different things.",
+      "The researchers conducted both harvests in a garden in Wuyi Mountain, China, where the trial bushes were primarily of the narcissus variety. They wanted to see how a machine that estimated the shape of a tea bush would fare under different growth conditions. The team noted that the garden posed challenges that a view of an evenly lit bush would not, including uneven ground, changing light and leaves obscuring parts of the plant.",
+      "The spring trial, on April 22, recorded 242 harvested items. Of these, 192 were intact, and 167 of those were suitable for tea production. In the September 27 trial, there were 228 harvested items, 186 intact and 158 suitable. The share intact, calculated from everything picked, went from 79.34% to 81.57%. The share suitable among the intact harvest went from 86.98% to 84.94%. Neither percentage measures the fraction of available buds the machine managed to collect or the yield of the whole garden.",
+      "The study also reported separate comparisons using recorded three-dimensional views of the plants. One involved relatively favorable views and another involved views with shadows, uneven angles or obscured parts of the bush. The team compared how well different methods fitted a proposed harvest line to the recorded data. Those comparisons did not count intact or usable buds. During field harvesting, the authors still reported delays in some circumstances and occasional errors in estimating where the buds were.",
+      "The paper documents physical harvests in two seasons, not just an image test. It does not show that the change in intact share was caused by the machine getting better, that it would hold on other plots or varieties, or that a farm would produce more tea by switching to the robot."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "when-a-lander-rehearsed-on-earth-2024-12-03",
