@@ -2975,6 +2975,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "when-a-soft-robots-stiffness-was-a-surprise-2022-12-03",
+    "lang": "en",
+    "title": "When a Soft Robot’s Stiffness Was a Surprise",
+    "description": "In Sensors on December 3, 2022, Malte Grube, Jan Christian Wieck, and Robert Seifried compared three ways to guide the tip of a simulated soft arm. Synthetic Worlds follows a simulated swing, a sharp-cornered path, and the tracking differences when the arm was softer than the controllers expected. The study reports simulation results, not hardware tests.",
+    "original": "2022-12-03",
+    "published": "2022-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-22-09464/article_deploy/sensors-22-09464.pdf",
+    "paragraphs": [
+      "A soft robot arm behaved differently when it was less stiff than its controller expected. This was not a malfunction in a laboratory. The arm, its motions, and the change in stiffness all happened in a simulation. In a paper published on December 3, 2022, in Sensors, researchers Malte Grube, Jan Christian Wieck, and Robert Seifried at Hamburg University of Technology compared three ways to guide the same simulated arm and examined what happened when its assumed material properties stopped matching the model it moved in.",
+      "The researchers compared a kinematic approach, a feedback approach they called LQI, and a model predictive approach. They measured how far the virtual tip strayed from a target position or path, not whether the arm held a payload or whether the whole arm took the same shape. The three planned motions were a jump to a new target, a wide swing, and a route shaped like an L. Different arm shapes could put the tip in the same place, and the simulations did not require the whole arm to have a particular pose.",
+      "The swing at the nominal stiffness shows why a single summary label can be misleading. The kinematic approach oscillated around the path and had a peak tip error of 27.3 mm. The feedback approach had a peak error of 6.13 mm and stayed within one millimeter for most of the movement after the initial transient and before the end. The predictive approach peaked at 11.77 mm, but its error stayed more nearly constant while the tip was moving and fell close to zero once the target stopped. These are comparisons on one virtual test, not rated accuracy for robots.",
+      "The L-shaped path changed the distances but preserved the ordering of the three peak errors: 21.57 mm for the kinematic approach, 1.71 mm for the feedback approach, and 3.11 mm for the predictive approach. A separate test looked at where the tip settled after the target jumped. The two dynamic approaches ended much closer to the target than the kinematic approach in those simulated steps. A small error after settling does not automatically mean a small error on every moving part of a path.",
+      "The stiffness comparison focused on the swing. The controllers were designed for a nominal material stiffness. The paper then put each controller against virtual versions of the arm with different stiffness values. The model linked stiffness to internal damping, too, so those variations did not isolate stiffness from every other effect on motion.",
+      "The kinematic method tracked much more poorly in the softer cases. The virtual arm oscillated and eventually came to rest away from its target. The feedback method showed only modest initial differences among the values tested. The predictive method behaved differently again: it showed offsets with moderate mismatch, and in the softest simulated case it lost the path and the virtual arm curled up. That last result describes one loss of tracking under the study’s assumptions, not a physical robot failure.",
+      "The useful comparison is between two kinds of evidence from the same paper. A path with the assumed material properties shows how the three approaches differ when those properties match. A swing with altered properties asks how those results change when the virtual material is different from what a controller expects. The authors did not report corresponding hardware trials, measurements on physical production robots, or safety results."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-abb-opened-its-robot-factory-in-shanghai-2022-12-02",
