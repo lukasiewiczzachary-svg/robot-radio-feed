@@ -3740,6 +3740,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "when-sysmex-announced-japans-hinotori-rollout-2020-12-03",
+    "lang": "en",
+    "title": "When Sysmex Announced Japan’s hinotori Rollout",
+    "description": "On December 3, 2020, Sysmex announced the planned launch of Medicaroid’s hinotori surgical robot to Japanese institutions the following day, starting with urology. The Robotic OR follows the separate approval, insurance, and training milestones in Kobe, and traces the name to Osamu Tezuka’s Phoenix manga. The company notices report no patient outcomes.",
+    "original": "2020-12-03",
+    "published": "2020-12-03",
+    "source": "https://www.sysmex.co.jp/en/news/2020/pdf/201203.pdf",
+    "paragraphs": [
+      "On December 3, 2020, Sysmex announced that the hinotori Surgical Robot System would launch for medical institutions in Japan the following day. The Kobe-based company also said a training center opened that day at Kobe University Hospital’s International Clinical Cancer Research Center. The release describes a center already open and a commercial launch still scheduled. Sysmex planned to start with urology departments.",
+      "The notice covers the surgical robot and the accompanying HF Series instruments. Medicaroid made the system and held its Japanese marketing authorization; Sysmex described itself as the global general distributor. The two businesses were linked: Medicaroid was founded in 2013 by Sysmex and Kawasaki Heavy Industries, each of which owned half. Medicaroid said in an August release that it had been developing a medical robot since 2015. That release and the December notice document different points in the same product’s history, not independent assessments.",
+      "Sysmex dated the Japanese regulatory approval to August 7. Medicaroid publicly announced it on August 11 and identified the approving ministry. The December notice separately dated insurance coverage approval to September 1 and said training program approval by the Japan Society for Endoscopic Surgery followed. It did not give a specific day for the training program approval. The new center was another distinct milestone. Sysmex treated the opening as the end of its preparatory work for introducing the system. The announcement did not identify a first commercial hospital, a first patient case, or clinical outcomes.",
+      "Medicaroid had already described the main pieces in August: a surgeon cockpit, a unit with the robot arms, and a vision unit. Those are the manufacturer’s descriptions of a system intended to assist a surgical team, not evidence that it works independently. The December release emphasized the way the system was designed to fit a standard Japanese operating room. It did not report a comparison of clinical performance or results across hospitals.",
+      "The name came from Osamu Tezuka’s manga Hinotori, also known as Phoenix. Medicaroid said Tezuka Productions approved use of the name and linked that choice to the idea of a robot supporting people rather than replacing them. That explains the maker’s choice of name. It is separate from the product claims or from evidence about patients.",
+      "The announcement also looked ahead. Sysmex said it wanted to increase Japanese use in fiscal 2020 ahead of broader introduction, and it planned to work with Medicaroid on approvals outside Japan and aimed to launch overseas from fiscal 2022. Those were intentions as of December 3, not a report of completed domestic expansion or overseas sales. What the two source documents establish is narrower: an August approval announcement, separate insurance and training steps, a December training center opening, and a distributor’s plan to begin the Japanese rollout the next day."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "care-at-home",
     "show_name": "Care at Home",
     "key": "when-a-tabletop-robot-checked-its-own-movements-2020-12-03",
