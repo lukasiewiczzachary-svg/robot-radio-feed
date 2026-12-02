@@ -1688,6 +1688,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/dd4e5c3a-4c96-1c36-10ce-020c3801a6be.mp3",
+     "audio_bytes": 2677907,
+     "audio_sha256": "dd4e5c3a4c961c3610ce020c3801a6be8833b7ff08458670fb200dd7ead332ed",
+     "event_id": "planetary-rovers-when-curiosity-read-its-first-martian-soil-samples-2012-12-03",
+     "guid": "dd4e5c3a-4c96-1c36-10ce-020c3801a6be",
+     "locale": "en-us",
+     "source_ids": [
+      "16d8dbf9c32f2265531052b2f3c58171089305ca269a3ed2a99cefc753bd45d0"
+     ],
+     "source_url": "https://science.nasa.gov/resource/curiositys-rocknest-workplace/"
+    },
+    {
      "audio": "audio/b933639b-5a01-3f33-6bfb-9a9c8ba91630.mp3",
      "audio_bytes": 2546250,
      "audio_sha256": "b933639b5a013f336bfb9a9c8ba916300f9e62ff498b4a9447388745ff6a7a84",
