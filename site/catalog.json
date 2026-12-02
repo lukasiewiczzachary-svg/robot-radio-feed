@@ -4147,6 +4147,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "when-a-soft-swimming-robot-carried-a-load-2015-12-03",
+    "lang": "en",
+    "title": "When a Soft Swimming Robot Carried a Load",
+    "description": "In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.",
+    "original": "2015-12-03",
+    "published": "2015-12-03",
+    "source": "https://www.nature.com/articles/srep17414.pdf",
+    "paragraphs": [
+      "In a glass tube filled with liquid, a small soft robot reached a separate object, held it with a gripper and carried it to another position. Scientific Reports published the work on December 3, 2015. Chaolei Huang, Jiu-an Lv and colleagues at institutions in China and the United States used light from outside the tube to provide energy and control the robot. The swimmer carried no battery or onboard electronics.",
+      "The paper shows movement through liquid separately from handling the object. In one part of the study the researchers documented the swimmer moving forward as its flexible tail swung. In another they used the gripper to catch and transport a load. A swimmer can move without doing anything to an object. The handling example showed that the load moved with the swimmer after it had been grasped.",
+      "In an analysis of one recorded carry, the authors traced the robot’s movement from video frames. It traveled more slowly after the grasp and moved closer to one side of the tube. The authors offered a change in the illumination reaching the swimmer as one possible explanation for the drop in speed. The comparison does not isolate the effect of adding the load or establish a typical speed across other loads or settings.",
+      "The robot’s response to light made it possible to demonstrate both swimming and grasping without putting a power supply or control electronics on the swimmer itself. The external system still supplied the energy and determined the actions. This was a physical laboratory demonstration, not a robot that looked for objects on its own or a test of performance outside the tube."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "when-hayabusa2-called-home-2014-12-03",
