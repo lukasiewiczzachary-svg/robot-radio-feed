@@ -1474,6 +1474,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "autonomous-delivery-vans",
+    "show_name": "Autonomous Delivery Vans",
+    "key": "when-dhl-launched-an-autonomous-van-at-a-singapore-logistics-site-2025-12-03",
+    "lang": "en",
+    "title": "When DHL Launched an Autonomous Van at a Singapore Logistics Site",
+    "description": "On December 3, 2025, DHL Supply Chain reported that an autonomous electric van was transporting materials between storage zones at its Singapore logistics site serving Infineon Technologies. Autonomous Delivery Vans follows how Zelostech and DHL moved from a startup competition and local trial to a named operation, and separates that launch from projected emissions reductions and plans to expand onto selected public roads subject to approval.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://www.dhl.com/sg-en/home/press/press-archive/2025/dhl-supply-chain-launches-singapores-first-autonomous-vehicle-in-supply-chain-operations.html",
+    "paragraphs": [
+      "On December 3, 2025, DHL Supply Chain said it had put an electric autonomous vehicle into operation at its Asia Pacific Advanced Regional Centre in Singapore. The van moved goods and materials between storage zones in an existing operation serving semiconductor company Infineon Technologies. The launch was not the public-road deployment DHL described as a possible next step.",
+      "DHL developed the vehicle with Zelostech. The partnership grew out of DHL’s 2025 startup competition for the Middle East and Africa, which Zelostech won. DHL said its Dubai and Singapore teams then worked together to identify a use for the vehicle and conducted a proof-of-concept trial in Singapore. DHL described that trial as successful, but its announcement did not give a result table or criteria for the trial. The December launch was the step from that trial into a named logistics operation.",
+      "DHL said the vehicle was integrated with its warehouse management systems. Zelostech’s announcement on the same day identified the underlying platform as its RoboVan, and described the partnership in the context of its logistics business. The two companies were announcing the same project. Their accounts identify a vehicle and a task, not an independent assessment of safety or performance. Zelostech also named earlier collaborations with Emirates Post and Pos Malaysia. Those were examples from its own portfolio, not further deployments under the Singapore announcement.",
+      "DHL projected that the electric vehicle would cut annual carbon emissions by more than 80% compared with the diesel truck previously used. It distinguished a vehicle with no tailpipe emissions from the previous diesel truck, but did not publish a full year of measured results or a full accounting of emissions from the operation. An electric vehicle’s lack of a tailpipe does not itself measure the size of an annual cut.",
+      "DHL characterized the launch as Singapore’s first autonomous vehicle designed specifically for supply chain operations. That is its narrower claim about a particular use, not an independent determination that the vehicle was the country’s first autonomous van.",
+      "The company called the existing deployment the first phase of its local plan. It said a second phase could extend the work to selected public roads and additional customer operations, pending regulatory approval. The December announcement reported an actual job at a particular logistics site. It did not announce permission to take the service onto public roads or results from a wider rollout."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
