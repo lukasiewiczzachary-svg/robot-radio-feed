@@ -75,6 +75,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "waymo-picks-amd-for-robotaxi-computing-2026-12-01",
+    "lang": "en",
+    "title": "Waymo Picks AMD for Robotaxi Computing",
+    "description": "Waymo announced a multiyear agreement with AMD on December 1, 2026, selecting embedded computing products for its robotaxi platform. Waymo had already named AMD as a partner in August. The new deal is a sourcing milestone, not a new city launch or a result showing better vehicle performance or safety.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://waymo.com/blog/2026/12/waymoxamd/",
+    "paragraphs": [
+      "Waymo announced a multiyear agreement with AMD on December 1, 2026, saying it had selected the chip supplier’s embedded computing products for its autonomous-driving platform. The deal covers a part of the system behind Waymo’s ride-hailing service. It is not an announcement of a new robotaxi service, a switch across the entire fleet, or a test showing the processors made the vehicles safer.",
+      "## What the agreement covers",
+      "Waymo says it uses AMD embedded technology, including x86 processors, alongside its own technology and products from other suppliers. The company describes several broad kinds of work done in the vehicle: interpreting what its sensors register, planning what the vehicle should do, and supporting its response. Waymo did not specify which particular vehicles or markets the newly announced agreement would cover, when any new hardware would go into cars, or what the deal is worth.",
+      "“Embedded” is useful here because it describes where the computer does its work. A passenger uses a phone to request a ride, but the driving platform’s computer is in the vehicle. Selection of a processor for that platform says something about the parts of the system Waymo buys from others. It does not tell us how any decision is made on the road or how well the complete system performs.",
+      "## AMD wasn’t new to Waymo",
+      "In an August 20 account of its onboard computing, Waymo had already included AMD among several technology partners and described purpose-built chips of its own. The December announcement adds a specific selection and a multiyear agreement. It does not establish that AMD is new to the platform, that it becomes the sole supplier, or that Waymo is dropping its own chips. AMD’s newsroom points readers to Waymo’s announcement rather than presenting a separate account of the agreement.",
+      "## The service and the agreement are separate",
+      "Waymo said its technology was already supporting fully autonomous ride-hailing in 15 U.S. cities. That is the company’s description of its existing service, not a list of locations receiving hardware under the new agreement. Waymo framed the partnership as support for expansion but did not report new city openings or measured gains in power, speed, or safety attributable to the agreement.",
+      "The distinction matters for following a robotaxi rollout. A supplier can be selected before a passenger sees any change. A platform can use parts from several vendors without each part being new to the whole fleet. And a contract can tell us which company Waymo intends to buy from without telling us which vehicles will get which parts. The December news is the agreement. Any change riders can observe, or any measured improvement in the complete system, would need its own evidence."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "ifr-opens-its-global-robotics-award-2026-12-01",
