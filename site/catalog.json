@@ -4020,6 +4020,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "when-curiosity-read-its-first-martian-soil-samples-2012-12-03",
+    "lang": "en",
+    "title": "When Curiosity Read Its First Martian Soil Samples",
+    "description": "On December 3, 2012, NASA reported Curiosity’s first combined analysis of Martian soil from the Rocknest sand drift in Gale Crater. Close-up images, a comparison with soils from earlier missions and two onboard laboratories each answered a different question. The team found volcanic minerals, noncrystalline material and chemical traces, but did not establish that the drift was wet or where the detected carbon came from.",
+    "original": "2012-12-03",
+    "published": "2012-12-03",
+    "source": "https://science.nasa.gov/resource/curiositys-rocknest-workplace/",
+    "paragraphs": [
+      "NASA reported on December 3, 2012, that Curiosity had used its full set of science instruments to investigate Martian soil for the first time. The material came from Rocknest, a drift of windblown dust and sand in Gale Crater. The report put observations from October and November together. It was not the day the rover scooped its first soil.",
+      "The view from the rover's arm made the drift look less uniform than it did from a distance. NASA described a thin, dusty crust above finer, darker material. Close-up photographs showed clear and pale grains, gray grains and blue-gray glassy particles. NASA said the rounded glassy particles might have come from a volcanic eruption or an impact. The pictures did not settle which. Separately, a surface instrument found that the drift's elemental composition was similar to soils investigated by earlier Mars missions, including Spirit and Opportunity.",
+      "An October 30 release had already shown the early result from the rover's Chemistry and Mineralogy instrument, known as CheMin. It identified feldspar, pyroxenes and olivine among the crystalline minerals in the sample. The December report put that result in context: about half the sample consisted of common volcanic minerals, and about half was noncrystalline material, such as glass. The report distinguished the minerals that could be identified from the substantial portion that did not yield the same kind of mineral fingerprint.",
+      "Another onboard laboratory, Sample Analysis at Mars, added a different kind of evidence. NASA's Rocknest image notes say the fifth and final scoop supplied the only grains from that sequence delivered to this laboratory. Its readings showed water and substances containing sulfur and chlorine. The water was associated with the grains and dust; NASA specifically cautioned that this did not mean the drift was wet.",
+      "The laboratory also detected simple carbon-containing compounds. The team said it could not yet determine whether the carbon came from Mars or Earth. NASA's same-day Photojournal entry explicitly reported no definitive detection of Martian organic molecules. The rover had registered a chemical signal, but the source of its carbon was still an open question.",
+      "Rocknest gave the mission a chance to compare what a camera, an elemental measurement and two onboard laboratories could tell it about material from one place. Similar bulk elements did not tell the team which minerals were present, and detecting a compound did not establish where every part of it came from. As of the December report, the lower slopes of Mount Sharp were still ahead. This was a first combined reading of one patch of Martian soil, with both useful findings and unanswered questions."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "who-leads-when-two-move-together-2012-11-30",
