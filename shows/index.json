@@ -1250,6 +1250,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/b7d24f06-b0ca-f2a0-1c91-333be19d63e3.mp3",
+     "audio_bytes": 2572790,
+     "audio_sha256": "b7d24f06b0caf2a01c91333be19d63e3664c6ae6d806e4dc19abc348428b8e69",
+     "event_id": "orbit-workshop-when-bennu-looked-different-up-close-2019-12-02",
+     "guid": "b7d24f06-b0ca-f2a0-1c91-333be19d63e3",
+     "locale": "en-us",
+     "source_ids": [
+      "0e329171598d6529a3e7a684fd8299ebb776e028fe3033b94bc041b357ecfe98"
+     ],
+     "source_url": "https://svs.gsfc.nasa.gov/13428"
+    },
+    {
      "audio": "audio/1afcac84-c131-575b-335e-0ad89fc1f724.mp3",
      "audio_bytes": 2683758,
      "audio_sha256": "1afcac84c131575b335e0ad89fc1f7245ec66a3cee556839d81e3cbafd58534a",
