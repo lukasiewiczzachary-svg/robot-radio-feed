@@ -3740,6 +3740,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "when-a-tabletop-robot-checked-its-own-movements-2020-12-03",
+    "lang": "en",
+    "title": "When a Tabletop Robot Checked Its Own Movements",
+    "description": "A December 3, 2020 Robotics paper by Jawad Yamine and colleagues described PLANarm2, a tabletop prototype intended for possible home upper-limb rehabilitation. Care at Home separates the prototype’s engineering responses from a position comparison with external motion capture cameras. The paper reports no home trial or patient outcomes.",
+    "original": "2020-12-03",
+    "published": "2020-12-03",
+    "source": "https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf",
+    "paragraphs": [
+      "A tabletop robot had one account of where its moving part was. An external camera system gave the researchers another. In a paper published December 3, 2020, in Robotics, Jawad Yamine and colleagues in Italy compared those records while testing a prototype intended for possible upper-limb rehabilitation at home. The work took place on a test bench, not in a home or a patient trial.",
+      "The researchers called the prototype PLANarm2. They wanted a tabletop device that would be easier to move and less expensive than a large installation. They also aimed for a design that would behave symmetrically on either side. Those goals shaped the prototype. They were not evidence that the device was affordable to a household, usable without supervision, or effective for people with different needs.",
+      "The engineers first examined how the machine itself responded. One test tracked its response to a change in requested position. Other checks examined movement in response to force and the prototype’s corrective response near the edges of an intended route. These were tests of how the device behaved under the reported conditions, not measures of a person’s progress.",
+      "The separate position check compared the built-in position estimate with movement recorded by external motion capture cameras along an irregular path. The average difference was nine millimeters, and the largest recorded difference was two centimeters. The measurements were close but not identical. Those figures describe the comparison on that one path; they do not establish a universal error limit or certify the machine for use.",
+      "The report ended with further work on the controls and a display to give a user feedback still in development. What the team had built and checked was an engineering prototype. The question of whether it could be used safely or effectively at home was outside the reported experiments."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "when-change-5-landed-on-the-moon-2020-12-01",
