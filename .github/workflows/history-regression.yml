@@ -1,0 +1,28 @@
+name: History regression
+on:
+  pull_request:
+    paths: ['site/history.js', 'history/index.html', 'es/history/index.html', 'tests/history-regression.mjs', '.github/workflows/history-regression.yml']
+  push:
+    branches: [main]
+    paths: ['site/history.js', 'history/index.html', 'es/history/index.html', 'tests/history-regression.mjs', '.github/workflows/history-regression.yml']
+permissions:
+  contents: read
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/history-regression.mjs
+      - name: Check canonical Pages after deployment
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          origin=https://lukasiewiczzachary-svg.github.io/robot-radio-feed
+          for attempt in {1..50}; do
+            if curl -fsS --max-time 8 "$origin/history/" | cmp -s history/index.html - &&
+               curl -fsS --max-time 8 "$origin/es/history/" | cmp -s es/history/index.html - &&
+               curl -fsS --max-time 8 "$origin/site/history.js?v=4" | cmp -s site/history.js -; then exit 0; fi
+            sleep 8
+          done
+          echo "Canonical History did not match this deployment" >&2
+          exit 1
