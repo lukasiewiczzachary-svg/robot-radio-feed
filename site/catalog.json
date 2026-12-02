@@ -1817,6 +1817,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "when-a-study-measured-posture-at-a-surgical-console-2024-12-03",
+    "lang": "en",
+    "title": "When a Study Measured Posture at a Surgical Console",
+    "description": "In a study published December 3, 2024, in Sensors, researchers at the Jesús Usón Minimally Invasive Surgery Centre in Spain reported measured posture and muscle activity from seven surgeons doing four types of console exercises. The Robotic OR follows the cutting, peg, maze and suturing comparisons and explains why a predictive fit is not a ranking of surgeons or evidence about patient outcomes.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-24-07721/article_deploy/sensors-24-07721.pdf",
+    "paragraphs": [
+      "Seven surgeons sat at a robotic console and completed four kinds of training exercises. Researchers from the Jesús Usón Minimally Invasive Surgery Centre in Spain recorded how the participants moved and how their muscles responded. The December 3, 2024, study in Sensors concerned the people using the console. It did not involve operating on patients.",
+      "The group included three surgeons experienced in laparoscopy, two experienced in microsurgery and two who were novices in both specialties. All used the same research platform and received an introductory session. The exercises were cutting, peg transfer, a maze and suturing practice. The analysis separated left- and right-hand cutting, yielding five conditions across the four exercise types.",
+      "Wearable sensors recorded posture and muscle activity. The researchers examined the neck, shoulders and wrists and used the Rapid Upper Limb Assessment to rate aspects of posture. That assessment is not a diagnosis, and electrical activity recorded from a muscle is not itself an injury. The two measurements gave researchers different ways to look at the same exercise.",
+      "The results depended on the task. During peg transfer, the authors reported less shoulder flexion than during cutting. In the maze exercise, shoulder positions were broadly comparable to those in earlier tasks, but the authors reported higher average deltoid activity than in cutting, about 30% versus 10% of the study’s reference contraction. In suturing practice, the paper describes more right forearm muscle activity even though wrist movement was in a similar range to the maze. In this dataset, position alone did not account for all differences in activity.",
+      "The novice group scored more favorably on some posture measures. The paper rated wrist posture in the medium-to-high risk range across all three experience groups. The findings do not show that being a novice caused better posture, or that one background is consistently better at console work. Each group had only two or three participants, and the categories tracked experience in laparoscopy and microsurgery rather than an independent group of expert robotic surgeons.",
+      "The authors also fit models to estimate values in the posture data. Their strongest reported model used multiple linear regression. On the reserved test data, the microsurgery group had stronger fits for cutting and suturing; the novice group had stronger fits for peg transfer and the maze. Those comparisons describe how well the models fit measurements in this experiment, not who performed the exercise better. More than 140,000 records came from seven people, not from a large sample of surgeons. Whether the results hold in other settings or longer operations remained an open question."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "when-a-lander-rehearsed-on-earth-2024-12-03",
