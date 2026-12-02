@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Soft Swimming Robot Carried a Load</title>
+<description>In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>321</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nature.com/articles/srep17414.pdf</link>
+<guid isPermaLink="false">79c2296a-5259-f38f-a0e6-86a2c3bfc229</guid>
+<pubDate>Wed, 02 Dec 2026 12:59:32 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/79c2296a-5259-f38f-a0e6-86a2c3bfc229-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/79c2296a-5259-f38f-a0e6-86a2c3bfc229.mp3" length="2570492" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.</p><p>Original sources:</p><ul><li><a href="https://www.nature.com/articles/srep17414.pdf">Scientific Reports original (December 3, 2015): light-driven swimming, grasping and carrying in a laboratory tube</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When Two Robot Arms Had to Fit</title>
 <description>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</description>
 <itunes:author>Robot Radio</itunes:author>

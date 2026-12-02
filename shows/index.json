@@ -2891,6 +2891,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/79c2296a-5259-f38f-a0e6-86a2c3bfc229.mp3",
+     "audio_bytes": 2570492,
+     "audio_sha256": "79c2296a5259f38fa0e686a2c3bfc22951dab8c96e4af06f8a64d151cbdf19d9",
+     "event_id": "the-manipulation-lab-when-a-soft-swimming-robot-carried-a-load-2015-12-03",
+     "guid": "79c2296a-5259-f38f-a0e6-86a2c3bfc229",
+     "locale": "en-us",
+     "source_ids": [
+      "c753e09c0d393e1f773fcdcdc1d757fc20e08886a7fb7e9472a0e58f0beae9bc"
+     ],
+     "source_url": "https://www.nature.com/articles/srep17414.pdf"
+    },
+    {
      "audio": "audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3",
      "audio_bytes": 2439043,
      "audio_sha256": "7afe30350cc43657b289ca01535f0df225b9b79f9e6f2e1963c7e2abae4aee0d",
