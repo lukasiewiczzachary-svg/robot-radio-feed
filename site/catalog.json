@@ -2620,6 +2620,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-abb-opened-its-robot-factory-in-shanghai-2022-12-02",
+    "lang": "en",
+    "title": "When ABB Opened Its Robot Factory in Shanghai",
+    "description": "ABB opened a robotics factory in Kangqiao, Shanghai on December 2, 2022. The company described a $150 million complex with modular production cells, mobile robots and an 8,000-square-meter research center. The opening shows how ABB arranged the site, not how much it produced or how it performed.",
+    "original": "2022-12-02",
+    "published": "2022-12-02",
+    "source": "https://resources.news.e.abb.com/attachments/published/97670/en-US/19F16D94C15A/20221202_ABB_opens_state-of-the-art_robotics_mega_factory_in_Shanghai_EN.pdf",
+    "paragraphs": [
+      "On December 2, 2022, ABB announced that it had opened a robotics factory in Kangqiao, Shanghai. It put the investment at $150 million and described a 67,000-square-meter complex for manufacturing and research. The most revealing detail was the layout: ABB said the site did not use a traditional fixed assembly line. It described separate production cells served by mobile robots.",
+      "## The factory makes robots, and uses them",
+      "The company called the cells modular and said they were digitally connected. It identified mobile robots as part of the system that serves the cells. Other robots were assigned work such as screwdriving, assembly and handling materials. The distinction is useful: a machine that carries parts between work areas is not doing the same job as a machine that works on a part at one of those areas. Both support the manufacture of robots.",
+      "A fixed line makes the sequence easy to picture because work proceeds along a defined route. A factory arranged around workcells puts more emphasis on coordination among work areas. That is a difference in layout, not an outcome. ABB described virtual planning and production management as part of the facility. Its release did not show how much time the arrangement saved, how many finished robots it made in a given period, or how it compared with the previous site on safety.",
+      "## Manufacturing and research on the same site",
+      "ABB also described an 8,000-square-meter research and development center. It said the center would work on areas such as machine vision, software and virtual representations of physical systems. An open lab was intended for work with customers and partners. The opening put that work and robot production at the same address; it did not establish that the research topics named in the release had already produced new products. ABB also said it had trained more than a million people in China since 2005 through existing education partnerships. That was a company-wide historical figure for China, not an enrollment count for the new lab.",
+      "## A replacement inside a larger network",
+      "ABB said the Shanghai factory replaced its existing local site and would support customers in Asia. The announcement identified two other robotics factories with different regional roles: Västerås, Sweden, serving Europe, and Auburn Hills, Michigan, serving the Americas. ABB said China accounted for 51% of worldwide robot installations in 2021, a market-wide figure rather than its own market share or the output of the new factory. The story was not that ABB had begun manufacturing robots for the first time or had moved all of that work to Shanghai. It had opened a replacement site with a different production layout and a research center alongside it. Whether that design improved output or made it easier to change what the site produced was a question the opening announcement could not answer."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "when-trelleborg-completed-a-pipe-repair-robotics-deal-2022-12-01",
