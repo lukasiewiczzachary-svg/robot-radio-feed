@@ -82,6 +82,22 @@
           }
         }
       }
+    },
+    "long-haul-autonomy": {
+      "en-us": {
+        "title": "Long Haul Autonomy",
+        "links": {
+          "spotify": "https://open.spotify.com/show/2IXn3ST5xnezRlPrYjxvST"
+        },
+        "episodes": {
+          "7920ca3b-74f9-11a8-6491-89e1377c4ebf": {
+            "title": "When Kodiak Published Its Trucking Safety Report",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4FP0ehCRuiTRXqosIRuhU7"
+            }
+          }
+        }
+      }
     }
   }
 }
