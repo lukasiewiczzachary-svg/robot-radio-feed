@@ -1817,6 +1817,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "when-changing-an-arms-shape-changed-its-motion-2024-12-03",
+    "lang": "en",
+    "title": "When Changing an Arm’s Shape Changed Its Motion",
+    "description": "A December 3, 2024 Applied Sciences study from researchers in Greece compared a reconfigurable robot arm’s physical movements with model predictions. The Manipulation Lab looks at a same-path drop in joint torque, the stretches where that advantage did not hold, and the position errors that remained on the bench. The arm was tested in free motion without an external load.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://mdpi-res.com/d_attachment/applsci/applsci-14-11265/article_deploy/applsci-14-11265.pdf",
+    "paragraphs": [
+      "A robotic arm can trace the same path with more than one physical arrangement. In a December 3, 2024, Applied Sciences paper, Nikolaos Stravopodis and Vassilis Moulianitis compared predictions with movements of a reconfigurable arm in the lab. They observed less joint effort in one comparison after changing the arrangement, but the physical arm still deviated from the paths it was meant to follow.",
+      "The authors, from the University of the Aegean and the University of the Peloponnese in Greece, used an existing prototype and a design approach from earlier work. The December study tested how well the calculations reflected the arm’s behavior in physical experiments. The arm followed circular and rectangular paths without working against an external load. The researchers changed the arm’s arrangement between tests; the paper did not report the robot changing its structure by itself while moving.",
+      "The calculations captured the broad trends in how fast the joints moved and how much turning effort they produced. The experimental records fluctuated more than the calculated curves. The authors discussed friction and other effects not fully represented by the model. Agreement at the level of an overall trend did not mean the model reproduced each change in the real arm.",
+      "In a comparison on the same circular path, a configuration selected for that task had joint speeds similar to those of the reference arrangement. The median combined torque measure was 41% lower, and the selected arrangement showed lower torque for 74% of the run. It did not have the advantage throughout the comparison. The paper did not report that the robot consumed 41% less electricity.",
+      "A separate comparison asked how closely the arm’s tip followed its intended path. In lower-performing stretches of the two paths shown, horizontal errors persisted and vertical errors reached about 1.5 to 2 centimeters, even though the movements were meant to stay in a plane. The physical tests therefore supported a narrower conclusion than a general performance claim: the arm’s arrangement mattered for the tested movements, but matching the model’s broad trends did not eliminate errors on the bench. The study did not test handling an external load or working in contact with a surface."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "when-a-study-measured-posture-at-a-surgical-console-2024-12-03",
