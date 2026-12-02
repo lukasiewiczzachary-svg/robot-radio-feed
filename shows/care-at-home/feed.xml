@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/cover.jpg</url><title>Care at Home</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Tabletop Robot Checked Its Own Movements</title>
+<description>A December 3, 2020 Robotics paper by Jawad Yamine and colleagues described PLANarm2, a tabletop prototype intended for possible home upper-limb rehabilitation. Care at Home separates the prototype’s engineering responses from a position comparison with external motion capture cameras. The paper reports no home trial or patient outcomes.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>326</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf</link>
+<guid isPermaLink="false">f86b3166-fd73-e2e9-4443-b85969637ff3</guid>
+<pubDate>Wed, 02 Dec 2026 15:52:50 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/f86b3166-fd73-e2e9-4443-b85969637ff3-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3" length="2605600" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2020 Robotics paper by Jawad Yamine and colleagues described PLANarm2, a tabletop prototype intended for possible home upper-limb rehabilitation. Care at Home separates the prototype’s engineering responses from a position comparison with external motion capture cameras. The paper reports no home trial or patient outcomes.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf">Robotics original (December 3, 2020): engineering tests and external motion capture of a tabletop prototype</a></li></ul>]]></content:encoded></item>
+<item>
 <title>A Wheelchair Route to the Gate</title>
 <description>Zurich Airport announced a three-year trial of four self-driving wheelchairs on November 16, 2026. Initially the chairs are to connect the airside waiting area for passengers with reduced mobility with the gates in Dock A. Passengers can still choose personal assistance.
 

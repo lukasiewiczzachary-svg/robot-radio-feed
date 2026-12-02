@@ -395,6 +395,18 @@
    "feed": "shows/care-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3",
+     "audio_bytes": 2605600,
+     "audio_sha256": "f86b3166fd73e2e94443b85969637ff3d821622a53d5bf95d0ea62175d7dee42",
+     "event_id": "care-at-home-when-a-tabletop-robot-checked-its-own-movements-2020-12-03",
+     "guid": "f86b3166-fd73-e2e9-4443-b85969637ff3",
+     "locale": "en-us",
+     "source_ids": [
+      "8ddc82779fea353d55f89444c9c458368422608ffa5db53e8aee3de97b531d4e"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf"
+    },
+    {
      "audio": "audio/5a331356-dacf-1e5d-3ccb-e4ef4105e9c7.mp3",
      "audio_bytes": 2709672,
      "audio_sha256": "5a331356dacf1e5d3ccbe4ef4105e9c748081c230106febebb64cfa2a2f92f7e",
