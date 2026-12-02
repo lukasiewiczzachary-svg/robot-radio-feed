@@ -11,9 +11,17 @@
  const pad=x=>String(x).padStart(2,'0');
  const max=m=>new Date(Date.UTC(2000,m,0)).getUTCDate();
  const safe=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
- // Include only archive entries supported by the production desk's known primary archives.
- const sourceURL=value=>{try{const u=new URL(value);return u.protocol==='https:'&&['ntrs.nasa.gov','image-ppubs.uspto.gov','patentimages.storage.googleapis.com','www.jstage.jst.go.jp'].includes(u.hostname)?u.href:''}catch{return ''}};
- const audioURL=audio=>{try{const u=new URL(audio.url);return audio.verified&&u.origin===location.origin&&/^\/robot-radio-feed\/audio\/[a-z0-9-]+\.mp3$/.test(u.pathname)?u.href:''}catch{return ''}};
+ // The production catalog supplies independently reviewed article sources.
+ const sourceURL=value=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.hostname.includes('.')?u.href:''}catch{return ''}};
+ const localAudio=value=>{try{const u=new URL(value,location.origin);return u.origin===location.origin&&!u.search&&!u.hash&&/^\/robot-radio-feed\/audio\/[a-z0-9-]+\.mp3$/.test(u.pathname)?u.href:''}catch{return ''}};
+ const listenKeys=new Set();let listenUnavailable=false;
+ const identity=(show,lang,guid,url)=>JSON.stringify([show,lang,guid,url]);
+ const audioURL=row=>{
+   const url=row.audio?.url&&localAudio(row.audio.url);
+   if(!url)return '';
+   const guid=row.audio.id||new URL(url).pathname.split('/').at(-1).slice(0,-4);
+   return listenKeys.has(identity(row.show,row.lang,guid,url))?url:'';
+ };
  const srcText=t('Original source','Fuente original'), listen=t('Listen','Escuchar');
  const pattern=/^(\d{4})-(\d{2})-(\d{2})$/;
  // Editorial milestone: independently dated by NASA, separate from archive publication dates.
@@ -35,7 +43,7 @@
    card.append(el('p',dateLabel+date(m,d,Number(row.original.slice(0,4)),{dateStyle:'long'}),'rr-history-meta'));
    if(row.description)card.append(el('p',row.description));
    const links=el('p','','rr-history-links');links.append(a(sourceURL(row.source),srcText));
-   const audio=audioURL(row.audio);if(audio)links.append(a(audio,listen));
+   const audio=audioURL(row);if(audio)links.append(a(audio,listen));else links.append(el('span',listenUnavailable&&row.audio?t('Audio status unavailable','Estado del audio no disponible'):t('Article only','Solo artículo')));
    card.append(links);return card;
  };
  function render(){
@@ -59,7 +67,8 @@
      patent.append(a('https://ntrs.nasa.gov/citations/20160014462',t('NASA patent record','Registro de la patente en la NASA')));out.append(patent);
    }
    if(!matches.length){status.textContent=showMilestone?'':t('No published archive stories in this language for this date. Try another day.','No hay historias publicadas en este idioma para esta fecha. Prueba con otro día.');return}
-   status.textContent='';let year='', group;
+   const playable=matches.filter(audioURL).length;
+   status.textContent=(matches.length===1?t('1 story','1 historia'):matches.length+t(' stories',' historias'))+' · '+(listenUnavailable?t('audio status unavailable','estado del audio no disponible'):playable+t(' with audio',' con audio'));let year='', group;
    for(const row of matches){const y=row.original.slice(0,4);if(y!==year){year=y;group=el('div','');group.append(el('h3',year,'rr-history-year'));out.append(group)}group.append(story(row))}
  }
  by('picker').onsubmit=e=>e.preventDefault();
@@ -67,7 +76,13 @@
  by('day').onchange=()=>{d=Number(by('day').value);change()};
  by('today').onclick=()=>{m=today.month;d=today.day;by('month').value=m;refreshDays();change()};
  render();
- fetch(B+'/site/catalog.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
+ const read=path=>fetch(B+'/'+path).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+ Promise.all([read('site/catalog.json'),read('site/listen-index.json').catch(()=>null)]).then(([data,queue])=>{
+   listenUnavailable=!Array.isArray(queue);
+   for(const entry of listenUnavailable?[]:queue){
+     const url=entry?.audio&&localAudio(entry.audio);
+     if(url&&entry.guid&&Number(entry.duration)>0)listenKeys.add(identity(entry.show,entry.lang,entry.guid,url));
+   }
    const seen=new Set();
    records=data.filter(r=>{if(!r||r.lang!==language||!safe.test(r.show)||!safe.test(r.key)||!r.title||!pattern.test(r.original)||!pattern.test(r.published)||!sourceURL(r.source))return false;
      const [,y,m,d]=r.original.match(pattern).map(Number);
