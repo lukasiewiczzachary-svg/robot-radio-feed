@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg</url><title>Sim to Real</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Path Looked Different on the Test Bench</title>
+<description>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>334</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf</link>
+<guid isPermaLink="false">f932e8a1-cb10-ac11-dc08-64980b424273</guid>
+<pubDate>Wed, 02 Dec 2026 14:57:55 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/f932e8a1-cb10-ac11-dc08-64980b424273-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3" length="2672474" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf">Electronics original (December 3, 2025): simulated paths and laboratory measurements on a parallel robot</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When a Balancing Robot Reached the Test Bench</title>
 <description>A December 3, 2025 Sensors study compared a two-wheeled robot’s modeled balance with its measured response on a test bench. Maciej Salwa and Izabela Krzysztofik reported more consistent timing, lower accumulated error after a series of changes, and a faster recovery in one controlled comparison. The findings apply to the tested lab robot, not to field use or safety certification.</description>
 <itunes:author>Robot Radio</itunes:author>

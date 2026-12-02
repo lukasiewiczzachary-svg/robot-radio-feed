@@ -2481,6 +2481,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3",
+     "audio_bytes": 2672474,
+     "audio_sha256": "f932e8a1cb10ac11dc0864980b424273674520840c2da63e66d7c7e2543649eb",
+     "event_id": "sim-to-real-when-a-robot-path-looked-different-on-the-test-bench-2025-12-03",
+     "guid": "f932e8a1-cb10-ac11-dc08-64980b424273",
+     "locale": "en-us",
+     "source_ids": [
+      "47f96b43e3206ba2c6acfff15178f4f5b9a05398b380440226e467434c038057"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf"
+    },
+    {
      "audio": "audio/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3.mp3",
      "audio_bytes": 2859719,
      "audio_sha256": "b0fa87caec4d00f528af873b4ebdc8d3a88f39b85d671094953424c976114e7c",
