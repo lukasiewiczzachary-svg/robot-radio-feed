@@ -3756,7 +3756,30 @@
       "The separate position check compared the built-in position estimate with movement recorded by external motion capture cameras along an irregular path. The average difference was nine millimeters, and the largest recorded difference was two centimeters. The measurements were close but not identical. Those figures describe the comparison on that one path; they do not establish a universal error limit or certify the machine for use.",
       "The report ended with further work on the controls and a display to give a user feedback still in development. What the team had built and checked was an engineering prototype. The question of whether it could be used safely or effectively at home was outside the reported experiments."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml",
+      "id": "f86b3166-fd73-e2e9-4443-b85969637ff3"
+    },
+    "reader_transcript": [
+      "This is Robot Radio.",
+      "You are listening to care at home.",
+      "The original report date is December third, twenty twenty.",
+      "When a tabletop robot checked its own movements.",
+      "A small robot sitting on a table can report where its moving part is. That does not mean the reported position is exactly where the part is in the room. Researchers in italy compared the prototype's own position estimate with a separate camera record. Their report appeared in the journal robotics. It was an engineering study about a device the team hoped could one day support rehabilitation at home.",
+      "The possibility of using a table was part of the original design problem. The researchers wanted something portable and affordable. They also wanted the mechanism to behave symmetrically on either side. Those goals tell us why the prototype took up a different kind of space from a permanent installation. The paper did not report what a household would pay or what it would be like for a person to use the device alone.",
+      "The prototype was intended for work involving the upper limb. That explains why the engineers cared about movement on a flat plane. It does not turn a test of the machine into a test of someone's recovery. The researchers reported an assembled prototype and engineering checks. They did not report a home trial or a patient trial.",
+      "One of those checks asked how the machine responded when the requested position changed. The report shows a recording in which the moving part went briefly beyond the target before it settled. That was a check of a particular response, rather than an estimate of how it would behave through every possible motion. The important observation is that the machine did not go straight to the new position and stop instantly.",
+      "The researchers asked other questions about the engineering response. They examined how movement related to an applied force. A separate recording looked at the response when the moving part went beyond the edge of an intended route. The paper shows it went beyond that edge several times in the example. The team's measurements showed a corrective response, not a perfect boundary that the moving part never crossed.",
+      "Those records tell us what the prototype did in response to demands made in the lab. They do not answer another question. How closely did the machine's own position estimate match a separate view of where its moving part went? The engineers looked at that question with two records of the same movement. One came from the machine. The other came from motion capture cameras outside it.",
+      "The researchers compared those records along an irregular path. The paths were close, but they were not identical. The average difference was nine millimeters. The largest recorded difference was two centimeters. Those numbers describe the comparison the paper shows. An average is not a promise that each point in the path is within that distance. And the largest difference observed on one run is not a limit for every future run.",
+      "The report notes a disagreement around a change of direction. The authors discuss several possible contributors involving the machine and its measurements. The important point is that the study compared two actual records rather than assuming the built-in reading was exact. The result was evidence of how closely the traces matched in that example, not a precise breakdown of what caused every difference.",
+      "There is also a distinction between the path the robot was meant to follow and a measurement of where it went. Two records can agree about what happened without showing that the movement served an intended care purpose. That is why the report is best read by separating its measurements. One set concerns how the mechanism responded. Another concerns how two ways of observing its motion agreed.",
+      "The authors had more work ahead when they published. They described plans to refine the machine's responses and said they were developing a display to give feedback to a user. Neither was reported as a completed trial in a home. These are differences between the prototype they could measure in the lab and the use they hoped the next work would support.",
+      "The dates and the type of evidence make this a useful example of early care robotics. By the date of the paper, there was a real tabletop device. It had a measured response to a change in position. It also had two records of an irregular movement that the researchers could compare. What it did not yet have in the report was an account of how patients fared using it.",
+      "That leaves a more useful conclusion than saying the robot was ready. The engineering team had something physical to test and a way to check one of its own readings. They could see both how closely the records matched and where they disagreed. The report tells us what was measured on that bench, without making those measurements stand in for what could happen at home.",
+      "For care at home, this is Robot Radio."
+    ]
   },
   {
     "date_policy": "editorial-date-v1",
