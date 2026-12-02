@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When ABB Opened Its Robot Factory in Shanghai</title>
+<description>ABB opened a robotics factory in Kangqiao, Shanghai on December 2, 2022. The company described a $150 million complex with modular production cells, mobile robots and an 8,000-square-meter research center. The opening shows how ABB arranged the site, not how much it produced or how it performed.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>450</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://resources.news.e.abb.com/attachments/published/97670/en-US/19F16D94C15A/20221202_ABB_opens_state-of-the-art_robotics_mega_factory_in_Shanghai_EN.pdf</link>
+<guid isPermaLink="false">bc8d7fe9-b498-5001-2f52-5cc038777970</guid>
+<pubDate>Wed, 02 Dec 2026 08:32:33 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/bc8d7fe9-b498-5001-2f52-5cc038777970-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/bc8d7fe9-b498-5001-2f52-5cc038777970.mp3" length="3600134" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>ABB opened a robotics factory in Kangqiao, Shanghai on December 2, 2022. The company described a $150 million complex with modular production cells, mobile robots and an 8,000-square-meter research center. The opening shows how ABB arranged the site, not how much it produced or how it performed.</p><p>Original sources:</p><ul><li><a href="https://resources.news.e.abb.com/attachments/published/97670/en-US/19F16D94C15A/20221202_ABB_opens_state-of-the-art_robotics_mega_factory_in_Shanghai_EN.pdf">ABB official press release PDF · Shanghai robotics factory opening · December 2, 2022</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When a Digital Twin Checked a Robot’s Work</title>
 <description>Auburn University and the Korea Institute of Industrial Technology tested a digital twin that checks whether a robot completed its task. The Robot Cell separates the improvement in simulation from what the researchers observed on a physical arm and what their local data checks established.</description>
 <itunes:author>Robot Radio</itunes:author>

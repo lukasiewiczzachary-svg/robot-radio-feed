@@ -2933,6 +2933,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/bc8d7fe9-b498-5001-2f52-5cc038777970.mp3",
+     "audio_bytes": 3600134,
+     "audio_sha256": "bc8d7fe9b49850012f525cc0387779709d0185640bcf0226942974a5e77335b0",
+     "event_id": "the-robot-cell-when-abb-opened-its-robot-factory-in-shanghai-2022-12-02",
+     "guid": "bc8d7fe9-b498-5001-2f52-5cc038777970",
+     "locale": "en-us",
+     "source_ids": [
+      "e10e2412678eb3612db7a74d9e3db11ebceed073ff3d5c3b1ab3b89c4ffe1b8d"
+     ],
+     "source_url": "https://resources.news.e.abb.com/attachments/published/97670/en-US/19F16D94C15A/20221202_ABB_opens_state-of-the-art_robotics_mega_factory_in_Shanghai_EN.pdf"
+    },
+    {
      "audio": "audio/1f441d15-8e9e-1c0a-af9d-413112c7588a.mp3",
      "audio_bytes": 2704029,
      "audio_sha256": "1f441d158e9e1c0aaf9d413112c7588a03a2fe19e26c9190e039699d75b79797",
