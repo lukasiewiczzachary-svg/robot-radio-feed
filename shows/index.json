@@ -254,6 +254,18 @@
    "feed": "shows/autonomous-delivery-vans/feed.xml",
    "items": [
     {
+     "audio": "audio/9ce890a9-7183-849b-36fd-2dab4fe8c56e.mp3",
+     "audio_bytes": 3727612,
+     "audio_sha256": "9ce890a97183849b36fd2dab4fe8c56e525730910c2ae55605938900124342ba",
+     "event_id": "autonomous-delivery-vans-when-dhl-launched-an-autonomous-van-at-a-singapore-logistics-site-2025-12-03",
+     "guid": "9ce890a9-7183-849b-36fd-2dab4fe8c56e",
+     "locale": "en-us",
+     "source_ids": [
+      "606fb5d7fdb6bb97095f8da0a95616f8122279728a034014cb18ee52c06c3510"
+     ],
+     "source_url": "https://www.dhl.com/sg-en/home/press/press-archive/2025/dhl-supply-chain-launches-singapores-first-autonomous-vehicle-in-supply-chain-operations.html"
+    },
+    {
      "audio": "audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3",
      "audio_bytes": 2240095,
      "audio_sha256": "3990acb0daa8fbaf69d4abdf39a4d1ca7aa27561915091dce17dd64940d099f1",
