@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg</url><title>Inspection Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Camera Looked for Missing Screws</title>
+<description>In a December 3, 2021 Scientific Reports study, researchers in South Korea and Japan used images of cash machines, computers and servers to test whether a detector could locate missing screws, visibly loose screws and labels. Inspection Rounds separates the augmented-image benchmark from individual product photographs and explains why a visible finding does not measure torque or validate a manufacturing line.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>399</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nature.com/articles/s41598-021-02805-y.pdf</link>
+<guid isPermaLink="false">99da7155-33c3-16c8-a983-3783e17adfee</guid>
+<pubDate>Wed, 02 Dec 2026 11:47:20 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/99da7155-33c3-16c8-a983-3783e17adfee-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/99da7155-33c3-16c8-a983-3783e17adfee.mp3" length="3189698" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>In a December 3, 2021 Scientific Reports study, researchers in South Korea and Japan used images of cash machines, computers and servers to test whether a detector could locate missing screws, visibly loose screws and labels. Inspection Rounds separates the augmented-image benchmark from individual product photographs and explains why a visible finding does not measure torque or validate a manufacturing line.</p><p>Original sources:</p><ul><li><a href="https://www.nature.com/articles/s41598-021-02805-y.pdf">Scientific Reports original (December 3, 2021): industrial small-object detection and product image tests</a></li></ul>]]></content:encoded></item>
+<item>
 <title>When Synthetic Images Trained a Weld Inspector</title>
 <description>A Sensors study trained a visual classifier on rendered weld images and tested it on real photos. Inspection Rounds explains what its precision and recall say about those images, why locating a flaw was harder, and what the results don’t tell us about weld strength or production use.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -789,6 +789,18 @@
    "feed": "shows/inspection-rounds/feed.xml",
    "items": [
     {
+     "audio": "audio/99da7155-33c3-16c8-a983-3783e17adfee.mp3",
+     "audio_bytes": 3189698,
+     "audio_sha256": "99da715533c316c8a9833783e17adfee253b7c122bc576c807a08b766ac3bef8",
+     "event_id": "inspection-rounds-when-a-camera-looked-for-missing-screws-2021-12-03",
+     "guid": "99da7155-33c3-16c8-a983-3783e17adfee",
+     "locale": "en-us",
+     "source_ids": [
+      "403d7f1f821f617341481ffae7c286c9002f3f781942c41b1013cc7eae7c4c45"
+     ],
+     "source_url": "https://www.nature.com/articles/s41598-021-02805-y.pdf"
+    },
+    {
      "audio": "audio/eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a.mp3",
      "audio_bytes": 3184683,
      "audio_sha256": "eb0fc4f52cc3b46c00f24a4694e0123a29f9aaf8b0c3a8625d6281c639ee37e1",
