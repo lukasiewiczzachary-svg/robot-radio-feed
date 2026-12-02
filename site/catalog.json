@@ -1415,6 +1415,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "when-two-robot-arms-had-to-fit-2025-12-03",
+    "lang": "en",
+    "title": "When Two Robot Arms Had to Fit",
+    "description": "A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf",
+    "paragraphs": [
+      "A robot arm can fit in a case and still have trouble reaching the place it needs to reach. Add a second arm and there is another question: can the two move in the same space without getting in each other's way? A study published December 3, 2025 in *Sensors* used a computer model to explore those questions for a compact pair of arms.",
+      "The authors, Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang, treated folding and reach as separate design goals. They modeled a pair that could occupy a small space when folded, then mapped the area each arm could reach when extended. The model suggested a broad reachable region, but it also showed a region close to the base that the arm could not reach in the model.",
+      "The report distinguishes where an arm's hand can go from the direction it faces when it gets there. The simplified concept gives up independent control of the hand's orientation in favor of keeping the design compact and affordable. That is a limitation for tasks where an object cannot be approached from just any direction. A reachable location on a computer map is not a promise that the arm can arrive there in every pose.",
+      "The authors also examined selected virtual movements, including movements related to grasping a target and coordinating the pair. They checked whether modeled parts interfered under the conditions they studied. The result does not establish that the arms would avoid contact under every possible motion, or that a real device would successfully hold and exchange objects.",
+      "A separate analysis estimated how parts might bend under load. That was a prediction about the design, not a measurement from a device in service. The authors proposed compactness and lower cost as design goals. The paper does not establish the actual expense, performance, safety or reliability of a manufactured system.",
+      "The useful result is a clearer separation between three early questions: whether the arms can be stowed, where each is predicted to reach, and what happens when the pair is asked to move together. The paper explored those questions in a model. It did not report a working rescue robot or a deployed tool."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
