@@ -3565,6 +3565,27 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "when-bennu-looked-different-up-close-2019-12-02",
+    "lang": "en",
+    "title": "When Bennu Looked Different Up Close",
+    "description": "In its December 2, 2019 review, NASA compared Bennu’s radar-known shape with the boulder-filled surface seen by OSIRIS-REx. Camera views and a laser model helped explain how the team was comparing four candidate sample sites, with no final choice announced in that report.",
+    "original": "2019-12-02",
+    "published": "2019-12-02",
+    "source": "https://svs.gsfc.nasa.gov/13428",
+    "paragraphs": [
+      "NASA’s December 2, 2019 review of asteroid Bennu described a surprising match and a surprising difference. The OSIRIS-REx spacecraft confirmed the body’s basic shape, which radar observations from Arecibo Observatory in Puerto Rico had revealed in 1999. But close images showed a much rougher, more boulder-covered surface than mission planners had expected. The better view did not overturn the old outline. It changed what the team knew about the ground inside it.",
+      "The report was a look back, not an announcement that the spacecraft had just discovered the rocks. NASA described how Bennu went from a few pixels in approach images in late 2018 to a detailed world. The December account used familiar objects to show how hard it was to judge scale at a glance: one bright boulder was about the length of a horse, while a large rock was about as wide as a soccer field.",
+      "That difference in scale mattered for a mission that planned to bring a sample back to Earth. In an August 12 account, NASA said that early analysis of observations from Earth had suggested there might be sizable areas of fine material. The spacecraft pictures instead showed terrain crowded with rocks. NASA had narrowed the search to four candidate sites but said the team would study them further rather than treating the August shortlist as a decision.",
+      "The four candidates were Osprey, Kingfisher, Nightingale and Sandpiper. An August visualization placed images of them against a global model built from measurements by the OSIRIS-REx Laser Altimeter. The model and the photographs told different parts of the story. The model showed the asteroid’s overall form and where the candidate areas sat on it; the camera views showed local surface detail. The December report said the spacecraft had been imaging the candidates from different angles to inform the choice.",
+      "The comparison put two questions on the same map. One was whether there appeared to be material worth collecting that the spacecraft could take. The other was what the nearby terrain looked like. NASA’s August report said the team was looking for fine material and evaluating the hazards of the candidate areas. Calling a site a candidate meant it was worth another look, not that either question had been answered.",
+      "On December 2, NASA could describe Bennu’s familiar outline, its unexpected surface and the work of comparing four sites. It did not name the final site or report a sample collection. The clearest result in the review was how the spacecraft’s close view changed the questions the mission team needed to answer."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "when-insights-camera-looked-past-its-cover-2018-11-30",
