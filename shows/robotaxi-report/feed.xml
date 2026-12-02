@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/cover.jpg</url><title>Robotaxi Report</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Waymo Picks AMD for Robotaxi Computing</title>
+<description>Waymo announced a multiyear agreement with AMD on December 1, 2026, selecting embedded computing products for its robotaxi platform. Waymo had already named AMD as a partner in August. The new deal is a sourcing milestone, not a new city launch or a result showing better vehicle performance or safety.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>329</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://waymo.com/blog/2026/12/waymoxamd/</link>
+<guid isPermaLink="false">669d0ac2-f3da-8f6d-1b42-493070146625</guid>
+<pubDate>Wed, 02 Dec 2026 07:36:41 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/669d0ac2-f3da-8f6d-1b42-493070146625-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/669d0ac2-f3da-8f6d-1b42-493070146625.mp3" length="2632140" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Waymo announced a multiyear agreement with AMD on December 1, 2026, selecting embedded computing products for its robotaxi platform. Waymo had already named AMD as a partner in August. The new deal is a sourcing milestone, not a new city launch or a result showing better vehicle performance or safety.</p><p>Original sources:</p><ul><li><a href="https://waymo.com/blog/2026/12/waymoxamd/">Waymo’s December 1 announcement: Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale</a></li><li><a href="https://waymo.com/blog/2026/08/look-under-our-trunk/">Waymo’s August 20 context: A look under our trunk: what’s in our compute</a></li><li><a href="https://newsroom.amd.com/all-news/">AMD newsroom index linking to the Waymo announcement</a></li></ul>]]></content:encoded></item>
+<item>
 <title>Taking the test driver out of the driving seat</title>
 <description>Waymo announced November 7, 2017 that it was testing vehicles on public roads in Arizona without a person in the driver’s seat. This was a change from its previous public-road tests, which had used a test driver at the wheel. The statement described a testing milestone, not a commercial passenger service already open to everyone.
 

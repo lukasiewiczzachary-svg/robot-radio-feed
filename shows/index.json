@@ -2187,6 +2187,18 @@
    "feed": "shows/robotaxi-report/feed.xml",
    "items": [
     {
+     "audio": "audio/669d0ac2-f3da-8f6d-1b42-493070146625.mp3",
+     "audio_bytes": 2632140,
+     "audio_sha256": "669d0ac2f3da8f6d1b42493070146625350162dc9dad8f545a7687f85a9fe81c",
+     "event_id": "robotaxi-report-waymo-picks-amd-for-robotaxi-computing-2026-12-01",
+     "guid": "669d0ac2-f3da-8f6d-1b42-493070146625",
+     "locale": "en-us",
+     "source_ids": [
+      "4449134daded934342d389c96dd4428805b44fa685ba853d8f6e7a28b589b180"
+     ],
+     "source_url": "https://waymo.com/blog/2026/12/waymoxamd/"
+    },
+    {
      "audio": "audio/98789156-86cb-61e4-084a-87e1c5d37262.mp3",
      "audio_bytes": 2174057,
      "audio_sha256": "9878915686cb61e4084a87e1c5d37262f82887bfa5ea4e5353352ab521e04dc3",
