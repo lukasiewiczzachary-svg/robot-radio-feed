@@ -98,6 +98,22 @@
           }
         }
       }
+    },
+    "orbit-workshop": {
+      "en-us": {
+        "title": "Orbit Workshop",
+        "links": {
+          "spotify": "https://open.spotify.com/show/23vwF2Zhx1ZEqB7jaikZUI"
+        },
+        "episodes": {
+          "1afcac84-c131-575b-335e-0ad89fc1f724": {
+            "title": "When Webb Opened Its Solar Array",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6ren5iLScEEAZFtJjdnd1K"
+            }
+          }
+        }
+      }
     }
   }
 }
