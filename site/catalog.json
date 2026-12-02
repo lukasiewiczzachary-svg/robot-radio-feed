@@ -1556,7 +1556,30 @@
       "A separate table examined how well two models predicted the robot’s measured errors. At the smallest of the three listed amplitudes, the combined model had lower mean absolute prediction error but higher root mean square prediction error than the simpler model. The combined model had lower values on both measures at the other two listed amplitudes. Predicting an error well is distinct from measuring a smaller error on the path after correction.",
       "The study shows a fixed laboratory machine tracking selected paths more closely. It does not measure accuracy on unrelated machines, guarantee the same result for other motions, or establish how the method would perform in production."
     ],
-    "audio": null
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml",
+      "id": "f932e8a1-cb10-ac11-dc08-64980b424273"
+    },
+    "reader_transcript": [
+      "This is Robot Radio.",
+      "You are listening to sim to real.",
+      "The original report date is December third, twenty twenty five.",
+      "When a robot path looked different on the test bench.",
+      "The researchers asked the robot to trace curves. A circle ought to close on itself with the same shape all the way around. Some of the measured circles looked more like ovals. The back and forth motion missed in a different way. The platform moved, but not quite as far as intended. A study in the journal electronics compared those errors in simulation and on a physical machine.",
+      "This was a parallel robot. Several connected links supported the same moving platform from one base. The researchers did not make it walk, drive, or carry out a production task. They used the platform for selected movements that a measuring system could track. That let them compare the shape of an intended path with the motion they actually observed.",
+      "Those paths make two different kinds of error visible. In the wave-shaped motion, the physical movement fell short of the intended span. In the circle, the path could distort so that it was no longer evenly rounded. A line that does not quite reach its expected extremes is a different visual result from a circle that looks stretched. The authors report that both kinds of path looked closer after correction in the examples they tested.",
+      "The computer tests come first in the report. A simulation gives researchers a path and a way to compare changes within a model of the robot. The paper gave one table for those comparisons. It gave another table for paths actually measured on the bench. A small error reported by the first table cannot simply be read as an error measured in the second.",
+      "On the bench, an optical measuring system recorded the motion. That is a separate observation of the platform, not a description of where the robot was supposed to move. The researchers compared the difference from the intended path before and after correction. They reported that the physical platform tracked both wave-shaped paths and circles more closely for the tested movements.",
+      "Consider the wave-shaped examples first. The mean absolute error is an average size of the departures from the intended path. It does not let a miss on one side cancel a miss on the other. In the three wave-shaped bench cases, the average error started above a millimeter and ended below a tenth of a millimeter after correction. That is a result for those cases on that machine, rather than a typical error assigned to all motion.",
+      "The circles belong in a separate comparison. The physical results table also shows smaller mean absolute errors after correction for all three reported circles. The starting numbers were different from the wave-shaped results. The authors also listed a maximum absolute error. That tells us about the largest recorded departure in a case, rather than about a typical point in the run. A small average does not mean every point stayed within that distance.",
+      "Another question in the paper was whether one model predicted the errors more closely than another. A model can be compared with the errors that were measured. That is a different comparison from asking whether the path itself got closer to what the researchers wanted. The two questions use similar words, but the numbers in those tables are not interchangeable.",
+      "The prediction comparison also depends on the score being read. One score is mean absolute error. Another is root mean square error, which gives larger misses more weight. In the smallest of the three cases listed in the physical model comparison, the combined model had lower mean absolute error but higher root mean square error than the simpler model. The other two cases favored the combined model on both scores. That makes the exception in the first case worth keeping in view.",
+      "The distinction matters because several true statements can sound alike. The corrected platform moved closer to a planned circle. The model could predict a measured error more closely on some comparisons. The simulation also showed a reduction. Each statement refers to different evidence. None of them, by itself, says a correction would carry over unchanged to a new machine.",
+      "The physical numbers add something the simulation could not establish on its own. They show the improvement was present in the actual recorded movement of this platform, in the movements shown. They also leave an error that can still be measured. The goal was not simply to make a plot look neater. It was to see what happened when the system moved, and to report the difference.",
+      "The scope of that observation is the useful ending to the story. The study gives an example where a physical path initially differed from a requested one and several measured paths later came closer. It provides no test of unrelated tasks or a lasting change in accuracy across a factory. And it does not make a single score stand in for the different ways a robot can miss a path.",
+      "For sim to real, this is Robot Radio."
+    ]
   },
   {
     "date_policy": "editorial-date-v1",
