@@ -1262,6 +1262,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/b0de37ec-6506-8552-951e-cb4b24f9a178.mp3",
+     "audio_bytes": 2490661,
+     "audio_sha256": "b0de37ec65068552951ecb4b24f9a1782877fe71d8a9756dc30852a5e49185b2",
+     "event_id": "orbit-workshop-when-hayabusa2-called-home-2014-12-03",
+     "guid": "b0de37ec-6506-8552-951e-cb4b24f9a178",
+     "locale": "en-us",
+     "source_ids": [
+      "0e0676135f45e3c6e8c1539198310166ffea08772b063665542b7dec26ce1c68"
+     ],
+     "source_url": "https://www.jaxa.jp/press/2014/12/20141203_hayabusa2_j.html"
+    },
+    {
      "audio": "audio/b7d24f06-b0ca-f2a0-1c91-333be19d63e3.mp3",
      "audio_bytes": 2572790,
      "audio_sha256": "b7d24f06b0caf2a01c91333be19d63e3664c6ae6d806e4dc19abc348428b8e69",
