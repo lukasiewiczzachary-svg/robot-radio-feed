@@ -1863,6 +1863,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03",
+    "lang": "en",
+    "title": "When Similar Shapes Did Not Always Mean the Same Grasp",
+    "description": "In a December 3, 2024 Sensors study, Qi Sun and Lili He compared object appearance with grasp marks in selected Cornell and Jacquard images and a separate set of newly photographed objects. Robot Grippers distinguishes best overlap from average overlap, clearer shape examples from weaker ones, and model-generated marks from proof that a robot can lift an unfamiliar object.",
+    "original": "2024-12-03",
+    "published": "2024-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-24-07735/article_deploy/sensors-24-07735.pdf",
+    "paragraphs": [
+      "When two objects looked alike in images, their marked grasp positions often overlapped more. But the relationship was weaker in some of the examples that Qi Sun and Lili He examined in a Sensors paper published December 3, 2024. The study compared ways to describe an object’s appearance with a separate measure of where a gripper might hold it. It did not measure how often a machine could pick up unseen objects.",
+      "The researchers, from Zhejiang Sci-Tech University in Hangzhou, China, selected 12 objects from the public Cornell grasping dataset and 12 from the Jacquard dataset. They chose examples of common shapes, rather than evaluating whole benchmarks. Two cups seen as trapezoids and a rectangular remote control and box illustrate how objects with a similar outline can still be different things. The researchers scored shape or appearance separately from the overlap of the marked grasp regions.",
+      "In those comparisons, the closest-looking matches tended to have more similar grasp regions. Comparing the best overlap between a pair of grasp regions made that pattern clearer than averaging the overlaps. That is a difference in how the images were compared, not an improvement in physical grasp success. Figure 6 shows clearer trends for examples such as rectangles, dumbbells and ellipses. In the same figure, the examples of a cross, an irregular headphone cable and a T-shaped object showed weaker relationships.",
+      "The researchers also collected 2,080 photographs of 21 physical objects. The analysis illustrated a selected group of 12, and these photos did not have the same pre-labeled grasps as the public sets. The study used predicted grasp marks instead. The broad trend appeared again, but the authors used fewer candidate marks per object in that analysis and reported generally lower overlap scores. They did not establish that a gripper had successfully lifted those objects or that the image comparisons would predict reliable grasps on unfamiliar objects."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "when-robot-simulation-came-to-aws-g6e-2024-12-03",
