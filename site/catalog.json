@@ -3423,6 +3423,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "when-overhead-work-was-taught-by-demonstration-2021-12-03",
+    "lang": "en",
+    "title": "When Overhead Work Was Taught by Demonstration",
+    "description": "Published online December 3, 2021, an ASCE paper by Ci-Jyun Liang and colleagues compared ways to teach a virtual robot an overhead ceiling tile task. Robot Imitation Learning separates the familiar-location trials from changed start and target locations, explains why the tile’s orientation mattered, and distinguishes proposed human refinement from any real-world worker or construction trial.",
+    "original": "2021-12-03",
+    "published": "2021-12-03",
+    "source": "https://par.nsf.gov/servlets/purl/10481612",
+    "paragraphs": [
+      "A robot could repeat a motion somebody showed it and still miss what made the motion work. A ceiling tile might arrive in roughly the right place but at the wrong angle to fit. In a paper published online December 3, 2021, in the Journal of Computing in Civil Engineering, Ci-Jyun Liang, Vineet R. Kamat, Carol C. Menassa, and Wes McGee examined that problem in a simulated overhead construction task. The paper appeared in the March 2022 issue; December 3 was the date it first appeared online.",
+      "The researchers chose ceiling tile installation as an example of repeated work where the starting point and target can change. A person demonstrated the task by controlling a virtual robot. The team recorded twelve demonstrations in total, four for each of three target locations. Instead of treating a recording as a motion the robot should copy exactly, the authors used the demonstrations to represent a range of possible paths. They asked whether adding information about the orientation of the tile could help distinguish a path that reached the intended area from a path that also fit the target.",
+      "The first phase used starting and target positions within the range represented by the demonstrations. In those 150 simulated cases, the method with one critical orientation succeeded in 75.3% of cases. With orientation information at multiple points along the movement, the authors reported a 98.0% result in that same test group. In three cases the tile still collided with the simulated grid; the researchers attributed those remaining failures to inaccuracies in the orientation recorded during demonstrations. They also reported a separate 71.3% result for a visual imitation comparison in the familiar-location test, not for the changed-location test.",
+      "The second phase changed both the starting and target locations beyond the original range. The approach that combined adaptation with orientation information succeeded in 82 of 100 simulated cases, compared with 66 of 100 for the visual imitation comparison and three of 100 for adaptation without that orientation information. The human still indicated the new target in the demonstration-based approach. These figures report how the different methods scored on a virtual tile placement test, not how often a robot would complete a real installation.",
+      "The paper also proposed a way for people to refine the robot’s planned motion by supplying another demonstration when an unexpected obstacle made an existing plan unsuitable. That was a proposed role for human judgment, not a measured study of workers using the system. The authors identified such a study and a physical robot deployment as future work. They also noted that some real tasks require information about contact that a recording of movement alone does not provide. The significance of the results is narrower: when the simulated job changed, a record of where the tile went was not enough by itself. How it was oriented and which parts of the demonstration could be adapted also mattered."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "inspection-rounds",
     "show_name": "Inspection Rounds",
     "key": "when-a-camera-looked-for-missing-screws-2021-12-03",
