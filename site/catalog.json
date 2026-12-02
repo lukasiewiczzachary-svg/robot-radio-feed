@@ -168,6 +168,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "altera-joins-nvidias-robot-safety-inspection-lab-2026-12-01",
+    "lang": "en",
+    "title": "Altera Joins NVIDIA’s Robot Safety Inspection Lab",
+    "description": "Altera says it joined NVIDIA’s Halos AI Systems Inspection Lab and is testing the Holoscan Sensor Bridge with an Agilex 5 system. The announcement names a project, not a passing inspection, product certification or deployment. The public accreditation record helps explain the difference.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://index.businessinsurance.com/businessinsurance/article/bizwire-2026-12-1-altera-joins-nvidia-halos-ai-systems-inspection-lab-to-advance-physical-ai-safety",
+    "paragraphs": [
+      "Altera announced on December 1, 2026 that it had joined NVIDIA’s Halos AI Systems Inspection Lab. The company says it wants to assess how its programmable chips work with NVIDIA safety technologies in systems for robots and other physical machines. It reported work in progress, not a completed inspection or a certified product.",
+      "Altera said the current work pairs NVIDIA’s Holoscan Sensor Bridge with an Altera Agilex 5 system. The company describes that effort as testing how the system can combine information from sensors. It listed testing involving NVIDIA IGX Thor as future work. The announcement did not publish results for either effort or name a robot that uses the combination on a job.",
+      "Those distinctions matter because a sensor component is not the whole machine. It can be part of how a robot gathers information, but a particular integration still needs its own evidence. Joining a review program does not establish what a finished robot detects, how it responds or whether it meets a requirement.",
+      "Altera says the lab reviews integrations and supporting evidence, and that certification bodies can use its findings in their own processes. A separate 2025 certificate and scope published by the ANSI National Accreditation Board identify NVIDIA Corporation as the accredited inspection organization. The historical scope identifies NVIDIA as a second-party inspection body for defined activities, not the outside certification body that may later make a product decision. It is not a certificate for Altera, the named chip or a robot that might eventually use it.",
+      "As of the announcement, the new fact was Altera joining the lab and identifying the work it was pursuing. An inspection result would be a separate development. A product certification or a deployment would be separate again. None was announced on December 1."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "when-a-digital-twin-checked-a-robots-work-2026-11-30",
