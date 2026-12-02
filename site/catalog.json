@@ -3166,6 +3166,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "inspection-rounds",
+    "show_name": "Inspection Rounds",
+    "key": "when-a-camera-looked-for-missing-screws-2021-12-03",
+    "lang": "en",
+    "title": "When a Camera Looked for Missing Screws",
+    "description": "In a December 3, 2021 Scientific Reports study, researchers in South Korea and Japan used images of cash machines, computers and servers to test whether a detector could locate missing screws, visibly loose screws and labels. Inspection Rounds separates the augmented-image benchmark from individual product photographs and explains why a visible finding does not measure torque or validate a manufacturing line.",
+    "original": "2021-12-03",
+    "published": "2021-12-03",
+    "source": "https://www.nature.com/articles/s41598-021-02805-y.pdf",
+    "paragraphs": [
+      "A camera can show an empty screw position or a screw head that appears to sit too high. It cannot tell how much torque was applied to a fastener. In a study published December 3, 2021, in Scientific Reports, Faisal Saeed and colleagues asked how well a model could recognize the visible differences in industrial product images. They compared detectors on an expanded image collection and separately showed detections on individual photographs of products.",
+      "The researchers, affiliated with Kyungpook National University in South Korea and Nagasaki University in Japan, collected photos of hardware from cash machines, computers and servers. They defined four categories: screw, missing screw, visibly loose screw (called “untight” in the paper), and label. The detector marked locations in pictures, so one image could contain several findings. A box around an empty screw position was a statement about that spot, not a pass or fail decision for the whole product.",
+      "The paper reports 917 captured images before augmentation. The original counts were uneven: Table 1 lists 325 for screws, 251 for missing screws, 178 for visually loose screws and 163 for labels. The authors expanded the image collection to give less common categories more examples. They also changed how the detector represented small details and how it distinguished similar-looking categories. These changes addressed the research dataset, not differences measured across factories or production shifts.",
+      "Table 4 compares the models on the team's image data after augmentation. Against the study's baseline, the revised detector's reported score went from 77.5 to 96.5 for missing screws and from 82.2 to 90.2 for visually loose screws. The result was not a clean sweep. Another comparator scored 86.7 on labels, slightly above the revised model's 86.3. The comparisons are useful because the performance of one category can disappear in an aggregate score, particularly when the examples are unevenly distributed.",
+      "These are scores from the study's image benchmark. They are not the fraction of faulty products a factory would catch. An image can show several fastener positions, and damage outside the four categories would not be captured by a score for those categories.",
+      "The researchers also photographed products and tested the images individually. Figure 8 shows boxes marking detections across the four categories in those photos. The paper calls this a real-time environment test, but describes submitting the pictures one by one. It does not report a moving manufacturing line or its reject rate. Nor does the test measure torque or joint integrity when a fastener looks seated.",
+      "The comparison narrows one specific question: how to find small, similar-looking details that can be overlooked in a photograph. It does not establish how the detector would perform on an unfamiliar product or what decisions a factory could safely make using its output alone."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "when-practice-had-a-partner-2021-12-02",
