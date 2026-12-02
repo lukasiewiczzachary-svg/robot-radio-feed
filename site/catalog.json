@@ -1542,6 +1542,26 @@
     "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
+    "key": "when-a-robot-path-looked-different-on-the-test-bench-2025-12-03",
+    "lang": "en",
+    "title": "When a Robot Path Looked Different on the Test Bench",
+    "description": "A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf",
+    "paragraphs": [
+      "A moving platform in a laboratory did not quite trace the path its researchers had intended. In an Electronics study published December 3, 2025, Zhenjie Zhou and colleagues measured how a parallel robot followed wave-shaped and circular paths. They ran computer simulations as well as physical tests. The smaller errors they recorded after a correction were specific to those paths on that setup.",
+      "The physical machine had a moving platform supported by several linked arms connected to the same base. A separate optical measurement system tracked its motion. In the reported physical paths, the back-and-forth waves fell short of the intended motion before correction, and nominal circles looked distorted. The reported measurements got closer to the intended paths after correction, without eliminating error.",
+      "The simulation and the bench did not start with the same errors. In the paper’s physical results table, a wave-shaped case went from mean absolute error of 1.4921 millimeters to 0.0295 millimeters. The corresponding entry in the simulation table went from 0.6887 to 0.0024 millimeters. A different bench case, on a circle, went from 0.9757 to 0.0326 millimeters. Those are comparisons within each table, not accuracy numbers that can be carried from simulation to hardware.",
+      "A separate table examined how well two models predicted the robot’s measured errors. At the smallest of the three listed amplitudes, the combined model had lower mean absolute prediction error but higher root mean square prediction error than the simpler model. The combined model had lower values on both measures at the other two listed amplitudes. Predicting an error well is distinct from measuring a smaller error on the path after correction.",
+      "The study shows a fixed laboratory machine tracking selected paths more closely. It does not measure accuracy on unrelated machines, guarantee the same result for other motions, or establish how the method would perform in production."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
     "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
     "lang": "en",
     "title": "When a Balancing Robot Reached the Test Bench",
