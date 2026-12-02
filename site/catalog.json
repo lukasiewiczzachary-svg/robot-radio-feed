@@ -4046,6 +4046,25 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "when-a-robot-compared-conversation-cues-2019-12-03",
+    "lang": "en",
+    "title": "When a Robot Compared Conversation Cues",
+    "description": "A December 3, 2019 Sensors study by Prasertsak Tiawongsombat and colleagues compared a robot’s interpretations of visible conversation cues with judgments from ten human raters. Machine Senses separates the reported selection score from knowing whether someone was paying attention, and looks at where mistaken observations led to unwanted switches.",
+    "original": "2019-12-03",
+    "published": "2019-12-03",
+    "source": "https://mdpi-res.com/d_attachment/sensors/sensors-19-05331/article_deploy/sensors-19-05331.pdf",
+    "paragraphs": [
+      "A person can turn away and still be following a conversation. That gap between what others can see and what someone is thinking sets a limit on a study published December 3, 2019, in Sensors. Prasertsak Tiawongsombat and colleagues tested how a robot could compare visible conversation cues when more than one person was in view. The experiment measured how its choices compared with observers’ judgments, not whether it could detect anyone’s actual attention.",
+      "The held-out test included ten recorded sequences, totaling 7,567 image frames. The frames were successive views, not 7,567 people or independent conversations. The recordings included speaking, turning, walking, and people entering or leaving the robot’s view. Ten human raters watched the same recordings and judged the scenes from the same three categories of clues: apparent speaking, distance, and head direction. The researchers used the most common judgments as the reference.",
+      "The authors compared their model with two simpler approaches. One relied on a set of event rules; the other gave a fixed relative weight to different clues. In the authors’ measure for selecting the person rated most attentive, the proposed approach scored about 76%. The authors separately measured how well it agreed with the ordering of several people. Neither measure established that any person was actually paying attention.",
+      "The model still picked a different person from the human reference in some scenes. The paper illustrates one stretch of unwanted switching associated with errors in estimating head direction, and another possible mistake after repeated incorrect indications that someone was speaking. In a separate example, two people at similar distances led the model and human raters to different selections. Those cases show why a visible cue is not the same as a reliable answer about a person."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "when-bennu-looked-different-up-close-2019-12-02",
