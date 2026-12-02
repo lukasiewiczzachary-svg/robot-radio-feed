@@ -1454,6 +1454,26 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "when-hyundai-unveiled-the-production-version-of-mobed-2025-12-03",
+    "lang": "en",
+    "title": "When Hyundai Unveiled the Production Version of MobED",
+    "description": "On December 3, 2025, Hyundai Motor Group’s Robotics LAB unveiled the production version of MobED at the International Robot Exhibition in Tokyo. Robot Radio compares Basic, a platform for development, with Pro, a version with autonomous navigation features. It revisits the 2021 concept and CES 2022, and separates exhibition examples and planned 2026 sales from evidence of customer use.",
+    "original": "2025-12-03",
+    "published": "2025-12-03",
+    "source": "https://mmx.prnewswire.com/media/2836266/Press_release__Hyundai_Motor_Group_Unveils_Production_Ready_Autonomous_Mobility_Robot_Platform__MobE.pdf?p=pdf",
+    "paragraphs": [
+      "Hyundai Motor Group unveiled the production version of MobED at the International Robot Exhibition in Tokyo on December 3, 2025. Its Robotics LAB showed a pair of wheeled platforms: MobED Basic, a base for research and custom development, and MobED Pro, a model with autonomous navigation features. Hyundai scheduled sales of both models and the start of mass production for the first half of 2026. That was a schedule, not a report of customer shipments.",
+      "The December exhibition followed an earlier version of the idea. Hyundai introduced the MobED concept in December 2021 and showed it at CES 2022. The Tokyo announcement named the two models the company planned to sell. MobED is short for Mobile Eccentric Droid.",
+      "Both models share the idea of a compact mobile base that can be adapted to different jobs. Hyundai said the base was designed to adjust its posture over uneven ground. The movement of the platform and its ability to navigate are separate features. Basic did not come with autonomous navigation installed. Pro included additional sensors and navigation features that, according to the company, combined camera and laser-based sensing to help interpret the surrounding area.",
+      "Hyundai listed delivery, moving goods and broadcasting among the examples at its show booth. Those examples illustrated why it wanted to offer a common base rather than a machine built around one job. An example shown at the booth says little about how a final application will perform under everyday conditions. The issuer did not report customer rollout, independent performance results or measured safety outcomes.",
+      "The announcement made the commercial plan more specific than the original concept. It described a version for teams building their own applications and a version with navigation included, and it outlined when Hyundai expected to turn the display models into a product offering."
+    ],
+    "audio": null
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-a-balancing-robot-reached-the-test-bench-2025-12-03",
