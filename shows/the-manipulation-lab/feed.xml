@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When Two Robot Arms Had to Fit</title>
+<description>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>305</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf</link>
+<guid isPermaLink="false">7afe3035-0cc4-3657-b289-ca01535f0df2</guid>
+<pubDate>Wed, 02 Dec 2026 11:17:03 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/7afe3035-0cc4-3657-b289-ca01535f0df2-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3" length="2439043" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf">Sensors: A Mechanical Structure Design and Simulation-Based Validation of a Novel Compact and Low-Cost 3-DOF Robotic Arm (December 3, 2025)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>The Little Robot That Folded Itself</title>
 <description>On November 30, 2012, MIT News reported that Neil Gershenfeld, Ara Knaian, and Kenneth Cheung at MIT’s Center for Bits and Atoms had developed the milli-motein, a centimeter-scale self-folding robot chain. Electropermanent motors let its linked joints hold their position without continuous power. This episode separates what the four-link prototype tested from what remained a theoretical possibility.</description>
 <itunes:author>Robot Radio</itunes:author>

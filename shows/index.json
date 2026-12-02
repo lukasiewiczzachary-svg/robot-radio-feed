@@ -2867,6 +2867,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3",
+     "audio_bytes": 2439043,
+     "audio_sha256": "7afe30350cc43657b289ca01535f0df225b9b79f9e6f2e1963c7e2abae4aee0d",
+     "event_id": "the-manipulation-lab-when-two-robot-arms-had-to-fit-2025-12-03",
+     "guid": "7afe3035-0cc4-3657-b289-ca01535f0df2",
+     "locale": "en-us",
+     "source_ids": [
+      "4bc38ac8ab8da854715313108efb43112c41a2fb049e9f6b5bc15eb9e71276ca"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf"
+    },
+    {
      "audio": "audio/df5269e2-4c25-a481-a17f-07e4bec84d96.mp3",
      "audio_bytes": 2675608,
      "audio_sha256": "df5269e24c25a481a17f07e4bec84d962967dcac1159da5c7b0d7315e82fa7d4",
