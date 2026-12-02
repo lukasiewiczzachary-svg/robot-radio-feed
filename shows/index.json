@@ -2127,6 +2127,18 @@
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
     {
+     "audio": "audio/95d18246-2292-cd80-8450-020284dd3657.mp3",
+     "audio_bytes": 2790547,
+     "audio_sha256": "95d182462292cd808450020284dd36577b9c507954d65ae7d6680a3106c5bdbf",
+     "event_id": "robot-imitation-learning-when-overhead-work-was-taught-by-demonstration-2021-12-03",
+     "guid": "95d18246-2292-cd80-8450-020284dd3657",
+     "locale": "en-us",
+     "source_ids": [
+      "e8106558bdfc7ca3afffab0c3a4be73998722822ba7ce2d8857bf4c64caef92f"
+     ],
+     "source_url": "https://par.nsf.gov/servlets/purl/10481612"
+    },
+    {
      "audio": "audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3",
      "audio_bytes": 2624199,
      "audio_sha256": "292f1b28867e8e3d9b995214adb0f5ef48035d27249cea68d9d131c4a2c19aee",
