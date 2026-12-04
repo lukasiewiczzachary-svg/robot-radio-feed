@@ -31,6 +31,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "boston-dynamics-says-stretch-has-unloaded-more-than-50-million-boxes-2026-12-02",
+    "lang": "en",
+    "title": "Boston Dynamics Says Stretch Has Unloaded More Than 50 Million Boxes",
+    "description": "Boston Dynamics says its Stretch robots have unloaded more than 50 million boxes across commercial customer sites. The December 2 announcement also puts the fleet’s current workload at about 800,000 cases a week. Both figures come from the company and describe aggregate activity, not the productivity of an individual robot.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/",
+    "paragraphs": [
+      "Boston Dynamics says its Stretch robots have unloaded more than 50 million boxes across commercial customer sites. The December 2 announcement also puts the fleet’s current workload at about 800,000 cases a week. Both figures come from the company and describe aggregate activity, not the productivity of an individual robot.",
+      "Stretch is built for loose cartons stacked inside trailers and shipping containers. A palletized load can be removed in groups. A floor-loaded trailer presents a changing face of freight: removing one carton creates the next pickup problem. Boston Dynamics says Stretch uses live vision and sensing to handle boxes of different sizes without each product first being entered into the robot’s programming.",
+      "The company lists deployments in North America and Europe and names DHL, Gap Inc. and Maersk among its customers. It cites a maximum unloading rate of up to 1,000 cases an hour, while noting that freight type and how neatly it is stacked can change the result substantially. That published maximum, the fleetwide weekly rate and the lifetime total are three different measures. None describes the typical time to clear a particular dock.",
+      "For a warehouse evaluating the technology, a representative trial would include the mixed and uneven loads that already cause trouble. It would track dock turnaround and staff interventions, not just the number of cartons lifted while the robot is running. The announcement does not disclose per-site workloads, a distribution of unloading times or the size of the fleet behind the cumulative count.",
+      "The company presents autonomous unloading as a way to reduce repetitive lifting inside trailers. Trained operators still position and start the robot. No independent injury outcomes or site-specific staffing comparisons accompany the announcement. Boston Dynamics also says it introduced a second generation of Stretch in November with maintenance and reliability in mind; it does not assign the fleet’s cumulative milestone to that version."
+    ],
+    "audio": {
+      "id": "5dbab1c1-2db7-5fce-a8fb-1cf7c34db966",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5dbab1c1-2db7-5fce-a8fb-1cf7c34db966.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sidewalk-dispatch",
     "show_name": "Sidewalk Dispatch",
     "key": "when-serve-robots-talked-with-soccer-fans-2026-12-01",
