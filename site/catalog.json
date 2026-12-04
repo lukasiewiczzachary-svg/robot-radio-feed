@@ -3750,6 +3750,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "swisslogs-warehouse-robot-picks-items-a-worker-finishes-the-order-2022-12-05",
+    "lang": "en",
+    "title": "Swisslog’s Warehouse Robot Picks Items. A Worker Finishes the Order.",
+    "description": "Swisslog and AutoStore presented a warehouse station where a robot selects products it can handle and a person completes the order. The proposal puts two jobs that are easy to confuse side by side: getting a storage bin to the right station and picking the actual items that a customer ordered.",
+    "original": "2022-12-05",
+    "published": "2022-12-05",
+    "source": "https://www.australianmanufacturing.com.au/swisslog-and-autostore-think-outside-the-grid-as-they-look-to-the-future-of-automation-solutions/",
+    "paragraphs": [
+      "Swisslog and AutoStore presented a warehouse station where a robot selects products it can handle and a person completes the order. The proposal puts two jobs that are easy to confuse side by side: getting a storage bin to the right station and picking the actual items that a customer ordered.",
+      "AutoStore’s storage robots retrieve inventory bins and carry them to a pick station. The bin might contain several units of one product. A complete order may require selections from several bins. Moving the stock to the person or the machine at the station removes one part of the job; it doesn’t make those individual selections.",
+      "Swisslog calls the combined arrangement AutoPiQ. The ItemPiQ cell at its center uses a vision system and a gripper intended to handle different products, according to the company. The worker is part of the proposed division of labor. If the machine can select two items in a hypothetical three-item order, the person can handle the third rather than making every pick. That example illustrates the division of work, not a measured performance result.",
+      "Successful grasping isn’t the same as improved order throughput. The station still needs the right inventory at the right time and a clear record of what the robot selected and what remains. An unclear handoff could leave the worker with a new task: figuring out what’s missing. The summit announcement did not establish a customer deployment, the results across a warehouse’s full catalog, or performance during peak demand.",
+      "That distinction matters for warehouse operators deciding what work to automate. Rather than requiring a machine to pick every product before it has a useful role, the station gives it part of the order. Whether that helps at scale depends in part on how smoothly the rest of the work reaches the person who finishes it."
+    ],
+    "audio": {
+      "id": "21ac6902-63b6-56d2-936b-90dd35e1030f",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/21ac6902-63b6-56d2-936b-90dd35e1030f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "when-a-soft-robots-stiffness-was-a-surprise-2022-12-03",
