@@ -3,6 +3,30 @@
     "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
+    "key": "toshiba-starts-sampling-a-48-v-automotive-motor-gate-driver-2026-12-03",
+    "lang": "en",
+    "title": "Toshiba Starts Sampling a 48 V Automotive Motor Gate Driver",
+    "description": "Toshiba Electronic Devices & Storage Corporation says it has begun providing engineering samples of the TB9085FTG, a gate driver integrated circuit for three-phase brushless DC motors in automotive 48 V systems. The company names electric power steering and electric brakes as potential applications. Its announcement does not identify a vehicle installation.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2026/12/automotive-20261203-1.html",
+    "paragraphs": [
+      "Toshiba Electronic Devices & Storage Corporation says it has begun providing engineering samples of the TB9085FTG, a gate driver integrated circuit for three-phase brushless DC motors in automotive 48 V systems. The company names electric power steering and electric brakes as potential applications. Its announcement does not identify a vehicle installation.",
+      "The chip can control six external power switches in a three-phase inverter. Toshiba also describes two driver channels for external switches that can interrupt a supply line or motor phases when a fault is detected. Integrating those driver channels does not integrate the switches or establish how a complete system will handle a fault.",
+      "The part monitors conditions including supply voltage, external power switches and temperature. A serial interface allows designers to configure thresholds and fault actions. Analog and logic built-in self-tests check parts of the fault-detection circuitry itself.",
+      "Toshiba says the device is designed to meet ASIL D requirements under ISO 26262, but explicitly lists compliance as pending. AEC-Q100 Grade 0 reliability qualification is also pending. Component diagnostics, reliability qualification and vehicle-level evidence answer different questions.",
+      "Toshiba’s table lists 10–64 V in its normal input range entry, and limits 64–70 V to less than an hour over the device’s lifetime. The company says the new device shares a package and key interfaces with an earlier 12 V part, which may help developers reuse some design work. A safety case for a new motor system still depends on how the entire system behaves."
+    ],
+    "audio": {
+      "id": "0b723b83-450b-5c12-933e-1c747719c939",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/0b723b83-450b-5c12-933e-1c747719c939.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
     "key": "can-virtual-reality-prepare-workers-to-run-demolition-robots-2026-12-02",
     "lang": "en",
     "title": "Can Virtual Reality Prepare Workers to Run Demolition Robots?",
@@ -1454,6 +1478,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "tecnalia-plans-a-robot-team-for-timber-construction-2026-11-19",
+    "lang": "en",
+    "title": "Tecnalia Plans a Robot Team for Timber Construction",
+    "description": "Tecnalia is leading SITEBOT, a European research project examining whether groups of robots can help assemble modular timber buildings under human supervision. The November 19 announcement from Derio, Spain, describes a proposed research system and a laboratory demonstrator, not a commercial deployment or a completed robot-built structure.",
+    "original": "2026-11-19",
+    "published": "2026-11-19",
+    "source": "https://www.tecnalia.com/sala-de-prensa/robots-colaborativos-transformaran-construccion-industrializada",
+    "paragraphs": [
+      "Tecnalia is leading SITEBOT, a European research project examining whether groups of robots can help assemble modular timber buildings under human supervision. The November 19 announcement from Derio, Spain, describes a proposed research system and a laboratory demonstrator, not a commercial deployment or a completed robot-built structure.",
+      "The European Commission’s project record describes a platform that would combine two climbing robots, an aerial vehicle and a mobile base. The team plans to use common mechanical and electrical interfaces so it can reconfigure the platform. It also proposes a digital twin that would carry information about components, assembly steps and tolerances from design into simulation and physical tests.",
+      "The building components are part of the experiment. Tecnalia plans to study lightweight modules and reversible connections that could simplify robotic assembly and make it easier to take elements apart for reuse. The researchers also plan tools that let people supervise and interact with the robots. A practical test would include interruptions and out-of-position components: a fleet that succeeds in an uninterrupted demonstration may still struggle when one machine has to wait or a person has to step in.",
+      "The planned building demonstrator is about five by five by two and a half meters. It will give the project a controlled setting in which to assess productivity, safety and assembly quality. Neither source reports improvements achieved by the project or claims the system is ready for an active construction site.",
+      "SITEBOT is funded through the European Innovation Council’s Pathfinder program under Horizon Europe. The commission lists just under €4 million in EU funding and a project schedule from October 2026 through September 2030. Tecnalia’s partners are Spain’s Rovimatica, Germany’s OTH Regensburg and France’s École Nationale des Ponts et Chaussées."
+    ],
+    "audio": {
+      "id": "737ab318-e77d-554c-b475-587b647d74a6",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/737ab318-e77d-554c-b475-587b647d74a6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "hexagon-robotics",
     "show_name": "Hexagon Robotics Report",
     "key": "how-aeon-moves-sensor-data-2026-10-21",
@@ -1514,6 +1562,32 @@
         "published": "2026-09-03"
       }
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-a-spoken-request-became-a-robotic-assembly-2025-12-05",
+    "lang": "en",
+    "title": "When a Spoken Request Became a Robotic Assembly",
+    "description": "A design program can draw a stool with a seat and legs. That doesn't tell a robot whether the parts on its bench can make those legs, or whether it can still reach the last connection after placing the seat. In a December 5 report, MIT's Morningside Academy for Design describes a research prototype that takes a spoken request, revises the generated shape around those physical limits, and has a robot assemble it.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://news.mit.edu/2025/mit-researchers-speak-objects-existence-using-ai-robotics-1205",
+    "paragraphs": [
+      "A design program can draw a stool with a seat and legs. That doesn't tell a robot whether the parts on its bench can make those legs, or whether it can still reach the last connection after placing the seat. In a December 5 report, MIT's Morningside Academy for Design describes a research prototype that takes a spoken request, revises the generated shape around those physical limits, and has a robot assemble it.",
+      "The project, called Speech to Reality, began as a class project and continued at MIT's Center for Bits and Atoms. The paper credits Alexander Htet Kyaw, Miana Smith, Se Hwan Jeon, and Neil Gershenfeld. The researchers' examples include a stool, a two-tier shelf, and decorative shapes. These are assemblies made from prefabricated modules, not objects produced from raw material.",
+      "Speech recognition and a language model give the 3D generator something to work from. The generator produces a mesh, a digital representation of the object's surface. The system converts that shape into cells on a grid, each representing a place a module could occupy. A smooth diagonal in the original mesh can become a series of small steps, because the robot is working with a fixed set of pieces.",
+      "The grid still isn't an assembly plan. A module may have no supported connection to the structure below it. An edge may project too far past the piece supporting it. The design may need more parts than are available or extend beyond the robot's workspace. The research system accounts for such limits before it plans the order of the placements and the arm's path. The goal is to give the robot an object it can assemble under the conditions of the experiment, not to guarantee all the functions suggested by the original request.",
+      "The paper's Table 6 gives 3 minutes 36 seconds for a simple stool and 5 minutes 12 seconds for a two-tier shelf. The authors describe starting the fabrication-time clock at the user's request. The stock of modules was made in advance, so those figures do not measure making the underlying parts or establishing the workcell. They describe individual demonstrations, not a production rate. The paper also shows pieces knocked out of place by impact and vibration during calibration.",
+      "The demonstrated modules connect with magnets and are meant to be reclaimed for another assembly. MIT says the group plans to try stronger connections to improve weight-bearing capability. Its report does not establish a load rating for the furniture-shaped prototypes. There is a difference between producing a recognizable stool and producing furniture someone can use.",
+      "The December coverage is also not the first publication of the research. The authors posted a preprint in September 2024. MIT's archive dates the final Association for Computing Machinery paper to November 19, 2025, and the December story says the team presented it on November 21. December 5 is the date of MIT's public report and demonstration coverage."
+    ],
+    "audio": {
+      "id": "4db6549c-5b0a-56f4-b77e-46c7dda04333",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4db6549c-5b0a-56f4-b77e-46c7dda04333.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -4939,6 +5013,31 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiosity-keeps-working-after-its-drill-stops-short-2016-12-05",
+    "lang": "en",
+    "title": "Curiosity Keeps Working After Its Drill Stops Short",
+    "description": "NASA's Curiosity rover is stationary at Precipice, a rock target on lower Mount Sharp. The rover was there to collect powder for its onboard laboratories. It never reached the point of cutting the rock. In a December 5 update, NASA's Jet Propulsion Laboratory says the team is examining an early fault and keeping the rover's arm still while other instruments continue to work.",
+    "original": "2016-12-05",
+    "published": "2016-12-05",
+    "source": "https://www.jpl.nasa.gov/news/curiosity-rover-team-examining-new-drill-hiatus/",
+    "paragraphs": [
+      "NASA's Curiosity rover is stationary at Precipice, a rock target on lower Mount Sharp. The rover was there to collect powder for its onboard laboratories. It never reached the point of cutting the rock. In a December 5 update, NASA's Jet Propulsion Laboratory says the team is examining an early fault and keeping the rover's arm still while other instruments continue to work.",
+      "The mission team learned December 1 that Curiosity had not completed its drilling commands. The drill feed, which moves the drill outward from the tool cluster at the arm's end, did not bring the bit into contact with the target. The attempt produced no hole and no Precipice sample. The team is trying diagnostic tests on an Earth-based rover first. Incomplete brake release and a motor encoder problem are among the possibilities it is evaluating, not diagnoses.",
+      "Precipice was selected for Curiosity's seventh sample-collection drilling of 2016. It was also intended to be the first attempt to collect a sample using rotation without hammering. The rover used both actions at its 15 previously drilled targets. Engineers are interested in using the rotary-only method when appropriate because electrical shorts have intermittently affected the hammering mechanism. The earlier feed fault prevented the team from finding out how rotary-only drilling would perform at this rock.",
+      "In a navigation camera image released on December 5, the rover looks out over rock-strewn terrain near Precipice. The right-eye camera acquired the view on December 2, the Martian day after the attempt. The sundial-themed reference target visible at lower right is rover hardware, not evidence that drilling took place.",
+      "Curiosity isn't driving or moving its arm for science while the fault is examined. Its mast cameras, mast spectrometer and environmental monitoring instruments remain in use. Those observations can describe the immediate surroundings but don't produce the powdered material the rover's laboratory instruments were meant to analyze.",
+      "The difference matters on lower Mount Sharp, where Curiosity is studying progressively younger layers for clues to how the region's ancient climate changed. Looking at a layer and analyzing material from it answer different questions. The mission can keep looking from Precipice, but one of those questions depends on something the team can't yet do: move the drill bit to the rock."
+    ],
+    "audio": {
+      "id": "704de077-1980-51d0-a9fd-5f7417651e26",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/704de077-1980-51d0-a9fd-5f7417651e26.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "what-a-tendon-does-in-a-robot-hand-2016-11-29",
@@ -5493,6 +5592,29 @@
       "The date on the rochester institute of technology story is November thirtieth, two thousand six. It is the day the university reported on the work, not the day the robot first went into the lake. The account describes outings in the preceding spring and summer. The student project answered a basic question from those trips: could the team use the machine to see and document a place the pilot could not be? The pictures mattered. So did how carefully the explorers described what those pictures could, and could not, establish.",
       "This is Robot Radio."
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "when-mars-polar-lander-did-not-call-home-1999-12-05",
+    "lang": "en",
+    "title": "When Mars Polar Lander Did Not Call Home",
+    "description": "NASA’s Mars Polar Lander has not made contact. The Jet Propulsion Laboratory said Sunday that the flight team listened for about half an hour through Mars Global Surveyor, a spacecraft already orbiting the planet, beginning around 11 a.m. Pacific. It detected no signal from the lander. A later update reported that another attempt Sunday night was unsuccessful.",
+    "original": "1999-12-05",
+    "published": "1999-12-05",
+    "source": "https://www.jpl.nasa.gov/nmp/ds2/news/pressreleases/mpl991205.html",
+    "paragraphs": [
+      "NASA’s Mars Polar Lander has not made contact. The Jet Propulsion Laboratory said Sunday that the flight team listened for about half an hour through Mars Global Surveyor, a spacecraft already orbiting the planet, beginning around 11 a.m. Pacific. It detected no signal from the lander. A later update reported that another attempt Sunday night was unsuccessful.",
+      "The orbital relay gave the engineers a different way to listen. Earlier direct attempts depended on the lander transmitting toward Earth through its medium-gain antenna. In a relay attempt, the orbiter would receive the lander’s transmission and pass it on. Silence on both paths leaves the team without a direct observation of the lander’s condition; it does not explain why the spacecraft has not answered.",
+      "Project manager Richard Cook said the prospects for making contact would fall substantially after the next attempt. The team said it planned to use the orbital relay again early on December 7 Pacific time, and was preparing for the possibility that the lander would search for the direction of Earth. Neither is a result.",
+      "The two Deep Space Two probes also remain out of contact, according to their project manager, Sarah Gavit. Their search is separate from the lander’s. The next relay window gives engineers another chance to hear a signal, not a prediction that they will."
+    ],
+    "audio": {
+      "id": "cb218071-844f-559a-b0d5-d6d2d55f4469",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/cb218071-844f-559a-b0d5-d6d2d55f4469.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

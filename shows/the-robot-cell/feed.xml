@@ -13,6 +13,21 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Spoken Request Became a Robotic Assembly</title>
+<description>A design program can draw a stool with a seat and legs. That doesn&#x27;t tell a robot whether the parts on its bench can make those legs, or whether it can still reach the last connection after placing the seat. In a December 5 report, MIT&#x27;s Morningside Academy for Design describes a research prototype that takes a spoken request, revises the generated shape around those physical limits, and has a robot assemble it.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-spoken-request-became-a-robotic-assembly-2025-12-05/
+Original source: https://news.mit.edu/2025/mit-researchers-speak-objects-existence-using-ai-robotics-1205</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>244</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-spoken-request-became-a-robotic-assembly-2025-12-05/</link>
+<guid isPermaLink="false">4db6549c-5b0a-56f4-b77e-46c7dda04333</guid>
+<pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/4db6549c-5b0a-56f4-b77e-46c7dda04333-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4db6549c-5b0a-56f4-b77e-46c7dda04333.mp3" length="1952121" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Verbotics Won for Welding</title>
 <description>On December 4, 2023, Verbotics announced that Verbotics Weld won the Technology Application Award at the Endeavour Awards. The Robot Cell looks at why offline programming can move some work away from a welding cell, what a model can miss, and why an award is not evidence of weld quality or measured time savings.
 
