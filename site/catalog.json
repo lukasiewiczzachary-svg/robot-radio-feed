@@ -354,6 +354,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "serve-brings-sidewalk-robot-delivery-to-chicagos-6th-ward-2026-12-01",
+    "lang": "en",
+    "title": "Serve Brings Sidewalk Robot Delivery to Chicago’s 6th Ward",
+    "description": "Serve Robotics announced on December 1, 2026 that it was expanding food delivery by sidewalk robot to Chicago’s 6th Ward. The company said more than 35 restaurants were offering the service in a ward that includes Greater Grand Crossing, Chatham and West Chesterfield. Customers can select robot delivery for eligible orders through participating platforms, including DoorDash, Grubhub and Uber Eats.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.globenewswire.com/news-release/2026/12/01/3413453/0/en/serve-robotics-expands-operations-to-chicago-s-south-side.html",
+    "paragraphs": [
+      "Serve Robotics announced on December 1, 2026 that it was expanding food delivery by sidewalk robot to Chicago’s 6th Ward. The company said more than 35 restaurants were offering the service in a ward that includes Greater Grand Crossing, Chatham and West Chesterfield. Customers can select robot delivery for eligible orders through participating platforms, including DoorDash, Grubhub and Uber Eats.",
+      "Serve also said it had received approval to enter six additional South and West Side wards. Approval to operate is different from making delivery available. The company’s announcement did not establish service in those six wards.",
+      "Sixth Ward Alderman William Hall welcomed the expansion. Lori Seay, co-owner and chief executive of Soul Veg City, told Serve that another short-distance option could help the restaurant reach more customers. The operator did not report how many orders the new service had completed or measure the effect on congestion, costs or accessibility."
+    ],
+    "audio": {
+      "id": "383a71cb-3a92-5c9c-8719-432bb8fcad73",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/383a71cb-3a92-5c9c-8719-432bb8fcad73.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "ifr-opens-its-global-robotics-award-2026-12-01",
@@ -1591,6 +1613,27 @@
       "id": "737ab318-e77d-554c-b475-587b647d74a6",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/737ab318-e77d-554c-b475-587b647d74a6.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "abb-says-it-is-supplying-bmw-with-more-than-1-700-robots-2026-11-11",
+    "lang": "en",
+    "title": "ABB Says It Is Supplying BMW With More Than 1,700 Robots",
+    "description": "ABB Robotics said on November 11, 2026 that it was supplying BMW Group with more than 1,700 industrial robots for production of its Neue Klasse vehicles. ABB identified BMW’s body shops in Munich, Germany, and Tiexi, China, and named welding, gluing, riveting and assembly among the jobs the machines will do.",
+    "original": "2026-11-11",
+    "published": "2026-11-11",
+    "source": "https://www.abb.com/global/en/news/140328/prsrl-abb-robotics-is-supplying-more-than-1-700-robots-for-the-production-of-a-new-generation-of-vehicles",
+    "paragraphs": [
+      "ABB Robotics said on November 11, 2026 that it was supplying BMW Group with more than 1,700 industrial robots for production of its Neue Klasse vehicles. ABB identified BMW’s body shops in Munich, Germany, and Tiexi, China, and named welding, gluing, riveting and assembly among the jobs the machines will do.",
+      "The order includes large arms and ABB’s OmniCore controllers. ABB says the newer platform is designed to improve precision and reduce energy use, but the announcement provides no measured savings for either BMW plant. It also does not break down the order by site or establish how many of the machines have finished commissioning."
+    ],
+    "audio": {
+      "id": "37429ee1-4a65-5152-a0ac-2f8c55e40e89",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/37429ee1-4a65-5152-a0ac-2f8c55e40e89.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
     }
   },
   {
