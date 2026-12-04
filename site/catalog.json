@@ -25,6 +25,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "beam-global-and-hevo-pitch-plug-free-charging-to-robot-fleets-2026-12-03",
+    "lang": "en",
+    "title": "Beam Global and HEVO Pitch Plug-Free Charging to Robot Fleets",
+    "description": "Beam Global and HEVO say they have integrated off-grid solar charging with wireless power transfer and are pursuing robotics and autonomous fleet operators. Their December 3 announcement describes a completed technology integration and a broader commercial focus. It does not announce a named new customer installation or provide operating results from a robot fleet using the equipment.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.globenewswire.com/news-release/2026/12/03/3414966/0/en/beam-global-and-hevo-inc-expand-autonomous-charging-platform-to-robotics-and-autonomous-fleet-operators.html",
+    "paragraphs": [
+      "Beam Global and HEVO say they have integrated off-grid solar charging with wireless power transfer and are pursuing robotics and autonomous fleet operators. Their December 3 announcement describes a completed technology integration and a broader commercial focus. It does not announce a named new customer installation or provide operating results from a robot fleet using the equipment.",
+      "Beam Global supplies its EV ARC platform, which combines solar power and on-site battery storage. HEVO supplies its Rezonant wireless charging hardware and Journey software. The companies say the system is designed to let compatible fleets charge without someone plugging in a cable at each stop. The announcement links to a company demonstration, not an independent evaluation of a customer site.",
+      "The companies had already announced a combined autonomous-vehicle charging platform in February. The distinction in December is the explicit focus on robotics alongside autonomous vehicle fleets. Beam Global says the partners are working with prospective customers; that is not a report of sales or installations.",
+      "For a depot operator, the test starts when several vehicles return at once. It matters whether they can begin charging on the first attempt, whether exceptions need staff attention, and how long the next vehicle waits. An off-grid system also has to meet the actual shift’s power needs, including periods with limited sunlight. The vendors’ announcement offers no fleet throughput, reliability, energy-delivery or comparative operating-cost figures for the expanded application."
+    ],
+    "audio": {
+      "id": "d22b4249-0055-5b41-b6c4-5bbd60d04f30",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d22b4249-0055-5b41-b6c4-5bbd60d04f30.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "can-virtual-reality-prepare-workers-to-run-demolition-robots-2026-12-02",
@@ -2197,6 +2220,30 @@
       "id": "ebe25c9c-a352-5e61-bc8d-d0e64de99c30",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "grocery-store-trial-finds-no-recall-edge-for-robot-sales-pitches-2024-12-05",
+    "lang": "en",
+    "title": "Grocery Store Trial Finds No Recall Edge for Robot Sales Pitches",
+    "description": "A field study tested whether shoppers remembered more about grocery products when the pitch came from a small physical robot instead of a video on a screen. The researchers also tested whether using two distinct characters, rather than repeating one, helped people remember two products. The study, published December 5 in Frontiers in Robotics and AI, found no statistically significant main effect for either change on recall.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2024.1397230/full",
+    "paragraphs": [
+      "A field study tested whether shoppers remembered more about grocery products when the pitch came from a small physical robot instead of a video on a screen. The researchers also tested whether using two distinct characters, rather than repeating one, helped people remember two products. The study, published December 5 in Frontiers in Robotics and AI, found no statistically significant main effect for either change on recall.",
+      "The team recruited 56 participants and assigned them to four groups. At two locations inside a grocery store, agents promoted fruit jelly and freeze-dried products, in that order. Some participants encountered physical Vstone Sota robots; others saw videos presented at a comparable scale. Within both formats, the researchers varied whether the same or a different character delivered the second pitch. The character differences combined voice, appearance, and gesture, so the experiment did not identify an effect for any one of those cues.",
+      "After the visit, participants wrote down as much as they remembered about each pitch. Six who did not stop by the agents were excluded from the recall analysis. The group remembered more about the second product, but because the products were presented in a fixed order, the result does not by itself tell us whether timing, product, or pitch content drove that difference.",
+      "People who assigned higher social-presence ratings to physical robots also tended to remember more details, but the study did not find the same correlation for the video condition. The ratings are associations, not evidence that giving a robot a stronger social presence would improve memory. The study did not establish effects on sales or on the behavior of ordinary foot traffic that was free to ignore a promotion.",
+      "For designers, the result separates questions that are easy to conflate: whether people notice a robot, how they experience the encounter, and what information they can repeat afterward. This test measured the last two in a defined setting, not all of the ways a robot might affect shopping."
+    ],
+    "audio": {
+      "id": "16fca336-29a1-514f-b5e9-469f6ae63082",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/16fca336-29a1-514f-b5e9-469f6ae63082.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
     }
   },
   {
@@ -4932,6 +4979,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "japans-station-arm-installs-an-earth-watching-instrument-2018-12-05",
+    "lang": "en",
+    "title": "Japan’s Station Arm Installs an Earth-Watching Instrument",
+    "description": "A robotics team on the ground used the Japanese laboratory’s robotic arm to install an Earth-observation experiment on the outside of the International Space Station, NASA reported on December 5. The arm moved the NanoRacks External Platform, carrying the Hyperspectral Earth Imaging System Trial, to the fourth unit of the Japanese module’s external facility. The report confirmed installation, not a first image or a measurement of the instrument’s performance.",
+    "original": "2018-12-05",
+    "published": "2018-12-05",
+    "source": "https://www.nasa.gov/blogs/stationreport/2018/12/05/iss-daily-summary-report-12-05-2018/",
+    "paragraphs": [
+      "A robotics team on the ground used the Japanese laboratory’s robotic arm to install an Earth-observation experiment on the outside of the International Space Station, NASA reported on December 5. The arm moved the NanoRacks External Platform, carrying the Hyperspectral Earth Imaging System Trial, to the fourth unit of the Japanese module’s external facility. The report confirmed installation, not a first image or a measurement of the instrument’s performance.",
+      "The November 28 station report describes the crew fitting a new experiment plate and the compact sensor to the carrier. The crew used a different mounting position after finding a bracket in an unexpected configuration. NASA did not expect the change to affect the science. Mounting a sensor to its carrier was not the same as installing the carrier on the exterior.",
+      "On November 30, the loaded platform passed through the Japanese module’s airlock on a slide table. During the extension, the team saw an object float away. NASA said it was believed to be a missing tool used during earlier work inside the station, not that it had been conclusively identified. The table and platform were retracted and the transfer went on hold. The December 5 account reports the completed relocation and installation without saying how the earlier issue was resolved.",
+      "The instrument is intended to observe Earth through many narrow wavelength bands. Those bands let an instrument distinguish different patterns of reflected light that a few broad color channels might combine. The exterior carrier provides a place for the trial; the station report does not establish what the new instrument has observed. The logistics milestone was getting it from a work area inside the station to its external berth.",
+      "The report also notes the launch of a SpaceX Dragon on December 5. The launch was a separate event; rendezvous and capture were still ahead in NASA’s account. The finished robotics operation was the Japanese arm’s relocation of a science carrier already aboard the station."
+    ],
+    "audio": {
+      "id": "42f774f8-a528-5a28-b41c-50469a7e284e",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/42f774f8-a528-5a28-b41c-50469a7e284e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "when-insights-camera-looked-past-its-cover-2018-11-30",
@@ -4997,6 +5068,30 @@
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
       "verified": true,
       "id": "bedbc244-1106-0269-cb25-76999aed3bac"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "canadarm2-moves-cygnus-off-its-berth-ahead-of-release-2017-12-05",
+    "lang": "en",
+    "title": "Canadarm2 Moves Cygnus Off Its Berth Ahead of Release",
+    "description": "Ground controllers used Canadarm2 to detach an Orbital ATK Cygnus cargo ship from the Earth-facing side of the International Space Station’s Unity module, NASA said on December 5. The ship was no longer at its berth, but it was not in free flight: the arm was due to hold it overnight, then move it again before release.",
+    "original": "2017-12-05",
+    "published": "2017-12-05",
+    "source": "https://www.nasa.gov/blogs/spacestation/2017/12/05/cygnus-cargo-craft-leaves-station-wednesday-morning/",
+    "paragraphs": [
+      "Ground controllers used Canadarm2 to detach an Orbital ATK Cygnus cargo ship from the Earth-facing side of the International Space Station’s Unity module, NASA said on December 5. The ship was no longer at its berth, but it was not in free flight: the arm was due to hold it overnight, then move it again before release.",
+      "The station’s daily report describes the crew preparing the passage between the ship and the station before the operation. It says the ground team traced a pressure-probe anomaly to electromagnetic interference and completed depressurization. The report then describes Cygnus being moved away from Unity and positioned for an engineering test involving GPS shadowing. NASA did not report a result from that test.",
+      "Cygnus arrived November 14 with nearly 7,400 pounds of cargo, including materials for science experiments. The outbound vehicle carried hardware and trash for disposal. Moving the ship off its berth cleared its connection at Unity, but it remained supported by the arm while the teams worked through the departure plan.",
+      "Expedition 53 flight engineers Mark Vande Hei and Joe Acaba were expected to command the release on December 6. The December 5 updates describe that as planned. The photograph accompanying NASA’s announcement depicts a Cygnus held by Canadarm2 in February 2016, not the operation reported that day.",
+      "The two accounts describe different stages of one job. The crew and ground teams prepared the connection and moved the spacecraft. The arm held it away from the berth. Releasing it remained a separate step for the following morning."
+    ],
+    "audio": {
+      "id": "e5b2c94a-52d6-5aee-b977-81066b09baf5",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e5b2c94a-52d6-5aee-b977-81066b09baf5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
     }
   },
   {
