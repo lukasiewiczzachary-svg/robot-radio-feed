@@ -1591,6 +1591,50 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "five-pick-and-place-sequences-one-video-each-2025-12-05",
+    "lang": "en",
+    "title": "Five Pick-and-Place Sequences, One Video Each",
+    "description": "Shuang Lu and colleagues used a single human demonstration per task to build step-by-step pick-and-place motions for a simulated robot. They recorded one demonstration for each of five instruction sets, all involving the same four objects. Each video showed a person performing a sequence, not a robot successfully performing it in real life.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686424/",
+    "paragraphs": [
+      "Shuang Lu and colleagues used a single human demonstration per task to build step-by-step pick-and-place motions for a simulated robot. They recorded one demonstration for each of five instruction sets, all involving the same four objects. Each video showed a person performing a sequence, not a robot successfully performing it in real life.",
+      "The system used color and depth images to estimate how the person’s hand moved. It broke the movement into stages for reaching, grasping, carrying and releasing. Separately trained object recognition and task positions supplied in simulation also informed the workflow. The demonstration video did not supply every piece of information.",
+      "The authors report completion of all five simulated sequences. They identify depth estimation, path efficiency and collision avoidance as challenges for further work. The result demonstrates a method for learning from these five examples, not a hardware deployment or a measurement of factory programming time."
+    ],
+    "audio": {
+      "id": "93b18f66-1d71-56db-b7b3-a2e753179326",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/93b18f66-1d71-56db-b7b3-a2e753179326.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-robot-arm-gives-tomato-inspectors-a-closer-look-2025-12-05",
+    "lang": "en",
+    "title": "A Robot Arm Gives Tomato Inspectors a Closer Look",
+    "description": "A tomato-leaf camera has to see past nearby leaves before its software can do much good. A research team from Universidad Tecnológica Centroamericana in Honduras and Universidad de La Sabana in Colombia built a camera-equipped robot arm to see whether a mobile viewpoint and onboard image recognition could work together.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://www.mdpi.com/2227-9717/13/12/3934",
+    "paragraphs": [
+      "A tomato-leaf camera has to see past nearby leaves before its software can do much good. A research team from Universidad Tecnológica Centroamericana in Honduras and Universidad de La Sabana in Colombia built a camera-equipped robot arm to see whether a mobile viewpoint and onboard image recognition could work together.",
+      "The prototype has seven axes of motion. Rotating and sliding joints let the arm reach outward and change height while its base stays in place. A camera at the end of the arm supplies images to an onboard computer. The researchers used a tomato-leaf image dataset to evaluate the detector.",
+      "The paper reports a prototype and image-level results. It does not report how many affected plants a grower would find in a commercial greenhouse, whether the system would be reliable over a season, or whether it changes crop yield. The hardware positions the camera; the detector evaluates its view. Neither result establishes that the machine sees the whole plant."
+    ],
+    "audio": {
+      "id": "457d8340-54a1-514b-b8d2-d8872c1d2bc7",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/457d8340-54a1-514b-b8d2-d8872c1d2bc7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-simulated-fog-looked-too-easy-2025-12-04",
@@ -2112,6 +2156,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "tracked-robots-hold-formation-across-a-turn-2024-12-05",
+    "lang": "en",
+    "title": "Tracked Robots Hold Formation Across a Turn",
+    "description": "A group of tracked robots must turn without losing the arrangement that lets them work together. Researchers at the Harbin Institute of Technology tested a system that assigns each physically connected module its own movement from a common computer model of the formation and route.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.mdpi.com/2075-1702/12/12/888",
+    "paragraphs": [
+      "A group of tracked robots must turn without losing the arrangement that lets them work together. Researchers at the Harbin Institute of Technology tested a system that assigns each physically connected module its own movement from a common computer model of the formation and route.",
+      "The paper, published in *Machines*, tested two modules in parallel on a flat surface and three in an arrow shape on uneven dirt. During these controlled runs, the modules tracked the reference routes while holding the planned arrangements. The researchers also reported fluctuations in speed, including around sharp bends.",
+      "The positioning system required anchors to be installed in advance. A formation held fixed during a run cannot adapt to every narrow passage. The authors describe changing the formation on the move as a direction for future work, not a capability shown in these experiments."
+    ],
+    "audio": {
+      "id": "20b765b2-9033-5be7-908b-41c62553a781",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/20b765b2-9033-5be7-908b-41c62553a781.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05",
@@ -2131,6 +2197,28 @@
       "id": "ebe25c9c-a352-5e61-bc8d-d0e64de99c30",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "a-lab-robot-tests-how-to-follow-without-crowding-2024-12-05",
+    "lang": "en",
+    "title": "A Lab Robot Tests How to Follow Without Crowding",
+    "description": "A robot following a person has to account for both distance and direction. Engineers in Medellín, Colombia, tested a wheeled prototype called Carlitos-Care that separates those decisions from the job of getting the motors to respond.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.mdpi.com/1424-8220/24/23/7796",
+    "paragraphs": [
+      "A robot following a person has to account for both distance and direction. Engineers in Medellín, Colombia, tested a wheeled prototype called Carlitos-Care that separates those decisions from the job of getting the motors to respond.",
+      "The team used a depth camera to estimate how far away a person was and whether they were off to one side. A second set of controllers translated desired movement into wheel speeds. In one straight approach, the robot moved from a gap of 3.5 meters toward the test target of about 1.3 meters. Other controlled indoor tests included turns and changes in movement.",
+      "The researchers did not test clutter or people passing between the camera and its subject. The paper reports results for the lab setup, not evidence of safe following in a home, unfamiliar space, or clinical setting."
+    ],
+    "audio": {
+      "id": "e7e9d764-b021-5a04-bae9-ec2bac4db7df",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e7e9d764-b021-5a04-bae9-ec2bac4db7df.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
     }
   },
   {
@@ -2769,6 +2857,28 @@
         "published": "2022-10-26"
       }
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "three-views-of-one-hand-help-guide-a-remote-robot-2023-12-05",
+    "lang": "en",
+    "title": "Three Views of One Hand Help Guide a Remote Robot",
+    "description": "A hand can disappear behind its own fingers from the point of view of a camera. In a laboratory study, Feilong Wang and colleagues used several viewing angles to track an operator’s hand gestures and guide a remote robot. A depth camera followed broader arm movement, while several hand sensors picked up smaller changes in the fingers.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.mdpi.com/2313-7673/8/8/591",
+    "paragraphs": [
+      "A hand can disappear behind its own fingers from the point of view of a camera. In a laboratory study, Feilong Wang and colleagues used several viewing angles to track an operator’s hand gestures and guide a remote robot. A depth camera followed broader arm movement, while several hand sensors picked up smaller changes in the fingers.",
+      "The researchers compared individual sensor traces with a combined estimate. In their example the combined trace was smoother. They then blocked individual sensors at different times. Under the tested conditions, the two remaining views still gathered observations and the combined estimate stayed stable. The study does not establish that the system works through every occlusion or simultaneous loss of more than one view.",
+      "A separate grasping test used a paper cup. The researchers observed less deformation in their setup when the robot used a preset grasp threshold. That result concerns the robot’s grip, not the accuracy of the hand tracker. It does not show that the gripper used human-equivalent force or that the approach improved performance outside the laboratory."
+    ],
+    "audio": {
+      "id": "4722cdd6-dceb-5b54-a60a-db564efc9041",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4722cdd6-dceb-5b54-a60a-db564efc9041.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

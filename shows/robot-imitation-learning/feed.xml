@@ -37,6 +37,29 @@
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3" length="2624199" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Amazon Web Services reported a way to record human-led robot demonstrations in virtual reality and render new views of the same movements. Robot Imitation Learning explains why changing the lighting, background or viewpoint can add visual variety without giving a robot more behaviors to learn.</p><p>Original sources:</p><ul><li><a href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/">Amazon Web Services · Mona Fathollahi, From VR Teleoperation to Scalable Physical-AI Data Generation · November 30, 2026</a></li></ul>]]></content:encoded></item>
 <item>
+<title>Five Pick-and-Place Sequences, One Video Each</title>
+<description><![CDATA[<p>One human demonstration per instruction set gave a simulated robot a sequence for reaching, grasping, carrying and releasing objects. Shuang Lu, Christian Härdtlein and Johaness Schilp tested the method across five pick-and-place sequences involving the same four objects, combining filmed hand movements with separately prepared object detection and a simulation setup.</p>
+<p>This episode of Robot Imitation Learning looks at what a single video can teach, why the system still needs grasp and release positions, and what remains unproven about hardware performance, collision avoidance and setup time.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/how-remote-demonstrations-became-robot-training-data-2026-11-30/">How Remote Demonstrations Became Robot Training Data</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/teaching-a-robot-to-pour-piece-by-piece-2024-12-01/">Teaching a Robot to Pour, Piece by Piece</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/when-a-gesture-became-a-robots-target-2024-12-04/">When a Gesture Became a Robot’s Target</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-imitation-learning">Robot Imitation Learning · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=remote-hands">Remote Hands · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/five-pick-and-place-sequences-one-video-each-2025-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12686424/">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>255</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/five-pick-and-place-sequences-one-video-each-2025-12-05/</link>
+<guid isPermaLink="false">93b18f66-1d71-56db-b7b3-a2e753179326</guid>
+<pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/93b18f66-1d71-56db-b7b3-a2e753179326-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/93b18f66-1d71-56db-b7b3-a2e753179326.mp3" length="2042400" type="audio/mpeg"/>
+</item>
+<item>
 <title>Teaching a Robot to Pour, Piece by Piece</title>
 <description>In a December 1, 2024 study, researchers from Waterloo and Tokyo taught a robot to pour in two ways: from a full demonstration, or from three separate pieces. Both worked on the bench. Robot Imitation Learning looks at why the pieces yielded closer average motions on held-out examples and how much extra work went into deciding where to cut.</description>
 <itunes:author>Robot Radio</itunes:author>

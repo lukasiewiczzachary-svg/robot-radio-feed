@@ -28,6 +28,29 @@ Original source: https://www.nature.com/articles/s41598-024-80898-x</description
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5a65a1ba-2b64-5655-b201-92c437c908d9.mp3" length="2930145" type="audio/mpeg"/>
 </item>
 <item>
+<title>Three Views of One Hand Help Guide a Remote Robot</title>
+<description><![CDATA[<p>What does a robot do when one camera loses sight of the hand it is meant to follow? Feilong Wang and colleagues combined multiple optical views so a laboratory teleoperation system could keep estimating a gesture during the temporary loss of a single sensor view.</p>
+<p>A second experiment gave the robot a different problem: gripping a paper cup without bending it as much. Remote Hands compares what the team learned about obstructed camera views with what the cup test showed about grip force, and explains why neither result establishes performance outside the laboratory.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/when-a-gesture-became-a-robots-target-2024-12-04/">When a Gesture Became a Robot’s Target</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/nasa-camera-positioning-1973-02-15/">Three Ways to Watch a Remote Arm</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">When Stereo Cameras Turned</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=remote-hands">Remote Hands · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Machine Senses · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/three-views-of-one-hand-help-guide-a-remote-robot-2023-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://www.mdpi.com/2313-7673/8/8/591">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>249</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/three-views-of-one-hand-help-guide-a-remote-robot-2023-12-05/</link>
+<guid isPermaLink="false">4722cdd6-dceb-5b54-a60a-db564efc9041</guid>
+<pubDate>Tue, 05 Dec 2023 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/4722cdd6-dceb-5b54-a60a-db564efc9041-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4722cdd6-dceb-5b54-a60a-db564efc9041.mp3" length="1993917" type="audio/mpeg"/>
+</item>
+<item>
 <title>When the Operator Taught the Robot by Moving</title>
 <description>On November 29, 2017, Kawasaki announced Successor, a factory robot system that combines remote operation with automated movements. Its own planned introduction and subsequent sales were separate from the announcement.
 

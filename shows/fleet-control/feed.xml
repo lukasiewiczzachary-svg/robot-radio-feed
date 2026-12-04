@@ -13,6 +13,28 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/cover.jpg</url><title>Fleet Control</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Tracked Robots Hold Formation Across a Turn</title>
+<description><![CDATA[<p>The inside and outside of a turn call for different motions. Ruopeng Wei and colleagues at the Harbin Institute of Technology used a common digital model to coordinate individual tracks in a formation of mobile robots.</p>
+<p>This Fleet Control episode compares the team’s two-module test on a flat surface with a three-module test on uneven dirt. It explains what the experiments established about tracking a route, why the setup relied on installed positioning anchors, and why adapting to a narrow passage remains open.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/two-arms-one-path-around-a-shelf-2023-11-30/">Two Arms, One Path Around a Shelf</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/">When a Robot Path Looked Different on the Test Bench</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=fleet-control">Fleet Control · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real">Sim to Real · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tracked-robots-hold-formation-across-a-turn-2024-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://www.mdpi.com/2075-1702/12/12/888">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>276</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tracked-robots-hold-formation-across-a-turn-2024-12-05/</link>
+<guid isPermaLink="false">20b765b2-9033-5be7-908b-41c62553a781</guid>
+<pubDate>Thu, 05 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/20b765b2-9033-5be7-908b-41c62553a781-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/20b765b2-9033-5be7-908b-41c62553a781.mp3" length="2205822" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Private Freight Became a Subscription</title>
 <description>On November 30, 2022, eve autonomy introduced a subscription for moving freight inside factories, warehouses and private yards in Japan. Fleet Control looks at what Yamaha Motor and TIER IV brought to the service, why it included maintenance and map support, and what the supplier’s nine-site figure does and does not tell us.</description>
 <itunes:author>Robot Radio</itunes:author>

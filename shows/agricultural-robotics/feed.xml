@@ -13,6 +13,29 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>A Robot Arm Gives Tomato Inspectors a Closer Look</title>
+<description><![CDATA[<p>Leaves overlap, plants grow at different heights, and lighting changes across a row. A team at Universidad Tecnológica Centroamericana in Honduras and Universidad de La Sabana in Colombia built a seven-axis robot arm that brings a camera closer to tomato leaves and analyzes images onboard.</p>
+<p>This Agricultural Robotics episode looks at the difference between positioning a camera and interpreting what it sees. The study by Harol Toro and colleagues demonstrates a research prototype and reports detector performance on tomato-leaf images. It does not show season-long farm operation, improved yield, or a grower-ready diagnosis.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/when-a-robot-followed-rows-of-peppers-2024-12-02/">When a Robot Followed Rows of Peppers</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/the-robot-above-the-plants-2023-12-01/">The Robot Above the Plants</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">When Stereo Cameras Turned</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics">Agricultural Robotics · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Machine Senses · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-arm-gives-tomato-inspectors-a-closer-look-2025-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://www.mdpi.com/2227-9717/13/12/3934">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>250</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-arm-gives-tomato-inspectors-a-closer-look-2025-12-05/</link>
+<guid isPermaLink="false">457d8340-54a1-514b-b8d2-d8872c1d2bc7</guid>
+<pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/457d8340-54a1-514b-b8d2-d8872c1d2bc7-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/457d8340-54a1-514b-b8d2-d8872c1d2bc7.mp3" length="2003948" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a Robot Planned to Pick Tea</title>
 <description>At Anhui Agricultural University, researchers used depth images from a tea plantation and ran separate tests with a physical UR5 arm in a simulated picking setup. Their December 4, 2024 paper in Sensors reports shorter planned routes and less planning time in those tests, not an improvement in full harvesting throughput.
 
