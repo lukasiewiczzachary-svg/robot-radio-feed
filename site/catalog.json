@@ -1730,6 +1730,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "a-dataset-compares-manual-and-robot-assisted-work-2025-12-05",
+    "lang": "en",
+    "title": "A Dataset Compares Manual and Robot-Assisted Work",
+    "description": "Andrea Bussolan and colleagues have published MultiPhysio-HRC, a dataset that records how people performed a laboratory task on their own and with robotic assistance. The study, published December 5 in *Robotics*, combines physiological recordings, audio, facial-movement features and participants’ descriptions of their experience. It is designed for research comparisons, not as proof that working with a robot reduces stress or makes a job safer.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://doi.org/10.3390/robotics14120184",
+    "paragraphs": [
+      "Andrea Bussolan and colleagues have published MultiPhysio-HRC, a dataset that records how people performed a laboratory task on their own and with robotic assistance. The study, published December 5 in *Robotics*, combines physiological recordings, audio, facial-movement features and participants’ descriptions of their experience. It is designed for research comparisons, not as proof that working with a robot reduces stress or makes a job safer.",
+      "The manual and robot-assisted conditions involved partial disassembly of modified electric-bicycle battery packs. Participants did the work themselves in the manual condition; in the other, they could ask the robot to help or carry out supporting work in parallel. Separate cognitive exercises and virtual-reality activities were part of the first day, not additional trials of the industrial-style task. The study reports 55 participants on the first day, 42 of whom returned for the manual and assisted conditions. Most participants were recruited from the research facility, and the paper describes a demographically uneven sample.",
+      "The data connect the timing of a task with signals such as heart activity, breathing, muscle activity and skin conductance. Participants also answered questionnaires about their experience. That pairing gives researchers more context than either measurement alone. An increase in breathing during an activity, for example, could reflect movement as well as mental effort. The recording by itself does not tell a researcher which explanation is right.",
+      "The authors report modest baseline model performance across the study’s tasks. Physiological features were more informative than voice features in those comparisons, but the models had difficulty distinguishing adjacent levels of workload and stress. The authors also note that movement introduced noise, that their questionnaire labels were coarse, and that results from the sample cannot readily be generalized.",
+      "The dataset gives researchers a way to ask how the experience of a task changes when a robot assists. It does not diagnose an individual, establish a universal stress measure, or validate a system for making safety or personnel decisions at work."
+    ],
+    "audio": {
+      "id": "adf28dd4-d44c-5340-9234-f10c7bde2acb",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/adf28dd4-d44c-5340-9234-f10c7bde2acb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-simulated-fog-looked-too-easy-2025-12-04",
@@ -5015,6 +5039,29 @@
       "So the news here is neither that four legs won once and for all nor that engineers must hand their jobs to a machine. The project shows how the choice of parts, the rules for connecting them, the shape of the modeled ground, and the test for useful movement all have a say in what emerges. It brings the structure and the controller into the same investigation. The result is a set of suggestions that can surprise a human designer, and a clear account of what would still need to be tested after a suggestion leaves the screen.",
       "Today's m i t report, the original robo grammar paper, and the earlier nature study are linked in the episode notes. For synthetic worlds, this is Robot Radio."
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "caterpillar-j-power-and-south32-join-chrysalixs-industrial-tech-fund-2019-12-05",
+    "lang": "en",
+    "title": "Caterpillar, J-POWER and South32 Join Chrysalix’s Industrial Tech Fund",
+    "description": "Chrysalix Venture Capital announced a second close for its RoboValley Fund on December 5, naming Caterpillar, J-POWER, South32 and an unnamed mining equipment company as new investors. Chrysalix said the fund was nearing its US$120 million target. It did not announce the amount raised at the second close or give individual commitments.",
+    "original": "2019-12-05",
+    "published": "2019-12-05",
+    "source": "https://www.chrysalix.com/news/chrysalix-venture-capital-announces-second-close-for-global-fund-focused-on-intelligent-systems-for-resource-intensive-industries",
+    "paragraphs": [
+      "Chrysalix Venture Capital announced a second close for its RoboValley Fund on December 5, naming Caterpillar, J-POWER, South32 and an unnamed mining equipment company as new investors. Chrysalix said the fund was nearing its US$120 million target. It did not announce the amount raised at the second close or give individual commitments.",
+      "RoboValley invests in early-stage technologies for industries including energy, mining, mobility, construction and manufacturing. Robotics is one part of that scope, alongside sensors, data analysis and other intelligent systems. The announcement identifies the new backers as fund investors. It does not identify them as customers or buyers of specific portfolio products.",
+      "Chrysalix cited Feasible, Applied Impact Robotics and Envisioning Labs as investments made earlier in 2019. Applied Impact Robotics had won an incentive challenge involving Chrysalix and PETRONAS. The December release did not announce a new investment in any of those companies or a resulting deployment with one of the new fund investors.",
+      "Industrial backers bring perspective on the kinds of work startups hope to change. At a plant or mine, usefulness depends on more than getting a demonstration to work: the equipment has to make sense in an actual operation. The announcement identifies the fund’s new investors but does not disclose operating trials, purchase agreements or performance figures."
+    ],
+    "audio": {
+      "id": "3cec76f0-33ee-5123-9432-355d980b206a",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3cec76f0-33ee-5123-9432-355d980b206a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
