@@ -149,6 +149,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "fujitsu-develops-a-tool-to-build-digital-twins-from-questions-2026-12-02",
+    "lang": "en",
+    "title": "Fujitsu Develops a Tool to Build Digital Twins From Questions",
+    "description": "Fujitsu has announced a framework to build simulations from plain-language questions. Its manufacturing example starts with a demand increase that can’t be evaluated by looking at equipment alone. Staffing, parts, forecasts and shipping can all change the result.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://global.fujitsu/en-global/pr/news/2026/12/02-01",
+    "paragraphs": [
+      "Fujitsu has announced a framework to build simulations from plain-language questions. Its manufacturing example starts with a demand increase that can’t be evaluated by looking at equipment alone. Staffing, parts, forecasts and shipping can all change the result.",
+      "A digital twin represents aspects of an object or process in software. A factory simulation might model equipment and people by shift, while a supplier model tracks delivery dates and a demand forecast changes by month. The models need to agree on what their inputs mean and how they represent time, or a promising result can conceal a missing constraint. Fujitsu says its framework tries to check compatibility and resolve differences like these as it combines components.",
+      "The company also says it aims to reproduce the same modeling process under the same conditions when the question is rephrased. A repeatable answer is easier to inspect, but it can still rely on an inaccurate demand forecast or omit a constraint. Evaluating that answer in a factory would require different evidence from showing that the software can construct a model.",
+      "The framework’s manufacturing example concerns production planning, not automatic control of equipment. Its practical test will be whether a planner can compare alternatives without starting from scratch and still tell which assumptions are driving the result."
+    ],
+    "audio": {
+      "id": "e9e74ddf-11ec-5245-8007-29e7ca766cf9",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e9e74ddf-11ec-5245-8007-29e7ca766cf9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "first-sets-a-december-3-order-date-for-the-4-gb-systemcore-2026-12-02",
@@ -3113,6 +3136,29 @@
         "published": "2022-10-26"
       }
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "gxo-tests-whether-digit-can-move-totes-from-mobile-robots-to-conveyors-2023-12-06",
+    "lang": "en",
+    "title": "GXO Tests Whether Digit Can Move Totes From Mobile Robots to Conveyors",
+    "description": "GXO is testing Agility Robotics’ two-legged Digit robot on one of the handoffs in a warehouse: lifting a tote off a mobile robot and placing it on a conveyor. The pilot is at the Spanx facility in Flowery Branch, Georgia, where GXO manages orders for consumers and stores.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://investors.gxo.com/node/8791/pdf",
+    "paragraphs": [
+      "GXO is testing Agility Robotics’ two-legged Digit robot on one of the handoffs in a warehouse: lifting a tote off a mobile robot and placing it on a conveyor. The pilot is at the Spanx facility in Flowery Branch, Georgia, where GXO manages orders for consumers and stores.",
+      "A mobile robot can move a reusable bin across the floor. A conveyor can take that bin along a fixed route. Connecting the two still requires the tote to leave one machine and reach the other. Agility’s argument for a two-legged robot is that it can be tried in a workspace built for people, rather than requiring a newly designed transfer station.",
+      "GXO says reducing repetitive handling and giving associates time for other work are aims of the effort. The announcement does not provide measured safety gains or reductions in staffing. Testing a broader set of tasks in 2024 was conditional on the first phase succeeding.",
+      "The result that would matter to the site is not just a single successful lift. It’s whether the tote can move between an arriving robot and a conveyor reliably enough to become part of the normal flow of orders. The pilot starts by naming one task that can be tested."
+    ],
+    "audio": {
+      "id": "24b9d714-864a-579e-ad3e-81799084ee02",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/24b9d714-864a-579e-ad3e-81799084ee02.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

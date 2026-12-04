@@ -13,6 +13,26 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Fujitsu Develops a Tool to Build Digital Twins From Questions</title>
+<description><![CDATA[<p>Fujitsu announced Digital Twin Intelligence and a developer library on December 2. A hypothetical rise in demand shows why a factory might need to model staffing, equipment, materials and shipping together.</p>
+<p>The release describes planned trials and ways to check how models fit together, not completed factory deployments or independent performance measurements. The episode distinguishes a repeatable model from a verified result.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds">Synthetic Worlds · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-digital-twin-checked-a-robots-work-2026-11-30/">When a Digital Twin Checked a Robot’s Work</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/fujitsu-develops-a-tool-to-build-digital-twins-from-questions-2026-12-02/">Read the Robot Radio article</a></p>
+<p><a href="https://global.fujitsu/en-global/pr/news/2026/12/02-01">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>258</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/fujitsu-develops-a-tool-to-build-digital-twins-from-questions-2026-12-02/</link>
+<guid isPermaLink="false">e9e74ddf-11ec-5245-8007-29e7ca766cf9</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/e9e74ddf-11ec-5245-8007-29e7ca766cf9-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e9e74ddf-11ec-5245-8007-29e7ca766cf9.mp3" length="2063925" type="audio/mpeg"/>
+</item>
+<item>
 <title>NVIDIA Adds New Camera Views to Robot Video</title>
 <description><![CDATA[<p>NVIDIA’s December 5 Cosmos Predict 2.5 update added a multiview robot video model associated with AgiBot. The release notes distinguish the two-billion-parameter robot model from separate fourteen-billion-parameter base models.</p>
 <p>This episode follows the difference between generating an estimated camera angle, recording what a real camera saw, and showing that a robot can complete a physical task. The new video capability does not establish better robot performance.</p>
