@@ -1662,6 +1662,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "strutt-opens-early-access-for-its-sensor-assisted-mobility-device-2025-12-05",
+    "lang": "en",
+    "title": "Strutt Opens Early Access for Its Sensor-Assisted Mobility Device",
+    "description": "Singapore robotics company Strutt opened early access for the ev¹, a compact powered personal mobility device. The December announcement targets early supporters. A wider launch and demonstrations at the Consumer Electronics Show are still ahead.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://strutt.inc/en-ca/blogs/updates/strutt-ev-the-ces-2026-best-of-innovation-winner-announces-super-early-bird-begins",
+    "paragraphs": [
+      "Singapore robotics company Strutt opened early access for the ev¹, a compact powered personal mobility device. The December announcement targets early supporters. A wider launch and demonstrations at the Consumer Electronics Show are still ahead.",
+      "Consider a chair partly blocking a hallway. In one hypothetical trip, the driver wants to go past it. In another, the chair is the destination. The same object can matter differently depending on what the person is trying to do. Assistance can be useful if it helps with the trip without taking that decision away.",
+      "The early-access launch sets up a testable question about independence: whether the device makes ordinary trips easier without adding work or uncertainty for the person driving. The award recognizes the design. It does not establish clinical benefit, certify safety or demonstrate use across different homes and conditions."
+    ],
+    "audio": {
+      "id": "d9ade3bd-9aa4-5fb4-b75a-81cb7c840210",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d9ade3bd-9aa4-5fb4-b75a-81cb7c840210.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "synthetic-worlds",
     "show_name": "Synthetic Worlds",
     "key": "nvidia-adds-new-camera-views-to-robot-video-2025-12-05",
