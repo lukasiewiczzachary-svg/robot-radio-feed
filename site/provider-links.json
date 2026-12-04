@@ -202,6 +202,22 @@
           }
         }
       }
+    },
+    "the-human-shift": {
+      "en-us": {
+        "title": "The Human Shift",
+        "links": {
+          "spotify": "https://open.spotify.com/show/39Ddd1C5eSlTjZa1luBjci"
+        },
+        "episodes": {
+          "009be74b-63e4-da39-065a-201a10365c15": {
+            "title": "One Game Board, Many Robots",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4S7qwnALcnTZhQ23bE5Exf"
+            }
+          }
+        }
+      }
     }
   }
 }
