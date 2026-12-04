@@ -13,6 +13,36 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>How a Robot Planned to Pick Tea</title>
+<description>At Anhui Agricultural University, researchers used depth images from a tea plantation and ran separate tests with a physical UR5 arm in a simulated picking setup. Their December 4, 2024 paper in Sensors reports shorter planned routes and less planning time in those tests, not an improvement in full harvesting throughput.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/how-a-robot-planned-to-pick-tea-2024-12-04/
+Original source: https://www.mdpi.com/1424-8220/24/23/7759</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>364</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/how-a-robot-planned-to-pick-tea-2024-12-04/</link>
+<guid isPermaLink="false">ab8b0b1c-49f1-5419-a4f4-30eb8d0c43b3</guid>
+<pubDate>Wed, 04 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/ab8b0b1c-49f1-5419-a4f4-30eb8d0c43b3-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ab8b0b1c-49f1-5419-a4f4-30eb8d0c43b3.mp3" length="2914472" type="audio/mpeg"/>
+</item>
+<item>
+<title>Where an Orchard Machine Could Reach</title>
+<description>A 1990 patent proposed an orchard machine whose picking head would reach along the same line as its camera’s view. Agricultural Robotics follows that idea from spotting fruit to moving it toward a collection box, and explains why the patent is a design proposal, not a field test.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/where-an-orchard-machine-could-reach-1990-12-04/
+Original source: https://patentimages.storage.googleapis.com/8e/ce/21/949d6851ecf82a/US4975016.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>331</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/where-an-orchard-machine-could-reach-1990-12-04/</link>
+<guid isPermaLink="false">780fd1c9-90a7-5c58-854c-8e6a69c50faa</guid>
+<pubDate>Tue, 04 Dec 1990 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/780fd1c9-90a7-5c58-854c-8e6a69c50faa-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/780fd1c9-90a7-5c58-854c-8e6a69c50faa.mp3" length="2651576" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Robot Followed Rows of Peppers</title>
 <description>A December 2, 2024 field study by Weikang Han and colleagues compares planned route length, travel time and how close a robot came to its target between chili rows. Two earlier studies show why finding a row in a picture, staying near its center and reaching a target are three different tests.</description>
 <itunes:author>Robot Radio</itunes:author>
