@@ -6540,6 +6540,28 @@
     }
   },
   {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "two-cradles-share-one-trip-to-a-machine-tool-1977-12-06",
+    "lang": "en",
+    "title": "Two Cradles Share One Trip to a Machine Tool",
+    "description": "In US patent 4061062, granted December 6, 1977, François Peltier describes putting the loading and unloading jobs on a single moving carrier. The patent, assigned to Moteurs Leroy Somer, addresses the idle time between pieces rather than the speed of the actual machining.",
+    "original": "1977-12-06",
+    "published": "1977-12-06",
+    "source": "https://patentimages.storage.googleapis.com/0b/b4/4e/2cd0dd755cb48d/US4061062.pdf",
+    "paragraphs": [
+      "In US patent 4061062, granted December 6, 1977, François Peltier describes putting the loading and unloading jobs on a single moving carrier. The patent, assigned to Moteurs Leroy Somer, addresses the idle time between pieces rather than the speed of the actual machining.",
+      "One cradle brings a new workpiece while the other receives the finished one. They move together: the finished part is released into its cradle, then the same carrier shifts the new part into position. The drawings show how an incoming rack and an outgoing rack can support the cycle away from the machine.",
+      "Peltier presents this as an alternative to two separately coordinated handling units. The patent describes possible layouts and intended advantages, not a measured production increase or a documented factory installation."
+    ],
+    "audio": {
+      "id": "d7680a1e-639a-5aa8-a38d-54de764a4726",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d7680a1e-639a-5aa8-a38d-54de764a4726.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
     "show": "machine-senses",
     "show_name": "Los sentidos de las máquinas",
     "key": "nasa-error-correction-1977-04-15",
