@@ -29,10 +29,18 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 </item>
 <item>
 <title>How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning</title>
-<description>Maintainers announced a package sync for ROS 2 Humble Hawksbill on December 5. The update covers camera-related packages, Clearpath motor messages and a motor interface, and new versions of multiple MoveIt packages. This is an update to an existing distribution, not the launch of ROS 2 or Humble.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05/
-Original source: https://discourse.openrobotics.org/t/new-packages-and-patch-release-for-humble-hawksbill-2024-12-05/40976</description>
+<description><![CDATA[<p>Maintainers of ROS 2 Humble Hawksbill synchronized 580 package updates and 34 additions in December 2024.</p>
+<p>The package list includes Axis and time-of-flight camera tools, Clearpath motor messages and interfaces, and several MoveIt packages that moved from version 2.5.5 to 2.5.6. We explain how those layers connect sensing, movement and planning as teams move robots from simulation to hardware. The counts include debugging and supporting packages; they describe a maintenance release, not hundreds of new capabilities or a guarantee that every setup works.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/">When ROS Moved Into the Factory</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/">When a Robot Path Looked Different on the Test Bench</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">When Stereo Cameras Turned</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real">Sim to Real · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Machine Senses · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://discourse.openrobotics.org/t/new-packages-and-patch-release-for-humble-hawksbill-2024-12-05/40976">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>266</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

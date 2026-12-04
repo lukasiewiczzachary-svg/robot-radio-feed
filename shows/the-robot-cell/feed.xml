@@ -64,10 +64,18 @@ Original source: https://verbotics.com/news/2023-12-04-verbotics-wins-endeavour-
 </item>
 <item>
 <title>When a Robot Controller Had to Fit a Smaller Cell</title>
-<description>ABB Robotics has unveiled the IRC5C, the second generation of its compact industrial robot controller. It is a smaller controller for industrial arms, not a new robot arm or the first compact controller in the IRC5 family.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05/
-Original source: https://library.e.abb.com/public/98ad82697641e93ec1257da50048acdb/IRC5%20Second%20Generation_Final.pdf</description>
+<description><![CDATA[<p>A robot arm can fit beside an existing machine while its controller and cables still crowd the cell.</p>
+<p>ABB Robotics unveiled a second-generation IRC5C aimed at that problem, with a simplified operator panel, easier-to-reach connections and expandable inputs and outputs. We look at what a compact cabinet can change for machine shops redesigning an industrial workcell, from routing cables to leaving room for service access. ABB described support for options such as Integrated Vision; the announcement did not measure installation time, productivity or safety gains.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-abb-made-robot-motion-easier-to-replay-2020-12-04/">When ABB Made Robot Motion Easier to Replay</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-abb-opened-its-robot-factory-in-shanghai-2022-12-02/">When ABB Opened Its Robot Factory in Shanghai</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/what-fanuc-changed-in-its-new-arm-2023-12-04/">What FANUC Changed in Its New Arm</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell">The Robot Cell · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real">Sim to Real · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://library.e.abb.com/public/98ad82697641e93ec1257da50048acdb/IRC5%20Second%20Generation_Final.pdf">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>259</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
