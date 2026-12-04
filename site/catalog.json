@@ -3274,6 +3274,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "a-floating-camera-gets-another-check-inside-kibo-2023-12-05",
+    "lang": "en",
+    "title": "A Floating Camera Gets Another Check Inside Kibo",
+    "description": "NASA’s December 5, 2023 station report records an off-nominal checkout of Int-Ball2, a spherical camera robot designed to document work inside the Japanese laboratory. A separate NASA update says astronaut Satoshi Furukawa checked the camera’s performance and describes remote and autonomous modes.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.nasa.gov/blogs/stationreport/2023/12/05/iss-daily-summary-report-12-05-2023/",
+    "paragraphs": [
+      "NASA’s December 5, 2023 station report records an off-nominal checkout of Int-Ball2, a spherical camera robot designed to document work inside the Japanese laboratory. A separate NASA update says astronaut Satoshi Furukawa checked the camera’s performance and describes remote and autonomous modes.",
+      "The aim is to spend less crew time holding and aiming cameras during routine documentation. Int-Ball2 followed an earlier Japanese camera robot and launched toward the station in June. JAXA images from November show a previous flight checkout involving release and docking.",
+      "The December report records the test, not its results. It does not specify the conditions used or establish that the camera was ready for regular use or had saved a measured amount of crew time."
+    ],
+    "audio": {
+      "id": "b6952796-ee8b-5fcd-b27c-66165c2cd342",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b6952796-ee8b-5fcd-b27c-66165c2cd342.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "why-curiosity-planned-to-leave-sequoia-2023-12-04",
