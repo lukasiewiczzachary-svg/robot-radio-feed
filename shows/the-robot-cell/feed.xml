@@ -13,6 +13,51 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When Verbotics Won for Welding</title>
+<description>On December 4, 2023, Verbotics announced that Verbotics Weld won the Technology Application Award at the Endeavour Awards. The Robot Cell looks at why offline programming can move some work away from a welding cell, what a model can miss, and why an award is not evidence of weld quality or measured time savings.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-verbotics-won-for-welding-2023-12-04/
+Original source: https://verbotics.com/news/2023-12-04-verbotics-wins-endeavour-award/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>443</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-verbotics-won-for-welding-2023-12-04/</link>
+<guid isPermaLink="false">792ad27b-44fc-5f32-b68a-27a7f15c1fcb</guid>
+<pubDate>Mon, 04 Dec 2023 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/792ad27b-44fc-5f32-b68a-27a7f15c1fcb-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/792ad27b-44fc-5f32-b68a-27a7f15c1fcb.mp3" length="3541829" type="audio/mpeg"/>
+</item>
+<item>
+<title>When ROS Moved Into the Factory</title>
+<description>In his December 4, 2012 assessment of the Robot Operating System, Brian Gerkey cited ROS-Industrial as an example of open robotics software reaching beyond the lab. The Robot Cell traces how Southwest Research Institute, Motoman Robotics and Willow Garage demonstrated a preliminary arm interface, and how a proposed consortium would turn that work into shared tools, testing and support.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/
+Original source: https://www.osrfoundation.org/ros-five-years/index.html</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>451</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/</link>
+<guid isPermaLink="false">051f94f3-9bf8-5f8c-b3e3-45dec8338e82</guid>
+<pubDate>Tue, 04 Dec 2012 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/051f94f3-9bf8-5f8c-b3e3-45dec8338e82-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/051f94f3-9bf8-5f8c-b3e3-45dec8338e82.mp3" length="3610374" type="audio/mpeg"/>
+</item>
+<item>
+<title>How Two Drives Shared One Load</title>
+<description>On December 4, 1979, U.S. patent 4177002 named Kenro Motoda and Kensuke Hasegawa as the inventors of an industrial robot that divided a shared load between two drives. The Robot Cell traces how one mechanism carries the weight while a powered guide controls sideways movement, and distinguishes the inventors’ positioning goals from measured factory results.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/how-two-drives-shared-one-load-1979-12-04/
+Original source: https://patentimages.storage.googleapis.com/2a/0d/94/2c9cc75cab771f/US4177002.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>358</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/how-two-drives-shared-one-load-1979-12-04/</link>
+<guid isPermaLink="false">2409047c-1855-5739-9bac-f07e5d2f66bf</guid>
+<pubDate>Tue, 04 Dec 1979 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/2409047c-1855-5739-9bac-f07e5d2f66bf-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2409047c-1855-5739-9bac-f07e5d2f66bf.mp3" length="2861809" type="audio/mpeg"/>
+</item>
+<item>
 <title>What FANUC Changed in Its New Arm</title>
 <description>FANUC America introduced the M-710iD/50M on December 4, 2023, with a curved arm, a higher rated payload, and more clearance in front of the robot. The Robot Cell explains why the path the whole arm takes can matter as much as the position its wrist can reach.
 

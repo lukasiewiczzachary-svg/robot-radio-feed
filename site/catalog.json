@@ -2090,6 +2090,37 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "how-a-cable-bent-a-soft-robot-arm-2024-12-04",
+    "lang": "en",
+    "title": "How a Cable Bent a Soft Robot Arm",
+    "description": "Henan Polytechnic University researchers used simulations and a controlled bending test to study how a cable changes the shape of a soft robot arm. Their December 4, 2024 paper in Actuators separates what the model predicts about the arm from what a physical test of a single section actually measured.",
+    "original": "2024-12-04",
+    "published": "2024-12-04",
+    "source": "https://www.mdpi.com/2076-0825/13/12/497",
+    "paragraphs": [
+      "This is Robot Radio. The Manipulation Lab. December 4, 2024.",
+      "If you pull on a cable attached to a flexible robot arm, the arm can bend along its length. But the amount the cable moves is not the same as the distance the end of the arm travels. And if you add another flexible section, a small change near the base can shift everything farther out. For a designer, that means the arm can take useful shapes, but those shapes are also harder to predict.",
+      "On December 4, 2024, researchers at Henan Polytechnic University published a study of that problem in the journal Actuators. They describe a cable-driven soft arm that combines bending sections with joints between them. Their work uses calculations and computer models to explore how the arm can move. It also includes a narrower physical experiment: they pull a single cable on a soft section and compare the way it bends with their expectations.",
+      "It helps first to separate the structure from the drive. The cable pulls. The flexible structure is what gives that pull a shape. Imagine sliding a hand along a thin flexible ruler and pressing at different points. Even if the pressure stays the same, the way the ruler curves depends on where it is supported and how much of it is free to bend. A robot’s flexible section has different details, but the example shows why knowing the force alone isn’t enough to know the shape.",
+      "A rigid-jointed arm also has geometry the designer needs to understand, but its links are generally treated as keeping their shape as the joints rotate. A flexible arm adds another problem: the sections themselves change shape. When one section bends, it also changes how the rest of the arm is positioned. A designer can keep track of the end of a single section and use that relationship to build a model of a longer arm. The question is how much the model leaves out when real parts deform.",
+      "The researchers split the calculation into two questions. One starts with the lengths of the cables and asks where the end of a section will be. The other starts with a pose and asks what cable lengths would produce it in the model. These aren’t interchangeable checks. In one comparison, at two seconds into a simulation, the authors report about two percent error for position coordinates. In the other, at nine seconds into the simulation, they report about eight percent error for cable lengths. Those numbers compare calculations with simulation data at specific moments. Neither is a measured accuracy rating for a physical arm.",
+      "The paper looks at that question from a few directions. The researchers use calculations to describe the space the arm might reach, and simulations to compare ways of describing a single section’s motion. Then, in the physical bending test, they use grid paper to measure a single section’s shape while one cable pulls on it. The simulation and the test are related, but the test is not a demonstration of a complete arm performing a three-dimensional manipulation job. It checks one part of the model in a controlled setup.",
+      "For the single-section simulation, they analyzed a spring steel section driven by just one of its three cables. The predicted bend rose from zero with no pull to about fifty-four degrees at fifteen newtons of pull. That angle comes from the simulation, not from the grid paper. The physical setup gave the researchers a separate way to see where the part ended up under different pulls. That distinction matters when a tidy computer result and a photograph of a bending part appear next to each other.",
+      "The authors also point to a reason a real part can behave differently from a neat diagram. The piece can compress along its length as it bends, and there can be differences introduced when the parts are made. If a model counts only the change in angle, it can miss a change in length. That matters because the end of the section is where the next part of the arm begins. The longer the assembly, the more reason to find out which differences carry through, rather than judging the whole arm by one good curve on a bench.",
+      "The team also looked at the assembled arm. For its three-stage simulation, the researchers limited the movement to a plane and replaced a joint that could rotate in more than one direction with a simpler rotating joint. The paper separately shows the physical arm at its starting position and after a commanded move. The authors say it broadly followed the modeled movement about the joint axis. That’s a check on a prescribed movement, not a record of the arm repeating a loaded task or following a path through a cluttered space.",
+      "Imagine eventually asking a flexible arm to reach around an object on a shelf. It isn’t enough to get the tip close. The material between the base and the tip still has to go somewhere. That is why the shape of the arm is part of the task, not only the pose at the end. The shelf is an example of the design problem, not something the authors tested. They don’t report a gripper picking something up on a moving line, an arm operating reliably in a crowded workplace, or evidence that the structure is ready for a particular commercial job.",
+      "What the study gives designers is a starting point for separating a useful model from a finished machine. The model describes how the structure should bend. The single-section test shows how one physical part behaves when a cable pulls on it. What remains is to see how closely the full assembly follows those predictions when more than one section moves and the task puts a load on the arm."
+    ],
+    "audio": {
+      "id": "172c2d60-7895-5db1-a99b-9a17ed5b5a33",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/172c2d60-7895-5db1-a99b-9a17ed5b5a33.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03",
@@ -2600,6 +2631,38 @@
       "id": "fcad15bd-1f8c-5cf6-81bf-c61988f5c83d",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fcad15bd-1f8c-5cf6-81bf-c61988f5c83d.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-verbotics-won-for-welding-2023-12-04",
+    "lang": "en",
+    "title": "When Verbotics Won for Welding",
+    "description": "On December 4, 2023, Verbotics announced that Verbotics Weld won the Technology Application Award at the Endeavour Awards. The Robot Cell looks at why offline programming can move some work away from a welding cell, what a model can miss, and why an award is not evidence of weld quality or measured time savings.",
+    "original": "2023-12-04",
+    "published": "2023-12-04",
+    "source": "https://verbotics.com/news/2023-12-04-verbotics-wins-endeavour-award/",
+    "paragraphs": [
+      "This is Robot Radio. The Robot Cell. December 4, 2023.",
+      "A welding robot can repeat a movement and still miss the seam. Picture two pieces of steel in a fixture. The programmer has marked a line on a computer model, and the robot knows how to follow that line. But the steel in the cell sits a little farther to one side. Following the programmed line twice as precisely won’t bring the steel and the torch any closer together. That’s the difference between getting a robot to repeat a movement and getting it to work in the right place.",
+      "On December 4, 2023, Australian software company Verbotics announced that its welding programming software had won the Technology Application Award at the 2023 Endeavour Awards. The organizer’s finalist roster separately lists Verbotics Weld in that category, sponsored by Beckhoff. The category covers technology intended to improve manufacturing processes and is open to technology providers selling to Australian manufacturers. The roster is evidence of what the category recognizes and who made the shortlist. The company’s December announcement reports the win. Neither document is a measurement of how a particular weld turned out.",
+      "What Verbotics is selling is a way to move more of the programming work away from the welding cell. Its announcement makes a case for shops that produce a wide variety of parts in small quantities. Consider the work of getting ready to weld. A shop needs to decide which seams the robot will follow, how the torch will face them, and how to get it into and out of position. Some of that work can start in software. The shop can look at the shape of a part, think through access around the fixture, and prepare a route before tying up the machine.",
+      "Think of a fabricator making four brackets before switching to a different order. If it takes the same preparation to make four as it does to make forty, each bracket in the smaller order carries more of that time. There are two clocks here. One measures the work the programmer puts into the job. The other measures the time the welding cell is unavailable for anything else. An offline program could help with both, but not in the same way. Moving work away from the cell might free the cell even if a programmer still spent those hours. Automating a programming task might save labor without saving much machine time if proving the job at the cell still takes just as long.",
+      "The company has already explained where its own approach runs into trouble. In a November 15 article, Verbotics says many customers can use programs from its software without changes, or with only small changes. It says there are also jobs that still need touch-ups. A touch-up is an edit to make a programmed point or route fit the actual cell. It’s often a matter of correcting where something goes rather than starting the program over. The model misses something about the real setup, the part, or the machine. The program has to account for that difference before it can do the job as intended.",
+      "Here’s one way the company tries to close that gap. The robot can use sensing it already has, such as touch, force, or laser sensing, to locate features near a weld. The software uses the path and surrounding geometry to choose where to look. In the company’s example, a longer or curved seam may need more than one sensing location. The cell still has to be measured as part of setup. The model gives the robot a useful starting point. The sensing gives it a chance to adjust that starting point to the part it actually has.",
+      "Imagine that bracket again. If the fixture shifts the whole part sideways and the robot can identify a surface that moved with it, that surface can give the program a clue about where the seam went. Now suppose the drawing leaves out how the edges of the parts were prepared before they were joined. Even knowing where the bracket sits doesn’t tell the robot what the drawing never specified. In the first case the program is looking for a feature that already exists in its representation of the job. In the second, it is missing information about what it should be following. Those are different problems, even if both leave a torch in the wrong place.",
+      "There is also a basic question about where the working tip of the torch is relative to the wrist that carries it. Calibration tells the robot where that point is. If the program starts from the wrong point, a correction based on sensing is being applied through a tool whose position is already misdescribed. Verbotics also warns that the geometry itself may be hard to sense, especially if the pieces are small or don’t offer well-oriented surfaces. The company says its generated program leaves a way for an operator to offset an individual weld by hand. That is a practical fallback, not a promise that an operator will never need it.",
+      "Another distinction matters for a shop deciding what to try. Finding the seam doesn’t settle whether the arm can reach it with the torch facing the right way. Imagine an object close to the seam that leaves enough room for the tip but not for the body of the tool. Correcting the location of the seam doesn’t remove that obstruction. The robot could know where it needs to be and still lack a useful approach. That’s why there is value in thinking through the complete movement, including the approach and withdrawal, before making the first weld. It’s also why a plausible-looking line on a screen isn’t a substitute for checking the movement in the real cell.",
+      "Then there’s the question of the weld itself. A program review can show where the robot is supposed to go. A check at the cell can show how that movement actually looks. Neither tells the shop, on its own, whether the joint it made meets the job’s requirements. That calls for looking at the result, not just the motion. If a shop wanted to assess the case for offline programming, it could compare similar short orders and record the time spent preparing each job, the time spent correcting it at the cell, and whether the resulting work met its usual acceptance requirements. That’s a way to evaluate the idea, not a study published with the award.",
+      "The useful question after the award is not whether a computer can produce a welding program. It’s how much work that program leaves for the shop once an actual part arrives. One kind of job might demand only a small correction because there are good surfaces to sense and the drawing describes the joint well. Another might take substantial checking or editing because the part doesn’t match the model or the tool can’t approach the way the model assumes. A shop has to know which kind of job it’s quoting. The small batch becomes a better candidate for automation when the work it takes to get from drawing to an accepted weld is low enough to make the change worthwhile.",
+      "For The Robot Cell, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "792ad27b-44fc-5f32-b68a-27a7f15c1fcb",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/792ad27b-44fc-5f32-b68a-27a7f15c1fcb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
     }
   },
   {
@@ -4078,6 +4141,38 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "hayabusa2s-rehearsal-for-return-2020-12-04",
+    "lang": "en",
+    "title": "Hayabusa2’s Rehearsal for Return",
+    "description": "On December 4, 2020, Japan’s space agency reported that Hayabusa2 was on course to release its capsule for a descent over South Australia. Orbit Workshop follows the handoff between spacecraft, capsule and recovery crew, and what the team could learn from a rehearsal before the real capsule arrived.",
+    "original": "2020-12-04",
+    "published": "2020-12-04",
+    "source": "https://www.hayabusa2.jaxa.jp/en/topics/20201204_ts3/",
+    "paragraphs": [
+      "This is Robot Radio. Orbit Workshop. December 4, 2020.",
+      "The capsule headed for Australia has no way to steer itself once it leaves Hayabusa2. The Japanese spacecraft has to put it on a course toward Earth, let it go, then change course so that it does not follow the capsule into the atmosphere. And the people who will look for it on the ground have just practiced that part of the job with a stand-in.",
+      "On December 4, 2020, the Japan Aerospace Exploration Agency said its asteroid explorer was on the planned path for release. At its briefing that day, the agency reported no problems with the spacecraft, its operations, the ground systems, or preparations to collect the capsule. The separation was scheduled for December 5, Japan time. The capsule was due to come down on December 6 in South Australia, in the Woomera Prohibited Area. None of those future steps was something the team could count as done on the fourth.",
+      "Why go to the trouble of bringing material back from the asteroid Ryugu when meteorites already land on Earth? The mission team’s capsule overview, published in English on December 4, points out what happens to an unprotected piece of rock. The atmosphere changes what arrives. Some materials that readily turn to vapor can be lost. And contact with Earth can introduce material that wasn’t there before. A sample return gives researchers a known starting place and a way to carry the material through the atmosphere without exposing it the way a meteorite is exposed.",
+      "That protection puts an unusual boundary between what the spacecraft does and what the capsule does. Hayabusa2 can change its trajectory. The capsule cannot change its path or actively adjust which way it points after release. The moment of separation is therefore a handoff: everything the spacecraft can do to set up the capsule’s path has to happen before the capsule goes free.",
+      "Some of that work was already finished. On December 1, the mission team carried out an orbit correction. In the briefing three days later, the team said its subsequent estimate of the spacecraft’s orbit agreed with the plan. The briefing also says the correction moved the predicted landing area. That was an update to where the capsule was expected to come down, not a report of where it actually landed.",
+      "The next set of operations would pull the two vehicles apart. Before separation, the capsule was scheduled to change over to its own power. The spacecraft would turn into position to release it. The mission operators would confirm the capsule had separated before changing the spacecraft’s course again. The point of that last maneuver was not to make another adjustment for the capsule. It was to send the main spacecraft past Earth while the capsule kept going toward the atmosphere.",
+      "For the capsule, the next problem is heat. The exterior is expected to get hot enough to glow. A heat shield surrounds the body that carries the sample container. Its purpose is to keep the heat outside from reaching the contents, not to make the fireball disappear. The protection is designed for what the capsule will encounter, but a design limit is not a reading from the capsule after it comes down.",
+      "Lower in the atmosphere, the plan calls for the front and rear shields to separate. The capsule body would then descend by parachute, and an exposed antenna would transmit a radio beacon. The parachute would slow the descent but could also drift with the wind. The shields would fall differently and could end up away from the body. From the ground team’s point of view, spotting something that came through the atmosphere would not by itself tell them they had found the part carrying the sample container.",
+      "The ground team had a way to practice that uncertainty without waiting for the actual mission. The December 4 briefing described a real-time rehearsal at Woomera on December 1 and 2. Personnel took their positions at headquarters and at antenna and observation stations. They made measurements, used them to estimate a landing point, and sent a helicopter toward it. Then they collected a simulated capsule and brought it to the Quick Look Facility. That tested whether the people making the estimate, the crew looking for the object, and the people receiving it could hand the job from one group to the next.",
+      "The agency said the rehearsal confirmed the overall sequence, but it also turned up small fixes. One concerned how the teams communicated the latitude and longitude of the estimated landing point. A radio signal can give recovery crews information to work with, but somebody still has to turn those observations into a place on a map and pass the coordinates along in a form the next team can use. The rehearsal had done that with a substitute capsule. The real handoff was still ahead.",
+      "Nor was the capsule the end of the work for Hayabusa2. If the spacecraft passed Earth as planned, the team intended to use its cameras to observe Earth and the Moon. The thermal infrared instrument would make observations for calibration that could help researchers interpret its earlier measurements of Ryugu. Those observations were a plan for the spacecraft, separate from the effort to get the capsule into a laboratory.",
+      "As of December 4, there were two kinds of evidence. In space, the agency’s tracking put Hayabusa2 on the planned course. On Earth, the recovery team had run through the search and collection with a stand-in and found details to fix. Neither told the team what was inside the real capsule. First the spacecraft had to let it go, the capsule had to make the descent, and the people listening for its signal had to find it."
+    ],
+    "audio": {
+      "id": "51424796-c5b2-5fc4-b45f-0c36601008fa",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/51424796-c5b2-5fc4-b45f-0c36601008fa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "when-sysmex-announced-japans-hinotori-rollout-2020-12-03",
@@ -4911,6 +5006,37 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-ros-moved-into-the-factory-2012-12-04",
+    "lang": "en",
+    "title": "When ROS Moved Into the Factory",
+    "description": "In his December 4, 2012 assessment of the Robot Operating System, Brian Gerkey cited ROS-Industrial as an example of open robotics software reaching beyond the lab. The Robot Cell traces how Southwest Research Institute, Motoman Robotics and Willow Garage demonstrated a preliminary arm interface, and how a proposed consortium would turn that work into shared tools, testing and support.",
+    "original": "2012-12-04",
+    "published": "2012-12-04",
+    "source": "https://www.osrfoundation.org/ros-five-years/index.html",
+    "paragraphs": [
+      "This is Robot Radio. You’re listening to The Robot Cell. December 4, 2012.",
+      "A robot arm and the software that plans its next move do not have to come from the same place. That distinction is at the center of an experiment taking shape in industrial robotics. On December 4, 2012, Brian Gerkey's five-year account of the Robot Operating System pointed to ROS-Industrial as one sign that open robotics software was reaching beyond the research lab. The industrial code already existed. The proposal on the table was how to develop it with the people who would have to put it to work.",
+      "The Robot Operating System, or ROS, gives programmers reusable pieces for building a robot application. A program can receive information from a sensor, pass it to another program, and show the result in a visualization tool. A different program can work out a motion. The framework gives these pieces ways to communicate, so an engineer does not have to write every connection from scratch. It does not make every piece compatible with every machine. A device still needs a working interface, and an application still needs to know what the machine can do.",
+      "Southwest Research Institute had already put that idea to work. In January, the institute announced an open software repository for industrial robotics. Its first released application was a preliminary interface for a Motoman arm, developed with Motoman Robotics and Willow Garage. The institute reported that the interface could work both with the physical arm and with a simulated robot in the ROS visualization environment. It also reported collision-free path planning for that particular setup. This was something the team had demonstrated and released, not something waiting for the proposed consortium to deliver.",
+      "A path planner answers a narrower question than the phrase collision-free might suggest. Given a model of the arm and its surroundings, can it find a way for the arm to move without crossing the obstacles represented in that model? That is useful, but a model does not know on its own whether a fixture has shifted or whether something unmodeled has entered a cell. A proposed motion is not proof that the physical system is safe. The industrial project described a division of labor: use the higher-level software where it helps, and retain the role of existing industrial controllers rather than treating a planning library as their replacement.",
+      "Imagine an integrator asked to move a part from a tray to a machine. One part of the application might determine where the part is. Another might look for a path to it. An interface would still have to connect that application to the controller for the arm on the floor. The movable part of the software is not necessarily the entire program. It might be the part that describes how the programs exchange information, or a planning tool that another team can adapt. The tray, the gripper, and the controller still belong to a particular installation. A shared library is valuable precisely because it does not have to solve all of those problems at once.",
+      "The institute's October 5 proposal addressed the work that a repository alone could not organize. It proposed a consortium through which industrial robot users, equipment makers, integrators, and researchers could help decide what to build next. The plan separated general work, such as improving shared tools, from projects that interested a smaller group of sponsors. It also spelled out needs that do not get the attention a robot demonstration does: documentation, more than one level of testing, training, and technical support. Those were commitments the proposal sought to put in place, not evidence that every package met an industrial requirement.",
+      "The funding arrangement made that distinction concrete. The proposal says dues would go first to operating the consortium. Money left after those costs could support shared tools and technical work chosen through the advisory process. For a focused project, the institute would prepare an estimate and scope, and participating sponsors would share the cost if they went ahead. The default was open software. The proposal also allowed sponsors, under certain conditions, to keep project-specific data, reports, and intellectual property within their group for a limited period. That gave firms a way to pay for a common problem without assuming every detail of their own operation had to become public immediately.",
+      "Consider two manufacturers trying to automate machine tending. Their fixtures may be different, and neither wants to disclose how its parts are made. But both may need a clearer way to tell software where the robot is in relation to a machine. They can share an interest in that interface without sharing the drawings for their parts. The value of a focused project would depend on drawing that boundary well. If it is too narrow, the next company has to start again. If it tries to fit every installation at once, the people paying for it may get nothing they can implement.",
+      "The October proposal included a diagram that ranged from common interfaces to better sensing and coordination. That breadth says something about the ambition, not about how much had shipped. Compare it with the January demonstration: one arm, a named controller, and a preliminary interface that also worked with a simulation. The demonstration is stronger evidence for that narrow claim than the larger diagram is for any of its goals. The diagram, in turn, shows why the researchers wanted users involved. They had to decide which gaps were worth tackling first.",
+      "Gerkey's December account gives a different kind of evidence. It counted 175 organizations or individuals who had released software in the indexed ROS repositories, up from 50 in 2009. It also reported more than 90 robot types known to be running ROS. Those numbers describe the wider community, not the number of factories using the industrial software. The distinction matters. A community can supply many libraries and examples without showing that a given combination will run reliably on a production line. It does, however, give an integrator more places to look for work they do not need to repeat.",
+      "As of December 4, the evidence supports a modest but important conclusion. Open tools could be made to talk to at least one real industrial arm while the existing controller remained part of the installation. The consortium proposal asked whether users could turn that kind of work into a shared investment. The next useful proof would not be a bigger list of possible applications. It would be a tool that one team could document, another team could test, and a third could adapt to a different machine without starting over."
+    ],
+    "audio": {
+      "id": "051f94f3-9bf8-5f8c-b3e3-45dec8338e82",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/051f94f3-9bf8-5f8c-b3e3-45dec8338e82.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "when-curiosity-read-its-first-martian-soil-samples-2012-12-03",
@@ -5439,6 +5565,35 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "how-two-drives-shared-one-load-1979-12-04",
+    "lang": "en",
+    "title": "How Two Drives Shared One Load",
+    "description": "On December 4, 1979, U.S. patent 4177002 named Kenro Motoda and Kensuke Hasegawa as the inventors of an industrial robot that divided a shared load between two drives. The Robot Cell traces how one mechanism carries the weight while a powered guide controls sideways movement, and distinguishes the inventors’ positioning goals from measured factory results.",
+    "original": "1979-12-04",
+    "published": "1979-12-04",
+    "source": "https://patentimages.storage.googleapis.com/2a/0d/94/2c9cc75cab771f/US4177002.pdf",
+    "paragraphs": [
+      "This is Robot Radio. You’re listening to The Robot Cell. December 4, 1979.",
+      "A robot arm can lift a heavy part without putting it exactly where the next operation needs it. The two jobs look like one when you watch the part move. But the mechanism that bears the weight doesn't have to be the mechanism that decides where the part travels. A patent issued on December 4, 1979, makes that distinction the basis of an industrial robot. Inventors Kenro Motoda and Kensuke Hasegawa give one machine the lift and another the sideways drive. Both work on the same holder. Neither has to give the part away halfway through the move.",
+      "The patent, United States number 4177002, starts with a familiar layout: a post supports a swinging mechanism, with linked arms reaching out to a device that can grip the load. A controller can tell the arm where to carry a part. But the inventors point out a difference between telling the drive where to go and knowing where the part actually ends up. An arm may bend by a different amount under a heavier load, and an arm being swung from its base has inertia. If the grip must also face a particular way at the destination, the controller has another problem to solve.",
+      "Their alternative keeps a main robot and its load holder, but takes away the main robot's active job of moving sideways. In the first arrangement shown, the main machine raises or lowers the holder and carries most of the load's weight. The second machine moves the same holder horizontally, using an overhead guide and a powered carriage. As the carriage moves, the end of the main arm is free to follow. That doesn't mean the arm is motionless in that direction. It means the arm isn't asked to drive that motion. The guide and carriage dictate the path.",
+      "To see which parts move, start with the frame in the patent's second drawing. Four posts support the outer rails. Across that frame is a cross rail carried at both ends so it can travel along two of the outer rails. The powered carriage travels along the cross rail itself. Moving the cross rail changes one horizontal coordinate; moving the carriage along it changes the other. The holder is below this assembly. The posts and the outer rails stay in place while the cross rail and carriage move, so the part can visit different positions within the reach of the guide.",
+      "Between the carriage and the holder is a connection that can extend and contract. Its two roles become clearer if we separate the motions. When the main robot lifts the holder straight up, the connection changes length. The carriage doesn't have to leave its rail or pick up the holder to allow the height to change. When the carriage drives sideways, the same connection takes the holder with it. The main robot's arm follows that lateral movement rather than trying to produce a second, competing trajectory. The holder stays connected to both groups throughout. One group drives while the other accommodates, and which one drives depends on the direction.",
+      "Consider a factory part that has to leave a fixture and arrive above another work surface. In this arrangement, raising it clear and moving it across the workspace draw on different capabilities. The main arm provides the lift. The carriage determines the route across the floor as seen from above. The part can then be lowered by the main arm without asking the carriage to provide a vertical stroke. This example is a way to picture the mechanism, not a report of a factory using it. The patent sets out how the equipment is supposed to move. It doesn't report how quickly that particular transfer would run.",
+      "The inventors don't make the four-post frame a requirement of every example. One drawing puts a straight guide bar on arms fastened to the robot's post; a carriage can travel along that bar. Other versions give the holder room to travel vertically through the gap between two parallel rails. Another shows the lifting and carrying equipment mounted at the ceiling of a workroom. These drawings change what supports the guide and where it fits relative to the lifting hardware. They retain the distinction that matters to the invention: a machine can control the motion it is suited to driving and let its partner take over in a different direction.",
+      "A further example addresses how the holder faces as the load travels. The drawing shows a straight guide and a rail that can turn around an upright post. As the carriage travels along the guide, connected parts turn and slide to accommodate its position. The patent describes the holder keeping the same orientation relative to the straight guide. One use the inventors suggest is stacking aligned loads. A load that reaches the right spot but turns before it gets there may not line up with the pile. Keeping its orientation and reaching the desired position are related, but they're not the same requirement.",
+      "Motoda and Hasegawa say the arrangement is meant to improve positioning and reduce the demands of moving a load by driving a long arm around its base. Those are the inventors' aims. The grant doesn't give a measured comparison of repeatability, power use, or throughput on a production line. It tells us exactly what they changed, though. They stopped asking the arm that lifts the part to steer it sideways. They let fixed guides establish where lateral travel can happen, gave moving carriages the work of following those guides, and connected that drive to a holder that can still rise and fall. The cooperation is built into what each mechanism is allowed to do when the other one moves."
+    ],
+    "audio": {
+      "id": "2409047c-1855-5739-9bac-f07e5d2f66bf",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/2409047c-1855-5739-9bac-f07e5d2f66bf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
     }
   },
   {
