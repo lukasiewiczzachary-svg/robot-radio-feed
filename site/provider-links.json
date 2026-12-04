@@ -126,6 +126,54 @@
           }
         }
       }
+    },
+    "the-safety-case": {
+      "en-us": {
+        "title": "The Safety Case",
+        "links": {
+          "spotify": "https://open.spotify.com/show/6IPq1Brba83TAYCwQeITYY"
+        },
+        "episodes": {
+          "08a8da07-e3e9-57a0-97a6-f420bf1eafb3": {
+            "title": "Can Virtual Reality Prepare Workers to Run Demolition Robots?",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4GPpfZkVxV6ThWGsZoYTyz"
+            }
+          }
+        }
+      }
+    },
+    "warehouse-on-wheels": {
+      "en-us": {
+        "title": "Warehouse on Wheels",
+        "links": {
+          "spotify": "https://open.spotify.com/show/2ULTEmUo2l929GXSlEAcmX"
+        },
+        "episodes": {
+          "5dbab1c1-2db7-5fce-a8fb-1cf7c34db966": {
+            "title": "Boston Dynamics Says Stretch Has Unloaded More Than 50 Million Boxes",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6dxhdueNy1XiiZVAdA4wff"
+            }
+          }
+        }
+      }
+    },
+    "pick-pack-sort": {
+      "en-us": {
+        "title": "Pick, Pack, Sort",
+        "links": {
+          "spotify": "https://open.spotify.com/show/2S5uekgPuWH9aSvk4kOE5l"
+        },
+        "episodes": {
+          "9826d28b-6370-5e08-b156-cf878fe7d264": {
+            "title": "Unbox Robotics and BUDDE Team Up on European Parcel Sorting",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0w3E3EeStDURBcscoiabG0"
+            }
+          }
+        }
+      }
     }
   }
 }
