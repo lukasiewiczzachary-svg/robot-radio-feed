@@ -2366,6 +2366,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "oak-ridge-sends-a-robot-into-a-poplar-plot-for-soil-samples-2024-12-06",
+    "lang": "en",
+    "title": "Oak Ridge Sends a Robot Into a Poplar Plot for Soil Samples",
+    "description": "Oak Ridge National Laboratory says a compact mobile robot demonstrated a job that cameras alone cannot do: collect soil at a specified location in a poplar research plot. The December 6, 2024 report describes moving from remotely transmitted coordinates to physical samples, not a farm deployment or a measured improvement in crop yields.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://www.ornl.gov/news/harvesting-plant-data-robotics-sensors-and-advanced-computing/",
+    "paragraphs": [
+      "Oak Ridge National Laboratory says a compact mobile robot demonstrated a job that cameras alone cannot do: collect soil at a specified location in a poplar research plot. The December 6, 2024 report describes moving from remotely transmitted coordinates to physical samples, not a farm deployment or a measured improvement in crop yields.",
+      "At the Department of Energy’s Manufacturing Demonstration Facility, engineers adapted a commercial mobile platform with sensing, software and a soil-sampling assembly. Survey-style corrections help the robot follow GPS waypoints, and LiDAR helps it navigate around obstacles. Augers on an external frame bring soil into a container. The lab says the platform can take up to four samples before returning independently.",
+      "Biologist Udaya Kalluri’s team wants the field system to complement Oak Ridge’s robotic greenhouse work. The lab has collected far more measurements of aboveground poplar traits than belowground traits. The prototype could make selected ground locations easier to sample; the demonstration does not establish performance across different soil conditions or the economics of a larger fleet."
+    ],
+    "audio": {
+      "id": "1f94b1ed-01e5-5559-866e-c5086bdd4972",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1f94b1ed-01e5-5559-866e-c5086bdd4972.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06",
@@ -2498,6 +2520,28 @@
     "audio": {
       "id": "16fca336-29a1-514f-b5e9-469f6ae63082",
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/16fca336-29a1-514f-b5e9-469f6ae63082.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "europes-robotics-contest-rewards-teams-for-sharing-software-2024-12-05",
+    "lang": "en",
+    "title": "Europe’s Robotics Contest Rewards Teams for Sharing Software",
+    "description": "A robot asked to hand someone an object in an unfamiliar kitchen has to bring several capabilities together. At euROBIN’s November 2024 robotics event in Nancy, France, there was an additional challenge: make useful work transferable from one team’s robot to another.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.dlr.de/en/rm/latest/news/2024/strengthening-strengths-the-worlds-first-joint-competition-of-the-most-advanced-robots-in-europe",
+    "paragraphs": [
+      "A robot asked to hand someone an object in an unfamiliar kitchen has to bring several capabilities together. At euROBIN’s November 2024 robotics event in Nancy, France, there was an additional challenge: make useful work transferable from one team’s robot to another.",
+      "The German Aerospace Center reported on December 5 that the November 25–28 event brought together 22 teams across industrial, outdoor and assistance challenges. Its own humanoid, Rollin’ Justin, took part in the assistance category. A referee gave participants previously unknown tasks, including finding objects and handing them to a person or putting them on a surface.",
+      "The organizers assessed teams on how well they could use modules or data developed by other participants. Shared resources could include maps, object models or plans. The test was not proof that a humanoid can reliably work in a home; it was an experiment in what can be reused when the surrounding machines and software were built by different groups."
+    ],
+    "audio": {
+      "id": "444bf287-3230-5f58-b656-876ef222d01a",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/444bf287-3230-5f58-b656-876ef222d01a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
     }
   },

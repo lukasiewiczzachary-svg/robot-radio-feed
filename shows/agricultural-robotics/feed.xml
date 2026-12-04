@@ -36,6 +36,26 @@
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/457d8340-54a1-514b-b8d2-d8872c1d2bc7.mp3" length="2003948" type="audio/mpeg"/>
 </item>
 <item>
+<title>Oak Ridge Sends a Robot Into a Poplar Plot for Soil Samples</title>
+<description><![CDATA[<p>Oak Ridge National Laboratory demonstrated a mobile prototype that navigates to selected places in a poplar plot, takes soil samples and returns on its own. Its researchers want to connect measurements above ground with what’s happening in the soil.</p>
+<p>The prototype can take up to four samples before returning. The demonstration does not establish higher yields, field-scale throughput or better economics than conventional sampling.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics">Agricultural Robotics · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/when-a-robot-followed-rows-of-peppers-2024-12-02/">When a Robot Followed Rows of Peppers</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/oak-ridge-sends-a-robot-into-a-poplar-plot-for-soil-samples-2024-12-06/">Read the Robot Radio article</a></p>
+<p><a href="https://www.ornl.gov/news/harvesting-plant-data-robotics-sensors-and-advanced-computing/">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/oak-ridge-sends-a-robot-into-a-poplar-plot-for-soil-samples-2024-12-06/</link>
+<guid isPermaLink="false">1f94b1ed-01e5-5559-866e-c5086bdd4972</guid>
+<pubDate>Fri, 06 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/1f94b1ed-01e5-5559-866e-c5086bdd4972-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1f94b1ed-01e5-5559-866e-c5086bdd4972.mp3" length="2088167" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a Robot Planned to Pick Tea</title>
 <description>At Anhui Agricultural University, researchers used depth images from a tea plantation and ran separate tests with a physical UR5 arm in a simulated picking setup. Their December 4, 2024 paper in Sensors reports shorter planned routes and less planning time in those tests, not an improvement in full harvesting throughput.
 
