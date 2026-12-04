@@ -1614,6 +1614,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "what-pickle-robot-takes-out-of-the-trailer-2025-12-05",
+    "lang": "en",
+    "title": "What Pickle Robot Takes Out of the Trailer",
+    "description": "The Pickle Robot Company put one part of warehouse receiving in the hands of a robot: picking loose cartons out of a truck and transferring them to a conveyor. In a December 5 profile, MIT News reporter Zach Winn traces that work from an early box-sorting project to a trailer-unloading machine. The profile describes the company and its work with customers; it does not announce a new installation.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205",
+    "paragraphs": [
+      "The Pickle Robot Company put one part of warehouse receiving in the hands of a robot: picking loose cartons out of a truck and transferring them to a conveyor. In a December 5 profile, MIT News reporter Zach Winn traces that work from an early box-sorting project to a trailer-unloading machine. The profile describes the company and its work with customers; it does not announce a new installation.",
+      "Pickle’s machine mounts one industrial arm on a mobile base. The arm uses suction to grip a carton and place it on the robot’s conveyor. Cameras, sensors and software help the machine respond as removing one box changes which surfaces it can see and reach. MIT identifies KUKA as the maker of the robot arm. The mobile platform, sensing and handoff to the conveyor are what make the arm part of an unloading system rather than a stationary factory cell.",
+      "MIT alumni AJ Meyer, Ariana Eisenstein and Dan Paluska first worked on sorting cartons. That gave the team experience with grippers and barcode readers, but the founders later turned to truck unloading because the early sorting business was not growing fast enough. The profile describes both a brief early demonstration and a later yearlong pilot. Those milestones tell the story of product development, not what every customer should expect.",
+      "A separate December 2023 announcement gives the work a concrete setting. Pickle and Yusen Logistics described integrating the equipment at Yusen’s Long Beach, California, transloading operation, where the companies said the robots began processing import freight alongside employees that September. The earlier announcement supports the account of an actual customer relationship when MIT profiles the company two years later. It does not show that an entire receiving shift was automated or that worker injuries fell.",
+      "The handoff to the conveyor marks the limit of the task described here. A warehouse still has to route cartons onward and handle interruptions. If it wants to know how much the equipment changes its operation, an evaluation should follow freight through the full shift, note when people have to step in, and separate routine cartons from difficult ones. Neither the profile nor the partnership announcement supplies that comparison."
+    ],
+    "audio": {
+      "id": "8a25b81b-1005-51d7-836a-4f9430e423e8",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8a25b81b-1005-51d7-836a-4f9430e423e8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "five-pick-and-place-sequences-one-video-each-2025-12-05",
