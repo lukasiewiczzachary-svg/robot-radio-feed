@@ -4514,6 +4514,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "mits-evolution-gym-puts-robot-bodies-to-the-test-2021-12-07",
+    "lang": "en",
+    "title": "MIT’s Evolution Gym Puts Robot Bodies to the Test",
+    "description": "A robot designer can change how a machine moves by adjusting its controller or by giving it a different body. MIT’s Computer Science and Artificial Intelligence Laboratory described a benchmark for testing those changes together on December 7, 2021. In Evolution Gym, the machines are simulated shapes assembled from small blocks. Some blocks are rigid, some bend, and some actively change shape to produce movement.",
+    "original": "2021-12-07",
+    "published": "2021-12-07",
+    "source": "https://news.mit.edu/2021/system-designing-training-intelligent-soft-robots-1207",
+    "paragraphs": [
+      "A robot designer can change how a machine moves by adjusting its controller or by giving it a different body. MIT’s Computer Science and Artificial Intelligence Laboratory described a benchmark for testing those changes together on December 7, 2021. In Evolution Gym, the machines are simulated shapes assembled from small blocks. Some blocks are rigid, some bend, and some actively change shape to produce movement.",
+      "Jagdeep Bhatia, Holly Jackson, Yunsheng Tian, Jie Xu and Wojciech Matusik evaluated methods that search for promising bodies while training a controller for each design. The virtual exercises range from locomotion to object handling. The tested methods found candidates that could do many tasks, but none found a successful design for the benchmark’s hardest environments. Catching and lifting exposed weaknesses that a simpler walking exercise would miss.",
+      "The work gives researchers a common comparison for design and control. It does not show that these designs could be manufactured or that their performance would carry over to physical robots."
+    ],
+    "audio": {
+      "id": "e9561433-ce57-582c-97be-f25d3ca72b68",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e9561433-ce57-582c-97be-f25d3ca72b68.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "when-overhead-work-was-taught-by-demonstration-2021-12-03",

@@ -77,6 +77,26 @@
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/02b23d16-9496-1c1c-e31e-38f285dae31b.mp3" length="2721375" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Two views can look alike and still point to different turns. A December 1, 2024 University of Sussex simulation used a scanned ant habitat to test when remembering a route in order helped, and when a narrow search left the traveler looking at the wrong part of its memory.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/2313-7673/9/12/731">Kagioulis and colleagues, Adaptive Route Memory Sequences for Insect-Inspired Visual Route Navigation, December 1, 2024</a></li></ul>]]></content:encoded></item>
 <item>
+<title>MIT’s Evolution Gym Puts Robot Bodies to the Test</title>
+<description><![CDATA[<p>MIT CSAIL’s Evolution Gym asks researchers to design a simulated soft robot and train its controller together. Jagdeep Bhatia, Holly Jackson, Yunsheng Tian, Jie Xu and Wojciech Matusik describe exercises spanning locomotion and object handling.</p>
+<p>The tested methods solved many exercises but not the hardest environments. The benchmark compares simulated results; it does not validate real-world performance or manufacturing.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds">Synthetic Worlds · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/the-terrain-that-shaped-a-robot-2020-11-30/">The Terrain That Shaped a Robot</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mits-evolution-gym-puts-robot-bodies-to-the-test-2021-12-07/">Read the Robot Radio article</a></p>
+<p><a href="https://news.mit.edu/2021/system-designing-training-intelligent-soft-robots-1207">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mits-evolution-gym-puts-robot-bodies-to-the-test-2021-12-07/</link>
+<guid isPermaLink="false">e9561433-ce57-582c-97be-f25d3ca72b68</guid>
+<pubDate>Tue, 07 Dec 2021 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/e9561433-ce57-582c-97be-f25d3ca72b68-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e9561433-ce57-582c-97be-f25d3ca72b68.mp3" length="2165907" type="audio/mpeg"/>
+</item>
+<item>
 <title>The Terrain That Shaped a Robot</title>
 <description>Allan Zhao and colleagues at MIT tested whether changing the terrain in simulation could change what a promising robot looked like. Their RoboGrammar project tried bodies and movement together on level ground, ridges, steps, slippery surfaces, gaps and a model with obstacles. Earlier physical experiments by Hod Lipson and Jordan Pollack show why a design that can be built is not yet a design whose motion has been verified.</description>
 <itunes:author>Robot Radio</itunes:author>
