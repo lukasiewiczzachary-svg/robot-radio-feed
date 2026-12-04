@@ -52,6 +52,26 @@ Original source: https://www.mdpi.com/2076-0825/13/12/497</description>
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3" length="2439043" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf">Sensors: A Mechanical Structure Design and Simulation-Based Validation of a Novel Compact and Low-Cost 3-DOF Robotic Arm (December 3, 2025)</a></li></ul>]]></content:encoded></item>
 <item>
+<title>A Robot Fits an Aircraft Wall Panel by Seeing and Feeling</title>
+<description><![CDATA[<p>Paolo Franceschi, Nicola Castaman, Stefano Ghidoni and Nicola Pedrocchi tested a robot fitting a bulky aircraft sidewall panel in a confined space. The camera provided a starting estimate; feedback from contact helped the robot correct smaller misalignments during fitting.</p>
+<p>In a separate set of tests with varied starting positions, the combined approach completed nine of ten assemblies. The December 7, 2020 IEEE Access report describes those tests, not a factory rollout or a safety assessment.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab">The Manipulation Lab · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/when-two-robot-arms-had-to-fit-2025-12-03/">When Two Robot Arms Had to Fit</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07/">Read the Robot Radio article</a></p>
+<p><a href="https://www.research.unipd.it/retrieve/19b5de58-e4dd-43be-9e65-48876f8956b0/Precise_Robotic_Manipulation_of_Bulky_Components.pdf">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>252</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07/</link>
+<guid isPermaLink="false">ae0fb4e7-4438-5502-8010-fd9f4ce1bee7</guid>
+<pubDate>Mon, 07 Dec 2020 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/ae0fb4e7-4438-5502-8010-fd9f4ce1bee7-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ae0fb4e7-4438-5502-8010-fd9f4ce1bee7.mp3" length="2017740" type="audio/mpeg"/>
+</item>
+<item>
 <title>The Little Robot That Folded Itself</title>
 <description>On November 30, 2012, MIT News reported that Neil Gershenfeld, Ara Knaian, and Kenneth Cheung at MIT’s Center for Bits and Atoms had developed the milli-motein, a centimeter-scale self-folding robot chain. Electropermanent motors let its linked joints hold their position without continuous power. This episode separates what the four-link prototype tested from what remained a theoretical possibility.</description>
 <itunes:author>Robot Radio</itunes:author>

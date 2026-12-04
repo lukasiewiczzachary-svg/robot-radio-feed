@@ -4894,6 +4894,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07",
+    "lang": "en",
+    "title": "A Robot Fits an Aircraft Wall Panel by Seeing and Feeling",
+    "description": "Paolo Franceschi, Nicola Castaman, Stefano Ghidoni and Nicola Pedrocchi report a test of robotic aircraft sidewall-panel assembly in IEEE Access, first published December 7, 2020. The challenge was fitting a bulky part in a confined space when the robot, camera and part did not start in precisely known positions.",
+    "original": "2020-12-07",
+    "published": "2020-12-07",
+    "source": "https://www.research.unipd.it/retrieve/19b5de58-e4dd-43be-9e65-48876f8956b0/Precise_Robotic_Manipulation_of_Bulky_Components.pdf",
+    "paragraphs": [
+      "Paolo Franceschi, Nicola Castaman, Stefano Ghidoni and Nicola Pedrocchi report a test of robotic aircraft sidewall-panel assembly in IEEE Access, first published December 7, 2020. The challenge was fitting a bulky part in a confined space when the robot, camera and part did not start in precisely known positions.",
+      "The team compared camera-guided position control, contact-responsive control without vision, and a combination of both. Vision provided a starting estimate of where the panel and fixtures were. Contact response helped correct smaller errors during installation. The combined method completed nine of ten assemblies in a separate set of trials with varied starting positions.",
+      "The result is for a test setup and those trials. It does not establish factory readiness, performance on other components or safety for people in an operating cell."
+    ],
+    "audio": {
+      "id": "ae0fb4e7-4438-5502-8010-fd9f4ce1bee7",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ae0fb4e7-4438-5502-8010-fd9f4ce1bee7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "hayabusa2s-capsule-is-back-the-spacecraft-continues-on-2020-12-06",
