@@ -3953,6 +3953,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "veo-proposes-showing-workers-why-a-robot-slows-down-2022-12-06",
+    "lang": "en",
+    "title": "Veo Proposes Showing Workers Why a Robot Slows Down",
+    "description": "A robot’s pause is visible. The sensor or prediction behind it may not be. In US patent 11518051, granted December 6, 2022, Veo Robotics inventors Clara Vu, Scott Denenberg and Abraham Feldman describe showing workers what an industrial monitoring system sees and what it infers.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://patentimages.storage.googleapis.com/13/eb/48/98b6e643b8da88/US11518051B2.pdf",
+    "paragraphs": [
+      "A robot’s pause is visible. The sensor or prediction behind it may not be. In US patent 11518051, granted December 6, 2022, Veo Robotics inventors Clara Vu, Scott Denenberg and Abraham Feldman describe showing workers what an industrial monitoring system sees and what it infers.",
+      "One example draws the robot’s possible reach and the space a person could occupy on a picture of the workcell. The patent also proposes marking unknown areas instead of displaying them as if the system had identified everything. Another example describes a box that can be mistaken for something requiring the robot to stop.",
+      "The proposals include monitors, floor projection and headsets. The patent does not establish that the system was certified, installed, or shown to improve worker safety. It separates two questions that matter on the factory floor: whether a robot responds appropriately and whether the people nearby can understand why."
+    ],
+    "audio": {
+      "id": "801a5a4e-8ab7-5483-9632-c0a6822bc1a4",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/801a5a4e-8ab7-5483-9632-c0a6822bc1a4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "a-carnegie-mellon-robot-turns-a-box-to-match-its-partners-next-move-2022-12-06",
