@@ -26,22 +26,17 @@
 </item>
 <item>
 <title>One Game Board, Many Robots</title>
-<description>A tabletop Mars course gave a group of engineering students the same model shuttle and the same rules. Austen Roberson, an aerospace engineering senior, saw a different way to lift it. Instead of driving the gears built into the game board, he used a claw to reach around the model and lift it from the outside. The university's profile, published November 30, 2022, reports that his approach won the classroom contest. It does not date the contest itself.
-
-The project came out of an autonomous machines design and manufacturing course at the Massachusetts Institute of Technology. Students had to design, build and program a robot to complete tasks on a themed board. What stood out to Roberson was not simply that a robot could lift an object. The class had been handed a common problem, and students produced different machines to solve it. The board constrained the test, but it did not prescribe a single machine.
-
-The difference between the two approaches matters. Using the board's gears would use the lifting mechanism already provided. Gripping the shuttle instead called for the student's robot to make contact with the model and lift it directly. The profile does not give dimensions, scores, engineering drawings or the other entries' details. There is no basis here to rank grippers in general or suggest the same design would work outside a classroom. The documented result is the outcome of this competition.
-
-One way to read the example is as a lesson about requirements. A task can specify the result without specifying the mechanism. Here, raising the shuttle was the objective. The board suggested one way of reaching it. Roberson treated those as two different things. That distinction is useful far beyond one exercise: the part of an assignment that looks most obvious can turn out to be a suggestion, while the outcome is what students are actually being asked to engineer.
-
-The project also brought together activities often taught separately. Making the hardware was one part of the work, programming it was another, and neither alone would have made the classroom machine complete the task. Roberson was majoring in aerospace engineering and minoring in computer science. The profile describes his interest in projects where both fields matter. He pointed to space rovers as an example of that interdependence: a machine needs both hardware that can perform the work and software that can tell it what to do. The classroom model was not space hardware, but it gave students a tangible version of a problem spanning those two fields.
-
-The profile did not stop at the design bench. Roberson also took courses in science, technology and society. He told the university that engineers need to think about whom technology helps and what it changes for them. That is a different question from whether a claw can lift a model. The two questions belong together in this account of an engineering education: first, does a design perform the intended task; second, is the task itself worth doing, and who gets to say so?
-
-There was another part of Roberson's education outside the classroom. The profile says he served for two years on the executive board of the National Society of Black Engineers. He helped organize events including interview preparation and financial literacy workshops. Those activities did not produce a machine. They gave him a way to contribute to a community of people pursuing engineering careers. He also recalled an early conference with members from other schools as a meaningful experience, describing the value of meeting people with related professional goals and experiences.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/one-game-board-many-robots-2022-11-30/
-Original source: https://news.mit.edu/2022/austen-roberson-robots-1130</description>
+<description><![CDATA[<p>MIT aerospace engineering senior Austen Roberson took a different route through a classroom robotics contest: his machine reached around a model shuttle with a claw instead of using the tabletop Mars course’s built-in gears. The approach won the contest, according to MIT News.</p>
+<p>The challenge brought mechanics, programming and design together. It also showed why engineers should distinguish the result they need from the method they are given. MIT’s profile follows Roberson beyond the design bench, from his interest in robotic space exploration to his work with the National Society of Black Engineers.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/when-robotics-labs-opened-their-doors-2011-11-29/">When Robotics Labs Opened Their Doors</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/below-the-surface/en/the-student-robot-that-reached-lake-ontarios-bottom-2006-11-30/">The Student Robot That Reached Lake Ontario’s Bottom</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift">The Human Shift · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell">The Robot Cell · all episodes</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/one-game-board-many-robots-2022-11-30/">Read the Robot Radio article</a></p>
+<p><a href="https://news.mit.edu/2022/austen-roberson-robots-1130">Original source: MIT News · November 30, 2022</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>340</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
