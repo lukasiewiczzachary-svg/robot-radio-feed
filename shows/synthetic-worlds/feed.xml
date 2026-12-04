@@ -13,6 +13,26 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>NVIDIA Adds New Camera Views to Robot Video</title>
+<description><![CDATA[<p>NVIDIA’s December 5 Cosmos Predict 2.5 update added a multiview robot video model associated with AgiBot. The release notes distinguish the two-billion-parameter robot model from separate fourteen-billion-parameter base models.</p>
+<p>This episode follows the difference between generating an estimated camera angle, recording what a real camera saw, and showing that a robot can complete a physical task. The new video capability does not establish better robot performance.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds">Synthetic Worlds · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-robot-simulation-came-to-aws-g6e-2024-12-03/">When Robot Simulation Came to AWS G6e</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/nvidia-adds-new-camera-views-to-robot-video-2025-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://github.com/nvidia-cosmos/cosmos-predict2.5/releases/tag/v1.4.0">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>248</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/nvidia-adds-new-camera-views-to-robot-video-2025-12-05/</link>
+<guid isPermaLink="false">3bbd6c2c-56f7-5c90-b673-36dee0335800</guid>
+<pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/3bbd6c2c-56f7-5c90-b673-36dee0335800-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3bbd6c2c-56f7-5c90-b673-36dee0335800.mp3" length="1988483" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Lander Rehearsed on Earth</title>
 <description>NASA’s December 2024 report closed out lander autonomy research, not a mission. Synthetic Worlds compares an Illinois team’s physical sampling trials at the Jet Propulsion Laboratory with NASA Ames’s simulated fault tests, and asks what each rehearsal could actually prove.</description>
 <itunes:author>Robot Radio</itunes:author>

@@ -1662,6 +1662,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "nvidia-adds-new-camera-views-to-robot-video-2025-12-05",
+    "lang": "en",
+    "title": "NVIDIA Adds New Camera Views to Robot Video",
+    "description": "NVIDIA’s December 5 update to Cosmos Predict 2.5 added a model for generating alternative views of a robot scene. It gives researchers a way to examine how a task might look from another camera. That’s different from recording another angle on the original scene, and different again from showing that a robot can perform the task.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://github.com/nvidia-cosmos/cosmos-predict2.5/releases/tag/v1.4.0",
+    "paragraphs": [
+      "NVIDIA’s December 5 update to Cosmos Predict 2.5 added a model for generating alternative views of a robot scene. It gives researchers a way to examine how a task might look from another camera. That’s different from recording another angle on the original scene, and different again from showing that a robot can perform the task.",
+      "A head camera might show a work surface while a closer camera offers a better look at an object near a gripper. In a hypothetical recording, the robot’s arm may briefly hide the rim of a bin. A model can generate pixels for an alternative perspective, but those pixels don’t measure where the rim was or prove that the inferred image is correct.",
+      "The difference matters when researchers compare real and synthetic video. An actual second camera can provide independent evidence about the scene. An estimated view can suggest where to look or which details a different camera might reveal. If the two look similar, that alone is not proof of the geometric accuracy needed for a physical grasp.",
+      "The December release adds a multiview video capability. It does not establish that a robot trained with the generated footage will perform better in a real workspace. Demonstrating that would require evidence about hardware, the task, and the resulting motion, not just plausible frames. The news is about a way to expand the viewpoints available for research, not a robot taking on a new job."
+    ],
+    "audio": {
+      "id": "3bbd6c2c-56f7-5c90-b673-36dee0335800",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/3bbd6c2c-56f7-5c90-b673-36dee0335800.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "five-pick-and-place-sequences-one-video-each-2025-12-05",
