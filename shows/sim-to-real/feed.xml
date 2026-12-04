@@ -28,6 +28,21 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8252e0ea-619a-5c33-8bb1-ba1b4c61758a.mp3" length="3574012" type="audio/mpeg"/>
 </item>
 <item>
+<title>How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning</title>
+<description>Maintainers announced a package sync for ROS 2 Humble Hawksbill on December 5. The update covers camera-related packages, Clearpath motor messages and a motor interface, and new versions of multiple MoveIt packages. This is an update to an existing distribution, not the launch of ROS 2 or Humble.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05/
+Original source: https://discourse.openrobotics.org/t/new-packages-and-patch-release-for-humble-hawksbill-2024-12-05/40976</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05/</link>
+<guid isPermaLink="false">ebe25c9c-a352-5e61-bc8d-d0e64de99c30</guid>
+<pubDate>Thu, 05 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/ebe25c9c-a352-5e61-bc8d-d0e64de99c30-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3" length="2129336" type="audio/mpeg"/>
+</item>
+<item>
 <title>What Springy Ankles Did for a Robot</title>
 <description>A walking robot at Nazarbayev University moved 15 centimeters in 30 seconds in a laboratory test. The December 4, 2024 Robotics paper examines how passive, flexible ankles helped shift the robot’s weight during slow steps, and where the simulation and physical prototype differed. The result does not establish terrain performance or operating safety.
 

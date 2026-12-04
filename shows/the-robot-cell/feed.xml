@@ -43,6 +43,21 @@ Original source: https://verbotics.com/news/2023-12-04-verbotics-wins-endeavour-
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/792ad27b-44fc-5f32-b68a-27a7f15c1fcb.mp3" length="3541829" type="audio/mpeg"/>
 </item>
 <item>
+<title>When a Robot Controller Had to Fit a Smaller Cell</title>
+<description>ABB Robotics has unveiled the IRC5C, the second generation of its compact industrial robot controller. It is a smaller controller for industrial arms, not a new robot arm or the first compact controller in the IRC5 family.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05/
+Original source: https://library.e.abb.com/public/98ad82697641e93ec1257da50048acdb/IRC5%20Second%20Generation_Final.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>259</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05/</link>
+<guid isPermaLink="false">deb24e94-489c-53dd-9b85-c47c9725503a</guid>
+<pubDate>Fri, 05 Dec 2014 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/deb24e94-489c-53dd-9b85-c47c9725503a-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/deb24e94-489c-53dd-9b85-c47c9725503a.mp3" length="2068732" type="audio/mpeg"/>
+</item>
+<item>
 <title>When ROS Moved Into the Factory</title>
 <description>In his December 4, 2012 assessment of the Robot Operating System, Brian Gerkey cited ROS-Industrial as an example of open robotics software reaching beyond the lab. The Robot Cell traces how Southwest Research Institute, Motoman Robotics and Willow Garage demonstrated a preliminary arm interface, and how a proposed consortium would turn that work into shared tools, testing and support.
 

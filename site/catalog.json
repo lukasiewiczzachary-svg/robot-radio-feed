@@ -2112,6 +2112,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05",
+    "lang": "en",
+    "title": "How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning",
+    "description": "Maintainers announced a package sync for ROS 2 Humble Hawksbill on December 5. The update covers camera-related packages, Clearpath motor messages and a motor interface, and new versions of multiple MoveIt packages. This is an update to an existing distribution, not the launch of ROS 2 or Humble.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://discourse.openrobotics.org/t/new-packages-and-patch-release-for-humble-hawksbill-2024-12-05/40976",
+    "paragraphs": [
+      "Maintainers announced a package sync for ROS 2 Humble Hawksbill on December 5. The update covers camera-related packages, Clearpath motor messages and a motor interface, and new versions of multiple MoveIt packages. This is an update to an existing distribution, not the launch of ROS 2 or Humble.",
+      "The announcement lists 34 added package entries and 580 updates. The counts include debugging packages and other separately packaged pieces, so they do not represent 614 distinct new capabilities. The camera additions include Axis-related packages, a package for stitching time-of-flight images and a Python camera-information package. Those handle different steps, from obtaining and describing images to combining them.",
+      "The Clearpath entries illustrate another distinction: a message format gives software components a way to represent information, while an interface connects software to equipment. Planning packages, including several MoveIt packages moving from 2.5.5 to 2.5.6, address a different part of the robot. Seeing all three layers in one announcement shows what a maintained distribution brings together.",
+      "The package list makes those versions visible to a team moving from simulation to hardware. It does not establish compatibility with every configuration or prove the behavior or safety of a particular robot."
+    ],
+    "audio": {
+      "id": "ebe25c9c-a352-5e61-bc8d-d0e64de99c30",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "when-stereo-cameras-turned-2024-12-04",
@@ -2746,6 +2769,29 @@
         "published": "2022-10-26"
       }
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "could-people-tell-when-a-robot-remembered-2023-12-05",
+    "lang": "en",
+    "title": "Could People Tell When a Robot Remembered?",
+    "description": "How should the same mobile robot move when it leaves an empty aisle and enters a space with people? In a paper published December 5 in *Frontiers in Robotics and AI*, Jasmin Bernotat and colleagues used videos of an industrial mobile robot to ask what aspects of those movements people noticed and which they interpreted as evidence of memory.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1257690/full",
+    "paragraphs": [
+      "How should the same mobile robot move when it leaves an empty aisle and enters a space with people? In a paper published December 5 in *Frontiers in Robotics and AI*, Jasmin Bernotat and colleagues used videos of an industrial mobile robot to ask what aspects of those movements people noticed and which they interpreted as evidence of memory.",
+      "In the first online study, viewers saw an RB-KAIROS+ mobile robot follow a route between an empty area and a work area where two people moved objects. The robot did not adapt its movements to the area or whether people were present. Some viewers saw a practical advantage in its ability to move sideways without turning first. Others said sideways movement was harder to anticipate and wanted a clearer cue about where it was going.",
+      "The second online study compared videos of the same kind of work area with two working-memory configurations and one without them. With either configuration, the robot slowed and changed how it moved in the space with people. Each participant watched one condition. Viewers gave the robot's apparent memory higher ratings in both memory conditions than in the comparison without memory. The researchers did not find a significant difference between the two memory configurations on those ratings, or across conditions in viewers' ratings of appearance or movements.",
+      "The distinction matters in a shared workcell. A robot can change its behavior with context without necessarily becoming easier for someone to read. The studies asked viewers about a robot shown in videos; they did not put the respondents on a factory floor with the machine or measure injuries and near misses. Perceived memory is evidence about what people attributed to the behavior, not a safety result."
+    ],
+    "audio": {
+      "id": "dab47c33-d1d8-542c-8346-ce372e780a30",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/dab47c33-d1d8-542c-8346-ce372e780a30.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -5103,6 +5149,29 @@
       "For a lab interested in manipulation, that is a real distinction. Movement was something the body could do. Grasping and carrying were things the swimmer could do to a separate object. The researchers could see which of those had happened because they could follow both the robot and the load. By the end of the demonstration, the object was no longer where it had started. The paper showed how it got there without making the robot responsible for choosing the destination.",
       "For the manipulation lab, this is Robot Radio."
     ]
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05",
+    "lang": "en",
+    "title": "When a Robot Controller Had to Fit a Smaller Cell",
+    "description": "ABB Robotics has unveiled the IRC5C, the second generation of its compact industrial robot controller. It is a smaller controller for industrial arms, not a new robot arm or the first compact controller in the IRC5 family.",
+    "original": "2014-12-05",
+    "published": "2014-12-05",
+    "source": "https://library.e.abb.com/public/98ad82697641e93ec1257da50048acdb/IRC5%20Second%20Generation_Final.pdf",
+    "paragraphs": [
+      "ABB Robotics has unveiled the IRC5C, the second generation of its compact industrial robot controller. It is a smaller controller for industrial arms, not a new robot arm or the first compact controller in the IRC5 family.",
+      "ABB lists the enclosure at 310 mm high, 449 mm wide and 442 mm deep. These are the box dimensions, not the total space needed after cables, rack hardware and access clearances are included. The release says the second generation simplifies the operator panel, makes cable connections more accessible and provides external connectors for signals and an expandable 16-in, 16-out I/O system.",
+      "The distinction matters in a tight workcell. A machine-tending robot may fit next to an existing machine while still leaving nowhere convenient for its controller or cabling. A smaller controller can give a layout more room, but only if installers can still reach the connections in the completed cell.",
+      "ABB says the compact controller keeps established motion-control capabilities and can be integrated with additional hardware and sensors, such as its Integrated Vision system. The release does not report independently measured installation times, productivity gains or safety outcomes."
+    ],
+    "audio": {
+      "id": "deb24e94-489c-53dd-9b85-c47c9725503a",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/deb24e94-489c-53dd-9b85-c47c9725503a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
