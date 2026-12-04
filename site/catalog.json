@@ -2433,6 +2433,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "hospital-rounds",
+    "show_name": "Hospital Rounds",
+    "key": "singapores-nuhs-tests-a-robot-helper-for-hospital-wards-2024-12-05",
+    "lang": "en",
+    "title": "Singapore’s NUHS Tests a Robot Helper for Hospital Wards",
+    "description": "Singapore’s National University Health System introduced MiSSi, a robot designed to help nurses with repetitive ward tasks. The hospital is piloting the prototype. The announcement does not establish that the robot has improved staffing, safety, or patient outcomes.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.nuhs.edu.sg/about-nuhs/news-and-stories/news-and-stories-details/singapore-imagines-ai-largest-global-gathering-to-shape-the-future-of-healthcare-with-ai-innovations",
+    "paragraphs": [
+      "Singapore’s National University Health System introduced MiSSi, a robot designed to help nurses with repetitive ward tasks. The hospital is piloting the prototype. The announcement does not establish that the robot has improved staffing, safety, or patient outcomes.",
+      "Carrying a box is one task. Knowing which supplies a staff member needs, confirming receipt, and responding when an order has changed are different tasks. A robot may remove the walk between the storage room and the ward without taking over the rest of the job.",
+      "There’s a similar distinction between interacting with someone and taking responsibility for a healthcare decision. The health system’s discussion of conversation describes an intended function, not evidence that the robot should replace a nurse’s judgment.",
+      "The prototype gives the hospital a way to test whether it can eliminate routine trips without creating more work for staff tracking or correcting them. NUHS says it wants to expand to more settings, but its December announcement does not report measured staff time savings, delivery reliability or patient outcomes."
+    ],
+    "audio": {
+      "id": "4f67e7e1-3ffc-5cfe-a7fd-dbfdffb62d5f",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4f67e7e1-3ffc-5cfe-a7fd-dbfdffb62d5f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "how-one-ros-2-update-bundled-cameras-drivers-and-motion-planning-2024-12-05",
@@ -4757,6 +4780,28 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/4ac1315d-cfb7-8281-8b95-edd7a270d90a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml",
       "id": "4ac1315d-cfb7-8281-8b95-edd7a270d90a"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "hayabusa2s-capsule-is-back-the-spacecraft-continues-on-2020-12-06",
+    "lang": "en",
+    "title": "Hayabusa2’s Capsule Is Back. The Spacecraft Continues On.",
+    "description": "Japan’s space agency says it recovered the Hayabusa2 re-entry capsule in South Australia on December 6, 2020. The collector carrying the capsule did not land with it. The agency reported the main spacecraft in normal condition after it changed course following separation.",
+    "original": "2020-12-06",
+    "published": "2020-12-06",
+    "source": "https://www.isas.jaxa.jp/en/topics/002515.html",
+    "paragraphs": [
+      "Japan’s space agency says it recovered the Hayabusa2 re-entry capsule in South Australia on December 6, 2020. The collector carrying the capsule did not land with it. The agency reported the main spacecraft in normal condition after it changed course following separation.",
+      "Observations sent home by a spacecraft and material examined on Earth offer different kinds of evidence. A recovered sample can be studied with laboratory instruments that did not travel to the asteroid. To reach that point, the capsule must be delivered, collected and examined. The landing and recovery establish a step in that sequence, not the result of its later analysis.",
+      "JAXA said the team planned to extract gas from the capsule in Australia the following day. Researchers thought that it might come from material from asteroid Ryugu, but the December 6 report did not confirm that. The equipment is back. The investigation of what it brought home is still ahead."
+    ],
+    "audio": {
+      "id": "a1861bf4-7e15-56eb-b174-362d760d2448",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/a1861bf4-7e15-56eb-b174-362d760d2448.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
     }
   },
   {
