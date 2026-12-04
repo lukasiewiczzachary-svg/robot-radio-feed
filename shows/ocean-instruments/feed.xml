@@ -13,6 +13,26 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8</url><title>Ocean Instruments</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Underwater Depth Maps Still Miss Fine Detail</title>
+<description><![CDATA[<p>Researchers compared two software models for estimating depth from underwater stereo photographs. The December 5 study in Remote Sensing reports that the full model improved matching on the tested image pairs, while a smaller version still had trouble preserving some fine details in a difficult dataset. The work evaluates image matches, not the performance of an underwater vehicle or a field survey.</p>
+<p>The full model outperformed comparison methods on four measures of matching error for SQUID. The tradeoff was visible in the smaller model: it could still miss fine details in that dataset. The work does not establish how much detail a real instrument will recover across untested sites or water conditions.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=ocean-instruments">Ocean Instruments · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">When Stereo Cameras Turned</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/underwater-depth-maps-still-miss-fine-detail-2024-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://www.mdpi.com/2072-4292/16/23/4570">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>276</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/underwater-depth-maps-still-miss-fine-detail-2024-12-05/</link>
+<guid isPermaLink="false">5747a624-4e8a-58d2-b174-7beffa4fdccb</guid>
+<pubDate>Thu, 05 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/5747a624-4e8a-58d2-b174-7beffa4fdccb-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5747a624-4e8a-58d2-b174-7beffa4fdccb.mp3" length="2212300" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Glider Measured a Spring Bloom</title>
 <description>A North Sea glider watched one spring bloom by measuring dissolved oxygen and two forms of nitrogen. The paper, published December 1, 2021, shows how those readings became estimates of biological production. Earlier field studies in the Norwegian Sea and at Ocean Station Papa reveal what a drifting sensor or a current can add to the same calculation.</description>
 <itunes:author>Robot Radio</itunes:author>

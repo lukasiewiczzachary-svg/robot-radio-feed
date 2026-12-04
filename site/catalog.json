@@ -102,6 +102,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "mitsubishi-estate-picks-its-own-offices-for-humanoid-logistics-tests-2026-12-02",
+    "lang": "en",
+    "title": "Mitsubishi Estate Picks Its Own Offices for Humanoid Logistics Tests",
+    "description": "Mitsubishi Estate and the Tokyo Marunouchi Innovation Platform say they began an early study of humanoid material handling in November. The study includes Mitsubishi Estate’s headquarters offices, where the organizers can evaluate basic tasks in space shared with people. The December 2 announcement does not report a commercial rollout, a completed safety evaluation or measured operating results.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+    "paragraphs": [
+      "Mitsubishi Estate and the Tokyo Marunouchi Innovation Platform say they began an early study of humanoid material handling in November. The study includes Mitsubishi Estate’s headquarters offices, where the organizers can evaluate basic tasks in space shared with people. The December 2 announcement does not report a commercial rollout, a completed safety evaluation or measured operating results.",
+      "The tasks include carrying objects, pushing carts, recognizing and grasping items on a desk, moving through shared areas, and passing documents or objects to people. The organizers list two AGIBOT models: the bipedal A3 Ultra and the wheeled G2. They do not publish a comparison between the machines or say how often either completed a task successfully.",
+      "Mitsubishi Estate is helping plan the study and providing and managing test sites. TMIP is jointly advancing the work, INSOL-HIGH is managing the project and designing tasks, and Fuyo General Lease is procuring and lending the robots. The announcement gives November 16 as the start of the study, with testing scheduled through late February 2027. It lists headquarters offices and group logistics properties as test settings and names LogiCross facilities and Tokyo Ryutsu Center in its plans for logistics-site testing. It does not establish that testing at each site has occurred.",
+      "An office handoff gives the organizers a smaller problem to study before tackling freight handling in a warehouse. A person has to know when a robot is ready to receive an object, and the robot has to fit into the space and movement around that person. Those questions are distinct from whether the machine can hold the object. The announcement identifies these kinds of activities for testing but provides no pass rates, intervention counts or safety results.",
+      "Mitsubishi Estate presents the research as an extension of its work on autonomous trucks to the activities that happen after a vehicle arrives. A later phase would assess how humanoids might work alongside people, existing equipment and specialized robots in actual logistics environments. The company names safety, work quality, processing time, staffing and cost effectiveness as evaluation topics. Those are proposed measurements, not benefits the study has demonstrated."
+    ],
+    "audio": {
+      "id": "5865e4ea-4997-5934-902c-4c3fcf577497",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5865e4ea-4997-5934-902c-4c3fcf577497.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "first-sets-a-december-3-order-date-for-the-4-gb-systemcore-2026-12-02",
@@ -2223,6 +2247,29 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "ocean-instruments",
+    "show_name": "Ocean Instruments",
+    "key": "underwater-depth-maps-still-miss-fine-detail-2024-12-05",
+    "lang": "en",
+    "title": "Underwater Depth Maps Still Miss Fine Detail",
+    "description": "Researchers compared two software models for estimating depth from underwater stereo photographs. The December 5 study in Remote Sensing reports that the full model improved matching on the tested image pairs, while a smaller version still had trouble preserving some fine details in a difficult dataset. The work evaluates image matches, not the performance of an underwater vehicle or a field survey.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.mdpi.com/2072-4292/16/23/4570",
+    "paragraphs": [
+      "Researchers compared two software models for estimating depth from underwater stereo photographs. The December 5 study in Remote Sensing reports that the full model improved matching on the tested image pairs, while a smaller version still had trouble preserving some fine details in a difficult dataset. The work evaluates image matches, not the performance of an underwater vehicle or a field survey.",
+      "Stereo depth estimates start by matching the same detail in two pictures taken from different viewpoints. A distinct rock boundary can give both pictures an identifiable point. A broad patch of similar sand, scattered light and particles suspended in the water can make it much harder to recognize what matches. Making the image appear clearer does not guarantee the match is right.",
+      "The researchers compared results across their own underwater dataset, the SQUID collection of stereo photographs from the Red Sea and Mediterranean, and synthetic images altered to look like underwater scenes. The synthetic images served a separate purpose and did not constitute extra field data. For SQUID, the authors also caution that the reference shifts were calculated rather than directly measured in the water.",
+      "The full model outperformed comparison methods on four measures of matching error for SQUID. The tradeoff was visible in the smaller model: it could still miss fine details in that dataset. The work does not establish how much detail a real instrument will recover across untested sites or water conditions."
+    ],
+    "audio": {
+      "id": "5747a624-4e8a-58d2-b174-7beffa4fdccb",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5747a624-4e8a-58d2-b174-7beffa4fdccb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml"
     }
   },
   {
