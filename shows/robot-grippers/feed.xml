@@ -13,6 +13,21 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg</url><title>Robot Grippers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>How a Machine Lined Up a Shirt Cuff</title>
+<description>A 1979 patent describes how a machine picked cuff fabric and lining from separate stacks, squared each piece against a reference, and brought them together for sewing. Robot Grippers follows the cloth as a moving plate and two light detectors turn a crooked piece into a lined-up cuff.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/how-a-machine-lined-up-a-shirt-cuff-1979-12-04/
+Original source: https://patentimages.storage.googleapis.com/6c/2e/5d/932ceca20f0dc9/US4176832.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>349</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/how-a-machine-lined-up-a-shirt-cuff-1979-12-04/</link>
+<guid isPermaLink="false">521de867-de3a-5d51-b3e6-13f4ac55e269</guid>
+<pubDate>Tue, 04 Dec 1979 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/521de867-de3a-5d51-b3e6-13f4ac55e269-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/521de867-de3a-5d51-b3e6-13f4ac55e269.mp3" length="2795145" type="audio/mpeg"/>
+</item>
+<item>
 <title>Where the Pull Reaches the Grip</title>
 <description>A laboratory gripper at the Massachusetts Institute of Technology closed its fingers three times as fast and applied thirty times the force of a comparison version, the institute reported on December 1, 2025. The difference was a synthetic link that transferred a pull from the gripper's actuator to its fingers. The team did not show that those numbers carry over to other robots. The experiment asked a narrower question: how much of the pull available inside a tiny machine actually reaches the part that does the work?
 

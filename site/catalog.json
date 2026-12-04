@@ -2449,6 +2449,38 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "why-curiosity-planned-to-leave-sequoia-2023-12-04",
+    "lang": "en",
+    "title": "Why Curiosity Planned to Leave Sequoia",
+    "description": "NASA’s December 4, 2023 planning update explains why Curiosity’s team decided to leave the Sequoia drill site after 54 Martian days without a drive. An earlier APXS chemistry reading had come back even though a planned repeat did not reach the rover. Planetary Rovers follows the difference between having enough evidence to move on and having finished every observation. The additional images, short chemistry reading and drive were still planned.",
+    "original": "2023-12-04",
+    "published": "2023-12-04",
+    "source": "https://science.nasa.gov/blog/sols-4028-4029-should-i-stay-or-should-i-go-now/",
+    "paragraphs": [
+      "This is Robot Radio. Planetary Rovers. December 4, 2023.",
+      "Curiosity’s team has a decision to make at a hole in a Martian rock. A measurement they meant to repeat over the weekend did not make it into the rover’s instructions. But a set of results from an earlier measurement did make it back to Earth. Do they need to spend another planning cycle in the same spot, or does the evidence they already have give them enough reason to move on? The original NASA report is dated December 4, 2023.",
+      "Sequoia is the name of the drill target, not the destination of the next drive. Curiosity has been working near it long enough that NASA counts 54 Martian days since the previous drive. The drill campaign and solar conjunction both contributed to that interval, according to the planning update. Monday’s report is about choosing to leave after that pause. It isn’t evidence that the rover has driven away yet. The team ends the update hoping to find Curiosity in a new place when they sit down to plan again.",
+      "The distinction between a missed observation and a missing answer is what made the decision possible. The instrument called APXS had already measured the chemistry of powder produced by drilling Sequoia. That earlier result came back to Earth over the weekend, even though a new set of activities intended for the weekend never reached the rover. Planetary geologist Lucy Thompson, writing for NASA, says she helped evaluate the returned data. Her assessment was that the quality of that reading did not justify keeping the rover there for another whole cycle.",
+      "What was worth getting from the powder in the first place? The fine material around the hole and the material already delivered into the rover are part of the same investigation, but the instruments do not all answer the same question. One makes a chemical measurement at the drill site. Other instruments inside Curiosity analyze delivered material, including a mineralogy analysis. Knowing the chemistry of the surrounding powder gives the team something to compare with the internal results as they interpret them. The planning report explains why that connection matters. It doesn’t announce what minerals the lab identified.",
+      "The team hadn’t decided to abandon the missed work. It found room in the new plan for a short additional reading of the tailings and for close-up pictures of the hole and its surroundings. The difference is that the team is not counting on a new full cycle at Sequoia just to fill a single hole in the observation list. There is already a result to work with, and the shorter measurement can add to it before the rover goes. That is a practical distinction between data that justifies staying put and data still worth collecting if there’s room.",
+      "There are several kinds of pictures on the same plan, and they aren’t interchangeable. Pictures close to the drill hole preserve what the site looks like at small scale. Color pictures of the wider area give the close-up work some context. The team also wants images that can help it look for signs that wind has moved the powder or nearby loose material. That’s a question the pictures are meant to help answer, not a finding the update reports. You would ask a different question of the rover’s camera looking at the track ahead.",
+      "Then there is the view farther away. Curiosity is looking at the layering of a nearby butte as well as the rocks it can reach from the ground. The planning team wants to know how those two views fit together. A picture of fine powder is evidence about a particular spot. A view of layers on a landform helps put that spot in a broader stretch of terrain. A rover can make both observations without pretending that a single drill hole represents every rock it will pass.",
+      "The planned drive changes what the team can examine. After the move, the schedule calls for a picture of the ground directly underneath Curiosity and images of its new workspace with both color and engineering cameras. The plan also includes an initial chemistry observation at the new location, using a bedrock target chosen by onboard software. NASA describes an automated choice for one observation, not a rover making the broader decision about when to leave. That choice is made by the people planning from Earth.",
+      "Not all of the work is tied to the drill site. The new plan also restores some atmospheric and sky observations that did not get through over the weekend. The report describes those as part of monitoring seasonal changes in the Martian atmosphere. Observing the sky does not require treating the drill site as unfinished. It can share the schedule with preparations to move, just as one more short reading of the tailings can share it with looking ahead to the next patch of ground.",
+      "That difference helps make sense of the whole update. A list of observations can make a missing entry look like a blank that must be filled before anything else happens. Here the useful question is what that blank prevents the team from interpreting. The earlier chemistry reading gives it enough evidence to make the decision; the recovered images and short measurement give it more ways to document the site. Those are separate jobs. Neither would stand in for the pictures planned for the new location.",
+      "As of this report, the chemistry data had returned, the assessment had been made, and the team had decided to go. The extra observations, the drive, and the first look at the new workspace were still in the plan. The decision does not close the scientific investigation of Sequoia. It closes this decision about where to spend the rover’s next planning cycle. Curiosity can leave a rock behind while the team keeps working on what the samples say.",
+      "For Planetary Rovers, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "fcad15bd-1f8c-5cf6-81bf-c61988f5c83d",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/fcad15bd-1f8c-5cf6-81bf-c61988f5c83d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "when-a-room-would-not-hold-still-2023-12-03",
@@ -5193,6 +5225,36 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1ad2f169-78d4-5c2f-6389-d2740e9b387b.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "how-a-machine-lined-up-a-shirt-cuff-1979-12-04",
+    "lang": "en",
+    "title": "How a Machine Lined Up a Shirt Cuff",
+    "description": "A 1979 patent describes how a machine picked cuff fabric and lining from separate stacks, squared each piece against a reference, and brought them together for sewing. Robot Grippers follows the cloth as a moving plate and two light detectors turn a crooked piece into a lined-up cuff.",
+    "original": "1979-12-04",
+    "published": "1979-12-04",
+    "source": "https://patentimages.storage.googleapis.com/6c/2e/5d/932ceca20f0dc9/US4176832.pdf",
+    "paragraphs": [
+      "This is Robot Radio. Robot Grippers. December 4, 1979.",
+      "The first light detector sees the front of the cuff cloth. The finger it moves comes down near the back. The plate carrying the cloth is still moving. One side of the fabric stops, the other side keeps going, and the piece turns until a second detector sees the front edge. By the time the plate runs out of travel, both sides of the cloth are held in place.",
+      "That sequence is in United States patent 4176832, issued December 4, 1979. It describes a machine for taking cut pieces of fabric from stacks and placing them in line for sewing. In the shirt cuff example, the machine has to bring together two pieces: the outer cloth and its liner. The pieces are different sizes, they start in separate stacks, and the outer cloth is meant to overlap the liner. Getting them both to the conveyor only solves part of the job.",
+      "Start at the supply end. A stack of fabric that has been cut and handled is likely to contain pieces sitting at slightly different angles. Neighboring layers can catch at their cut edges, too. A picker has to take the top piece without drawing the one below it along for the ride. The patent describes a toothed wheel and a presser foot working together. The foot keeps a nearby patch of the upper piece from sliding while the wheel gathers a little wave of fabric. The mechanism pinches that wave. A separate hold-down finger bears on the second layer before the picker lifts.",
+      "The lifting motion raises the forward edge, leaving a gap beneath that raised edge. A flat plate, called the shutter in the patent, travels into the gap. While the picker still holds the fabric, the plate moves farther underneath and separates the rest of the piece from the stack. The picker releases only once the cloth has the plate beneath it. In the cuff arrangement, a pair of pickers handles the outer cloth and another pair handles the liner. Each piece goes onto the same plate, side by side rather than one atop the other.",
+      "That plate can carry the pieces even if they are a little crooked. The precise work happens at the delivery end, where the mechanism has a fixed reference. The patent describes a faster part of the forward stroke for carrying the fabric and a slower part near the end for turning it into position. That division makes room for two different jobs: moving the material across the machine and finding out where a particular piece has actually arrived.",
+      "There are two widely spaced light detectors for the front edge of each piece. They distinguish the reflection from bare plate from the reflection off fabric. Suppose the right side reaches its detector first. The signal operates a finger on the right, which touches the cloth just ahead of its trailing edge. The right rear area is held, but the plate keeps traveling forward. Friction with the plate carries the unrestrained part forward, so the piece swings around the first hold point. When the left side of the front edge reaches the second detector, the left finger drops near the rear edge on that side. The plate can finish its stroke by sliding underneath the cloth, which is now held at two points.",
+      "Think about how that would change if the first finger pressed down near the front instead. A plate moving forward under the cloth would tend to bunch material up behind the hold. Holding farther back lets that drag pull the loose fabric out in front of the finger. On the return stroke the direction reverses, and the patent changes where the cloth is held. A second set of fingers comes down near the original front edge, and the rear fingers can lift. As the plate withdraws, it pulls away beneath the cloth without taking the piece with it. In both directions the aim is to keep the moving plate from pushing loose material toward the point where it is held.",
+      "The front-edge adjustment sets the angle, but the cuff and liner also need to line up sideways. The patent describes shifting the cuff while it is still on the plate, until a separate sensor sees its side edge. The liner gets its sideways adjustment after it has been set onto the conveyor. There, a vacuum box helps hold the fabric flat against the conveyor belts as they move it across. The two pieces can be positioned separately before making contact, even though they shared the same carrier.",
+      "In the illustrated cycle, the liner waiting below the delivery point came from the previous pickup. When the plate draws back, it leaves the newly aligned cuff cloth on top of that waiting liner. The next liner lands alongside the assembled pair. As the pair moves onward for hemming or other work, the conveyor shifts the fresh liner into place for the following cuff. It takes the timing of successive cycles, as well as the position of individual pieces, to get two correctly aligned layers out of two separate stacks.",
+      "The patent also describes setting up the same equipment to deliver a larger single piece, such as a short sleeve section. The two-layer assembly sequence is specific to the lined cuff example. The steps for picking a piece and straightening its forward edge still apply when there is no liner to meet. The patent gives a design and an operating sequence; it does not establish how many factories used the equipment or how many cuffs it produced. Its drawings show how much of the work takes place after the pick: a plate supports the cloth, two detectors tell it when to stop turning, and a change of hold lets the plate leave without undoing the alignment."
+    ],
+    "audio": {
+      "id": "521de867-de3a-5d51-b3e6-13f4ac55e269",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/521de867-de3a-5d51-b3e6-13f4ac55e269.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
     }
   },
   {
