@@ -1936,6 +1936,37 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "when-stereo-cameras-turned-2024-12-04",
+    "lang": "en",
+    "title": "When Stereo Cameras Turned",
+    "description": "Yanmiao Zhou and Xin Wang reported in Biomimetics on December 4, 2024, that they tested how a pair of motorized stereo cameras could preserve its calibration while changing viewing angles. The Harbin Institute of Technology researchers in Shenzhen compared calculated and independently calibrated rotation and translation at several angles using a fixed checkerboard. Their physical bench experiment separates a wider view from the area where both cameras can estimate depth. It did not test mobile-robot navigation or obstacle avoidance.",
+    "original": "2024-12-04",
+    "published": "2024-12-04",
+    "source": "https://www.mdpi.com/2313-7673/9/12/740",
+    "paragraphs": [
+      "This is Robot Radio. Machine Senses. December 4, 2024.",
+      "The checkerboard never moved. The cameras did. In a lab at Harbin Institute of Technology in Shenzhen, researchers used that simple setup to ask a question about robot vision: when two cameras turn to look somewhere else, can the software still keep track of how the cameras are positioned relative to each other?",
+      "Yanmiao Zhou and Xin Wang published their answer on December 4, 2024, in Biomimetics. Their prototype takes inspiration from fish such as pipefish and sandlances, whose eyes can change how they look out at the world. The researchers weren't testing fish, or sending a robot through a room. They were testing whether a pair of motorized cameras could change its field of view without leaving the software stuck with an outdated description of the instrument.",
+      "Think about holding a thumb in front of your face. Close one eye, then switch. Your thumb seems to jump against the background. Your thumb didn't move; you changed where you were looking from. A stereo camera uses the same kind of difference between views to estimate distance. But it can't work backward from that difference unless it knows something about where the two pictures came from. If the cameras turn, a change in the images may reflect the turn, not any motion in the scene.",
+      "There's also a trade-off between how much the cameras see in total and how much they see in common. Turn them outward and the pair can take in more of the surroundings. But wherever a feature appears in only one picture, the system can't estimate its depth by comparing that feature across both views. The authors' field-of-view diagrams show these as different regions. A wider view might be useful for looking around, but it doesn't mean the whole view has become a stereo depth map.",
+      "The prototype moves in two ways. In one, a motor turns a train of gears, swinging the two cameras outward or inward symmetrically. That changes the angle between them. In the other, the camera assembly tilts up or down as a unit, keeping the two cameras at the same tilt angle. It's the difference between opening a pair of doors away from each other and tipping the entire frame. The checkerboard experiment focused on updating the relationship between the cameras as their opening angles changed.",
+      "The researchers first calibrated each camera on its own. That tells the software how each lens and sensor turn features in the world into positions in an image. Then they calibrated the pair together in its starting position. That gives the software a different set of information: how one camera is turned and where it sits relative to the other. It's this second relationship, rather than the lens characteristics themselves, that needs updating when the cameras swing apart.",
+      "To map the movement, the authors photographed the fixed checkerboard at the starting angle and at 5-degree steps up to 20 degrees. A board with known corners and spacing gives them a reference that doesn't shift just because the cameras do. These images let them estimate how each camera moves around its own mechanical axis. And that axis matters: a camera doesn't necessarily pivot around the point its optical model treats as its center. If those points aren't the same, turning the camera changes not just where it points, but where that optical center sits.",
+      "Once they had that geometry, the authors used the camera angles to calculate an updated relationship between the two views. That's the practical idea in the paper. Instead of stopping to calibrate the pair from scratch after every turn, the software can start from the measured relationship and update it based on the motion of the mechanism. That relationship is what lets stereo software align the two images before looking for the same features in each one.",
+      "For a check on those calculations, the researchers also carried out stereo calibration at the different test angles and used those results for comparison. The paper reports an average calculation error of 0.19% for the relative rotation matrix and 3.06% for the relative translation vector. The first number is about the mathematical description of how one camera is oriented relative to the other. The second is about the description of their relative position. Neither is a percentage error in the distance to an object. And the comparison was against the separately calibrated geometry of the same bench setup, not against measurements gathered while a robot traveled through a room.",
+      "That's why the study is useful without being a demonstration of navigation. A mobile robot using a system like this would still have to find corresponding details in both pictures and decide what those details mean. Blank surfaces can offer few features to match, and dirt, vibration or uneven lighting would raise separate questions. This study doesn't report how the prototype handles those conditions, or whether it helps a robot avoid a collision. Navigation is something the authors identify as future work.",
+      "The result is a way to keep the description of a moving stereo rig in step with its mechanism, checked on a physical prototype at several angles. A designer can change where the cameras look, but the software can't simply assume the instrument stayed the same. Before a robot can decide what changed out in the world, it needs to know what changed in the cameras it used to look."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/78894d12-cd71-5eb0-bf35-a53516bdae00.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
+      "id": "78894d12-cd71-5eb0-bf35-a53516bdae00"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03",
