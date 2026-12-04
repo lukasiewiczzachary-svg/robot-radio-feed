@@ -13,6 +13,21 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg</url><title>Sim to Real</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When ABB Made Robot Motion Easier to Replay</title>
+<description>ABB’s December 4, 2020 release notes for RobotStudio 2020.3 introduced a replay view for motion captured by Signal Analyzer. Sim to Real looks at why tracking a single moment across a graph and a virtual robot pose can help engineers interpret a recording, and why a reconstruction is not the same as an independent observation of the physical machine. The release notes also describe new library models and a separate stop-position visualization.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-abb-made-robot-motion-easier-to-replay-2020-12-04/
+Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c9e/RobotStudio.2020.3.ReleaseNotes.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>356</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-abb-made-robot-motion-easier-to-replay-2020-12-04/</link>
+<guid isPermaLink="false">f8afede9-ccb2-5ad8-b8cf-383dc770e901</guid>
+<pubDate>Fri, 04 Dec 2020 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/f8afede9-ccb2-5ad8-b8cf-383dc770e901-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f8afede9-ccb2-5ad8-b8cf-383dc770e901.mp3" length="2846972" type="audio/mpeg"/>
+</item>
+<item>
 <title>When a Robot Path Looked Different on the Test Bench</title>
 <description>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</description>
 <itunes:author>Robot Radio</itunes:author>

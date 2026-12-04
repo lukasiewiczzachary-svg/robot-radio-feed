@@ -3864,6 +3864,37 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "when-abb-made-robot-motion-easier-to-replay-2020-12-04",
+    "lang": "en",
+    "title": "When ABB Made Robot Motion Easier to Replay",
+    "description": "ABB’s December 4, 2020 release notes for RobotStudio 2020.3 introduced a replay view for motion captured by Signal Analyzer. Sim to Real looks at why tracking a single moment across a graph and a virtual robot pose can help engineers interpret a recording, and why a reconstruction is not the same as an independent observation of the physical machine. The release notes also describe new library models and a separate stop-position visualization.",
+    "original": "2020-12-04",
+    "published": "2020-12-04",
+    "source": "https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c9e/RobotStudio.2020.3.ReleaseNotes.pdf",
+    "paragraphs": [
+      "This is Robot Radio. Sim to Real. December 4, 2020.",
+      "A plot of a robot's motion can tell you that something happened at a particular moment. But it may take work to turn five or six lines on a screen into a picture of where the arm actually was. A change in one joint can move the whole assembly. A change in another might barely show up at the wrist. That is the gap between seeing the numbers and seeing the machine.",
+      "ABB's release notes for RobotStudio 2020.3, dated December 4, 2020, describe a playback feature aimed at that gap. RobotStudio is software for working with virtual robot stations. The new tool takes an existing Signal Analyzer recording and draws the movement it contains. You can run the recording from beginning to end or jump to one instant and inspect the position. With the separate signal graph open, a line also marks the time you're looking at in the playback.",
+      "The important wrinkle is that the graph and the movement are not two separate observations. They are two presentations of the same recording. If the timestamp on the graph marks the part transfer then the corresponding view can give the team a common picture of what that timestamp means. Agreement between the curve and the animation does not independently confirm that the machine moved that way. It confirms that the two displays agree about the inputs they were given. To understand whether those inputs represent the real equipment, someone still needs to know where the recording came from and how the virtual station was set up.",
+      "That isn't quite the same thing as pressing play on a simulation. A simulation asks what the modeled system will do if you give it a program and a starting state. Playback asks what poses the recorded signals describe. Sometimes those signals can come from a virtual station as well. Either way, it matters which system made the recording, what it captured, and what it left out. A rendered arm can look equally convincing in two windows even when one window is showing a prediction and the other is showing a record.",
+      "Say an engineer is trying to understand why a transfer appears to pause just before the part reaches a fixture. On a graph, the engineer can look for a change at that point in the sequence. With playback, the engineer can check, at the same timestamp, whether the arm was already near the fixture, or still on its way. That doesn't tell the engineer why the pause happened. But it can make it easier to connect a question about the timing with a question about the pose.",
+      "For that picture to be useful, the signals have to describe the station you're looking at. ABB says the recording should include the joints for every mechanical unit in the station. A robot might be working alongside a positioner that turns the part, for example. If you only know where the robot's joints were, you cannot assume you also know the positioner’s angle. In this release, ABB also added a quick setup option to include all robot position signals in a recording. The useful point is that the replay depends on what got recorded, not just what the operator hopes to see.",
+      "There are two useful questions about a gap in the data. The first is whether a device was recorded at all. The second is whether the team chose signals that are relevant to the question. Imagine that a gripper is shown at the right point in the move, but the real question is when it closed. The arm's position does not answer that. The team would need evidence for the gripper action itself, such as a separately recorded signal or a physical observation. In that case the picture is still valuable, because it helps narrow down what to check next. It just does not substitute for that check.",
+      "The same release adds models to ABB's digital library. One is a foundry version of the IRB 1300, and the notes also list two payload versions of the IRB 390. A model available in the library is a way to represent a machine in the software. It is not an announcement that someone has installed that machine, and it doesn't establish that the details of a real station match the digital one. The software still has to be given a useful description of what is around the robot.",
+      "ABB also makes a separate change in this release: its tool for drawing the path of the robot's working point can now show either of two categories of stop positions. That is not an extra reading from the recording playback feature. It is a different view for a different question. A plotted stop position and a pose reconstructed from recorded joint signals can both be useful, but neither shows on its own what a particular installed machine would do in every possible condition. The distinction matters when a picture from an engineering tool is passed from the person who made it to someone who only sees the final image.",
+      "Watching a recorded movement can help people discuss a problem they would otherwise have to describe as a set of curves. It is not a safety validation, a guarantee of physical clearance, or a measurement of how well the station will perform tomorrow. For those questions, the engineer needs evidence closer to the real setup and to what the robot was asked to do.",
+      "What changes with this release is the way the record can be read. A signal trace tells you when to look. A replay gives you a pose to examine. And if the two fail to explain the problem, that tells you something useful as well: the recording may not contain the signal you need to answer it."
+    ],
+    "audio": {
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f8afede9-ccb2-5ad8-b8cf-383dc770e901.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml",
+      "id": "f8afede9-ccb2-5ad8-b8cf-383dc770e901"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "when-sysmex-announced-japans-hinotori-rollout-2020-12-03",
