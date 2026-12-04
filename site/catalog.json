@@ -1753,6 +1753,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "vertical-flight",
+    "show_name": "Vertical Flight",
+    "key": "mits-tiny-flying-robot-completes-ten-flips-in-eleven-seconds-2025-12-05",
+    "lang": "en",
+    "title": "MIT’s Tiny Flying Robot Completes Ten Flips in Eleven Seconds",
+    "description": "An insect-scale flying robot completed ten consecutive somersaults in eleven seconds in a laboratory experiment reported by MIT on December 5, 2025. The result was published in Science Advances by Yi-Hsuan Hsiao, Andrea Tagliabue, Owen Matteson, Suhan Kim, Tong Zhao, Jonathan P. How and Kevin Chen.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://www.eecs.mit.edu/mit-engineers-design-an-aerial-microrobot-that-can-fly-as-fast-as-a-bumblebee/",
+    "paragraphs": [
+      "An insect-scale flying robot completed ten consecutive somersaults in eleven seconds in a laboratory experiment reported by MIT on December 5, 2025. The result was published in Science Advances by Yi-Hsuan Hsiao, Andrea Tagliabue, Owen Matteson, Suhan Kim, Tong Zhao, Jonathan P. How and Kevin Chen.",
+      "The team wanted to see whether a flapping-wing robot could repeat a fast maneuver without losing control. The researchers also reported flight tests with a controlled wind disturbance and compared the prototype’s agility with their own earlier demonstrations. MIT’s comparison to a bumblebee describes the scale of the performance, not a head-to-head race.",
+      "Turning quickly might eventually be useful for getting around obstacles in tight spaces, which is one reason the researchers discuss search and rescue. But these experiments did not take place at a disaster site. They did not test whether a robot could find survivors, fly through rubble or stay in the air long enough to perform a rescue mission."
+    ],
+    "audio": {
+      "id": "9ec36bd3-6540-5706-881c-34dc18b2fb72",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9ec36bd3-6540-5706-881c-34dc18b2fb72.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "five-pick-and-place-sequences-one-video-each-2025-12-05",
