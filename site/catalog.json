@@ -31,6 +31,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "first-sets-a-december-3-order-date-for-the-4-gb-systemcore-2026-12-02",
+    "lang": "en",
+    "title": "FIRST Sets a December 3 Order Date for the 4 GB Systemcore",
+    "description": "FIRST says FIRST Robotics Competition teams secured for the 2027 season are scheduled to be able to order the 4 GB Systemcore starting December 3. Its December 2 update expects shipments to begin in late December and says orders will go out as supply becomes available. The update announces a schedule, not confirmed sales, dispatches or deliveries.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
+    "paragraphs": [
+      "FIRST says FIRST Robotics Competition teams secured for the 2027 season are scheduled to be able to order the 4 GB Systemcore starting December 3. Its December 2 update expects shipments to begin in late December and says orders will go out as supply becomes available. The update announces a schedule, not confirmed sales, dispatches or deliveries.",
+      "The controller is a requirement for official 2027 FIRST Robotics Competition events, not an elective equipment upgrade. FIRST’s earlier guidance says teams will receive a 4 GB Systemcore in the season-specific part of the Kickoff Kit. The organization says it expects enough incoming inventory for teams to order a spare.",
+      "The schedule had already moved from an earlier November 18 target. FIRST left the announced $550 price unchanged in its December 2 update. The 2 GB Systemcore is outside this order window: the November update put sales for that version in 2027, with dates to follow.",
+      "FIRST says the units, including those supplied in the Kickoff Kit, will include power input cables. It asks teams to give a delivery address that will be open when the package arrives. The notice does not promise an arrival date for individual orders.",
+      "For a team planning the transition, the order date and the first day the controller is available in its workshop are separate milestones. A spare can provide a second bench for software and hardware checks, but its value before kickoff depends on when it actually arrives."
+    ],
+    "audio": {
+      "id": "e3614cf0-5906-52b0-92b9-839b55dedfcf",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e3614cf0-5906-52b0-92b9-839b55dedfcf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "boston-dynamics-says-stretch-has-unloaded-more-than-50-million-boxes-2026-12-02",
