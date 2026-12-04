@@ -31,6 +31,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "unbox-robotics-and-budde-team-up-on-european-parcel-sorting-2026-12-02",
+    "lang": "en",
+    "title": "Unbox Robotics and BUDDE Team Up on European Parcel Sorting",
+    "description": "Unbox Robotics says it has partnered with Germany’s BUDDE Group to bring modular robotic sortation to more European warehouses. The December 2 confirmation establishes a commercial relationship. It does not name a new joint installation or provide operating results for one.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://unboxrobotics.com/newsroom/unbox-robotics-expands-presence-in-europe-partners-with-budde-group-to-automate-warehouses",
+    "paragraphs": [
+      "Unbox Robotics says it has partnered with Germany’s BUDDE Group to bring modular robotic sortation to more European warehouses. The December 2 confirmation establishes a commercial relationship. It does not name a new joint installation or provide operating results for one.",
+      "Pune-based Unbox Robotics makes UnboxSort, a robotic put wall that directs parcels into assigned destinations on multi-level racks. Destinations can include bags, bins and chutes. Stacking destinations is a way to make use of vertical space, but the equipment still needs room for freight to arrive and for outbound groups to be collected.",
+      "BUDDE says its Bielefeld headquarters plans and designs material-flow systems, including systems for conveying and sorting parcels. For a warehouse, those systems determine how parcels reach the sorter and where they go afterward. Neither company’s description of its equipment establishes how the partners will combine it at a particular site.",
+      "An earlier Unbox case study, covering a distribution center in southern India, gives one example of those choices. The vendor describes three-level racks, parcels fed from both ends and handheld scanners used to accommodate incoming packaging and labels. It is not an independent performance study or a European project under the new partnership.",
+      "The useful test at a future site will be what happens with ordinary freight: how quickly parcels become usable outbound groups, which labels require manual handling, and how the system responds when demand is uneven across destinations. The companies have not published those figures for a joint installation."
+    ],
+    "audio": {
+      "id": "9826d28b-6370-5e08-b156-cf878fe7d264",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9826d28b-6370-5e08-b156-cf878fe7d264.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "first-sets-a-december-3-order-date-for-the-4-gb-systemcore-2026-12-02",
