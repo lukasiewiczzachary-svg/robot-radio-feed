@@ -124,6 +124,26 @@ Original source: https://www.frontiersin.org/journals/robotics-and-ai/articles/1
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/00d92e4a-3a56-bed3-03c3-0376134413dc.mp3" length="2584284" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A Johns Hopkins lab study compared structured lessons with open practice for people learning to guide a collaborative robot arm. The Shared Workcell explains what the groups did, what the study measured, and why finding no statistically significant advantage does not make two teaching approaches equivalent.</p><p>Original sources:</p><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;identifier=oai:pubmedcentral.nih.gov:10691692&amp;metadataPrefix=pmc">Gopika Ajaykumar, Gregory D. Hager and Chien-Ming Huang · original PLOS ONE article (December 1, 2023), publisher full-text deposit in NIH PubMed Central · DOI 10.1371/journal.pone.0294786</a></li></ul>]]></content:encoded></item>
 <item>
+<title>A Carnegie Mellon Robot Turns a Box to Match Its Partner’s Next Move</title>
+<description><![CDATA[<p>Carnegie Mellon’s Robotics Institute showed Ford researchers how a robot could turn a wooden box to match the next block a person reached for. People could choose the order instead of following a fixed picking sequence.</p>
+<p>The December 6 university report describes the October demonstration. Engine assembly inspired the project, but the researchers did not test the setup on an automobile production line. The episode follows why handling uncertain human motion became part of the robot’s job.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell">The Shared Workcell · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-dataset-compares-manual-and-robot-assisted-work-2025-12-05/">A Dataset Compares Manual and Robot-Assisted Work</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-carnegie-mellon-robot-turns-a-box-to-match-its-partners-next-move-2022-12-06/">Read the Robot Radio article</a></p>
+<p><a href="https://www.cs.cmu.edu/news/2022/robot-perception-action">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-carnegie-mellon-robot-turns-a-box-to-match-its-partners-next-move-2022-12-06/</link>
+<guid isPermaLink="false">1b549e12-be69-5474-b0dd-8f20dc5887f8</guid>
+<pubDate>Tue, 06 Dec 2022 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/1b549e12-be69-5474-b0dd-8f20dc5887f8-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b549e12-be69-5474-b0dd-8f20dc5887f8.mp3" length="2085032" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Practice Had a Partner</title>
 <description>In a December 2, 2021 laboratory study, people used linked handles to move a simulated object. The Shared Workcell compares what beginners did alone, what changed with a different practice partner, and why two earlier tracking studies disagree about improvement that lasts after the connection is removed.</description>
 <itunes:author>Robot Radio</itunes:author>

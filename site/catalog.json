@@ -3795,6 +3795,29 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "a-carnegie-mellon-robot-turns-a-box-to-match-its-partners-next-move-2022-12-06",
+    "lang": "en",
+    "title": "A Carnegie Mellon Robot Turns a Box to Match Its Partner’s Next Move",
+    "description": "Carnegie Mellon’s Robotics Institute used a wooden box and shaped blocks to test a question that matters on an assembly line: can a robot make the next step easier before a human partner has finished choosing what to do?",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.cs.cmu.edu/news/2022/robot-perception-action",
+    "paragraphs": [
+      "Carnegie Mellon’s Robotics Institute used a wooden box and shaped blocks to test a question that matters on an assembly line: can a robot make the next step easier before a human partner has finished choosing what to do?",
+      "The researchers wanted the robot to anticipate a choice rather than wait for a person to complete the reach. If an order of operations is fixed, a robot can be programmed to expose the same openings in the same sequence. Allowing a worker to choose the order lets the person adapt the task, but gives the robot a prediction problem. Even two people attempting the same pick may move differently.",
+      "Changliu Liu led the research, which was supported by Ford’s University Research Program. Engine assembly inspired the work; the demonstration used a wooden box, not a car or engine. The university reported that the team and Ford were discussing broader experiments, rather than announcing a production deployment.",
+      "The proof of concept shows one way a robot might take on the work of repositioning an object. It does not establish safety certification, production speed, or readiness for a factory. Those questions depend in part on how the robot behaves when a person moves differently from what it predicted, a distinction that matters much more when the parts get heavier and the work gets more complex."
+    ],
+    "audio": {
+      "id": "1b549e12-be69-5474-b0dd-8f20dc5887f8",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1b549e12-be69-5474-b0dd-8f20dc5887f8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "swisslogs-warehouse-robot-picks-items-a-worker-finishes-the-order-2022-12-05",
