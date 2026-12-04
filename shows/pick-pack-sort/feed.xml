@@ -28,6 +28,26 @@ Original source: https://unboxrobotics.com/newsroom/unbox-robotics-expands-prese
 <enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/9826d28b-6370-5e08-b156-cf878fe7d264.mp3" length="2302998" type="audio/mpeg"/>
 </item>
 <item>
+<title>A Lab Sorting Cell Tests Where Tagged Parts Slow Down</title>
+<description><![CDATA[<p>Researchers writing in Electronics tested a small sorting cell that directs tagged products from a conveyor to assigned work areas. One fixed-base robotic arm supplied the motion. Radio-frequency identification supplied the product identity that the cell used to decide where the arm should put each item. The study tested a lab model, not an installed factory line.</p>
+<p>For a plant comparing options, the distinction is between a successful individual pick and a line that keeps meeting its target under normal variation. The study offers a useful way to frame that question without settling it for production conditions.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort">Pick, Pack, Sort · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/unbox-robotics-and-budde-team-up-on-european-parcel-sorting-2026-12-02/">Unbox Robotics and BUDDE Team Up on European Parcel Sorting</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/a-lab-sorting-cell-tests-where-tagged-parts-slow-down-2025-12-05/">Read the Robot Radio article</a></p>
+<p><a href="https://www.mdpi.com/2079-9292/14/24/4801">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>263</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/a-lab-sorting-cell-tests-where-tagged-parts-slow-down-2025-12-05/</link>
+<guid isPermaLink="false">025fb7c7-887b-5547-ad63-59e5ef44502f</guid>
+<pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/025fb7c7-887b-5547-ad63-59e5ef44502f-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/025fb7c7-887b-5547-ad63-59e5ef44502f.mp3" length="2103840" type="audio/mpeg"/>
+</item>
+<item>
 <title>When the Picker and Robot Plan Together</title>
 <description>Warehouses that rely on both human pickers and mobile robots often run into a basic coordination problem: the people picking items from shelves and the machines hauling those items away tend to be scheduled as if they belong to two separate operations. Workers get their pick lists. Robots get their routes. The two plans rarely talk to each other, and that gap can leave people waiting on a robot that is still finishing another task, or a robot idling near an empty shelf while a worker is still on the far side of the building.
 

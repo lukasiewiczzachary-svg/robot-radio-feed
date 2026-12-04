@@ -1682,6 +1682,30 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-lab-sorting-cell-tests-where-tagged-parts-slow-down-2025-12-05",
+    "lang": "en",
+    "title": "A Lab Sorting Cell Tests Where Tagged Parts Slow Down",
+    "description": "Researchers writing in Electronics tested a small sorting cell that directs tagged products from a conveyor to assigned work areas. One fixed-base robotic arm supplied the motion. Radio-frequency identification supplied the product identity that the cell used to decide where the arm should put each item. The study tested a lab model, not an installed factory line.",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://www.mdpi.com/2079-9292/14/24/4801",
+    "paragraphs": [
+      "Researchers writing in Electronics tested a small sorting cell that directs tagged products from a conveyor to assigned work areas. One fixed-base robotic arm supplied the motion. Radio-frequency identification supplied the product identity that the cell used to decide where the arm should put each item. The study tested a lab model, not an installed factory line.",
+      "The researchers designed the example around a machine-tool workflow, with separate points for pickup, processing and drop-off. A tag could identify the product and point the system to its prescribed route. It did not inspect the product for damage or check the quality of a finished part. The authors discuss adding image evidence as a possibility for future work.",
+      "Under the standard flow tested, the authors reported that the lab system handled the products. Higher-load trials exposed time costs at the tag reader and where arm work overlapped. That is more specific than saying the arm was too slow: reading, deciding and moving are different stages, and congestion can originate before a product is even picked up.",
+      "The trial used one arm and a fixed conveyor speed, with a limited range of products and repetitions. The team did not establish sustained performance in a factory or show how multiple arms would share the load. Variable conveyor control and industrial validation remained future work as of the paper.",
+      "For a plant comparing options, the distinction is between a successful individual pick and a line that keeps meeting its target under normal variation. The study offers a useful way to frame that question without settling it for production conditions."
+    ],
+    "audio": {
+      "id": "025fb7c7-887b-5547-ad63-59e5ef44502f",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/025fb7c7-887b-5547-ad63-59e5ef44502f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "when-simulated-fog-looked-too-easy-2025-12-04",
@@ -6186,6 +6210,30 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "nasa-studies-the-wait-between-a-remote-operator-and-an-orbiting-robot-1974-12-06",
+    "lang": "en",
+    "title": "NASA Studies the Wait Between a Remote Operator and an Orbiting Robot",
+    "description": "A NASA contractor report estimates communication delays for people directing machines in Earth orbit. Georgia Institute of Technology researchers R. D. Wetherington and J. R. Walsh compare three locations for the operator and the machine. Their study describes communication delays, not the outcome of a mission or a test of how well someone performed a task.",
+    "original": "1974-12-06",
+    "published": "1974-12-06",
+    "source": "https://ntrs.nasa.gov/citations/19750006867",
+    "paragraphs": [
+      "A NASA contractor report estimates communication delays for people directing machines in Earth orbit. Georgia Institute of Technology researchers R. D. Wetherington and J. R. Walsh compare three locations for the operator and the machine. Their study describes communication delays, not the outcome of a mission or a test of how well someone performed a task.",
+      "Two arrangements put the operator on the ground: one connects to a teleoperator in low Earth orbit and the other to one in geosynchronous orbit. The third assumes an operator and a teleoperator both in low Earth orbit. That difference shifts the question from how far the machine is from Earth to where the two ends of the interaction are.",
+      "The report presents time delay profiles and estimates the largest delays it expects in the arrangements studied. A clear image can still arrive too late to show what a remote arm is doing at that instant. If an operator sees the arm moving toward an object, the arm may be farther along by the time the image appears. That example illustrates why timing matters; the report does not measure operator performance.",
+      "Viewpoint is a separate part of the problem. A 1972 NASA contractor study on remote manipulation examined how camera placement affected the operator’s view. A camera angle can clarify what the operator is looking at without answering how long the picture took to arrive. The two reports examine different parts of the same problem: what a person can see and when they can see it.",
+      "The communications study does not provide evidence that one arrangement is best for all work or that a system was put into service. Its contribution is to compare the expected wait rather than assuming remote manipulation will feel the same regardless of where the operator is."
+    ],
+    "audio": {
+      "id": "47541461-c9c1-5066-a38b-bdd9ebe1f156",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/47541461-c9c1-5066-a38b-bdd9ebe1f156.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml"
     }
   },
   {
