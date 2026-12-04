@@ -1,6 +1,29 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "sandvik-splits-its-innovation-prize-between-mine-automation-and-toolpath-software-2026-12-04",
+    "lang": "en",
+    "title": "Sandvik Splits Its Innovation Prize Between Mine Automation and Toolpath Software",
+    "description": "Sandvik named two teams as joint recipients of its 2026 internal innovation prize. AutoMine Aura addresses how automated vehicles perceive space underground. EverPath addresses a different motion problem: how quickly a programmer can see what happens after changing a path for a cutting tool.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.home.sandvik/en/stories/articles/2026/12/turning-engineering-ideas-into-industrial-advances/",
+    "paragraphs": [
+      "Sandvik named two teams as joint recipients of its 2026 internal innovation prize. AutoMine Aura addresses how automated vehicles perceive space underground. EverPath addresses a different motion problem: how quickly a programmer can see what happens after changing a path for a cutting tool.",
+      "Sandvik describes AutoMine Aura as a move from two-dimensional to three-dimensional navigation and perception, using cameras and lidar. An underground vehicle has to deal with the actual space it moves through, not just a line on a flat map. The company reports testing at a customer mine; the award is not independent evidence of performance or safety across other sites.",
+      "EverPath helps programmers create and edit toolpaths. A programmer can see the result of a change without waiting to recalculate the whole job as a separate step, according to Sandvik. The software had already been introduced at IMTS. Sandvik’s aerospace example concerns programming time on a specific job, not a promise about machine cycle time or savings on every part.",
+      "The shared prize brings together two questions about industrial motion. What does a vehicle need to know about the space around it? And how quickly can a human see the result of changing a path before a machine makes the move? The two projects answer different parts of the automation problem."
+    ],
+    "audio": {
+      "id": "47d214e6-00dc-5c51-a347-e0d8225b9641",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/47d214e6-00dc-5c51-a347-e0d8225b9641.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "toshiba-starts-sampling-a-48-v-automotive-motor-gate-driver-2026-12-03",
@@ -2316,6 +2339,28 @@
       "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/d7ef0b13-2a98-f651-dcd2-b67389e288bb.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
       "verified": true
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06",
+    "lang": "en",
+    "title": "A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment",
+    "description": "A study from Kookmin University tested whether vibration measurements can distinguish a misaligned rail from a misaligned drive mechanism in a robot that moves semiconductor wafers. The model performed well in the reported comparison but still missed some rail faults.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://www.ijmerr.com/show-253-1980-1.html",
+    "paragraphs": [
+      "A study from Kookmin University tested whether vibration measurements can distinguish a misaligned rail from a misaligned drive mechanism in a robot that moves semiconductor wafers. The model performed well in the reported comparison but still missed some rail faults.",
+      "The proposed long short-term memory model looked at the sequence of features from the vibration measurements. It averaged 95.6% diagnostic accuracy across three repeats of the training and test comparison. That figure does not tell the whole story. Some rail faults were classified as normal. Looking at the kinds of mistakes matters to a maintenance team deciding whether a reading warrants another inspection.",
+      "The paper also says the test misalignments were severe relative to the range considered normal. It does not establish reliable detection of smaller changes, performance across equipment in a working factory, or effectiveness on robots with more than one axis. Those are distinct questions from whether three recorded conditions can be separated on the machine examined here."
+    ],
+    "audio": {
+      "id": "8f2dddfb-6a74-5b25-ad94-bfff377e5008",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8f2dddfb-6a74-5b25-ad94-bfff377e5008.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
     }
   },
   {

@@ -13,6 +13,26 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment</title>
+<description><![CDATA[<p>Chanwoo Moon of Kookmin University studied whether vibration readings could distinguish rail and ball-screw misalignment on a one-axis semiconductor wafer robot. The proposed long short-term memory classifier averaged 95.6% diagnostic accuracy in the reported tests.</p>
+<p>The study still missed some rail faults and tested severe deviations, so the result does not establish early warning on factory equipment or performance on robots with several axes. The episode explains why detecting an abnormal reading and identifying the component causing it are separate problems.</p>
+<h2>Related listening</h2>
+<ul>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Machine Senses · all episodes</a></li>
+<li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">When Stereo Cameras Turned</a></li>
+</ul>
+<p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06/">Read the Robot Radio article</a></p>
+<p><a href="https://www.ijmerr.com/show-253-1980-1.html">Original source</a></p>]]></description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>249</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06/</link>
+<guid isPermaLink="false">8f2dddfb-6a74-5b25-ad94-bfff377e5008</guid>
+<pubDate>Fri, 06 Dec 2024 12:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/8f2dddfb-6a74-5b25-ad94-bfff377e5008-cover.jpg"/>
+<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8f2dddfb-6a74-5b25-ad94-bfff377e5008.mp3" length="1992245" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Stereo Cameras Turned</title>
 <description>Yanmiao Zhou and Xin Wang reported in Biomimetics on December 4, 2024, that they tested how a pair of motorized stereo cameras could preserve its calibration while changing viewing angles. The Harbin Institute of Technology researchers in Shenzhen compared calculated and independently calibrated rotation and translation at several angles using a fixed checkerboard. Their physical bench experiment separates a wider view from the area where both cameras can estimate depth. It did not test mobile-robot navigation or obstacle avoidance.
 
