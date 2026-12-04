@@ -3975,6 +3975,28 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "georgian-university-staff-try-a-video-call-that-moves-2022-12-06",
+    "lang": "en",
+    "title": "Georgian University Staff Try a Video Call That Moves",
+    "description": "In a study published December 6, 2022 in Frontiers in Robotics and AI, Janika Leoste and colleagues surveyed staff from eight Georgian universities after a workshop in Tallinn, Estonia. Participants took turns speaking through a mobile Double 3 telepresence robot from another classroom and speaking with someone using it.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.976836/full",
+    "paragraphs": [
+      "In a study published December 6, 2022 in Frontiers in Robotics and AI, Janika Leoste and colleagues surveyed staff from eight Georgian universities after a workshop in Tallinn, Estonia. Participants took turns speaking through a mobile Double 3 telepresence robot from another classroom and speaking with someone using it.",
+      "Sixteen of the 22 workshop participants completed the follow-up questionnaire. Respondents saw potential for extending a teacher’s presence, but the study also describes limited time to practice and limited access to equipment at people’s own institutions.",
+      "The researchers asked about perceptions, not academic results. The study did not measure whether mobile telepresence improves grades, attendance or classroom participation. It does show what this group thought was worth trying again, and what might prevent them from doing it."
+    ],
+    "audio": {
+      "id": "634893c9-ca74-5dd1-83cc-b0eae2056d1b",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/634893c9-ca74-5dd1-83cc-b0eae2056d1b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "key": "a-carnegie-mellon-robot-turns-a-box-to-match-its-partners-next-move-2022-12-06",
