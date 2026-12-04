@@ -2481,6 +2481,34 @@
   },
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "what-fanuc-changed-in-its-new-arm-2023-12-04",
+    "lang": "en",
+    "title": "What FANUC Changed in Its New Arm",
+    "description": "FANUC America introduced the M-710iD/50M on December 4, 2023, with a curved arm, a higher rated payload, and more clearance in front of the robot. The Robot Cell explains why the path the whole arm takes can matter as much as the position its wrist can reach.",
+    "original": "2023-12-04",
+    "published": "2023-12-04",
+    "source": "https://www.fanucamerica.com/press-releases/fanuc-america-introduces-new-m-710id-50m-robot",
+    "paragraphs": [
+      "This is Robot Radio. You're listening to The Robot Cell. December 4, 2023.",
+      "A part can be inside an industrial robot's reach and still be hard to get to. Picture a part resting in a fixture just in front of the robot. The wrist needs to approach from the right angle. But as it does, the arm behind it needs room to move past the fixture. It is not enough to know that the robot can reach that point. The question is whether the whole arm can get there without something getting in the way.",
+      "That's one problem Fanuc America is addressing with a new factory arm announced today in Rochester Hills, Michigan. It's the M seven ten I D, slash fifty M. Fanuc says it's the first update to this robot series in 17 years. The headline number is a rise in rated payload, from 45 to 50 kilograms. But the part worth looking at is the shape of the arm itself.",
+      "Fanuc has curved the arm around its second joint. The company says that gives the robot better access in front and helps it clear parts and fixtures. This is a change to the shape of the machine, not simply a change to how far its wrist can travel. Think of the difference between putting your hand on a tabletop and reaching the same spot with a box in the way. Your hand ends up at the same place, but your elbow may have to take a completely different route. In a workcell, the robot, the workpiece and the equipment around it all have to fit the move.",
+      "A second change is easier to miss: Fanuc says the wrist can handle higher loads. That doesn't mean a fifty-kilogram part is the right job for every setup. The wrist doesn't carry just the part. It also carries whatever is fitted to it to hold or work on that part. And a load that sits close to the wrist is not the same as one that sticks out. Think about holding a weight against your chest and then holding the same weight at arm's length. For someone planning a cell, that distinction can matter as much as the number on the first page of a brochure.",
+      "Fanuc says the new model has a reach of 2.6 meters, rounded. That is useful when you are sizing a workcell, but it cannot tell you whether a given approach is clear. Consider loading a part into a machine. An open door can make the inside reachable, yet the machine housing and the fixture still leave a particular opening to work through. For a transfer job, the concern may be making it past something on the way out, not just getting in. Those are examples of why the new arm geometry matters. Fanuc's announcement isn't a report that the robot has done either job in a customer's factory.",
+      "The company also reports a 20 percent improvement in rigidity and lists an IP67 rating for the entire arm. Rigidity describes how much the structure resists bending or deflecting under load. A stiffer structure can matter when the tool needs to hold its position under load, but Fanuc's number doesn't tell us how closely a tool will track a path with any particular payload and fixture. And the enclosure rating addresses dust and water protection. It doesn't answer how the complete cell protects people or what the result will be in a particular environment.",
+      "Fanuc points to assembly, material handling and welding as intended uses. Each puts the robot in a different relationship with the work in front of it. In welding, for example, the tool's angle relative to the seam can narrow its options, even if the seam itself is easy to reach. In palletizing, the objects already in place can change the clear space around the tool. The point of the curved arm is to give designers another option where clearance at the front of the robot matters.",
+      "This announcement tells us what changed on the robot and where Fanuc expects it to make a difference. It doesn't tell us which existing workcells can use it unchanged, or whether any particular setup will run faster. The useful question for those cells is specific: with the real part, the real tooling and the fixture in place, can the robot approach, work and pull away in the space it actually has?"
+    ],
+    "audio": {
+      "id": "8e5d7350-34b6-56d5-a02f-6465254c185b",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8e5d7350-34b6-56d5-a02f-6465254c185b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "when-a-room-would-not-hold-still-2023-12-03",
@@ -4418,6 +4446,38 @@
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml",
       "verified": true,
       "id": "bedbc244-1106-0269-cb25-76999aed3bac"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "a-moon-rehearsal-in-a-rock-yard-2017-12-04",
+    "lang": "en",
+    "title": "A Moon Rehearsal in a Rock Yard",
+    "description": "NASA’s December 4, 2017 workshop abstract describes a rover that was driven remotely through an outdoor rock yard at Johnson Space Center. Planetary Rovers looks at what the 2015 Resource Prospector testbed could establish about operating the rover and fitting its instruments together, and what still had to be tested before a trip to the Moon.",
+    "original": "2017-12-04",
+    "published": "2017-12-04",
+    "source": "https://ntrs.nasa.gov/citations/20170012168",
+    "paragraphs": [
+      "This is Robot Radio. Planetary Rovers. December 4, 2017.",
+      "One of the instruments on NASA’s lunar rover prototype was there to take up space. It stood in for a detector that the mission would need, but it was not built to take readings in the field test. Another instrument on the same vehicle was meant to work. That is not a contradiction. It tells you which parts of the proposed mission the engineers were trying to learn about by building an Earth rover, and which questions still had to wait. The original NASA workshop report is dated December 4, 2017.",
+      "NASA calls the broader project Resource Prospector. The team is interested in materials that might be found around the Moon’s poles, particularly in places that remain in shadow. Water is one example of the kind of material the mission would look for. The proposed rover would use different measurements to learn about the surface and what lies below it. That is the reason to carry a set of instruments, rather than assuming that anything interesting beneath the soil can be identified from a picture of the ground. The workshop description says what the team wants to investigate, not what it has found on the Moon.",
+      "To investigate a mission before there is a flight vehicle, the team built an Earth testbed in 2015. They called it RP15. Howard Cannon’s workshop abstract says the rover carried science instruments and a drill, and that it was driven in an outdoor rock yard at Johnson Space Center from a remote operations center. Cannon reports that the test met its objectives. The word test is doing important work there. The rover made a trip across terrain made to represent some of the problems it might encounter, with the operators working from somewhere other than beside the vehicle. It did not complete a lunar mission.",
+      "The earlier project paper helps explain why those boundaries were deliberate. The team had two parallel jobs. One was to keep working out what the hardware and interfaces for a possible flight would need. The other was to get a terrestrial prototype far enough along to exercise important parts of the mission together. The plan for the prototype put limits on cost and time. If an item had to be represented without working, the vehicle could still show whether the team had made room for it and for the other equipment that had to fit nearby.",
+      "That is why the paper distinguishes a neutron spectrometer stand-in from a working near-infrared instrument. The stand-in represented the space needed for the detector. It could not deliver a neutron reading. The infrared instrument was meant to take measurements of the local soil and let the project exercise part of its scientific work. So there were different meanings of having a detector on board. With one, the test could ask about physical integration. With the other, it could also ask about taking a measurement with a rover. The presence of the two at once should not be mistaken for two independent streams of science data from that trial.",
+      "The report makes a similar distinction about working in the dark. The team wanted to understand the difficulty of a location where the vehicle would have to rely on its own lighting. It considered working outside at night or in a darkened indoor space. Those are proposals from the earlier paper, not a claim that Cannon’s workshop abstract proves either specific trial happened. Each setting could help isolate a question about what the rover could see. Neither would turn an Earth facility into a permanently shadowed region of the Moon.",
+      "The physical testbed also lets the engineers think about the rover and its science instruments as one machine. A slope matters if you’re driving across it. It can matter again, in another way, when the vehicle is stopped and examining ground. The earlier paper describes sideways force on the drill as one concern and discusses how the suspension would have to handle shifting loads. That is a different question from whether the vehicle can move from one place to another. It is also a reason to test the hardware together: problems can appear at the point where a parked rover has to support a working instrument.",
+      "Earth gravity limits what the team can conclude from that kind of rehearsal. The earlier paper treats lower-gravity testing as a possible next step and separates it from the 2015 scope. A working setup in the rock yard can give engineers something to observe and compare. It cannot, by itself, show how the same rover will behave under lunar gravity. The strength of the ground trial is that it joins some of the pieces that would someday have to work together. Its limit is that it joins them in a place with different conditions.",
+      "The software provides another example of retaining one useful part without claiming the whole design is the same. Cannon says the rover software drew on a framework used for a previous spacecraft built to study the Moon’s environment. The shared framework gave the rover project a starting point. Driving a vehicle over terrain and coordinating work with instruments are new responsibilities for the rover team. Reusing a foundation isn’t the same as taking an orbiting spacecraft’s job and handing it unchanged to a machine on wheels. The workshop report presents the framework as something the team intends to carry forward, not as proof that a rover has already flown.",
+      "The schedule is another place to keep the two papers straight. The 2015 report describes one target date for a possible launch. The workshop abstract dated two years later gives 2022 as the plan at that time. These are plans recorded at different stages, not two launch dates for the same vehicle. NASA Ames manages the project. Johnson and Ames are working on the rover, and Kennedy is responsible for the drilling system and science payload. The rock yard outing shows some of those efforts meeting at one prototype.",
+      "The point of RP15 is not that every planned detail was put to the test. It is that the project could use a physical machine to ask several different questions before committing to the one it would send. Could people work with the rover at a distance? How do a vehicle and a set of instruments fit together? Which instrument can return a reading, and which one is only standing in? By this December report, NASA has a real Earth rehearsal to discuss. The trip on the Moon, and the answer to what’s in those shadowed places, remain ahead.",
+      "For Planetary Rovers, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "71bce91b-be8b-5789-bb9e-44329010c35d",
+      "url": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/71bce91b-be8b-5789-bb9e-44329010c35d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
     }
   },
   {
