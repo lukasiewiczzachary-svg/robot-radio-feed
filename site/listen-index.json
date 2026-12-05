@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Florida Atlantic University Receives $500,000 for Robotics Workforce Training",
+    "description": "Florida Atlantic University's College of Engineering and Computer Science announced a $500,000 National Science Foundation grant for a four-year research and training initiative related to AI and robotics, led by Xiangnan Zhong.",
+    "date": "2026-12-05T21:40:29.389Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9fc4bd0-f911-5f35-9983-7923be4494a6.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 265,
+    "guid": "f9fc4bd0-f911-5f35-9983-7923be4494a6"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Scranton Students Take Two First Places at Regional Engineering Conference",
+    "description": "The University of Scranton reported that its teams won Mini Pupper and MicroMouse at the IEEE Regions 1 and 2 Student Activities Conference held March 21. The university also reports an individual third-place finish in Brown Bag.",
+    "date": "2026-12-05T21:40:29.389Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb7e8e93-9021-50ef-8c62-5446bd7e4697.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 266,
+    "guid": "cb7e8e93-9021-50ef-8c62-5446bd7e4697"
+  },
+  {
+    "lang": "en",
+    "show": "cornell-robotics-desk",
+    "show_name": "Cornell Robotics Desk",
+    "title": "Cornell Launches Center for Agricultural Robotics and Intelligence",
+    "description": "Cornell University reported the launch of its Center for Agricultural Robotics and Intelligence, following a November 19 ceremony. Co-led by Yu Jiang and Hadas Kress-Gazit, the initiative brings together robotics, agriculture, collaboration with industry and workforce education for specialty crops.",
+    "date": "2026-12-05T21:40:29.389Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb786119-5512-5b09-ad56-0c3cd7213f15.mp3",
+    "feed": "/robot-radio-feed/shows/cornell-robotics-desk/feed.xml",
+    "duration": 265,
+    "guid": "bb786119-5512-5b09-ad56-0c3cd7213f15"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "FORT Robotics Reports $20 Million in New Funding Commitments",
+    "description": "FORT Robotics announced approximately $20 million in additional commitments. The company describes an approximately $10 million financing led by Tiger Global with participation from Mark Cuban Companies, expected to close that week, and a further $10 million Tiger Global commitment tied to its proposed business combination.",
+    "date": "2026-12-05T21:40:29.389Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a334e408-1961-5842-a882-2c5002a1163e.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 266,
+    "guid": "a334e408-1961-5842-a882-2c5002a1163e"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Northland Adds a Second Mechatronics Education Offering",
+    "description": "Northland Community & Technical College announced that its mechatronics program will expand in spring 2027 while retaining its existing offering. The college identifies a 60-credit associate degree and a 45-credit diploma among the education options.",
+    "date": "2026-12-05T21:40:29.389Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0be2e5bd-28e5-524d-a59a-a2a7458c0ef4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 266,
+    "guid": "0be2e5bd-28e5-524d-a59a-a2a7458c0ef4"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "KIDZ AI Reports $1.9 Million in Financing for Educational Robotics Plans",

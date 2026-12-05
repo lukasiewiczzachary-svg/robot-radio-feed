@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "florida-atlantic-university-receives-500-000-for-robotics-workforce-training-2026-10-22",
+    "lang": "en",
+    "title": "Florida Atlantic University Receives $500,000 for Robotics Workforce Training",
+    "description": "Florida Atlantic University's College of Engineering and Computer Science announced a $500,000 National Science Foundation grant for a four-year research and training initiative related to AI and robotics, led by Xiangnan Zhong.",
+    "original": "2026-10-22",
+    "published": "2026-10-22",
+    "source": "https://www.fau.edu/news/2026/nsf-ai-robotics-workforce-grant/index.php",
+    "paragraphs": [
+      "Florida Atlantic University's College of Engineering and Computer Science announced a $500,000 National Science Foundation grant for a four-year research and training initiative related to AI and robotics, led by Xiangnan Zhong.",
+      "The award supports future educational work; it is not evidence of completed research, employment outcomes or technology deployment."
+    ],
+    "audio": {
+      "id": "f9fc4bd0-f911-5f35-9983-7923be4494a6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9fc4bd0-f911-5f35-9983-7923be4494a6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "scranton-students-take-two-first-places-at-regional-engineering-conference-2026-04-15",
+    "lang": "en",
+    "title": "Scranton Students Take Two First Places at Regional Engineering Conference",
+    "description": "The University of Scranton reported that its teams won Mini Pupper and MicroMouse at the IEEE Regions 1 and 2 Student Activities Conference held March 21. The university also reports an individual third-place finish in Brown Bag.",
+    "original": "2026-04-15",
+    "published": "2026-04-15",
+    "source": "https://news.scranton.edu/articles/2026/04/news-ieee-rice-champs.shtml",
+    "paragraphs": [
+      "The University of Scranton reported that its teams won Mini Pupper and MicroMouse at the IEEE Regions 1 and 2 Student Activities Conference held March 21. The university also reports an individual third-place finish in Brown Bag.",
+      "These are awards within particular educational competition categories, not evidence of general robot performance or an overall institutional ranking."
+    ],
+    "audio": {
+      "id": "cb7e8e93-9021-50ef-8c62-5446bd7e4697",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb7e8e93-9021-50ef-8c62-5446bd7e4697.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "cornell-robotics-desk",
+    "show_name": "Cornell Robotics Desk",
+    "key": "cornell-launches-center-for-agricultural-robotics-and-intelligence-2026-11-23",
+    "lang": "en",
+    "title": "Cornell Launches Center for Agricultural Robotics and Intelligence",
+    "description": "Cornell University reported the launch of its Center for Agricultural Robotics and Intelligence, following a November 19 ceremony. Co-led by Yu Jiang and Hadas Kress-Gazit, the initiative brings together robotics, agriculture, collaboration with industry and workforce education for specialty crops.",
+    "original": "2026-11-23",
+    "published": "2026-11-23",
+    "source": "https://news.cornell.edu/stories/2026/11/new-cornell-center-farms-out-robots",
+    "paragraphs": [
+      "Cornell University reported the launch of its Center for Agricultural Robotics and Intelligence, following a November 19 ceremony. Co-led by Yu Jiang and Hadas Kress-Gazit, the initiative brings together robotics, agriculture, collaboration with industry and workforce education for specialty crops.",
+      "The announcement describes institutional and research goals, not evidence of commercial deployment or measured economic outcomes."
+    ],
+    "audio": {
+      "id": "bb786119-5512-5b09-ad56-0c3cd7213f15",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb786119-5512-5b09-ad56-0c3cd7213f15.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/cornell-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "fort-robotics-reports-20-million-in-new-funding-commitments-2026-10-22",
+    "lang": "en",
+    "title": "FORT Robotics Reports $20 Million in New Funding Commitments",
+    "description": "FORT Robotics announced approximately $20 million in additional commitments. The company describes an approximately $10 million financing led by Tiger Global with participation from Mark Cuban Companies, expected to close that week, and a further $10 million Tiger Global commitment tied to its proposed business combination.",
+    "original": "2026-10-22",
+    "published": "2026-10-22",
+    "source": "https://www.fortrobotics.com/news/fort-robotics-secures-approximately-20-million-in-additional-funding-led-by-tiger-global-and-mark-cuban-companies",
+    "paragraphs": [
+      "FORT Robotics announced approximately $20 million in additional commitments. The company describes an approximately $10 million financing led by Tiger Global with participation from Mark Cuban Companies, expected to close that week, and a further $10 million Tiger Global commitment tied to its proposed business combination.",
+      "These are commitments announced by the issuer, not confirmation that the full amount has been received or that the proposed combination has closed."
+    ],
+    "audio": {
+      "id": "a334e408-1961-5842-a882-2c5002a1163e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a334e408-1961-5842-a882-2c5002a1163e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "northland-adds-a-second-mechatronics-education-offering-2026-11-30",
+    "lang": "en",
+    "title": "Northland Adds a Second Mechatronics Education Offering",
+    "description": "Northland Community & Technical College announced that its mechatronics program will expand in spring 2027 while retaining its existing offering. The college identifies a 60-credit associate degree and a 45-credit diploma among the education options.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.northlandcollege.edu/today/news/northland-community-and-technical-college-expands-mechatronics-program-to-aerospace-site-in-thief-river-falls-beginning-spring-2027/",
+    "paragraphs": [
+      "Northland Community & Technical College announced that its mechatronics program will expand in spring 2027 while retaining its existing offering. The college identifies a 60-credit associate degree and a 45-credit diploma among the education options.",
+      "The announcement concerns planned access to workforce education in robotics and automation, not actual enrollment, completion or job-placement results."
+    ],
+    "audio": {
+      "id": "0be2e5bd-28e5-524d-a59a-a2a7458c0ef4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0be2e5bd-28e5-524d-a59a-a2a7458c0ef4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "kidz-ai-reports-1-9-million-in-financing-for-educational-robotics-plans-2026-09-18",

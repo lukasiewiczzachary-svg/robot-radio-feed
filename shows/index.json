@@ -3273,6 +3273,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/a334e408-1961-5842-a882-2c5002a1163e.mp3",
+     "audio_bytes": 2128918,
+     "audio_sha256": "98a11306e1f1fedc2e266fafde180133dc635fd72dd7be0a1dec2af754e33e7f",
+     "event_id": "robotics-capital-fort-robotics-reports-20-million-in-new-funding-commitments-2026-10-22",
+     "guid": "a334e408-1961-5842-a882-2c5002a1163e",
+     "locale": "en-us",
+     "source_ids": [
+      "2c52f4e0ea63b8dec8208f9f51eb9e059a7051063064b442e2c44426d01551e2"
+     ],
+     "source_url": "https://www.fortrobotics.com/news/fort-robotics-secures-approximately-20-million-in-additional-funding-led-by-tiger-global-and-mark-cuban-companies"
+    },
+    {
      "audio": "audio/30be1c40-819d-511b-8cf1-82c309922c08.mp3",
      "audio_bytes": 2154622,
      "audio_sha256": "e8d99e3597a423be6d737972020c81c0b87e3794b71ca8b2ab49ac4a7e0a7e0f",
@@ -4754,6 +4766,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f9fc4bd0-f911-5f35-9983-7923be4494a6.mp3",
+     "audio_bytes": 2117842,
+     "audio_sha256": "2f38e78e4fcb29243b86e8a0f17f987dfa90368bc98ba2c19cf999d098359aab",
+     "event_id": "the-human-shift-florida-atlantic-university-receives-500-000-for-robotics-workforce-training-2026-10-22",
+     "guid": "f9fc4bd0-f911-5f35-9983-7923be4494a6",
+     "locale": "en-us",
+     "source_ids": [
+      "d327394f88c11343a36f0a7e2a1fb9f88141550b3726b7fa1c1f0494d8392c2a"
+     ],
+     "source_url": "https://www.fau.edu/news/2026/nsf-ai-robotics-workforce-grant/index.php"
+    },
+    {
+     "audio": "audio/cb7e8e93-9021-50ef-8c62-5446bd7e4697.mp3",
+     "audio_bytes": 2128918,
+     "audio_sha256": "cd5e92bb38c767005886a1e19eca0418657650cfd0b7af2b854d00d385e6457a",
+     "event_id": "the-human-shift-scranton-students-take-two-first-places-at-regional-engineering-conference-2026-04-15",
+     "guid": "cb7e8e93-9021-50ef-8c62-5446bd7e4697",
+     "locale": "en-us",
+     "source_ids": [
+      "d24697d5ccca45067ab87fe41e7b77c0e6cf84667f6add1d94565454a1142382"
+     ],
+     "source_url": "https://news.scranton.edu/articles/2026/04/news-ieee-rice-champs.shtml"
+    },
+    {
+     "audio": "audio/0be2e5bd-28e5-524d-a59a-a2a7458c0ef4.mp3",
+     "audio_bytes": 2127246,
+     "audio_sha256": "d40d07ba6d51c889600a3769365442f996bddf9ab58f4959a6fb57f99b383b91",
+     "event_id": "the-human-shift-northland-adds-a-second-mechatronics-education-offering-2026-11-30",
+     "guid": "0be2e5bd-28e5-524d-a59a-a2a7458c0ef4",
+     "locale": "en-us",
+     "source_ids": [
+      "df5b31233b78d7d7e72d4b049732300cb522865376c113e5299fc97342ed12a0"
+     ],
+     "source_url": "https://www.northlandcollege.edu/today/news/northland-community-and-technical-college-expands-mechatronics-program-to-aerospace-site-in-thief-river-falls-beginning-spring-2027/"
+    },
     {
      "audio": "audio/fca7151e-cd0d-51c8-b1b7-06024ff09a35.mp3",
      "audio_bytes": 2157548,
@@ -7317,6 +7365,18 @@
    "feed": "shows/cornell-robotics-desk/feed.xml",
    "title": "Cornell Robotics Desk",
    "items": [
+    {
+     "audio": "audio/bb786119-5512-5b09-ad56-0c3cd7213f15.mp3",
+     "audio_bytes": 2118887,
+     "audio_sha256": "ca6509ab8feb4a785aae4c8f18aac21060fb53cba02acfd376df5de442934679",
+     "event_id": "cornell-robotics-desk-cornell-launches-center-for-agricultural-robotics-and-intelligence-2026-11-23",
+     "guid": "bb786119-5512-5b09-ad56-0c3cd7213f15",
+     "locale": "en-us",
+     "source_ids": [
+      "9cf01a143fbba03500170457ee11c9e72393a83c18b25d69a680ad5d8bdea40c"
+     ],
+     "source_url": "https://news.cornell.edu/stories/2026/11/new-cornell-center-farms-out-robots"
+    },
     {
      "audio": "audio/1f28880d-fe1f-512b-b9cd-a7a30379c593.mp3",
      "audio_bytes": 2324105,
