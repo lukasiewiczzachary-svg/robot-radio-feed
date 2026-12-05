@@ -136,5 +136,32 @@ Original source: https://patents.google.com/patent/US3509583A/en</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/3ec73c06-51a3-0141-c255-ecac265c251c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3" length="2036967" type="audio/mpeg"/>
 </item>
+<item>
+<title>IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid</title>
+<description>December 6, 1988 | Robot Grippers
+
+The United States Patent Office granted US4789295A, *Article Manipulator for Robot*, to inventors Raymond J. Boucher Jr. and Jack E. Inscoe, assigned to International Business Machines Corporation. Its subject is an industrial robot attachment for handling rectangular cartons, including those with removable covers.
+
+The inventors identify a practical limitation of top-gripping systems: a loose lid may not provide a reliable grip on the carton containing components. Their proposed attachment combines side vacuum contact with lifting members underneath the carton, with position sensing to inform its controller. The patent describes transferring goods between positions and proposes palletizing and depalletizing applications. It separates the act of engaging the carton from supporting it during transport.
+
+The grant documents the invention, not commercial use, installation counts, performance improvements, or universal handling capability. The application was filed September 16, 1986, following an earlier abandoned application filed February 26, 1985.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/
+
+Original source: https://patentimages.storage.googleapis.com/cd/5e/5f/e5a87ee9bd31cb/US4789295.pdf
+
+Related on Robot Radio:
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• How a Machine Lined Up a Shirt Cuff: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/how-a-machine-lined-up-a-shirt-cuff-1979-12-04/
+• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>294</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</link>
+<guid isPermaLink="false">5d106f9f-c0ea-50db-850d-a4f28d14a3fe</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/5d106f9f-c0ea-50db-850d-a4f28d14a3fe-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3" length="2350645" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

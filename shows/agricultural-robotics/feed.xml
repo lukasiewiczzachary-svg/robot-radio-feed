@@ -443,5 +443,32 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/728a5795-167d-5ee1-867f-ea9261523c4c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/728a5795-167d-5ee1-867f-ea9261523c4c.mp3" length="2057865" type="audio/mpeg"/>
 </item>
+<item>
+<title>One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype</title>
+<description>December 6, 2022 | Agricultural Robotics
+
+Researchers Giuseppe Quaglia, Luigi Tagliavini, Giovanni Colucci, Ardit Vorfi, Andrea Botta and Lorenzo Baglieri at Politecnico di Torino described an interchangeable tool for grape sampling and harvesting. Using the Agri.Q agricultural rover and its commercial Kinova arm, they investigated how an optional attachment could extend the robot&#x27;s capabilities without replacing its ordinary gripper.
+
+The authors reported 100 percent success in preliminary trials in a structured, controlled environment, with the robot operating in teleoperated mode and the stem&#x27;s pose treated as known. Trials were considered successful when the sample was detached and retained through placement. The tests also identified limitations in the passive tool-to-gripper interface. Automatic mounting and use, and full-system precision, repeatability, resolution and efficiency, remained subjects for future research rather than established capabilities.
+
+[Original study in Robotics](https://doi.org/10.3390/robotics11060145).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/
+
+Original source: https://doi.org/10.3390/robotics11060145
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics
+• A Robot Arm Gives Tomato Inspectors a Closer Look: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-arm-gives-tomato-inspectors-a-closer-look-2025-12-05/
+• How a Robot Planned to Pick Tea: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/how-a-robot-planned-to-pick-tea-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>321</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/</link>
+<guid isPermaLink="false">8b38f1d1-a02f-5ddb-a391-5a46c08594f1</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/8b38f1d1-a02f-5ddb-a391-5a46c08594f1-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b38f1d1-a02f-5ddb-a391-5a46c08594f1.mp3" length="2565476" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

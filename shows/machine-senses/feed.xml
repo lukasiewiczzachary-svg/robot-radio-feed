@@ -588,5 +588,30 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/a5403159-c348-55d3-b6ec-c6a24bf315aa-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3" length="1987438" type="audio/mpeg"/>
 </item>
+<item>
+<title>Ten Optical Sensors Show Where a Robot Finger Presses</title>
+<description>Olivia Leslie, David Córdova Bulens and Stephen J. Redmond of University College Dublin reported a thumb-sized optical fingertip in *Sensors* on December 5, 2023. Ten individual sensing points estimated local forces and movements in three directions. By combining the measurements, the prototype could also estimate the overall force and twisting load on the fingertip.
+
+Each sensing point used infrared emitters, a reflector and a light-angle detector. Deforming the flexible material changed the light reaching that detector. The researchers fit the 12 mm package to a commercial OnRobot RG2 gripper without redesigning the gripper itself. In one demonstration, all ten points touched a rectangular box; fewer made full contact with a roll of paper towels held off-center. Tapping the box produced a visible disturbance in the readings, and one sensing channel was noisier than the others.
+
+The prototype logged these measurements in real time. The demonstration did not establish that a robot could use them to recover a slipping grasp or handle a wider range of objects without further tests.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/
+
+Original source: https://www.mdpi.com/1424-8220/23/24/9640
+
+Related on Robot Radio:
+• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
+• When Contact Had Three Directions: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-contact-had-three-directions-2023-11-30/
+• A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>246</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/</link>
+<guid isPermaLink="false">89ec9ae3-2876-5541-80c9-327162e2269c</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/89ec9ae3-2876-5541-80c9-327162e2269c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3" length="1967167" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

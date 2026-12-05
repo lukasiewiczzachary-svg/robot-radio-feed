@@ -105,5 +105,32 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cdb76ddf-cdc9-5524-a6f3-806ff93c875c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3" length="2227138" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Review Asks What Surgical Robots Must Prove Beyond Precision</title>
+<description>December 4, 2026 | The Robotic OR
+
+Jack Ng Kok Wah of Multimedia University in Cyberjaya, Malaysia, published a narrative review online in the *Journal of Robotic Surgery* examining artificial intelligence and robotic assistance in orthopaedics. It considers applications in joint replacement, spine, foot and ankle surgery, alongside digital models, sensing and rehabilitation technologies.
+
+The review distinguishes possible technical gains from demonstrated patient outcomes. It calls for comparable clinical evidence, consistent measures of recovery and complications, evaluation of economic value, and continued surgeon involvement. The author also acknowledges that the selected literature varies in quality and that the paper lacks a systematic search and quantitative synthesis. No new dataset was analysed or generated. The review does not establish autonomous surgical deployment, improved clinical outcomes, or treatment recommendations. The journal issue is dated 2027; the original online publication is December 4, 2026.
+
+[Original review in Journal of Robotic Surgery](https://link.springer.com/article/10.1007/s11701-026-04256-x).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/
+
+Original source: https://link.springer.com/article/10.1007/s11701-026-04256-x
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
+• When a Study Measured Posture at a Surgical Console: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-a-study-measured-posture-at-a-surgical-console-2024-12-03/
+• When Sysmex Announced Japan’s hinotori Rollout: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>311</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/</link>
+<guid isPermaLink="false">6e676b95-80bf-5482-a982-ab2d2577904a</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/6e676b95-80bf-5482-a982-ab2d2577904a-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6e676b95-80bf-5482-a982-ab2d2577904a.mp3" length="2491915" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

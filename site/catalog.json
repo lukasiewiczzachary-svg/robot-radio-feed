@@ -1,6 +1,120 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04",
+    "lang": "en",
+    "title": "A Review Asks What Surgical Robots Must Prove Beyond Precision",
+    "description": "December 4, 2026 | The Robotic OR",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://link.springer.com/article/10.1007/s11701-026-04256-x",
+    "paragraphs": [
+      "December 4, 2026 | The Robotic OR",
+      "Jack Ng Kok Wah of Multimedia University in Cyberjaya, Malaysia, published a narrative review online in the *Journal of Robotic Surgery* examining artificial intelligence and robotic assistance in orthopaedics. It considers applications in joint replacement, spine, foot and ankle surgery, alongside digital models, sensing and rehabilitation technologies.",
+      "The review distinguishes possible technical gains from demonstrated patient outcomes. It calls for comparable clinical evidence, consistent measures of recovery and complications, evaluation of economic value, and continued surgeon involvement. The author also acknowledges that the selected literature varies in quality and that the paper lacks a systematic search and quantitative synthesis. No new dataset was analysed or generated. The review does not establish autonomous surgical deployment, improved clinical outcomes, or treatment recommendations. The journal issue is dated 2027; the original online publication is December 4, 2026.",
+      "[Original review in Journal of Robotic Surgery](https://link.springer.com/article/10.1007/s11701-026-04256-x)."
+    ],
+    "audio": {
+      "id": "6e676b95-80bf-5482-a982-ab2d2577904a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6e676b95-80bf-5482-a982-ab2d2577904a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05",
+    "lang": "en",
+    "title": "Ten Optical Sensors Show Where a Robot Finger Presses",
+    "description": "Olivia Leslie, David Córdova Bulens and Stephen J. Redmond of University College Dublin reported a thumb-sized optical fingertip in *Sensors* on December 5, 2023. Ten individual sensing points estimated local forces and movements in three directions. By combining the measurements, the prototype could also estimate the overall force and twisting load on the fingertip.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.mdpi.com/1424-8220/23/24/9640",
+    "paragraphs": [
+      "Olivia Leslie, David Córdova Bulens and Stephen J. Redmond of University College Dublin reported a thumb-sized optical fingertip in *Sensors* on December 5, 2023. Ten individual sensing points estimated local forces and movements in three directions. By combining the measurements, the prototype could also estimate the overall force and twisting load on the fingertip.",
+      "Each sensing point used infrared emitters, a reflector and a light-angle detector. Deforming the flexible material changed the light reaching that detector. The researchers fit the 12 mm package to a commercial OnRobot RG2 gripper without redesigning the gripper itself. In one demonstration, all ten points touched a rectangular box; fewer made full contact with a roll of paper towels held off-center. Tapping the box produced a visible disturbance in the readings, and one sensing channel was noisier than the others.",
+      "The prototype logged these measurements in real time. The demonstration did not establish that a robot could use them to recover a slipping grasp or handle a wider range of objects without further tests."
+    ],
+    "audio": {
+      "id": "89ec9ae3-2876-5541-80c9-327162e2269c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "millersville-plans-to-expand-robotics-training-with-a-100-000-grant-2026-12-04",
+    "lang": "en",
+    "title": "Millersville Plans to Expand Robotics Training With a $100,000 Grant",
+    "description": "December 4, 2026 | The Human Shift",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://blogs.millersville.edu/news/2026/12/04/100k-grant-will-expand-robotic-worx/",
+    "paragraphs": [
+      "December 4, 2026 | The Human Shift",
+      "Millersville University reported receiving $100,000 through Pennsylvania's Manufacturing PA Training-to-Career Grant Program to expand Robotic WorX, its partnership with Precision Cobotics, LLC. The existing initiative connects middle school, high school and undergraduate students with hands-on manufacturing and automation experience.",
+      "The university reports more than 25 manufacturing partners, nearly 4,000 engagements and more than 250 workforce outcomes across internships, job shadows, full-time placements and registered apprenticeships. These are grouped historical program figures, not unique student counts or exclusively permanent jobs. Plans for the funding include greater training capacity, physical AI education and a stronger pre-apprenticeship pathway. The December 4 publication reports the grant; it does not establish the precise award date or achieved future outcomes.",
+      "[Original Millersville News report](https://blogs.millersville.edu/news/2026/12/04/100k-grant-will-expand-robotic-worx/)."
+    ],
+    "audio": {
+      "id": "23cd85b4-2aae-5d2c-8825-37c18c34e93d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/23cd85b4-2aae-5d2c-8825-37c18c34e93d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06",
+    "lang": "en",
+    "title": "IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid",
+    "description": "December 6, 1988 | Robot Grippers",
+    "original": "1988-12-06",
+    "published": "1988-12-06",
+    "source": "https://patentimages.storage.googleapis.com/cd/5e/5f/e5a87ee9bd31cb/US4789295.pdf",
+    "paragraphs": [
+      "December 6, 1988 | Robot Grippers",
+      "The United States Patent Office granted US4789295A, *Article Manipulator for Robot*, to inventors Raymond J. Boucher Jr. and Jack E. Inscoe, assigned to International Business Machines Corporation. Its subject is an industrial robot attachment for handling rectangular cartons, including those with removable covers.",
+      "The inventors identify a practical limitation of top-gripping systems: a loose lid may not provide a reliable grip on the carton containing components. Their proposed attachment combines side vacuum contact with lifting members underneath the carton, with position sensing to inform its controller. The patent describes transferring goods between positions and proposes palletizing and depalletizing applications. It separates the act of engaging the carton from supporting it during transport.",
+      "The grant documents the invention, not commercial use, installation counts, performance improvements, or universal handling capability. The application was filed September 16, 1986, following an earlier abandoned application filed February 26, 1985."
+    ],
+    "audio": {
+      "id": "5d106f9f-c0ea-50db-850d-a4f28d14a3fe",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06",
+    "lang": "en",
+    "title": "One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype",
+    "description": "December 6, 2022 | Agricultural Robotics",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://doi.org/10.3390/robotics11060145",
+    "paragraphs": [
+      "December 6, 2022 | Agricultural Robotics",
+      "Researchers Giuseppe Quaglia, Luigi Tagliavini, Giovanni Colucci, Ardit Vorfi, Andrea Botta and Lorenzo Baglieri at Politecnico di Torino described an interchangeable tool for grape sampling and harvesting. Using the Agri.Q agricultural rover and its commercial Kinova arm, they investigated how an optional attachment could extend the robot's capabilities without replacing its ordinary gripper.",
+      "The authors reported 100 percent success in preliminary trials in a structured, controlled environment, with the robot operating in teleoperated mode and the stem's pose treated as known. Trials were considered successful when the sample was detached and retained through placement. The tests also identified limitations in the passive tool-to-gripper interface. Automatic mounting and use, and full-system precision, repeatability, resolution and efficiency, remained subjects for future research rather than established capabilities.",
+      "[Original study in Robotics](https://doi.org/10.3390/robotics11060145)."
+    ],
+    "audio": {
+      "id": "8b38f1d1-a02f-5ddb-a391-5a46c08594f1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b38f1d1-a02f-5ddb-a391-5a46c08594f1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "flexoo-secures-2-4-million-to-develop-robotic-touch-sensing-2026-12-04",

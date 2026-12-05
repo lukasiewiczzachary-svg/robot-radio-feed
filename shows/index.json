@@ -63,6 +63,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/8b38f1d1-a02f-5ddb-a391-5a46c08594f1.mp3",
+     "audio_bytes": 2565476,
+     "audio_sha256": "f3649ccfd21949aec6cdb988ec8cf25eb4f2b5ff4e177ce7602de0fce6e9384a",
+     "event_id": "agricultural-robotics-one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06",
+     "guid": "8b38f1d1-a02f-5ddb-a391-5a46c08594f1",
+     "locale": "en-us",
+     "source_ids": [
+      "a7bdc29aa6b31de5013122c9b89daa0ae49e991e04f02c41970c6f9eab79a3b4"
+     ],
+     "source_url": "https://doi.org/10.3390/robotics11060145"
+    },
+    {
      "audio": "audio/728a5795-167d-5ee1-867f-ea9261523c4c.mp3",
      "audio_bytes": 2057865,
      "audio_sha256": "bc84d7e2b4f6a97c70533fc0f9c210d17e6e118969bbae8c93d188aa955737af",
@@ -1022,6 +1034,18 @@
   "machine-senses": {
    "feed": "shows/machine-senses/feed.xml",
    "items": [
+    {
+     "audio": "audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3",
+     "audio_bytes": 1967167,
+     "audio_sha256": "9b265be89d0e4ccf7a6f05f6a45bd223d81f63c3a31559c0e78d5a03f10ea0dc",
+     "event_id": "machine-senses-ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05",
+     "guid": "89ec9ae3-2876-5541-80c9-327162e2269c",
+     "locale": "en-us",
+     "source_ids": [
+      "8e4d4bbbb2f07d491cab48a64cfa18d772a997940fe632c1ad7666bb62958717"
+     ],
+     "source_url": "https://www.mdpi.com/1424-8220/23/24/9640"
+    },
     {
      "audio": "audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3",
      "audio_bytes": 1987438,
@@ -2265,6 +2289,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3",
+     "audio_bytes": 2350645,
+     "audio_sha256": "974e1493a873a4ab2e2b69110c2d2067302f504a6655ba9dc223ee17bb69618d",
+     "event_id": "robot-grippers-ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06",
+     "guid": "5d106f9f-c0ea-50db-850d-a4f28d14a3fe",
+     "locale": "en-us",
+     "source_ids": [
+      "32545742ac6346c5b2e47116595dc5dddf2d472460489b1524e0ec565f41ba79"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/cd/5e/5f/e5a87ee9bd31cb/US4789295.pdf"
+    },
+    {
      "audio": "audio/c2d8db59-0e91-13df-a634-c00b7862bf09.mp3",
      "audio_bytes": 2500901,
      "audio_sha256": "c2d8db590e9113dfa634c00b7862bf09d38cca9a9966eba1ce9e92457ab26d3a",
@@ -3231,6 +3267,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/23cd85b4-2aae-5d2c-8825-37c18c34e93d.mp3",
+     "audio_bytes": 2516366,
+     "audio_sha256": "eb1edda18671350a6b880c7efdba17b2aa365c0b6d39576a13595a6982c1c82a",
+     "event_id": "the-human-shift-millersville-plans-to-expand-robotics-training-with-a-100-000-grant-2026-12-04",
+     "guid": "23cd85b4-2aae-5d2c-8825-37c18c34e93d",
+     "locale": "en-us",
+     "source_ids": [
+      "e28718558f61473ac78ff5fa439d341c89204f11655f8961eb56c7ecf7e7c1ff"
+     ],
+     "source_url": "https://blogs.millersville.edu/news/2026/12/04/100k-grant-will-expand-robotic-worx/"
+    },
+    {
      "audio": "audio/defc9e53-211d-504e-aee7-f6274202026a.mp3",
      "audio_bytes": 2508634,
      "audio_sha256": "01f4bce1634740b36e28fd6be4c41e543633f7c8252286d35c8b4675a83f2b9d",
@@ -4010,6 +4058,18 @@
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
+    {
+     "audio": "audio/6e676b95-80bf-5482-a982-ab2d2577904a.mp3",
+     "audio_bytes": 2491915,
+     "audio_sha256": "80442bb222318b22fb122086c579e6762ca45e50454f81b6c18e9d365aa03b03",
+     "event_id": "the-robotic-or-a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04",
+     "guid": "6e676b95-80bf-5482-a982-ab2d2577904a",
+     "locale": "en-us",
+     "source_ids": [
+      "ec1e64d42a3c76e91d85efce745acf659d49ff2f3b4b550caa6e19c1bf09db83"
+     ],
+     "source_url": "https://link.springer.com/article/10.1007/s11701-026-04256-x"
+    },
     {
      "audio": "audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3",
      "audio_bytes": 2227138,
