@@ -156,5 +156,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/0439fbd2-e970-5b1c-919b-894bf4087fd3-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0439fbd2-e970-5b1c-919b-894bf4087fd3.mp3" length="2232154" type="audio/mpeg"/>
 </item>
+<item>
+<title>Japan’s hinotori Surgical Robot Compared With da Vinci Xi in 401 Cases</title>
+<description>On December 6, 2024, researchers at Kagoshima University Hospital published a retrospective comparison of two robot-assisted surgical systems used in gynecology: da Vinci Xi and Japan’s hinotori SRS. The study covered 401 cases performed between January 2017 and October 2024: 332 using da Vinci Xi and 69 using hinotori.
+
+The study found longer median cockpit or console time for hinotori, 173 minutes compared with 156 minutes for da Vinci Xi. Total operating time, blood loss, hospital stay and complication rates did not show statistically significant differences in this cohort. The overall postoperative complication rate was approximately 4%.
+
+These observations are limited by unequal group sizes, the relatively small hinotori cohort, differences in patient characteristics, and the retrospective single-center design. A statistically nonsignificant difference is not proof of equivalence. The authors recommend prospective research to evaluate the systems more fully. The paper is medical robotics research, not clinical advice or a basis for selecting surgery or equipment for an individual patient.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06/
+
+Original source: https://doi.org/10.3390/medicina60122014
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
+• When Sysmex Announced Japan’s hinotori Rollout: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>333</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06/</link>
+<guid isPermaLink="false">8e38079d-ffaf-58c9-b857-290fa9de46f2</guid>
+<pubDate>Sat, 05 Dec 2026 08:26:30 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/8e38079d-ffaf-58c9-b857-290fa9de46f2-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3" length="2662025" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

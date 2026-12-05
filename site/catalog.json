@@ -1,6 +1,51 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06",
+    "lang": "en",
+    "title": "Japan’s hinotori Surgical Robot Compared With da Vinci Xi in 401 Cases",
+    "description": "On December 6, 2024, researchers at Kagoshima University Hospital published a retrospective comparison of two robot-assisted surgical systems used in gynecology: da Vinci Xi and Japan’s hinotori SRS. The study covered 401 cases performed between January 2017 and October 2024: 332 using da Vinci Xi and 69 using hinotori.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/medicina60122014",
+    "paragraphs": [
+      "On December 6, 2024, researchers at Kagoshima University Hospital published a retrospective comparison of two robot-assisted surgical systems used in gynecology: da Vinci Xi and Japan’s hinotori SRS. The study covered 401 cases performed between January 2017 and October 2024: 332 using da Vinci Xi and 69 using hinotori.",
+      "The study found longer median cockpit or console time for hinotori, 173 minutes compared with 156 minutes for da Vinci Xi. Total operating time, blood loss, hospital stay and complication rates did not show statistically significant differences in this cohort. The overall postoperative complication rate was approximately 4%.",
+      "These observations are limited by unequal group sizes, the relatively small hinotori cohort, differences in patient characteristics, and the retrospective single-center design. A statistically nonsignificant difference is not proof of equivalence. The authors recommend prospective research to evaluate the systems more fully. The paper is medical robotics research, not clinical advice or a basis for selecting surgery or equipment for an individual patient."
+    ],
+    "audio": {
+      "id": "8e38079d-ffaf-58c9-b857-290fa9de46f2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "six-teams-advance-to-nasas-lunar-excavation-final-2023-12-06",
+    "lang": "en",
+    "title": "Six Teams Advance to NASA’s Lunar Excavation Final",
+    "description": "NASA named six finalists in its Break the Ice Lunar Challenge on December 6, 2023. The competition sought robotic systems capable of digging icy lunar soil and transporting the excavated material, with potential future applications in water recovery and supplying crews on the Moon. It was not a report of operational lunar mining.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/six-finalists-named-in-nasas-3-5-million-break-the-ice-challenge/",
+    "paragraphs": [
+      "NASA named six finalists in its Break the Ice Lunar Challenge on December 6, 2023. The competition sought robotic systems capable of digging icy lunar soil and transporting the excavated material, with potential future applications in water recovery and supplying crews on the Moon. It was not a report of operational lunar mining.",
+      "NASA reported that nine teams attempted a 15-day prototype demonstration at their own sites. Starpath Robotics of San Francisco won $300,000 in this round, Terra Engineering of Gardena earned $200,000, and The Ice Diggers of Golden received $125,000. Three runners-up, Cislune Excavators, Space Trajectory and Michigan Technological University’s Planetary Surface Technology Development Lab, each received $75,000.",
+      "The six teams were scheduled to bring prototypes to a common test site in spring 2024. The planned evaluation would examine excavation and transportation in simulated lunar conditions. The remaining prizes totaled up to $1.5 million. NASA also anticipated opportunities for thermal-vacuum chamber testing.",
+      "The Moon’s permanently shadowed south-polar terrain is of particular interest because of the potential presence of frozen water and the difficult environment for equipment. NASA’s challenge therefore emphasized the combined task of excavation, travel and delivery, rather than a single digging operation. The December announcement establishes competition milestones and plans, not a demonstration of resource extraction on the Moon."
+    ],
+    "audio": {
+      "id": "d09611b1-65cc-5fb8-870a-81853ecfb216",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d09611b1-65cc-5fb8-870a-81853ecfb216.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "hills-robotics-presents-a-logistics-robot-and-its-fleet-software-2022-12-06",

@@ -1952,6 +1952,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/d09611b1-65cc-5fb8-870a-81853ecfb216.mp3",
+     "audio_bytes": 2670802,
+     "audio_sha256": "a4e57dad29427a2eb9c1e9a10316ad4272a5af03002882ebff4958e53d15d3c3",
+     "event_id": "planetary-rovers-six-teams-advance-to-nasas-lunar-excavation-final-2023-12-06",
+     "guid": "d09611b1-65cc-5fb8-870a-81853ecfb216",
+     "locale": "en-us",
+     "source_ids": [
+      "5da12d9e4a190e7822e9b215dbfbc7574fd469c18d1aaafe2256a98b7c901ba9"
+     ],
+     "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/six-finalists-named-in-nasas-3-5-million-break-the-ice-challenge/"
+    },
+    {
      "audio": "audio/0f31b3b7-90a5-58b2-ad87-70476fb2bf8a.mp3",
      "audio_bytes": 2002067,
      "audio_sha256": "141fa290232403866d0adc118b296820d1e668c81c8a8d30f4b79da1eca296e8",
@@ -4226,6 +4238,18 @@
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
+    {
+     "audio": "audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3",
+     "audio_bytes": 2662025,
+     "audio_sha256": "6e4b1ad91c90e973ca9aa8a9e96e17bc4e59282f0217abaef013c6f16b5d3395",
+     "event_id": "the-robotic-or-japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06",
+     "guid": "8e38079d-ffaf-58c9-b857-290fa9de46f2",
+     "locale": "en-us",
+     "source_ids": [
+      "a4a3d649bba65a0e57bf092cf5a6233b9b141abe6a57abb997bd85b2b38c843c"
+     ],
+     "source_url": "https://doi.org/10.3390/medicina60122014"
+    },
     {
      "audio": "audio/0439fbd2-e970-5b1c-919b-894bf4087fd3.mp3",
      "audio_bytes": 2232154,
