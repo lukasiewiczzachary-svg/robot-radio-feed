@@ -159,5 +159,30 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/5d106f9f-c0ea-50db-850d-a4f28d14a3fe-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3" length="2350645" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Modular Scoop Gives a Soft Gripper More Ways to Hold Objects</title>
+<description>On December 6, 2020, Gabriele Maria Achilli, Maria Cristina Valigi, Gionata Salvietti and Monica Malvezzi published work in Robotics describing an upgraded Soft ScoopGripper. The researchers at the universities of Perugia and Siena considered how a grasping device could make contact with objects that differ in shape and fragility.
+
+The earlier gripper combined flexible fingers with a rigid supporting surface. The new prototype replaced the fixed support with a more adaptable modular structure, and the design allowed different grasping configurations. The team developed prototypes, analyzed their behavior in static simulation and reported preliminary object-handling tests.
+
+The authors described the most promising prototype as versatile and reconfigurable, with grasping capacity comparable to their earlier device in their comparison. However, they identified comprehensive quantitative characterization and standards-based tests as future work. They were exploring agri-food and waste handling as potential uses, not reporting a commercial deployment.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06/
+
+Original source: https://doi.org/10.3390/robotics9040105
+
+Related on Robot Radio:
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
+• A Robot Hand Lifts Soft Objects Without Treating Them as Rigid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>319</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06/</link>
+<guid isPermaLink="false">9329442e-b886-5e8c-a107-ce08b031a41e</guid>
+<pubDate>Sat, 05 Dec 2026 08:50:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/9329442e-b886-5e8c-a107-ce08b031a41e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3" length="2555236" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

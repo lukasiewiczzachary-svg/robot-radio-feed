@@ -2361,6 +2361,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3",
+     "audio_bytes": 2555236,
+     "audio_sha256": "37ffe93f1d512bb06b61cfceee21a043668e38173158824fdd6098d195c12819",
+     "event_id": "robot-grippers-a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06",
+     "guid": "9329442e-b886-5e8c-a107-ce08b031a41e",
+     "locale": "en-us",
+     "source_ids": [
+      "0d45da2b94d05b9cdd26f0015203713fdbd611f47d2adea368a3b89a5b51179f"
+     ],
+     "source_url": "https://doi.org/10.3390/robotics9040105"
+    },
+    {
      "audio": "audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3",
      "audio_bytes": 2350645,
      "audio_sha256": "974e1493a873a4ab2e2b69110c2d2067302f504a6655ba9dc223ee17bb69618d",
@@ -3610,6 +3622,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/f0e9eb7b-e664-5175-b5dd-0f67e74405bc.mp3",
+     "audio_bytes": 2475406,
+     "audio_sha256": "71706625b2a051b172e0828e3c775b9fb3e091fa4e30bcf7dc1f9c87c3402599",
+     "event_id": "the-manipulation-lab-arias-robot-dexterity-thesis-puts-hardware-back-at-the-center-2024-12-06",
+     "guid": "f0e9eb7b-e664-5175-b5dd-0f67e74405bc",
+     "locale": "en-us",
+     "source_ids": [
+      "2939e874b4d12bb43bce43ff83581f28dc340498f0dcfab97993aa7485cff272"
+     ],
+     "source_url": "https://doi.org/10.67475/rd0j7d-yjs8"
+    },
     {
      "audio": "audio/a67113de-c246-598a-8348-0760c0008bad.mp3",
      "audio_bytes": 2147726,

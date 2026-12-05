@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06",
+    "lang": "en",
+    "title": "A Modular Scoop Gives a Soft Gripper More Ways to Hold Objects",
+    "description": "On December 6, 2020, Gabriele Maria Achilli, Maria Cristina Valigi, Gionata Salvietti and Monica Malvezzi published work in Robotics describing an upgraded Soft ScoopGripper. The researchers at the universities of Perugia and Siena considered how a grasping device could make contact with objects that differ in shape and fragility.",
+    "original": "2020-12-06",
+    "published": "2020-12-06",
+    "source": "https://doi.org/10.3390/robotics9040105",
+    "paragraphs": [
+      "On December 6, 2020, Gabriele Maria Achilli, Maria Cristina Valigi, Gionata Salvietti and Monica Malvezzi published work in Robotics describing an upgraded Soft ScoopGripper. The researchers at the universities of Perugia and Siena considered how a grasping device could make contact with objects that differ in shape and fragility.",
+      "The earlier gripper combined flexible fingers with a rigid supporting surface. The new prototype replaced the fixed support with a more adaptable modular structure, and the design allowed different grasping configurations. The team developed prototypes, analyzed their behavior in static simulation and reported preliminary object-handling tests.",
+      "The authors described the most promising prototype as versatile and reconfigurable, with grasping capacity comparable to their earlier device in their comparison. However, they identified comprehensive quantitative characterization and standards-based tests as future work. They were exploring agri-food and waste handling as potential uses, not reporting a commercial deployment."
+    ],
+    "audio": {
+      "id": "9329442e-b886-5e8c-a107-ce08b031a41e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "arias-robot-dexterity-thesis-puts-hardware-back-at-the-center-2024-12-06",
+    "lang": "en",
+    "title": "ARIA’s Robot Dexterity Thesis Puts Hardware Back at the Center",
+    "description": "On December 6, 2024, the United Kingdom's Advanced Research and Invention Agency published version two of its Robot Dexterity programme thesis, led by programme director Jenny Read. The revised document followed community feedback on an earlier version released in February.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.67475/rd0j7d-yjs8",
+    "paragraphs": [
+      "On December 6, 2024, the United Kingdom's Advanced Research and Invention Agency published version two of its Robot Dexterity programme thesis, led by programme director Jenny Read. The revised document followed community feedback on an earlier version released in February.",
+      "The thesis argues that advances in artificial intelligence are not sufficient by themselves to produce affordable, versatile robotic manipulation. It calls for research into sensing, actuation and their integration with software and control. ARIA envisions early research on individual components followed by work combining successful ideas into better manipulators.",
+      "The programme aims to address physical work involving objects with varied properties, including delicate or deformable items. The thesis describes a proposed direction for research, rather than a demonstrated machine, a funding award, or a currently open funding opportunity. The document explicitly invites feedback on the programme while it is in development."
+    ],
+    "audio": {
+      "id": "f0e9eb7b-e664-5175-b5dd-0f67e74405bc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f0e9eb7b-e664-5175-b5dd-0f67e74405bc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "an-ankle-exoskeletons-effects-change-when-walking-uphill-2023-12-06",

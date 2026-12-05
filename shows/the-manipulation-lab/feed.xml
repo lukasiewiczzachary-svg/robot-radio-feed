@@ -331,5 +331,30 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/a67113de-c246-598a-8348-0760c0008bad-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a67113de-c246-598a-8348-0760c0008bad.mp3" length="2147726" type="audio/mpeg"/>
 </item>
+<item>
+<title>ARIA’s Robot Dexterity Thesis Puts Hardware Back at the Center</title>
+<description>On December 6, 2024, the United Kingdom&#x27;s Advanced Research and Invention Agency published version two of its Robot Dexterity programme thesis, led by programme director Jenny Read. The revised document followed community feedback on an earlier version released in February.
+
+The thesis argues that advances in artificial intelligence are not sufficient by themselves to produce affordable, versatile robotic manipulation. It calls for research into sensing, actuation and their integration with software and control. ARIA envisions early research on individual components followed by work combining successful ideas into better manipulators.
+
+The programme aims to address physical work involving objects with varied properties, including delicate or deformable items. The thesis describes a proposed direction for research, rather than a demonstrated machine, a funding award, or a currently open funding opportunity. The document explicitly invites feedback on the programme while it is in development.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/arias-robot-dexterity-thesis-puts-hardware-back-at-the-center-2024-12-06/
+
+Original source: https://doi.org/10.67475/rd0j7d-yjs8
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• A Camera Inside a Soft Robot’s Tip Sees Contact: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-camera-inside-a-soft-robots-tip-sees-contact-2022-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>309</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/arias-robot-dexterity-thesis-puts-hardware-back-at-the-center-2024-12-06/</link>
+<guid isPermaLink="false">f0e9eb7b-e664-5175-b5dd-0f67e74405bc</guid>
+<pubDate>Sat, 05 Dec 2026 08:50:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/f0e9eb7b-e664-5175-b5dd-0f67e74405bc-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f0e9eb7b-e664-5175-b5dd-0f67e74405bc.mp3" length="2475406" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
