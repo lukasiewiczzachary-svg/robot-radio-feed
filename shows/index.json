@@ -2865,6 +2865,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/353b42ae-8510-5a89-8587-654de757e16a.mp3",
+     "audio_bytes": 2250753,
+     "audio_sha256": "1f259ff72296a1d23af96cfd6b0a48abf9e19e9e0738107dea1b7ac38c4911a8",
+     "event_id": "robotics-capital-verve-motion-raises-20-million-for-its-industrial-exosuit-2023-12-13",
+     "guid": "353b42ae-8510-5a89-8587-654de757e16a",
+     "locale": "en-us",
+     "source_ids": [
+      "e76fe2bfd40406959b3e2487c7a4583d61718830310a5c04c7a4b0a65f02644e"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/verve-motion-raises-20-million-in-series-b-financing-302013975.html"
+    },
+    {
      "audio": "audio/129d4707-4313-55f3-8a49-abbd526f0d28.mp3",
      "audio_bytes": 2252425,
      "audio_sha256": "ea4ccf94a2bad384394c1424e7a04fce9d6327509ae0e085c1b64d238ce69d59",
@@ -5360,6 +5372,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/89bd040c-7293-5f50-bc90-eac13abf01f3.mp3",
+     "audio_bytes": 2359631,
+     "audio_sha256": "b1ce6323cbf8a1e16e5bfc22927c6df3c2009c80503144695b2a1e30a4010d50",
+     "event_id": "warehouse-on-wheels-swisslog-and-gucci-receive-a-logistics-innovation-award-2024-12-13",
+     "guid": "89bd040c-7293-5f50-bc90-eac13abf01f3",
+     "locale": "en-us",
+     "source_ids": [
+      "f9cf0eac84c17ba9512eb4ff0248e666b75b4cb702d0a5f68d7977eed4e24966"
+     ],
+     "source_url": "https://www.swisslog.com/en-us/about-swisslog/newsroom/news-press-releases-blog-posts/2024/12/gucci-premio-logistico-dell-anno"
+    },
+    {
      "audio": "audio/98bd3ce2-b0cc-53fd-986d-f256ee1a4bf6.mp3",
      "audio_bytes": 2297982,
      "audio_sha256": "4a6aab29a71de656d16de2f83962562b960951e9ecb3dde73cf1a2e61aa30067",
@@ -5559,6 +5583,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/67299f21-3c52-5058-a488-be2cce803f17.mp3",
+     "audio_bytes": 2297982,
+     "audio_sha256": "4f9c9805962784e5b733dbfe19be81b21aff5a3f5b85231bcf35d6e581f678c8",
+     "event_id": "wearable-assistance-wandercraft-plans-a-preview-of-its-personal-exoskeleton-2023-12-13",
+     "guid": "67299f21-3c52-5058-a488-be2cce803f17",
+     "locale": "en-us",
+     "source_ids": [
+      "ad1e0af9ad3e38f7f608bc623bada9f2cb120623739c03ecfc7462db483c9c85"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2023/12/13/2795408/0/en/Wandercraft-unveils-a-groundbreaking-innovation-its-self-stabilizing-Personal-Exoskeleton-at-an-exclusive-event-in-New-York.html"
+    },
+    {
      "audio": "audio/47d541f9-cd3b-5d36-b90e-160ae6d359ff.mp3",
      "audio_bytes": 2624408,
      "audio_sha256": "aa07e5f5bf97f0b092252bf1b0f175bf81bdee086a6952dea6dee59b0ef6d988",
@@ -5726,6 +5762,24 @@
       "6476383ab7d9c867325200744892ed1f64b9adf6a0b50ee9b8b26283e20fd25c"
      ],
      "source_url": "https://news.mit.edu/2022/meet-2022-23-accenture-fellows-1209"
+    }
+   ]
+  },
+  "cornell-robotics-desk": {
+   "feed": "shows/cornell-robotics-desk/feed.xml",
+   "title": "Cornell Robotics Desk",
+   "items": [
+    {
+     "audio": "audio/1f28880d-fe1f-512b-b9cd-a7a30379c593.mp3",
+     "audio_bytes": 2324105,
+     "audio_sha256": "2492605bbf2e686395fe645b0487f095916a29abd056999020dab835167325df",
+     "event_id": "cornell-robotics-desk-cornell-nexus-plans-a-robot-to-collect-microplastics-from-beaches-2022-12-06",
+     "guid": "1f28880d-fe1f-512b-b9cd-a7a30379c593",
+     "locale": "en-us",
+     "source_ids": [
+      "7a19e76401c9be5bd3ee506478734775a727d6d36b0a83fc1542a94f7c7d4c21"
+     ],
+     "source_url": "https://news.cornell.edu/stories/2022/12/students-design-robot-collect-microplastics-beaches"
     }
    ]
   }

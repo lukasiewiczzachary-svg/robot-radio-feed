@@ -1,6 +1,94 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "wandercraft-plans-a-preview-of-its-personal-exoskeleton-2023-12-13",
+    "lang": "en",
+    "title": "Wandercraft Plans a Preview of Its Personal Exoskeleton",
+    "description": "Wandercraft announced it would preview its proposed Personal Exoskeleton at an invitation-only event at its U.S. headquarters at the Cure healthcare innovation campus in New York. The company said the device was intended to help people with walking impairments in personal settings, rather than being limited to a rehabilitation facility.",
+    "original": "2023-12-13",
+    "published": "2023-12-13",
+    "source": "https://www.globenewswire.com/news-release/2023/12/13/2795408/0/en/Wandercraft-unveils-a-groundbreaking-innovation-its-self-stabilizing-Personal-Exoskeleton-at-an-exclusive-event-in-New-York.html",
+    "paragraphs": [
+      "Wandercraft announced it would preview its proposed Personal Exoskeleton at an invitation-only event at its U.S. headquarters at the Cure healthcare innovation campus in New York. The company said the device was intended to help people with walking impairments in personal settings, rather than being limited to a rehabilitation facility.",
+      "The original morning release describes a stage before product finalization, market launch and clearance. Wandercraft said the concept builds on work for its Atalante X rehabilitation product, but it did not announce that the proposed personal device had received market authorization.",
+      "The announcement is a development and accessibility milestone, not evidence of clinical outcomes for the proposed device or suitability for an individual user."
+    ],
+    "audio": {
+      "id": "67299f21-3c52-5058-a488-be2cce803f17",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67299f21-3c52-5058-a488-be2cce803f17.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "swisslog-and-gucci-receive-a-logistics-innovation-award-2024-12-13",
+    "lang": "en",
+    "title": "Swisslog and Gucci Receive a Logistics Innovation Award",
+    "description": "Swisslog announced that its joint Gucci BeeLogic project had been recognized in the technology and logistics innovation category of Assologistica's 2024 Logistics of the Year awards. The award ceremony was held at Palazzo Mezzanotte in Milan.",
+    "original": "2024-12-13",
+    "published": "2024-12-13",
+    "source": "https://www.swisslog.com/en-us/about-swisslog/newsroom/news-press-releases-blog-posts/2024/12/gucci-premio-logistico-dell-anno",
+    "paragraphs": [
+      "Swisslog announced that its joint Gucci BeeLogic project had been recognized in the technology and logistics innovation category of Assologistica's 2024 Logistics of the Year awards. The award ceremony was held at Palazzo Mezzanotte in Milan.",
+      "Swisslog said its solution was part of Gucci's broader logistics project and emphasized the role of automation in supporting people's work. The award recognizes a collaborative project; the announcement does not establish measured warehouse throughput, independent operating results or causal evidence of the technology's effects.",
+      "The milestone is an example of a customer and automation supplier receiving recognition together for work in logistics."
+    ],
+    "audio": {
+      "id": "89bd040c-7293-5f50-bc90-eac13abf01f3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89bd040c-7293-5f50-bc90-eac13abf01f3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "verve-motion-raises-20-million-for-its-industrial-exosuit-2023-12-13",
+    "lang": "en",
+    "title": "Verve Motion Raises $20 Million for Its Industrial Exosuit",
+    "description": "Verve Motion, a Cambridge, Massachusetts-based company that grew out of research at Harvard University, announced a $20 million Series B financing. It said the round took total funding beyond $40 million and would support expansion and manufacturing of its SafeLift industrial wearable.",
+    "original": "2023-12-13",
+    "published": "2023-12-13",
+    "source": "https://www.prnewswire.com/news-releases/verve-motion-raises-20-million-in-series-b-financing-302013975.html",
+    "paragraphs": [
+      "Verve Motion, a Cambridge, Massachusetts-based company that grew out of research at Harvard University, announced a $20 million Series B financing. It said the round took total funding beyond $40 million and would support expansion and manufacturing of its SafeLift industrial wearable.",
+      "Safar Partners led the financing, with participation from Cybernetix Ventures and existing investors Construct Capital, Pillar VC and OUP. Verve describes the product as an exosuit intended to assist workers during physically demanding industrial tasks.",
+      "The funding is a commercial milestone, rather than proof that the device eliminates injury or improves every customer's operation. The company made claims about workplace outcomes and quoted a customer, but the release does not include detailed independent comparative evidence."
+    ],
+    "audio": {
+      "id": "353b42ae-8510-5a89-8587-654de757e16a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/353b42ae-8510-5a89-8587-654de757e16a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "cornell-robotics-desk",
+    "show_name": "Cornell Robotics Desk",
+    "key": "cornell-nexus-plans-a-robot-to-collect-microplastics-from-beaches-2022-12-06",
+    "lang": "en",
+    "title": "Cornell Nexus Plans a Robot to Collect Microplastics from Beaches",
+    "description": "Cornell Chronicle reported that Cornell Nexus, an interdisciplinary student engineering team founded by Angela Loh and Alan Hsiao, was developing a robot intended to remove small pieces of plastic from beach sand. The group was testing and refining a prototype during the 2022–2023 academic year, hoping to have a land-based working prototype by spring 2023.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://news.cornell.edu/stories/2022/12/students-design-robot-collect-microplastics-beaches",
+    "paragraphs": [
+      "Cornell Chronicle reported that Cornell Nexus, an interdisciplinary student engineering team founded by Angela Loh and Alan Hsiao, was developing a robot intended to remove small pieces of plastic from beach sand. The group was testing and refining a prototype during the 2022–2023 academic year, hoping to have a land-based working prototype by spring 2023.",
+      "The project grew out of the students' interest in environmental sustainability and their wish to apply engineering beyond campus competitions. Cornell describes faculty and alumni mentorship and notes that the group won first prize in the Cornell Engineering Innovation Competition in spring 2021.",
+      "The students envisioned a later project addressing plastic in water, but the published report describes aspirations and prototype work rather than completed beach remediation. It supplies no independent field results or demonstrated cleanup rates."
+    ],
+    "audio": {
+      "id": "1f28880d-fe1f-512b-b9cd-a7a30379c593",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f28880d-fe1f-512b-b9cd-a7a30379c593.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/cornell-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "dhl-reports-first-commercial-deployment-of-stretch-2023-01-31",
@@ -11625,7 +11713,7 @@
     "key": "putting-a-score-line-where-the-glass-needs-it-1970-06-02",
     "lang": "en",
     "title": "Putting a Score Line Where the Glass Needs It",
-    "description": "A Robot Radio episode for June 2, 1970, explaining a patented glass-scoring apparatus that positions a bank of cutting tools along a traveling girder using combinations of fixed-stroke screw jacks, with each tool's travel zone overlapping its neighbors to cover the full width of the sheet.",
+    "description": "On June 2, 1970, the US Patent Office granted Jacques Max Charles Dryon, of Auvelais, Belgium, US Patent 3515020 for apparatus to position scoring tools on a sheet-glass processing line. The proposal addresses the need to place score lines across a sheet before later breaking operations. Dryon’s design combines movements of individual positioning elements and overlapping coverage of the tools. The patent describes a proposed machine arrangement, not measured production speed or evidence of widespread glass-industry use.",
     "original": "1970-06-02",
     "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/72/fe/82/d5675b959152bd/US3515020.pdf",
@@ -11687,7 +11775,7 @@
     "key": "citrus-processing-rollers-1970-06-02",
     "lang": "en",
     "title": "Removing Membranes from Citrus",
-    "description": "A 1970 patent proposes using shaped rolls, moving carriers and a timed hopper to remove membranes from prepared citrus.",
+    "description": "US Patent 3515188, issued June 2, 1970 to Yonekichi Morikawa and Kunro Takano and assigned to Daiwa Can Co. in Tokyo, describes equipment intended to remove membranes from prepared citrus fruit. The inventors illustrate tangerine processing, a stage after removal of the outer peel, using shaped rolls and moving carriers. The filing is an example of an early food-processing task that depends on handling variable, delicate natural products; it does not establish commercial throughput, product quality or deployment.",
     "original": "1970-06-02",
     "published": "1970-06-02",
     "source": "https://patentimages.storage.googleapis.com/7d/af/60/18af25b1286847/US3515188.pdf",
@@ -11709,7 +11797,7 @@
     "key": "why-the-paint-fixture-turns-both-ways-1970-05-26",
     "lang": "en",
     "title": "Why the Paint Fixture Turns Both Ways",
-    "description": "A 1970 patent describes a coating line that advances fixtures around a booth while two separate drive chains turn each part in opposite directions at successive spray positions.",
+    "description": "Peter Mortimer and Thomas W. Olsen received US Patent 3513808 on May 26, 1970, assigned to Modern Decorating Company of Passaic, New Jersey. Their proposed coating machinery carries articles through a spray area while separate drives turn the fixtures in successive opposite directions. The patent identifies the problem of coating surfaces that would otherwise face away from the spray. It describes an industrial arrangement and its intended purpose, not independent evidence of finish quality or worker-safety outcomes.",
     "original": "1970-05-26",
     "published": "1970-05-26",
     "source": "https://patentimages.storage.googleapis.com/50/a2/da/cbe7731d05e09a/US3513808.pdf",
@@ -11739,7 +11827,7 @@
     "key": "wood-controls-a-water-valve-1970-05-19",
     "lang": "en",
     "title": "Wood Controls a Water Valve",
-    "description": "A 1970 patent proposes that a wick carry soil moisture to a stack of wooden blocks whose movement can control a watering valve.",
+    "description": "On May 19, 1970, Edward A. Benesch received US Patent 3512712 for an automatic watering device. Instead of relying entirely on a clock, the design uses moisture-responsive wooden blocks as a physical signal to operate a watering valve. The idea connects soil conditions with a mechanical response, illustrating an early approach to feedback in agricultural equipment. The patent does not establish water savings or crop performance in practical use.",
     "original": "1970-05-19",
     "published": "1970-05-19",
     "source": "https://patentimages.storage.googleapis.com/fa/ae/1c/4388f94685d4fc/US3512712.pdf",
@@ -11912,7 +12000,7 @@
     "key": "document-feeding-1970-04-14",
     "lang": "en",
     "title": "One Sheet at a Time",
-    "description": "An April 1970 patent describes a document feeder that starts with more grip, then gradually lets go so the next sheet stays put.",
+    "description": "US Patent 3506258, granted April 14, 1970 to Everet F. Lindquist and assigned to Measurement Research Center of Iowa City, describes a mechanism for feeding successive documents from a stack. The challenge is to separate one sheet, card or booklet without pushing the next one out too soon. The proposed equipment varies the frictional contact as the document advances. The patent records the design and problem it addresses, not measured document-handling throughput or commercial adoption.",
     "original": "1970-04-14",
     "published": "1970-04-14",
     "source": "https://patentimages.storage.googleapis.com/c8/c2/1b/75110299b5cf91/US3506258.pdf",
