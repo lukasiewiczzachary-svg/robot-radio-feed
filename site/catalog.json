@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "sharjah-university-brings-nine-schools-together-for-a-robotics-boot-camp-2023-12-06",
+    "lang": "en",
+    "title": "Sharjah University Brings Nine Schools Together for a Robotics Boot Camp",
+    "description": "The American University of Sharjah reported that 27 high school students from nine United Arab Emirates schools took part in a microelectronics and robotics boot camp. Students explored electrical engineering through hands-on classroom projects and worked with educational mobile robots.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.aus.edu/media/news/aus-elevates-tech-education-with-microelectronics-and-robotics-boot-camp",
+    "paragraphs": [
+      "The American University of Sharjah reported that 27 high school students from nine United Arab Emirates schools took part in a microelectronics and robotics boot camp. Students explored electrical engineering through hands-on classroom projects and worked with educational mobile robots.",
+      "Professor Usman Tariq organized the event. The university described it as an introduction to its broader electrical engineering fields and project-based education, not a study of long-term educational outcomes. The source does not specify the exact event day."
+    ],
+    "audio": {
+      "id": "3c44d376-2b51-581d-8a1d-ae636ad757dd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c44d376-2b51-581d-8a1d-ae636ad757dd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "rose-hulman-turns-a-robotics-challenge-into-a-first-year-engineering-lesson-2023-12-01",
     "lang": "en",
     "title": "Rose-Hulman Turns a Robotics Challenge Into a First-Year Engineering Lesson",

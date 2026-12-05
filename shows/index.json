@@ -3891,6 +3891,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/3c44d376-2b51-581d-8a1d-ae636ad757dd.mp3",
+     "audio_bytes": 2179700,
+     "audio_sha256": "caf37da5a53441692cbf06733804ae493fcc6038b0113f24b5a9b48e683c0da1",
+     "event_id": "the-human-shift-sharjah-university-brings-nine-schools-together-for-a-robotics-boot-camp-2023-12-06",
+     "guid": "3c44d376-2b51-581d-8a1d-ae636ad757dd",
+     "locale": "en-us",
+     "source_ids": [
+      "634e5cbfba9efff5606c5f61cadaf144287eef92c5bd8c8cca84e77b8e261f7e"
+     ],
+     "source_url": "https://www.aus.edu/media/news/aus-elevates-tech-education-with-microelectronics-and-robotics-boot-camp"
+    },
+    {
      "audio": "audio/7c4fea6f-ab26-5af6-b13a-10573371b157.mp3",
      "audio_bytes": 2157339,
      "audio_sha256": "e1727bdb84516cf2b6f6515ea850bb05b001232a9d8fc0ee24c3ae64ab42f26f",
