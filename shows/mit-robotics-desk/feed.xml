@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>MIT Robotics Desk</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml</link>
+<description>Independent Robot Radio coverage of robotics research, education and innovation at the Massachusetts Institute of Technology. This editorial show is not affiliated with MIT.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>An MIT Accenture Fellow Plans Research on Wearable Robotics</title>
+<description>On December 9, 2022, MIT’s School of Engineering announced five graduate students selected for the third year of its Accenture fellowship program. Among them was Mengying (Cathy) Fang, a master’s student whose research addresses human-computer interaction through augmented and virtual reality.
+
+MIT described Fang’s planned exploration of wearable soft robotics and haptic feedback. The fellowship is recognition and support for research, not an announcement of a completed wearable robot, tested clinical application, commercial product, or deployment.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/mit-robotics-desk/en/an-mit-accenture-fellow-plans-research-on-wearable-robotics-2022-12-09/
+
+Original source: https://news.mit.edu/2022/meet-2022-23-accenture-fellows-1209
+
+Related on Robot Radio:
+• MIT Robotics Desk: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=mit-robotics-desk
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>289</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/mit-robotics-desk/en/an-mit-accenture-fellow-plans-research-on-wearable-robotics-2022-12-09/</link>
+<guid isPermaLink="false">f93ed2e2-83c2-5599-b87d-738e87382ebb</guid>
+<pubDate>Sat, 05 Dec 2026 10:59:07 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/f93ed2e2-83c2-5599-b87d-738e87382ebb-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f93ed2e2-83c2-5599-b87d-738e87382ebb.mp3" length="2313029" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>

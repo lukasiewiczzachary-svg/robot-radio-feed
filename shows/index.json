@@ -752,6 +752,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/47a43d51-6c73-5217-9105-203e3a07a88e.mp3",
+     "audio_bytes": 2141038,
+     "audio_sha256": "99a445b43d15f282df4940dfe03b21849581a3a510964785b8690222f9b2d9e3",
+     "event_id": "fleet-control-a-shandong-food-plant-reports-more-consistent-pallet-movement-2025-12-11",
+     "guid": "47a43d51-6c73-5217-9105-203e3a07a88e",
+     "locale": "en-us",
+     "source_ids": [
+      "d208a67824ec6fc6a2e61fb3f21d697bb8bf83de2650c9283b6669c7597ff181"
+     ],
+     "source_url": "https://reemantechnology.com/case_detail/food-factory-amr-logistics/"
+    },
+    {
      "audio": "audio/2eb31981-dd06-53dc-9135-527b547efbec.mp3",
      "audio_bytes": 2383664,
      "audio_sha256": "ea94fb2c5d7c124df4abd11343710cdf557cf63d538acc262d9641c0883fa7db",
@@ -3711,6 +3723,30 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/7d3a65a0-0d13-5972-bd8e-0586bf307a28.mp3",
+     "audio_bytes": 2236333,
+     "audio_sha256": "3c3cb03f57b9916c78c553b359b1cbe76a737820789cedc6178a4fb1c2fb03e3",
+     "event_id": "the-human-shift-azores-researchers-test-a-classroom-robotics-learning-assessment-2024-12-11",
+     "guid": "7d3a65a0-0d13-5972-bd8e-0586bf307a28",
+     "locale": "en-us",
+     "source_ids": [
+      "b45d4250c8abe6e4ff128580849bae82cf618eb7d2c2385f1dd6d34a537c0366"
+     ],
+     "source_url": "https://www.ijiet.org/vol14/IJIET-V14N12-2195.pdf"
+    },
+    {
+     "audio": "audio/75b40dda-3ff5-584b-a9c6-535d6d49c401.mp3",
+     "audio_bytes": 2388052,
+     "audio_sha256": "f6e991f9fa87f6f47f15886490c9204a1001011cbdb68cafec31bade3baaf389",
+     "event_id": "the-human-shift-hudson-county-teens-use-robotics-to-explore-ais-everyday-applications-2021-12-09",
+     "guid": "75b40dda-3ff5-584b-a9c6-535d6d49c401",
+     "locale": "en-us",
+     "source_ids": [
+      "270ce29158fde47bb84583fabf2f82fa69095f04f5ce123ce85485988fed4eb4"
+     ],
+     "source_url": "https://blogs.nvidia.com/blog/ai-pathways-boys-girls-clubs-hudson-county/"
+    },
+    {
      "audio": "audio/339994eb-1853-5e22-9a05-8fff8122d81b.mp3",
      "audio_bytes": 2239886,
      "audio_sha256": "6b4af63d457b0dcf4e51d4a463527744f01ab6c1f5f0576098dab076261056c7",
@@ -5228,6 +5264,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/ef70364c-2975-5c2b-b459-3969f3fd72ee.mp3",
+     "audio_bytes": 2163399,
+     "audio_sha256": "d22007aa24e5fdd6d26ced9958bf707fcb8b610daf572e9dc550e64517ecf7e8",
+     "event_id": "warehouse-on-wheels-advanced-intralogistics-partners-with-alphaone-on-trailer-unloading-2025-12-11",
+     "guid": "ef70364c-2975-5c2b-b459-3969f3fd72ee",
+     "locale": "en-us",
+     "source_ids": [
+      "4bd6c5da626694c25f919d88e44b0ad068207a9ed4759e3ee8eaaae1cb5d58fa"
+     ],
+     "source_url": "https://www.businesswire.com/news/home/20251211294951/en/Advanced-Intralogistics-and-AlphaOne-Robotics-Partner-to-Deliver-Automated-Trailer-Unloading-Receiving-Automation"
+    },
+    {
      "audio": "audio/4b490b82-6001-574d-a254-c22ad55da418.mp3",
      "audio_bytes": 2168415,
      "audio_sha256": "11df3905c45af898574b726842760fc6ae95d4aa5ed4b1bd817bc294f6384751",
@@ -5516,6 +5564,24 @@
       "8e5cc66d719ad8d947f2eb624e482a8e53825dc5b44fd7b579e1a884bd1c43fb"
      ],
      "source_url": "https://www.pghtech.org/news-and-publications/Robotics_Factory"
+    }
+   ]
+  },
+  "mit-robotics-desk": {
+   "feed": "shows/mit-robotics-desk/feed.xml",
+   "title": "MIT Robotics Desk",
+   "items": [
+    {
+     "audio": "audio/f93ed2e2-83c2-5599-b87d-738e87382ebb.mp3",
+     "audio_bytes": 2313029,
+     "audio_sha256": "4ff3dca0a90ef60aef65595853f0d5b851df09f059ae15499ddce27af7bf8656",
+     "event_id": "mit-robotics-desk-an-mit-accenture-fellow-plans-research-on-wearable-robotics-2022-12-09",
+     "guid": "f93ed2e2-83c2-5599-b87d-738e87382ebb",
+     "locale": "en-us",
+     "source_ids": [
+      "6476383ab7d9c867325200744892ed1f64b9adf6a0b50ee9b8b26283e20fd25c"
+     ],
+     "source_url": "https://news.mit.edu/2022/meet-2022-23-accenture-fellows-1209"
     }
    ]
   }

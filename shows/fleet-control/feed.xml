@@ -196,5 +196,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/2eb31981-dd06-53dc-9135-527b547efbec-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2eb31981-dd06-53dc-9135-527b547efbec.mp3" length="2383664" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Shandong Food Plant Reports More Consistent Pallet Movement</title>
+<description>On December 11, 2025, Reeman published a case report on an unnamed Shandong food-production facility using autonomous forklifts for internal pallet movement. The supplier described about 80 automated runs daily, roughly 15% shorter logistics time, damage below 0.3% on automated routes, and plant-estimated annual savings above $50,000.
+
+The figures are supplier-reported, not independently audited; the savings depend on the plant’s own labor and volume assumptions. The article is a dated case report, not proof the installation began on that date or that the results would generalize across plants.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-shandong-food-plant-reports-more-consistent-pallet-movement-2025-12-11/
+
+Original source: https://reemantechnology.com/case_detail/food-factory-amr-logistics/
+
+Related on Robot Radio:
+• Fleet Control: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=fleet-control
+• A Mobile Robot’s Travel Time Becomes a Measure of Route Cost: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-shandong-food-plant-reports-more-consistent-pallet-movement-2025-12-11/</link>
+<guid isPermaLink="false">47a43d51-6c73-5217-9105-203e3a07a88e</guid>
+<pubDate>Sat, 05 Dec 2026 10:59:07 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/47a43d51-6c73-5217-9105-203e3a07a88e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/47a43d51-6c73-5217-9105-203e3a07a88e.mp3" length="2141038" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

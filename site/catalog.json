@@ -3,6 +3,111 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "azores-researchers-test-a-classroom-robotics-learning-assessment-2024-12-11",
+    "lang": "en",
+    "title": "Azores Researchers Test a Classroom Robotics Learning Assessment",
+    "description": "On December 11, 2024, an International Journal of Information and Education Technology paper reported work by University of the Azores researchers on an assessment instrument associated with the PeCOT classroom robotics project.",
+    "original": "2024-12-11",
+    "published": "2024-12-11",
+    "source": "https://www.ijiet.org/vol14/IJIET-V14N12-2195.pdf",
+    "paragraphs": [
+      "On December 11, 2024, an International Journal of Information and Education Technology paper reported work by University of the Azores researchers on an assessment instrument associated with the PeCOT classroom robotics project.",
+      "The activity sheet assesses algorithmic thinking, patterns, decomposition and abstraction. Eight children aged eight to ten completed challenges at two points in the school year; the researchers used observations to refine clarity, length and complexity. This is small-scale validation of an assessment tool, not proof that an intervention improves every learner’s computational thinking."
+    ],
+    "audio": {
+      "id": "7d3a65a0-0d13-5972-bd8e-0586bf307a28",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7d3a65a0-0d13-5972-bd8e-0586bf307a28.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "a-shandong-food-plant-reports-more-consistent-pallet-movement-2025-12-11",
+    "lang": "en",
+    "title": "A Shandong Food Plant Reports More Consistent Pallet Movement",
+    "description": "On December 11, 2025, Reeman published a case report on an unnamed Shandong food-production facility using autonomous forklifts for internal pallet movement. The supplier described about 80 automated runs daily, roughly 15% shorter logistics time, damage below 0.3% on automated routes, and plant-estimated annual savings above $50,000.",
+    "original": "2025-12-11",
+    "published": "2025-12-11",
+    "source": "https://reemantechnology.com/case_detail/food-factory-amr-logistics/",
+    "paragraphs": [
+      "On December 11, 2025, Reeman published a case report on an unnamed Shandong food-production facility using autonomous forklifts for internal pallet movement. The supplier described about 80 automated runs daily, roughly 15% shorter logistics time, damage below 0.3% on automated routes, and plant-estimated annual savings above $50,000.",
+      "The figures are supplier-reported, not independently audited; the savings depend on the plant’s own labor and volume assumptions. The article is a dated case report, not proof the installation began on that date or that the results would generalize across plants."
+    ],
+    "audio": {
+      "id": "47a43d51-6c73-5217-9105-203e3a07a88e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/47a43d51-6c73-5217-9105-203e3a07a88e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "advanced-intralogistics-partners-with-alphaone-on-trailer-unloading-2025-12-11",
+    "lang": "en",
+    "title": "Advanced Intralogistics Partners With AlphaOne on Trailer Unloading",
+    "description": "On December 11, 2025, Advanced Intralogistics and AlphaOne Robotics announced a commercial relationship focused on North American warehouse receiving and the Sigma Unloader. Advanced Intralogistics would act as preferred integrator for the unloading system and provide associated engineering and aftermarket services.",
+    "original": "2025-12-11",
+    "published": "2025-12-11",
+    "source": "https://www.businesswire.com/news/home/20251211294951/en/Advanced-Intralogistics-and-AlphaOne-Robotics-Partner-to-Deliver-Automated-Trailer-Unloading-Receiving-Automation",
+    "paragraphs": [
+      "On December 11, 2025, Advanced Intralogistics and AlphaOne Robotics announced a commercial relationship focused on North American warehouse receiving and the Sigma Unloader. Advanced Intralogistics would act as preferred integrator for the unloading system and provide associated engineering and aftermarket services.",
+      "The issuer reported performance improvements from initial tests; the announcement lacks a detailed test methodology or independent comparison. It does not identify a completed new customer installation or a guaranteed time saving."
+    ],
+    "audio": {
+      "id": "ef70364c-2975-5c2b-b459-3969f3fd72ee",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ef70364c-2975-5c2b-b459-3969f3fd72ee.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "hudson-county-teens-use-robotics-to-explore-ais-everyday-applications-2021-12-09",
+    "lang": "en",
+    "title": "Hudson County Teens Use Robotics to Explore AI’s Everyday Applications",
+    "description": "On December 9, 2021, NVIDIA described an AI Pathways Institute program in Hudson County, New Jersey, involving a dozen teenage participants. The three-week course used hands-on AI and robotics kits and invited students to develop project ideas connected to community needs.",
+    "original": "2021-12-09",
+    "published": "2021-12-09",
+    "source": "https://blogs.nvidia.com/blog/ai-pathways-boys-girls-clubs-hudson-county/",
+    "paragraphs": [
+      "On December 9, 2021, NVIDIA described an AI Pathways Institute program in Hudson County, New Jersey, involving a dozen teenage participants. The three-week course used hands-on AI and robotics kits and invited students to develop project ideas connected to community needs.",
+      "The program built on an earlier Western Pennsylvania pilot. One proposed project concerned a beach-cleaning robot; the source notes that not all projects were completed. It describes education and student proposals, not deployment or demonstrated benefits of finished robots."
+    ],
+    "audio": {
+      "id": "75b40dda-3ff5-584b-a9c6-535d6d49c401",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75b40dda-3ff5-584b-a9c6-535d6d49c401.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "key": "an-mit-accenture-fellow-plans-research-on-wearable-robotics-2022-12-09",
+    "lang": "en",
+    "title": "An MIT Accenture Fellow Plans Research on Wearable Robotics",
+    "description": "On December 9, 2022, MIT’s School of Engineering announced five graduate students selected for the third year of its Accenture fellowship program. Among them was Mengying (Cathy) Fang, a master’s student whose research addresses human-computer interaction through augmented and virtual reality.",
+    "original": "2022-12-09",
+    "published": "2022-12-09",
+    "source": "https://news.mit.edu/2022/meet-2022-23-accenture-fellows-1209",
+    "paragraphs": [
+      "On December 9, 2022, MIT’s School of Engineering announced five graduate students selected for the third year of its Accenture fellowship program. Among them was Mengying (Cathy) Fang, a master’s student whose research addresses human-computer interaction through augmented and virtual reality.",
+      "MIT described Fang’s planned exploration of wearable soft robotics and haptic feedback. The fellowship is recognition and support for research, not an announcement of a completed wearable robot, tested clinical application, commercial product, or deployment."
+    ],
+    "audio": {
+      "id": "f93ed2e2-83c2-5599-b87d-738e87382ebb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f93ed2e2-83c2-5599-b87d-738e87382ebb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "cornells-robotics-day-puts-student-teams-against-an-industry-robot-2019-12-12",
     "lang": "en",
     "title": "Cornell’s Robotics Day Puts Student Teams Against an Industry Robot",
