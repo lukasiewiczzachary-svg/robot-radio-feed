@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "title": "Buffalo Graduate Students Prepare a Pilot for a Senior Companion Robot",
+    "description": "The University at Buffalo reported that three graduate students from biomedical engineering and anthropology collaborated on Pebble, a prototype companion robot intended to support older adults who live independently. The project had produced four prototypes, a provisional patent filing and a third-place award in the university’s Health Futures Challenge.",
+    "date": "2026-12-05T18:50:48.419Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75d23a0d-94a5-535e-8525-a5a743098f8a.mp3",
+    "feed": "/robot-radio-feed/shows/care-at-home/feed.xml",
+    "duration": 274,
+    "guid": "75d23a0d-94a5-535e-8525-a5a743098f8a"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Deutsches Museum Adds a Space Robotics Model to Its Future Exhibition",
+    "description": "The German Aerospace Center's Institute of Robotics and Mechatronics reported that it had lent a model of its CAESAR robotic arm to the Deutsches Museum's Nuremberg branch. The model is part of a refreshed permanent exhibition about the future, with a space-themed section asking how activity in orbit should be governed and how increasing debris affects its shared use.",
+    "date": "2026-12-05T18:50:48.419Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0a1963b2-618e-59a0-a678-191430a87023.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 275,
+    "guid": "0a1963b2-618e-59a0-a678-191430a87023"
+  },
+  {
+    "lang": "en",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "title": "LG Plans to Reveal a Bipedal CLOiD Humanoid at CES 2027",

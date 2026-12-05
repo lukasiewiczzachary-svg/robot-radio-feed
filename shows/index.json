@@ -515,6 +515,18 @@
    "feed": "shows/care-at-home/feed.xml",
    "items": [
     {
+     "audio": "audio/75d23a0d-94a5-535e-8525-a5a743098f8a.mp3",
+     "audio_bytes": 2195164,
+     "audio_sha256": "74e368a124a889b09e0080314a53dd0bf5c9ffa7e79ee211d32005b8f7f6c158",
+     "event_id": "care-at-home-buffalo-graduate-students-prepare-a-pilot-for-a-senior-companion-robot-2026-11-16",
+     "guid": "75d23a0d-94a5-535e-8525-a5a743098f8a",
+     "locale": "en-us",
+     "source_ids": [
+      "40519319cfb6818d1ab3bea0a28f2f3c3bdeb89c92a5bf4ea1e57ddae9378b74"
+     ],
+     "source_url": "https://engineering.buffalo.edu/home/news/seas.host.html/content/shared/engineering/home/articles/news-articles/2026/pebble-companion-robot-helping-seniors-feel-safe.detail.html"
+    },
+    {
      "audio": "audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3",
      "audio_bytes": 2605600,
      "audio_sha256": "f86b3166fd73e2e94443b85969637ff3d821622a53d5bf95d0ea62175d7dee42",
@@ -4442,6 +4454,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/0a1963b2-618e-59a0-a678-191430a87023.mp3",
+     "audio_bytes": 2198299,
+     "audio_sha256": "d9ba4ee6043a8d690fe601d58135e149782d4ee3be1d5be4132a715f9bdcec51",
+     "event_id": "the-human-shift-deutsches-museum-adds-a-space-robotics-model-to-its-future-exhibition-2023-12-06",
+     "guid": "0a1963b2-618e-59a0-a678-191430a87023",
+     "locale": "en-us",
+     "source_ids": [
+      "44a04378375c69989d84cc624f23aacd6f8fe9581618bbaf4ba66e16245dd944"
+     ],
+     "source_url": "https://www.dlr.de/en/rm/latest/news/2023/caesar-arm-on-display-at-the-deutsches-museum-nuremberg"
+    },
     {
      "audio": "audio/c92ebe7e-e9ef-5ff6-b7f5-afa53361b1b9.mp3",
      "audio_bytes": 2241558,

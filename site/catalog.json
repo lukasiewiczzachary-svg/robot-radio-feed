@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "buffalo-graduate-students-prepare-a-pilot-for-a-senior-companion-robot-2026-11-16",
+    "lang": "en",
+    "title": "Buffalo Graduate Students Prepare a Pilot for a Senior Companion Robot",
+    "description": "The University at Buffalo reported that three graduate students from biomedical engineering and anthropology collaborated on Pebble, a prototype companion robot intended to support older adults who live independently. The project had produced four prototypes, a provisional patent filing and a third-place award in the university’s Health Futures Challenge.",
+    "original": "2026-11-16",
+    "published": "2026-11-16",
+    "source": "https://engineering.buffalo.edu/home/news/seas.host.html/content/shared/engineering/home/articles/news-articles/2026/pebble-companion-robot-helping-seniors-feel-safe.detail.html",
+    "paragraphs": [
+      "The University at Buffalo reported that three graduate students from biomedical engineering and anthropology collaborated on Pebble, a prototype companion robot intended to support older adults who live independently. The project had produced four prototypes, a provisional patent filing and a third-place award in the university’s Health Futures Challenge.",
+      "The team was preparing a pilot study with university faculty. The announcement establishes the student project and award, not demonstrated health outcomes, commercial availability or a completed study."
+    ],
+    "audio": {
+      "id": "75d23a0d-94a5-535e-8525-a5a743098f8a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75d23a0d-94a5-535e-8525-a5a743098f8a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "deutsches-museum-adds-a-space-robotics-model-to-its-future-exhibition-2023-12-06",
+    "lang": "en",
+    "title": "Deutsches Museum Adds a Space Robotics Model to Its Future Exhibition",
+    "description": "The German Aerospace Center's Institute of Robotics and Mechatronics reported that it had lent a model of its CAESAR robotic arm to the Deutsches Museum's Nuremberg branch. The model is part of a refreshed permanent exhibition about the future, with a space-themed section asking how activity in orbit should be governed and how increasing debris affects its shared use.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.dlr.de/en/rm/latest/news/2023/caesar-arm-on-display-at-the-deutsches-museum-nuremberg",
+    "paragraphs": [
+      "The German Aerospace Center's Institute of Robotics and Mechatronics reported that it had lent a model of its CAESAR robotic arm to the Deutsches Museum's Nuremberg branch. The model is part of a refreshed permanent exhibition about the future, with a space-themed section asking how activity in orbit should be governed and how increasing debris affects its shared use.",
+      "The project is a museum loan and an example of public science communication. It is not a claim about a new mission, demonstrated capabilities, or a solution to orbital debris."
+    ],
+    "audio": {
+      "id": "0a1963b2-618e-59a0-a678-191430a87023",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0a1963b2-618e-59a0-a678-191430a87023.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "key": "lg-plans-to-reveal-a-bipedal-cloid-humanoid-at-ces-2027-2026-12-01",
