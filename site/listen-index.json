@@ -1,6 +1,18 @@
 [
   {
     "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "China Publishes Ethics Guidance for Intelligent Robot Research",
+    "description": "China’s Ministry of Science and Technology published guidance for intelligent robot research prepared by the AI ethics subcommittee of the national science and technology ethics committee. It sets out principles of human dignity and autonomy, oversight, privacy, fairness, and accountability. It also calls attention to whether people recognize a robot as a machine and the ethical risks of research involving vulnerable groups or emotional interaction.",
+    "date": "2026-12-05T19:01:37.520Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/90f66ac3-782f-5cd4-864a-6fe64437c0e5.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 289,
+    "guid": "90f66ac3-782f-5cd4-864a-6fe64437c0e5"
+  },
+  {
+    "lang": "en",
     "show": "care-at-home",
     "show_name": "Care at Home",
     "title": "Buffalo Graduate Students Prepare a Pilot for a Senior Companion Robot",

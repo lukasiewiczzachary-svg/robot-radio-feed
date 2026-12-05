@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "china-publishes-ethics-guidance-for-intelligent-robot-research-2026-11-30",
+    "lang": "en",
+    "title": "China Publishes Ethics Guidance for Intelligent Robot Research",
+    "description": "China’s Ministry of Science and Technology published guidance for intelligent robot research prepared by the AI ethics subcommittee of the national science and technology ethics committee. It sets out principles of human dignity and autonomy, oversight, privacy, fairness, and accountability. It also calls attention to whether people recognize a robot as a machine and the ethical risks of research involving vulnerable groups or emotional interaction.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.most.gov.cn/kjbgz/202611/t20261130_197735.html",
+    "paragraphs": [
+      "China’s Ministry of Science and Technology published guidance for intelligent robot research prepared by the AI ethics subcommittee of the national science and technology ethics committee. It sets out principles of human dignity and autonomy, oversight, privacy, fairness, and accountability. It also calls attention to whether people recognize a robot as a machine and the ethical risks of research involving vulnerable groups or emotional interaction.",
+      "The Ministry describes the document as guidance for research organizations and researchers. It does not certify any product or establish the implementation of a specific technical standard."
+    ],
+    "audio": {
+      "id": "90f66ac3-782f-5cd4-864a-6fe64437c0e5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/90f66ac3-782f-5cd4-864a-6fe64437c0e5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "care-at-home",
     "show_name": "Care at Home",
     "key": "buffalo-graduate-students-prepare-a-pilot-for-a-senior-companion-robot-2026-11-16",
