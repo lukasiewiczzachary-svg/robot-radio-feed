@@ -2877,6 +2877,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/b3caf0ae-793b-5dc4-a5fd-09902d14b0f6.mp3",
+     "audio_bytes": 2274576,
+     "audio_sha256": "2a883cf43bec4d1d373c2ec7cf8f9fc552bdcdf961970d8857a448248efa024e",
+     "event_id": "robotics-capital-dobot-publishes-its-proposed-hong-kong-listing-prospectus-2024-12-13",
+     "guid": "b3caf0ae-793b-5dc4-a5fd-09902d14b0f6",
+     "locale": "en-us",
+     "source_ids": [
+      "20171407a791a0c1f02b5d6755f556ced030db4ad0de91d0129a66414240e1d0"
+     ],
+     "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1213/2024121300029.pdf"
+    },
+    {
      "audio": "audio/0dd8b1e4-2da5-5c7e-a12e-339c8cbd105a.mp3",
      "audio_bytes": 2275203,
      "audio_sha256": "2458b36df8dd8581435c0f222e05c66551134c6803fcc84b30fc76d5b0da95f0",
@@ -3878,6 +3890,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/a6323f10-f729-5e60-a5cb-248e48bc76a6.mp3",
+     "audio_bytes": 2153577,
+     "audio_sha256": "bf2fb9626e7ed5519c45b11dc9b3cbdf4f7344acc4021c228fd42e09c429d786",
+     "event_id": "the-human-shift-millersvilles-robotics-worx-program-receives-a-75-000-grant-2023-11-27",
+     "guid": "a6323f10-f729-5e60-a5cb-248e48bc76a6",
+     "locale": "en-us",
+     "source_ids": [
+      "c92e5369e983cbe14762ecbc91a321a186e4c5fe1ea29ed9b90967b32ae4ff28"
+     ],
+     "source_url": "https://blogs.millersville.edu/news/2023/11/27/new-robotics-worx-program/"
+    },
     {
      "audio": "audio/f615de78-e105-5dba-81bc-5b4e12c81f96.mp3",
      "audio_bytes": 2282727,

@@ -3,6 +3,50 @@
     "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
+    "key": "dobot-publishes-its-proposed-hong-kong-listing-prospectus-2024-12-13",
+    "lang": "en",
+    "title": "Dobot Publishes Its Proposed Hong Kong Listing Prospectus",
+    "description": "Shenzhen Dobot Corp Ltd published a global offering prospectus dated December 13, 2024 through the Hong Kong Stock Exchange's disclosure system. It described a proposed offering of 40 million H shares, subject to the stated conditions and possible over-allotment.",
+    "original": "2024-12-13",
+    "published": "2024-12-13",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1213/2024121300029.pdf",
+    "paragraphs": [
+      "Shenzhen Dobot Corp Ltd published a global offering prospectus dated December 13, 2024 through the Hong Kong Stock Exchange's disclosure system. It described a proposed offering of 40 million H shares, subject to the stated conditions and possible over-allotment.",
+      "The prospectus indicated a proposed price range of HK$18.80–20.80 per share, with final pricing still to be agreed. It identified the company as a specialist technology company under the listing rules and warned of investment risks.",
+      "This is the prospectus-publication milestone, not a report that the offer closed, the shares began trading or any particular final proceeds were realized. This archival report is not an offer or investment recommendation."
+    ],
+    "audio": {
+      "id": "b3caf0ae-793b-5dc4-a5fd-09902d14b0f6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b3caf0ae-793b-5dc4-a5fd-09902d14b0f6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "millersvilles-robotics-worx-program-receives-a-75-000-grant-2023-11-27",
+    "lang": "en",
+    "title": "Millersville’s Robotics WorX Program Receives a $75,000 Grant",
+    "description": "Millersville University reported that the Lancaster STEM Alliance had awarded a $75,000 grant to Precision Cobotics and the university's Applied Engineering, Safety & Technology department. The award supports Robotics WorX, an internship and mentorship program for local high-school and university students.",
+    "original": "2023-11-27",
+    "published": "2023-11-27",
+    "source": "https://blogs.millersville.edu/news/2023/11/27/new-robotics-worx-program/",
+    "paragraphs": [
+      "Millersville University reported that the Lancaster STEM Alliance had awarded a $75,000 grant to Precision Cobotics and the university's Applied Engineering, Safety & Technology department. The award supports Robotics WorX, an internship and mentorship program for local high-school and university students.",
+      "The partnership plans hands-on work on manufacturing problems, professional development and a robotics Solutions Lab at Millersville. The university describes industry guidance and collaboration with regional workforce and educational organizations.",
+      "The grant supports the creation of learning opportunities; the original announcement does not report completed internships, job placements or outcomes for students."
+    ],
+    "audio": {
+      "id": "a6323f10-f729-5e60-a5cb-248e48bc76a6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a6323f10-f729-5e60-a5cb-248e48bc76a6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
     "key": "anybotics-raises-another-60-million-for-global-expansion-2024-12-12",
     "lang": "en",
     "title": "ANYbotics Raises Another $60 Million for Global Expansion",
