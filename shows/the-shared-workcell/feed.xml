@@ -293,5 +293,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/758adb4a-06fa-5b87-bfa2-3797f850f2fc-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3" length="2268516" type="audio/mpeg"/>
 </item>
+<item>
+<title>Assembly Dominated a Decade of Collaborative Robot Research</title>
+<description>A review published on December 6, 2019, by Eloise Matheson, Riccardo Minto, Emanuele Zampieri, Maurizio Faccio and Giulio Rosati examined human–robot collaboration in manufacturing. The authors analyzed selected studies from 2009–2018, including 35 papers with distinct industrial application case studies.
+
+Assembly was the most frequently studied task. The automobile industry accounted for about 23% of those industrial case studies, and electronics about 17%. Research addressed productivity, safety and human–robot interaction, with increasing attention to the latter as the decade progressed. The article emphasized the need for more work on complex tasks and the integration of collaborative systems into manufacturing.
+
+The review distinguishes the potential of collaborative robots from evidence about particular applications. It is not a systematic measurement of adoption across all factories, and does not establish that cobots are intrinsically safe or always more productive. Risk assessment and safeguards remain application-specific.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/assembly-dominated-a-decade-of-collaborative-robot-research-2019-12-06/
+
+Original source: https://doi.org/10.3390/robotics8040100
+
+Related on Robot Radio:
+• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>319</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/assembly-dominated-a-decade-of-collaborative-robot-research-2019-12-06/</link>
+<guid isPermaLink="false">9ae7f378-0d2b-54c2-8a33-2b4ba4068b64</guid>
+<pubDate>Sat, 05 Dec 2026 08:31:32 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64.mp3" length="2549803" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

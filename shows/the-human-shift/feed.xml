@@ -376,5 +376,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/fbdadfa6-641f-5b71-9ca3-e092ca68fdfe-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbdadfa6-641f-5b71-9ca3-e092ca68fdfe.mp3" length="1951703" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Social Robot Asks People to Help It Mark a Building</title>
+<description>On December 6, 2021, Ana Corrales-Paredes, María Malfaz, Verónica Egido-García and Miguel Salichs published research in Sensors describing a social robot that uses human conversation to gather information about places in an indoor environment.
+
+The team demonstrated the system using the social robot Maggie in the Betancourt Building at Universidad Carlos III de Madrid, Spain. The robot could ask questions about its location or destinations and use information provided by people in an environmental signage system using RFID tags. The demonstration explored both robot-initiated and human-initiated interactions.
+
+The paper reported implementation in one structured indoor environment. It did not establish performance in arbitrary buildings or report a comprehensive quantitative evaluation of navigation accuracy or interaction quality. The authors recommended broader testing and additional quantitative and qualitative research.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-social-robot-asks-people-to-help-it-mark-a-building-2021-12-06/
+
+Original source: https://doi.org/10.3390/s21238145
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift
+• A Robotics Class Begins by Asking Students What They Need: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>299</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-social-robot-asks-people-to-help-it-mark-a-building-2021-12-06/</link>
+<guid isPermaLink="false">dc2cd94d-6f2b-57ff-95de-5103f6e89e6c</guid>
+<pubDate>Sat, 05 Dec 2026 08:31:32 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c.mp3" length="2394740" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

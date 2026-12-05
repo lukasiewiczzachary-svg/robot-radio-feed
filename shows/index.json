@@ -3375,6 +3375,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c.mp3",
+     "audio_bytes": 2394740,
+     "audio_sha256": "7a9abc5fcb2e458c84da6344f2fa93a7956f708b2a4012a0bd38e33b90d973d7",
+     "event_id": "the-human-shift-a-social-robot-asks-people-to-help-it-mark-a-building-2021-12-06",
+     "guid": "dc2cd94d-6f2b-57ff-95de-5103f6e89e6c",
+     "locale": "en-us",
+     "source_ids": [
+      "aba5f24399de2efccfc8c7180b441a667483c9d6ce24326dcd0f56ffcf56d449"
+     ],
+     "source_url": "https://doi.org/10.3390/s21238145"
+    },
+    {
      "audio": "audio/fbdadfa6-641f-5b71-9ca3-e092ca68fdfe.mp3",
      "audio_bytes": 1951703,
      "audio_sha256": "dc7f71d71b12378b5093c46e2008969932ad3e1bd89727a4fdfdea83fc3832bb",
@@ -4430,6 +4442,18 @@
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
+    {
+     "audio": "audio/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64.mp3",
+     "audio_bytes": 2549803,
+     "audio_sha256": "b17d86fc73e2a114d302e6c412655f68d5f3e4aa4821c1bf9b06a743eb639b03",
+     "event_id": "the-shared-workcell-assembly-dominated-a-decade-of-collaborative-robot-research-2019-12-06",
+     "guid": "9ae7f378-0d2b-54c2-8a33-2b4ba4068b64",
+     "locale": "en-us",
+     "source_ids": [
+      "21be3af3478615f0a77d70ffee2412a62e6fb79585756e58b7fdcc606ed326ef"
+     ],
+     "source_url": "https://doi.org/10.3390/robotics8040100"
+    },
     {
      "audio": "audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3",
      "audio_bytes": 2268516,
