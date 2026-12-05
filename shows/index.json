@@ -3285,6 +3285,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/01e4e239-5c9f-5f05-9378-1f25e23934f6.mp3",
+     "audio_bytes": 2406234,
+     "audio_sha256": "6524f1a2cd7f859fb69b86aef33eb2a01adc8b773768bafd72a3381c08f65b25",
+     "event_id": "robotics-capital-massrobotics-opens-sixth-healthcare-robotics-catalyst-applications-2026-10-15",
+     "guid": "01e4e239-5c9f-5f05-9378-1f25e23934f6",
+     "locale": "en-us",
+     "source_ids": [
+      "25340166274f373825cc253945e7dcd142f54d47cbf627d018c40b1aaa41f66f"
+     ],
+     "source_url": "https://www.massrobotics.org/massrobotics-opens-applications-for-healthcare-robotics-catalyst-program-cohort-6-presented-by-festo-mitsubishi-electric-us-novanta-and-intel/"
+    },
+    {
+     "audio": "audio/3159357a-d77f-5f1d-b5c0-cc2c20796362.mp3",
+     "audio_bytes": 2310730,
+     "audio_sha256": "10f5a0bc528a32a15bbdc1264b1b9b7e6b2b036e72c2f0c2061a217e9b7e1171",
+     "event_id": "robotics-capital-massrobotics-celebrates-colin-angles-commonwealth-award-2026-03-23",
+     "guid": "3159357a-d77f-5f1d-b5c0-cc2c20796362",
+     "locale": "en-us",
+     "source_ids": [
+      "1fef21a80bd2e833a417914a209cde2405eff44633892005e21df4c5372c1338"
+     ],
+     "source_url": "https://www.massrobotics.org/honoring-a-robotics-pioneer-colin-angle-receives-the-masstlc-commonwealth-award/"
+    },
+    {
+     "audio": "audio/4e9cebb1-5165-5210-8e58-0869506010b6.mp3",
+     "audio_bytes": 2262456,
+     "audio_sha256": "2d716761106737b8b6eeabceaf2393f1a06a5a484e5618d210d9a750835d4934",
+     "event_id": "robotics-capital-massrobotics-and-forge-announce-climate-robotics-track-for-climatech-2027-2026-12-03",
+     "guid": "4e9cebb1-5165-5210-8e58-0869506010b6",
+     "locale": "en-us",
+     "source_ids": [
+      "28b622785a610a04053110d9c69ea43f7d42ee7227d2fab5c858a4da3e03f49d"
+     ],
+     "source_url": "https://www.massrobotics.org/massrobotics-joins-forges-climatech-2027-to-lead-climate-x-robotics-spotlight-track/"
+    },
+    {
      "audio": "audio/07597af2-e505-59cc-ab89-10694670eee8.mp3",
      "audio_bytes": 2273532,
      "audio_sha256": "4c6f8414266728a4ac4261323ab5ace627bd56db1d654b38e927306f0f845ba3",
@@ -4922,6 +4958,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9.mp3",
+     "audio_bytes": 2158802,
+     "audio_sha256": "9e2825964062772d77e36653e1d45e3767b6fff6fee74541ce15c0d2be3a4336",
+     "event_id": "the-human-shift-michigan-researchers-explore-artists-experiences-of-painting-with-robots-2026-06-23",
+     "guid": "438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9",
+     "locale": "en-us",
+     "source_ids": [
+      "8e11637d3b979a20147e6be25b141eb416958dff70dd1b8b0000d0721e784f7d"
+     ],
+     "source_url": "https://robotics.umich.edu/news/2026/artists-paint-with-robots-to-study-creative-expression/"
+    },
+    {
+     "audio": "audio/7a0ba464-e290-5821-8cdb-acffb4284afb.mp3",
+     "audio_bytes": 2302580,
+     "audio_sha256": "e43a149903540eb5e5a109d5c4d0eb3d8d00447c281130d766cf9a940728201e",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-and-magnanibots-announce-bilingual-education-partnership-2026-04-20",
+     "guid": "7a0ba464-e290-5821-8cdb-acffb4284afb",
+     "locale": "en-us",
+     "source_ids": [
+      "7d243518c0704f51102765039e3276ce27a4c50e099a7f5f9ce68b393f7c9913"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_magnanibots_2026.html"
+    },
     {
      "audio": "audio/f9b2173d-7fb0-504e-9597-f591bc8eeff2.mp3",
      "audio_bytes": 2364647,

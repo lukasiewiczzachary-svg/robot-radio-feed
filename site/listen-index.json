@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "MassRobotics Opens Sixth Healthcare Robotics Catalyst Applications",
+    "description": "MassRobotics opened applications for its sixth planned non-equity healthcare robotics mentorship cohort. Intel joined the steering committee alongside Festo, Novanta and Mitsubishi Electric US. The organizer reported 35 prior participants and more than $180 million disclosed alumni financing; this does not establish program causation or future investment.",
+    "date": "2026-12-05T23:10:06.911Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/01e4e239-5c9f-5f05-9378-1f25e23934f6.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 301,
+    "guid": "01e4e239-5c9f-5f05-9378-1f25e23934f6"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Michigan Researchers Explore Artists’ Experiences of Painting With Robots",
+    "description": "Michigan Robotics reported a study involving eight abstract artists who painted collaboratively with one another and a robot over three weeks. Its focus is their experiences and interpretations, rather than proof of universal artistic preferences or machine creativity.",
+    "date": "2026-12-05T23:10:06.911Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 270,
+    "guid": "438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "MassRobotics Celebrates Colin Angle’s Commonwealth Award",
+    "description": "MassRobotics reported on the Massachusetts Technology Leadership Council’s Commonwealth Award to iRobot co-founder Colin Angle, presented March 19. The organization recognized his community leadership and mentorship in addition to the company’s commercial history.",
+    "date": "2026-12-05T23:10:06.911Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3159357a-d77f-5f1d-b5c0-cc2c20796362.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 289,
+    "guid": "3159357a-d77f-5f1d-b5c0-cc2c20796362"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Robotics Academy and Magnanibots Announce Bilingual Education Partnership",
+    "description": "Carnegie Mellon Robotics Academy and Magnanibots announced a Colombia-focused bilingual educational partnership in robotics and computing, with opportunities to pursue credentials through the CS-STEM Network. Outcomes and enrollment are not yet reported.",
+    "date": "2026-12-05T23:10:06.911Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a0ba464-e290-5821-8cdb-acffb4284afb.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 288,
+    "guid": "7a0ba464-e290-5821-8cdb-acffb4284afb"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "MassRobotics and Forge Announce Climate Robotics Track for ClimaTech 2027",
+    "description": "MassRobotics and Forge announced a planned climate robotics spotlight track at ClimaTech 2027, intended to bring robotics founders, potential buyers, investors and policymakers together. The organizers reported 1,600 registrations for their 2026 conference; that is a past figure rather than projected attendance or a promised business outcome.",
+    "date": "2026-12-05T23:10:06.911Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4e9cebb1-5165-5210-8e58-0869506010b6.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 283,
+    "guid": "4e9cebb1-5165-5210-8e58-0869506010b6"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "Perseverance Surpasses Opportunity’s Mars Distance Record",

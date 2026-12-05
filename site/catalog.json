@@ -1,6 +1,106 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "massrobotics-opens-sixth-healthcare-robotics-catalyst-applications-2026-10-15",
+    "lang": "en",
+    "title": "MassRobotics Opens Sixth Healthcare Robotics Catalyst Applications",
+    "description": "MassRobotics opened applications for its sixth planned non-equity healthcare robotics mentorship cohort. Intel joined the steering committee alongside Festo, Novanta and Mitsubishi Electric US. The organizer reported 35 prior participants and more than $180 million disclosed alumni financing; this does not establish program causation or future investment.",
+    "original": "2026-10-15",
+    "published": "2026-10-15",
+    "source": "https://www.massrobotics.org/massrobotics-opens-applications-for-healthcare-robotics-catalyst-program-cohort-6-presented-by-festo-mitsubishi-electric-us-novanta-and-intel/",
+    "paragraphs": [
+      "MassRobotics opened applications for its sixth planned non-equity healthcare robotics mentorship cohort. Intel joined the steering committee alongside Festo, Novanta and Mitsubishi Electric US. The organizer reported 35 prior participants and more than $180 million disclosed alumni financing; this does not establish program causation or future investment."
+    ],
+    "audio": {
+      "id": "01e4e239-5c9f-5f05-9378-1f25e23934f6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/01e4e239-5c9f-5f05-9378-1f25e23934f6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-researchers-explore-artists-experiences-of-painting-with-robots-2026-06-23",
+    "lang": "en",
+    "title": "Michigan Researchers Explore Artists’ Experiences of Painting With Robots",
+    "description": "Michigan Robotics reported a study involving eight abstract artists who painted collaboratively with one another and a robot over three weeks. Its focus is their experiences and interpretations, rather than proof of universal artistic preferences or machine creativity.",
+    "original": "2026-06-23",
+    "published": "2026-06-23",
+    "source": "https://robotics.umich.edu/news/2026/artists-paint-with-robots-to-study-creative-expression/",
+    "paragraphs": [
+      "Michigan Robotics reported a study involving eight abstract artists who painted collaboratively with one another and a robot over three weeks. Its focus is their experiences and interpretations, rather than proof of universal artistic preferences or machine creativity."
+    ],
+    "audio": {
+      "id": "438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "massrobotics-celebrates-colin-angles-commonwealth-award-2026-03-23",
+    "lang": "en",
+    "title": "MassRobotics Celebrates Colin Angle’s Commonwealth Award",
+    "description": "MassRobotics reported on the Massachusetts Technology Leadership Council’s Commonwealth Award to iRobot co-founder Colin Angle, presented March 19. The organization recognized his community leadership and mentorship in addition to the company’s commercial history.",
+    "original": "2026-03-23",
+    "published": "2026-03-23",
+    "source": "https://www.massrobotics.org/honoring-a-robotics-pioneer-colin-angle-receives-the-masstlc-commonwealth-award/",
+    "paragraphs": [
+      "MassRobotics reported on the Massachusetts Technology Leadership Council’s Commonwealth Award to iRobot co-founder Colin Angle, presented March 19. The organization recognized his community leadership and mentorship in addition to the company’s commercial history."
+    ],
+    "audio": {
+      "id": "3159357a-d77f-5f1d-b5c0-cc2c20796362",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3159357a-d77f-5f1d-b5c0-cc2c20796362.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "carnegie-mellon-robotics-academy-and-magnanibots-announce-bilingual-education-partnership-2026-04-20",
+    "lang": "en",
+    "title": "Carnegie Mellon Robotics Academy and Magnanibots Announce Bilingual Education Partnership",
+    "description": "Carnegie Mellon Robotics Academy and Magnanibots announced a Colombia-focused bilingual educational partnership in robotics and computing, with opportunities to pursue credentials through the CS-STEM Network. Outcomes and enrollment are not yet reported.",
+    "original": "2026-04-20",
+    "published": "2026-04-20",
+    "source": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_magnanibots_2026.html",
+    "paragraphs": [
+      "Carnegie Mellon Robotics Academy and Magnanibots announced a Colombia-focused bilingual educational partnership in robotics and computing, with opportunities to pursue credentials through the CS-STEM Network. Outcomes and enrollment are not yet reported."
+    ],
+    "audio": {
+      "id": "7a0ba464-e290-5821-8cdb-acffb4284afb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a0ba464-e290-5821-8cdb-acffb4284afb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "massrobotics-and-forge-announce-climate-robotics-track-for-climatech-2027-2026-12-03",
+    "lang": "en",
+    "title": "MassRobotics and Forge Announce Climate Robotics Track for ClimaTech 2027",
+    "description": "MassRobotics and Forge announced a planned climate robotics spotlight track at ClimaTech 2027, intended to bring robotics founders, potential buyers, investors and policymakers together. The organizers reported 1,600 registrations for their 2026 conference; that is a past figure rather than projected attendance or a promised business outcome.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.massrobotics.org/massrobotics-joins-forges-climatech-2027-to-lead-climate-x-robotics-spotlight-track/",
+    "paragraphs": [
+      "MassRobotics and Forge announced a planned climate robotics spotlight track at ClimaTech 2027, intended to bring robotics founders, potential buyers, investors and policymakers together. The organizers reported 1,600 registrations for their 2026 conference; that is a past figure rather than projected attendance or a promised business outcome."
+    ],
+    "audio": {
+      "id": "4e9cebb1-5165-5210-8e58-0869506010b6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4e9cebb1-5165-5210-8e58-0869506010b6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "perseverance-surpasses-opportunitys-mars-distance-record-2026-10-12",
