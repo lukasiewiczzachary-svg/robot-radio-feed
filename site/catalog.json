@@ -1,6 +1,70 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "medrobotics-discloses-nearly-20-million-in-equity-financing-2017-01-26",
+    "lang": "en",
+    "title": "Medrobotics Discloses Nearly $20 Million in Equity Financing",
+    "description": "Medrobotics Corp filed a notice of an exempt equity offering with the U.S. Securities and Exchange Commission. The issuer reported raising $19,999,998 from 12 investors, with no remaining amount to be sold. The first sale was dated January 20.",
+    "original": "2017-01-26",
+    "published": "2017-01-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1435980/000143598017000001/xslFormDX01/primary_doc.xml",
+    "paragraphs": [
+      "Medrobotics Corp filed a notice of an exempt equity offering with the U.S. Securities and Exchange Commission. The issuer reported raising $19,999,998 from 12 investors, with no remaining amount to be sold. The first sale was dated January 20.",
+      "The filing provides the financing amount, not a valuation, a revenue figure or evidence of clinical effectiveness. It is an issuer disclosure that does not establish that the SEC reviewed or approved the investment."
+    ],
+    "audio": {
+      "id": "bc8724cb-473e-5926-921b-0952ef89549b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bc8724cb-473e-5926-921b-0952ef89549b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "kuka-and-td-synnex-open-a-new-distribution-channel-for-industrial-robotics-2026-10-07",
+    "lang": "en",
+    "title": "KUKA and TD SYNNEX Open a New Distribution Channel for Industrial Robotics",
+    "description": "KUKA Group and technology distributor TD SYNNEX announced a distribution agreement, starting with industrial mobile robotics. The initial commercial rollout covers the United States, United Kingdom, France, Spain and Benelux. Partner education and support are included; other markets and product categories are planned.",
+    "original": "2026-10-07",
+    "published": "2026-10-07",
+    "source": "https://www.kuka.com/en-us/company/press/news/2026/10/kuka-group-and-td-synnex-partner-to-advance-physical-ai",
+    "paragraphs": [
+      "KUKA Group and technology distributor TD SYNNEX announced a distribution agreement, starting with industrial mobile robotics. The initial commercial rollout covers the United States, United Kingdom, France, Spain and Benelux. Partner education and support are included; other markets and product categories are planned.",
+      "The agreement is a commercial distribution milestone rather than evidence of installed robots, sales, operational or productivity gains. Financial terms were not disclosed in the announcement."
+    ],
+    "audio": {
+      "id": "9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "cenotian-raises-48-million-to-finance-factory-automation-projects-2026-12-01",
+    "lang": "en",
+    "title": "Cenotian Raises $48 Million to Finance Factory Automation Projects",
+    "description": "Cenotian's investors announced backing for the industrial robotics financing business, with Plural describing its investment in a December 1 note. The company reports $48 million raised, and the investors identify the financing as pre-seed. Cenotian aims to address working-capital constraints faced by machine builders and integrators during factory automation projects.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.pluralplatform.com/features/why-we-invested-in-cenotian",
+    "paragraphs": [
+      "Cenotian's investors announced backing for the industrial robotics financing business, with Plural describing its investment in a December 1 note. The company reports $48 million raised, and the investors identify the financing as pre-seed. Cenotian aims to address working-capital constraints faced by machine builders and integrators during factory automation projects.",
+      "The announced funding is not a measure of completed deployments, revenue, profitability or a guarantee of project success. The sources do not establish a company valuation or the division of the total among types of capital.",
+      "Sources: [Plural, December 1, 2026](https://www.pluralplatform.com/features/why-we-invested-in-cenotian); [Cenotian](https://cenotian.com/)."
+    ],
+    "audio": {
+      "id": "9c16bcd5-d07d-5e35-b005-6f86aad0dea8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9c16bcd5-d07d-5e35-b005-6f86aad0dea8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "ossurs-integrated-prosthetic-leg-receives-a-popular-science-award-2012-11-14",
@@ -9218,8 +9282,8 @@
     "show_name": "Robotics Capital",
     "key": "what-locus-raised-to-scale-2022-11-29",
     "lang": "en",
-    "title": "What Locus Raised to Scale",
-    "description": "A source-grounded look at Locus Robotics's November 29, 2022 announcement of a 117 million US dollar Series F round and a company-reported valuation near 2 billion US dollars, distinguishing round size from valuation and flagging the commercial questions the release leaves open.",
+    "title": "Locus Robotics Raises $117 Million in Series F Financing",
+    "description": "On November 29, 2022, Locus Robotics announced $117 million in Series F capital led by Goldman Sachs Asset Management and G2 Venture Partners. The warehouse robotics company said the financing brought its valuation close to $2 billion and would support continued expansion. The round size and valuation are separate figures; neither establishes sales, profitability, or measured performance in a warehouse. This is an investment milestone, not a deployment count.",
     "original": "2022-11-29",
     "published": "2022-11-29",
     "source": "https://locusrobotics.com/news/117-million-in-series-f-funding-bringing-valuation-close-to-2-billion/",
@@ -9254,8 +9318,8 @@
     "show_name": "Orbit Workshop",
     "key": "when-webb-opened-its-solar-array-2021-12-25",
     "lang": "en",
-    "title": "When Webb Opened Its Solar Array",
-    "description": "On December 25, 2021, NASA confirmed the James Webb Space Telescope’s solar array had opened and was supplying power. Launch reports and an earlier sunshield test show why that first milestone was distinct from making the observatory ready for science.",
+    "title": "NASA Confirms the Webb Telescope Has Power",
+    "description": "On December 25, 2021, NASA reported that the James Webb Space Telescope’s solar array was open and supplying power. The first confirmed power milestone came on launch day; it did not mean the observatory was ready to begin scientific observations.",
     "original": "2021-12-25",
     "published": "2021-12-25",
     "source": "https://science.nasa.gov/blogs/webb/2021/12/25/solar-array-deployed/",
@@ -9737,8 +9801,8 @@
     "show_name": "Planetary Rovers",
     "key": "when-nasa-picked-two-moon-dust-plans-2020-12-04",
     "lang": "en",
-    "title": "When NASA Picked Two Moon Dust Plans",
-    "description": "On December 4, 2020, Tokyo-based ispace reported NASA awards to its Japanese and Luxembourg teams for collecting and selling lunar regolith. Planetary Rovers contrasts a lander proposal for Lacus Somniorum with a rover proposal for the lunar south pole, explains the photographic and location evidence NASA needed, and distinguishes a planned transfer of ownership on the Moon from a sample returned to Earth.",
+    "title": "NASA Selects Two ispace Proposals for Lunar Regolith Purchases",
+    "description": "On December 4, 2020, ispace announced NASA selections involving its Japanese and Luxembourg teams for proposed lunar regolith purchases. These were contracts for intended collections and ownership transfers, not evidence that samples had been gathered or returned to Earth.",
     "original": "2020-12-04",
     "published": "2020-12-04",
     "source": "https://2022.ispace-inc.com/wp-content/uploads/2020/12/Release_NASARegolith.pdf",
@@ -10681,8 +10745,8 @@
     "show_name": "Orbit Workshop",
     "key": "when-hayabusa2-called-home-2014-12-03",
     "lang": "en",
-    "title": "When Hayabusa2 Called Home",
-    "description": "On December 3, 2014, Japan’s space agency reported that NASA’s Goldstone ground station in California had heard from Hayabusa2. Orbit Workshop follows the separate evidence for launch, separation, radio contact, opened solar panels and the planned trajectory, and explains what the agency still had to establish during early checkout.",
+    "title": "Japan Confirms First Contact With Hayabusa2",
+    "description": "On December 3, 2014, JAXA reported radio contact with its Hayabusa2 asteroid exploration spacecraft and confirmed that its solar panels had opened. The confirmation marked an early mission milestone, not completed asteroid exploration or a sample return.",
     "original": "2014-12-03",
     "published": "2014-12-03",
     "source": "https://www.jaxa.jp/press/2014/12/20141203_hayabusa2_j.html",
@@ -11170,8 +11234,8 @@
     "show_name": "Orbit Workshop",
     "key": "when-mars-polar-lander-did-not-call-home-1999-12-05",
     "lang": "en",
-    "title": "When Mars Polar Lander Did Not Call Home",
-    "description": "NASA’s Mars Polar Lander has not made contact. The Jet Propulsion Laboratory said Sunday that the flight team listened for about half an hour through Mars Global Surveyor, a spacecraft already orbiting the planet, beginning around 11 a.m. Pacific. It detected no signal from the lander. A later update reported that another attempt Sunday night was unsuccessful.",
+    "title": "NASA Still Has No Signal From Mars Polar Lander",
+    "description": "On December 5, 1999, NASA’s Jet Propulsion Laboratory reported that continuing efforts to contact Mars Polar Lander had not detected a signal. Controllers had not yet concluded what happened to the spacecraft; the status update distinguished an unsuccessful communications attempt from a confirmed cause of the loss.",
     "original": "1999-12-05",
     "published": "1999-12-05",
     "source": "https://www.jpl.nasa.gov/nmp/ds2/news/pressreleases/mpl991205.html",

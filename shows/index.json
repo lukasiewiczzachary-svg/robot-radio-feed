@@ -3021,6 +3021,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/bc8724cb-473e-5926-921b-0952ef89549b.mp3",
+     "audio_bytes": 2213554,
+     "audio_sha256": "e0cf2ddb0b313f59a347ce85dcd32ae54a1df13306143ca549cb82613ed02d80",
+     "event_id": "robotics-capital-medrobotics-discloses-nearly-20-million-in-equity-financing-2017-01-26",
+     "guid": "bc8724cb-473e-5926-921b-0952ef89549b",
+     "locale": "en-us",
+     "source_ids": [
+      "de56f093aa46ff1133d9fd6bca1c206a90d584293cf2f6cc2969aebc9d699a11"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1435980/000143598017000001/xslFormDX01/primary_doc.xml"
+    },
+    {
+     "audio": "audio/9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012.mp3",
+     "audio_bytes": 2246155,
+     "audio_sha256": "b9017b48f6dd286e380bcc75d28dd63e302e0e9a915fc26e955bd9d63b1fa3ef",
+     "event_id": "robotics-capital-kuka-and-td-synnex-open-a-new-distribution-channel-for-industrial-robotics-2026-10-07",
+     "guid": "9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012",
+     "locale": "en-us",
+     "source_ids": [
+      "bcbd171efb3de844f4147fbca8263d9c3d5c38098ff34e1d9fd1f6dc64b2c016"
+     ],
+     "source_url": "https://www.kuka.com/en-us/company/press/news/2026/10/kuka-group-and-td-synnex-partner-to-advance-physical-ai"
+    },
+    {
+     "audio": "audio/9c16bcd5-d07d-5e35-b005-6f86aad0dea8.mp3",
+     "audio_bytes": 2218361,
+     "audio_sha256": "504a86eab000bfe6b541ed52fac0486236dadbcb139c51a05cc819c5af5c4b6d",
+     "event_id": "robotics-capital-cenotian-raises-48-million-to-finance-factory-automation-projects-2026-12-01",
+     "guid": "9c16bcd5-d07d-5e35-b005-6f86aad0dea8",
+     "locale": "en-us",
+     "source_ids": [
+      "9bf8b61da1fcf18262b7ae12b17d0fee47b9b3294c40f4ad750770fc2411a6b5"
+     ],
+     "source_url": "https://www.pluralplatform.com/features/why-we-invested-in-cenotian"
+    },
+    {
      "audio": "audio/1d0d9e25-2c60-5eb3-85e5-257660b62e0f.mp3",
      "audio_bytes": 2283145,
      "audio_sha256": "a5c71761960f0f28127b7ce5ab070f985191a3ba656647d581ab93dd04efa397",
