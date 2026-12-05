@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-1988-patent-addresses-color-differences-in-produce-sorting-1988-12-06",
+    "lang": "en",
+    "title": "A 1988 Patent Addresses Color Differences in Produce Sorting",
+    "description": "US Patent 4790022, granted to Timothy J. Dennis and assigned to Lockwood Graders, describes a proposed method for detecting regions of color on objects for sorting. Green areas on potatoes illustrate why detecting a visual feature with a gradual boundary can be different from finding an object with a clear outline.",
+    "original": "1988-12-06",
+    "published": "1988-12-06",
+    "source": "https://patents.google.com/patent/US4790022A/en",
+    "paragraphs": [
+      "US Patent 4790022, granted to Timothy J. Dennis and assigned to Lockwood Graders, describes a proposed method for detecting regions of color on objects for sorting. Green areas on potatoes illustrate why detecting a visual feature with a gradual boundary can be different from finding an object with a clear outline.",
+      "The patent concerns image-based inspection and sorting as a design proposal. It does not establish sorting accuracy or a validated assessment of food quality."
+    ],
+    "audio": {
+      "id": "d0e15c06-d7c7-5315-8187-7797cf38ba2b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0e15c06-d7c7-5315-8187-7797cf38ba2b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-1977-garment-patent-addresses-the-problem-of-folding-fabric-consistently-1977-12-06",
+    "lang": "en",
+    "title": "A 1977 Garment Patent Addresses the Problem of Folding Fabric Consistently",
+    "description": "Hubert Blessing's US Patent 4061327 describes an apparatus for folding and creasing fabric in garment manufacturing. It identifies a problem familiar to manufacturers working with flexible materials: a fold must occur in the appropriate place and remain useful as the piece moves onward.",
+    "original": "1977-12-06",
+    "published": "1977-12-06",
+    "source": "https://patents.google.com/patent/US4061327A/en",
+    "paragraphs": [
+      "Hubert Blessing's US Patent 4061327 describes an apparatus for folding and creasing fabric in garment manufacturing. It identifies a problem familiar to manufacturers working with flexible materials: a fold must occur in the appropriate place and remain useful as the piece moves onward.",
+      "The patent records a proposed solution for positioning, folding and transferring garment workpieces, rather than measured production results or a documented installation."
+    ],
+    "audio": {
+      "id": "dd9e2c53-0999-57a0-b37b-973f7827ae6f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd9e2c53-0999-57a0-b37b-973f7827ae6f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "nasa-marks-the-2009-first-robotics-championship-results-2009-04-20",

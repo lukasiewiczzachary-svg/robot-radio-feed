@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "title": "A 1988 Patent Addresses Color Differences in Produce Sorting",
+    "description": "US Patent 4790022, granted to Timothy J. Dennis and assigned to Lockwood Graders, describes a proposed method for detecting regions of color on objects for sorting. Green areas on potatoes illustrate why detecting a visual feature with a gradual boundary can be different from finding an object with a clear outline.",
+    "date": "2026-12-05T14:38:57.609Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0e15c06-d7c7-5315-8187-7797cf38ba2b.mp3",
+    "feed": "/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+    "duration": 298,
+    "guid": "d0e15c06-d7c7-5315-8187-7797cf38ba2b"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A 1977 Garment Patent Addresses the Problem of Folding Fabric Consistently",
+    "description": "Hubert Blessing's US Patent 4061327 describes an apparatus for folding and creasing fabric in garment manufacturing. It identifies a problem familiar to manufacturers working with flexible materials: a fold must occur in the appropriate place and remain useful as the piece moves onward.",
+    "date": "2026-12-05T14:38:57.609Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd9e2c53-0999-57a0-b37b-973f7827ae6f.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 262,
+    "guid": "dd9e2c53-0999-57a0-b37b-973f7827ae6f"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "NASA Marks the 2009 FIRST Robotics Championship Results",

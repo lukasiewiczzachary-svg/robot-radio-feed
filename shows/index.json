@@ -75,6 +75,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/d0e15c06-d7c7-5315-8187-7797cf38ba2b.mp3",
+     "audio_bytes": 2384082,
+     "audio_sha256": "505efe1959863a43ed9d1d77f5139722d8c40ecec335600924f5b0b522282639",
+     "event_id": "agricultural-robotics-a-1988-patent-addresses-color-differences-in-produce-sorting-1988-12-06",
+     "guid": "d0e15c06-d7c7-5315-8187-7797cf38ba2b",
+     "locale": "en-us",
+     "source_ids": [
+      "19bedd22e3e303d2ebbfc30ef5dcef5a799b3acc709a1cdc71d1579894762698"
+     ],
+     "source_url": "https://patents.google.com/patent/US4790022A/en"
+    },
+    {
      "audio": "audio/4b8416c1-d0d4-58d3-a84a-ce461fc66f40.mp3",
      "audio_bytes": 2269979,
      "audio_sha256": "ec64a007389046f96de5a86c5ef4844313e78e59a560330f1b09bc8ea074bde8",
@@ -4828,6 +4840,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/dd9e2c53-0999-57a0-b37b-973f7827ae6f.mp3",
+     "audio_bytes": 2097571,
+     "audio_sha256": "b51a2935476d26554f9c00d13622a8133d724a9d7d58e86f3031723f66e19891",
+     "event_id": "the-robot-cell-a-1977-garment-patent-addresses-the-problem-of-folding-fabric-consistently-1977-12-06",
+     "guid": "dd9e2c53-0999-57a0-b37b-973f7827ae6f",
+     "locale": "en-us",
+     "source_ids": [
+      "8fdb352b0e3f09d3a83b606cb9269a2eaa145db6eb2b3aa4237a08445e20a403"
+     ],
+     "source_url": "https://patents.google.com/patent/US4061327A/en"
+    },
     {
      "audio": "audio/cc9346d1-9dbf-5b66-8c58-8b0a5b515043.mp3",
      "audio_bytes": 2334136,

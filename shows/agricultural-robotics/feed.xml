@@ -509,5 +509,17 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/4b8416c1-d0d4-58d3-a84a-ce461fc66f40-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b8416c1-d0d4-58d3-a84a-ce461fc66f40.mp3" length="2269979" type="audio/mpeg"/>
 </item>
+<item>
+<title>A 1988 Patent Addresses Color Differences in Produce Sorting</title>
+<description>&lt;p&gt;US Patent 4790022, granted to Timothy J. Dennis and assigned to Lockwood Graders, describes a proposed method for detecting regions of color on objects for sorting. Green areas on potatoes illustrate why detecting a visual feature with a gradual boundary can be different from finding an object with a clear outline.&lt;/p&gt;&lt;p&gt;The patent concerns image-based inspection and sorting as a design proposal. It does not establish sorting accuracy or a validated assessment of food quality.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-1988-patent-addresses-color-differences-in-produce-sorting-1988-12-06/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/US4790022A/en&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics&quot;&gt;Agricultural Robotics&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/&quot;&gt;One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>298</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-1988-patent-addresses-color-differences-in-produce-sorting-1988-12-06/</link>
+<guid isPermaLink="false">d0e15c06-d7c7-5315-8187-7797cf38ba2b</guid>
+<pubDate>Sat, 05 Dec 2026 14:38:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/d0e15c06-d7c7-5315-8187-7797cf38ba2b-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0e15c06-d7c7-5315-8187-7797cf38ba2b.mp3" length="2384082" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
