@@ -4431,6 +4431,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/4a448507-ad3b-5972-9cff-7ef971481f2f.mp3",
+     "audio_bytes": 2415220,
+     "audio_sha256": "e84b27b325e9d51f421462a1fc49a86f00cc6fd3d36b6381c1fb623e14eca56e",
+     "event_id": "the-human-shift-neapolis-university-and-robotics-lab-place-third-at-robotex-international-2019-12-06",
+     "guid": "4a448507-ad3b-5972-9cff-7ef971481f2f",
+     "locale": "en-us",
+     "source_ids": [
+      "68a4a1cb837b3e49ed6453ed9a9204b61ed391d73a162078865d7ca2dfe4d425"
+     ],
+     "source_url": "https://www.nup.ac.cy/news/the-computer-science-department-of-the-university-attends-the-robotex-international-2019-contest/"
+    },
+    {
      "audio": "audio/f78a2554-9afb-5670-b906-08a481300c80.mp3",
      "audio_bytes": 2173012,
      "audio_sha256": "e02356303b953a8c6b30d465f7c407110602014d0e83e7cad83e79362c198bb3",
