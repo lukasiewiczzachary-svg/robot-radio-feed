@@ -1078,5 +1078,49 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/319182d3-05bd-55b4-b67c-648b3d9b8584-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/319182d3-05bd-55b4-b67c-648b3d9b8584.mp3" length="2291713" type="audio/mpeg"/>
 </item>
+<item>
+<title>Toyota Coordinates a Robot With a Moving Workpiece</title>
+<description>A Toyota and Toyota Central Research patent granted on December 8, 1987, US patent 4712183, describes a tracking robot apparatus that coordinates a robot with a device moving the workpiece. Inventors Osamu Shiroshita, Yasuo Ishiguro and Yoshizumi Itou identify continuous tape application during vehicle-window preparation as an example of work made difficult by interruptions and resetting the relationship between the robot and part.
+
+The patent proposes preserving that relative relationship as the workpiece moves. It is an engineering proposal, not proof of deployment, measured productivity or safety certification.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/toyota-coordinates-a-robot-with-a-moving-workpiece-1987-12-08/
+
+Original source: https://patents.google.com/patent/US4712183A/en
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>263</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/toyota-coordinates-a-robot-with-a-moving-workpiece-1987-12-08/</link>
+<guid isPermaLink="false">770d56b5-8bc3-5026-b0d1-377eaaf18b44</guid>
+<pubDate>Sat, 05 Dec 2026 10:06:58 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/770d56b5-8bc3-5026-b0d1-377eaaf18b44-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/770d56b5-8bc3-5026-b0d1-377eaaf18b44.mp3" length="2104885" type="audio/mpeg"/>
+</item>
+<item>
+<title>Spectram Joins Meltio’s Swedish Robot Integration Network</title>
+<description>Sweden&#x27;s 3DVerkstan announced a partnership with Spectram on December 8, 2021, bringing together robotic industrial integration services and Meltio&#x27;s metal additive manufacturing technology. Spectram, part of Spectrum Technology, was identified as an official Meltio integrator in Sweden.
+
+Christian Magnusson, Gerard García and Daniel Ljungstig described expectations for the partnership. A first Swedish integration demonstration was planned for early 2022, not reported as completed. The announcement gives no measured production performance, order values or safety certification.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/spectram-joins-meltios-swedish-robot-integration-network-2021-12-08/
+
+Original source: https://3dverkstan.se/spectram-partners-with-3dverkstan-as-meltio-robot-integrators/
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>276</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/spectram-joins-meltios-swedish-robot-integration-network-2021-12-08/</link>
+<guid isPermaLink="false">c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94</guid>
+<pubDate>Sat, 05 Dec 2026 10:06:58 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94.mp3" length="2207285" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

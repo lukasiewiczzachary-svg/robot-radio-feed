@@ -909,6 +909,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/768f74c4-c68b-5c49-a5e3-9e3e46e42bc5.mp3",
+     "audio_bytes": 2115752,
+     "audio_sha256": "772d4778a09b83aa0387f6d57da606bf17e01bbd663133a33217851a392234bf",
+     "event_id": "humanoid-dispatch-agibot-reports-5-000-robots-produced-across-three-product-families-2025-12-08",
+     "guid": "768f74c4-c68b-5c49-a5e3-9e3e46e42bc5",
+     "locale": "en-us",
+     "source_ids": [
+      "d4b426f9df023f8d0ecfb6eab4b24173cf74ae5abfa148d2e2ba64a3c8f2d538"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/agibot-announces-the-rollout-of-its-5-000th-mass-produced-humanoid-robot-302635127.html"
+    },
+    {
      "audio": "audio/f03fd9e0-8fa8-16b6-117a-6a21901084b4.mp3",
      "audio_bytes": 2774456,
      "audio_sha256": "f03fd9e08fa816b6117a6a21901084b49b35639a8a0dd2546681c051c69a5e9d",
@@ -1549,6 +1561,18 @@
   "orbit-workshop": {
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
+    {
+     "audio": "audio/6146fbdd-397e-52a1-8690-526445686f1c.mp3",
+     "audio_bytes": 2036758,
+     "audio_sha256": "cc95bde8323c10af1a23995adac3a1f999e3ec950882caba12f5300c17f8412e",
+     "event_id": "orbit-workshop-canada-awards-the-initial-requirements-contract-for-canadarm3-2020-12-08",
+     "guid": "6146fbdd-397e-52a1-8690-526445686f1c",
+     "locale": "en-us",
+     "source_ids": [
+      "cf2b48fe88f1d4086b3e3454ebfaba10b9ae4c9e167e95b71abb2de14db950c4"
+     ],
+     "source_url": "https://mda.space/article/mda-announces-contract-for-canadarm3"
+    },
     {
      "audio": "audio/b0de37ec-6506-8552-951e-cb4b24f9a178.mp3",
      "audio_bytes": 2490661,
@@ -3977,6 +4001,30 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94.mp3",
+     "audio_bytes": 2207285,
+     "audio_sha256": "edd7b035aedfcea993f049a8a421200034e9529c0e13b2bda2c5b9dadeeee37f",
+     "event_id": "the-robot-cell-spectram-joins-meltios-swedish-robot-integration-network-2021-12-08",
+     "guid": "c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94",
+     "locale": "en-us",
+     "source_ids": [
+      "b4ee00ab32f8e8602a137f9c405548318b320409217620090dd64d8c7fb5b6ad"
+     ],
+     "source_url": "https://3dverkstan.se/spectram-partners-with-3dverkstan-as-meltio-robot-integrators/"
+    },
+    {
+     "audio": "audio/770d56b5-8bc3-5026-b0d1-377eaaf18b44.mp3",
+     "audio_bytes": 2104885,
+     "audio_sha256": "308ef8277c952ddb1dee7db0da8b2615cbbb66a70c9b453a733ac1a7a617fefa",
+     "event_id": "the-robot-cell-toyota-coordinates-a-robot-with-a-moving-workpiece-1987-12-08",
+     "guid": "770d56b5-8bc3-5026-b0d1-377eaaf18b44",
+     "locale": "en-us",
+     "source_ids": [
+      "746b214804206ad5afafaa6fc54d35f8dead5271e5de2da4af281e3d80a5bd5d"
+     ],
+     "source_url": "https://patents.google.com/patent/US4712183A/en"
+    },
+    {
      "audio": "audio/319182d3-05bd-55b4-b67c-648b3d9b8584.mp3",
      "audio_bytes": 2291713,
      "audio_sha256": "0e038cf92e4106f3373ac3514da2a8618e94ea9740f7d366f48d261702f6a0c8",
@@ -4706,6 +4754,18 @@
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
+    {
+     "audio": "audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3",
+     "audio_bytes": 2253260,
+     "audio_sha256": "afeaee189924dfe1d2bbc998fd4ad8a95dd8ed43ada2d55fa3c1720c8c765fdd",
+     "event_id": "the-shared-workcell-simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08",
+     "guid": "8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f",
+     "locale": "en-us",
+     "source_ids": [
+      "aa46e1e9a0e4213b13a7a8311c8cca8e4e2755fea2137db5e849959fcb03672c"
+     ],
+     "source_url": "https://doi.org/10.3390/robotics12060168"
+    },
     {
      "audio": "audio/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64.mp3",
      "audio_bytes": 2549803,

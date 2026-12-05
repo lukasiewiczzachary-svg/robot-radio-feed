@@ -1,6 +1,112 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "canada-awards-the-initial-requirements-contract-for-canadarm3-2020-12-08",
+    "lang": "en",
+    "title": "Canada Awards the Initial Requirements Contract for Canadarm3",
+    "description": "On December 8, 2020, MDA announced a Canadian Space Agency contract for Phase A of Canadarm3, a planned robotic system for the lunar-orbiting Gateway station. The initial phase concerns requirements for future design and manufacturing, with options for later preliminary design, final design, and manufacturing/integration/test.",
+    "original": "2020-12-08",
+    "published": "2020-12-08",
+    "source": "https://mda.space/article/mda-announces-contract-for-canadarm3",
+    "paragraphs": [
+      "On December 8, 2020, MDA announced a Canadian Space Agency contract for Phase A of Canadarm3, a planned robotic system for the lunar-orbiting Gateway station. The initial phase concerns requirements for future design and manufacturing, with options for later preliminary design, final design, and manufacturing/integration/test.",
+      "The company envisaged a system of robotic arms, specialized science and maintenance tools and ground support. The announcement marks an initial contract, not completed hardware, launch, operational readiness or a definitive award of all later phases."
+    ],
+    "audio": {
+      "id": "6146fbdd-397e-52a1-8690-526445686f1c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6146fbdd-397e-52a1-8690-526445686f1c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "agibot-reports-5-000-robots-produced-across-three-product-families-2025-12-08",
+    "lang": "en",
+    "title": "Agibot Reports 5,000 Robots Produced Across Three Product Families",
+    "description": "Agibot reported the rollout of its 5,000th mass-produced humanoid robot on December 8, 2025. Its own breakdown was 1,742 A-Series robots, 1,846 X-Series robots and 1,412 G-Series robots. The total therefore spans multiple product families, not 5,000 identical full-size machines.",
+    "original": "2025-12-08",
+    "published": "2025-12-08",
+    "source": "https://www.prnewswire.com/news-releases/agibot-announces-the-rollout-of-its-5-000th-mass-produced-humanoid-robot-302635127.html",
+    "paragraphs": [
+      "Agibot reported the rollout of its 5,000th mass-produced humanoid robot on December 8, 2025. Its own breakdown was 1,742 A-Series robots, 1,846 X-Series robots and 1,412 G-Series robots. The total therefore spans multiple product families, not 5,000 identical full-size machines.",
+      "Co-founder, president and CTO Zhihui Peng discussed the company's future industrial ambitions. The milestone is a company-reported production count, not audited sales, delivered or active units, verified customer productivity or an independent safety finding."
+    ],
+    "audio": {
+      "id": "768f74c4-c68b-5c49-a5e3-9e3e46e42bc5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/768f74c4-c68b-5c49-a5e3-9e3e46e42bc5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "spectram-joins-meltios-swedish-robot-integration-network-2021-12-08",
+    "lang": "en",
+    "title": "Spectram Joins Meltio’s Swedish Robot Integration Network",
+    "description": "Sweden's 3DVerkstan announced a partnership with Spectram on December 8, 2021, bringing together robotic industrial integration services and Meltio's metal additive manufacturing technology. Spectram, part of Spectrum Technology, was identified as an official Meltio integrator in Sweden.",
+    "original": "2021-12-08",
+    "published": "2021-12-08",
+    "source": "https://3dverkstan.se/spectram-partners-with-3dverkstan-as-meltio-robot-integrators/",
+    "paragraphs": [
+      "Sweden's 3DVerkstan announced a partnership with Spectram on December 8, 2021, bringing together robotic industrial integration services and Meltio's metal additive manufacturing technology. Spectram, part of Spectrum Technology, was identified as an official Meltio integrator in Sweden.",
+      "Christian Magnusson, Gerard García and Daniel Ljungstig described expectations for the partnership. A first Swedish integration demonstration was planned for early 2022, not reported as completed. The announcement gives no measured production performance, order values or safety certification."
+    ],
+    "audio": {
+      "id": "c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "toyota-coordinates-a-robot-with-a-moving-workpiece-1987-12-08",
+    "lang": "en",
+    "title": "Toyota Coordinates a Robot With a Moving Workpiece",
+    "description": "A Toyota and Toyota Central Research patent granted on December 8, 1987, US patent 4712183, describes a tracking robot apparatus that coordinates a robot with a device moving the workpiece. Inventors Osamu Shiroshita, Yasuo Ishiguro and Yoshizumi Itou identify continuous tape application during vehicle-window preparation as an example of work made difficult by interruptions and resetting the relationship between the robot and part.",
+    "original": "1987-12-08",
+    "published": "1987-12-08",
+    "source": "https://patents.google.com/patent/US4712183A/en",
+    "paragraphs": [
+      "A Toyota and Toyota Central Research patent granted on December 8, 1987, US patent 4712183, describes a tracking robot apparatus that coordinates a robot with a device moving the workpiece. Inventors Osamu Shiroshita, Yasuo Ishiguro and Yoshizumi Itou identify continuous tape application during vehicle-window preparation as an example of work made difficult by interruptions and resetting the relationship between the robot and part.",
+      "The patent proposes preserving that relative relationship as the workpiece moves. It is an engineering proposal, not proof of deployment, measured productivity or safety certification."
+    ],
+    "audio": {
+      "id": "770d56b5-8bc3-5026-b0d1-377eaaf18b44",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/770d56b5-8bc3-5026-b0d1-377eaaf18b44.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08",
+    "lang": "en",
+    "title": "Simulated Robot Failures Change Workers’ Trust in a Virtual Workcell",
+    "description": "Franziska Legler and colleagues at Chemnitz University of Technology published a study on December 8, 2023 investigating human responses to simulated collaboration with a heavy-load robot. Forty participants experienced virtual scenarios, and the researchers compared responses with a similar real-world experiment.",
+    "original": "2023-12-08",
+    "published": "2023-12-08",
+    "source": "https://doi.org/10.3390/robotics12060168",
+    "paragraphs": [
+      "Franziska Legler and colleagues at Chemnitz University of Technology published a study on December 8, 2023 investigating human responses to simulated collaboration with a heavy-load robot. Forty participants experienced virtual scenarios, and the researchers compared responses with a similar real-world experiment.",
+      "Simulated failures significantly increased reported state anxiety and reduced trust. In failure-free scenarios the comparison found no statistically significant differences in measured responses, supporting further study of virtual methods, but not proving equivalence under all circumstances.",
+      "The evidence concerns human responses, not robot safety certification or physical risk. Higher-intensity emotional experiences remain a subject for further research."
+    ],
+    "audio": {
+      "id": "8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "aes-unveils-atlas-to-handle-solar-modules-on-construction-sites-2021-12-08",

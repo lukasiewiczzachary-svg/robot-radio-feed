@@ -317,5 +317,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64.mp3" length="2549803" type="audio/mpeg"/>
 </item>
+<item>
+<title>Simulated Robot Failures Change Workers’ Trust in a Virtual Workcell</title>
+<description>Franziska Legler and colleagues at Chemnitz University of Technology published a study on December 8, 2023 investigating human responses to simulated collaboration with a heavy-load robot. Forty participants experienced virtual scenarios, and the researchers compared responses with a similar real-world experiment.
+
+Simulated failures significantly increased reported state anxiety and reduced trust. In failure-free scenarios the comparison found no statistically significant differences in measured responses, supporting further study of virtual methods, but not proving equivalence under all circumstances.
+
+The evidence concerns human responses, not robot safety certification or physical risk. Higher-intensity emotional experiences remain a subject for further research.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08/
+
+Original source: https://doi.org/10.3390/robotics12060168
+
+Related on Robot Radio:
+• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
+• A Dataset Compares Manual and Robot-Assisted Work: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-dataset-compares-manual-and-robot-assisted-work-2025-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>282</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08/</link>
+<guid isPermaLink="false">8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f</guid>
+<pubDate>Sat, 05 Dec 2026 10:06:58 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3" length="2253260" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
