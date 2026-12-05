@@ -20,7 +20,7 @@
  const safe=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
  // The production catalog supplies independently reviewed article sources.
  const sourceURL=value=>{try{const u=new URL(value);const unsafe=[...u.searchParams].some(([k,v])=>/^(url|redirect|next|continue|target|destination)$/i.test(k)&&/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(v.trim()));return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&!unsafe&&u.hostname.includes('.')?u.href:''}catch{return ''}};
- const localAudio=value=>{try{const u=new URL(value,location.origin);return u.origin===location.origin&&!u.search&&!u.hash&&/^\/robot-radio-feed\/audio\/[a-z0-9-]+\.mp3$/.test(u.pathname)?u.href:''}catch{return ''}};
+ const localAudio=value=>{try{const u=new URL(value);return u.origin==='https://raw.githubusercontent.com'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&/^\/lukasiewiczzachary-svg\/robot-radio-feed\/main\/audio\/[a-z0-9-]+\.mp3$/.test(u.pathname)?u.href:''}catch{return ''}};
  const listenKeys=new Set();let listenUnavailable=false;
  const identity=(show,lang,guid,url)=>JSON.stringify([show,lang,guid,url]);
  const audioURL=row=>{
@@ -65,7 +65,7 @@
    card.append(el('p',dateLabel+date(m,d,Number(row.original.slice(0,4)),{dateStyle:'long'}),'rr-history-meta'));
    if(row.description)card.append(el('p',row.description));
    const links=el('p','','rr-history-links');links.append(a(sourceURL(row.source),srcText));
-   const audio=audioURL(row);if(audio)links.append(a(audio,listen));else links.append(el('span',listenUnavailable&&row.audio?t('Audio status unavailable','Estado del audio no disponible'):t('Article only','Solo artículo')));
+   const audio=audioURL(row);if(audio)links.append(a(audio,listen));else links.append(el('span',listenUnavailable&&row.audio?t('Audio status unavailable','Estado del audio no disponible'):t('Audio not yet published','Audio aún no publicado')));
    card.append(links);return card;
  };
  function render(){

@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const script=read('site/history.js');
-for(const route of ['history/index.html','es/history/index.html'])assert.match(read(route),/site\/history\.js\?v=4/);
+for(const route of ['history/index.html','es/history/index.html'])assert.match(read(route),/site\/history\.js\?v=5/);
 const root='https://lukasiewiczzachary-svg.github.io', base='/robot-radio-feed';
 class Element{
  constructor(tag){this.tag=tag;this.children=[];this.value='';this.textContent=''}
@@ -11,7 +11,8 @@ class Element{
  replaceChildren(...items){this.children=items}
 }
 const cardData=(key,original,opts={})=>({show:'sample-show',key,original,published:original,title:key,lang:'en',source:'https://science.nasa.gov/'+key,description:key,...opts});
-const makeAudio=(guid)=>({id:guid,url:root+base+'/audio/'+guid+'.mp3'});
+const raw='https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/';
+const makeAudio=(guid)=>({id:guid,url:raw+guid+'.mp3'});
 const catalog=[
  cardData('nov-history','1987-11-30',{source:'https://ntrs.nasa.gov/citations/123'}),
  cardData('nov-new','2023-11-30',{source:'https://www.mdpi.com/123'}),
@@ -26,8 +27,8 @@ const catalog=[
  cardData('bad-published','2025-12-03',{published:'2025-72-33'}),
  ...['javascript:alert(1)','data:text/plain,wrong','http://example.test/','https://name@elsewhere.test/','https://example.test:123/','https://example.test/?redirect=https://other.test/','/relative'].map((source,n)=>cardData('invalid-'+n,'2025-12-03',{source})),
 ];
-const index=['legacy','dec2-new','dec3-new'].map(guid=>({show:'sample-show',lang:'en',guid,audio:base+'/audio/'+guid+'.mp3',duration:360}));
-index.push({show:'other-show',lang:'en',guid:'held',audio:base+'/audio/held.mp3',duration:360});
+const index=['legacy','dec2-new','dec3-new'].map(guid=>({show:'sample-show',lang:'en',guid,audio:raw+guid+'.mp3',duration:360}));
+index.push({show:'other-show',lang:'en',guid:'held',audio:raw+'held.mp3',duration:360});
 async function start(query='',opts={}){
  let now=Date.parse('2026-12-03T07:59:59Z'), href=root+base+(opts.es?'/es':'')+'/history/'+query,nextPatch=null,timer=null;
  const map={};for(const item of ['picker','month','day','today','date','stories','status'])map['rr-history-'+item]=new Element(item);
@@ -64,4 +65,7 @@ const pinned=await start('?month=12&day=01');pinned.setTime('2026-12-03T08:00:01
 const fail=await start('',{catalogFail:true});assert.match(fail.status(),/could not be loaded/);
 const noListen=await start('',{indexFail:true});assert.match(noListen.status(),/audio status unavailable/i);assert.equal(noListen.cards().length,1);
 const empty=await start('',{catalog:[]});assert.match(empty.status(),/No published archive stories/);
+
+const badAudio=[root+base+'/audio/legacy.mp3','https://raw.githubusercontent.com/another/repo/main/audio/legacy.mp3',raw+'legacy.mp3?x=1',raw+'legacy.mp3#x',raw+'other.mp3','http://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/legacy.mp3'];
+for(const url of badAudio){const x=await start('?month=12&day=01',{catalog:[cardData('audio-negative','1970-12-01',{audio:{id:'legacy',url}})]});assert.equal(x.links().filter(a=>a.href.includes('/audio/')).length,0,url);assert.match(x.status(),/0 with audio/);}
 console.log('History regressions pass: original dates, audio, unavailable/empty, locale, URL pairs and Pacific midnight.');
