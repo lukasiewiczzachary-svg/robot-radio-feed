@@ -3273,6 +3273,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/108f0529-9e01-5ccf-bd55-c43500af64b3.mp3",
+     "audio_bytes": 2414384,
+     "audio_sha256": "ba1ab36c366a852163ae62005229556d6eae69df3924b5d4203c3df8ccdfa1e1",
+     "event_id": "robotics-capital-fruitcore-robotics-raises-23-million-in-series-b-2022-12-14",
+     "guid": "108f0529-9e01-5ccf-bd55-c43500af64b3",
+     "locale": "en-us",
+     "source_ids": [
+      "fcf6ba9a697a021aa34a4e088aa6cdf0957ae070ebcad01a3e06daf2445d3bee"
+     ],
+     "source_url": "https://horst.fruitcore-robotics.com/hubfs/PR%20Dokumente/Pressemitteilungen_pdf/221214_fruitcore%20robotics%20secures%2023%20million%20euros%20in%20Series%20B%20financing.pdf"
+    },
+    {
+     "audio": "audio/372777b7-79a0-5449-a157-9f84b5faaa5c.mp3",
+     "audio_bytes": 2302162,
+     "audio_sha256": "c9c335c043f083a2e143348b64db47ca7e67929e41a78e7409f9fdb566139892",
+     "event_id": "robotics-capital-robotiq-raises-c-31-million-in-its-first-institutional-round-2018-12-11",
+     "guid": "372777b7-79a0-5449-a157-9f84b5faaa5c",
+     "locale": "en-us",
+     "source_ids": [
+      "5a57178fe9af3cde01dd200ace6ed27bf1dd816317efd91c3274756bdbf2d5cc"
+     ],
+     "source_url": "https://blog.robotiq.com/hubfs/Robotiq%20Raises%20Can%2431%20Million%20in%20Funding%20from%20Battery%20Ventures.pdf"
+    },
+    {
      "audio": "audio/1203955b-3e3d-550b-9a17-5d3562a51943.mp3",
      "audio_bytes": 2189731,
      "audio_sha256": "0d61792503dac10701622620607c1c7cef0212b9f0514147bce596deab74968e",
@@ -4874,6 +4898,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/65244c05-4e76-52d9-9562-0da7ef2d5db4.mp3",
+     "audio_bytes": 2270188,
+     "audio_sha256": "43b29ab62e392369fe4f6c510a0c7cdf7a92b3b2f20d91655df7347b321f3cb9",
+     "event_id": "the-human-shift-kettering-robotics-team-wins-design-award-and-qualifies-for-worlds-2025-12-18",
+     "guid": "65244c05-4e76-52d9-9562-0da7ef2d5db4",
+     "locale": "en-us",
+     "source_ids": [
+      "8e257f3f644fc7cc1af39e1f3a8228a1e8d1c3df713d1326033423afe07a90e3"
+     ],
+     "source_url": "https://www.kettering.edu/kettering-university-robotics-team-wins-design-award-qualifies-vex-u-worlds"
+    },
+    {
+     "audio": "audio/40f02df4-4e2c-5c40-af04-898d2a7f0ced.mp3",
+     "audio_bytes": 2369453,
+     "audio_sha256": "de16310ed26d2befc9564ae4fe0f7ebb2d54ce533f998df0714efd21bccfb21a",
+     "event_id": "the-human-shift-michigan-robotics-names-22-student-outreach-ambassadors-2025-09-22",
+     "guid": "40f02df4-4e2c-5c40-af04-898d2a7f0ced",
+     "locale": "en-us",
+     "source_ids": [
+      "2f1c8ea26fbb63c4e4eef1653da0809214cb11bca0ec5e0a33b4e16976482977"
+     ],
+     "source_url": "https://robotics.umich.edu/news/2025/robotics-outreach-ambassadors-of-2025/"
+    },
+    {
+     "audio": "audio/a26ee0a7-ea4a-5936-b5a4-43e48140b3e2.mp3",
+     "audio_bytes": 2188059,
+     "audio_sha256": "6fd489630c4211fe8ec714d5eff219c00a0ad3491baa72c02307f26e47634096",
+     "event_id": "the-human-shift-virginia-tech-reports-90-students-explored-engineering-and-robotics-at-techtrek-2026-09-17",
+     "guid": "a26ee0a7-ea4a-5936-b5a4-43e48140b3e2",
+     "locale": "en-us",
+     "source_ids": [
+      "946fbe8b03cc01d19164be6ff4dd7c08b4890b9e3da2ee608f6aecef8407aed5"
+     ],
+     "source_url": "https://news.vt.edu/articles/2026/09/UPWARDSTechTrek2026.html"
+    },
     {
      "audio": "audio/02c99a92-f0e3-5b97-bc1c-68ecda5c357f.mp3",
      "audio_bytes": 2055148,
