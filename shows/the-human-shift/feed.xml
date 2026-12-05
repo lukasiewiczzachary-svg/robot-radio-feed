@@ -400,5 +400,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c.mp3" length="2394740" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Mobile Robot Links a User’s Request to an Object It Can Carry</title>
+<description>On December 6, 2022, Wei-Ting Weng, Han-Pang Huang, Yu-Lin Zhao and Chun-Yeon Lin at National Taiwan University published research in Sensors examining a visual-perception system for a dual-arm mobile robot called Mobi. The project explored human–robot interaction in a care-related setting.
+
+The team integrated visual recognition of gestures, interaction and conversation functions, and object awareness with the robot&#x27;s arm movements. Their experimental scenario illustrated a transition from mobility to a conversation and an object-handling task.
+
+The researchers demonstrated functions of the combined system, not a sustained care-center deployment or improved health outcomes. They identified broader testing and the experience of older users as future work.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-mobile-robot-links-a-users-request-to-an-object-it-can-carry-2022-12-06/
+
+Original source: https://doi.org/10.3390/s22239545
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift
+• A Social Robot Asks People to Help It Mark a Building: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-social-robot-asks-people-to-help-it-mark-a-building-2021-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-mobile-robot-links-a-users-request-to-an-object-it-can-carry-2022-12-06/</link>
+<guid isPermaLink="false">79c8407b-526f-5c4b-8603-0b24d2f82232</guid>
+<pubDate>Sat, 05 Dec 2026 09:03:41 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/79c8407b-526f-5c4b-8603-0b24d2f82232-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/79c8407b-526f-5c4b-8603-0b24d2f82232.mp3" length="2147308" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

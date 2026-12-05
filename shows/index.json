@@ -63,6 +63,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/db8d53b7-0d08-5b78-8485-7897536bc057.mp3",
+     "audio_bytes": 1955465,
+     "audio_sha256": "b710a6e5efa564347889747cdb5d82fbefc29b95e7b7005126a4257dc9382a38",
+     "event_id": "agricultural-robotics-a-kiwi-picking-robot-tests-grasp-choices-in-crowded-fruit-clusters-2022-12-07",
+     "guid": "db8d53b7-0d08-5b78-8485-7897536bc057",
+     "locale": "en-us",
+     "source_ids": [
+      "134247458ca2eb0136d4b61f6ad7764e51d45635a06f44a682ba1058e4dd2da1"
+     ],
+     "source_url": "https://doi.org/10.3390/agronomy12123096"
+    },
+    {
      "audio": "audio/8b38f1d1-a02f-5ddb-a391-5a46c08594f1.mp3",
      "audio_bytes": 2565476,
      "audio_sha256": "f3649ccfd21949aec6cdb988ec8cf25eb4f2b5ff4e177ce7602de0fce6e9384a",
@@ -3434,6 +3446,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/79c8407b-526f-5c4b-8603-0b24d2f82232.mp3",
+     "audio_bytes": 2147308,
+     "audio_sha256": "10049671c662362eb7e9fb51a8442c87823ae302f9c9f0845cff9b15a2cbe620",
+     "event_id": "the-human-shift-a-mobile-robot-links-a-users-request-to-an-object-it-can-carry-2022-12-06",
+     "guid": "79c8407b-526f-5c4b-8603-0b24d2f82232",
+     "locale": "en-us",
+     "source_ids": [
+      "e9d997226defa15cf0acdb3a13421ffebbbe2181c9ec072c1d4af44ae884736f"
+     ],
+     "source_url": "https://doi.org/10.3390/s22239545"
+    },
     {
      "audio": "audio/dc2cd94d-6f2b-57ff-95de-5103f6e89e6c.mp3",
      "audio_bytes": 2394740,

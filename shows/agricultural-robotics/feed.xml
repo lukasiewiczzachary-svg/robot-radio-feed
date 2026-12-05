@@ -470,5 +470,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/8b38f1d1-a02f-5ddb-a391-5a46c08594f1-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b38f1d1-a02f-5ddb-a391-5a46c08594f1.mp3" length="2565476" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Kiwi-Picking Robot Tests Grasp Choices in Crowded Fruit Clusters</title>
+<description>On December 7, 2022, Li Ma and colleagues at Northwest A&amp;F University in China published research in Agronomy on robotic kiwifruit harvesting. Fruit growing close together creates a challenge: finding a fruit does not necessarily tell a robot how to handle it without disturbing its neighbors.
+
+The researchers compared an approach that considers grasp orientation with one based on fruit location alone. In orchard verification tests using the combined approach, they reported 88.7% harvesting success, 4.8% fruit dropping, and an average picking time of 6.5 seconds. Those results describe their particular test conditions and are not a measure of commercial orchard productivity.
+
+The authors found advantages in cluster picking with the grasp-aware approach, although the average picking time increased slightly relative to the simpler method. Further research would be needed to establish performance across orchards, varieties and long production shifts.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-kiwi-picking-robot-tests-grasp-choices-in-crowded-fruit-clusters-2022-12-07/
+
+Original source: https://doi.org/10.3390/agronomy12123096
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics
+• One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>244</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-kiwi-picking-robot-tests-grasp-choices-in-crowded-fruit-clusters-2022-12-07/</link>
+<guid isPermaLink="false">db8d53b7-0d08-5b78-8485-7897536bc057</guid>
+<pubDate>Sat, 05 Dec 2026 09:03:41 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/db8d53b7-0d08-5b78-8485-7897536bc057-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db8d53b7-0d08-5b78-8485-7897536bc057.mp3" length="1955465" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

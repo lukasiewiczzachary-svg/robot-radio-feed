@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-kiwi-picking-robot-tests-grasp-choices-in-crowded-fruit-clusters-2022-12-07",
+    "lang": "en",
+    "title": "A Kiwi-Picking Robot Tests Grasp Choices in Crowded Fruit Clusters",
+    "description": "On December 7, 2022, Li Ma and colleagues at Northwest A&F University in China published research in Agronomy on robotic kiwifruit harvesting. Fruit growing close together creates a challenge: finding a fruit does not necessarily tell a robot how to handle it without disturbing its neighbors.",
+    "original": "2022-12-07",
+    "published": "2022-12-07",
+    "source": "https://doi.org/10.3390/agronomy12123096",
+    "paragraphs": [
+      "On December 7, 2022, Li Ma and colleagues at Northwest A&F University in China published research in Agronomy on robotic kiwifruit harvesting. Fruit growing close together creates a challenge: finding a fruit does not necessarily tell a robot how to handle it without disturbing its neighbors.",
+      "The researchers compared an approach that considers grasp orientation with one based on fruit location alone. In orchard verification tests using the combined approach, they reported 88.7% harvesting success, 4.8% fruit dropping, and an average picking time of 6.5 seconds. Those results describe their particular test conditions and are not a measure of commercial orchard productivity.",
+      "The authors found advantages in cluster picking with the grasp-aware approach, although the average picking time increased slightly relative to the simpler method. Further research would be needed to establish performance across orchards, varieties and long production shifts."
+    ],
+    "audio": {
+      "id": "db8d53b7-0d08-5b78-8485-7897536bc057",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db8d53b7-0d08-5b78-8485-7897536bc057.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-mobile-robot-links-a-users-request-to-an-object-it-can-carry-2022-12-06",
+    "lang": "en",
+    "title": "A Mobile Robot Links a User’s Request to an Object It Can Carry",
+    "description": "On December 6, 2022, Wei-Ting Weng, Han-Pang Huang, Yu-Lin Zhao and Chun-Yeon Lin at National Taiwan University published research in Sensors examining a visual-perception system for a dual-arm mobile robot called Mobi. The project explored human–robot interaction in a care-related setting.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://doi.org/10.3390/s22239545",
+    "paragraphs": [
+      "On December 6, 2022, Wei-Ting Weng, Han-Pang Huang, Yu-Lin Zhao and Chun-Yeon Lin at National Taiwan University published research in Sensors examining a visual-perception system for a dual-arm mobile robot called Mobi. The project explored human–robot interaction in a care-related setting.",
+      "The team integrated visual recognition of gestures, interaction and conversation functions, and object awareness with the robot's arm movements. Their experimental scenario illustrated a transition from mobility to a conversation and an object-handling task.",
+      "The researchers demonstrated functions of the combined system, not a sustained care-center deployment or improved health outcomes. They identified broader testing and the experience of older users as future work."
+    ],
+    "audio": {
+      "id": "79c8407b-526f-5c4b-8603-0b24d2f82232",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/79c8407b-526f-5c4b-8603-0b24d2f82232.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "recovery-machines",
     "show_name": "Recovery Machines",
     "key": "a-finger-rehabilitation-robot-tests-individual-joint-movement-2024-12-06",
