@@ -204,5 +204,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/14e43764-c563-58b4-9ec1-7cce9c6fe343-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3" length="2404771" type="audio/mpeg"/>
 </item>
+<item>
+<title>MIT Builds a Moving Heart-Chamber Model for Cardiac Device Research</title>
+<description>MIT reported a laboratory model of the heart&#x27;s right ventricle on December 8, 2023, based on research by Manisha Singh and colleagues including Ellen Roche, published in Nature Cardiovascular Research. The model combines preserved anatomical structures with soft robotics to reproduce aspects of pumping behavior and study changes under experimental conditions.
+
+The team compared selected model behaviors with observations of healthy animals and explored its use for cardiac-device research. This is a laboratory research platform, not a patient treatment, clinical outcome or implant approval. Longer operation and a future paired model of the left ventricle remain research goals.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08/
+
+Original source: https://news.mit.edu/2023/mit-engineers-design-robotic-replica-hearts-right-chamber-1208
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
+• A Review Asks What Surgical Robots Must Prove Beyond Precision: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>293</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08/</link>
+<guid isPermaLink="false">7a15e44d-2cab-53dc-829d-58b6f43b2c6a</guid>
+<pubDate>Sat, 05 Dec 2026 09:57:53 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/7a15e44d-2cab-53dc-829d-58b6f43b2c6a-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a15e44d-2cab-53dc-829d-58b6f43b2c6a.mp3" length="2342704" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

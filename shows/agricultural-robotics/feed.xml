@@ -516,5 +516,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/77c47ab8-b498-5321-9b36-83ed06d91167-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/77c47ab8-b498-5321-9b36-83ed06d91167.mp3" length="2315536" type="audio/mpeg"/>
 </item>
+<item>
+<title>MIT Students Test a Robot That Turns Oyster Bags on Cape Cod</title>
+<description>MIT reported on December 8, 2021 that students working with MIT Sea Grant and Ward Aquafarms on Cape Cod tested a second version of their Oystamaran prototype. It turned several rows of floating oyster bags under remote human control, addressing a repetitive task identified by oyster farmer Dan Ward.
+
+Michelle Kornberg, Michael Triantafyllou, Andrew Bennett and successive student teams were involved in the project. Greater autonomy remained future work; the report does not establish a commercial launch, full autonomy, seasonal labor savings or a safety finding.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/mit-students-test-a-robot-that-turns-oyster-bags-on-cape-cod-2021-12-08/
+
+Original source: https://news.mit.edu/2021/oystamaran-shellfish-aquaculture-1208
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics
+• One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>284</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/mit-students-test-a-robot-that-turns-oyster-bags-on-cape-cod-2021-12-08/</link>
+<guid isPermaLink="false">4b8416c1-d0d4-58d3-a84a-ce461fc66f40</guid>
+<pubDate>Sat, 05 Dec 2026 09:57:53 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/4b8416c1-d0d4-58d3-a84a-ce461fc66f40-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b8416c1-d0d4-58d3-a84a-ce461fc66f40.mp3" length="2269979" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

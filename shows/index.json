@@ -7,6 +7,18 @@
    "feed": "shows/aerial-survey-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/6e7f0c5d-e884-5cd1-98f9-f300c3cf864a.mp3",
+     "audio_bytes": 2291922,
+     "audio_sha256": "77b442f9de3500454838d089ce9f6ba6f19b7f2a4aa98a950bfc9e51517f14da",
+     "event_id": "aerial-survey-robotics-embry-riddle-students-help-confirm-an-arizona-tornado-from-aerial-evidence-2026-12-04",
+     "guid": "6e7f0c5d-e884-5cd1-98f9-f300c3cf864a",
+     "locale": "en-us",
+     "source_ids": [
+      "e6092718dd2ebe9663bc54914d326afc65a566b1f528ef11d01358ce082e16ae"
+     ],
+     "source_url": "https://erau.edu/about/news-and-stories/news/embry-riddle-students-break-out-the-drones-to-assess-tornado-damage"
+    },
+    {
      "audio": "audio/65adbd6c-9ff5-93f7-455f-18c4c3059ea6.mp3",
      "audio_bytes": 9287932,
      "audio_sha256": "65adbd6c9ff593f7455f18c4c3059ea65538c44ad27084158705cdc65fea8972",
@@ -62,6 +74,18 @@
   "agricultural-robotics": {
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
+    {
+     "audio": "audio/4b8416c1-d0d4-58d3-a84a-ce461fc66f40.mp3",
+     "audio_bytes": 2269979,
+     "audio_sha256": "ec64a007389046f96de5a86c5ef4844313e78e59a560330f1b09bc8ea074bde8",
+     "event_id": "agricultural-robotics-mit-students-test-a-robot-that-turns-oyster-bags-on-cape-cod-2021-12-08",
+     "guid": "4b8416c1-d0d4-58d3-a84a-ce461fc66f40",
+     "locale": "en-us",
+     "source_ids": [
+      "d6ebe1ed59737535af9b2e13cce72c4eca2e209adb6c453a243b35842c7a4171"
+     ],
+     "source_url": "https://news.mit.edu/2021/oystamaran-shellfish-aquaculture-1208"
+    },
     {
      "audio": "audio/77c47ab8-b498-5321-9b36-83ed06d91167.mp3",
      "audio_bytes": 2315536,
@@ -3351,6 +3375,18 @@
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
     {
+     "audio": "audio/b3829d96-7b14-5831-9379-953e428785b0.mp3",
+     "audio_bytes": 2226302,
+     "audio_sha256": "d9dc401a44ea4d639e311cea913a803beb9e258a45a67adbedc79978b7aa2b25",
+     "event_id": "the-automated-jobsite-aes-unveils-atlas-to-handle-solar-modules-on-construction-sites-2021-12-08",
+     "guid": "b3829d96-7b14-5831-9379-953e428785b0",
+     "locale": "en-us",
+     "source_ids": [
+      "08466ef2f9ba7bef3e5d3ea36a41a2084351c6d3d4625cda8b03d37ddfadfba1"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/aes-launches-first-of-its-kind-robot-to-accelerate-solar-construction-301439807.html"
+    },
+    {
      "audio": "audio/a0d61678-95be-f912-0124-0c8df6096db8.mp3",
      "audio_bytes": 2507380,
      "audio_sha256": "a0d6167895bef91201240c8df6096db85cec8f42e4e4c19d82f8f4c1a01a7dae",
@@ -4443,6 +4479,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/7a15e44d-2cab-53dc-829d-58b6f43b2c6a.mp3",
+     "audio_bytes": 2342704,
+     "audio_sha256": "e8e75370c68ef2582e65225a4ac961aa9cb74e336b910fb80cd2cab2cc632e6d",
+     "event_id": "the-robotic-or-mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08",
+     "guid": "7a15e44d-2cab-53dc-829d-58b6f43b2c6a",
+     "locale": "en-us",
+     "source_ids": [
+      "252658f471dde6182d075dac633697fbffc0bab1ddc8b0fcd97152ad5d46d9e4"
+     ],
+     "source_url": "https://news.mit.edu/2023/mit-engineers-design-robotic-replica-hearts-right-chamber-1208"
+    },
+    {
      "audio": "audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3",
      "audio_bytes": 2404771,
      "audio_sha256": "ed6f3fd9290fd09f37f1903c801b3123d709763cee49f587b3812c29f0b1a098",
@@ -4556,6 +4604,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3",
+     "audio_bytes": 2286488,
+     "audio_sha256": "81a3f5f9002e5c0f35ea1135f57b9bf3c00d54b267b963d4e8bbda368c0894a3",
+     "event_id": "the-safety-case-china-opens-consultation-on-nine-proposed-humanoid-robot-standards-2026-12-02",
+     "guid": "a312a5d6-dd38-5918-86dc-85ab50b4ae72",
+     "locale": "en-us",
+     "source_ids": [
+      "79ecedd2a6df4933eb9542f18f8b2657091917a3e107d155a7fe4b45365ad824"
+     ],
+     "source_url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html"
+    },
     {
      "audio": "audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3",
      "audio_bytes": 2761081,

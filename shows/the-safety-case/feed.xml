@@ -216,5 +216,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3" length="2761081" type="audio/mpeg"/>
 </item>
+<item>
+<title>China Opens Consultation on Nine Proposed Humanoid Robot Standards</title>
+<description>China&#x27;s Ministry of Industry and Information Technology published a December 2, 2026 consultation notice on nine proposed mandatory national standards projects for humanoid robots. The draft plan lists electrical, mechanical and charger safety, electromagnetic compatibility, ethical design, cryptographic applications, sensitive personal information protection, data recording and whole-robot management.
+
+Each listed project has an estimated 18-month development period. The notice states a public comment period from December 3 through December 9. It is a proposal to initiate standards development, not publication of enacted requirements or a certification deadline.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/china-opens-consultation-on-nine-proposed-humanoid-robot-standards-2026-12-02/
+
+Original source: https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html
+
+Related on Robot Radio:
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
+• High AI Performance Was Not Enough to Meet a Safety Requirement: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>286</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/china-opens-consultation-on-nine-proposed-humanoid-robot-standards-2026-12-02/</link>
+<guid isPermaLink="false">a312a5d6-dd38-5918-86dc-85ab50b4ae72</guid>
+<pubDate>Sat, 05 Dec 2026 09:57:53 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/a312a5d6-dd38-5918-86dc-85ab50b4ae72-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3" length="2286488" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

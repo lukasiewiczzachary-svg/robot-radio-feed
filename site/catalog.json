@@ -1,6 +1,112 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "aes-unveils-atlas-to-handle-solar-modules-on-construction-sites-2021-12-08",
+    "lang": "en",
+    "title": "AES Unveils Atlas to Handle Solar Modules on Construction Sites",
+    "description": "The AES Corporation announced Atlas, a solar installation robot, on December 8, 2021. AES designed the machine over several years and developed it with Calvary Robotics and other partners. It intended to use the robot for heavy handling, placement and attachment of solar modules during construction.",
+    "original": "2021-12-08",
+    "published": "2021-12-08",
+    "source": "https://www.prnewswire.com/news-releases/aes-launches-first-of-its-kind-robot-to-accelerate-solar-construction-301439807.html",
+    "paragraphs": [
+      "The AES Corporation announced Atlas, a solar installation robot, on December 8, 2021. AES designed the machine over several years and developed it with Calvary Robotics and other partners. It intended to use the robot for heavy handling, placement and attachment of solar modules during construction.",
+      "AES framed the launch as a way to support its existing workforce and accelerate renewable-energy development. Faster projects, lower costs, safety improvements and new technical jobs were anticipated benefits, not measured results in the announcement."
+    ],
+    "audio": {
+      "id": "b3829d96-7b14-5831-9379-953e428785b0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b3829d96-7b14-5831-9379-953e428785b0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "aerial-survey-robotics",
+    "show_name": "Aerial Survey Robotics",
+    "key": "embry-riddle-students-help-confirm-an-arizona-tornado-from-aerial-evidence-2026-12-04",
+    "lang": "en",
+    "title": "Embry-Riddle Students Help Confirm an Arizona Tornado From Aerial Evidence",
+    "description": "Embry-Riddle Aeronautical University reported on December 4, 2026 that students contributed aerial imagery to the National Weather Service investigation of an October 21 tornado near Spruce Mountain in Arizona's Prescott National Forest.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://erau.edu/about/news-and-stories/news/embry-riddle-students-break-out-the-drones-to-assess-tornado-damage",
+    "paragraphs": [
+      "Embry-Riddle Aeronautical University reported on December 4, 2026 that students contributed aerial imagery to the National Weather Service investigation of an October 21 tornado near Spruce Mountain in Arizona's Prescott National Forest.",
+      "Noah Morales, Brayden Kesteloot, Lleyton Naar and Shane Ishmael contributed to the university's work, overseen by Ronny Schroeder. The weather service used the imagery alongside satellite information and ground observations to confirm an EF1 tornado.",
+      "The milestone is the university's reported contribution to a civil weather investigation, not an autonomous tornado-classification system or a new emergency deployment."
+    ],
+    "audio": {
+      "id": "6e7f0c5d-e884-5cd1-98f9-f300c3cf864a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6e7f0c5d-e884-5cd1-98f9-f300c3cf864a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "china-opens-consultation-on-nine-proposed-humanoid-robot-standards-2026-12-02",
+    "lang": "en",
+    "title": "China Opens Consultation on Nine Proposed Humanoid Robot Standards",
+    "description": "China's Ministry of Industry and Information Technology published a December 2, 2026 consultation notice on nine proposed mandatory national standards projects for humanoid robots. The draft plan lists electrical, mechanical and charger safety, electromagnetic compatibility, ethical design, cryptographic applications, sensitive personal information protection, data recording and whole-robot management.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html",
+    "paragraphs": [
+      "China's Ministry of Industry and Information Technology published a December 2, 2026 consultation notice on nine proposed mandatory national standards projects for humanoid robots. The draft plan lists electrical, mechanical and charger safety, electromagnetic compatibility, ethical design, cryptographic applications, sensitive personal information protection, data recording and whole-robot management.",
+      "Each listed project has an estimated 18-month development period. The notice states a public comment period from December 3 through December 9. It is a proposal to initiate standards development, not publication of enacted requirements or a certification deadline."
+    ],
+    "audio": {
+      "id": "a312a5d6-dd38-5918-86dc-85ab50b4ae72",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "mit-students-test-a-robot-that-turns-oyster-bags-on-cape-cod-2021-12-08",
+    "lang": "en",
+    "title": "MIT Students Test a Robot That Turns Oyster Bags on Cape Cod",
+    "description": "MIT reported on December 8, 2021 that students working with MIT Sea Grant and Ward Aquafarms on Cape Cod tested a second version of their Oystamaran prototype. It turned several rows of floating oyster bags under remote human control, addressing a repetitive task identified by oyster farmer Dan Ward.",
+    "original": "2021-12-08",
+    "published": "2021-12-08",
+    "source": "https://news.mit.edu/2021/oystamaran-shellfish-aquaculture-1208",
+    "paragraphs": [
+      "MIT reported on December 8, 2021 that students working with MIT Sea Grant and Ward Aquafarms on Cape Cod tested a second version of their Oystamaran prototype. It turned several rows of floating oyster bags under remote human control, addressing a repetitive task identified by oyster farmer Dan Ward.",
+      "Michelle Kornberg, Michael Triantafyllou, Andrew Bennett and successive student teams were involved in the project. Greater autonomy remained future work; the report does not establish a commercial launch, full autonomy, seasonal labor savings or a safety finding."
+    ],
+    "audio": {
+      "id": "4b8416c1-d0d4-58d3-a84a-ce461fc66f40",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b8416c1-d0d4-58d3-a84a-ce461fc66f40.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08",
+    "lang": "en",
+    "title": "MIT Builds a Moving Heart-Chamber Model for Cardiac Device Research",
+    "description": "MIT reported a laboratory model of the heart's right ventricle on December 8, 2023, based on research by Manisha Singh and colleagues including Ellen Roche, published in Nature Cardiovascular Research. The model combines preserved anatomical structures with soft robotics to reproduce aspects of pumping behavior and study changes under experimental conditions.",
+    "original": "2023-12-08",
+    "published": "2023-12-08",
+    "source": "https://news.mit.edu/2023/mit-engineers-design-robotic-replica-hearts-right-chamber-1208",
+    "paragraphs": [
+      "MIT reported a laboratory model of the heart's right ventricle on December 8, 2023, based on research by Manisha Singh and colleagues including Ellen Roche, published in Nature Cardiovascular Research. The model combines preserved anatomical structures with soft robotics to reproduce aspects of pumping behavior and study changes under experimental conditions.",
+      "The team compared selected model behaviors with observations of healthy animals and explored its use for cardiac-device research. This is a laboratory research platform, not a patient treatment, clinical outcome or implant approval. Longer operation and a future paired model of the left ventricle remain research goals."
+    ],
+    "audio": {
+      "id": "7a15e44d-2cab-53dc-829d-58b6f43b2c6a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a15e44d-2cab-53dc-829d-58b6f43b2c6a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "hang-feng-signs-a-1-million-firm-order-for-construction-robot-training-data-2026-12-04",
