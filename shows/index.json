@@ -3057,6 +3057,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/02ccf1a4-8860-5c5d-a0d9-56ac71446741.mp3",
+     "audio_bytes": 2193074,
+     "audio_sha256": "7c2ccdb477e17cf000f04a14df3d6c945f413a3b6e17aaa010d27238e316f833",
+     "event_id": "robotics-capital-intel-capital-leads-a-13-million-investment-in-aldebaran-robotics-2011-06-07",
+     "guid": "02ccf1a4-8860-5c5d-a0d9-56ac71446741",
+     "locale": "en-us",
+     "source_ids": [
+      "c00c00ac6a249d04b9189181fbb36562e1a4053584d07958a57a93d9aea98288"
+     ],
+     "source_url": "https://www.intel.com/pressroom/capital/pdfs/Aldebaran.pdf"
+    },
+    {
+     "audio": "audio/1c589ca6-3203-521a-89cf-b6787f5d938c.mp3",
+     "audio_bytes": 2198508,
+     "audio_sha256": "42e95a7c33d0930352fc7ff68c839f24ffa482182c393d50b4afc682c8332082",
+     "event_id": "robotics-capital-boston-dynamics-plans-a-100-million-waltham-expansion-2026-06-24",
+     "guid": "1c589ca6-3203-521a-89cf-b6787f5d938c",
+     "locale": "en-us",
+     "source_ids": [
+      "94c35cf5d92565fb011068f2bcdc68676cc772aced00762eacfea936dd2326fc"
+     ],
+     "source_url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+    },
+    {
      "audio": "audio/e1155932-e3a3-5844-831c-09d5280e8521.mp3",
      "audio_bytes": 2055775,
      "audio_sha256": "630a248c43410af1ff3f2c94baf8b9fcfc4aaac8d23f73ffafaeccf03e3524f0",
