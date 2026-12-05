@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "first-and-national-ffa-connect-robotics-with-agricultural-education-2026-12-03",
+    "lang": "en",
+    "title": "FIRST and National FFA Connect Robotics With Agricultural Education",
+    "description": "FIRST and the National FFA Organization announced a partnership to expand access to STEM and robotics for students already involved in agricultural education. FIRST activities will receive FFA endorsement, and FFA will become a FIRST Strategic Alliance. The organizations describe additional opportunities for local chapters and robotics teams to connect with career and technical education.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.firstinspires.org/about/press-room/national-ffa-organization-and-first-partner-to-expand-stem-and-robotics-opportunities-for-ffa-members?hs_amp=true",
+    "paragraphs": [
+      "FIRST and the National FFA Organization announced a partnership to expand access to STEM and robotics for students already involved in agricultural education. FIRST activities will receive FFA endorsement, and FFA will become a FIRST Strategic Alliance. The organizations describe additional opportunities for local chapters and robotics teams to connect with career and technical education.",
+      "The membership figures in the statement describe FFA's entire organization, not actual participation in the new robotics partnership. No grant, participating school count or measured educational result was disclosed. The issuer's printed dateline is December 3, although the press-room page displays a December 2 evening publication timestamp."
+    ],
+    "audio": {
+      "id": "e22b0a4f-dbb0-5966-a508-40c082786fd9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e22b0a4f-dbb0-5966-a508-40c082786fd9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "comau-opens-a-thailand-operation-and-plans-4-million-in-investment-2026-12-03",
+    "lang": "en",
+    "title": "Comau Opens a Thailand Operation and Plans €4 Million in Investment",
+    "description": "Comau announced the opening of an engineering and manufacturing operation in Thailand, intended to serve customers in Southeast Asia. The automation company plans €4 million of investment over the next three years as it builds regional business and gradually expands its workforce.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.comau.com/en/2026/12/03/comau-opens-new-engineering-and-manufacturing-facility-in-thailand-strengthening-its-presence-in-southeast-asia-and-expanding-its-global-network/",
+    "paragraphs": [
+      "Comau announced the opening of an engineering and manufacturing operation in Thailand, intended to serve customers in Southeast Asia. The automation company plans €4 million of investment over the next three years as it builds regional business and gradually expands its workforce.",
+      "The company linked the move to automotive, electrified mobility, logistics and other industrial markets, alongside its existing Asian operations and its wider group portfolio. The €4 million is planned, not already spent. No hiring count, new orders, output or independent customer outcomes were reported."
+    ],
+    "audio": {
+      "id": "f3bb62bc-d450-54ba-8aed-4941b79d41d9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f3bb62bc-d450-54ba-8aed-4941b79d41d9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "key": "ff-eai-robotics-reports-its-first-public-school-district-delivery-2026-12-03",

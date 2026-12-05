@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "FIRST and National FFA Connect Robotics With Agricultural Education",
+    "description": "FIRST and the National FFA Organization announced a partnership to expand access to STEM and robotics for students already involved in agricultural education. FIRST activities will receive FFA endorsement, and FFA will become a FIRST Strategic Alliance. The organizations describe additional opportunities for local chapters and robotics teams to connect with career and technical education.",
+    "date": "2026-12-05T17:02:27.002Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e22b0a4f-dbb0-5966-a508-40c082786fd9.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 309,
+    "guid": "e22b0a4f-dbb0-5966-a508-40c082786fd9"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Comau Opens a Thailand Operation and Plans €4 Million in Investment",
+    "description": "Comau announced the opening of an engineering and manufacturing operation in Thailand, intended to serve customers in Southeast Asia. The automation company plans €4 million of investment over the next three years as it builds regional business and gradually expands its workforce.",
+    "date": "2026-12-05T17:02:27.002Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f3bb62bc-d450-54ba-8aed-4941b79d41d9.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 299,
+    "guid": "f3bb62bc-d450-54ba-8aed-4941b79d41d9"
+  },
+  {
+    "lang": "en",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "title": "FF EAI Robotics Reports Its First Public School District Delivery",

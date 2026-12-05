@@ -3069,6 +3069,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/f3bb62bc-d450-54ba-8aed-4941b79d41d9.mp3",
+     "audio_bytes": 2393068,
+     "audio_sha256": "37a8d28d380b4d606f7afdc02ef11fc1d35dc05c24d51feaeff8ac10ed4cb622",
+     "event_id": "robotics-capital-comau-opens-a-thailand-operation-and-plans-4-million-in-investment-2026-12-03",
+     "guid": "f3bb62bc-d450-54ba-8aed-4941b79d41d9",
+     "locale": "en-us",
+     "source_ids": [
+      "e2afa0a9398430e16210357013f87732bddce00ecb9ab9fbda9d8182ef3597f4"
+     ],
+     "source_url": "https://www.comau.com/en/2026/12/03/comau-opens-new-engineering-and-manufacturing-facility-in-thailand-strengthening-its-presence-in-southeast-asia-and-expanding-its-global-network/"
+    },
+    {
      "audio": "audio/92a2bd32-edf8-5c73-bed8-9467720f7682.mp3",
      "audio_bytes": 2442178,
      "audio_sha256": "27e593950465cc78d36965ca711fb09ab3963f4af00afd3e5ec8642a5ee8d485",
@@ -4358,6 +4370,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/e22b0a4f-dbb0-5966-a508-40c082786fd9.mp3",
+     "audio_bytes": 2476242,
+     "audio_sha256": "b2ce8f0c5ee834436649859986c5ff5211bbd36e1e75a1635d64f31726d832b2",
+     "event_id": "the-human-shift-first-and-national-ffa-connect-robotics-with-agricultural-education-2026-12-03",
+     "guid": "e22b0a4f-dbb0-5966-a508-40c082786fd9",
+     "locale": "en-us",
+     "source_ids": [
+      "04ec9677881848c82c2c39ed1ed78617789338d27c803dfda73855d04b6167e0"
+     ],
+     "source_url": "https://www.firstinspires.org/about/press-room/national-ffa-organization-and-first-partner-to-expand-stem-and-robotics-opportunities-for-ffa-members?hs_amp=true"
+    },
     {
      "audio": "audio/1867070a-c41a-5d09-8654-f968f6b19e1a.mp3",
      "audio_bytes": 2405816,
