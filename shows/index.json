@@ -63,6 +63,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/35e3e838-a816-50b3-b54d-beccc2e62d3e.mp3",
+     "audio_bytes": 2026936,
+     "audio_sha256": "b3c3fe337a99148fb25e4debe8e34014320168558f7128f245c4ba95260867cc",
+     "event_id": "agricultural-robotics-a-garlic-harvester-uses-a-camera-to-adjust-the-root-cut-2024-12-06",
+     "guid": "35e3e838-a816-50b3-b54d-beccc2e62d3e",
+     "locale": "en-us",
+     "source_ids": [
+      "d3c60c569c165dd0d6363e145d103358fa6be3e06a35ab1e34f26f24bbd2cc97"
+     ],
+     "source_url": "https://doi.org/10.3390/agriculture14122236"
+    },
+    {
      "audio": "audio/afaef150-5b91-ce67-521f-af2cf033ef52.mp3",
      "audio_bytes": 3665127,
      "audio_sha256": "afaef1505b91ce67521faf2cf033ef52202a4399eaa31febbe0ff1a3c0da48a9",
@@ -2265,6 +2277,18 @@
    "feed": "shows/robot-training-data/feed.xml",
    "items": [
     {
+     "audio": "audio/199425eb-ab27-50d6-beec-c4684e39e28f.mp3",
+     "audio_bytes": 1994544,
+     "audio_sha256": "59a1e687ae9993dadfc7e02918a861bd1b2f71aba8000d406cc55b976b4540e4",
+     "event_id": "robot-training-data-more-corrections-didnt-always-help-a-simulated-robot-learn-to-reach-2022-12-05",
+     "guid": "199425eb-ab27-50d6-beec-c4684e39e28f",
+     "locale": "en-us",
+     "source_ids": [
+      "7984a81417092c56a2fac20f2be4e225a6753291d09077cc3053f0fbadc71a82"
+     ],
+     "source_url": "https://doi.org/10.1007/s00521-022-07949-0"
+    },
+    {
      "audio": "audio/2c475539-6d6b-969f-d0e4-735ddbf29b5a.mp3",
      "audio_bytes": 2770694,
      "audio_sha256": "2c4755396d6b969fd0e4735ddbf29b5a01ca1797f11b645b560c186c59d36ecd",
@@ -2552,6 +2576,30 @@
   "sim-to-real": {
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
+    {
+     "audio": "audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3",
+     "audio_bytes": 1996216,
+     "audio_sha256": "43dcb561f15fa94d373c31f72fda2bb238eadf8ef615c3d41f72434707779d40",
+     "event_id": "sim-to-real-a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05",
+     "guid": "cb5ed926-a729-54c7-8c85-04f8a4e91e1d",
+     "locale": "en-us",
+     "source_ids": [
+      "5f99cdcfcf13353533bf446c32ca7c07e74b2ae604faba799ffb954df3e4d720"
+     ],
+     "source_url": "https://doi.org/10.3390/s24237787"
+    },
+    {
+     "audio": "audio/806fcba4-857e-546b-a212-71f84e50c4b2.mp3",
+     "audio_bytes": 2010844,
+     "audio_sha256": "375615f99381a1f81514e5058ebb21b11ccfa64a198d25d0704022a3e7c7a903",
+     "event_id": "sim-to-real-a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05",
+     "guid": "806fcba4-857e-546b-a212-71f84e50c4b2",
+     "locale": "en-us",
+     "source_ids": [
+      "659215ac8ae880517b97ce14978a215cd1a27058e49fb3e709fbcc9b600ae578"
+     ],
+     "source_url": "https://doi.org/10.3390/s23249633"
+    },
     {
      "audio": "audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3",
      "audio_bytes": 2111363,
@@ -3608,6 +3656,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/7b12914f-6407-587e-9530-cdff26709930.mp3",
+     "audio_bytes": 2031533,
+     "audio_sha256": "135859ce33d8407ff646dd0c11d5c32174d59036c6164411f6975f32e55668b2",
+     "event_id": "the-safety-case-a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05",
+     "guid": "7b12914f-6407-587e-9530-cdff26709930",
+     "locale": "en-us",
+     "source_ids": [
+      "85c6d9d620e2b3e9d539a37e647175987e88d183cb39180d7483d4c056e71677"
+     ],
+     "source_url": "https://doi.org/10.1007/s44212-022-00014-0"
+    },
     {
      "audio": "audio/a0a919e1-b917-3f47-20b5-803ad8ca35a8.mp3",
      "audio_bytes": 2520545,

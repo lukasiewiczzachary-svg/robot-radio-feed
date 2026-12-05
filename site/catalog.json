@@ -1,6 +1,126 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-garlic-harvester-uses-a-camera-to-adjust-the-root-cut-2024-12-06",
+    "lang": "en",
+    "title": "A Garlic Harvester Uses a Camera to Adjust the Root Cut",
+    "description": "**Agricultural Robotics | Original publication December 6, 2024**",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/agriculture14122236",
+    "paragraphs": [
+      "**Agricultural Robotics | Original publication December 6, 2024**",
+      "Ke Yang and colleagues at Luoyang Polytechnic, the Nanjing Institute of Agricultural Mechanization and Zhejiang University tested a garlic harvester that changes its cutting height for individual bulbs. The conveyor first positions the plant for a useful camera view. A model estimates the cutting position, and the machine adjusts the cutter before the bulb reaches it.",
+      "In three field-trial groups, 154 of 186 bulbs carried through as intended passed the root-cutting check, five were wounded, and 27 had roots left too long. Those outcomes corresponded to an 82.8% pass rate and 2.7% bulb damage rate. The pass rate was lower than a bench result reported in the paper. The authors identify uneven ground and intermittent bulb misalignment as problems observed in the field, not proof that camera accuracy alone determines the outcome.",
+      "[Original article in Agriculture](https://doi.org/10.3390/agriculture14122236)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "35e3e838-a816-50b3-b54d-beccc2e62d3e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35e3e838-a816-50b3-b54d-beccc2e62d3e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05",
+    "lang": "en",
+    "title": "A Driverless-Car Map Has to Pass More Than a File Check",
+    "description": "**The Safety Case | Original journal publication December 5, 2022**",
+    "original": "2022-12-05",
+    "published": "2022-12-05",
+    "source": "https://doi.org/10.1007/s44212-022-00014-0",
+    "paragraphs": [
+      "**The Safety Case | Original journal publication December 5, 2022**",
+      "Kai-Wei Chiang and colleagues at National Cheng Kung University and MSC Software Taiwan describe how high-definition maps for autonomous vehicle testing areas were checked. The process distinguishes raw survey data from the digital features drawn from it. A digitized lane marking can be compared with the survey point cloud, while the corners of a crossing can be checked against separate field measurements.",
+      "The team also describes checking the map’s extended OpenDRIVE format, visualizing lane connections and road markings, and running a simulated vehicle through lane sections. Each step answers a different question about the map. The review does not establish that any particular vehicle is safe to deploy or report an on-road safety outcome.",
+      "[Original Urban Informatics article](https://doi.org/10.1007/s44212-022-00014-0)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "7b12914f-6407-587e-9530-cdff26709930",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b12914f-6407-587e-9530-cdff26709930.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05",
+    "lang": "en",
+    "title": "A Simulated Controller Used Less Effort but Took Longer to Settle",
+    "description": "**Sim to Real | Original source December 5, 2024**",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://doi.org/10.3390/s24237787",
+    "paragraphs": [
+      "**Sim to Real | Original source December 5, 2024**",
+      "Yu Dou and Emmanuel Prempain at the University of Leicester examined how a controller could adjust repeated motion while accounting for both path error and control effort. Their *Sensors* paper compares the proposed Green Iterative Learning Control method with conventional variants in three numerical cases. In the random-reference case, the proposed method settled after about 30 iterations versus 20 for the comparison variants, but finished with a lower combined cost: 6.53 versus 8.35–8.46.",
+      "The numbers are values in the study’s scoring function. They do not represent electricity measured on a robot or savings on a production line. The result depends on the selected weights and a known linear model; physical validation and performance in different systems remain open.",
+      "[Original journal article](https://doi.org/10.3390/s24237787)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "cb5ed926-a729-54c7-8c85-04f8a4e91e1d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "more-corrections-didnt-always-help-a-simulated-robot-learn-to-reach-2022-12-05",
+    "lang": "en",
+    "title": "More Corrections Didn’t Always Help a Simulated Robot Learn to Reach",
+    "description": "**Robot Training Data | First journal publication December 5, 2022**",
+    "original": "2022-12-05",
+    "published": "2022-12-05",
+    "source": "https://doi.org/10.1007/s00521-022-07949-0",
+    "paragraphs": [
+      "**Robot Training Data | First journal publication December 5, 2022**",
+      "Daniel Harnack, Julie Pivin-Bachler and Nicolás Navarro-Guerrero tested how often an algorithmic teacher should intervene while simulated NAO and KUKA robot arms learn to reach a target. The teacher flagged moves that took the arm away from the goal. Evaluation took away those corrections, so the team could measure what the learner did on its own.",
+      "The frequency that helped varied with the arm configuration and stage of training. In one two-joint KUKA condition, very frequent corrections hurt early performance, while interactions helped later. A schedule that changed during training beat fixed schedules on the authors’ aggregate measure in that condition. The study does not establish a universal feedback rate, compare real human teachers, or validate the result on physical robots. The journal version appeared after a preprint and before the paper’s 2023 issue.",
+      "[Original journal article](https://doi.org/10.1007/s00521-022-07949-0)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "199425eb-ab27-50d6-beec-c4684e39e28f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/199425eb-ab27-50d6-beec-c4684e39e28f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05",
+    "lang": "en",
+    "title": "A Bench-Top Spine Bends, but the Motion Isn’t Perfect",
+    "description": "**Sim to Real | Original journal publication December 5, 2023**",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://doi.org/10.3390/s23249633",
+    "paragraphs": [
+      "**Sim to Real | Original journal publication December 5, 2023**",
+      "Thuanne Paixão, Ana Beatriz Alvarez, Ruben Florez and Facundo Palomino-Quispe report what changed when a simulated lower-spine controller met a physical prototype. Teams at the University of Acre in Brazil and Universidad Nacional de San Antonio Abad del Cusco in Peru built a five-vertebra model arranged in two groups. Four motors pulled nylon lines to move the model, and two sensors recorded its response. The group ran separate and sequential tests, including a forward bend in which moving the second group changed the total angle of the first.",
+      "The prototype performed forward and backward bending, but the traces also showed vibrations and deviations around the commanded responses. The authors discuss possible improvements to sensing and control; the study does not verify those changes or establish that the model reproduces the full movement of a human spine. It covers a lab mechanism, not clinical use.",
+      "[Original study in Sensors](https://doi.org/10.3390/s23249633)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "806fcba4-857e-546b-a212-71f84e50c4b2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/806fcba4-857e-546b-a212-71f84e50c4b2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-manipulation-lab",
     "show_name": "The Manipulation Lab",
     "key": "a-transfer-head-straightens-towels-before-they-reach-the-printer-1967-12-05",

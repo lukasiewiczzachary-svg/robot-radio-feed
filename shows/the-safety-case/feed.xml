@@ -133,5 +133,33 @@ Original source: https://ntrs.nasa.gov/citations/19940003975</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/49b30f7e-7968-0bdb-f599-581f89785943-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3" length="2172594" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Driverless-Car Map Has to Pass More Than a File Check</title>
+<description>**The Safety Case | Original journal publication December 5, 2022**
+
+Kai-Wei Chiang and colleagues at National Cheng Kung University and MSC Software Taiwan describe how high-definition maps for autonomous vehicle testing areas were checked. The process distinguishes raw survey data from the digital features drawn from it. A digitized lane marking can be compared with the survey point cloud, while the corners of a crossing can be checked against separate field measurements.
+
+The team also describes checking the map’s extended OpenDRIVE format, visualizing lane connections and road markings, and running a simulated vehicle through lane sections. Each step answers a different question about the map. The review does not establish that any particular vehicle is safe to deploy or report an on-road safety outcome.
+
+[Original Urban Informatics article](https://doi.org/10.1007/s44212-022-00014-0)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05/
+
+Original source: https://doi.org/10.1007/s44212-022-00014-0
+
+Related on Robot Radio:
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml
+• Permission to Operate: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>254</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05/</link>
+<guid isPermaLink="false">7b12914f-6407-587e-9530-cdff26709930</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/7b12914f-6407-587e-9530-cdff26709930-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b12914f-6407-587e-9530-cdff26709930.mp3" length="2031533" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

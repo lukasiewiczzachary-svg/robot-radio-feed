@@ -169,5 +169,61 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/67944784-c609-5a09-a7f5-7d0857c34650-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3" length="2111363" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Bench-Top Spine Bends, but the Motion Isn’t Perfect</title>
+<description>**Sim to Real | Original journal publication December 5, 2023**
+
+Thuanne Paixão, Ana Beatriz Alvarez, Ruben Florez and Facundo Palomino-Quispe report what changed when a simulated lower-spine controller met a physical prototype. Teams at the University of Acre in Brazil and Universidad Nacional de San Antonio Abad del Cusco in Peru built a five-vertebra model arranged in two groups. Four motors pulled nylon lines to move the model, and two sensors recorded its response. The group ran separate and sequential tests, including a forward bend in which moving the second group changed the total angle of the first.
+
+The prototype performed forward and backward bending, but the traces also showed vibrations and deviations around the commanded responses. The authors discuss possible improvements to sensing and control; the study does not verify those changes or establish that the model reproduces the full movement of a human spine. It covers a lab mechanism, not clinical use.
+
+[Original study in Sensors](https://doi.org/10.3390/s23249633)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05/
+
+Original source: https://doi.org/10.3390/s23249633
+
+Related on Robot Radio:
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
+• When a Balancing Robot Reached the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>251</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05/</link>
+<guid isPermaLink="false">806fcba4-857e-546b-a212-71f84e50c4b2</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/806fcba4-857e-546b-a212-71f84e50c4b2-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/806fcba4-857e-546b-a212-71f84e50c4b2.mp3" length="2010844" type="audio/mpeg"/>
+</item>
+<item>
+<title>A Simulated Controller Used Less Effort but Took Longer to Settle</title>
+<description>**Sim to Real | Original source December 5, 2024**
+
+Yu Dou and Emmanuel Prempain at the University of Leicester examined how a controller could adjust repeated motion while accounting for both path error and control effort. Their *Sensors* paper compares the proposed Green Iterative Learning Control method with conventional variants in three numerical cases. In the random-reference case, the proposed method settled after about 30 iterations versus 20 for the comparison variants, but finished with a lower combined cost: 6.53 versus 8.35–8.46.
+
+The numbers are values in the study’s scoring function. They do not represent electricity measured on a robot or savings on a production line. The result depends on the selected weights and a known linear model; physical validation and performance in different systems remain open.
+
+[Original journal article](https://doi.org/10.3390/s24237787)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05/
+
+Original source: https://doi.org/10.3390/s24237787
+
+Related on Robot Radio:
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
+• When a Balancing Robot Reached the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>249</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05/</link>
+<guid isPermaLink="false">cb5ed926-a729-54c7-8c85-04f8a4e91e1d</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cb5ed926-a729-54c7-8c85-04f8a4e91e1d-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3" length="1996216" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -391,5 +391,33 @@ Original source: https://www.deere.com/r2-homepage/our-company/news/john-deere-r
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/850797b3-8aca-fae5-cd89-e4e588330c50-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/850797b3-8aca-fae5-cd89-e4e588330c50.mp3" length="2081897" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Garlic Harvester Uses a Camera to Adjust the Root Cut</title>
+<description>**Agricultural Robotics | Original publication December 6, 2024**
+
+Ke Yang and colleagues at Luoyang Polytechnic, the Nanjing Institute of Agricultural Mechanization and Zhejiang University tested a garlic harvester that changes its cutting height for individual bulbs. The conveyor first positions the plant for a useful camera view. A model estimates the cutting position, and the machine adjusts the cutter before the bulb reaches it.
+
+In three field-trial groups, 154 of 186 bulbs carried through as intended passed the root-cutting check, five were wounded, and 27 had roots left too long. Those outcomes corresponded to an 82.8% pass rate and 2.7% bulb damage rate. The pass rate was lower than a bench result reported in the paper. The authors identify uneven ground and intermittent bulb misalignment as problems observed in the field, not proof that camera accuracy alone determines the outcome.
+
+[Original article in Agriculture](https://doi.org/10.3390/agriculture14122236)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-garlic-harvester-uses-a-camera-to-adjust-the-root-cut-2024-12-06/
+
+Original source: https://doi.org/10.3390/agriculture14122236
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml
+• A Robot Arm Gives Tomato Inspectors a Closer Look: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-arm-gives-tomato-inspectors-a-closer-look-2025-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>253</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-garlic-harvester-uses-a-camera-to-adjust-the-root-cut-2024-12-06/</link>
+<guid isPermaLink="false">35e3e838-a816-50b3-b54d-beccc2e62d3e</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/35e3e838-a816-50b3-b54d-beccc2e62d3e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35e3e838-a816-50b3-b54d-beccc2e62d3e.mp3" length="2026936" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
