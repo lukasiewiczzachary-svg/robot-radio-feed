@@ -25,7 +25,7 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 <guid isPermaLink="false">8252e0ea-619a-5c33-8bb1-ba1b4c61758a</guid>
 <pubDate>Thu, 04 Dec 2025 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/8252e0ea-619a-5c33-8bb1-ba1b4c61758a-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/8252e0ea-619a-5c33-8bb1-ba1b4c61758a.mp3" length="3574012" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8252e0ea-619a-5c33-8bb1-ba1b4c61758a.mp3" length="3574012" type="audio/mpeg"/>
 </item>
 <item>
 <title>How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning</title>
@@ -48,7 +48,7 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 <guid isPermaLink="false">ebe25c9c-a352-5e61-bc8d-d0e64de99c30</guid>
 <pubDate>Thu, 05 Dec 2024 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/ebe25c9c-a352-5e61-bc8d-d0e64de99c30-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3" length="2129336" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ebe25c9c-a352-5e61-bc8d-d0e64de99c30.mp3" length="2129336" type="audio/mpeg"/>
 </item>
 <item>
 <title>What Springy Ankles Did for a Robot</title>
@@ -63,7 +63,7 @@ Original source: https://www.mdpi.com/2218-6581/13/12/172</description>
 <guid isPermaLink="false">1fa9ed4a-c6cb-5950-82d6-24cd27d0842f</guid>
 <pubDate>Wed, 04 Dec 2024 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/1fa9ed4a-c6cb-5950-82d6-24cd27d0842f-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/1fa9ed4a-c6cb-5950-82d6-24cd27d0842f.mp3" length="2861809" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1fa9ed4a-c6cb-5950-82d6-24cd27d0842f.mp3" length="2861809" type="audio/mpeg"/>
 </item>
 <item>
 <title>When ABB Made Robot Motion Easier to Replay</title>
@@ -78,7 +78,7 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <guid isPermaLink="false">f8afede9-ccb2-5ad8-b8cf-383dc770e901</guid>
 <pubDate>Fri, 04 Dec 2020 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/f8afede9-ccb2-5ad8-b8cf-383dc770e901-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f8afede9-ccb2-5ad8-b8cf-383dc770e901.mp3" length="2846972" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8afede9-ccb2-5ad8-b8cf-383dc770e901.mp3" length="2846972" type="audio/mpeg"/>
 </item>
 <item>
 <title>When a Robot Path Looked Different on the Test Bench</title>
@@ -90,7 +90,7 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <guid isPermaLink="false">f932e8a1-cb10-ac11-dc08-64980b424273</guid>
 <pubDate>Wed, 02 Dec 2026 14:57:55 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/f932e8a1-cb10-ac11-dc08-64980b424273-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3" length="2672474" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3" length="2672474" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf">Electronics original (December 3, 2025): simulated paths and laboratory measurements on a parallel robot</a></li></ul>]]></content:encoded></item>
 <item>
 <title>When a Balancing Robot Reached the Test Bench</title>
@@ -102,7 +102,7 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <guid isPermaLink="false">b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3</guid>
 <pubDate>Wed, 02 Dec 2026 10:44:14 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3.mp3" length="2859719" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3.mp3" length="2859719" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Sensors study compared a two-wheeled robot’s modeled balance with its measured response on a test bench. Maciej Salwa and Izabela Krzysztofik reported more consistent timing, lower accumulated error after a series of changes, and a faster recovery in one controlled comparison. The findings apply to the tested lab robot, not to field use or safety certification.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-07353/article_deploy/sensors-25-07353.pdf">Sensors: Influence of Control System Architecture on Mobile Robot Stability and Performance (December 3, 2025)</a></li></ul>]]></content:encoded></item>
 <item>
 <title>When a Road Image Looked Real</title>
@@ -114,7 +114,7 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <guid isPermaLink="false">5d82c854-4389-50da-09f7-984b8709b1c6</guid>
 <pubDate>Thu, 30 Nov 2023 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/5d82c854-4389-50da-09f7-984b8709b1c6-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/5d82c854-4389-50da-09f7-984b8709b1c6.mp3" length="3644229" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d82c854-4389-50da-09f7-984b8709b1c6.mp3" length="3644229" type="audio/mpeg"/>
 </item>
 <item>
 <title>Grasp Stability From Touch</title>
@@ -126,7 +126,7 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <guid isPermaLink="false">32b617b0-6bbd-ecc8-2ee6-ae4344147fc5</guid>
 <pubDate>Wed, 30 Nov 2022 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5-cover.jpg?v=4f03952d6955"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3" length="3237763" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/32b617b0-6bbd-ecc8-2ee6-ae4344147fc5.mp3" length="3237763" type="audio/mpeg"/>
 </item>
 <item>
 <title>Why a robot practices in a copy of the room it will work in</title>
@@ -142,7 +142,7 @@ Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real
 <guid isPermaLink="false">e618616a-9fa7-96de-c5da-5078e6e7d9c1</guid>
 <pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/e618616a-9fa7-96de-c5da-5078e6e7d9c1-cover.jpg"/>
-<enclosure url="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3" length="3301084" type="audio/mpeg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3" length="3301084" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
