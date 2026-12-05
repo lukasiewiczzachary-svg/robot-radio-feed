@@ -5879,7 +5879,11 @@
       "The $2.9 billion figure is the valuation the company reported for the round, not the amount TerraFirma raised or the value of its work for customers. TerraFirma also said it expected more than $90 million in 2026 earned revenue from earthworks completed for customers. That was its forecast as of December 1, not a reported full-year result, a profit figure or a disclosed order book.",
       "The Series B followed a $100 million Series A announced in July and led by Kleiner Perkins. The December announcement lists Kleiner Perkins as a participant in the new financing, but does not state how much each investor contributed. The new financing is concrete. What it buys in fleet capacity, delivered work or financial results remained to be seen."
     ],
-    "audio": null
+    "audio": {
+      "id": "6303360c-ed66-57c0-aa8a-1e0f97d07036",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6303360c-ed66-57c0-aa8a-1e0f97d07036.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -5954,7 +5958,11 @@
       "Altera says the lab reviews integrations and supporting evidence, and that certification bodies can use its findings in their own processes. A separate 2025 certificate and scope published by the ANSI National Accreditation Board identify NVIDIA Corporation as the accredited inspection organization. The historical scope identifies NVIDIA as a second-party inspection body for defined activities, not the outside certification body that may later make a product decision. It is not a certificate for Altera, the named chip or a robot that might eventually use it.",
       "As of the announcement, the new fact was Altera joining the lab and identifying the work it was pursuing. An inspection result would be a separate development. A product certification or a deployment would be separate again. None was announced on December 1."
     ],
-    "audio": null
+    "audio": {
+      "id": "febc18de-2af5-5660-9d23-932d81dba8aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/febc18de-2af5-5660-9d23-932d81dba8aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -6635,7 +6643,11 @@
       "The company's approach centers on world models trained from internet-scale video data. Instead of relying solely on task demonstrations, Embo's model learns about objects, physical interactions, and how tasks unfold through video prediction. The company plans to finetune this pretrained foundation with experience from its humanoid robot fleet, then post-train using reinforcement learning to optimize robot behavior.",
       "Embo's leadership brings expertise from Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, with prior work on Dreamer, VideoGPT, and Diffusion Forcing. The team previously built infrastructure to train multimodal models across seventy thousand GPUs, applying that knowledge to robotics. The company stated it will share progress as technical work unfolds."
     ],
-    "audio": null
+    "audio": {
+      "id": "9d05c7e8-c906-5100-90e1-4b912cd8bde4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9d05c7e8-c906-5100-90e1-4b912cd8bde4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
   },
   {
     "show": "the-safety-case",
@@ -9752,7 +9764,11 @@
       "The robotics angle is what the buyer acquired alongside the machines. The operation sold equipment and materials for the same class of repair, and it already had a way to get products to market. For an industrial buyer entering or expanding in a specialized category, buying an operation can mean adding people, manufacturing and routes to customers as well as technology. The announcement does not specify how particular staff, partners or contracts were treated, or how the combined business would sell and support the products.",
       "Trelleborg’s rationale was to broaden the range of repair products it could offer, not to claim it had invented a new repair category. The December notice documents a completed acquisition. It is not evidence that customers took up the combined offering, that a robot performed better, or that repairs cost less. Those would be different kinds of news, with different evidence."
     ],
-    "audio": null
+    "audio": {
+      "id": "57f746f6-357f-519f-bd9c-176ea85366fd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/57f746f6-357f-519f-bd9c-176ea85366fd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -14646,7 +14662,11 @@
       "The inventors distinguish between opening and closing the fingers and rotating the hand relative to the forearm. Their description covers a design for finger movement and an arrangement that adds electrically controlled rotation. The muscle signal instructs the electronic control; a separate power source supplies the motor mechanism. The document also discusses whether hand motions should be possible at the same time or selected in turn.",
       "The patent cites earlier work on bioelectric prostheses. Its contribution is a specific combination of controls, not the first use of muscle signals in a prosthetic hand. The design shows how its inventors treated each movement as a separate decision about effort, control and power."
     ],
-    "audio": null
+    "audio": {
+      "id": "30de543f-1c81-5506-a168-b1bcd9b06ab0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30de543f-1c81-5506-a168-b1bcd9b06ab0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
   },
   {
     "show": "ocean-instruments",

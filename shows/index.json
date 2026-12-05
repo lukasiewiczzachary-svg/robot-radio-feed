@@ -3117,6 +3117,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/57f746f6-357f-519f-bd9c-176ea85366fd.mp3",
+     "audio_bytes": 2264127,
+     "audio_sha256": "68626ac8af43f56e386f7286705593c3ea7896ca28d261204865e844209cb31c",
+     "event_id": "robotics-capital-when-trelleborg-completed-a-pipe-repair-robotics-deal-2022-12-01",
+     "guid": "57f746f6-357f-519f-bd9c-176ea85366fd",
+     "locale": "en-us",
+     "source_ids": [
+      "267867f7ffc178213fdeca7b43c1326006f1fe9d1684860227054a86673a11ed"
+     ],
+     "source_url": "https://view.news.eu.nasdaq.com/view?id=b23b80ceeca888dc29b702edfe0488202&lang=en"
+    },
+    {
+     "audio": "audio/6303360c-ed66-57c0-aa8a-1e0f97d07036.mp3",
+     "audio_bytes": 2338315,
+     "audio_sha256": "57aca913fcb1976e2619a454aba587ba64bd1c809d1ea346f0b008b75a2205be",
+     "event_id": "robotics-capital-terrafirma-raises-290-million-for-robotic-construction-2026-12-01",
+     "guid": "6303360c-ed66-57c0-aa8a-1e0f97d07036",
+     "locale": "en-us",
+     "source_ids": [
+      "e61bf19475135537491d2aecbb31bb641ecc28fcbbb7d10ef721b5513f137d60"
+     ],
+     "source_url": "https://kvoa.marketminute.com/article/bizwire-2026-12-1-terrafirma-raises-290-million-series-b-led-by-felicis-to-grow-its-robotic-construction-operations"
+    },
+    {
+     "audio": "audio/9d05c7e8-c906-5100-90e1-4b912cd8bde4.mp3",
+     "audio_bytes": 2328911,
+     "audio_sha256": "fa1401a95fbdf2652029296a0bce3d8e340a2997f283edb406c9ba5ff131b431",
+     "event_id": "robotics-capital-embo-seed-2026-11-23",
+     "guid": "9d05c7e8-c906-5100-90e1-4b912cd8bde4",
+     "locale": "en-us",
+     "source_ids": [
+      "a9ade05cb10ecfc19f44209ee1fa500aafae6b5ae3a6a163add987ff93dfbfe9"
+     ],
+     "source_url": "https://embo.com/introducing-embo"
+    },
+    {
      "audio": "audio/d057682e-21d9-5e03-a105-1a289d3e4dec.mp3",
      "audio_bytes": 2223794,
      "audio_sha256": "a92887721a5869a99b7fe69f10c69958b7c58c743fc8fdc5f0dc763b8a1da86b",
@@ -6081,6 +6117,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/febc18de-2af5-5660-9d23-932d81dba8aa.mp3",
+     "audio_bytes": 2212927,
+     "audio_sha256": "b9ab4c35187597454695ada37e8fb4664386ac1577284342e53d402fa5929903",
+     "event_id": "the-safety-case-altera-joins-nvidias-robot-safety-inspection-lab-2026-12-01",
+     "guid": "febc18de-2af5-5660-9d23-932d81dba8aa",
+     "locale": "en-us",
+     "source_ids": [
+      "bb853e32c6a87500199bd3f03caec05ca114dacc4faf9cf37d897aaac8bab69a"
+     ],
+     "source_url": "https://index.businessinsurance.com/businessinsurance/article/bizwire-2026-12-1-altera-joins-nvidia-halos-ai-systems-inspection-lab-to-advance-physical-ai-safety"
+    },
+    {
      "audio": "audio/90f66ac3-782f-5cd4-864a-6fe64437c0e5.mp3",
      "audio_bytes": 2311775,
      "audio_sha256": "29b6bd8479d914987e2a98635bc78a204ec83088a5df67f6a1d3ef9b9a94e54f",
@@ -6722,6 +6770,18 @@
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
+    {
+     "audio": "audio/30de543f-1c81-5506-a168-b1bcd9b06ab0.mp3",
+     "audio_bytes": 2218988,
+     "audio_sha256": "fb3948d128ce48195586bfc55805c48e8a8dfce5d1ffc010cca4e2da4e801e8f",
+     "event_id": "wearable-assistance-ioffe-artificial-arm-1970-01-27",
+     "guid": "30de543f-1c81-5506-a168-b1bcd9b06ab0",
+     "locale": "en-us",
+     "source_ids": [
+      "d5e427912e072a7e581ed3e359cfbf1d82fe3ebd080c572ece0926c601b54c44"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf"
+    },
     {
      "audio": "audio/b9b759f3-d9ee-5cbc-a052-8cf46c79f520.mp3",
      "audio_bytes": 2340823,

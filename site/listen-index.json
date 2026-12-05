@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "title": "One Arm, Two Kinds of Control",
+    "description": "United States patent 3491378, issued January 27, 1970 to David Moiseevich Ioffe and fellow inventors, describes an upper-limb prosthesis combining mechanical and bioelectric control. The inventors identified the effort and limited positions associated with prior controls as obstacles to useful movement.",
+    "date": "2026-12-05T19:58:43.015Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30de543f-1c81-5506-a168-b1bcd9b06ab0.mp3",
+    "feed": "/robot-radio-feed/shows/wearable-assistance/feed.xml",
+    "duration": 277,
+    "guid": "30de543f-1c81-5506-a168-b1bcd9b06ab0"
+  },
+  {
+    "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "Altera Joins NVIDIA’s Robot Safety Inspection Lab",
+    "description": "Altera announced that it joined NVIDIA's Halos AI Systems Inspection Lab to assess the integration of safety technologies into its designs. The news concerns ongoing work toward assessment and certification, not a newly completed certification or a demonstrated deployment outcome.",
+    "date": "2026-12-05T19:58:43.015Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/febc18de-2af5-5660-9d23-932d81dba8aa.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 277,
+    "guid": "febc18de-2af5-5660-9d23-932d81dba8aa"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "When Trelleborg Completed a Pipe-Repair Robotics Deal",
+    "description": "Trelleborg confirmed that it had completed the acquisition previously announced on October 11. The acquired privately owned German operation serves pipe rehabilitation markets; robotics was one of several product categories identified in the original agreement notice. Trelleborg said the transaction would be consolidated as of November 30.",
+    "date": "2026-12-05T19:58:43.015Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/57f746f6-357f-519f-bd9c-176ea85366fd.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 283,
+    "guid": "57f746f6-357f-519f-bd9c-176ea85366fd"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "TerraFirma Raises $290 Million for Robotic Construction",
+    "description": "TerraFirma announced a $290 million Series B round led by Felicis, at a company-reported $2.9 billion valuation. The company said total funding was approximately $405 million following this round, and attributed the financing to plans to grow its construction business.",
+    "date": "2026-12-05T19:58:43.015Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6303360c-ed66-57c0-aa8a-1e0f97d07036.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 292,
+    "guid": "6303360c-ed66-57c0-aa8a-1e0f97d07036"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Embo Raises One Hundred Ten Million Dollars",
+    "description": "Embo announced a $110 million seed round led by Andreessen Horowitz, with Khosla Ventures, DST Global, NVIDIA and other strategic investors participating. The new business says its purpose is developing artificial intelligence for robots. The announcement establishes the disclosed financing, not a valuation, operating revenue or verified deployment performance.",
+    "date": "2026-12-05T19:58:43.015Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9d05c7e8-c906-5100-90e1-4b912cd8bde4.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 291,
+    "guid": "9d05c7e8-c906-5100-90e1-4b912cd8bde4"
+  },
+  {
+    "lang": "en",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "title": "Who Runs PUMA’s Automated Warehouses Now?",
