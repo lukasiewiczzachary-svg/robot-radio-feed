@@ -99,5 +99,31 @@ Original source: https://blogs.nvidia.com/blog/mega-omniverse-blueprint/</descri
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/1f1713b3-362b-6e22-a449-1c6ef13111b2-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f1713b3-362b-6e22-a449-1c6ef13111b2.mp3" length="2158593" type="audio/mpeg"/>
 </item>
+<item>
+<title>Tecsys Taps SVT to Connect Warehouse Software With Robots</title>
+<description>**Fleet Control · Tecsys · December 6, 2022**
+
+Tecsys and SVT Robotics announced a partnership to develop and launch a prepared connection between the Elite supply chain platform and SVT’s SOFTBOT integration software. The goal is to reduce the need for individual customers to build custom integrations when connecting warehouse management with robotics and automation.
+
+Tecsys says its customers should be able to choose equipment based on their operating needs. SVT named existing relationships across several automation providers as context for the initiative. The release does not identify a customer that had completed the new integration or report measured installation, productivity or reliability outcomes.
+
+[Read the December 6 company announcement](https://www.tecsys.com/en-ca/blog/tecsys-partners-with-svt-robotics-to-deliver-out-of-the-box-warehouse-management-and-robotics-integration).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tecsys-taps-svt-to-connect-warehouse-software-with-robots-2022-12-06/
+
+Original source: https://www.tecsys.com/en-ca/blog/tecsys-partners-with-svt-robotics-to-deliver-out-of-the-box-warehouse-management-and-robotics-integration
+
+Related on Robot Radio:
+• Fleet Control: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=fleet-control
+• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tecsys-taps-svt-to-connect-warehouse-software-with-robots-2022-12-06/</link>
+<guid isPermaLink="false">95583126-ccca-5111-a975-dcc4fc01a2f8</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/95583126-ccca-5111-a975-dcc4fc01a2f8-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95583126-ccca-5111-a975-dcc4fc01a2f8.mp3" length="2165489" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -644,6 +644,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/95583126-ccca-5111-a975-dcc4fc01a2f8.mp3",
+     "audio_bytes": 2165489,
+     "audio_sha256": "331e2309001caf5534e43cabca11ba9981df114cb9cfae596cbf5cb45881a6b9",
+     "event_id": "fleet-control-tecsys-taps-svt-to-connect-warehouse-software-with-robots-2022-12-06",
+     "guid": "95583126-ccca-5111-a975-dcc4fc01a2f8",
+     "locale": "en-us",
+     "source_ids": [
+      "4d380518e65bcf58ccbf12ee622b09937620f1e5ef0f1b5077f08ee5d145c064"
+     ],
+     "source_url": "https://www.tecsys.com/en-ca/blog/tecsys-partners-with-svt-robotics-to-deliver-out-of-the-box-warehouse-management-and-robotics-integration"
+    },
+    {
      "audio": "audio/8cb31b5f-b5c6-7489-5f50-f215433db530.mp3",
      "audio_bytes": 2548131,
      "audio_sha256": "8cb31b5fb5c674895f50f215433db530ca67256dbddb1a2142f3a9ed3b4f2fff",
@@ -2967,6 +2979,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/5711fa58-b013-53ef-b471-5e19288ce6ad.mp3",
+     "audio_bytes": 2248245,
+     "audio_sha256": "697be4a6792552a0d7de3ba55af6193ef874b70ea9f75f7fbe9bf5b22b0eb1eb",
+     "event_id": "the-human-shift-michigans-new-robotics-department-welcomes-five-faculty-members-2022-12-06",
+     "guid": "5711fa58-b013-53ef-b471-5e19288ce6ad",
+     "locale": "en-us",
+     "source_ids": [
+      "f04514b6badff58d266c5737b18794e827a5e5814e09aade62f788fa433965ea"
+     ],
+     "source_url": "https://www.robotics.umich.edu/news/2022/welcome-new-robotics-faculty/"
+    },
+    {
      "audio": "audio/b2147475-0c6f-53c8-977e-6ec8d8d7deef.mp3",
      "audio_bytes": 2191820,
      "audio_sha256": "a034506b210f7dda8e1008bdaae3717505056f78c8e4ea3cea5b5590075ebcbb",
@@ -3220,6 +3244,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5.mp3",
+     "audio_bytes": 2022129,
+     "audio_sha256": "9be17fc9758e2f0e114ccd6a5ddc7472d31dee7b949c7224a062ba5bb368ad93",
+     "event_id": "the-robot-cell-asea-makes-room-for-a-factory-robots-arm-to-swing-1988-12-06",
+     "guid": "c8a5e7ec-f19e-5ffa-9658-e2b933c708e5",
+     "locale": "en-us",
+     "source_ids": [
+      "fcd7a75dcde59c27c90f518444ccfae8131f164ed93ec6a663f9574003b26564"
+     ],
+     "source_url": "https://patents.google.com/patent/US4789296A/en"
+    },
     {
      "audio": "audio/4c261f3f-680d-5c06-b5b7-de09e25080e6.mp3",
      "audio_bytes": 2276666,
@@ -3651,6 +3687,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3",
+     "audio_bytes": 2227138,
+     "audio_sha256": "467020b1382232f61a9faf8f65b38760d7247ae338133639b06aea83227abcc3",
+     "event_id": "the-robotic-or-voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06",
+     "guid": "cdb76ddf-cdc9-5524-a6f3-806ff93c875c",
+     "locale": "en-us",
+     "source_ids": [
+      "0030b64b3bff4c3f6376853b2ba238904cb51825ccd829fd087de5303d8b4290"
+     ],
+     "source_url": "https://doi.org/10.3390/s22239520"
+    },
+    {
      "audio": "audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3",
      "audio_bytes": 2014815,
      "audio_sha256": "a6f363d1c4a2050f99f894520d6c0af650601ccb90343563e63352f00df862a3",
@@ -3943,6 +3991,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/2cb9555f-5094-5507-b071-e3cfaf591eda.mp3",
+     "audio_bytes": 2077300,
+     "audio_sha256": "556dd47baf650dbbd7542633a3ed34c256b9f76c0e08ccf23db05e60a12a2b10",
+     "event_id": "warehouse-on-wheels-exotec-builds-its-four-thousandth-warehouse-robot-2022-12-06",
+     "guid": "2cb9555f-5094-5507-b071-e3cfaf591eda",
+     "locale": "en-us",
+     "source_ids": [
+      "4d4a8026d930c5955294adc8feab29ff4eb112b83937579ffebd4ab84c8d0976"
+     ],
+     "source_url": "https://www.exotec.com/news/exotec-builds-4000th-robot-as-global-expansion-accelerates/"
+    },
     {
      "audio": "audio/b9015629-207e-5174-94db-06a28a485e86.mp3",
      "audio_bytes": 2054521,

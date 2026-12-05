@@ -941,5 +941,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/4c261f3f-680d-5c06-b5b7-de09e25080e6-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4c261f3f-680d-5c06-b5b7-de09e25080e6.mp3" length="2276666" type="audio/mpeg"/>
 </item>
+<item>
+<title>Asea Makes Room for a Factory Robot’s Arm to Swing</title>
+<description>**The Robot Cell · December 6, 1988**
+
+United States patent **4789296**, issued December 6, 1988, describes an industrial robot whose lower arm pivots between two uprights. Inventors Mikael Bergman, Ove Kullborg, and Thord Porsander route the lower- and upper-arm drives from opposite sides of the stand along substantially the same pivot axis. Supporting the arm from both sides while preserving its range of motion is the design goal.
+
+The patent shows a geared motor arrangement and a direct-drive alternative. Its drawings explain how parts of the stand and the two arm drives fit together. They do not report factory adoption, production performance, payload capacity, or safety results for a real installation.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/asea-makes-room-for-a-factory-robots-arm-to-swing-1988-12-06/
+
+Original source: https://patents.google.com/patent/US4789296A/en
+
+Related on Robot Radio:
+• More from The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• The Peg, the Hole, and the Robot’s Map: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/the-peg-the-hole-and-the-robots-map-2017-12-01/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>253</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/asea-makes-room-for-a-factory-robots-arm-to-swing-1988-12-06/</link>
+<guid isPermaLink="false">c8a5e7ec-f19e-5ffa-9658-e2b933c708e5</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5.mp3" length="2022129" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

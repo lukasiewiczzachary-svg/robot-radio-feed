@@ -1,6 +1,120 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "asea-makes-room-for-a-factory-robots-arm-to-swing-1988-12-06",
+    "lang": "en",
+    "title": "Asea Makes Room for a Factory Robot’s Arm to Swing",
+    "description": "**The Robot Cell · December 6, 1988**",
+    "original": "1988-12-06",
+    "published": "1988-12-06",
+    "source": "https://patents.google.com/patent/US4789296A/en",
+    "paragraphs": [
+      "**The Robot Cell · December 6, 1988**",
+      "United States patent **4789296**, issued December 6, 1988, describes an industrial robot whose lower arm pivots between two uprights. Inventors Mikael Bergman, Ove Kullborg, and Thord Porsander route the lower- and upper-arm drives from opposite sides of the stand along substantially the same pivot axis. Supporting the arm from both sides while preserving its range of motion is the design goal.",
+      "The patent shows a geared motor arrangement and a direct-drive alternative. Its drawings explain how parts of the stand and the two arm drives fit together. They do not report factory adoption, production performance, payload capacity, or safety results for a real installation."
+    ],
+    "audio": {
+      "id": "c8a5e7ec-f19e-5ffa-9658-e2b933c708e5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigans-new-robotics-department-welcomes-five-faculty-members-2022-12-06",
+    "lang": "en",
+    "title": "Michigan’s New Robotics Department Welcomes Five Faculty Members",
+    "description": "**The Human Shift · University of Michigan · December 6, 2022**",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.robotics.umich.edu/news/2022/welcome-new-robotics-faculty/",
+    "paragraphs": [
+      "**The Human Shift · University of Michigan · December 6, 2022**",
+      "Michigan’s robotics department announced five faculty members as it built out its first undergraduate program. Lecturer Jamie Berger had started in fall 2022. The department listed Mark Draelos, Greg Formosa and Xiaonan (Sean) Huang as due to begin in winter 2023, with Christoforos Mavrogiannis due in fall 2023.",
+      "Their interests span computing education, mechanical design, medical robotics, soft machines, and human-robot interaction. The university’s June announcement had described a curriculum spanning sensing, mechanisms, computation and work with people. The faculty news reflects the department’s planned teaching and research breadth, not new product releases or proven education outcomes.",
+      "[December 6 faculty announcement](https://www.robotics.umich.edu/news/2022/welcome-new-robotics-faculty/) · [June 7 undergraduate program announcement](https://www.robotics.umich.edu/news/2022/new-u-m-undergraduate-robotics-program/)"
+    ],
+    "audio": {
+      "id": "5711fa58-b013-53ef-b471-5e19288ce6ad",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5711fa58-b013-53ef-b471-5e19288ce6ad.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06",
+    "lang": "en",
+    "title": "Voice Control on a Robot’s Test Bench Comes With Trade-Offs",
+    "description": "**The Robotic OR · Sensors · December 6, 2022**",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://doi.org/10.3390/s22239520",
+    "paragraphs": [
+      "**The Robotic OR · Sensors · December 6, 2022**",
+      "Adam Rogowski of Warsaw University of Technology developed and tested a speech interface for a laboratory robot and an image-recognition system. The study compared voice input with conventional controls, separating the time taken to respond from the consistency of the resulting robot movement.",
+      "In the reported tests, voice input brought greater delays and some reduction in repeatability for continuous motion, while comparisons for other actions showed smaller differences. The author recommended investigating speech alongside other input methods and identified recognition reliability as an open issue. These were laboratory experiments without patient outcomes or evidence of clinical deployment.",
+      "[Read the original study in Sensors](https://doi.org/10.3390/s22239520)."
+    ],
+    "audio": {
+      "id": "cdb76ddf-cdc9-5524-a6f3-806ff93c875c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "tecsys-taps-svt-to-connect-warehouse-software-with-robots-2022-12-06",
+    "lang": "en",
+    "title": "Tecsys Taps SVT to Connect Warehouse Software With Robots",
+    "description": "**Fleet Control · Tecsys · December 6, 2022**",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.tecsys.com/en-ca/blog/tecsys-partners-with-svt-robotics-to-deliver-out-of-the-box-warehouse-management-and-robotics-integration",
+    "paragraphs": [
+      "**Fleet Control · Tecsys · December 6, 2022**",
+      "Tecsys and SVT Robotics announced a partnership to develop and launch a prepared connection between the Elite supply chain platform and SVT’s SOFTBOT integration software. The goal is to reduce the need for individual customers to build custom integrations when connecting warehouse management with robotics and automation.",
+      "Tecsys says its customers should be able to choose equipment based on their operating needs. SVT named existing relationships across several automation providers as context for the initiative. The release does not identify a customer that had completed the new integration or report measured installation, productivity or reliability outcomes.",
+      "[Read the December 6 company announcement](https://www.tecsys.com/en-ca/blog/tecsys-partners-with-svt-robotics-to-deliver-out-of-the-box-warehouse-management-and-robotics-integration)."
+    ],
+    "audio": {
+      "id": "95583126-ccca-5111-a975-dcc4fc01a2f8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95583126-ccca-5111-a975-dcc4fc01a2f8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "exotec-builds-its-four-thousandth-warehouse-robot-2022-12-06",
+    "lang": "en",
+    "title": "Exotec Builds Its Four Thousandth Warehouse Robot",
+    "description": "**Warehouse on Wheels · Exotec · December 6, 2022**",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.exotec.com/news/exotec-builds-4000th-robot-as-global-expansion-accelerates/",
+    "paragraphs": [
+      "**Warehouse on Wheels · Exotec · December 6, 2022**",
+      "Exotec announced that it had completed the production of its 4,000th robot. The company had reported its 3,000th in May. It says the Skypod robots are manufactured in Croix, France, and exported internationally for warehouse systems that bring goods to people.",
+      "Exotec also reported 550 employees globally, with 300 recruited during 2022, compared with the 100 recruits it had reported since the start of the year in May. These are company figures; the production total is not the count of operational robots, newly opened sites or robots used by any particular customer.",
+      "[December 6 company announcement](https://www.exotec.com/news/exotec-builds-4000th-robot-as-global-expansion-accelerates/) · [May 12 manufacturing milestone](https://www.exotec.com/en-gb/news/exotec-builds-its-3000th-robot/)"
+    ],
+    "audio": {
+      "id": "2cb9555f-5094-5507-b071-e3cfaf591eda",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2cb9555f-5094-5507-b071-e3cfaf591eda.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06",

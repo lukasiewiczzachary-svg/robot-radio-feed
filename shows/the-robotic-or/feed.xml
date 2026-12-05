@@ -79,5 +79,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/73ee1a2d-f492-5b0d-bbb4-4035971fac0e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3" length="2014815" type="audio/mpeg"/>
 </item>
+<item>
+<title>Voice Control on a Robot’s Test Bench Comes With Trade-Offs</title>
+<description>**The Robotic OR · Sensors · December 6, 2022**
+
+Adam Rogowski of Warsaw University of Technology developed and tested a speech interface for a laboratory robot and an image-recognition system. The study compared voice input with conventional controls, separating the time taken to respond from the consistency of the resulting robot movement.
+
+In the reported tests, voice input brought greater delays and some reduction in repeatability for continuous motion, while comparisons for other actions showed smaller differences. The author recommended investigating speech alongside other input methods and identified recognition reliability as an open issue. These were laboratory experiments without patient outcomes or evidence of clinical deployment.
+
+[Read the original study in Sensors](https://doi.org/10.3390/s22239520).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06/
+
+Original source: https://doi.org/10.3390/s22239520
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>278</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06/</link>
+<guid isPermaLink="false">cdb76ddf-cdc9-5524-a6f3-806ff93c875c</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cdb76ddf-cdc9-5524-a6f3-806ff93c875c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3" length="2227138" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
