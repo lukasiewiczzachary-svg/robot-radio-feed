@@ -1,6 +1,106 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "key": "mit-first-alumni-club-connects-robotics-experience-with-stem-outreach-2026-06-02",
+    "lang": "en",
+    "title": "MIT FIRST Alumni Club Connects Robotics Experience With STEM Outreach",
+    "description": "MIT reported a new FIRSTxMIT student club for alumni of FIRST robotics programs. It aims to support education, mentorship and outreach, with 185 students at its kickoff and about 200 in its online community. Those are participation figures, not measured educational outcomes.",
+    "original": "2026-06-02",
+    "published": "2026-06-02",
+    "source": "https://news.mit.edu/2026/ambassadors-stem-0602",
+    "paragraphs": [
+      "MIT reported a new FIRSTxMIT student club for alumni of FIRST robotics programs. It aims to support education, mentorship and outreach, with 185 students at its kickoff and about 200 in its online community. Those are participation figures, not measured educational outcomes."
+    ],
+    "audio": {
+      "id": "a75d9e7b-42eb-5675-bb96-c433f74ae10f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a75d9e7b-42eb-5675-bb96-c433f74ae10f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-robotics-recognizes-faculty-and-staff-with-two-awards-2026-06-29",
+    "lang": "en",
+    "title": "Michigan Robotics Recognizes Faculty and Staff With Two Awards",
+    "description": "Michigan Robotics named Ram Vasudevan recipient of the Robotics Departmental Faculty Award and Samantha Price recipient of the College of Engineering Staff Excellence Award. The department reported a fourth consecutive year with a department-affiliated staff honoree. These awards recognize academic contributions and service.",
+    "original": "2026-06-29",
+    "published": "2026-06-29",
+    "source": "https://www.robotics.umich.edu/news/2026/robotics-celebrates-standout-staff-and-faculty-excellence-in-2026/",
+    "paragraphs": [
+      "Michigan Robotics named Ram Vasudevan recipient of the Robotics Departmental Faculty Award and Samantha Price recipient of the College of Engineering Staff Excellence Award. The department reported a fourth consecutive year with a department-affiliated staff honoree. These awards recognize academic contributions and service."
+    ],
+    "audio": {
+      "id": "d319b54e-fe2e-5028-a776-d4d3af8f2fee",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d319b54e-fe2e-5028-a776-d4d3af8f2fee.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "carnegie-mellon-robotics-academy-and-biba-magnate-school-announce-education-partnership-2026-04-10",
+    "lang": "en",
+    "title": "Carnegie Mellon Robotics Academy and BIBA Magnate School Announce Education Partnership",
+    "description": "Carnegie Mellon Robotics Academy and BIBA Magnate School announced an international educational partnership for the 2026–27 school year, with teacher preparation and opportunities for students to pursue credentials. The announcement does not establish completed training or certification.",
+    "original": "2026-04-10",
+    "published": "2026-04-10",
+    "source": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_biba_2026.html",
+    "paragraphs": [
+      "Carnegie Mellon Robotics Academy and BIBA Magnate School announced an international educational partnership for the 2026–27 school year, with teacher preparation and opportunities for students to pursue credentials. The announcement does not establish completed training or certification."
+    ],
+    "audio": {
+      "id": "bb1df3cd-0d8b-5877-82d3-af433776d141",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb1df3cd-0d8b-5877-82d3-af433776d141.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "hivebotics-closes-us-6-million-series-a-led-by-vertex-ventures-2026-09-04",
+    "lang": "en",
+    "title": "Hivebotics Closes US$6 Million Series A Led by Vertex Ventures",
+    "description": "Hivebotics and lead investor Vertex Ventures Southeast Asia & India announced a closed US$6 million Series A. Fareast Land Development and Rigel participated. The company intends to expand production and its distributor network. The financing does not establish completed expansion or product performance.",
+    "original": "2026-09-04",
+    "published": "2026-09-04",
+    "source": "https://www.vertexventures.sg/news/hivebotics-raises-us-6-million-series-a-led-by-vertex-ventures-southeast-asia-india-to-automate-facilities-management-using-robots-starting-with-restroom-cleaning/",
+    "paragraphs": [
+      "Hivebotics and lead investor Vertex Ventures Southeast Asia & India announced a closed US$6 million Series A. Fareast Land Development and Rigel participated. The company intends to expand production and its distributor network. The financing does not establish completed expansion or product performance."
+    ],
+    "audio": {
+      "id": "e0a995bb-5f21-5c7a-91d6-0a4f842897c1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e0a995bb-5f21-5c7a-91d6-0a4f842897c1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "peppermint-robotics-announces-100-crore-pre-series-b-2026-11-04",
+    "lang": "en",
+    "title": "Peppermint Robotics Announces ₹100 Crore Pre-Series B",
+    "description": "Peppermint Robotics announced a ₹100 crore (approximately US$10.5 million) pre-Series B led by pi Ventures and Crane Venture Partners, with Asiana Fund participating. The financing combines primary capital and secondary share transactions. The issuer reports nearly sixfold revenue growth from FY24 to FY26 and a nine-country presence; these are issuer statements, not independent performance results.",
+    "original": "2026-11-04",
+    "published": "2026-11-04",
+    "source": "https://www.peppermintrobotics.com/europe/blog/pre-series-b",
+    "paragraphs": [
+      "Peppermint Robotics announced a ₹100 crore (approximately US$10.5 million) pre-Series B led by pi Ventures and Crane Venture Partners, with Asiana Fund participating. The financing combines primary capital and secondary share transactions. The issuer reports nearly sixfold revenue growth from FY24 to FY26 and a nine-country presence; these are issuer statements, not independent performance results."
+    ],
+    "audio": {
+      "id": "20660f81-0495-587d-b67c-a43b43336e6a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20660f81-0495-587d-b67c-a43b43336e6a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "massrobotics-opens-sixth-healthcare-robotics-catalyst-applications-2026-10-15",

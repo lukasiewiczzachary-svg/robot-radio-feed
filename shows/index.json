@@ -3285,6 +3285,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e0a995bb-5f21-5c7a-91d6-0a4f842897c1.mp3",
+     "audio_bytes": 2427967,
+     "audio_sha256": "eb6b77eceb5a718ba99f4f05186a94fb18085134a97ff4ba06e2f60667135977",
+     "event_id": "robotics-capital-hivebotics-closes-us-6-million-series-a-led-by-vertex-ventures-2026-09-04",
+     "guid": "e0a995bb-5f21-5c7a-91d6-0a4f842897c1",
+     "locale": "en-us",
+     "source_ids": [
+      "9b694bd47c64e6a9035978e711aa3b012309f564ca393592677a13a529a60011"
+     ],
+     "source_url": "https://www.vertexventures.sg/news/hivebotics-raises-us-6-million-series-a-led-by-vertex-ventures-southeast-asia-india-to-automate-facilities-management-using-robots-starting-with-restroom-cleaning/"
+    },
+    {
+     "audio": "audio/20660f81-0495-587d-b67c-a43b43336e6a.mp3",
+     "audio_bytes": 2145427,
+     "audio_sha256": "2694acf65d53416756c6b2bd9c18008fc410c0dc22dd368cdec846b1ccf3fe32",
+     "event_id": "robotics-capital-peppermint-robotics-announces-100-crore-pre-series-b-2026-11-04",
+     "guid": "20660f81-0495-587d-b67c-a43b43336e6a",
+     "locale": "en-us",
+     "source_ids": [
+      "5566d3f38b03b3b79672e42c68c24383c2d7f0e9161dd72657f7b273d6683ef6"
+     ],
+     "source_url": "https://www.peppermintrobotics.com/europe/blog/pre-series-b"
+    },
+    {
      "audio": "audio/01e4e239-5c9f-5f05-9378-1f25e23934f6.mp3",
      "audio_bytes": 2406234,
      "audio_sha256": "6524f1a2cd7f859fb69b86aef33eb2a01adc8b773768bafd72a3381c08f65b25",
@@ -4958,6 +4982,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/d319b54e-fe2e-5028-a776-d4d3af8f2fee.mp3",
+     "audio_bytes": 2284816,
+     "audio_sha256": "818b5413fd04b4478bd75cf6094bb57096260f7b98899fe0ce94edfc9d6bd001",
+     "event_id": "the-human-shift-michigan-robotics-recognizes-faculty-and-staff-with-two-awards-2026-06-29",
+     "guid": "d319b54e-fe2e-5028-a776-d4d3af8f2fee",
+     "locale": "en-us",
+     "source_ids": [
+      "c04ccf5ec2b84cf93eaa80ab7bdba35bebb7d276691302b225b98ae6a441bb0a"
+     ],
+     "source_url": "https://www.robotics.umich.edu/news/2026/robotics-celebrates-standout-staff-and-faculty-excellence-in-2026/"
+    },
+    {
+     "audio": "audio/bb1df3cd-0d8b-5877-82d3-af433776d141.mp3",
+     "audio_bytes": 2258276,
+     "audio_sha256": "2310fc66cecffcbec4bf0262aba4e479a4bb69470efe433f77264862c95a7246",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-and-biba-magnate-school-announce-education-partnership-2026-04-10",
+     "guid": "bb1df3cd-0d8b-5877-82d3-af433776d141",
+     "locale": "en-us",
+     "source_ids": [
+      "79e7cd831ef7a9f2c8001258d53ca771784489899bfd785d49547095e2e2da7e"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_biba_2026.html"
+    },
     {
      "audio": "audio/438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9.mp3",
      "audio_bytes": 2158802,
@@ -7671,6 +7719,18 @@
    "feed": "shows/mit-robotics-desk/feed.xml",
    "title": "MIT Robotics Desk",
    "items": [
+    {
+     "audio": "audio/a75d9e7b-42eb-5675-bb96-c433f74ae10f.mp3",
+     "audio_bytes": 2330374,
+     "audio_sha256": "41a71c6b7f33353e20520568e7a2fba8f043ac6d9bee915eed35c67062e93036",
+     "event_id": "mit-robotics-desk-mit-first-alumni-club-connects-robotics-experience-with-stem-outreach-2026-06-02",
+     "guid": "a75d9e7b-42eb-5675-bb96-c433f74ae10f",
+     "locale": "en-us",
+     "source_ids": [
+      "9098da6ed7d6d3e3866e7c8a79dadba66db4795f2f60ed7e279d4c28c214f087"
+     ],
+     "source_url": "https://news.mit.edu/2026/ambassadors-stem-0602"
+    },
     {
      "audio": "audio/a6ef8947-a6df-5726-9a99-69926ae89d4f.mp3",
      "audio_bytes": 2314492,

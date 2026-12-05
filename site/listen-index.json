@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "title": "MIT FIRST Alumni Club Connects Robotics Experience With STEM Outreach",
+    "description": "MIT reported a new FIRSTxMIT student club for alumni of FIRST robotics programs. It aims to support education, mentorship and outreach, with 185 students at its kickoff and about 200 in its online community. Those are participation figures, not measured educational outcomes.",
+    "date": "2026-12-05T23:34:59.818Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a75d9e7b-42eb-5675-bb96-c433f74ae10f.mp3",
+    "feed": "/robot-radio-feed/shows/mit-robotics-desk/feed.xml",
+    "duration": 291,
+    "guid": "a75d9e7b-42eb-5675-bb96-c433f74ae10f"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Michigan Robotics Recognizes Faculty and Staff With Two Awards",
+    "description": "Michigan Robotics named Ram Vasudevan recipient of the Robotics Departmental Faculty Award and Samantha Price recipient of the College of Engineering Staff Excellence Award. The department reported a fourth consecutive year with a department-affiliated staff honoree. These awards recognize academic contributions and service.",
+    "date": "2026-12-05T23:34:59.818Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d319b54e-fe2e-5028-a776-d4d3af8f2fee.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 286,
+    "guid": "d319b54e-fe2e-5028-a776-d4d3af8f2fee"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Robotics Academy and BIBA Magnate School Announce Education Partnership",
+    "description": "Carnegie Mellon Robotics Academy and BIBA Magnate School announced an international educational partnership for the 2026–27 school year, with teacher preparation and opportunities for students to pursue credentials. The announcement does not establish completed training or certification.",
+    "date": "2026-12-05T23:34:59.818Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb1df3cd-0d8b-5877-82d3-af433776d141.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 282,
+    "guid": "bb1df3cd-0d8b-5877-82d3-af433776d141"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Hivebotics Closes US$6 Million Series A Led by Vertex Ventures",
+    "description": "Hivebotics and lead investor Vertex Ventures Southeast Asia & India announced a closed US$6 million Series A. Fareast Land Development and Rigel participated. The company intends to expand production and its distributor network. The financing does not establish completed expansion or product performance.",
+    "date": "2026-12-05T23:34:59.818Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e0a995bb-5f21-5c7a-91d6-0a4f842897c1.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 303,
+    "guid": "e0a995bb-5f21-5c7a-91d6-0a4f842897c1"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Peppermint Robotics Announces ₹100 Crore Pre-Series B",
+    "description": "Peppermint Robotics announced a ₹100 crore (approximately US$10.5 million) pre-Series B led by pi Ventures and Crane Venture Partners, with Asiana Fund participating. The financing combines primary capital and secondary share transactions. The issuer reports nearly sixfold revenue growth from FY24 to FY26 and a nine-country presence; these are issuer statements, not independent performance results.",
+    "date": "2026-12-05T23:34:59.818Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20660f81-0495-587d-b67c-a43b43336e6a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 268,
+    "guid": "20660f81-0495-587d-b67c-a43b43336e6a"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "MassRobotics Opens Sixth Healthcare Robotics Catalyst Applications",
