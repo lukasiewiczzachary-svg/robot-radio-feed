@@ -1,6 +1,29 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "two-bakery-simulations-two-different-gains-from-robot-automation-2024-12-06",
+    "lang": "en",
+    "title": "Two Bakery Simulations, Two Different Gains From Robot Automation",
+    "description": "**Sim to Real · Processes · December 6, 2024**",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/pr12122791",
+    "paragraphs": [
+      "**Sim to Real · Processes · December 6, 2024**",
+      "Seunghoon Baek, Seung Hyun Lee and Seung Eel Oh of Chungnam National University and the Korea Food Research Institute modeled robotic tray transport in bakery manufacturing. Both scenarios began at 221 trays over the modeled time. The automated versions reached 406 trays in the simpler process and 281 in the more complex process, corresponding to 83.7% and 27.1% improvements. The researchers explain the difference in the context of other tasks, including product alignment.",
+      "The virtual trials compare throughput, utilization and modeled staffing, not results measured at an operating bakery. Repetitive bending and reaching are reasons to investigate automated handling, but the study does not establish actual reductions in injuries or real-world production gains.",
+      "[Original study in Processes](https://doi.org/10.3390/pr12122791)."
+    ],
+    "audio": {
+      "id": "6727667f-89a1-5037-9919-67f4ca5bcd9c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6727667f-89a1-5037-9919-67f4ca5bcd9c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sidewalk-dispatch",
     "show_name": "Sidewalk Dispatch",
     "key": "serve-introduces-a-new-model-for-its-sidewalk-delivery-robots-2026-12-02",

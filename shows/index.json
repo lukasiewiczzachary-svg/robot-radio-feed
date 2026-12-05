@@ -2889,6 +2889,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/6727667f-89a1-5037-9919-67f4ca5bcd9c.mp3",
+     "audio_bytes": 2797234,
+     "audio_sha256": "99f14cfffb42d0f3bfc832e6bd50a1bfee12276bb15e261ab187cbeb7cb9aed1",
+     "event_id": "sim-to-real-two-bakery-simulations-two-different-gains-from-robot-automation-2024-12-06",
+     "guid": "6727667f-89a1-5037-9919-67f4ca5bcd9c",
+     "locale": "en-us",
+     "source_ids": [
+      "39fa8a63962e5ae51a2ec2ca4c8362d29d99d1685a8d23d0835baf6fb4c2d2b7"
+     ],
+     "source_url": "https://doi.org/10.3390/pr12122791"
+    },
+    {
      "audio": "audio/e98de372-7a62-531a-9a5b-fae03bfcd102.mp3",
      "audio_bytes": 1965287,
      "audio_sha256": "ce792a4d8d76696b182caec99e73c8905994254c6176fcd89fe3d78bdc3f5460",
