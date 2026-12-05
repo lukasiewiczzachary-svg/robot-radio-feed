@@ -1,6 +1,54 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "NASA Marks the 2009 FIRST Robotics Championship Results",
+    "description": "NASA's Robotics Alliance Project announced the results of the 2009 FIRST Robotics Championship and acknowledged the teams, mentors, families and volunteers who contributed to the season. The organizer's championship records name WildStang, the HOT Team and Spartan Robotics as members of the winning group.",
+    "date": "2026-12-05T14:33:48.250Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0b139261-da92-5736-a622-3c4c5aa1f014.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 275,
+    "guid": "0b139261-da92-5736-a622-3c4c5aa1f014"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Universal Robots and RoboCoaster Share the 2012 IERA Award",
+    "description": "The International Federation of Robotics reported that Gino De-Gol of RoboCoaster and Esben H. Østergaard of Universal Robots shared the eighth annual Invention and Entrepreneurship in Robotics and Automation award at AUTOMATICA in Munich. The recognition highlights two distinct commercial directions: entertainment applications and robotics intended for smaller businesses.",
+    "date": "2026-12-05T14:33:48.250Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ef0149d9-a6a9-5587-973a-2a9e1022380d.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 293,
+    "guid": "ef0149d9-a6a9-5587-973a-2a9e1022380d"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Stryker Agrees to Acquire MAKO Surgical in a $1.65 Billion Deal",
+    "description": "Stryker announced an agreement to acquire orthopedic surgical robotics company MAKO Surgical for $30 per share, representing an estimated aggregate purchase price of approximately $1.65 billion. The buyer sees MAKO's robotics business as complementary to its existing joint reconstruction products.",
+    "date": "2026-12-05T14:33:48.250Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b767118d-e81b-5c60-80fc-07c504b5a659.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 298,
+    "guid": "b767118d-e81b-5c60-80fc-07c504b5a659"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Humyn Labs Announces $47 Million in Combined Equity and Debt Financing",
+    "description": "Humyn Labs says it raised $47 million in a Series A financing package, comprising $26 million in equity led by Accel and $21 million in venture debt led by Lighthouse Canton. The company says the funds will support its research and deployment-related business and expansion in several international markets.",
+    "date": "2026-12-05T14:33:48.250Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f51f9ea-da4e-5914-b448-eea9cbbf74ec.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 294,
+    "guid": "9f51f9ea-da4e-5914-b448-eea9cbbf74ec"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Rockwell Automation Signs an Agreement to Acquire AGILOX",

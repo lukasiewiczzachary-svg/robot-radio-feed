@@ -2997,6 +2997,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/ef0149d9-a6a9-5587-973a-2a9e1022380d.mp3",
+     "audio_bytes": 2343122,
+     "audio_sha256": "9d321c5853d8d68c76284b3e068c5cf15db6a1b43814bfac61c20343df02ca16",
+     "event_id": "robotics-capital-universal-robots-and-robocoaster-share-the-2012-iera-award-2012-05-30",
+     "guid": "ef0149d9-a6a9-5587-973a-2a9e1022380d",
+     "locale": "en-us",
+     "source_ids": [
+      "6fa94b5f3a806e546d86ba85b34862dbe8587e1a1e193d74235751aa968ebe93"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/8th-2012-invention-and-entrepreneurship-in-robotics-and-automation-iera-award"
+    },
+    {
+     "audio": "audio/b767118d-e81b-5c60-80fc-07c504b5a659.mp3",
+     "audio_bytes": 2381156,
+     "audio_sha256": "184f1ce7f942beb5ede2559e1030a8df4595b46fe04b1b384f5cde31cfe99c67",
+     "event_id": "robotics-capital-stryker-agrees-to-acquire-mako-surgical-in-a-1-65-billion-deal-2013-09-25",
+     "guid": "b767118d-e81b-5c60-80fc-07c504b5a659",
+     "locale": "en-us",
+     "source_ids": [
+      "c5fd376959a4520ecbdf4e06055a065c956016a15fceac5848bd699dd0a64a66"
+     ],
+     "source_url": "https://investors.stryker.com/press-releases/news-details/2013/Stryker-Announces-Definitive-Agreement-to-Acquire-MAKO-Surgical-Corp-for-165-Billion/default.aspx"
+    },
+    {
+     "audio": "audio/9f51f9ea-da4e-5914-b448-eea9cbbf74ec.mp3",
+     "audio_bytes": 2355034,
+     "audio_sha256": "160e8d0e002a485e5c20f4fa3b70f3eebfd286760f856b0d8956f06c7dcd6c3f",
+     "event_id": "robotics-capital-humyn-labs-announces-47-million-in-combined-equity-and-debt-financing-2026-11-18",
+     "guid": "9f51f9ea-da4e-5914-b448-eea9cbbf74ec",
+     "locale": "en-us",
+     "source_ids": [
+      "edce8c516c318c4cf751b9cd7740b9ae9eb5d8c73ff98bfe3eb5d11a09e34c89"
+     ],
+     "source_url": "https://humynlabs.ai/blog/humyn-labs-raises-usd-47m-in-series-a"
+    },
+    {
      "audio": "audio/f38e0b5e-550f-58fe-b921-90283e1350c6.mp3",
      "audio_bytes": 2333509,
      "audio_sha256": "0da05e1fa51c7fa2de0649b6d2c69b1b9948ad1cbe6736bc7ae7a145999c8618",
@@ -4094,6 +4130,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/0b139261-da92-5736-a622-3c4c5aa1f014.mp3",
+     "audio_bytes": 2197463,
+     "audio_sha256": "afb6e4150593189b145f2d994f72b1b29ffc12b55009cba5a415ec6466412c39",
+     "event_id": "the-human-shift-nasa-marks-the-2009-first-robotics-championship-results-2009-04-20",
+     "guid": "0b139261-da92-5736-a622-3c4c5aa1f014",
+     "locale": "en-us",
+     "source_ids": [
+      "cba14aad6ed1c371523900312e3b19c3499082185e8f0d7d19dac80bfdba6508"
+     ],
+     "source_url": "https://robotics.nasa.gov/robotics-championship-results/"
+    },
     {
      "audio": "audio/f33d3302-3660-5232-9cd6-369c4099d842.mp3",
      "audio_bytes": 2416683,
