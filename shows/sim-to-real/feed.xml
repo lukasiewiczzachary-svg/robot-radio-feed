@@ -52,10 +52,8 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 </item>
 <item>
 <title>What Springy Ankles Did for a Robot</title>
-<description>A walking robot at Nazarbayev University moved 15 centimeters in 30 seconds in a laboratory test. The December 4, 2024 Robotics paper examines how passive, flexible ankles helped shift the robot’s weight during slow steps, and where the simulation and physical prototype differed. The result does not establish terrain performance or operating safety.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/what-springy-ankles-did-for-a-robot-2024-12-04/
-Original source: https://www.mdpi.com/2218-6581/13/12/172</description>
+<description><![CDATA[<p>At Nazarbayev University in Astana, Sharafatdin Yessirkepov, Michele Folgheraiter, Arman Abakov and Timur Umurzakov studied a biped that uses flexible, unpowered ankles and an inverted pendulum for balance. Their December 4, 2024 Robotics paper compares the physical prototype with simulation. The prototype took two walking cycles to travel 15 centimeters in 30 seconds; the lab result does not establish performance on uneven ground or operating safety.</p>
+<p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real">Related show: Sim to Real</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/">Related episode: When a Balancing Robot Reached the Test Bench</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/what-springy-ankles-did-for-a-robot-2024-12-04/">Read the full Robot Radio article</a></p><p><a href="https://www.mdpi.com/2218-6581/13/12/172">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>358</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -64,6 +62,8 @@ Original source: https://www.mdpi.com/2218-6581/13/12/172</description>
 <pubDate>Wed, 04 Dec 2024 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/1fa9ed4a-c6cb-5950-82d6-24cd27d0842f-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1fa9ed4a-c6cb-5950-82d6-24cd27d0842f.mp3" length="2861809" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>At Nazarbayev University in Astana, Sharafatdin Yessirkepov, Michele Folgheraiter, Arman Abakov and Timur Umurzakov studied a biped that uses flexible, unpowered ankles and an inverted pendulum for balance. Their December 4, 2024 Robotics paper compares the physical prototype with simulation. The prototype took two walking cycles to travel 15 centimeters in 30 seconds; the lab result does not establish performance on uneven ground or operating safety.</p>
+<p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real">Related show: Sim to Real</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/">Related episode: When a Balancing Robot Reached the Test Bench</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/what-springy-ankles-did-for-a-robot-2024-12-04/">Read the full Robot Radio article</a></p><p><a href="https://www.mdpi.com/2218-6581/13/12/172">Original source</a></p>]]></content:encoded>
 </item>
 <item>
 <title>When ABB Made Robot Motion Easier to Replay</title>

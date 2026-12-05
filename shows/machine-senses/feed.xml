@@ -34,10 +34,8 @@
 </item>
 <item>
 <title>When Stereo Cameras Turned</title>
-<description>Yanmiao Zhou and Xin Wang reported in Biomimetics on December 4, 2024, that they tested how a pair of motorized stereo cameras could preserve its calibration while changing viewing angles. The Harbin Institute of Technology researchers in Shenzhen compared calculated and independently calibrated rotation and translation at several angles using a fixed checkerboard. Their physical bench experiment separates a wider view from the area where both cameras can estimate depth. It did not test mobile-robot navigation or obstacle avoidance.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/
-Original source: https://www.mdpi.com/2313-7673/9/12/740</description>
+<description><![CDATA[<p>Yanmiao Zhou and Xin Wang at Harbin Institute of Technology Shenzhen tested a motorized stereo camera pair that updates the relationship between its lenses as they change viewing angle. In a December 4, 2024 Biomimetics paper, the authors used a checkerboard to compare their calculated camera poses against independent calibrations, distinguishing wider coverage from the overlap available for depth estimation. The experiment tested calibration on a bench, not navigation or obstacle avoidance.</p>
+<p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Related show: Machine Senses</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-camera-that-turns-as-it-slides-1970-03-31/">Related episode: A Camera That Turns as It Slides</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">Read the full Robot Radio article</a></p><p><a href="https://www.mdpi.com/2313-7673/9/12/740">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>354</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -46,6 +44,8 @@ Original source: https://www.mdpi.com/2313-7673/9/12/740</description>
 <pubDate>Wed, 04 Dec 2024 12:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/78894d12-cd71-5eb0-bf35-a53516bdae00-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/78894d12-cd71-5eb0-bf35-a53516bdae00.mp3" length="2835478" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Yanmiao Zhou and Xin Wang at Harbin Institute of Technology Shenzhen tested a motorized stereo camera pair that updates the relationship between its lenses as they change viewing angle. In a December 4, 2024 Biomimetics paper, the authors used a checkerboard to compare their calculated camera poses against independent calibrations, distinguishing wider coverage from the overlap available for depth estimation. The experiment tested calibration on a bench, not navigation or obstacle avoidance.</p>
+<p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses">Related show: Machine Senses</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-camera-that-turns-as-it-slides-1970-03-31/">Related episode: A Camera That Turns as It Slides</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/">Read the full Robot Radio article</a></p><p><a href="https://www.mdpi.com/2313-7673/9/12/740">Original source</a></p>]]></content:encoded>
 </item>
 <item>
 <title>When a Room Would Not Hold Still</title>
