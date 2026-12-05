@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "aldebaran-enters-consumer-robotics-through-violet-and-karotz-2011-11-21",
+    "lang": "en",
+    "title": "Aldebaran Enters Consumer Robotics Through Violet and Karotz",
+    "description": "Aldebaran Robotics and Violet announced the opening of a consumer business following Aldebaran's October takeover of Violet, creator of the Nabaztag connected rabbit. The companies say the Karotz companion product will be marketed through the Violet brand.",
+    "original": "2011-11-21",
+    "published": "2011-11-21",
+    "source": "https://www.wired.com/2011/11/karotz-or-the-return-of-nabaztag/",
+    "paragraphs": [
+      "Aldebaran Robotics and Violet announced the opening of a consumer business following Aldebaran's October takeover of Violet, creator of the Nabaztag connected rabbit. The companies say the Karotz companion product will be marketed through the Violet brand.",
+      "The announcement describes a change in Aldebaran's commercial focus, beyond its established university and laboratory customers. It does not disclose a transaction value or establish that the consumer business has already reached scale."
+    ],
+    "audio": {
+      "id": "e1155932-e3a3-5844-831c-09d5280e8521",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e1155932-e3a3-5844-831c-09d5280e8521.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "fort-worth-plans-robotic-sidewalk-assessments-for-accessibility-2026-12-01",
+    "lang": "en",
+    "title": "Fort Worth Plans Robotic Sidewalk Assessments for Accessibility",
+    "description": "The City of Fort Worth announced plans to use robotic assessment units to gather information about sidewalks and trails for its accessibility planning. The city identifies Daxbot as its provider and says the project forms part of the city's Americans with Disabilities Act transition plan.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.fortworthtexas.gov/news/2026/12/Robotic-units-to-assess-sidewalks-trails-for-ADA-compliance",
+    "paragraphs": [
+      "The City of Fort Worth announced plans to use robotic assessment units to gather information about sidewalks and trails for its accessibility planning. The city identifies Daxbot as its provider and says the project forms part of the city's Americans with Disabilities Act transition plan.",
+      "The announcement concerns planned data collection, not completed repairs or a finding that all public pathways are accessible. The city anticipates more consistent information; the release does not report measured outcomes from the planned assessments."
+    ],
+    "audio": {
+      "id": "b76cd687-91df-5653-ae7c-02943a4b0813",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b76cd687-91df-5653-ae7c-02943a4b0813.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "fleet-control",
     "show_name": "Fleet Control",
     "key": "samsara-expands-its-fleet-management-offering-to-mixed-fleets-2026-12-03",

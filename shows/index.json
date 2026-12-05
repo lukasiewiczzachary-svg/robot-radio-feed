@@ -3057,6 +3057,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e1155932-e3a3-5844-831c-09d5280e8521.mp3",
+     "audio_bytes": 2055775,
+     "audio_sha256": "630a248c43410af1ff3f2c94baf8b9fcfc4aaac8d23f73ffafaeccf03e3524f0",
+     "event_id": "robotics-capital-aldebaran-enters-consumer-robotics-through-violet-and-karotz-2011-11-21",
+     "guid": "e1155932-e3a3-5844-831c-09d5280e8521",
+     "locale": "en-us",
+     "source_ids": [
+      "c59cf1f3fe234a9667a7887c3783552ff739d060861008e18dab6e0bddf62a12"
+     ],
+     "source_url": "https://www.wired.com/2011/11/karotz-or-the-return-of-nabaztag/"
+    },
+    {
      "audio": "audio/0212e3db-79ee-5104-be48-9fa80fd8ff1e.mp3",
      "audio_bytes": 2199971,
      "audio_sha256": "3d763915821193f6dea859a890eaf44de3e361f94a10c322ef2cbc5f1af32a6f",
@@ -3710,6 +3722,18 @@
   "sidewalk-dispatch": {
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
+    {
+     "audio": "audio/b76cd687-91df-5653-ae7c-02943a4b0813.mp3",
+     "audio_bytes": 2089003,
+     "audio_sha256": "5bc0598d02d4021b8027b30303dfba91d3c51a8df5b325d0c00dcbe4fef5bddf",
+     "event_id": "sidewalk-dispatch-fort-worth-plans-robotic-sidewalk-assessments-for-accessibility-2026-12-01",
+     "guid": "b76cd687-91df-5653-ae7c-02943a4b0813",
+     "locale": "en-us",
+     "source_ids": [
+      "28a36657d999f028e0274e2655269fc0d03c143dc9620a35671796b1986117e9"
+     ],
+     "source_url": "https://www.fortworthtexas.gov/news/2026/12/Robotic-units-to-assess-sidewalks-trails-for-ADA-compliance"
+    },
     {
      "audio": "audio/8a76cf11-d832-58df-b49a-240bf352f383.mp3",
      "audio_bytes": 2142710,
