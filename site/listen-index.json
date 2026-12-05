@@ -1,6 +1,18 @@
 [
   {
     "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "Singapore Publishes Its First Autonomous Vehicle Safety and Deployment Report",
+    "description": "Singapore's Land Transport Authority has introduced a quarterly public report covering autonomous vehicle operations, rider experience and safety. The launch announcement reported about 189,300 autonomous kilometres over January–September across 30 approved vehicles, including passenger, logistics and utility services.",
+    "date": "2026-12-05T19:46:24.145Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0157ceca-0506-52cb-bb41-13c88f97bd27.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 312,
+    "guid": "0157ceca-0506-52cb-bb41-13c88f97bd27"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "FORT Robotics Reports Sales Growth as Its Merger Moves to Public Review",

@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "singapore-publishes-its-first-autonomous-vehicle-safety-and-deployment-report-2026-12-04",
+    "lang": "en",
+    "title": "Singapore Publishes Its First Autonomous Vehicle Safety and Deployment Report",
+    "description": "Singapore's Land Transport Authority has introduced a quarterly public report covering autonomous vehicle operations, rider experience and safety. The launch announcement reported about 189,300 autonomous kilometres over January–September across 30 approved vehicles, including passenger, logistics and utility services.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html",
+    "paragraphs": [
+      "Singapore's Land Transport Authority has introduced a quarterly public report covering autonomous vehicle operations, rider experience and safety. The launch announcement reported about 189,300 autonomous kilometres over January–September across 30 approved vehicles, including passenger, logistics and utility services.",
+      "The report covers the third quarter and the announcement also provides information from other time periods. LTA reported no injuries or deaths in autonomous-vehicle road traffic incidents to date, while acknowledging incidents requiring investigation or corrective follow-up. These are observations from a limited current programme, not proof of accident-free operations or approval for every future service. The agency expects its next report by February 2027."
+    ],
+    "audio": {
+      "id": "0157ceca-0506-52cb-bb41-13c88f97bd27",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0157ceca-0506-52cb-bb41-13c88f97bd27.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "johnson-johnson-announces-u-s-commercial-launch-of-monarch-for-urology-2026-12-03",

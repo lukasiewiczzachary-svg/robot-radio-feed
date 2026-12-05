@@ -1842,6 +1842,18 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/0157ceca-0506-52cb-bb41-13c88f97bd27.mp3",
+     "audio_bytes": 2497767,
+     "audio_sha256": "b60cf6ca17ee7f56ccca5f3d9e521947a11119e1d3f42d8ca6c938bd6f54963c",
+     "event_id": "permission-to-operate-singapore-publishes-its-first-autonomous-vehicle-safety-and-deployment-report-2026-12-04",
+     "guid": "0157ceca-0506-52cb-bb41-13c88f97bd27",
+     "locale": "en-us",
+     "source_ids": [
+      "3c884654b35b8139f95efef698b711cb6a5d33cc731f88215e632b701afe159d"
+     ],
+     "source_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html"
+    },
+    {
      "audio": "audio/0559f795-9810-5cf1-a2fb-e59228e79f2b.mp3",
      "audio_bytes": 2359422,
      "audio_sha256": "2e28bc463c7a8afc9891763741a30e2cb6b2801744e5930ab7506a6478ad308c",
