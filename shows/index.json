@@ -1275,6 +1275,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/9f0bac6f-2f6e-5d8a-9390-468736d4d398.mp3",
+     "audio_bytes": 2004157,
+     "audio_sha256": "1b19751d0fc5a211b9dd769dd81b80beddb52a2ec3ace116f9c51ca8b08cb409",
+     "event_id": "machine-senses-mail-sack-midpoint-1970-06-02",
+     "guid": "9f0bac6f-2f6e-5d8a-9390-468736d4d398",
+     "locale": "en-us",
+     "source_ids": [
+      "ea1b0e18b61c74a5c2ddf65ea2d6d974cc388b588f9c7f92aa8fdacb4c1e7502"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/4f/9b/5b/f0387cffc31f64/US3515254.pdf"
+    },
+    {
      "audio": "audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3",
      "audio_bytes": 2241349,
      "audio_sha256": "074bacb84468f94ac1e91ec665cd83e0e0688822511fe6aff2e10ac7e00e5baf",
@@ -1901,6 +1913,30 @@
   "permission-to-operate": {
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
+    {
+     "audio": "audio/0bc90cb6-fb7a-5dc3-8016-67398afcb3de.mp3",
+     "audio_bytes": 2187432,
+     "audio_sha256": "48da50acd2b97c56d2c4cbd33dc15de909ecdebc011d57c4b3b0c19b1edbde65",
+     "event_id": "permission-to-operate-embraer-announces-brazilian-certification-for-automatic-takeoff-2026-11-30",
+     "guid": "0bc90cb6-fb7a-5dc3-8016-67398afcb3de",
+     "locale": "en-us",
+     "source_ids": [
+      "84d6bc8d453636009b2db0b9fbd1960c62c8d9bc41e8d1c3d9415ce3f35e713b"
+     ],
+     "source_url": "https://www.embraer.com/media-center/en/?detail=34115&mediatype=NEWS"
+    },
+    {
+     "audio": "audio/0151185c-c0bb-5825-b51d-8821f44757da.mp3",
+     "audio_bytes": 2211465,
+     "audio_sha256": "2d460bb88e545e977e3d0529dac78babd1863ad70839fb1a94c7f42eeffe7655",
+     "event_id": "permission-to-operate-norbert-health-reports-fda-clearance-for-its-sensing-device-not-its-robot-2026-12-01",
+     "guid": "0151185c-c0bb-5825-b51d-8821f44757da",
+     "locale": "en-us",
+     "source_ids": [
+      "f86ead12a32b0b5c57b968bb37c33ebe838af6715752abd7b2df8a5f3f1d3571"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/norbert-health-receives-first-fda-clearance-validating-the-contactless-sensing-at-the-core-of-its-healthcare-robot-platform-302953151.html"
+    },
     {
      "audio": "audio/0157ceca-0506-52cb-bb41-13c88f97bd27.mp3",
      "audio_bytes": 2497767,
@@ -2828,6 +2864,18 @@
   "robot-grippers": {
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
+    {
+     "audio": "audio/17afa2c5-7d9b-516d-b08c-8f5bc1e786b7.mp3",
+     "audio_bytes": 2133515,
+     "audio_sha256": "89362761fd152bbf708f5a6277e9070f29c16622393fcfb8da60bddc684a4c15",
+     "event_id": "robot-grippers-when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03",
+     "guid": "17afa2c5-7d9b-516d-b08c-8f5bc1e786b7",
+     "locale": "en-us",
+     "source_ids": [
+      "eae2e5afcbcd43c139f15f56d028e711bea3b4145bb0d4125699d0d6c15f34db"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-07735/article_deploy/sensors-24-07735.pdf"
+    },
     {
      "audio": "audio/05f75b1e-642b-5b4f-bfb2-cdd303704f19.mp3",
      "audio_bytes": 2384709,
@@ -4354,6 +4402,18 @@
   "synthetic-worlds": {
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
+    {
+     "audio": "audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3",
+     "audio_bytes": 2238214,
+     "audio_sha256": "00ad853746fd949b0850b6b8c17feec572530c6970841fe37dc844d7dded655c",
+     "event_id": "synthetic-worlds-when-a-soft-robots-stiffness-was-a-surprise-2022-12-03",
+     "guid": "53341ad4-52ae-5326-a338-b6b2bf8711be",
+     "locale": "en-us",
+     "source_ids": [
+      "63019e26f4dbc3c5dcc91125271e3a4cab297fad7dd2805e3334d40526762fb2"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-09464/article_deploy/sensors-22-09464.pdf"
+    },
     {
      "audio": "audio/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef.mp3",
      "audio_bytes": 2108647,

@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "Embraer Announces Brazilian Certification for Automatic Takeoff",
+    "description": "Embraer announced that its automatic takeoff system received certification from Brazil's National Civil Aviation Agency (ANAC), identifying its E195-E2 commercial passenger aircraft as the intended application. This is a company-reported Brazilian regulatory milestone for a specified aircraft function.",
+    "date": "2026-12-05T20:50:39.167Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0bc90cb6-fb7a-5dc3-8016-67398afcb3de.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 273,
+    "guid": "0bc90cb6-fb7a-5dc3-8016-67398afcb3de"
+  },
+  {
+    "lang": "en",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "title": "Finding the Middle of a Moving Mail Sack",
+    "description": "United States patent 3515254, issued June 2, 1970 to Leo A. Gary, describes a conveyor-related invention intended to identify the center of moving objects of different sizes. The document uses mail sacks as one example of the problem.",
+    "date": "2026-12-05T20:50:39.167Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f0bac6f-2f6e-5d8a-9390-468736d4d398.mp3",
+    "feed": "/robot-radio-feed/shows/machine-senses/feed.xml",
+    "duration": 250,
+    "guid": "9f0bac6f-2f6e-5d8a-9390-468736d4d398"
+  },
+  {
+    "lang": "en",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "title": "When a Soft Robot’s Stiffness Was a Surprise",
+    "description": "Malte Grube, Jan Christian Wieck and Robert Seifried compared three approaches to guiding a simulated soft robot, evaluating tracking and the consequences of discrepancies in modeled material assumptions. The researchers reported differences in accuracy, robustness and implementation or computational effort.",
+    "date": "2026-12-05T20:50:39.167Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3",
+    "feed": "/robot-radio-feed/shows/synthetic-worlds/feed.xml",
+    "duration": 280,
+    "guid": "53341ad4-52ae-5326-a338-b6b2bf8711be"
+  },
+  {
+    "lang": "en",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "title": "When Similar Shapes Did Not Always Mean the Same Grasp",
+    "description": "Qi Sun and Lili He reported an image-based comparison of object appearance and represented grasp positions using selected examples from the Cornell and Jacquard collections and a newly photographed object set. They observed a general positive relationship, not a universal rule across objects and conditions.",
+    "date": "2026-12-05T20:50:39.167Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17afa2c5-7d9b-516d-b08c-8f5bc1e786b7.mp3",
+    "feed": "/robot-radio-feed/shows/robot-grippers/feed.xml",
+    "duration": 267,
+    "guid": "17afa2c5-7d9b-516d-b08c-8f5bc1e786b7"
+  },
+  {
+    "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "Norbert Health Reports FDA Clearance for Its Sensing Device, Not Its Robot",
+    "description": "Norbert Health announced a first FDA 510(k) clearance for the Norbert Device, K261172, a sensing device for an adjunct patient-monitoring role under professional oversight. The company's announcement describes future submissions for use on a robot and additional measurements as planned work.",
+    "date": "2026-12-05T20:50:39.167Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0151185c-c0bb-5825-b51d-8821f44757da.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 276,
+    "guid": "0151185c-c0bb-5825-b51d-8821f44757da"
+  },
+  {
+    "lang": "en",
     "show": "the-manipulation-lab",
     "show_name": "The Manipulation Lab",
     "title": "When Changing an Arm’s Shape Changed Its Motion",

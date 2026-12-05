@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Soft Robot’s Stiffness Was a Surprise</title>
+<description>&lt;p&gt;Malte Grube, Jan Christian Wieck and Robert Seifried compared three approaches to guiding a simulated soft robot, evaluating tracking and the consequences of discrepancies in modeled material assumptions. The researchers reported differences in accuracy, robustness and implementation or computational effort.&lt;/p&gt;&lt;p&gt;The study concerns a defined simulation, not a physical robot test, proof of real-world performance or a generalized recommendation about how to design a controller.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-a-soft-robots-stiffness-was-a-surprise-2022-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/sensors/sensors-22-09464/article_deploy/sensors-22-09464.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds&quot;&gt;Synthetic Worlds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real&quot;&gt;Sim to Real&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-a-soft-robots-stiffness-was-a-surprise-2022-12-03/</link>
+<guid isPermaLink="false">53341ad4-52ae-5326-a338-b6b2bf8711be</guid>
+<pubDate>Sat, 05 Dec 2026 20:50:39 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/53341ad4-52ae-5326-a338-b6b2bf8711be-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3" length="2238214" type="audio/mpeg"/>
+</item>
+<item>
 <title>Fujitsu Develops a Tool to Build Digital Twins From Questions</title>
 <description><![CDATA[<p>Fujitsu announced Digital Twin Intelligence and a developer library on December 2. A hypothetical rise in demand shows why a factory might need to model staffing, equipment, materials and shipping together.</p>
 <p>The release describes planned trials and ways to check how models fit together, not completed factory deployments or independent performance measurements. The episode distinguishes a repeatable model from a verified result.</p>

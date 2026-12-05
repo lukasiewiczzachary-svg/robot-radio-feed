@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "norbert-health-reports-fda-clearance-for-its-sensing-device-not-its-robot-2026-12-01",
+    "lang": "en",
+    "title": "Norbert Health Reports FDA Clearance for Its Sensing Device, Not Its Robot",
+    "description": "Norbert Health announced a first FDA 510(k) clearance for the Norbert Device, K261172, a sensing device for an adjunct patient-monitoring role under professional oversight. The company's announcement describes future submissions for use on a robot and additional measurements as planned work.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.prnewswire.com/news-releases/norbert-health-receives-first-fda-clearance-validating-the-contactless-sensing-at-the-core-of-its-healthcare-robot-platform-302953151.html",
+    "paragraphs": [
+      "Norbert Health announced a first FDA 510(k) clearance for the Norbert Device, K261172, a sensing device for an adjunct patient-monitoring role under professional oversight. The company's announcement describes future submissions for use on a robot and additional measurements as planned work.",
+      "The clearance is for the specified device and intended use, not the entire healthcare robot, proof of improved patient outcomes, or a medical recommendation. The FDA record lists November 12, 2026 as the decision date, distinct from the company's December 1 announcement."
+    ],
+    "audio": {
+      "id": "0151185c-c0bb-5825-b51d-8821f44757da",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0151185c-c0bb-5825-b51d-8821f44757da.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "speria-and-apelie-robotics-explore-poultry-farm-automation-2026-12-02",
@@ -6301,7 +6322,11 @@
       "The U.S. notice also describes a flight crew with continuing responsibilities. The underlying question is how to evaluate a specific function when software takes over some actions that older standards assumed a pilot would perform. That is different from deciding whether a commercial aircraft needs a crew. It is also different from measuring effects in routine airline use.",
       "The two documents describe different regulatory steps. Brazil’s certification was reported by the manufacturer on November 30; the U.S. document set out proposed requirements in October. A reported certification, a proposed condition in another jurisdiction and an airline putting equipment into service are three separate claims. These documents establish the first two in their respective contexts, not the third."
     ],
-    "audio": null
+    "audio": {
+      "id": "0bc90cb6-fb7a-5dc3-8016-67398afcb3de",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0bc90cb6-fb7a-5dc3-8016-67398afcb3de.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -8486,7 +8511,11 @@
       "In those comparisons, the closest-looking matches tended to have more similar grasp regions. Comparing the best overlap between a pair of grasp regions made that pattern clearer than averaging the overlaps. That is a difference in how the images were compared, not an improvement in physical grasp success. Figure 6 shows clearer trends for examples such as rectangles, dumbbells and ellipses. In the same figure, the examples of a cross, an irregular headphone cable and a T-shaped object showed weaker relationships.",
       "The researchers also collected 2,080 photographs of 21 physical objects. The analysis illustrated a selected group of 12, and these photos did not have the same pre-labeled grasps as the public sets. The study used predicted grasp marks instead. The broad trend appeared again, but the authors used fewer candidate marks per object in that analysis and reported generally lower overlap scores. They did not establish that a gripper had successfully lifted those objects or that the image comparisons would predict reliable grasps on unfamiliar objects."
     ],
-    "audio": null
+    "audio": {
+      "id": "17afa2c5-7d9b-516d-b08c-8f5bc1e786b7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17afa2c5-7d9b-516d-b08c-8f5bc1e786b7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -9839,7 +9868,11 @@
       "The kinematic method tracked much more poorly in the softer cases. The virtual arm oscillated and eventually came to rest away from its target. The feedback method showed only modest initial differences among the values tested. The predictive method behaved differently again: it showed offsets with moderate mismatch, and in the softest simulated case it lost the path and the virtual arm curled up. That last result describes one loss of tracking under the study’s assumptions, not a physical robot failure.",
       "The useful comparison is between two kinds of evidence from the same paper. A path with the assumed material properties shows how the three approaches differ when those properties match. A swing with altered properties asks how those results change when the virtual material is different from what a controller expects. The authors did not report corresponding hardware trials, measurements on physical production robots, or safety results."
     ],
-    "audio": null
+    "audio": {
+      "id": "53341ad4-52ae-5326-a338-b6b2bf8711be",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -14065,7 +14098,11 @@
       "The design uses those two observations to estimate the position halfway along the sack in the direction of travel. That position is not the sack’s center of mass. It gives the conveyor control a reference that is less dependent on whether the load is short or long than looking only at its leading edge.",
       "The patent concerns how to locate and track the center of a load for sorting. It does not show that the photocell can read an address or choose a destination. Nor does the grant establish results from a working postal facility."
     ],
-    "audio": null
+    "audio": {
+      "id": "9f0bac6f-2f6e-5d8a-9390-468736d4d398",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f0bac6f-2f6e-5d8a-9390-468736d4d398.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
   },
   {
     "show": "agricultural-robotics",
