@@ -3021,6 +3021,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/4ef0185f-883e-5ffc-a716-6141faa3c97c.mp3",
+     "audio_bytes": 2361303,
+     "audio_sha256": "0d88a9b982e924be14db4930c580a7e3b457f50c39a6f9d910fc23b801c3c045",
+     "event_id": "robotics-capital-global-factory-robot-density-more-than-doubles-in-seven-years-2024-11-20",
+     "guid": "4ef0185f-883e-5ffc-a716-6141faa3c97c",
+     "locale": "en-us",
+     "source_ids": [
+      "80061a66c1fcfad89da845bd69c1197629ed5820234369eb0997e9be611cd6e7"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/global-robot-density-in-factories-doubled-in-seven-years"
+    },
+    {
      "audio": "audio/ef0149d9-a6a9-5587-973a-2a9e1022380d.mp3",
      "audio_bytes": 2343122,
      "audio_sha256": "9d321c5853d8d68c76284b3e068c5cf15db6a1b43814bfac61c20343df02ca16",
