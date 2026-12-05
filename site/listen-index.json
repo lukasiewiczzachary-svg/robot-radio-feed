@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "Canyon County Responds to Community Concerns About Drone Delivery",
+    "description": "Canyon County's Board of Commissioners issued a public statement acknowledging residents' concerns about noise and safety in connection with Amazon's delivery service in Nampa, Idaho. The statement distinguishes community concerns from the federal government's responsibility for regulating the airspace.",
+    "date": "2026-12-05T13:52:45.435Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0559f795-9810-5cf1-a2fb-e59228e79f2b.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 295,
+    "guid": "0559f795-9810-5cf1-a2fb-e59228e79f2b"
+  },
+  {
+    "lang": "en",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "title": "NASA Reports on the First Kibo Robotics Challenge for Student Teams",
+    "description": "A NASA activity report looks back on the October 8 finals of the first Kibo Robot Programming Challenge, organized through cooperation between NASA and Japan's JAXA. Students from seven countries and territories reached the final event, in which astronaut Chris Cassidy participated aboard the International Space Station.",
+    "date": "2026-12-05T13:52:45.435Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/239abaa7-41af-5999-ba14-e6f86039313a.mp3",
+    "feed": "/robot-radio-feed/shows/orbit-workshop/feed.xml",
+    "duration": 292,
+    "guid": "239abaa7-41af-5999-ba14-e6f86039313a"
+  },
+  {
+    "lang": "en",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "title": "From School Robotics Teams to MIT, Julianna Schneider Builds for Her Community",
+    "description": "MIT News profiles senior Julianna Schneider, whose early interests in music and school robotics developed into university studies in computing, mathematics and robotics. Her projects also include student course discovery and helping volunteers find community opportunities.",
+    "date": "2026-12-05T13:52:45.435Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b0224c5a-2ee6-57d2-bcba-35ba2699913c.mp3",
+    "feed": "/robot-radio-feed/shows/mit-robotics-desk/feed.xml",
+    "duration": 286,
+    "guid": "b0224c5a-2ee6-57d2-bcba-35ba2699913c"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "NASA Outlines a Rover Mission to Investigate Lunar Resources",

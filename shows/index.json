@@ -1586,6 +1586,18 @@
    "feed": "shows/orbit-workshop/feed.xml",
    "items": [
     {
+     "audio": "audio/239abaa7-41af-5999-ba14-e6f86039313a.mp3",
+     "audio_bytes": 2339987,
+     "audio_sha256": "1ad976862925dbec1fae581a975a687884e7fd3ee46bf4dcb24cef8d9c7c9ad8",
+     "event_id": "orbit-workshop-nasa-reports-on-the-first-kibo-robotics-challenge-for-student-teams-2020-12-23",
+     "guid": "239abaa7-41af-5999-ba14-e6f86039313a",
+     "locale": "en-us",
+     "source_ids": [
+      "56d3658ece56e587e888466aa27e5b12077e1a8b602a759a337b4e8adc39e812"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20205011702"
+    },
+    {
      "audio": "audio/6146fbdd-397e-52a1-8690-526445686f1c.mp3",
      "audio_bytes": 2036758,
      "audio_sha256": "cc95bde8323c10af1a23995adac3a1f999e3ec950882caba12f5300c17f8412e",
@@ -1757,6 +1769,18 @@
   "permission-to-operate": {
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
+    {
+     "audio": "audio/0559f795-9810-5cf1-a2fb-e59228e79f2b.mp3",
+     "audio_bytes": 2359422,
+     "audio_sha256": "2e28bc463c7a8afc9891763741a30e2cb6b2801744e5930ab7506a6478ad308c",
+     "event_id": "permission-to-operate-canyon-county-responds-to-community-concerns-about-drone-delivery-2026-11-25",
+     "guid": "0559f795-9810-5cf1-a2fb-e59228e79f2b",
+     "locale": "en-us",
+     "source_ids": [
+      "8079148f09843421a50f377bc78eeabd0297c8d58b0899d53765601be1f1bc07"
+     ],
+     "source_url": "https://www.canyoncounty.id.gov/canyon-county-board-of-commissioners-addresses-community-concerns-about-amazon-delivery-drones/"
+    },
     {
      "audio": "audio/4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c.mp3",
      "audio_bytes": 2186387,
@@ -6087,6 +6111,18 @@
    "feed": "shows/mit-robotics-desk/feed.xml",
    "title": "MIT Robotics Desk",
    "items": [
+    {
+     "audio": "audio/b0224c5a-2ee6-57d2-bcba-35ba2699913c.mp3",
+     "audio_bytes": 2287742,
+     "audio_sha256": "801745dfc937a8298470b4d334599ffeb11cbdb6f7141e3e88cee043eb37c462",
+     "event_id": "mit-robotics-desk-from-school-robotics-teams-to-mit-julianna-schneider-builds-for-her-community-2025-12-19",
+     "guid": "b0224c5a-2ee6-57d2-bcba-35ba2699913c",
+     "locale": "en-us",
+     "source_ids": [
+      "f61bf5cb0c51ddf926cefed8d2325b985cbcf3e7a71e14029ae4ff9bbbd58f13"
+     ],
+     "source_url": "https://news.mit.edu/2025/building-with-tech-skills-julianna-schneider-1219"
+    },
     {
      "audio": "audio/1c5a753d-792c-5fdb-8157-27e8ec224522.mp3",
      "audio_bytes": 2389097,
