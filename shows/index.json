@@ -266,6 +266,18 @@
    "feed": "shows/autonomous-delivery-vans/feed.xml",
    "items": [
     {
+     "audio": "audio/c82618f5-e5bc-5d11-bcfc-b82646cadfb8.mp3",
+     "audio_bytes": 2034459,
+     "audio_sha256": "f999ebd77b97edab6fb4ba06b9eef2a5933c7d22eacb791db1e9a98cdfbc8149",
+     "event_id": "autonomous-delivery-vans-minimal-unveils-a-delivery-vehicle-built-for-roads-not-sidewalks-2026-11-06",
+     "guid": "c82618f5-e5bc-5d11-bcfc-b82646cadfb8",
+     "locale": "en-us",
+     "source_ids": [
+      "dd532db1a28a7044dd02079e885ad7c5a7cf37c27454b40a3958a20df82f7c7c"
+     ],
+     "source_url": "https://www.minimal.tech/blog/introducing-bot"
+    },
+    {
      "audio": "audio/9ce890a9-7183-849b-36fd-2dab4fe8c56e.mp3",
      "audio_bytes": 3727612,
      "audio_sha256": "9ce890a97183849b36fd2dab4fe8c56e525730910c2ae55605938900124342ba",
@@ -655,6 +667,18 @@
   "fleet-control": {
    "feed": "shows/fleet-control/feed.xml",
    "items": [
+    {
+     "audio": "audio/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa.mp3",
+     "audio_bytes": 1951703,
+     "audio_sha256": "a4164efae2655c5845436998e17927f090de2f1b3ff06311b959898b87554172",
+     "event_id": "fleet-control-hexagon-and-mineral-resources-plan-to-automate-mine-haulage-2021-12-06",
+     "guid": "e4f4f690-8bb0-5cc0-b264-d7b17c1234aa",
+     "locale": "en-us",
+     "source_ids": [
+      "68f15afe8fb960c6aa88adb4d0bc5a95ef9a1ce906100a7e59c8a2bed0db596e"
+     ],
+     "source_url": "https://hexagon.com/company/newsroom/press-releases/2021/hexagon-mineral-resources-partner-worlds-first-automated-road-train-solution"
+    },
     {
      "audio": "audio/95583126-ccca-5111-a975-dcc4fc01a2f8.mp3",
      "audio_bytes": 2165489,
@@ -2421,6 +2445,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e020a19a-f861-5db1-89a2-06c84b8c5203.mp3",
+     "audio_bytes": 2126410,
+     "audio_sha256": "267a42051c026df9d838cb7b9a8a0c2fe21254519ee4e518a766fe4d13bfdc4f",
+     "event_id": "robotics-capital-becker-plans-a-30-million-plus-robotics-equipment-plant-in-georgia-2022-12-05",
+     "guid": "e020a19a-f861-5db1-89a2-06c84b8c5203",
+     "locale": "en-us",
+     "source_ids": [
+      "4f6be6882406a52e1fefc140281203bb05f8a03b42f09afaa6c5f6d8f7e17f9b"
+     ],
+     "source_url": "https://gov.georgia.gov/press-releases/2022-12-05/gov-kemp-german-robotics-company-locate-headquarters-manufacturing"
+    },
+    {
      "audio": "audio/226bc5a2-592c-5402-8f86-92bd8c4ae83a.mp3",
      "audio_bytes": 2075628,
      "audio_sha256": "172d94e6140a5362c7c5af736c6e5297271b0781c4f8bda61d0d9eb7a8ff9537",
@@ -3075,6 +3111,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/348ca9a3-1262-59b8-bdc0-02343842ffba.mp3",
+     "audio_bytes": 2068732,
+     "audio_sha256": "d9999e86021acae0f5c86d8d78e7b6e96721a719ec476c1e0e960241375b32dc",
+     "event_id": "the-human-shift-italys-cities-saw-a-different-shift-in-jobs-as-robots-spread-2023-12-05",
+     "guid": "348ca9a3-1262-59b8-bdc0-02343842ffba",
+     "locale": "en-us",
+     "source_ids": [
+      "b63736a5ea81801408434717fa28fe1cf35b37b61a4deb0a37a77eb99b207f10"
+     ],
+     "source_url": "https://www.nature.com/articles/s42949-023-00135-8"
+    },
+    {
      "audio": "audio/5711fa58-b013-53ef-b471-5e19288ce6ad.mp3",
      "audio_bytes": 2248245,
      "audio_sha256": "697be4a6792552a0d7de3ba55af6193ef874b70ea9f75f7fbe9bf5b22b0eb1eb",
@@ -3190,6 +3238,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/542dbb1b-316d-5095-9375-c561eccc5f95.mp3",
+     "audio_bytes": 2009381,
+     "audio_sha256": "e613ba3db6068df188ad26cfd2087cb2729e167f4d855982d3f2d1c1f691e54d",
+     "event_id": "the-manipulation-lab-a-microscope-learns-to-arrange-42-silver-atoms-2022-12-05",
+     "guid": "542dbb1b-316d-5095-9375-c561eccc5f95",
+     "locale": "en-us",
+     "source_ids": [
+      "0988d6db602024c789850aa63b95c9d7c09a7752d383adebe756a5843c71d717"
+     ],
+     "source_url": "https://www.nature.com/articles/s41467-022-35149-w"
+    },
     {
      "audio": "audio/22175514-7846-5774-a034-dd5c6ac816c3.mp3",
      "audio_bytes": 2110318,

@@ -258,5 +258,30 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/22175514-7846-5774-a034-dd5c6ac816c3-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/22175514-7846-5774-a034-dd5c6ac816c3.mp3" length="2110318" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Microscope Learns to Arrange 42 Silver Atoms</title>
+<description>I-Ju Chen and colleagues used a scanning tunneling microscope to arrange 42 silver atoms into a repeating kagome pattern on a prepared silver surface. Their Nature Communications paper separates the plan for the pattern from the learned task of carrying out individual moves and checking actual positions. When the microscope tip changed, performance initially dropped, but continuing training helped the system adapt to the changed conditions.
+
+The researchers report 66 manipulations and estimate about an hour for the assembly, including the scans but excluding initial silver deposition. That figure describes one laboratory experiment, not the time to prepare a sample or a general rate for atomic manufacturing. The achievement is the complete pattern and the feedback that made it possible, not a commercial device.
+
+Cover: cropped Figure 3c, Chen et al., Nature Communications (2022), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scanning tunneling microscope image showing the experimental pattern; colors are from the published figure.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-microscope-learns-to-arrange-42-silver-atoms-2022-12-05/
+
+Original source: https://www.nature.com/articles/s41467-022-35149-w
+
+Related on Robot Radio:
+• The Manipulation Lab feed: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml
+• How a Cable Bent a Soft Robot Arm: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/how-a-cable-bent-a-soft-robot-arm-2024-12-04/
+• A Robot Fits an Aircraft Wall Panel by Seeing and Feeling: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>251</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-microscope-learns-to-arrange-42-silver-atoms-2022-12-05/</link>
+<guid isPermaLink="false">542dbb1b-316d-5095-9375-c561eccc5f95</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:35 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/542dbb1b-316d-5095-9375-c561eccc5f95-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/542dbb1b-316d-5095-9375-c561eccc5f95.mp3" length="2009381" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

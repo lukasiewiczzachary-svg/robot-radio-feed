@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "hexagon-and-mineral-resources-plan-to-automate-mine-haulage-2021-12-06",
+    "lang": "en",
+    "title": "Hexagon and Mineral Resources Plan to Automate Mine Haulage",
+    "description": "Hexagon announced a partnership to automate road trains in Mineral Resources’ bulk-haulage fleet. The companies had completed an initial proof of concept and planned a phased introduction over the following two years. Hexagon described an approach that pairs electronic vehicle controls with a system to coordinate vehicle movements. The release did not describe an already automated fleet or report how many trucks had run in test conditions.",
+    "original": "2021-12-06",
+    "published": "2021-12-06",
+    "source": "https://hexagon.com/company/newsroom/press-releases/2021/hexagon-mineral-resources-partner-worlds-first-automated-road-train-solution",
+    "paragraphs": [
+      "Hexagon announced a partnership to automate road trains in Mineral Resources’ bulk-haulage fleet. The companies had completed an initial proof of concept and planned a phased introduction over the following two years. Hexagon described an approach that pairs electronic vehicle controls with a system to coordinate vehicle movements. The release did not describe an already automated fleet or report how many trucks had run in test conditions.",
+      "Mineral Resources mining services chief Mike Grey said long-distance haulage and driver fatigue were among the reasons for pursuing the change. The companies also identified costs, fleet availability and emissions as aims, not measured effects from a completed rollout. The episode follows the gap between a demonstration and running a scheduled fleet across real shifts.",
+      "Cover: generated editorial illustration of a generic mining road train; not a photograph of the companies’ equipment, mine, or proof of concept."
+    ],
+    "audio": {
+      "id": "e4f4f690-8bb0-5cc0-b264-d7b17c1234aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-microscope-learns-to-arrange-42-silver-atoms-2022-12-05",
+    "lang": "en",
+    "title": "A Microscope Learns to Arrange 42 Silver Atoms",
+    "description": "I-Ju Chen and colleagues used a scanning tunneling microscope to arrange 42 silver atoms into a repeating kagome pattern on a prepared silver surface. Their Nature Communications paper separates the plan for the pattern from the learned task of carrying out individual moves and checking actual positions. When the microscope tip changed, performance initially dropped, but continuing training helped the system adapt to the changed conditions.",
+    "original": "2022-12-05",
+    "published": "2022-12-05",
+    "source": "https://www.nature.com/articles/s41467-022-35149-w",
+    "paragraphs": [
+      "I-Ju Chen and colleagues used a scanning tunneling microscope to arrange 42 silver atoms into a repeating kagome pattern on a prepared silver surface. Their Nature Communications paper separates the plan for the pattern from the learned task of carrying out individual moves and checking actual positions. When the microscope tip changed, performance initially dropped, but continuing training helped the system adapt to the changed conditions.",
+      "The researchers report 66 manipulations and estimate about an hour for the assembly, including the scans but excluding initial silver deposition. That figure describes one laboratory experiment, not the time to prepare a sample or a general rate for atomic manufacturing. The achievement is the complete pattern and the feedback that made it possible, not a commercial device.",
+      "Cover: cropped Figure 3c, Chen et al., Nature Communications (2022), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scanning tunneling microscope image showing the experimental pattern; colors are from the published figure."
+    ],
+    "audio": {
+      "id": "542dbb1b-316d-5095-9375-c561eccc5f95",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/542dbb1b-316d-5095-9375-c561eccc5f95.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "italys-cities-saw-a-different-shift-in-jobs-as-robots-spread-2023-12-05",
+    "lang": "en",
+    "title": "Italy’s Cities Saw a Different Shift in Jobs as Robots Spread",
+    "description": "In a study of Italy from 2009 to 2019, Politecnico di Milano economists Roberta Capello and Camilla Lenzi found that greater exposure to industrial robots was associated with a lower employment-to-population ratio in both larger urban areas and other places. In both groups, lower-skilled occupations made up a smaller share of employment. The difference was at the other end of the labor market: the share of higher-skilled occupations rose in urban settings, but the researchers did not find a clear increase elsewhere.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.nature.com/articles/s42949-023-00135-8",
+    "paragraphs": [
+      "In a study of Italy from 2009 to 2019, Politecnico di Milano economists Roberta Capello and Camilla Lenzi found that greater exposure to industrial robots was associated with a lower employment-to-population ratio in both larger urban areas and other places. In both groups, lower-skilled occupations made up a smaller share of employment. The difference was at the other end of the labor market: the share of higher-skilled occupations rose in urban settings, but the researchers did not find a clear increase elsewhere.",
+      "The paper, published in npj Urban Sustainability, compared multiple population thresholds for what counted as a city. Its authors estimated local robot exposure from national robot counts and local indicators rather than directly counting machines in each facility. This is a comparison of local job markets, not a record of individual layoffs, redeployment, wages, or what happens in every country.",
+      "Cover: generated editorial illustration of a generic industrial site, not a factory or location identified in the paper."
+    ],
+    "audio": {
+      "id": "348ca9a3-1262-59b8-bdc0-02343842ffba",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/348ca9a3-1262-59b8-bdc0-02343842ffba.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "autonomous-delivery-vans",
+    "show_name": "Autonomous Delivery Vans",
+    "key": "minimal-unveils-a-delivery-vehicle-built-for-roads-not-sidewalks-2026-11-06",
+    "lang": "en",
+    "title": "Minimal Unveils a Delivery Vehicle Built for Roads, Not Sidewalks",
+    "description": "Minimal unveiled Bot, a compact electric delivery vehicle it says is designed for streets rather than sidewalks. In the launch announcement, Joff Bullock describes a configurable cargo area for parcels, small grocery orders and hot food, with the possibility of carrying orders from different businesses on one run. Minimal says it builds the vehicle in West London and develops the driving software in-house. It trains the model in simulated streets and uses the University of Bristol’s Isambard supercomputer, but the announcement does not include road-test results or delivery costs.",
+    "original": "2026-11-06",
+    "published": "2026-11-06",
+    "source": "https://www.minimal.tech/blog/introducing-bot",
+    "paragraphs": [
+      "Minimal unveiled Bot, a compact electric delivery vehicle it says is designed for streets rather than sidewalks. In the launch announcement, Joff Bullock describes a configurable cargo area for parcels, small grocery orders and hot food, with the possibility of carrying orders from different businesses on one run. Minimal says it builds the vehicle in West London and develops the driving software in-house. It trains the model in simulated streets and uses the University of Bristol’s Isambard supercomputer, but the announcement does not include road-test results or delivery costs.",
+      "The company plans to start road trials on defined routes with remote supervision in the second quarter of 2027. It puts the first customer pilots in the fourth quarter. A November exhibition appearance is a chance to see the vehicle, not a customer pilot. The test will be whether the vehicle can stop and hand off orders reliably while sharing streets and curb space with other vehicles.",
+      "Cover: generated illustration of a generic street-going delivery vehicle, not Minimal’s Bot or a photograph of a trial."
+    ],
+    "audio": {
+      "id": "c82618f5-e5bc-5d11-bcfc-b82646cadfb8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c82618f5-e5bc-5d11-bcfc-b82646cadfb8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "becker-plans-a-30-million-plus-robotics-equipment-plant-in-georgia-2022-12-05",
+    "lang": "en",
+    "title": "Becker Plans a $30 Million-Plus Robotics Equipment Plant in Georgia",
+    "description": "Becker Robotic Equipment plans to build its North American headquarters and a manufacturing facility in Canton, Georgia. The office of Governor Brian Kemp put the planned investment above $30 million and said the project would create 137 jobs in Cherokee County. The company expects three adjacent buildings at the Bluffs at Technology Park, with clean-energy features such as solar panels. The state did not announce a construction completion date or report that hiring or production had begun at the new site.",
+    "original": "2022-12-05",
+    "published": "2022-12-05",
+    "source": "https://gov.georgia.gov/press-releases/2022-12-05/gov-kemp-german-robotics-company-locate-headquarters-manufacturing",
+    "paragraphs": [
+      "Becker Robotic Equipment plans to build its North American headquarters and a manufacturing facility in Canton, Georgia. The office of Governor Brian Kemp put the planned investment above $30 million and said the project would create 137 jobs in Cherokee County. The company expects three adjacent buildings at the Bluffs at Technology Park, with clean-energy features such as solar panels. The state did not announce a construction completion date or report that hiring or production had begun at the new site.",
+      "Becker is based in Dülmen, Germany, and already has North American operations in Georgia, Michigan and Mexico. It supplies custom robotic cells and cable-management equipment and helps customers design and install systems. The proposed roles, including manufacturing and service technicians, project managers and applications engineers, reflect that combination of equipment and engineering. The announcement concerns expanding an existing regional presence, not selling a new robot or opening an automaker’s assembly plant.",
+      "Cover: generated editorial illustration of generic robot cable management, not a Becker product or factory."
+    ],
+    "audio": {
+      "id": "e020a19a-f861-5db1-89a2-06c84b8c5203",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e020a19a-f861-5db1-89a2-06c84b8c5203.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "france-backs-carvolixs-stroke-robotics-program-ahead-of-a-first-human-study-2026-12-03",

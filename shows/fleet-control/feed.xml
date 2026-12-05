@@ -125,5 +125,30 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/95583126-ccca-5111-a975-dcc4fc01a2f8-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95583126-ccca-5111-a975-dcc4fc01a2f8.mp3" length="2165489" type="audio/mpeg"/>
 </item>
+<item>
+<title>Hexagon and Mineral Resources Plan to Automate Mine Haulage</title>
+<description>Hexagon announced a partnership to automate road trains in Mineral Resources’ bulk-haulage fleet. The companies had completed an initial proof of concept and planned a phased introduction over the following two years. Hexagon described an approach that pairs electronic vehicle controls with a system to coordinate vehicle movements. The release did not describe an already automated fleet or report how many trucks had run in test conditions.
+
+Mineral Resources mining services chief Mike Grey said long-distance haulage and driver fatigue were among the reasons for pursuing the change. The companies also identified costs, fleet availability and emissions as aims, not measured effects from a completed rollout. The episode follows the gap between a demonstration and running a scheduled fleet across real shifts.
+
+Cover: generated editorial illustration of a generic mining road train; not a photograph of the companies’ equipment, mine, or proof of concept.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/hexagon-and-mineral-resources-plan-to-automate-mine-haulage-2021-12-06/
+
+Original source: https://hexagon.com/company/newsroom/press-releases/2021/hexagon-mineral-resources-partner-worlds-first-automated-road-train-solution
+
+Related on Robot Radio:
+• Fleet Control show feed: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml
+• Beam Global and HEVO Pitch Plug-Free Charging to Robot Fleets: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/beam-global-and-hevo-pitch-plug-free-charging-to-robot-fleets-2026-12-03/
+• Tracked Robots Hold Formation Across a Turn: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tracked-robots-hold-formation-across-a-turn-2024-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>244</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/hexagon-and-mineral-resources-plan-to-automate-mine-haulage-2021-12-06/</link>
+<guid isPermaLink="false">e4f4f690-8bb0-5cc0-b264-d7b17c1234aa</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:35 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa.mp3" length="1951703" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

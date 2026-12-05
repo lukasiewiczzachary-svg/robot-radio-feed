@@ -40,5 +40,29 @@ Original source: https://www.govinfo.gov/content/pkg/FR-2020-02-11/html/2020-026
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3990acb0-daa8-fbaf-69d4-abdf39a4d1ca.mp3" length="2240095" type="audio/mpeg"/>
 </item>
+<item>
+<title>Minimal Unveils a Delivery Vehicle Built for Roads, Not Sidewalks</title>
+<description>Minimal unveiled Bot, a compact electric delivery vehicle it says is designed for streets rather than sidewalks. In the launch announcement, Joff Bullock describes a configurable cargo area for parcels, small grocery orders and hot food, with the possibility of carrying orders from different businesses on one run. Minimal says it builds the vehicle in West London and develops the driving software in-house. It trains the model in simulated streets and uses the University of Bristol’s Isambard supercomputer, but the announcement does not include road-test results or delivery costs.
+
+The company plans to start road trials on defined routes with remote supervision in the second quarter of 2027. It puts the first customer pilots in the fourth quarter. A November exhibition appearance is a chance to see the vehicle, not a customer pilot. The test will be whether the vehicle can stop and hand off orders reliably while sharing streets and curb space with other vehicles.
+
+Cover: generated illustration of a generic street-going delivery vehicle, not Minimal’s Bot or a photograph of a trial.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/autonomous-delivery-vans/en/minimal-unveils-a-delivery-vehicle-built-for-roads-not-sidewalks-2026-11-06/
+
+Original source: https://www.minimal.tech/blog/introducing-bot
+
+Related on Robot Radio:
+• Autonomous Delivery Vans feed: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml
+• DHL’s autonomous van at a Singapore logistics site: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/autonomous-delivery-vans/en/when-dhl-launched-an-autonomous-van-at-a-singapore-logistics-site-2025-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>254</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/autonomous-delivery-vans/en/minimal-unveils-a-delivery-vehicle-built-for-roads-not-sidewalks-2026-11-06/</link>
+<guid isPermaLink="false">c82618f5-e5bc-5d11-bcfc-b82646cadfb8</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:35 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/c82618f5-e5bc-5d11-bcfc-b82646cadfb8-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c82618f5-e5bc-5d11-bcfc-b82646cadfb8.mp3" length="2034459" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
