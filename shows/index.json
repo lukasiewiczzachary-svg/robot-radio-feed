@@ -945,6 +945,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d.mp3",
+     "audio_bytes": 2224839,
+     "audio_sha256": "2495ce13f912ccd41916485d75422f2e2f75fab26affa7ccf50848d9e3b5e219",
+     "event_id": "humanoid-dispatch-macaos-aie-expo-puts-humanoid-robot-football-on-its-program-2026-12-01",
+     "guid": "5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d",
+     "locale": "en-us",
+     "source_ids": [
+      "557cc696815409aee176a2644195eba9ba7a8afdc8878d80b6ef4d87f2fbc451"
+     ],
+     "source_url": "https://macaoideas.ipim.gov.mo/en/news/view/687"
+    },
+    {
      "audio": "audio/b2271eae-9473-505c-bc32-f661b68fe841.mp3",
      "audio_bytes": 2345420,
      "audio_sha256": "ac7134294dbc3d96f8c370e51be501fa61d874a401252c0545e29b74151d62d0",
@@ -4407,6 +4419,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/46a428c3-ea03-5316-ac57-56680a6a3e01.mp3",
+     "audio_bytes": 2183879,
+     "audio_sha256": "a40a9a9226e63de4bf1f556ac450da61fde4d9a2d04fcbc30d417e46252eed0d",
+     "event_id": "the-human-shift-frontier-media-plans-a-two-day-autonomous-robotics-conference-for-2027-2026-12-03",
+     "guid": "46a428c3-ea03-5316-ac57-56680a6a3e01",
+     "locale": "en-us",
+     "source_ids": [
+      "272011595bd6aa39eff828fa49d8e7438f72b3b114a74f44b55e694e77591e5a"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/autonomous-2027-returns-to-san-francisco-bigger-bringing-1-500-robotics-and-physical-ai-leaders-to-pier-27--302956327.html"
+    },
+    {
      "audio": "audio/e22b0a4f-dbb0-5966-a508-40c082786fd9.mp3",
      "audio_bytes": 2476242,
      "audio_sha256": "b2ce8f0c5ee834436649859986c5ff5211bbd36e1e75a1635d64f31726d832b2",
@@ -5876,6 +5900,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/447dae17-f5ba-5ce1-81f3-d8f2104d7f07.mp3",
+     "audio_bytes": 2355869,
+     "audio_sha256": "e8d475ff679a72d13af21f0583849a38dafcf183a192e33ef1214c9fa7bbaa76",
+     "event_id": "the-safety-case-techuk-calls-for-risk-proportionate-oversight-and-skills-in-physical-ai-adoption-2026-12-03",
+     "guid": "447dae17-f5ba-5ce1-81f3-d8f2104d7f07",
+     "locale": "en-us",
+     "source_ids": [
+      "25ea1a449c1fa3740e67bf71efda0c6aeca4aefeab56ba7a910ae81228455a5c"
+     ],
+     "source_url": "https://www.techuk.org/insights/reports/accelerating-physical-ai-innovation-and-adoption-across-the-uk-techuks-new-industry-brief"
+    },
     {
      "audio": "audio/20f52b08-8f5c-59ec-8baf-b653a7bee660.mp3",
      "audio_bytes": 2347719,

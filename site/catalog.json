@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "macaos-aie-expo-puts-humanoid-robot-football-on-its-program-2026-12-01",
+    "lang": "en",
+    "title": "Macao’s AIE Expo Puts Humanoid Robot Football on Its Program",
+    "description": "Macao's Commerce and Investment Promotion Institute announced plans for the AIE technology expo across Macao and Zhuhai from December 3–5, including a humanoid robot football invitational alongside exhibitions, business meetings and forums. The institute expects more than 1,000 companies and 50,000 trade visitors at the wider expo.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://macaoideas.ipim.gov.mo/en/news/view/687",
+    "paragraphs": [
+      "Macao's Commerce and Investment Promotion Institute announced plans for the AIE technology expo across Macao and Zhuhai from December 3–5, including a humanoid robot football invitational alongside exhibitions, business meetings and forums. The institute expects more than 1,000 companies and 50,000 trade visitors at the wider expo.",
+      "The scheduled competition is not evidence of team results or commercial robot performance. The overall expected attendance and Macao's wider convention statistics should not be interpreted as robotics participation or deployment figures."
+    ],
+    "audio": {
+      "id": "5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "techuk-calls-for-risk-proportionate-oversight-and-skills-in-physical-ai-adoption-2026-12-03",
+    "lang": "en",
+    "title": "techUK Calls for Risk-Proportionate Oversight and Skills in Physical AI Adoption",
+    "description": "techUK published an industry brief on adoption of physical AI across the United Kingdom, drawing on workshops held in April and May alongside wider research. The association recommends sector-specific oversight proportionate to risk, assurance, standards participation, stakeholder engagement and multidisciplinary skills.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.techuk.org/insights/reports/accelerating-physical-ai-innovation-and-adoption-across-the-uk-techuks-new-industry-brief",
+    "paragraphs": [
+      "techUK published an industry brief on adoption of physical AI across the United Kingdom, drawing on workshops held in April and May alongside wider research. The association recommends sector-specific oversight proportionate to risk, assurance, standards participation, stakeholder engagement and multidisciplinary skills.",
+      "The brief is an industry policy proposal, not new binding regulation. It does not establish that any particular technology is ready for public deployment or that the proposed measures have been implemented."
+    ],
+    "audio": {
+      "id": "447dae17-f5ba-5ce1-81f3-d8f2104d7f07",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/447dae17-f5ba-5ce1-81f3-d8f2104d7f07.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "frontier-media-plans-a-two-day-autonomous-robotics-conference-for-2027-2026-12-03",
+    "lang": "en",
+    "title": "Frontier Media Plans a Two-Day AUTONOMOUS Robotics Conference for 2027",
+    "description": "Frontier Media announced plans for its second AUTONOMOUS robotics and physical AI conference in San Francisco on April 13–14, 2027. It expects more than 1,500 attendees, 150 speakers and 800 companies, and plans to expand program and networking opportunities across two days.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.prnewswire.com/news-releases/autonomous-2027-returns-to-san-francisco-bigger-bringing-1-500-robotics-and-physical-ai-leaders-to-pier-27--302956327.html",
+    "paragraphs": [
+      "Frontier Media announced plans for its second AUTONOMOUS robotics and physical AI conference in San Francisco on April 13–14, 2027. It expects more than 1,500 attendees, 150 speakers and 800 companies, and plans to expand program and networking opportunities across two days.",
+      "The organizer reported more than 600 attendees and 60 speakers at its inaugural July 2026 event. Those are organizer figures; the 2027 numbers are forecasts, not completed registration or attendance, and participation by previous speakers does not establish a future roster."
+    ],
+    "audio": {
+      "id": "46a428c3-ea03-5316-ac57-56680a6a3e01",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/46a428c3-ea03-5316-ac57-56680a6a3e01.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sidewalk-dispatch",
     "show_name": "Sidewalk Dispatch",
     "key": "seoul-facilities-corporation-and-hanyang-university-plan-snow-clearing-robot-research-2026-12-04",
