@@ -341,5 +341,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3" length="2253260" type="audio/mpeg"/>
 </item>
+<item>
+<title>Lam Research Introduces a Collaborative Robot for Fab Maintenance</title>
+<description>On December 10, 2024, Lam Research announced Dextro, a mobile collaborative robot designed to help fab engineers carry out maintenance tasks on wafer fabrication equipment. The company said Dextro was already deployed in multiple advanced fabs worldwide.
+
+Lam described maintenance repeatability, equipment availability, and production consistency as intended benefits. Its announcement did not provide a complete independent comparison of maintenance results or establish that Dextro could replace engineers or all equipment servicing tasks.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10/
+
+Original source: https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization
+
+Related on Robot Radio:
+• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
+• A Dataset Compares Manual and Robot-Assisted Work: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-dataset-compares-manual-and-robot-assisted-work-2025-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>289</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10/</link>
+<guid isPermaLink="false">11c1c8f9-c1c7-5dc7-8fc8-462a626c17db</guid>
+<pubDate>Sat, 05 Dec 2026 10:38:39 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db.mp3" length="2312611" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

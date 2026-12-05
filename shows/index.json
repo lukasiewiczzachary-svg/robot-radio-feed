@@ -909,6 +909,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/929b8906-b69d-50e6-a856-11045edc2500.mp3",
+     "audio_bytes": 2264127,
+     "audio_sha256": "c85f727feaef112431dd1fc41ff168cc62568f85f8ac5671dade74e90fd2d6d9",
+     "event_id": "humanoid-dispatch-mercado-libre-signs-a-digit-deployment-agreement-starting-in-texas-2025-12-10",
+     "guid": "929b8906-b69d-50e6-a856-11045edc2500",
+     "locale": "en-us",
+     "source_ids": [
+      "6b2f81f4bf64c3c7192d703334a18b6b3da2525e4777ede296e1d272c585cc35"
+     ],
+     "source_url": "https://www.agilityrobotics.com/content/mercado-libre-and-agility-robotics-announce-commercial-agreement"
+    },
+    {
      "audio": "audio/768f74c4-c68b-5c49-a5e3-9e3e46e42bc5.mp3",
      "audio_bytes": 2115752,
      "audio_sha256": "772d4778a09b83aa0387f6d57da606bf17e01bbd663133a33217851a392234bf",
@@ -2793,6 +2805,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/7c913af1-80a6-51d6-a0b2-a9b3c2654da9.mp3",
+     "audio_bytes": 2303625,
+     "audio_sha256": "9fdd742fd3d9d2d28a3ffbda42c69639703140d0a298ed93828ca4aa44bedee9",
+     "event_id": "robotics-capital-hwh-signs-an-eight-market-service-robot-distribution-agreement-2024-12-10",
+     "guid": "7c913af1-80a6-51d6-a0b2-a9b3c2654da9",
+     "locale": "en-us",
+     "source_ids": [
+      "7cbff896c72badc6a94f6170d0b1756ecfe6b8acb5aed701153c5105208f86f4"
+     ],
+     "source_url": "https://www.hwhintl.com/_files/ugd/2b8e36_40180b6ed3904315a850632a280377c1.pdf"
+    },
+    {
      "audio": "audio/94b96a0b-1737-59b4-a0c5-8ffec092785a.mp3",
      "audio_bytes": 2091510,
      "audio_sha256": "a48b8ddd4aaccde4e793498050630beb503a3cc0a8ae3d7be546bd572b1d6181",
@@ -4097,6 +4121,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/cc9346d1-9dbf-5b66-8c58-8b0a5b515043.mp3",
+     "audio_bytes": 2334136,
+     "audio_sha256": "a1beaf5c2af419b259577bb1b28b2f3260eb2928aec3c0c0c83d60617203cb01",
+     "event_id": "the-robot-cell-amt-puts-four-robotic-roll-handling-systems-into-production-2025-12-10",
+     "guid": "cc9346d1-9dbf-5b66-8c58-8b0a5b515043",
+     "locale": "en-us",
+     "source_ids": [
+      "4927f71b032f5ab72c9f0f6f43af09bc5a19b9b5d952a993690b01f23653a389"
+     ],
+     "source_url": "https://appliedmfg.com/robotic-roll-handling-converting-solutions/"
+    },
+    {
      "audio": "audio/05b2e4cd-f2da-536c-948b-ae6f2afab0c4.mp3",
      "audio_bytes": 2147099,
      "audio_sha256": "83c94fd28e5fb3dc2ae04d0972dfd6f6ec48720931145b7e793f68c977f65615",
@@ -4635,6 +4671,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/c8b55602-ce4a-5a93-9ff1-92f62fc17a1e.mp3",
+     "audio_bytes": 2318044,
+     "audio_sha256": "8763bea7f019af40c0eb188bd4a45793645c3122c2e536e40befc1a013c9f0b7",
+     "event_id": "the-robotic-or-wisconsin-selects-vernon-health-for-a-grant-that-includes-surgical-robotics-2026-11-24",
+     "guid": "c8b55602-ce4a-5a93-9ff1-92f62fc17a1e",
+     "locale": "en-us",
+     "source_ids": [
+      "d121c93a8e347c581585f3a0b481e0622b38c1af1baab8bf22b337eaa9cbd8b9"
+     ],
+     "source_url": "https://content.govdelivery.com/accounts/WIDWD/bulletins/433f438"
+    },
+    {
      "audio": "audio/7a15e44d-2cab-53dc-829d-58b6f43b2c6a.mp3",
      "audio_bytes": 2342704,
      "audio_sha256": "e8e75370c68ef2582e65225a4ac961aa9cb74e336b910fb80cd2cab2cc632e6d",
@@ -4874,6 +4922,18 @@
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
+    {
+     "audio": "audio/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db.mp3",
+     "audio_bytes": 2312611,
+     "audio_sha256": "3e4c4d87b4ebfa79f0f2d914d76402f4e530cb231141d91fa08d6ce91361a674",
+     "event_id": "the-shared-workcell-lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10",
+     "guid": "11c1c8f9-c1c7-5dc7-8fc8-462a626c17db",
+     "locale": "en-us",
+     "source_ids": [
+      "e0417505b4dd79d9ea610121343f0542914ddf925c2f0b26df9062446c426a3f"
+     ],
+     "source_url": "https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization"
+    },
     {
      "audio": "audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3",
      "audio_bytes": 2253260,

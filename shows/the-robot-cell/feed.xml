@@ -68,7 +68,7 @@ Original source: https://news.mit.edu/2025/mit-researchers-speak-objects-existen
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4db6549c-5b0a-56f4-b77e-46c7dda04333.mp3" length="1952121" type="audio/mpeg"/>
 </item>
 <item>
-<title>When Verbotics Won for Welding</title>
+<title>Verbotics Wins an Endeavour Award for Offline Weld Programming</title>
 <description><![CDATA[<p>Australian software company Verbotics announced that Verbotics Weld won the 2023 Endeavour Awards’ Technology Application Award. The Robot Cell looks at why planning a weld off the production floor can free up time at the cell, where a digital model can misplace a seam, and why the award does not measure weld quality or time saved.</p><p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml">The Robot Cell show feed</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/sandvik-splits-its-innovation-prize-between-mine-automation-and-toolpath-software-2026-12-04/">Sandvik Splits Its Innovation Prize Between Mine Automation and Toolpath Software</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-digital-twin-checked-a-robots-work-2026-11-30/">When a Digital Twin Checked a Robot’s Work</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-verbotics-won-for-welding-2023-12-04/">Read the full Robot Radio article</a></p><p><a href="https://verbotics.com/news/2023-12-04-verbotics-wins-endeavour-award/">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>443</itunes:duration>
@@ -134,7 +134,7 @@ Original source: https://patentimages.storage.googleapis.com/2a/0d/94/2c9cc75cab
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2409047c-1855-5739-9bac-f07e5d2f66bf.mp3" length="2861809" type="audio/mpeg"/>
 </item>
 <item>
-<title>What FANUC Changed in Its New Arm</title>
+<title>FANUC Curves a Factory Robot’s Arm to Clear Fixtures</title>
 <description><![CDATA[<p>FANUC America introduced its M-710iD/50M on December 4, 2023, in Rochester Hills, Michigan. The company said it curved the arm at its second joint to give it more room at the front of the work area and raised the rated payload from 45 to 50 kilograms. The announcement illustrates a distinction in assembly, handling and welding: reaching a point with the wrist does not show that the rest of the arm has room to move past the fixture. The release does not report a plant-level comparison.</p>
 <p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell">Related show: The Robot Cell</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-robot-controller-had-to-fit-a-smaller-cell-2014-12-05/">Related episode: When a Robot Controller Had to Fit a Smaller Cell</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/what-fanuc-changed-in-its-new-arm-2023-12-04/">Read the full Robot Radio article</a></p><p><a href="https://www.fanucamerica.com/press-releases/fanuc-america-introduces-new-m-710id-50m-robot">Original source</a></p>]]></description>
 <itunes:author>Robot Radio</itunes:author>
@@ -1141,6 +1141,28 @@ Related on Robot Radio:
 <pubDate>Sat, 05 Dec 2026 10:18:37 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/05b2e4cd-f2da-536c-948b-ae6f2afab0c4-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05b2e4cd-f2da-536c-948b-ae6f2afab0c4.mp3" length="2147099" type="audio/mpeg"/>
+</item>
+<item>
+<title>AMT Puts Four Robotic Roll Handling Systems Into Production</title>
+<description>On December 10, 2025, Applied Manufacturing Technologies announced that four robotic roll handling systems were in production at an unnamed Midwest packaging converter. The systems address movement of rolls and coils during converting operations.
+
+AMT described support for different roll sizes and pallet formats, as well as integration into existing material handling and production equipment. The installer said the systems were intended to reduce physical handling burdens and improve throughput. The release does not include quantified throughput, comparative injury data, or an identity for the customer.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/amt-puts-four-robotic-roll-handling-systems-into-production-2025-12-10/
+
+Original source: https://appliedmfg.com/robotic-roll-handling-converting-solutions/
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>292</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/amt-puts-four-robotic-roll-handling-systems-into-production-2025-12-10/</link>
+<guid isPermaLink="false">cc9346d1-9dbf-5b66-8c58-8b0a5b515043</guid>
+<pubDate>Sat, 05 Dec 2026 10:38:39 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cc9346d1-9dbf-5b66-8c58-8b0a5b515043-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cc9346d1-9dbf-5b66-8c58-8b0a5b515043.mp3" length="2334136" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>

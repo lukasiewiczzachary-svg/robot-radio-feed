@@ -1,6 +1,113 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "wisconsin-selects-vernon-health-for-a-grant-that-includes-surgical-robotics-2026-11-24",
+    "lang": "en",
+    "title": "Wisconsin Selects Vernon Health for a Grant That Includes Surgical Robotics",
+    "description": "On November 24, 2026, Wisconsin’s Department of Workforce Development selected Vernon Memorial Healthcare for up to $5,284,565 through the Workforce Innovation Grant: Healthcare Employment, Access, and Rural Transformation program, subject to annual funding availability.",
+    "original": "2026-11-24",
+    "published": "2026-11-24",
+    "source": "https://content.govdelivery.com/accounts/WIDWD/bulletins/433f438",
+    "paragraphs": [
+      "On November 24, 2026, Wisconsin’s Department of Workforce Development selected Vernon Memorial Healthcare for up to $5,284,565 through the Workforce Innovation Grant: Healthcare Employment, Access, and Rural Transformation program, subject to annual funding availability.",
+      "The stated uses include purchasing surgical robotics, cardiovascular diagnostic investment and minor imaging renovations, serving Crawford and Vernon counties. The selection is part of a 31-project rural workforce initiative; the total is not an itemized robotics-only allocation.",
+      "The announcement does not specify the robot model, acquisition date, deployment, completed procedures or patient outcomes."
+    ],
+    "audio": {
+      "id": "c8b55602-ce4a-5a93-9ff1-92f62fc17a1e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8b55602-ce4a-5a93-9ff1-92f62fc17a1e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "hwh-signs-an-eight-market-service-robot-distribution-agreement-2024-12-10",
+    "lang": "en",
+    "title": "HWH Signs an Eight-Market Service Robot Distribution Agreement",
+    "description": "On December 10, 2024, HWH International announced an agreement with Guangzhou Inbot Technology through HWH’s Singapore subsidiary Hapi iRobot. The arrangement gives the subsidiary distribution rights for the PadBot product line in eight markets: Singapore, Malaysia, Hong Kong, Thailand, South Korea, Japan, the United States and Canada.",
+    "original": "2024-12-10",
+    "published": "2024-12-10",
+    "source": "https://www.hwhintl.com/_files/ugd/2b8e36_40180b6ed3904315a850632a280377c1.pdf",
+    "paragraphs": [
+      "On December 10, 2024, HWH International announced an agreement with Guangzhou Inbot Technology through HWH’s Singapore subsidiary Hapi iRobot. The arrangement gives the subsidiary distribution rights for the PadBot product line in eight markets: Singapore, Malaysia, Hong Kong, Thailand, South Korea, Japan, the United States and Canada.",
+      "The company described a subscription-based robotics-as-a-service approach, including support and maintenance. The release specifies territories and a distribution agreement, not a confirmed number of robot subscriptions, installations, customers, or realized revenue."
+    ],
+    "audio": {
+      "id": "7c913af1-80a6-51d6-a0b2-a9b3c2654da9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7c913af1-80a6-51d6-a0b2-a9b3c2654da9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10",
+    "lang": "en",
+    "title": "Lam Research Introduces a Collaborative Robot for Fab Maintenance",
+    "description": "On December 10, 2024, Lam Research announced Dextro, a mobile collaborative robot designed to help fab engineers carry out maintenance tasks on wafer fabrication equipment. The company said Dextro was already deployed in multiple advanced fabs worldwide.",
+    "original": "2024-12-10",
+    "published": "2024-12-10",
+    "source": "https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization",
+    "paragraphs": [
+      "On December 10, 2024, Lam Research announced Dextro, a mobile collaborative robot designed to help fab engineers carry out maintenance tasks on wafer fabrication equipment. The company said Dextro was already deployed in multiple advanced fabs worldwide.",
+      "Lam described maintenance repeatability, equipment availability, and production consistency as intended benefits. Its announcement did not provide a complete independent comparison of maintenance results or establish that Dextro could replace engineers or all equipment servicing tasks."
+    ],
+    "audio": {
+      "id": "11c1c8f9-c1c7-5dc7-8fc8-462a626c17db",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "amt-puts-four-robotic-roll-handling-systems-into-production-2025-12-10",
+    "lang": "en",
+    "title": "AMT Puts Four Robotic Roll Handling Systems Into Production",
+    "description": "On December 10, 2025, Applied Manufacturing Technologies announced that four robotic roll handling systems were in production at an unnamed Midwest packaging converter. The systems address movement of rolls and coils during converting operations.",
+    "original": "2025-12-10",
+    "published": "2025-12-10",
+    "source": "https://appliedmfg.com/robotic-roll-handling-converting-solutions/",
+    "paragraphs": [
+      "On December 10, 2025, Applied Manufacturing Technologies announced that four robotic roll handling systems were in production at an unnamed Midwest packaging converter. The systems address movement of rolls and coils during converting operations.",
+      "AMT described support for different roll sizes and pallet formats, as well as integration into existing material handling and production equipment. The installer said the systems were intended to reduce physical handling burdens and improve throughput. The release does not include quantified throughput, comparative injury data, or an identity for the customer."
+    ],
+    "audio": {
+      "id": "cc9346d1-9dbf-5b66-8c58-8b0a5b515043",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cc9346d1-9dbf-5b66-8c58-8b0a5b515043.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "mercado-libre-signs-a-digit-deployment-agreement-starting-in-texas-2025-12-10",
+    "lang": "en",
+    "title": "Mercado Libre Signs a Digit Deployment Agreement Starting in Texas",
+    "description": "On December 10, 2025, Mercado Libre and Agility Robotics announced a commercial agreement to integrate Digit humanoid robots into Mercado Libre’s fulfillment facility in San Antonio, Texas.",
+    "original": "2025-12-10",
+    "published": "2025-12-10",
+    "source": "https://www.agilityrobotics.com/content/mercado-libre-and-agility-robotics-announce-commercial-agreement",
+    "paragraphs": [
+      "On December 10, 2025, Mercado Libre and Agility Robotics announced a commercial agreement to integrate Digit humanoid robots into Mercado Libre’s fulfillment facility in San Antonio, Texas.",
+      "The partners said they planned to explore additional logistics use cases and possible expansion to Latin American warehouses. Agility reported more than 100,000 tote movements in live commerce operations across existing deployments, not at Mercado Libre’s new site.",
+      "The agreement establishes a starting location and intended area of work. It does not establish a completed San Antonio rollout, quantified workforce outcomes, a fleet size, or a confirmed Latin American deployment."
+    ],
+    "audio": {
+      "id": "929b8906-b69d-50e6-a856-11045edc2500",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/929b8906-b69d-50e6-a856-11045edc2500.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sidewalk-dispatch",
     "show_name": "Sidewalk Dispatch",
     "key": "urban-robotics-foundation-offers-cities-help-governing-sidewalk-robots-2021-12-09",
@@ -5383,7 +5490,7 @@
     "show_name": "Machine Senses",
     "key": "when-stereo-cameras-turned-2024-12-04",
     "lang": "en",
-    "title": "When Stereo Cameras Turned",
+    "title": "Turning Stereo Cameras Need a Moving Calibration",
     "description": "Yanmiao Zhou and Xin Wang at Harbin Institute of Technology Shenzhen tested a motorized stereo camera pair that updates the relationship between its lenses as they change viewing angle. In a December 4, 2024 Biomimetics paper, the authors used a checkerboard to compare their calculated camera poses against independent calibrations, distinguishing wider coverage from the overlap available for depth estimation. The experiment tested calibration on a bench, not navigation or obstacle avoidance.",
     "original": "2024-12-04",
     "published": "2024-12-04",
@@ -5414,7 +5521,7 @@
     "show_name": "Remote Hands",
     "key": "when-a-gesture-became-a-robots-target-2024-12-04",
     "lang": "en",
-    "title": "When a Gesture Became a Robot’s Target",
+    "title": "Hand Gestures Change How Operators Direct Simulated Robots",
     "description": "Eleven operators directed three simulated mobile robots with a joystick or hand gestures in a Scientific Reports study published December 4, 2024. In the gesture trials, operators assigned destinations while software handled navigation. Remote Hands examines how that division changed the operator’s job and why the simulations do not establish performance on a factory floor.",
     "original": "2024-12-04",
     "published": "2024-12-04",
@@ -5445,7 +5552,7 @@
     "show_name": "Sim to Real",
     "key": "what-springy-ankles-did-for-a-robot-2024-12-04",
     "lang": "en",
-    "title": "What Springy Ankles Did for a Robot",
+    "title": "Elastic Ankles Help a Two-Legged Robot Shift Its Weight",
     "description": "At Nazarbayev University in Astana, Sharafatdin Yessirkepov, Michele Folgheraiter, Arman Abakov and Timur Umurzakov studied a biped that uses flexible, unpowered ankles and an inverted pendulum for balance. Their December 4, 2024 Robotics paper compares the physical prototype with simulation. The prototype took two walking cycles to travel 15 centimeters in 30 seconds; the lab result does not establish performance on uneven ground or operating safety.",
     "original": "2024-12-04",
     "published": "2024-12-04",
@@ -6142,7 +6249,7 @@
     "show_name": "The Robot Cell",
     "key": "when-verbotics-won-for-welding-2023-12-04",
     "lang": "en",
-    "title": "When Verbotics Won for Welding",
+    "title": "Verbotics Wins an Endeavour Award for Offline Weld Programming",
     "description": "Australian software company Verbotics announced that Verbotics Weld won the 2023 Endeavour Awards’ Technology Application Award. The Robot Cell looks at why planning a weld off the production floor can free up time at the cell, where a digital model can misplace a seam, and why the award does not measure weld quality or time saved.",
     "original": "2023-12-04",
     "published": "2023-12-04",
@@ -6174,7 +6281,7 @@
     "show_name": "The Robot Cell",
     "key": "what-fanuc-changed-in-its-new-arm-2023-12-04",
     "lang": "en",
-    "title": "What FANUC Changed in Its New Arm",
+    "title": "FANUC Curves a Factory Robot’s Arm to Clear Fixtures",
     "description": "FANUC America introduced its M-710iD/50M on December 4, 2023, in Rochester Hills, Michigan. The company said it curved the arm at its second joint to give it more room at the front of the work area and raised the rated payload from 45 to 50 kilograms. The announcement illustrates a distinction in assembly, handling and welding: reaching a point with the wrist does not show that the rest of the arm has room to move past the fixture. The release does not report a plant-level comparison.",
     "original": "2023-12-04",
     "published": "2023-12-04",
