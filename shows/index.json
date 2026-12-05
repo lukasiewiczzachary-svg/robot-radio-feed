@@ -4179,6 +4179,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/7009394f-66b8-5085-ade1-304e7331ae06.mp3",
+     "audio_bytes": 2230482,
+     "audio_sha256": "336b87b4ac2f2cc0946248a38dc9e33e860f485106e7fdd10be39b7c5c9934f3",
+     "event_id": "the-human-shift-three-student-teams-share-the-2011-first-robotics-championship-2011-05-01",
+     "guid": "7009394f-66b8-5085-ade1-304e7331ae06",
+     "locale": "en-us",
+     "source_ids": [
+      "00d538e6d5dfc9eade15c5d401525a1334453d3eb6ac4b6bd44b3594aa3758b5"
+     ],
+     "source_url": "https://blog.team254.com/world-champions/"
+    },
+    {
      "audio": "audio/c96b65b4-ded4-5624-872b-86886deb0fd0.mp3",
      "audio_bytes": 2353780,
      "audio_sha256": "6c276d16efc08d77501237c91f82290c445ada9931dd400644775f07dff1af57",

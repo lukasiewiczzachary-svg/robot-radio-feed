@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "three-student-teams-share-the-2011-first-robotics-championship-2011-05-01",
+    "lang": "en",
+    "title": "Three Student Teams Share the 2011 FIRST Robotics Championship",
+    "description": "Team 254's own May 1 report confirmed that its alliance with teams 111 and 973 won the FIRST Robotics Championship in St. Louis. FIRST's event records identify the champions as the Cheesy Poofs, WildStang and Greybots. Team 254 also earned the separate industrial design award.",
+    "original": "2011-05-01",
+    "published": "2011-05-01",
+    "source": "https://blog.team254.com/world-champions/",
+    "paragraphs": [
+      "Team 254's own May 1 report confirmed that its alliance with teams 111 and 973 won the FIRST Robotics Championship in St. Louis. FIRST's event records identify the champions as the Cheesy Poofs, WildStang and Greybots. Team 254 also earned the separate industrial design award.",
+      "The event recognized more than winning matches: awards included industrial safety, engineering inspiration, team spirit and the Chairman's Award. The results illustrate the educational role of teamwork, mentoring and recognition of contributions beyond the match scoreboard.",
+      "Sources: [Team 254, May 1, 2011](https://blog.team254.com/world-champions/); [FIRST event awards](https://frc-events.firstinspires.org/2011/CMP/awards); [FIRST event record](https://frc-events.firstinspires.org/2011/CMP)."
+    ],
+    "audio": {
+      "id": "7009394f-66b8-5085-ade1-304e7331ae06",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7009394f-66b8-5085-ade1-304e7331ae06.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "kuka-buys-uticas-plant-engineering-business-and-adds-300-michigan-workers-2013-04-19",

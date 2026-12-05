@@ -1,6 +1,18 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Three Student Teams Share the 2011 FIRST Robotics Championship",
+    "description": "Team 254's own May 1 report confirmed that its alliance with teams 111 and 973 won the FIRST Robotics Championship in St. Louis. FIRST's event records identify the champions as the Cheesy Poofs, WildStang and Greybots. Team 254 also earned the separate industrial design award.",
+    "date": "2026-12-05T15:20:47.117Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7009394f-66b8-5085-ade1-304e7331ae06.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 279,
+    "guid": "7009394f-66b8-5085-ade1-304e7331ae06"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "KUKA Buys Utica’s Plant Engineering Business and Adds 300 Michigan Workers",
