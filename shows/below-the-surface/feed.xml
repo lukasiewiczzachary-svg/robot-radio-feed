@@ -68,5 +68,29 @@ Original source: https://patents.google.com/patent/US3550386A/en</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/585c30aa-f834-093c-849a-a42ea3540bed-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/585c30aa-f834-093c-849a-a42ea3540bed.mp3" length="2051177" type="audio/mpeg"/>
 </item>
+<item>
+<title>Impossible Metals Reports a Shallow-Water Rock Collection Trial</title>
+<description>Impossible Metals announced on December 6, 2022 that its first autonomous underwater vehicle, Eureka 1, completed an initial selective rock-collection trial. The company described the demonstration as a shallow-water proof of concept for its proposed approach to seabed mineral collection.
+
+The company framed selective collection as an alternative to methods that disturb larger areas of the seabed, and targeted readiness for large-scale deployment in 2026. Those were its stated environmental and commercialization objectives, not independently measured outcomes.
+
+The release does not establish deep-ocean collection performance, regulatory approval, commercial extraction or environmental safety at scale.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/below-the-surface/en/impossible-metals-reports-a-shallow-water-rock-collection-trial-2022-12-06/
+
+Original source: https://www.publicnow.com/view/BAED802404F7585EAE1AE8198EBD5F6A675CE179
+
+Related on Robot Radio:
+• Below the Surface: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml
+• Ocean Instruments: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/below-the-surface/en/impossible-metals-reports-a-shallow-water-rock-collection-trial-2022-12-06/</link>
+<guid isPermaLink="false">8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410</guid>
+<pubDate>Sat, 05 Dec 2026 08:11:43 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410.mp3" length="2129545" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

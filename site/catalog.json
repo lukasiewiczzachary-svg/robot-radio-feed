@@ -1,6 +1,72 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "hills-robotics-presents-a-logistics-robot-and-its-fleet-software-2022-12-06",
+    "lang": "en",
+    "title": "Hills Robotics Presents a Logistics Robot and Its Fleet Software",
+    "description": "A December 6, 2022 press release about an October 25 Pangyo Techno Valley online meeting describes Hills Robotics' Lo-Robot indoor logistics vehicle and its Solomon software for managing multiple robots. The Korean company presented markerless navigation and an operator-following option, along with route, mission and status management functions.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.24-7pressrelease.com/press-release/496538/hills-robotics-introduces-lo-robot-an-ai-based-self-driving-logistics-robot-at-pangyo-monthly-online-meet-up",
+    "paragraphs": [
+      "A December 6, 2022 press release about an October 25 Pangyo Techno Valley online meeting describes Hills Robotics' Lo-Robot indoor logistics vehicle and its Solomon software for managing multiple robots. The Korean company presented markerless navigation and an operator-following option, along with route, mission and status management functions.",
+      "The account describes the company's research collaborations and its plans to reach warehouse and fulfillment operators, maintenance partners and agents overseas. It does not establish a new warehouse deployment or independently verified performance, safety or sensor equivalence.",
+      "The publication date is December 6, while the presentation occurred in October."
+    ],
+    "audio": {
+      "id": "4b490b82-6001-574d-a254-c22ad55da418",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b490b82-6001-574d-a254-c22ad55da418.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "invias-productivity-based-robotics-service-wins-an-industry-award-2022-12-06",
+    "lang": "en",
+    "title": "inVia’s Productivity-Based Robotics Service Wins an Industry Award",
+    "description": "Frost & Sullivan announced on December 6, 2022 that inVia Robotics received its North American Technology Innovation Leadership Award in goods-to-person robotics. The award issuer highlighted inVia's combination of mobile robots, warehouse optimization software, a robotics operations center and its Picker Wall product.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.frost.com/news/press-releases/invia-robotics-earns-frost-sullivans-2022-north-american-technology-innovation-leadership-award-for-its-highly-differentiated-products-and-robotics-as-a-service-model/",
+    "paragraphs": [
+      "Frost & Sullivan announced on December 6, 2022 that inVia Robotics received its North American Technology Innovation Leadership Award in goods-to-person robotics. The award issuer highlighted inVia's combination of mobile robots, warehouse optimization software, a robotics operations center and its Picker Wall product.",
+      "The award announcement describes the company's robotics-as-a-service model as billing for robot productivity rather than selling or leasing individual machines. No individual customer pricing or contract terms were disclosed.",
+      "The award is a recognition of the business and technology model, not a new deployment, a controlled warehouse performance comparison or evidence of guaranteed cost savings and safety."
+    ],
+    "audio": {
+      "id": "1f8f40f8-3a7a-54de-832e-8d6f46b2a3ae",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f8f40f8-3a7a-54de-832e-8d6f46b2a3ae.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Below the Surface",
+    "key": "impossible-metals-reports-a-shallow-water-rock-collection-trial-2022-12-06",
+    "lang": "en",
+    "title": "Impossible Metals Reports a Shallow-Water Rock Collection Trial",
+    "description": "Impossible Metals announced on December 6, 2022 that its first autonomous underwater vehicle, Eureka 1, completed an initial selective rock-collection trial. The company described the demonstration as a shallow-water proof of concept for its proposed approach to seabed mineral collection.",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://www.publicnow.com/view/BAED802404F7585EAE1AE8198EBD5F6A675CE179",
+    "paragraphs": [
+      "Impossible Metals announced on December 6, 2022 that its first autonomous underwater vehicle, Eureka 1, completed an initial selective rock-collection trial. The company described the demonstration as a shallow-water proof of concept for its proposed approach to seabed mineral collection.",
+      "The company framed selective collection as an alternative to methods that disturb larger areas of the seabed, and targeted readiness for large-scale deployment in 2026. Those were its stated environmental and commercialization objectives, not independently measured outcomes.",
+      "The release does not establish deep-ocean collection performance, regulatory approval, commercial extraction or environmental safety at scale."
+    ],
+    "audio": {
+      "id": "8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "fleet-control",
     "show_name": "Fleet Control",
     "key": "a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06",

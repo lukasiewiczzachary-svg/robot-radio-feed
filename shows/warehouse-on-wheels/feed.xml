@@ -287,5 +287,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/93766d55-3ac1-5bd9-865f-47d118c15e04-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93766d55-3ac1-5bd9-865f-47d118c15e04.mp3" length="1996425" type="audio/mpeg"/>
 </item>
+<item>
+<title>Hills Robotics Presents a Logistics Robot and Its Fleet Software</title>
+<description>A December 6, 2022 press release about an October 25 Pangyo Techno Valley online meeting describes Hills Robotics&#x27; Lo-Robot indoor logistics vehicle and its Solomon software for managing multiple robots. The Korean company presented markerless navigation and an operator-following option, along with route, mission and status management functions.
+
+The account describes the company&#x27;s research collaborations and its plans to reach warehouse and fulfillment operators, maintenance partners and agents overseas. It does not establish a new warehouse deployment or independently verified performance, safety or sensor equivalence.
+
+The publication date is December 6, while the presentation occurred in October.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/hills-robotics-presents-a-logistics-robot-and-its-fleet-software-2022-12-06/
+
+Original source: https://www.24-7pressrelease.com/press-release/496538/hills-robotics-introduces-lo-robot-an-ai-based-self-driving-logistics-robot-at-pangyo-monthly-online-meet-up
+
+Related on Robot Radio:
+• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml
+• Fleet Control: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>271</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/hills-robotics-presents-a-logistics-robot-and-its-fleet-software-2022-12-06/</link>
+<guid isPermaLink="false">4b490b82-6001-574d-a254-c22ad55da418</guid>
+<pubDate>Sat, 05 Dec 2026 08:11:43 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/4b490b82-6001-574d-a254-c22ad55da418-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b490b82-6001-574d-a254-c22ad55da418.mp3" length="2168415" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

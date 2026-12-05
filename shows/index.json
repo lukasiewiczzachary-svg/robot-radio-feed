@@ -387,6 +387,18 @@
    "feed": "shows/below-the-surface/feed.xml",
    "items": [
     {
+     "audio": "audio/8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410.mp3",
+     "audio_bytes": 2129545,
+     "audio_sha256": "1c35fa16ab68127cf9aa0424b44018049de6a38886fbd64d59ee311b54fc91bf",
+     "event_id": "below-the-surface-impossible-metals-reports-a-shallow-water-rock-collection-trial-2022-12-06",
+     "guid": "8de185fc-1ed5-5fa3-ab7c-c5c55d0cc410",
+     "locale": "en-us",
+     "source_ids": [
+      "0b34176d883b5bcc6ad56575e8021257c78b2f9f302b0d0a6154e86983fe38ee"
+     ],
+     "source_url": "https://www.publicnow.com/view/BAED802404F7585EAE1AE8198EBD5F6A675CE179"
+    },
+    {
      "audio": "audio/f47f3779-6402-e78a-b4af-a1d9f3d8bd7f.mp3",
      "audio_bytes": 3022723,
      "audio_sha256": "f47f37796402e78ab4afa1d9f3d8bd7f99291ce42b9c595a60ae702d349bf316",
@@ -2577,6 +2589,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/1f8f40f8-3a7a-54de-832e-8d6f46b2a3ae.mp3",
+     "audio_bytes": 2122439,
+     "audio_sha256": "bfd254cdcd887d8f20e792cf692e3737834b27d9e36a5f87db5439b36c878747",
+     "event_id": "robotics-capital-invias-productivity-based-robotics-service-wins-an-industry-award-2022-12-06",
+     "guid": "1f8f40f8-3a7a-54de-832e-8d6f46b2a3ae",
+     "locale": "en-us",
+     "source_ids": [
+      "3a8cfa5eb1e5ea8e5b76b7d6efb86563896bea8516257149039e1c8cd2db4466"
+     ],
+     "source_url": "https://www.frost.com/news/press-releases/invia-robotics-earns-frost-sullivans-2022-north-american-technology-innovation-leadership-award-for-its-highly-differentiated-products-and-robotics-as-a-service-model/"
+    },
+    {
      "audio": "audio/1ab72ac6-76bf-5fb8-b8e7-8d1e97e58d56.mp3",
      "audio_bytes": 2671011,
      "audio_sha256": "ec9e945c566cd1c81747ec1dad29fd553b186c19708c4f15c26f34b9ecae8f37",
@@ -4579,6 +4603,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/4b490b82-6001-574d-a254-c22ad55da418.mp3",
+     "audio_bytes": 2168415,
+     "audio_sha256": "11df3905c45af898574b726842760fc6ae95d4aa5ed4b1bd817bc294f6384751",
+     "event_id": "warehouse-on-wheels-hills-robotics-presents-a-logistics-robot-and-its-fleet-software-2022-12-06",
+     "guid": "4b490b82-6001-574d-a254-c22ad55da418",
+     "locale": "en-us",
+     "source_ids": [
+      "f87ab460fdd43b75721cd356bc7379c4be071d8113134a856c855d37cee243ca"
+     ],
+     "source_url": "https://www.24-7pressrelease.com/press-release/496538/hills-robotics-introduces-lo-robot-an-ai-based-self-driving-logistics-robot-at-pangyo-monthly-online-meet-up"
+    },
     {
      "audio": "audio/93766d55-3ac1-5bd9-865f-47d118c15e04.mp3",
      "audio_bytes": 1996425,
