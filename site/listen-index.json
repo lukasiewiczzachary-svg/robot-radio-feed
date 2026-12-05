@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "KIDZ AI Reports $1.9 Million in Financing for Educational Robotics Plans",
+    "description": "KIDZ AI announced $1.9 million in gross financing and a dedicated subsidiary, Classover Robix, for its educational robotics business. Its September 17 SEC filing records the closing and note principal amount.",
+    "date": "2026-12-05T21:04:15.566Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30be1c40-819d-511b-8cf1-82c309922c08.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 269,
+    "guid": "30be1c40-819d-511b-8cf1-82c309922c08"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Robopoet Selects AWS as Its Companion Hardware Business Expands",
+    "description": "AWS announced that Robopoet selected its services to support Fuzozo, an AI companion product, and planned international expansion. The vendor reports nearly 400,000 units sold since the June 2025 launch.",
+    "date": "2026-12-05T21:04:15.566Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fca7151e-cd0d-51c8-b1b7-06024ff09a35.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 270,
+    "guid": "fca7151e-cd0d-51c8-b1b7-06024ff09a35"
+  },
+  {
+    "lang": "en",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "title": "Eskaton and UC Davis Begin Companion Robot Study in Memory Care",
+    "description": "Eskaton and UC Davis announced a companion robot pilot alongside a longer-term observational nursing study. The project concerns Abi, a social companion robot developed by Andromeda Robotics, and the ways people experience companion technology in care.",
+    "date": "2026-12-05T21:04:15.566Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/34c15d94-2d52-5a65-85f5-6a16665968ab.mp3",
+    "feed": "/robot-radio-feed/shows/care-at-home/feed.xml",
+    "duration": 268,
+    "guid": "34c15d94-2d52-5a65-85f5-6a16665968ab"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Norbert Health Announces $14 Million Series A for Healthcare Robotics",
+    "description": "Norbert Health announced a $14 million Series A focused on work in robotic nursing assistance. The funding announcement records a business milestone, distinct from product performance, clinical validation, regulatory authorization, or deployment at scale.",
+    "date": "2026-12-05T21:04:15.566Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ba1795e5-4afd-5f9f-a238-22a93fa8388a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 257,
+    "guid": "ba1795e5-4afd-5f9f-a238-22a93fa8388a"
+  },
+  {
+    "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "Review Finds Safety and Reliability Information Gaps in Visual Assistive Tools",
+    "description": "Anna Gelencsér-Horváth and Kristóf Karacs reviewed visual navigation assistance in Biomedical Engineering Letters. Their comparison of four commercial systems identifies shortcomings in the prioritization of safety and communication of reliability.",
+    "date": "2026-12-05T21:04:15.566Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c856c41-9d5f-5bfe-90a5-0227aac9633b.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 295,
+    "guid": "3c856c41-9d5f-5bfe-90a5-0227aac9633b"
+  },
+  {
+    "lang": "en",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "title": "Embraer Announces Brazilian Certification for Automatic Takeoff",

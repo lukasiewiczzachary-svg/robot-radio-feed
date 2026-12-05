@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "kidz-ai-reports-1-9-million-in-financing-for-educational-robotics-plans-2026-09-18",
+    "lang": "en",
+    "title": "KIDZ AI Reports $1.9 Million in Financing for Educational Robotics Plans",
+    "description": "KIDZ AI announced $1.9 million in gross financing and a dedicated subsidiary, Classover Robix, for its educational robotics business. Its September 17 SEC filing records the closing and note principal amount.",
+    "original": "2026-09-18",
+    "published": "2026-09-18",
+    "source": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/kidz-ai-secures-new-financing-to-advance-kidzbot-physical-ai-robotics-e-1223532",
+    "paragraphs": [
+      "KIDZ AI announced $1.9 million in gross financing and a dedicated subsidiary, Classover Robix, for its educational robotics business. Its September 17 SEC filing records the closing and note principal amount.",
+      "The reported transaction is distinct from the maximum size of its prior facility, future adoption, educational outcomes or company valuation."
+    ],
+    "audio": {
+      "id": "30be1c40-819d-511b-8cf1-82c309922c08",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30be1c40-819d-511b-8cf1-82c309922c08.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "robopoet-selects-aws-as-its-companion-hardware-business-expands-2026-11-30",
+    "lang": "en",
+    "title": "Robopoet Selects AWS as Its Companion Hardware Business Expands",
+    "description": "AWS announced that Robopoet selected its services to support Fuzozo, an AI companion product, and planned international expansion. The vendor reports nearly 400,000 units sold since the June 2025 launch.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://press.aboutamazon.com/aws/2026/11/%E2%80%8BRobopoet-Uses-AWS-to-Power-AI-Companion-Fuzozo-and-Accelerate-Global-Expansion",
+    "paragraphs": [
+      "AWS announced that Robopoet selected its services to support Fuzozo, an AI companion product, and planned international expansion. The vendor reports nearly 400,000 units sold since the June 2025 launch.",
+      "This is a business relationship and issuer-reported sales figure, not audited revenue, independently measured customer outcomes, or a completed expansion into all proposed markets."
+    ],
+    "audio": {
+      "id": "fca7151e-cd0d-51c8-b1b7-06024ff09a35",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fca7151e-cd0d-51c8-b1b7-06024ff09a35.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "eskaton-and-uc-davis-begin-companion-robot-study-in-memory-care-2026-05-28",
+    "lang": "en",
+    "title": "Eskaton and UC Davis Begin Companion Robot Study in Memory Care",
+    "description": "Eskaton and UC Davis announced a companion robot pilot alongside a longer-term observational nursing study. The project concerns Abi, a social companion robot developed by Andromeda Robotics, and the ways people experience companion technology in care.",
+    "original": "2026-05-28",
+    "published": "2026-05-28",
+    "source": "https://discover.eskaton.org/blog/eskaton-introduces-companion-robot-pilot-at-eskaton-village-carmichael-in-partnership-with-uc-davis-school-of-nursing/",
+    "paragraphs": [
+      "Eskaton and UC Davis announced a companion robot pilot alongside a longer-term observational nursing study. The project concerns Abi, a social companion robot developed by Andromeda Robotics, and the ways people experience companion technology in care.",
+      "The announcements describe the start of research, not proof of therapeutic effectiveness, clinical outcomes, or a replacement for care professionals."
+    ],
+    "audio": {
+      "id": "34c15d94-2d52-5a65-85f5-6a16665968ab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/34c15d94-2d52-5a65-85f5-6a16665968ab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "norbert-health-announces-14-million-series-a-for-healthcare-robotics-2026-09-01",
+    "lang": "en",
+    "title": "Norbert Health Announces $14 Million Series A for Healthcare Robotics",
+    "description": "Norbert Health announced a $14 million Series A focused on work in robotic nursing assistance. The funding announcement records a business milestone, distinct from product performance, clinical validation, regulatory authorization, or deployment at scale.",
+    "original": "2026-09-01",
+    "published": "2026-09-01",
+    "source": "https://www.prnewswire.com/news-releases/norbert-health-raises-14-million-series-a-to-power-autonomous-robotic-nursing-assistants-302865486.html",
+    "paragraphs": [
+      "Norbert Health announced a $14 million Series A focused on work in robotic nursing assistance. The funding announcement records a business milestone, distinct from product performance, clinical validation, regulatory authorization, or deployment at scale.",
+      "The company describes its intended use of financing in the context of healthcare robotics; this is not evidence of the projected outcomes."
+    ],
+    "audio": {
+      "id": "ba1795e5-4afd-5f9f-a238-22a93fa8388a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ba1795e5-4afd-5f9f-a238-22a93fa8388a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "review-finds-safety-and-reliability-information-gaps-in-visual-assistive-tools-2026-12-04",
+    "lang": "en",
+    "title": "Review Finds Safety and Reliability Information Gaps in Visual Assistive Tools",
+    "description": "Anna Gelencsér-Horváth and Kristóf Karacs reviewed visual navigation assistance in Biomedical Engineering Letters. Their comparison of four commercial systems identifies shortcomings in the prioritization of safety and communication of reliability.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://link.springer.com/article/10.1007/s13534-026-00632-6",
+    "paragraphs": [
+      "Anna Gelencsér-Horváth and Kristóf Karacs reviewed visual navigation assistance in Biomedical Engineering Letters. Their comparison of four commercial systems identifies shortcomings in the prioritization of safety and communication of reliability.",
+      "The review frames the user and device as a combined system, emphasizing the person's role in interpreting information and deciding what action to take. It offers a perspective on evaluating interfaces, not demonstrated clinical outcomes or a recommendation of a particular device."
+    ],
+    "audio": {
+      "id": "3c856c41-9d5f-5bfe-90a5-0227aac9633b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c856c41-9d5f-5bfe-90a5-0227aac9633b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "norbert-health-reports-fda-clearance-for-its-sensing-device-not-its-robot-2026-12-01",
