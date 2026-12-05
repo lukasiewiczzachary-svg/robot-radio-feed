@@ -1838,6 +1838,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/8387f171-539b-5d0d-8c7b-7ccb74324b33.mp3",
+     "audio_bytes": 2218779,
+     "audio_sha256": "109c4aed2510410da7b80bcefcbdadea5d4aebf8fcc8e3033db1b3891e8b1298",
+     "event_id": "pick-pack-sort-righthand-robotics-wins-a-readers-choice-award-for-piece-picking-2023-12-11",
+     "guid": "8387f171-539b-5d0d-8c7b-7ccb74324b33",
+     "locale": "en-us",
+     "source_ids": [
+      "a203a06c7524e0ae60f08c0012479eb5bdbfada041e4ac3371be2253f350cd08"
+     ],
+     "source_url": "https://righthandrobotics.com/the-latest/rightpick-3-system-wins-2023-products-for-robotics-piece-picking"
+    },
+    {
      "audio": "audio/d7ce1672-89fb-5220-ad24-eeac46774a51.mp3",
      "audio_bytes": 2345003,
      "audio_sha256": "5741d69e11aca3e8093a6ca55744390323b284f107c87783a95e42e7e859208c",
@@ -2865,6 +2877,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/9f099350-895b-5808-99ce-18e6fc8c096d.mp3",
+     "audio_bytes": 2269352,
+     "audio_sha256": "6d64f11f7af967be6eeb0950aebec79ca3411b6e560c981477f39c8d813a5cf4",
+     "event_id": "robotics-capital-mitsubishi-electrics-fund-invests-in-formic-technologies-2024-10-22",
+     "guid": "9f099350-895b-5808-99ce-18e6fc8c096d",
+     "locale": "en-us",
+     "source_ids": [
+      "4004d40a51d3fd7a0d502d29a6abcfdf3949f402bef66143e87910c1c039c995"
+     ],
+     "source_url": "https://us.mitsubishielectric.com/global/common/pdf/global-news/pr/2024/241022-a_3742_en_g.pdf"
+    },
+    {
      "audio": "audio/353b42ae-8510-5a89-8587-654de757e16a.mp3",
      "audio_bytes": 2250753,
      "audio_sha256": "1f259ff72296a1d23af96cfd6b0a48abf9e19e9e0738107dea1b7ac38c4911a8",
@@ -3110,6 +3134,18 @@
   "robotics-m-a": {
    "feed": "shows/robotics-m-a/feed.xml",
    "items": [
+    {
+     "audio": "audio/9523cc79-518a-5b2d-a1ae-33e86e0a1af4.mp3",
+     "audio_bytes": 2343749,
+     "audio_sha256": "3a849ef20791447ff8b2accd722a3fb4b903f85c3fca2206a03b37ee82f41d1d",
+     "event_id": "robotics-m-a-electric-sheep-acquires-two-california-landscaping-companies-2023-12-13",
+     "guid": "9523cc79-518a-5b2d-a1ae-33e86e0a1af4",
+     "locale": "en-us",
+     "source_ids": [
+      "691d41a90af5f030b954c1f221c4f20dd94f811ccab06fb8eea82e794e3d4cd1"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2023/12/13/2795613/0/en/AI-Robotics-Company-Electric-Sheep-Acquires-Two-More-Landscaping-Businesses-and-Brings-Tech-Enabled-Private-Equity-Model-to-Outdoor-Services-Industry.html"
+    },
     {
      "audio": "audio/13e9a33e-bc81-2680-5cb3-6130c0b2dadc.mp3",
      "audio_bytes": 2196836,
@@ -3794,6 +3830,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/1b9915cf-fc30-5c79-8aca-1e07d9b4bf6b.mp3",
+     "audio_bytes": 2238214,
+     "audio_sha256": "168a0c05732b44a3740a812b9c4f9a34b707fff5ebdda9f02fd169dc89e5572f",
+     "event_id": "the-human-shift-ontario-tech-welcomes-417-students-to-its-engineering-robotics-competition-2024-12-09",
+     "guid": "1b9915cf-fc30-5c79-8aca-1e07d9b4bf6b",
+     "locale": "en-us",
+     "source_ids": [
+      "8c1aeb3e84717a2e7b8b6ab93a273b525a1f7ac37adedccbd8cd70aff461910e"
+     ],
+     "source_url": "https://news.ontariotechu.ca/archives/2024/12/ontario-tech-hosts-17th-annual-engineering-robotics-competition.php"
+    },
     {
      "audio": "audio/99db23a4-3d5c-55fe-9b5f-5abc254fefc7.mp3",
      "audio_bytes": 2277711,
@@ -5780,6 +5828,24 @@
       "7a19e76401c9be5bd3ee506478734775a727d6d36b0a83fc1542a94f7c7d4c21"
      ],
      "source_url": "https://news.cornell.edu/stories/2022/12/students-design-robot-collect-microplastics-beaches"
+    }
+   ]
+  },
+  "food-service-robotics": {
+   "feed": "shows/food-service-robotics/feed.xml",
+   "title": "Food Service Robotics",
+   "items": [
+    {
+     "audio": "audio/0eb09950-3194-5e6b-80df-241583aab573.mp3",
+     "audio_bytes": 2273740,
+     "audio_sha256": "9537740ca0433804134ce5503c974bf235915aceb08c60ab079cba822dc2fd91",
+     "event_id": "food-service-robotics-fiu-brings-a-robotic-kitchen-to-campus-dining-2024-09-06",
+     "guid": "0eb09950-3194-5e6b-80df-241583aab573",
+     "locale": "en-us",
+     "source_ids": [
+      "f27d77d08ed2d6ed76ce0b277e5a983992b0e59c3bf3aa75278d3bc59fbf508c"
+     ],
+     "source_url": "https://news.fiu.edu/2024/welcome-to-the-future-robot-chef-whips-up-tasty-meals-at-fiu"
     }
    ]
   }

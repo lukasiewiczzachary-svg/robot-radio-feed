@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "fiu-brings-a-robotic-kitchen-to-campus-dining-2024-09-06",
+    "lang": "en",
+    "title": "FIU Brings a Robotic Kitchen to Campus Dining",
+    "description": "Florida International University reported on Beastro, a robotic kitchen made by Kitchen Robotics and introduced earlier in 2024 in cooperation with Panther Dining, operated by Chartwells Higher Education. The university described the installation at the 8th Street Campus Kitchen as its first use of this type of robotic kitchen in a university setting nationally.",
+    "original": "2024-09-06",
+    "published": "2024-09-06",
+    "source": "https://news.fiu.edu/2024/welcome-to-the-future-robot-chef-whips-up-tasty-meals-at-fiu",
+    "paragraphs": [
+      "Florida International University reported on Beastro, a robotic kitchen made by Kitchen Robotics and introduced earlier in 2024 in cooperation with Panther Dining, operated by Chartwells Higher Education. The university described the installation at the 8th Street Campus Kitchen as its first use of this type of robotic kitchen in a university setting nationally.",
+      "The university said diners could select dishes and customize ingredients through a kiosk and described the equipment as preparing multiple meals simultaneously. Its report gives meal preparation and serving-capacity claims, not independently measured results across different dining environments.",
+      "The milestone is the introduction of a robotic kitchen into campus food service. This independent Robot Radio show follows robotic technologies used in food preparation, serving and hospitality, with attention to the work of the people operating those services."
+    ],
+    "audio": {
+      "id": "0eb09950-3194-5e6b-80df-241583aab573",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0eb09950-3194-5e6b-80df-241583aab573.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "mitsubishi-electrics-fund-invests-in-formic-technologies-2024-10-22",
+    "lang": "en",
+    "title": "Mitsubishi Electric’s Fund Invests in Formic Technologies",
+    "description": "Mitsubishi Electric announced that its ME Innovation Fund had invested in Formic Technologies, a U.S. industrial automation provider offering robot deployment and maintenance through a subscription-based service. The company said this was the fund's eighth investment.",
+    "original": "2024-10-22",
+    "published": "2024-10-22",
+    "source": "https://us.mitsubishielectric.com/global/common/pdf/global-news/pr/2024/241022-a_3742_en_g.pdf",
+    "paragraphs": [
+      "Mitsubishi Electric announced that its ME Innovation Fund had invested in Formic Technologies, a U.S. industrial automation provider offering robot deployment and maintenance through a subscription-based service. The company said this was the fund's eighth investment.",
+      "Mitsubishi described the investment as an opportunity to explore more accessible ways of offering automation, particularly for manufacturers that face up-front equipment costs and staffing constraints. Formic provides services for applications including palletizing and packaging.",
+      "The release reports an investment and intended collaboration, not a new customer installation, an amount invested or evidence of cost savings for every manufacturer."
+    ],
+    "audio": {
+      "id": "9f099350-895b-5808-99ce-18e6fc8c096d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f099350-895b-5808-99ce-18e6fc8c096d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "righthand-robotics-wins-a-readers-choice-award-for-piece-picking-2023-12-11",
+    "lang": "en",
+    "title": "RightHand Robotics Wins a Readers’ Choice Award for Piece Picking",
+    "description": "In its release dated December 11, 2023, RightHand Robotics announced that its RightPick 3 system had won the Readers' Choice award for robotic piece picking from Material Handling Product News and MaterialHandling247.com. The company's website index lists the release on December 13; this story uses the original statement's dateline.",
+    "original": "2023-12-11",
+    "published": "2023-12-11",
+    "source": "https://righthandrobotics.com/the-latest/rightpick-3-system-wins-2023-products-for-robotics-piece-picking",
+    "paragraphs": [
+      "In its release dated December 11, 2023, RightHand Robotics announced that its RightPick 3 system had won the Readers' Choice award for robotic piece picking from Material Handling Product News and MaterialHandling247.com. The company's website index lists the release on December 13; this story uses the original statement's dateline.",
+      "The company describes RightPick 3 as a system for selecting and transferring individual items in fulfillment operations, and says readers cast more than 5,500 votes across the awards.",
+      "The recognition reflects a reader-voted industry award rather than a comparative performance test. The release does not provide independent measurements of the system's reliability, picking rates or results across different warehouses."
+    ],
+    "audio": {
+      "id": "8387f171-539b-5d0d-8c7b-7ccb74324b33",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8387f171-539b-5d0d-8c7b-7ccb74324b33.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-m-a",
+    "show_name": "Robotics M&A",
+    "key": "electric-sheep-acquires-two-california-landscaping-companies-2023-12-13",
+    "lang": "en",
+    "title": "Electric Sheep Acquires Two California Landscaping Companies",
+    "description": "San Francisco-based Electric Sheep announced acquisitions of Westar Landscaping and Caliscapes, bringing the number of landscaping businesses it said it had acquired in recent months to four. The company describes a model of acquiring existing outdoor maintenance providers and gradually introducing robotics and software into their operations.",
+    "original": "2023-12-13",
+    "published": "2023-12-13",
+    "source": "https://www.globenewswire.com/news-release/2023/12/13/2795613/0/en/AI-Robotics-Company-Electric-Sheep-Acquires-Two-More-Landscaping-Businesses-and-Brings-Tech-Enabled-Private-Equity-Model-to-Outdoor-Services-Industry.html",
+    "paragraphs": [
+      "San Francisco-based Electric Sheep announced acquisitions of Westar Landscaping and Caliscapes, bringing the number of landscaping businesses it said it had acquired in recent months to four. The company describes a model of acquiring existing outdoor maintenance providers and gradually introducing robotics and software into their operations.",
+      "CEO Nag Murty and COO Jarrett Herold described the California acquisitions as an expansion of the company's approach to outdoor services. The announcement also reported revenue growth since the model began, but did not disclose prices paid for the businesses or audited acquisition results.",
+      "The transactions present a different commercial route for robotics: integrating technology into a service business, rather than only selling equipment to independent operators."
+    ],
+    "audio": {
+      "id": "9523cc79-518a-5b2d-a1ae-33e86e0a1af4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9523cc79-518a-5b2d-a1ae-33e86e0a1af4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "ontario-tech-welcomes-417-students-to-its-engineering-robotics-competition-2024-12-09",
+    "lang": "en",
+    "title": "Ontario Tech Welcomes 417 Students to Its Engineering Robotics Competition",
+    "description": "Ontario Tech University reported that 417 students in grades 7–12, representing 80 teams, attended its 17th annual Engineering Robotics Competition on November 30. The event was organized by the Faculty of Engineering and Applied Science's Engineering Outreach unit.",
+    "original": "2024-12-09",
+    "published": "2024-12-09",
+    "source": "https://news.ontariotechu.ca/archives/2024/12/ontario-tech-hosts-17th-annual-engineering-robotics-competition.php",
+    "paragraphs": [
+      "Ontario Tech University reported that 417 students in grades 7–12, representing 80 teams, attended its 17th annual Engineering Robotics Competition on November 30. The event was organized by the Faculty of Engineering and Applied Science's Engineering Outreach unit.",
+      "Students designed and programmed educational robots and made posters explaining their projects. Team 78 from St. Stephen Secondary School in Bowmanville took first place, and a second team from the same school placed second.",
+      "The event connected younger students with hands-on engineering, with recognition for sportsmanship, design, posters and participation in addition to the competition results. The university's report describes an educational event, not a measure of the students' subsequent careers or commercial robotics performance."
+    ],
+    "audio": {
+      "id": "1b9915cf-fc30-5c79-8aca-1e07d9b4bf6b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1b9915cf-fc30-5c79-8aca-1e07d9b4bf6b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "wandercraft-plans-a-preview-of-its-personal-exoskeleton-2023-12-13",

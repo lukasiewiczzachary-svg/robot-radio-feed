@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Food Service Robotics</title>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml</link>
+<description>Independent Robot Radio coverage of robotics in food preparation, meal service and hospitality. This editorial show is not affiliated with the companies or institutions it covers.</description>
+<language>en-us</language>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/cover.jpg"/>
+<itunes:type>episodic</itunes:type>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+
+
+<item>
+<title>FIU Brings a Robotic Kitchen to Campus Dining</title>
+<description>&lt;p&gt;Florida International University reported on Beastro, a robotic kitchen made by Kitchen Robotics and introduced earlier in 2024 in cooperation with Panther Dining, operated by Chartwells Higher Education. The university described the installation at the 8th Street Campus Kitchen as its first use of this type of robotic kitchen in a university setting nationally.&lt;/p&gt;&lt;p&gt;The university said diners could select dishes and customize ingredients through a kiosk and described the equipment as preparing multiple meals simultaneously. Its report gives meal preparation and serving-capacity claims, not independently measured results across different dining environments.&lt;/p&gt;&lt;p&gt;The milestone is the introduction of a robotic kitchen into campus food service. This independent Robot Radio show follows robotic technologies used in food preparation, serving and hospitality, with attention to the work of the people operating those services.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/food-service-robotics/en/fiu-brings-a-robotic-kitchen-to-campus-dining-2024-09-06/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://news.fiu.edu/2024/welcome-to-the-future-robot-chef-whips-up-tasty-meals-at-fiu&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=food-service-robotics&quot;&gt;Food Service Robotics&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/grocery-store-trial-finds-no-recall-edge-for-robot-sales-pitches-2024-12-05/&quot;&gt;Grocery Store Trial Finds No Recall Edge for Robot Sales Pitches&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>284</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/food-service-robotics/en/fiu-brings-a-robotic-kitchen-to-campus-dining-2024-09-06/</link>
+<guid isPermaLink="false">0eb09950-3194-5e6b-80df-241583aab573</guid>
+<pubDate>Sat, 05 Dec 2026 11:50:55 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/0eb09950-3194-5e6b-80df-241583aab573-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0eb09950-3194-5e6b-80df-241583aab573.mp3" length="2273740" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>
