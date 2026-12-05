@@ -1670,6 +1670,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/49775719-257b-5021-901c-667200040c39.mp3",
+     "audio_bytes": 2173639,
+     "audio_sha256": "3f3304c378d5236e61c54b8113d198c16c8cc4346305f1108a05d2a9c7182a77",
+     "event_id": "pick-pack-sort-geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05",
+     "guid": "49775719-257b-5021-901c-667200040c39",
+     "locale": "en-us",
+     "source_ids": [
+      "b2aeb86f6a8e960dcee9f8274f500831e75c2c7a0d179b37d55329183808109b"
+     ],
+     "source_url": "https://locusrobotics.com/news/geodis-10-million-units-picked/"
+    },
+    {
      "audio": "audio/b8955dd0-d8f4-5294-ba7d-f61d094c717e.mp3",
      "audio_bytes": 2238632,
      "audio_sha256": "8494350ab030fa88b67ce699543143fee4a94f35a2cdb511eb5e065a37cb91cb",
@@ -2493,6 +2505,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/1ab72ac6-76bf-5fb8-b8e7-8d1e97e58d56.mp3",
+     "audio_bytes": 2671011,
+     "audio_sha256": "ec9e945c566cd1c81747ec1dad29fd553b186c19708c4f15c26f34b9ecae8f37",
+     "event_id": "robotics-capital-flexoo-secures-2-4-million-to-develop-robotic-touch-sensing-2026-12-04",
+     "guid": "1ab72ac6-76bf-5fb8-b8e7-8d1e97e58d56",
+     "locale": "en-us",
+     "source_ids": [
+      "36cf771e3cb193948bbb40574382c48aa25023623e4373de723664880ecd19d9"
+     ],
+     "source_url": "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/"
+    },
+    {
+     "audio": "audio/bc9197fa-2a0f-5bd9-9a7e-09571083eb04.mp3",
+     "audio_bytes": 2489825,
+     "audio_sha256": "aa01479885e4c92dbb06168169546fc57c3b4b6b4eb551b73a4fbb826e96a1a8",
+     "event_id": "robotics-capital-changzhou-microintelligence-begins-trading-in-hong-kong-2026-12-04",
+     "guid": "bc9197fa-2a0f-5bd9-9a7e-09571083eb04",
+     "locale": "en-us",
+     "source_ids": [
+      "5810b0623e368cbd6d269d05060d0321fb33bf69b64015e0260a95d5330ed1bf"
+     ],
+     "source_url": "https://prwire.com.au/pr/132800/changzhou-microintelligence-co-ltd-lists-on-the-main-board-of-hong-kong-stock-exchange-today"
+    },
+    {
      "audio": "audio/0566a948-afc4-5cc2-90a4-89d2439035a5.mp3",
      "audio_bytes": 1971974,
      "audio_sha256": "3f50d7fd5bde9c2c19f4409dfed60a1b160730e117e6a67febba0eab1def6b7e",
@@ -3195,6 +3231,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/defc9e53-211d-504e-aee7-f6274202026a.mp3",
+     "audio_bytes": 2508634,
+     "audio_sha256": "01f4bce1634740b36e28fd6be4c41e543633f7c8252286d35c8b4675a83f2b9d",
+     "event_id": "the-human-shift-bowling-green-names-its-mobile-robotics-lab-after-a-1-million-gift-2026-12-04",
+     "guid": "defc9e53-211d-504e-aee7-f6274202026a",
+     "locale": "en-us",
+     "source_ids": [
+      "c06442cb6755693f7ee1547c269443fa03f8111bc68b79510720e1e51a5ae58e"
+     ],
+     "source_url": "https://bgsu.edu/news/2026/12/bgsu-trustees-approve-new-accelerated-degree-recognize-philanthropic-support-for-robotics-and-advance-universitys-mission.html"
+    },
+    {
      "audio": "audio/5373853d-81f8-5211-b196-286e01366eab.mp3",
      "audio_bytes": 2132888,
      "audio_sha256": "f63ebd7b0ab0066e1ab32a0faf8e6654fb04dc230839af7828f9312c135d0cb4",
@@ -3334,6 +3382,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/60a54da3-20e4-5592-86e9-9af83c43a1a0.mp3",
+     "audio_bytes": 2161727,
+     "audio_sha256": "ad38e79acb2dfeb903165c55ba26878e57b5528bee55d40cce2da59b8345cb92",
+     "event_id": "the-manipulation-lab-a-robot-tool-mount-that-could-change-how-it-yields-1989-12-05",
+     "guid": "60a54da3-20e4-5592-86e9-9af83c43a1a0",
+     "locale": "en-us",
+     "source_ids": [
+      "dc84a9d9dfac105e01a9a3fe94c8ffbe9b85777c2b078e19e74452b0d702ec6a"
+     ],
+     "source_url": "https://patents.google.com/patent/US4884941A/en"
+    },
     {
      "audio": "audio/542dbb1b-316d-5095-9375-c561eccc5f95.mp3",
      "audio_bytes": 2009381,

@@ -1,6 +1,119 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "flexoo-secures-2-4-million-to-develop-robotic-touch-sensing-2026-12-04",
+    "lang": "en",
+    "title": "FLEXOO Secures €2.4 Million to Develop Robotic Touch Sensing",
+    "description": "**Robotics Capital · FLEXOO · December 4, 2026**",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/",
+    "paragraphs": [
+      "**Robotics Capital · FLEXOO · December 4, 2026**",
+      "FLEXOO announced approximately €2.4 million in non-dilutive first-stage financing through SPRIND's Next Frontier Robotics Challenge. Its REFLEX project explores tactile sensing and contact information for manipulation. SPRIND lists the German company in its hardware-components track; the program spans four stages, beginning with laboratory development and moving toward evaluation and integration in real-world settings.",
+      "FLEXOO also announced Jan Peters of TU Darmstadt as chief scientist. The company describes potential total financing of up to €7.2 million, contingent on progression through subsequent stages. The announcement does not establish that the full sum has been awarded or that REFLEX has been deployed broadly."
+    ],
+    "audio": {
+      "id": "1ab72ac6-76bf-5fb8-b8e7-8d1e97e58d56",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1ab72ac6-76bf-5fb8-b8e7-8d1e97e58d56.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "changzhou-microintelligence-begins-trading-in-hong-kong-2026-12-04",
+    "lang": "en",
+    "title": "Changzhou Microintelligence Begins Trading in Hong Kong",
+    "description": "December 4, 2026 | Robotics Capital",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://prwire.com.au/pr/132800/changzhou-microintelligence-co-ltd-lists-on-the-main-board-of-hong-kong-stock-exchange-today",
+    "paragraphs": [
+      "December 4, 2026 | Robotics Capital",
+      "Changzhou Microintelligence began trading its H shares on the Hong Kong Stock Exchange Main Board, under stock code 03275. The dated issuer announcement and the exchange's listing roster both confirm the December 4 first-trading milestone, distinct from the previously published offering terms.",
+      "The company reported approximately HK$449.9 million in gross global offering proceeds and HK$387.9 million net. Founded in 2018, it describes its business as industrial robotics, AI-enabled manufacturing equipment and modular products. The issuer says it intends to use the proceeds for research and development, overseas sales and service, possible strategic investments and acquisitions, production capacity and general corporate purposes. These are future plans, not completed expansions, verified new robot deployments, or evidence of performance. This report describes the listing, not an investment recommendation.",
+      "[Issuer announcement via ACN Newswire](https://prwire.com.au/pr/132800/changzhou-microintelligence-co-ltd-lists-on-the-main-board-of-hong-kong-stock-exchange-today) | [HKEX new listings](https://www.hkex.com.hk/services/trading/securities/trading-news/newly-listed-securities?sc_lang=en)."
+    ],
+    "audio": {
+      "id": "bc9197fa-2a0f-5bd9-9a7e-09571083eb04",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bc9197fa-2a0f-5bd9-9a7e-09571083eb04.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "bowling-green-names-its-mobile-robotics-lab-after-a-1-million-gift-2026-12-04",
+    "lang": "en",
+    "title": "Bowling Green Names Its Mobile Robotics Lab After a $1 Million Gift",
+    "description": "December 4, 2026 | The Human Shift",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://bgsu.edu/news/2026/12/bgsu-trustees-approve-new-accelerated-degree-recognize-philanthropic-support-for-robotics-and-advance-universitys-mission.html",
+    "paragraphs": [
+      "December 4, 2026 | The Human Shift",
+      "Bowling Green State University recognized Everett and Rebecca Gallagher by naming its Mobile Robotics Lab in their honor at the December 4 trustees meeting. The university reports a $1 million gift, the first seven-figure philanthropic contribution to the renovated Engineering and Innovation Center, which opened for classes in January and added seven specialized laboratories.",
+      "A companion university report describes the robotics lab's stationary and mobile equipment and the continued need to maintain and upgrade technology used in engineering education. Dean Wael Mokhtar discussed why hands-on access to emerging equipment matters to students. Everett Gallagher, a 1983 graduate, joined the Board of Trustees in 2026. The December milestone is the naming and recognition, not a newly announced robot purchase, the center's opening date, or measured student outcomes.",
+      "[University trustees report](https://bgsu.edu/news/2026/12/bgsu-trustees-approve-new-accelerated-degree-recognize-philanthropic-support-for-robotics-and-advance-universitys-mission.html) | [Companion gift announcement](https://www.bgsu.edu/news/2026/12/BGSU-alumnus-and-wife-donate-1M-to-advance-robotics-engineering-education.html)."
+    ],
+    "audio": {
+      "id": "defc9e53-211d-504e-aee7-f6274202026a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/defc9e53-211d-504e-aee7-f6274202026a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05",
+    "lang": "en",
+    "title": "GEODIS Logs Ten Million Robot-Assisted Picks at One Warehouse",
+    "description": "GEODIS and Locus Robotics said on December 5, 2024 that GEODIS’s distribution center in Carlisle, Pennsylvania, had surpassed 10 million items picked with help from Locus’s warehouse robots. The 575,000-square-foot building fills orders in the Midwest and eastern United States for an unnamed consumer electronics client.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://locusrobotics.com/news/geodis-10-million-units-picked/",
+    "paragraphs": [
+      "GEODIS and Locus Robotics said on December 5, 2024 that GEODIS’s distribution center in Carlisle, Pennsylvania, had surpassed 10 million items picked with help from Locus’s warehouse robots. The 575,000-square-foot building fills orders in the Midwest and eastern United States for an unnamed consumer electronics client.",
+      "The pick tally counts units, not completed orders or the number of times a device lifted a product from a shelf. Locus makes autonomous mobile robots used to move goods during warehouse workflows. The companies did not report the number of robots at Carlisle, the dates covered by the count, a manual baseline, or injury rates. The announcement therefore doesn’t establish picking speed, staffing savings, or measured safety outcomes.",
+      "The partners also reported more than 100 million units picked worldwide since the collaboration began in 2018. A separate agreement signed in 2022 covered deployment of 1,000 robots across GEODIS’s worldwide facilities. That figure is the scope of the agreement, not Carlisle’s fleet or a count of robots operating today.",
+      "Original report: [Locus Robotics, December 5, 2024](https://locusrobotics.com/news/geodis-10-million-units-picked/). The [GEODIS announcement](https://geodis.com/us-en/newsroom/locus-robotics-and-geodis-achieve-major-milestone-10-million-units-picked-us-distribution) confirms the date, location and milestone."
+    ],
+    "audio": {
+      "id": "49775719-257b-5021-901c-667200040c39",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49775719-257b-5021-901c-667200040c39.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-robot-tool-mount-that-could-change-how-it-yields-1989-12-05",
+    "lang": "en",
+    "title": "A Robot Tool Mount That Could Change How It Yields",
+    "description": "**The Manipulation Lab · December 5, 1989**",
+    "original": "1989-12-05",
+    "published": "1989-12-05",
+    "source": "https://patents.google.com/patent/US4884941A/en",
+    "paragraphs": [
+      "**The Manipulation Lab · December 5, 1989**",
+      "Homayoon Kazerooni’s U.S. Patent 4884941, assigned to the Regents of the University of Minnesota, describes an electronically adjustable link between a robot arm and its tool. Two motors move a small planar linkage; a sensor reads forces at the tool, and the motors provide motion feedback. The patent uses grinding burrs off a metal edge to explain why a tool might need to hold a path in one direction while yielding to unwanted loads. The grant describes a mechanism and its intended behavior, not a production rollout or proof of lower scrap.",
+      "[Original U.S. patent](https://patents.google.com/patent/US4884941A/en)"
+    ],
+    "audio": {
+      "id": "60a54da3-20e4-5592-86e9-9af83c43a1a0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/60a54da3-20e4-5592-86e9-9af83c43a1a0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "a-mushroom-picker-bent-to-the-cap-but-held-firm-for-the-twist-1995-12-05",

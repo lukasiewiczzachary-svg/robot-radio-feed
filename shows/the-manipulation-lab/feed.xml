@@ -283,5 +283,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/542dbb1b-316d-5095-9375-c561eccc5f95-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/542dbb1b-316d-5095-9375-c561eccc5f95.mp3" length="2009381" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Tool Mount That Could Change How It Yields</title>
+<description>**The Manipulation Lab · December 5, 1989**
+
+Homayoon Kazerooni’s U.S. Patent 4884941, assigned to the Regents of the University of Minnesota, describes an electronically adjustable link between a robot arm and its tool. Two motors move a small planar linkage; a sensor reads forces at the tool, and the motors provide motion feedback. The patent uses grinding burrs off a metal edge to explain why a tool might need to hold a path in one direction while yielding to unwanted loads. The grant describes a mechanism and its intended behavior, not a production rollout or proof of lower scrap.
+
+[Original U.S. patent](https://patents.google.com/patent/US4884941A/en)
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-tool-mount-that-could-change-how-it-yields-1989-12-05/
+
+Original source: https://patents.google.com/patent/US4884941A/en
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
+• A Robot Fits an Aircraft Wall Panel by Seeing and Feeling: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>270</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-tool-mount-that-could-change-how-it-yields-1989-12-05/</link>
+<guid isPermaLink="false">60a54da3-20e4-5592-86e9-9af83c43a1a0</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:05 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/60a54da3-20e4-5592-86e9-9af83c43a1a0-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/60a54da3-20e4-5592-86e9-9af83c43a1a0.mp3" length="2161727" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

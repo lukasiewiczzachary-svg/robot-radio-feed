@@ -509,5 +509,32 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/b8955dd0-d8f4-5294-ba7d-f61d094c717e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b8955dd0-d8f4-5294-ba7d-f61d094c717e.mp3" length="2238632" type="audio/mpeg"/>
 </item>
+<item>
+<title>GEODIS Logs Ten Million Robot-Assisted Picks at One Warehouse</title>
+<description>GEODIS and Locus Robotics said on December 5, 2024 that GEODIS’s distribution center in Carlisle, Pennsylvania, had surpassed 10 million items picked with help from Locus’s warehouse robots. The 575,000-square-foot building fills orders in the Midwest and eastern United States for an unnamed consumer electronics client.
+
+The pick tally counts units, not completed orders or the number of times a device lifted a product from a shelf. Locus makes autonomous mobile robots used to move goods during warehouse workflows. The companies did not report the number of robots at Carlisle, the dates covered by the count, a manual baseline, or injury rates. The announcement therefore doesn’t establish picking speed, staffing savings, or measured safety outcomes.
+
+The partners also reported more than 100 million units picked worldwide since the collaboration began in 2018. A separate agreement signed in 2022 covered deployment of 1,000 robots across GEODIS’s worldwide facilities. That figure is the scope of the agreement, not Carlisle’s fleet or a count of robots operating today.
+
+Original report: [Locus Robotics, December 5, 2024](https://locusrobotics.com/news/geodis-10-million-units-picked/). The [GEODIS announcement](https://geodis.com/us-en/newsroom/locus-robotics-and-geodis-achieve-major-milestone-10-million-units-picked-us-distribution) confirms the date, location and milestone.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05/
+
+Original source: https://locusrobotics.com/news/geodis-10-million-units-picked/
+
+Related on Robot Radio:
+• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml
+• Swisslog’s Warehouse Robot Picks Items. A Worker Finishes the Order.: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/swisslogs-warehouse-robot-picks-items-a-worker-finishes-the-order-2022-12-05/
+• What Locus Raised to Scale: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/what-locus-raised-to-scale-2022-11-29/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05/</link>
+<guid isPermaLink="false">49775719-257b-5021-901c-667200040c39</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:05 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/49775719-257b-5021-901c-667200040c39-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49775719-257b-5021-901c-667200040c39.mp3" length="2173639" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
