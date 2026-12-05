@@ -2985,6 +2985,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/d744cd7c-65c1-54ef-b08f-751643c0b36a.mp3",
+     "audio_bytes": 2268516,
+     "audio_sha256": "f2228cab157362a6a5b39ebd1af672b5ac94bbdfb8049a8175a6f4a924ac0f9a",
+     "event_id": "robotics-capital-agile-robots-closes-a-500-million-series-f-to-expand-its-business-2026-11-12",
+     "guid": "d744cd7c-65c1-54ef-b08f-751643c0b36a",
+     "locale": "en-us",
+     "source_ids": [
+      "7b35e11e28d63892cd50ca5d293de717aa535a7c0c6bc7b07e56c14d02476c10"
+     ],
+     "source_url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+    },
+    {
      "audio": "audio/94a0a52c-c7f4-57e7-8deb-fd2c71eb9889.mp3",
      "audio_bytes": 2169251,
      "audio_sha256": "a1985958239353c12fc957ce731dd3ae00b5ea28ac61a7254428f6907e43b9a9",
@@ -4022,6 +4034,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f33d3302-3660-5232-9cd6-369c4099d842.mp3",
+     "audio_bytes": 2416683,
+     "audio_sha256": "d4e3c837a03010056ab3114b2f1411a98151e687cc8a9b7fc51c8519406c5f82",
+     "event_id": "the-human-shift-noaa-brings-ocean-robotics-into-a-professional-development-workshop-for-teachers-2026-08-21",
+     "guid": "f33d3302-3660-5232-9cd6-369c4099d842",
+     "locale": "en-us",
+     "source_ids": [
+      "ed3b3a5ed5608500546ea7c225361fb1e83ebdfade57bdb5855f506f38682df1"
+     ],
+     "source_url": "https://oceanexplorer.noaa.gov/news/blue-technology-education-workshop/"
+    },
+    {
+     "audio": "audio/6234ea8e-ace4-51df-b65a-e359671ac86b.mp3",
+     "audio_bytes": 2278129,
+     "audio_sha256": "46c246c7fae93264285a5c3f4c7fef1c663d010733eb116f3552d5900e51ff60",
+     "event_id": "the-human-shift-a-students-guide-dog-inspired-robotics-project-opens-a-path-to-university-2024-08-06",
+     "guid": "6234ea8e-ace4-51df-b65a-e359671ac86b",
+     "locale": "en-us",
+     "source_ids": [
+      "bdb3941c2747ab78a6b1ef2950fbc41ef0436db5652befc645a08f3a8aa95719"
+     ],
+     "source_url": "https://blogs.nvidia.com/blog/selin-ornek-robot-guide-dogs/"
+    },
     {
      "audio": "audio/26c6b20e-88bf-542e-8739-dab321cb691f.mp3",
      "audio_bytes": 2284189,
