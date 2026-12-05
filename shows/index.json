@@ -4431,6 +4431,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/c92ebe7e-e9ef-5ff6-b7f5-afa53361b1b9.mp3",
+     "audio_bytes": 2241558,
+     "audio_sha256": "7c7cf8ffe938181d35ce0bbecc9b272b73d577bb16a9e50d32223227f934b9d8",
+     "event_id": "the-human-shift-carnegie-mellon-researchers-join-the-founding-board-of-science-robotics-2016-12-06",
+     "guid": "c92ebe7e-e9ef-5ff6-b7f5-afa53361b1b9",
+     "locale": "en-us",
+     "source_ids": [
+      "40285b8e4e88f14163d4dae0c9634db52de9c75240c1b19081bfb180de37f76b"
+     ],
+     "source_url": "https://www.cs.cmu.edu/news/2016/choset-veloso-help-launch-science-robotics"
+    },
+    {
      "audio": "audio/4a448507-ad3b-5972-9cff-7ef971481f2f.mp3",
      "audio_bytes": 2415220,
      "audio_sha256": "e84b27b325e9d51f421462a1fc49a86f00cc6fd3d36b6381c1fb623e14eca56e",

@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "carnegie-mellon-researchers-join-the-founding-board-of-science-robotics-2016-12-06",
+    "lang": "en",
+    "title": "Carnegie Mellon Researchers Join the Founding Board of Science Robotics",
+    "description": "Carnegie Mellon University reports that robotics professor Howie Choset and machine learning department head Manuela Veloso are two of the eight founding editorial board members of Science Robotics. The new journal, part of the Science family, published its inaugural issue on December 6. The university identifies a review article by Matt Travers and Choset among the inaugural contributions.",
+    "original": "2016-12-06",
+    "published": "2016-12-06",
+    "source": "https://www.cs.cmu.edu/news/2016/choset-veloso-help-launch-science-robotics",
+    "paragraphs": [
+      "Carnegie Mellon University reports that robotics professor Howie Choset and machine learning department head Manuela Veloso are two of the eight founding editorial board members of Science Robotics. The new journal, part of the Science family, published its inaugural issue on December 6. The university identifies a review article by Matt Travers and Choset among the inaugural contributions.",
+      "The launch creates a dedicated scholarly outlet with a scope spanning fundamental work, new developments, and applications. The board appointments and publication are the verified milestones; neither establishes any particular robot's readiness, safety or future adoption."
+    ],
+    "audio": {
+      "id": "c92ebe7e-e9ef-5ff6-b7f5-afa53361b1b9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c92ebe7e-e9ef-5ff6-b7f5-afa53361b1b9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "neapolis-university-and-robotics-lab-place-third-at-robotex-international-2019-12-06",
     "lang": "en",
     "title": "Neapolis University and Robotics Lab Place Third at Robotex International",
