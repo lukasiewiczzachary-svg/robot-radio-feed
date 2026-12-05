@@ -1,6 +1,72 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "a-remotely-steerable-catheter-idea-wins-recognition-at-an-inventors-competition-2018-12-06",
+    "lang": "en",
+    "title": "A Remotely Steerable Catheter Idea Wins Recognition at an Inventors Competition",
+    "description": "UC San Diego reported on December 6, 2018 that doctoral student Gopesh Tilvawala won the People's Choice Award and second place overall at the 2018 Collegiate Inventors Competition in November. His Neurotendo research project, developed with Professor James Friend, explored remote maneuverability of a catheter for a potential cerebral aneurysm application.",
+    "original": "2018-12-06",
+    "published": "2018-12-06",
+    "source": "https://jacobsschool.ucsd.edu/news/release/2685?id=2685",
+    "paragraphs": [
+      "UC San Diego reported on December 6, 2018 that doctoral student Gopesh Tilvawala won the People's Choice Award and second place overall at the 2018 Collegiate Inventors Competition in November. His Neurotendo research project, developed with Professor James Friend, explored remote maneuverability of a catheter for a potential cerebral aneurysm application.",
+      "Tilvawala collaborated with neurosurgery, radiology and vascular surgery researchers as well as engineering and entrepreneurship mentors. The university stated that a fully functional prototype was still under development.",
+      "The competition recognition does not establish clinical efficacy, approval, safety improvements or commercial availability. The reported medical uses and potential benefits were research goals."
+    ],
+    "audio": {
+      "id": "0439fbd2-e970-5b1c-919b-894bf4087fd3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0439fbd2-e970-5b1c-919b-894bf4087fd3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06",
+    "lang": "en",
+    "title": "ThreeDWorld Adds Sound and Physical Interaction to Robot Simulation",
+    "description": "MIT News reported on December 6, 2021 that researchers from MIT, the MIT-IBM Watson AI Lab, Harvard University and Stanford University developed ThreeDWorld, a simulation platform with visual and audio rendering and interactive physics. The system is intended for research into human and machine perception and learning, including simulated robotic agents.",
+    "original": "2021-12-06",
+    "published": "2021-12-06",
+    "source": "https://news.mit.edu/2021/generating-realistic-3d-world-1206",
+    "paragraphs": [
+      "MIT News reported on December 6, 2021 that researchers from MIT, the MIT-IBM Watson AI Lab, Harvard University and Stanford University developed ThreeDWorld, a simulation platform with visual and audio rendering and interactive physics. The system is intended for research into human and machine perception and learning, including simulated robotic agents.",
+      "The researchers reported an image-classification comparison in which generated snapshots from the platform performed better than snapshots from other simulations and approached performance with real photographs. They also trained a material-classification model using simulated sounds of objects dropped onto surfaces.",
+      "These results are tests of particular research tasks, not evidence of universal transfer to physical robots or real-world deployment. The platform offers a controlled way to investigate how actions, images and sounds relate to one another."
+    ],
+    "audio": {
+      "id": "253f7f35-de9b-5d55-b349-81171bfcd740",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "key": "a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06",
+    "lang": "en",
+    "title": "A Robot Refines a Part’s Position Before a Worker Fastens It",
+    "description": "A NIST publication record dated December 6, 2018 describes work by Nithyananda Kumbla, Jeremy Marvel and Satyandra Gupta on fixtureless assembly in a human-robot collaborative workcell. The research was published in the proceedings of the IEEE International Conference on Automation Science and Engineering, held in Munich in August.",
+    "original": "2018-12-06",
+    "published": "2018-12-06",
+    "source": "https://www.nist.gov/publications/enabling-fixtureless-assemblies-human-robot-collaborative-workcells-reducing",
+    "paragraphs": [
+      "A NIST publication record dated December 6, 2018 describes work by Nithyananda Kumbla, Jeremy Marvel and Satyandra Gupta on fixtureless assembly in a human-robot collaborative workcell. The research was published in the proceedings of the IEEE International Conference on Automation Science and Engineering, held in Munich in August.",
+      "The team used a preliminary estimate of a part's position and contact measurements to reduce uncertainty before assembly. Their simulations considered six part shapes, and their illustrative physical case involved two robot arms and a worker attaching brackets to a cabinet door. The robot positioned the bracket and the worker performed the final fastening.",
+      "The simulated percentages in the paper concern a first contact landing inside a selected contact patch, not full assembly success or certified human safety. The study demonstrates a method in defined research conditions, not verified production deployment."
+    ],
+    "audio": {
+      "id": "758adb4a-06fa-5b87-bfa2-3797f850f2fc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06",

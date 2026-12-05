@@ -3059,6 +3059,18 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3",
+     "audio_bytes": 2408114,
+     "audio_sha256": "251b670115f1a7d1184d63dd0bb9c2bb934c25ae566b17bda65210938a242f4d",
+     "event_id": "synthetic-worlds-threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06",
+     "guid": "253f7f35-de9b-5d55-b349-81171bfcd740",
+     "locale": "en-us",
+     "source_ids": [
+      "9118b7319f03f2dbdabd450b8d3e192bbca79f27c3b4c37026f4aec808803e87"
+     ],
+     "source_url": "https://news.mit.edu/2021/generating-realistic-3d-world-1206"
+    },
+    {
      "audio": "audio/ac1ed69a-80a4-a215-2342-3323407cb08e.mp3",
      "audio_bytes": 7296983,
      "audio_sha256": "ac1ed69a80a4a21523423323407cb08ea2544d22ca3f2b0f87131b5ef27480fe",
@@ -4167,6 +4179,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/0439fbd2-e970-5b1c-919b-894bf4087fd3.mp3",
+     "audio_bytes": 2232154,
+     "audio_sha256": "8e90edf6f65a51155bd66949ea17023eaa261a91f09057bfdde3483409632fb1",
+     "event_id": "the-robotic-or-a-remotely-steerable-catheter-idea-wins-recognition-at-an-inventors-competition-2018-12-06",
+     "guid": "0439fbd2-e970-5b1c-919b-894bf4087fd3",
+     "locale": "en-us",
+     "source_ids": [
+      "c64dcdacebc52b6a73b140f0e6285a8f577cd2eda2ca58578083a9b4c31a286c"
+     ],
+     "source_url": "https://jacobsschool.ucsd.edu/news/release/2685?id=2685"
+    },
+    {
      "audio": "audio/6e676b95-80bf-5482-a982-ab2d2577904a.mp3",
      "audio_bytes": 2491915,
      "audio_sha256": "80442bb222318b22fb122086c579e6762ca45e50454f81b6c18e9d365aa03b03",
@@ -4334,6 +4358,18 @@
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
+    {
+     "audio": "audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3",
+     "audio_bytes": 2268516,
+     "audio_sha256": "2ef688a94f3766b0f09ac717dd58905065003fcccaf14401917a0258b4aca205",
+     "event_id": "the-shared-workcell-a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06",
+     "guid": "758adb4a-06fa-5b87-bfa2-3797f850f2fc",
+     "locale": "en-us",
+     "source_ids": [
+      "6c050c6331ead29dd1c30b73101e74929eec7fed6e58e3a0c016044a190f062e"
+     ],
+     "source_url": "https://www.nist.gov/publications/enabling-fixtureless-assemblies-human-robot-collaborative-workcells-reducing"
+    },
     {
      "audio": "audio/00d92e4a-3a56-bed3-03c3-0376134413dc.mp3",
      "audio_bytes": 2584284,

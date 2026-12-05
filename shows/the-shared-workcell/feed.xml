@@ -269,5 +269,29 @@ Original source: https://patents.google.com/patent/US5952796A/en</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/c398264c-62a1-d721-4928-57dc2c2443e8-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3" length="2166116" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Refines a Part’s Position Before a Worker Fastens It</title>
+<description>A NIST publication record dated December 6, 2018 describes work by Nithyananda Kumbla, Jeremy Marvel and Satyandra Gupta on fixtureless assembly in a human-robot collaborative workcell. The research was published in the proceedings of the IEEE International Conference on Automation Science and Engineering, held in Munich in August.
+
+The team used a preliminary estimate of a part&#x27;s position and contact measurements to reduce uncertainty before assembly. Their simulations considered six part shapes, and their illustrative physical case involved two robot arms and a worker attaching brackets to a cabinet door. The robot positioned the bracket and the worker performed the final fastening.
+
+The simulated percentages in the paper concern a first contact landing inside a selected contact patch, not full assembly success or certified human safety. The study demonstrates a method in defined research conditions, not verified production deployment.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06/
+
+Original source: https://www.nist.gov/publications/enabling-fixtureless-assemblies-human-robot-collaborative-workcells-reducing
+
+Related on Robot Radio:
+• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml
+• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>284</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06/</link>
+<guid isPermaLink="false">758adb4a-06fa-5b87-bfa2-3797f850f2fc</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:44 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/758adb4a-06fa-5b87-bfa2-3797f850f2fc-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3" length="2268516" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

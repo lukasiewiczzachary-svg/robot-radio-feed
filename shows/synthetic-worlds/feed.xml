@@ -140,5 +140,29 @@ Original source: https://research.google/blog/closing-the-simulation-to-reality-
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/167b9faa-9056-fca2-af49-7aee23f9d97a-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3" length="2365483" type="audio/mpeg"/>
 </item>
+<item>
+<title>ThreeDWorld Adds Sound and Physical Interaction to Robot Simulation</title>
+<description>MIT News reported on December 6, 2021 that researchers from MIT, the MIT-IBM Watson AI Lab, Harvard University and Stanford University developed ThreeDWorld, a simulation platform with visual and audio rendering and interactive physics. The system is intended for research into human and machine perception and learning, including simulated robotic agents.
+
+The researchers reported an image-classification comparison in which generated snapshots from the platform performed better than snapshots from other simulations and approached performance with real photographs. They also trained a material-classification model using simulated sounds of objects dropped onto surfaces.
+
+These results are tests of particular research tasks, not evidence of universal transfer to physical robots or real-world deployment. The platform offers a controlled way to investigate how actions, images and sounds relate to one another.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06/
+
+Original source: https://news.mit.edu/2021/generating-realistic-3d-world-1206
+
+Related on Robot Radio:
+• Synthetic Worlds: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>301</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06/</link>
+<guid isPermaLink="false">253f7f35-de9b-5d55-b349-81171bfcd740</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:44 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/253f7f35-de9b-5d55-b349-81171bfcd740-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3" length="2408114" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
