@@ -2997,6 +2997,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/f38e0b5e-550f-58fe-b921-90283e1350c6.mp3",
+     "audio_bytes": 2333509,
+     "audio_sha256": "0da05e1fa51c7fa2de0649b6d2c69b1b9948ad1cbe6736bc7ae7a145999c8618",
+     "event_id": "robotics-capital-rockwell-automation-signs-an-agreement-to-acquire-agilox-2026-11-18",
+     "guid": "f38e0b5e-550f-58fe-b921-90283e1350c6",
+     "locale": "en-us",
+     "source_ids": [
+      "9b7879233e203a7470520f80b180a12aed808a9d0513e04f0ad4fe818191196c"
+     ],
+     "source_url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html"
+    },
+    {
+     "audio": "audio/a7f423a5-8ba7-56d4-ad3d-9f60d4858fe1.mp3",
+     "audio_bytes": 2266426,
+     "audio_sha256": "30dd6f0dc8a2c70b967ac2b0d2eeafbf994de937abfe189bf4a7ff3a16869351",
+     "event_id": "robotics-capital-adept-technology-reaches-a-deal-to-acquire-mobilerobots-2010-06-14",
+     "guid": "a7f423a5-8ba7-56d4-ad3d-9f60d4858fe1",
+     "locale": "en-us",
+     "source_ids": [
+      "724a2815628260a715c07a1a524a362d8629de8358adbad611dbcd27b72f4f0a"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/865415/000117184310001097/newsrelease.htm"
+    },
+    {
+     "audio": "audio/af2acc46-4616-5050-b8e6-8b2dbd47bdfc.mp3",
+     "audio_bytes": 2335598,
+     "audio_sha256": "08bb42cf6eebb4e9df1957cc1b6f291079c97812dd2b5b850d08bf38aecac837",
+     "event_id": "robotics-capital-irobot-agrees-to-buy-floor-cleaning-robot-maker-evolution-robotics-2012-09-17",
+     "guid": "af2acc46-4616-5050-b8e6-8b2dbd47bdfc",
+     "locale": "en-us",
+     "source_ids": [
+      "aab588cf09b98337377ad2873dc2a6897bb152bc20255fb3b199114e44d6fce6"
+     ],
+     "source_url": "https://media.irobot.com/press-releases?item=122417"
+    },
+    {
      "audio": "audio/2f42300e-c90d-5c58-becc-04a8f4f59f29.mp3",
      "audio_bytes": 2305923,
      "audio_sha256": "49b1633163009341adffdc54451839610147651b2a6d1ee0f6e91f1ee8ea450e",
