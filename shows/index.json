@@ -5871,6 +5871,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/589eaa52-de57-5f3b-8e34-9ae3e63dbb55.mp3",
+     "audio_bytes": 2152950,
+     "audio_sha256": "b5fe5569f027b21149fe78ec04441e4d681cf9fab3c8d74864e5237b66167c30",
+     "event_id": "the-robotic-or-johnson-johnson-announces-u-s-commercial-launch-of-monarch-for-urology-2026-12-03",
+     "guid": "589eaa52-de57-5f3b-8e34-9ae3e63dbb55",
+     "locale": "en-us",
+     "source_ids": [
+      "5db4b90322be844618f8e4fa52cb2db487f5f0c46f5c4a6ba3464260fc45677f"
+     ],
+     "source_url": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/"
+    },
+    {
      "audio": "audio/26a144eb-4ce3-5c84-a813-364ff8077e6f.mp3",
      "audio_bytes": 2416056,
      "audio_sha256": "8693e414a2733d7a2c7b2974892fa5744b94752e42b08b8e77c1d0444cc5ddb7",

@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "johnson-johnson-announces-u-s-commercial-launch-of-monarch-for-urology-2026-12-03",
+    "lang": "en",
+    "title": "Johnson & Johnson Announces U.S. Commercial Launch of MONARCH for Urology",
+    "description": "Johnson & Johnson announced the US commercial launch of its MONARCH platform for urology and reported completion of initial commercial cases. The manufacturer says the product has received US regulatory clearance for specified uses. Its announcement distinguishes commercialization from future plans for expansion.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/",
+    "paragraphs": [
+      "Johnson & Johnson announced the US commercial launch of its MONARCH platform for urology and reported completion of initial commercial cases. The manufacturer says the product has received US regulatory clearance for specified uses. Its announcement distinguishes commercialization from future plans for expansion.",
+      "The release is the company's account of the launch, not an independent comparison of patient outcomes or an assessment of suitability for an individual patient. It does not disclose pricing, broad adoption figures, or the number of completed cases."
+    ],
+    "audio": {
+      "id": "589eaa52-de57-5f3b-8e34-9ae3e63dbb55",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/589eaa52-de57-5f3b-8e34-9ae3e63dbb55.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "element-logic-announces-costo-acquisition-with-70-employees-set-to-join-2026-12-03",
