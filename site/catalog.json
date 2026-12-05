@@ -1,6 +1,124 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-transfer-head-straightens-towels-before-they-reach-the-printer-1967-12-05",
+    "lang": "en",
+    "title": "A Transfer Head Straightens Towels Before They Reach the Printer",
+    "description": "**The Manipulation Lab | Original publication December 5, 1967**",
+    "original": "1967-12-05",
+    "published": "1967-12-05",
+    "source": "https://patents.google.com/patent/US3356237A/en",
+    "paragraphs": [
+      "**The Manipulation Lab | Original publication December 5, 1967**",
+      "A conveyor moves fabric in one direction, but it does not necessarily straighten it. Richard R. Walton’s U.S. patent 3356237, assigned to United Shoe Machinery Corporation, proposed a mechanical handoff for limp sheets such as towels. A first belt brings a piece within reach of a transfer head. The head grips and lightly tensions it, then moves it to the next belt. Separate references at the destination let the head turn a crooked leading edge before releasing the material.",
+      "The patent describes both contact-based and optical ways to sense alignment. Its printing example shows why moving a workpiece and lining up its edge are different jobs. It does not establish how often the design was used or how well it performed on a production shift.",
+      "[Original U.S. patent](https://patents.google.com/patent/US3356237A/en)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "9461983e-f124-59b1-947d-ea6aa4112787",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9461983e-f124-59b1-947d-ea6aa4112787.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "lindes-forklifts-share-a-view-around-a-blind-corner-2023-12-05",
+    "lang": "en",
+    "title": "Linde’s Forklifts Share a View Around a Blind Corner",
+    "description": "**Warehouse on Wheels | Original source dated December 5, 2023**",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.linde-mh.com/en/technical/News-Detail_5257664.html",
+    "paragraphs": [
+      "**Warehouse on Wheels | Original source dated December 5, 2023**",
+      "A forklift's own sensors cannot see through a wall. In a test described by Linde Material Handling and Aschaffenburg University of Applied Sciences, another truck's view helped a forklift brake in time when a crash-test dummy emerged from behind a wall. The comparison run without shared perception struck the dummy, according to Linde. Both were staged demonstrations at its Aschaffenburg test site, not evidence that the system was ready for ordinary production shifts.",
+      "The Cooperative Autonomous Intralogistics Systems project automated four electric counterbalanced trucks. A private 5G network and an on-site server combined observations from the vehicles; fixed laser scanners provided additional viewpoints along the test routes. The project also examined the transition between indoor and outdoor positioning and used a camera between the forks to locate pallet or carrier openings. Linde identified moving battery pallets, wire crates, vehicle frames and overhead guards as applications for further development and testing, not confirmed deployments.",
+      "[Original Linde release](https://www.linde-mh.com/en/technical/News-Detail_5257664.html)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "b9015629-207e-5174-94db-06a28a485e86",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b9015629-207e-5174-94db-06a28a485e86.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-microscope-camera-reads-a-microrobots-tilt-2024-12-05",
+    "lang": "en",
+    "title": "A Microscope Camera Reads a Microrobot’s Tilt",
+    "description": "**Machine Senses | Original source published online December 5, 2024**",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://doi.org/10.1017/S0263574724002091",
+    "paragraphs": [
+      "**Machine Senses | Original source published online December 5, 2024**",
+      "A microscope image shows where an object appears, but a turn toward or away from the lens has to be inferred from changes in that flat image. In *Robotica*, Sunil Choudhary, Ferhat Sadak, Edison Gerena and Sinan Haliyo used an optical micromanipulation setup and a machine learning model to estimate three rotation angles of a microrobot. In a separate 4,757-frame test set collected on the same imaging system, mean angle errors were approximately 1.9°, 2.3°, and 2.8° on the three axes. They are means, not worst-case bounds.",
+      "The work separates finding the robot in the image from estimating where it points. It gives a potential input to future feedback control, but does not demonstrate a complete autonomous manipulation task. The available rotations were limited to ±120° in-plane and ±40° out of plane. Results from the Sorbonne University, Bartin University and MovaLife team do not establish that the method transfers to other microscopes, robots, or angle ranges.",
+      "[Original study in Robotica](https://doi.org/10.1017/S0263574724002091)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "e8afb003-3763-5083-a500-e88f0dfb0e56",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05",
+    "lang": "en",
+    "title": "A Soft Sensor Finds Four Cut Sites With Two Electrodes",
+    "description": "**Machine Senses | Original source published December 5, 2024**",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://doi.org/10.1109/JSEN.2024.3507737",
+    "paragraphs": [
+      "**Machine Senses | Original source published December 5, 2024**",
+      "A soft robot could benefit from noticing where its skin has been damaged, but routing separate wires to every potential fault would complicate that skin. In a proof of concept published online in the *IEEE Sensors Journal*, Seyedreza Kashef Tabrizian, Julie Legrand and colleagues used two measuring electrodes to distinguish cuts at four designed locations. Each cut affected the combined resistance differently.",
+      "One stand-alone sensor went through eight damage-and-healing trials. Comparing all readings to the original intact reference misidentified the last cut. Recalculating the expected readings from the sensor’s latest healed state matched all eight locations in that same trial set. The embedded skin prototypes were mixed: one found three out of four, while another found all four in its own tests. The lab used heat and rest for repair, and the researchers stressed the importance of realigning the damaged surfaces. They did not demonstrate a robot repairing itself in service or a sensor that maps arbitrary damage across a surface.",
+      "[Original IEEE paper](https://doi.org/10.1109/JSEN.2024.3507737) · [Eindhoven University of Technology research record](https://research.tue.nl/en/publications/soft-self-healing-damage-localization-sensor-with-reduced-measuri/)",
+      "**Related listening**"
+    ],
+    "audio": {
+      "id": "262c6698-4add-5579-94cf-b9ad3785e133",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/262c6698-4add-5579-94cf-b9ad3785e133.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-clutch-shells-simulated-paint-coat-was-hard-to-get-even-2023-12-05",
+    "lang": "en",
+    "title": "A Clutch Shell’s Simulated Paint Coat Was Hard to Get Even",
+    "description": "Saul Nieto Bastida and Chyi-Yeu Lin of National Taiwan University of Science and Technology described a robot spray-paint planning method in *Sensors* on December 5, 2023. Starting with a 3D point cloud, the software planned passes over a selected surface and checked whether the arm could reach each pose. The work distinguished predicted coverage from the fraction of the surface within the target thickness range.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://www.mdpi.com/1424-8220/23/24/9634",
+    "paragraphs": [
+      "Saul Nieto Bastida and Chyi-Yeu Lin of National Taiwan University of Science and Technology described a robot spray-paint planning method in *Sensors* on December 5, 2023. Starting with a 3D point cloud, the software planned passes over a selected surface and checked whether the arm could reach each pose. The work distinguished predicted coverage from the fraction of the surface within the target thickness range.",
+      "In the simulated car clutch shell, approximately 97% of the surface got some coating, but only about 74% was in range with constant spray flow. Variable flow lifted the in-range result to about 81%. A flat test surface was close to 98% in range with variable flow. Edges and recesses remained harder to coat evenly in the model.",
+      "The authors tested physical arm motion separately with a light in place of a sprayer. The reported coating figures were simulated, not measurements on a painted part, and the study did not establish factory speed, paint savings or production quality."
+    ],
+    "audio": {
+      "id": "ceb66cbf-b4bd-50aa-9edb-15e99050f79f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ceb66cbf-b4bd-50aa-9edb-15e99050f79f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05",

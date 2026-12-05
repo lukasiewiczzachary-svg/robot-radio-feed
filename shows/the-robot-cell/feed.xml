@@ -890,5 +890,30 @@ Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/612/73_KJ000030
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/b25dfbee-df8f-a078-b4f2-04624f283f44-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b25dfbee-df8f-a078-b4f2-04624f283f44.mp3" length="2068105" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Clutch Shell’s Simulated Paint Coat Was Hard to Get Even</title>
+<description>Saul Nieto Bastida and Chyi-Yeu Lin of National Taiwan University of Science and Technology described a robot spray-paint planning method in *Sensors* on December 5, 2023. Starting with a 3D point cloud, the software planned passes over a selected surface and checked whether the arm could reach each pose. The work distinguished predicted coverage from the fraction of the surface within the target thickness range.
+
+In the simulated car clutch shell, approximately 97% of the surface got some coating, but only about 74% was in range with constant spray flow. Variable flow lifted the in-range result to about 81%. A flat test surface was close to 98% in range with variable flow. Edges and recesses remained harder to coat evenly in the model.
+
+The authors tested physical arm motion separately with a light in place of a sprayer. The reported coating figures were simulated, not measurements on a painted part, and the study did not establish factory speed, paint savings or production quality.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-clutch-shells-simulated-paint-coat-was-hard-to-get-even-2023-12-05/
+
+Original source: https://www.mdpi.com/1424-8220/23/24/9634
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml
+• When ABB Made Robot Motion Easier to Replay: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-abb-made-robot-motion-easier-to-replay-2020-12-04/
+• When a Robot Path Looked Different on the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>259</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-clutch-shells-simulated-paint-coat-was-hard-to-get-even-2023-12-05/</link>
+<guid isPermaLink="false">ceb66cbf-b4bd-50aa-9edb-15e99050f79f</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/ceb66cbf-b4bd-50aa-9edb-15e99050f79f-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ceb66cbf-b4bd-50aa-9edb-15e99050f79f.mp3" length="2071239" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -448,5 +448,61 @@ Original source: https://patents.google.com/patent/US3613080A/en</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/07cd5bd2-17fa-c796-1794-1cf0a2f98a87-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3" length="2106348" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Soft Sensor Finds Four Cut Sites With Two Electrodes</title>
+<description>**Machine Senses | Original source published December 5, 2024**
+
+A soft robot could benefit from noticing where its skin has been damaged, but routing separate wires to every potential fault would complicate that skin. In a proof of concept published online in the *IEEE Sensors Journal*, Seyedreza Kashef Tabrizian, Julie Legrand and colleagues used two measuring electrodes to distinguish cuts at four designed locations. Each cut affected the combined resistance differently.
+
+One stand-alone sensor went through eight damage-and-healing trials. Comparing all readings to the original intact reference misidentified the last cut. Recalculating the expected readings from the sensor’s latest healed state matched all eight locations in that same trial set. The embedded skin prototypes were mixed: one found three out of four, while another found all four in its own tests. The lab used heat and rest for repair, and the researchers stressed the importance of realigning the damaged surfaces. They did not demonstrate a robot repairing itself in service or a sensor that maps arbitrary damage across a surface.
+
+[Original IEEE paper](https://doi.org/10.1109/JSEN.2024.3507737) · [Eindhoven University of Technology research record](https://research.tue.nl/en/publications/soft-self-healing-damage-localization-sensor-with-reduced-measuri/)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05/
+
+Original source: https://doi.org/10.1109/JSEN.2024.3507737
+
+Related on Robot Radio:
+• Machine Senses: how robots turn physical changes into measurements: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
+• When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>258</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05/</link>
+<guid isPermaLink="false">262c6698-4add-5579-94cf-b9ad3785e133</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/262c6698-4add-5579-94cf-b9ad3785e133-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/262c6698-4add-5579-94cf-b9ad3785e133.mp3" length="2062880" type="audio/mpeg"/>
+</item>
+<item>
+<title>A Microscope Camera Reads a Microrobot’s Tilt</title>
+<description>**Machine Senses | Original source published online December 5, 2024**
+
+A microscope image shows where an object appears, but a turn toward or away from the lens has to be inferred from changes in that flat image. In *Robotica*, Sunil Choudhary, Ferhat Sadak, Edison Gerena and Sinan Haliyo used an optical micromanipulation setup and a machine learning model to estimate three rotation angles of a microrobot. In a separate 4,757-frame test set collected on the same imaging system, mean angle errors were approximately 1.9°, 2.3°, and 2.8° on the three axes. They are means, not worst-case bounds.
+
+The work separates finding the robot in the image from estimating where it points. It gives a potential input to future feedback control, but does not demonstrate a complete autonomous manipulation task. The available rotations were limited to ±120° in-plane and ±40° out of plane. Results from the Sorbonne University, Bartin University and MovaLife team do not establish that the method transfers to other microscopes, robots, or angle ranges.
+
+[Original study in Robotica](https://doi.org/10.1017/S0263574724002091)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-microscope-camera-reads-a-microrobots-tilt-2024-12-05/
+
+Original source: https://doi.org/10.1017/S0263574724002091
+
+Related on Robot Radio:
+• Machine Senses: measurement and perception in robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
+• When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>245</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-microscope-camera-reads-a-microrobots-tilt-2024-12-05/</link>
+<guid isPermaLink="false">e8afb003-3763-5083-a500-e88f0dfb0e56</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/e8afb003-3763-5083-a500-e88f0dfb0e56-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3" length="1961107" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

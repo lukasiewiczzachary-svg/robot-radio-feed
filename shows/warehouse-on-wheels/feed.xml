@@ -211,5 +211,33 @@ Original source: https://patents.google.com/patent/US3495677A/en</description>
 <pubDate>Tue, 17 Feb 1970 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/a5b21519-8da2-46d5-0b7b-cd5480efcd6f-cover.jpg"/><enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5b21519-8da2-46d5-0b7b-cd5480efcd6f.mp3" length="2022756" type="audio/mpeg"/>
 </item>
+<item>
+<title>Linde’s Forklifts Share a View Around a Blind Corner</title>
+<description>**Warehouse on Wheels | Original source dated December 5, 2023**
+
+A forklift&#x27;s own sensors cannot see through a wall. In a test described by Linde Material Handling and Aschaffenburg University of Applied Sciences, another truck&#x27;s view helped a forklift brake in time when a crash-test dummy emerged from behind a wall. The comparison run without shared perception struck the dummy, according to Linde. Both were staged demonstrations at its Aschaffenburg test site, not evidence that the system was ready for ordinary production shifts.
+
+The Cooperative Autonomous Intralogistics Systems project automated four electric counterbalanced trucks. A private 5G network and an on-site server combined observations from the vehicles; fixed laser scanners provided additional viewpoints along the test routes. The project also examined the transition between indoor and outdoor positioning and used a camera between the forks to locate pallet or carrier openings. Linde identified moving battery pallets, wire crates, vehicle frames and overhead guards as applications for further development and testing, not confirmed deployments.
+
+[Original Linde release](https://www.linde-mh.com/en/technical/News-Detail_5257664.html)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/lindes-forklifts-share-a-view-around-a-blind-corner-2023-12-05/
+
+Original source: https://www.linde-mh.com/en/technical/News-Detail_5257664.html
+
+Related on Robot Radio:
+• Warehouse on Wheels: robots working in and around warehouses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml
+• Machine Senses: When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>257</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/lindes-forklifts-share-a-view-around-a-blind-corner-2023-12-05/</link>
+<guid isPermaLink="false">b9015629-207e-5174-94db-06a28a485e86</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/b9015629-207e-5174-94db-06a28a485e86-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b9015629-207e-5174-94db-06a28a485e86.mp3" length="2054521" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

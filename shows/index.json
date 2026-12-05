@@ -951,6 +951,30 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3",
+     "audio_bytes": 1961107,
+     "audio_sha256": "024750d9c03a81286f7b48509f32876f94a91bc816da3302a01a78fcd93d3893",
+     "event_id": "machine-senses-a-microscope-camera-reads-a-microrobots-tilt-2024-12-05",
+     "guid": "e8afb003-3763-5083-a500-e88f0dfb0e56",
+     "locale": "en-us",
+     "source_ids": [
+      "b8dcf2025a4abf703d3f519a807b2098e5f1de9ca0ce3128073983cfc841da86"
+     ],
+     "source_url": "https://doi.org/10.1017/S0263574724002091"
+    },
+    {
+     "audio": "audio/262c6698-4add-5579-94cf-b9ad3785e133.mp3",
+     "audio_bytes": 2062880,
+     "audio_sha256": "ebcd9bc027123256e2c59a8c54c5137ec6113d60634018564b790689b9ab9f9c",
+     "event_id": "machine-senses-a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05",
+     "guid": "262c6698-4add-5579-94cf-b9ad3785e133",
+     "locale": "en-us",
+     "source_ids": [
+      "dab0291a2c9f4e90fe08bd3b9b65cfd430ef1f03c3a67e63e506414be4fa8030"
+     ],
+     "source_url": "https://doi.org/10.1109/JSEN.2024.3507737"
+    },
+    {
      "audio": "audio/91a0f628-48ef-a9d1-b020-11df956959e9.mp3",
      "audio_bytes": 2538936,
      "audio_sha256": "91a0f62848efa9d1b02011df956959e9386213b66873fa5b7738d54788e1cd7c",
@@ -2975,6 +2999,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/9461983e-f124-59b1-947d-ea6aa4112787.mp3",
+     "audio_bytes": 1939582,
+     "audio_sha256": "0c0327beaea1c8e91585a91125b3a4dc9449674438830f2cd8d20f1c50765b81",
+     "event_id": "the-manipulation-lab-a-transfer-head-straightens-towels-before-they-reach-the-printer-1967-12-05",
+     "guid": "9461983e-f124-59b1-947d-ea6aa4112787",
+     "locale": "en-us",
+     "source_ids": [
+      "7241299262dba9224cbcc500e10d453e25b350a3ae482c74efc8a328ceb16575"
+     ],
+     "source_url": "https://patents.google.com/patent/US3356237A/en"
+    },
+    {
      "audio": "audio/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa.mp3",
      "audio_bytes": 2085450,
      "audio_sha256": "06ce16a898b6ff5b08554238ed9aad93d926f9728d88277bc515ff9d6b208636",
@@ -3100,6 +3136,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/ceb66cbf-b4bd-50aa-9edb-15e99050f79f.mp3",
+     "audio_bytes": 2071239,
+     "audio_sha256": "d02b15ec6136c4f5f4fd71540b084e64864f30ab6c3c5ac77932687a201c54bb",
+     "event_id": "the-robot-cell-a-clutch-shells-simulated-paint-coat-was-hard-to-get-even-2023-12-05",
+     "guid": "ceb66cbf-b4bd-50aa-9edb-15e99050f79f",
+     "locale": "en-us",
+     "source_ids": [
+      "8b850e3604e9df35c144e1bfea2495e5071c2cadd732ad40a0eadd54e8676565"
+     ],
+     "source_url": "https://www.mdpi.com/1424-8220/23/24/9634"
+    },
     {
      "audio": "audio/bc8d7fe9-b498-5001-2f52-5cc038777970.mp3",
      "audio_bytes": 3600134,
@@ -3787,6 +3835,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/b9015629-207e-5174-94db-06a28a485e86.mp3",
+     "audio_bytes": 2054521,
+     "audio_sha256": "50e3006817cfcd7e214f1a40d24cfa934f5e2dd14430706a5526ccb2426bbcb2",
+     "event_id": "warehouse-on-wheels-lindes-forklifts-share-a-view-around-a-blind-corner-2023-12-05",
+     "guid": "b9015629-207e-5174-94db-06a28a485e86",
+     "locale": "en-us",
+     "source_ids": [
+      "5c685a76cb7828430e6d525fb5e018c0add411c8c2b1fe5b0345ee6d4a702c4a"
+     ],
+     "source_url": "https://www.linde-mh.com/en/technical/News-Detail_5257664.html"
+    },
     {
      "audio": "audio/689d5deb-344c-72c2-398e-0a884375b3f6.mp3",
      "audio_bytes": 3314668,

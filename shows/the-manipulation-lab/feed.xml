@@ -204,5 +204,33 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa.mp3" length="2085450" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Transfer Head Straightens Towels Before They Reach the Printer</title>
+<description>**The Manipulation Lab | Original publication December 5, 1967**
+
+A conveyor moves fabric in one direction, but it does not necessarily straighten it. Richard R. Walton’s U.S. patent 3356237, assigned to United Shoe Machinery Corporation, proposed a mechanical handoff for limp sheets such as towels. A first belt brings a piece within reach of a transfer head. The head grips and lightly tensions it, then moves it to the next belt. Separate references at the destination let the head turn a crooked leading edge before releasing the material.
+
+The patent describes both contact-based and optical ways to sense alignment. Its printing example shows why moving a workpiece and lining up its edge are different jobs. It does not establish how often the design was used or how well it performed on a production shift.
+
+[Original U.S. patent](https://patents.google.com/patent/US3356237A/en)
+
+**Related listening**
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-transfer-head-straightens-towels-before-they-reach-the-printer-1967-12-05/
+
+Original source: https://patents.google.com/patent/US3356237A/en
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>242</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-transfer-head-straightens-towels-before-they-reach-the-printer-1967-12-05/</link>
+<guid isPermaLink="false">9461983e-f124-59b1-947d-ea6aa4112787</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/9461983e-f124-59b1-947d-ea6aa4112787-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9461983e-f124-59b1-947d-ea6aa4112787.mp3" length="1939582" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
