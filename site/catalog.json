@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
+    "key": "amazon-agrees-to-buy-kiva-systems-for-approximately-775-million-2012-03-19",
+    "lang": "en",
+    "title": "Amazon Agrees to Buy Kiva Systems for Approximately $775 Million",
+    "description": "Amazon announced a cash agreement to acquire Kiva Systems, a Massachusetts material-handling technology company. The online retailer described Kiva's products-to-people approach as relevant to its fulfillment operations, while Kiva founder Mick Mountz emphasized continued growth.",
+    "original": "2012-03-19",
+    "published": "2012-03-19",
+    "source": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc",
+    "paragraphs": [
+      "Amazon announced a cash agreement to acquire Kiva Systems, a Massachusetts material-handling technology company. The online retailer described Kiva's products-to-people approach as relevant to its fulfillment operations, while Kiva founder Mick Mountz emphasized continued growth.",
+      "The agreement has been approved by Kiva shareholders but remains subject to closing conditions, with completion expected in the second quarter of 2012. The release documents the proposed purchase, not the subsequent transaction outcome or measured improvements at Amazon facilities."
+    ],
+    "audio": {
+      "id": "2f42300e-c90d-5c58-becc-04a8f4f59f29",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2f42300e-c90d-5c58-becc-04a8f4f59f29.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "waymo-reports-four-million-self-driven-miles-on-public-roads-2017-11-27",
+    "lang": "en",
+    "title": "Waymo Reports Four Million Self-Driven Miles on Public Roads",
+    "description": "Waymo says its fleet has accumulated more than four million miles in autonomous mode on public roads. The company reports that the most recent million took six months, compared with about six years for the first million.",
+    "original": "2017-11-27",
+    "published": "2017-11-27",
+    "source": "https://waymo.com/blog/2017/11/waymos-fleet-reaches-4-million-self/",
+    "paragraphs": [
+      "Waymo says its fleet has accumulated more than four million miles in autonomous mode on public roads. The company reports that the most recent million took six months, compared with about six years for the first million.",
+      "The announcement is a milestone in cumulative driving experience, not a standalone safety finding or announcement of general passenger availability. Simulation mileage and public-road mileage are separate categories in the company's report."
+    ],
+    "audio": {
+      "id": "c2d85b3f-6c33-5c7a-94fa-8caeeec1abac",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c2d85b3f-6c33-5c7a-94fa-8caeeec1abac.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "key": "mit-fellowship-helps-robotics-research-explore-commercial-markets-2024-02-06",
+    "lang": "en",
+    "title": "MIT Fellowship Helps Robotics Research Explore Commercial Markets",
+    "description": "MIT's School of Engineering announced six new MIT-Pillar AI Collective fellows, including mechanical engineering doctoral student Ruben Castro Ornelas. His fellowship will support research into potential markets and commercial relationships for a robotic hand intended for everyday objects.",
+    "original": "2024-02-06",
+    "published": "2024-02-06",
+    "source": "https://news.mit.edu/2024/mit-pillar-ai-collective-fellows-0206",
+    "paragraphs": [
+      "MIT's School of Engineering announced six new MIT-Pillar AI Collective fellows, including mechanical engineering doctoral student Ruben Castro Ornelas. His fellowship will support research into potential markets and commercial relationships for a robotic hand intended for everyday objects.",
+      "The announcement concerns the transition from university research to potential commercial applications. It does not establish that a product has reached customers or achieved performance in a commercial setting."
+    ],
+    "audio": {
+      "id": "a6ef8947-a6df-5726-9a99-69926ae89d4f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a6ef8947-a6df-5726-9a99-69926ae89d4f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
     "key": "agile-robots-closes-a-500-million-series-f-to-expand-its-business-2026-11-12",
     "lang": "en",
     "title": "Agile Robots Closes a $500 Million Series F to Expand Its Business",

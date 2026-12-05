@@ -2955,6 +2955,18 @@
    "feed": "shows/robotaxi-report/feed.xml",
    "items": [
     {
+     "audio": "audio/c2d85b3f-6c33-5c7a-94fa-8caeeec1abac.mp3",
+     "audio_bytes": 2222749,
+     "audio_sha256": "12151b48453442933b4743aece9750ebea61e7e4108cb47b4a3d56a22353df02",
+     "event_id": "robotaxi-report-waymo-reports-four-million-self-driven-miles-on-public-roads-2017-11-27",
+     "guid": "c2d85b3f-6c33-5c7a-94fa-8caeeec1abac",
+     "locale": "en-us",
+     "source_ids": [
+      "84739bd2b640d0077e2132c3ea3f84c825bc376cd2c28930f8043aded38a3060"
+     ],
+     "source_url": "https://waymo.com/blog/2017/11/waymos-fleet-reaches-4-million-self/"
+    },
+    {
      "audio": "audio/669d0ac2-f3da-8f6d-1b42-493070146625.mp3",
      "audio_bytes": 2632140,
      "audio_sha256": "669d0ac2f3da8f6d1b42493070146625350162dc9dad8f545a7687f85a9fe81c",
@@ -2984,6 +2996,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/2f42300e-c90d-5c58-becc-04a8f4f59f29.mp3",
+     "audio_bytes": 2305923,
+     "audio_sha256": "49b1633163009341adffdc54451839610147651b2a6d1ee0f6e91f1ee8ea450e",
+     "event_id": "robotics-capital-amazon-agrees-to-buy-kiva-systems-for-approximately-775-million-2012-03-19",
+     "guid": "2f42300e-c90d-5c58-becc-04a8f4f59f29",
+     "locale": "en-us",
+     "source_ids": [
+      "87f61b1a52d8e4c790da9a94198e22451bda17cf9508a11de3b4f18f3569c525"
+     ],
+     "source_url": "https://press.aboutamazon.com/2012/3/amazon-com-to-acquire-kiva-systems-inc"
+    },
     {
      "audio": "audio/d744cd7c-65c1-54ef-b08f-751643c0b36a.mp3",
      "audio_bytes": 2268516,
@@ -6183,6 +6207,18 @@
    "feed": "shows/mit-robotics-desk/feed.xml",
    "title": "MIT Robotics Desk",
    "items": [
+    {
+     "audio": "audio/a6ef8947-a6df-5726-9a99-69926ae89d4f.mp3",
+     "audio_bytes": 2314492,
+     "audio_sha256": "efba2aff4e297fd6ffb45db279f323320c2828c3bbfa7a9ff626d240e4f112de",
+     "event_id": "mit-robotics-desk-mit-fellowship-helps-robotics-research-explore-commercial-markets-2024-02-06",
+     "guid": "a6ef8947-a6df-5726-9a99-69926ae89d4f",
+     "locale": "en-us",
+     "source_ids": [
+      "6f00ab66cb04f0708582cb0fcb333f2d38b054257a4d22be924e7e36008b2b6d"
+     ],
+     "source_url": "https://news.mit.edu/2024/mit-pillar-ai-collective-fellows-0206"
+    },
     {
      "audio": "audio/b0224c5a-2ee6-57d2-bcba-35ba2699913c.mp3",
      "audio_bytes": 2287742,
