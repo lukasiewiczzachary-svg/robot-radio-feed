@@ -73,5 +73,37 @@ Original source: https://www.nasa.gov/aeronautics/air-traffic-solutions/new-era-
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/0f3b2b63-7d8e-d994-074d-f89acd2ecba7-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0f3b2b63-7d8e-d994-074d-f89acd2ecba7.mp3" length="2313029" type="audio/mpeg"/>
 </item>
+<item>
+<title>Tulsa Announces FAA Acceptance of a Shared Drone Airspace System</title>
+<description>**Shared Skies · December 2, 2026**
+
+Tulsa Innovation Labs says the Federal Aviation Administration has accepted SAFE-T, a Tulsa-area project designed to give civilian operators a common view of the activity in their airspace. The announcement comes from the project’s organizers. It does not spell out permissions for individual flights or report safety outcomes.
+
+The idea, according to Tulsa Innovation Labs, is to combine traffic information in one shared feed rather than leave each operator to plan around a separate picture. The Tulsa Fire Department participated in the acceptance process and already operates a first-responder drone program. The organizers say the system can support an expansion; they did not report completed expansion, faster response or any change in the number of calls served.
+
+Skyway Range manages the system and is operated by Osage LLC, an enterprise of the Osage Nation. Tulsa Innovation Labs says Oklahoma company meerir developed the blueprint in partnership with ResilienX. It describes the project as part of the broader Tulsa Tech Hub, supported through a $51 million federal Economic Development Administration award. The award applies to the hub, not solely to SAFE-T.
+
+Manna Air Delivery founder Bobby Healy said the project was a major reason the Irish-founded company selected Tulsa for its U.S. operations and manufacturing base. That is a business-location decision, not proof of local package-delivery volumes. Tulsa’s reported acceptance is best understood as a step in making shared information available to independent operators, not a blanket permission or an evaluation of day-to-day operations.
+
+**Related on Robot Radio**
+
+*Cover: Jordan Michael Winn, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Downtown_Tulsa_Skyline.jpg). This downtown Tulsa skyline photograph is from 2014 and does not show SAFE-T operations or equipment. Cropped, darkened and typeset.*
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/shared-skies/en/tulsa-announces-faa-acceptance-of-a-shared-drone-airspace-system-2026-12-02/
+
+Original source: https://www.businesswire.com/news/home/20261202000237/en/FAA-Accepts-Nations-First-Citywide-Drone-Airspace-Awareness-System-in-Tulsa
+
+Related on Robot Radio:
+• Shared Skies, show RSS: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml
+• When a Rescue Drone Shows Up on the Display: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/shared-skies/en/when-a-rescue-drone-shows-up-on-the-display-2026-11-26/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/shared-skies/en/tulsa-announces-faa-acceptance-of-a-shared-drone-airspace-system-2026-12-02/</link>
+<guid isPermaLink="false">9ddd3f53-f12d-59b9-8ae7-9dfb40498856</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/9ddd3f53-f12d-59b9-8ae7-9dfb40498856-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ddd3f53-f12d-59b9-8ae7-9dfb40498856.mp3" length="2240304" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

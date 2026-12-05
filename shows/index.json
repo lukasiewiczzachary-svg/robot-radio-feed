@@ -1011,6 +1011,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3",
+     "audio_bytes": 1998514,
+     "audio_sha256": "d49d24ac025b7703d89a6bfed9e821fb01212887ce90703d1791f4d5152a102d",
+     "event_id": "machine-senses-spider-web-geometry-gives-robot-touch-sensors-a-new-pattern-2026-12-04",
+     "guid": "eccc4653-b590-5edf-bd30-aae4ca5438c8",
+     "locale": "en-us",
+     "source_ids": [
+      "0de9a0ef40f7cc27c4d1d24c5fac0d68951d1e6f4e3cbcc15f0869b3c5a9e743"
+     ],
+     "source_url": "https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html"
+    },
+    {
      "audio": "audio/12fb271b-4398-558a-b929-b87d2301c49b.mp3",
      "audio_bytes": 2244901,
      "audio_sha256": "2c08cdc044df5238ed6da231dee6383d0c669c3b23b335af02ddad5f50dcdb56",
@@ -1856,6 +1868,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/0f31b3b7-90a5-58b2-ad87-70476fb2bf8a.mp3",
+     "audio_bytes": 2002067,
+     "audio_sha256": "141fa290232403866d0adc118b296820d1e668c81c8a8d30f4b79da1eca296e8",
+     "event_id": "planetary-rovers-a-mars-orbiter-spots-spirit-and-the-gear-it-left-behind-2006-12-05",
+     "guid": "0f31b3b7-90a5-58b2-ad87-70476fb2bf8a",
+     "locale": "en-us",
+     "source_ids": [
+      "1f64f81c3f7efc5f98126fa715c73b4bf550f4e3f7698272f2a730dbca284897"
+     ],
+     "source_url": "https://science.nasa.gov/photojournal/mars-exploration-rover-landing-site-at-gusev-crater/"
+    },
+    {
      "audio": "audio/b084f2d8-66c8-5c36-98e1-515fba924eee.mp3",
      "audio_bytes": 2160892,
      "audio_sha256": "b6db1639bc62db7687bffe7b3233601f82a64f9a6a97be28fd38608443bfb352",
@@ -2445,6 +2469,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/0566a948-afc4-5cc2-90a4-89d2439035a5.mp3",
+     "audio_bytes": 1971974,
+     "audio_sha256": "3f50d7fd5bde9c2c19f4409dfed60a1b160730e117e6a67febba0eab1def6b7e",
+     "event_id": "robotics-capital-ottawa-backs-robotics-equipment-for-two-peel-region-manufacturers-2026-12-04",
+     "guid": "0566a948-afc4-5cc2-90a4-89d2439035a5",
+     "locale": "en-us",
+     "source_ids": [
+      "4f5e88b2bf5635c67a76152821e2742a198e9fc65f12968bdb676e1a195db9d5"
+     ],
+     "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html"
+    },
+    {
      "audio": "audio/e020a19a-f861-5db1-89a2-06c84b8c5203.mp3",
      "audio_bytes": 2126410,
      "audio_sha256": "267a42051c026df9d838cb7b9a8a0c2fe21254519ee4e518a766fe4d13bfdc4f",
@@ -2636,6 +2672,18 @@
   "shared-skies": {
    "feed": "shows/shared-skies/feed.xml",
    "items": [
+    {
+     "audio": "audio/9ddd3f53-f12d-59b9-8ae7-9dfb40498856.mp3",
+     "audio_bytes": 2240304,
+     "audio_sha256": "3a02835d4ee097388d89b6c72651dde703647fd1c996ac9951d5c12cf7f09b31",
+     "event_id": "shared-skies-tulsa-announces-faa-acceptance-of-a-shared-drone-airspace-system-2026-12-02",
+     "guid": "9ddd3f53-f12d-59b9-8ae7-9dfb40498856",
+     "locale": "en-us",
+     "source_ids": [
+      "af9c39eb8d3bd4bdec869f9980b11eb8ed90a53cef1e9d83f7f8e750c4bef93c"
+     ],
+     "source_url": "https://www.businesswire.com/news/home/20261202000237/en/FAA-Accepts-Nations-First-Citywide-Drone-Airspace-Awareness-System-in-Tulsa"
+    },
     {
      "audio": "audio/b1d744ae-f618-807a-c52a-501b2f450a76.mp3",
      "audio_bytes": 2831925,
@@ -4110,6 +4158,18 @@
   "vertical-flight": {
    "feed": "shows/vertical-flight/feed.xml",
    "items": [
+    {
+     "audio": "audio/70136b11-0955-57f1-a384-c5277cf765fa.mp3",
+     "audio_bytes": 1973855,
+     "audio_sha256": "e7376a0a1314b62c910b49d38200e9b39ab4a2ae1eed70dc86c1a50490f40d84",
+     "event_id": "vertical-flight-nasas-sierra-samples-greenhouse-gases-near-the-ground-2011-12-05",
+     "guid": "70136b11-0955-57f1-a384-c5277cf765fa",
+     "locale": "en-us",
+     "source_ids": [
+      "276e8ee2bcacab8d237f303ef6dd19e2595ae3238c1d1be36e121f08e41a8579"
+     ],
+     "source_url": "https://web.archive.org/web/20120108022456id_/http://www.nasa.gov:80/centers/ames/news/releases/2011/11-101AR.html"
+    },
     {
      "audio": "audio/5574a5dd-a214-bf0a-f8fc-9765759f2f36.mp3",
      "audio_bytes": 3684771,

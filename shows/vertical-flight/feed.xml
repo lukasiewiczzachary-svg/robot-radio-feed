@@ -60,5 +60,39 @@ Original source: https://ntrs.nasa.gov/citations/20100031107</description>
 <pubDate>Tue, 24 Aug 2010 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/007fbdb7-9f72-97a7-1910-4e0c12f417cd-cover.jpg"/><enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/007fbdb7-9f72-97a7-1910-4e0c12f417cd.mp3" length="2084614" type="audio/mpeg"/>
 </item>
+<item>
+<title>NASA’s SIERRA Samples Greenhouse Gases Near the Ground</title>
+<description>**Vertical Flight · December 5, 2011**
+
+A tower can record the air passing one point. A satellite can observe a broad region. NASA Ames Research Center is testing a way to connect those views: an uncrewed research aircraft called SIERRA, which the agency says collected measurements close to the surface at sites in California and Nevada.
+
+The aircraft carried instruments to measure carbon dioxide, methane and water vapor, along with a wind probe. Taken together, gas concentration and vertical air motion can help researchers estimate how rapidly a gas moves between the surface and the atmosphere. Principal investigator Laura Iraci noted that an aircraft can sample places where a permanent tower does not exist, including desert areas where moist soil can shift with the season.
+
+A concentration tells scientists how much of a gas is in a sample of air. It does not, by itself, tell them how rapidly that gas is moving into or out of the atmosphere. In the method NASA describes, known as eddy covariance, scientists look for a relationship between fluctuations in concentration and the vertical movement of air. That lets them estimate an exchange, rather than presenting a single reading as a measurement of how much the land emitted. In the NASA account, the aircraft complements instruments on the ground; it does not replace their continuous view of a fixed location.
+
+SIERRA took part in a June U.S.–Japan campaign that supported calibration and validation of Japan’s Greenhouse Gases Observing Satellite and investigated local sources and sinks of carbon dioxide and methane. NASA Ames researcher Matt Fladeland was scheduled to discuss the work at the American Geophysical Union meeting in San Francisco on December 5. The agency described support for future satellite data products as a goal, not as a result already delivered.
+
+The distinction matters because none of these observations alone answers the larger question of how carbon moves between land, ocean and air. A satellite can put local measurements into a wider geographic context; the nearer readings can help researchers understand the signals the satellite sees. NASA reported a demonstration of one way to make those readings. It did not report a comprehensive estimate of greenhouse-gas exchange for either state.
+
+**Related on Robot Radio**
+
+*Cover photo: Dan Dawson, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SIERRA-Systems_Integration_Evaluation_Remote_Research_Aircraft.jpg). This photo shows SIERRA on display at Palo Alto Airport Day on September 10, 2011, not on a greenhouse-gas measurement flight. Cropped with typography and shading added.*
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/vertical-flight/en/nasas-sierra-samples-greenhouse-gases-near-the-ground-2011-12-05/
+
+Original source: https://web.archive.org/web/20120108022456id_/http://www.nasa.gov:80/centers/ames/news/releases/2011/11-101AR.html
+
+Related on Robot Radio:
+• Vertical Flight, show RSS: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml
+• MIT’s Tiny Flying Robot Completes Ten Flips in Eleven Seconds: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/vertical-flight/en/mits-tiny-flying-robot-completes-ten-flips-in-eleven-seconds-2025-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>247</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/vertical-flight/en/nasas-sierra-samples-greenhouse-gases-near-the-ground-2011-12-05/</link>
+<guid isPermaLink="false">70136b11-0955-57f1-a384-c5277cf765fa</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/70136b11-0955-57f1-a384-c5277cf765fa-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/70136b11-0955-57f1-a384-c5277cf765fa.mp3" length="1973855" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -532,5 +532,37 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/12fb271b-4398-558a-b929-b87d2301c49b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12fb271b-4398-558a-b929-b87d2301c49b.mp3" length="2244901" type="audio/mpeg"/>
 </item>
+<item>
+<title>Spider-Web Geometry Gives Robot Touch Sensors a New Pattern</title>
+<description>**Machine Senses · December 4, 2026**
+
+A flexible robot sensor has to do more than show that something touched it. It also has to give the machine enough information to work out where the contact happened. An EPFL-led team working with the University of Bristol took inspiration from the irregular geometry of orb spider webs, rather than the material properties of silk.
+
+The team tested two web-inspired layouts against a grid and a regular ring-and-spoke pattern. It pressed printed sensors at different points and used a neural network to interpret their responses. The University of Bristol reports that the web-inspired designs correctly identified the contact region more than 92% of the time in the reported tests. The number describes those experiments, not the performance of a commercial robot or a safety system.
+
+Simulations helped the researchers investigate why the design worked. Changes at different points in an irregular pattern can produce more distinguishable signals, giving the software a better basis for telling two touches apart. The researchers also reported an advantage when some connections in the tested sensors were cut. That result is specific to their experiments and does not establish general damage tolerance.
+
+The team built prototype surfaces for a gripper, a fingertip and a larger area of a robot arm. These represent different ways to use a physical pattern to help a machine recognize the location of contact. The project still needs software to interpret the response; the contribution is that the sensor geometry changes the information the software receives.
+
+**Related on Robot Radio**
+
+*Cover: Sensor web skin for a robotic arm, © 2026 EPFL CREATE, via the University of Bristol. Cropped, darkened and typeset; adapted artwork licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Original photo](https://www.bristol.ac.uk/media-library/sites/news/2026/december/Spiderweb%20robot%20arm%20pic%20article.jpg).*
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/spider-web-geometry-gives-robot-touch-sensors-a-new-pattern-2026-12-04/
+
+Original source: https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html
+
+Related on Robot Radio:
+• Machine Senses, show RSS: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
+• When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>250</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/spider-web-geometry-gives-robot-touch-sensors-a-new-pattern-2026-12-04/</link>
+<guid isPermaLink="false">eccc4653-b590-5edf-bd30-aae4ca5438c8</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/eccc4653-b590-5edf-bd30-aae4ca5438c8-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3" length="1998514" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

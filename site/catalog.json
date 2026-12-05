@@ -1,6 +1,137 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "spider-web-geometry-gives-robot-touch-sensors-a-new-pattern-2026-12-04",
+    "lang": "en",
+    "title": "Spider-Web Geometry Gives Robot Touch Sensors a New Pattern",
+    "description": "**Machine Senses · December 4, 2026**",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html",
+    "paragraphs": [
+      "**Machine Senses · December 4, 2026**",
+      "A flexible robot sensor has to do more than show that something touched it. It also has to give the machine enough information to work out where the contact happened. An EPFL-led team working with the University of Bristol took inspiration from the irregular geometry of orb spider webs, rather than the material properties of silk.",
+      "The team tested two web-inspired layouts against a grid and a regular ring-and-spoke pattern. It pressed printed sensors at different points and used a neural network to interpret their responses. The University of Bristol reports that the web-inspired designs correctly identified the contact region more than 92% of the time in the reported tests. The number describes those experiments, not the performance of a commercial robot or a safety system.",
+      "Simulations helped the researchers investigate why the design worked. Changes at different points in an irregular pattern can produce more distinguishable signals, giving the software a better basis for telling two touches apart. The researchers also reported an advantage when some connections in the tested sensors were cut. That result is specific to their experiments and does not establish general damage tolerance.",
+      "The team built prototype surfaces for a gripper, a fingertip and a larger area of a robot arm. These represent different ways to use a physical pattern to help a machine recognize the location of contact. The project still needs software to interpret the response; the contribution is that the sensor geometry changes the information the software receives.",
+      "**Related on Robot Radio**",
+      "*Cover: Sensor web skin for a robotic arm, © 2026 EPFL CREATE, via the University of Bristol. Cropped, darkened and typeset; adapted artwork licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Original photo](https://www.bristol.ac.uk/media-library/sites/news/2026/december/Spiderweb%20robot%20arm%20pic%20article.jpg).*"
+    ],
+    "audio": {
+      "id": "eccc4653-b590-5edf-bd30-aae4ca5438c8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "ottawa-backs-robotics-equipment-for-two-peel-region-manufacturers-2026-12-04",
+    "lang": "en",
+    "title": "Ottawa Backs Robotics Equipment for Two Peel Region Manufacturers",
+    "description": "**Robotics Capital · December 4, 2026**",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+    "paragraphs": [
+      "**Robotics Capital · December 4, 2026**",
+      "Two Ontario manufacturing projects that specify robotics in their equipment plans account for nearly C$4.2 million of federal contributions announced today. The funding is part of a broader package for 15 businesses and organizations in Peel Region. It does not put a price on the robots alone, and the announcement describes planned purchases, not machines already operating.",
+      "Piston Automotive Canada is planning the company's first advanced manufacturing facility in Canada. FedDev Ontario lists a C$69.96 million total project cost and a C$3.5 million agency contribution. The plan includes tooling, robotics and other advanced manufacturing equipment. The announcement does not list individual machines or the work they will perform.",
+      "Custom Contract Manufacturing Services plans to install advanced machining and robotic equipment for a new product line. The agency puts the total cost of that project at C$1.535 million and its contribution at C$690,750. That is a line expansion with a specified equipment purpose, rather than a new manufacturing facility.",
+      "The two C$ figures are not two descriptions of the same thing. Total project cost is the budget for each undertaking. The federal contributions are the amounts the agency has announced toward those budgets. The region-wide announcement totals more than C$23 million across all recipients, not just the projects that explicitly mention robotics. The agency did not say when the machines will be running or when either project will reach production.",
+      "**Related on Robot Radio**",
+      "*Cover photo: Clemenspool, Stäubli Robots Line, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg). File photo of a separate line, not either announced project or equipment selected for them.*"
+    ],
+    "audio": {
+      "id": "0566a948-afc4-5cc2-90a4-89d2439035a5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0566a948-afc4-5cc2-90a4-89d2439035a5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "shared-skies",
+    "show_name": "Shared Skies",
+    "key": "tulsa-announces-faa-acceptance-of-a-shared-drone-airspace-system-2026-12-02",
+    "lang": "en",
+    "title": "Tulsa Announces FAA Acceptance of a Shared Drone Airspace System",
+    "description": "**Shared Skies · December 2, 2026**",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.businesswire.com/news/home/20261202000237/en/FAA-Accepts-Nations-First-Citywide-Drone-Airspace-Awareness-System-in-Tulsa",
+    "paragraphs": [
+      "**Shared Skies · December 2, 2026**",
+      "Tulsa Innovation Labs says the Federal Aviation Administration has accepted SAFE-T, a Tulsa-area project designed to give civilian operators a common view of the activity in their airspace. The announcement comes from the project’s organizers. It does not spell out permissions for individual flights or report safety outcomes.",
+      "The idea, according to Tulsa Innovation Labs, is to combine traffic information in one shared feed rather than leave each operator to plan around a separate picture. The Tulsa Fire Department participated in the acceptance process and already operates a first-responder drone program. The organizers say the system can support an expansion; they did not report completed expansion, faster response or any change in the number of calls served.",
+      "Skyway Range manages the system and is operated by Osage LLC, an enterprise of the Osage Nation. Tulsa Innovation Labs says Oklahoma company meerir developed the blueprint in partnership with ResilienX. It describes the project as part of the broader Tulsa Tech Hub, supported through a $51 million federal Economic Development Administration award. The award applies to the hub, not solely to SAFE-T.",
+      "Manna Air Delivery founder Bobby Healy said the project was a major reason the Irish-founded company selected Tulsa for its U.S. operations and manufacturing base. That is a business-location decision, not proof of local package-delivery volumes. Tulsa’s reported acceptance is best understood as a step in making shared information available to independent operators, not a blanket permission or an evaluation of day-to-day operations.",
+      "**Related on Robot Radio**",
+      "*Cover: Jordan Michael Winn, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Downtown_Tulsa_Skyline.jpg). This downtown Tulsa skyline photograph is from 2014 and does not show SAFE-T operations or equipment. Cropped, darkened and typeset.*"
+    ],
+    "audio": {
+      "id": "9ddd3f53-f12d-59b9-8ae7-9dfb40498856",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ddd3f53-f12d-59b9-8ae7-9dfb40498856.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "a-mars-orbiter-spots-spirit-and-the-gear-it-left-behind-2006-12-05",
+    "lang": "en",
+    "title": "A Mars Orbiter Spots Spirit and the Gear It Left Behind",
+    "description": "**Planetary Rovers · December 5, 2006**",
+    "original": "2006-12-05",
+    "published": "2006-12-05",
+    "source": "https://science.nasa.gov/photojournal/mars-exploration-rover-landing-site-at-gusev-crater/",
+    "paragraphs": [
+      "**Planetary Rovers · December 5, 2006**",
+      "NASA's newest orbital view of Spirit's landing area shows the rover, the tracks it left and what remains of the equipment that brought it safely to the Martian surface. In the annotated view added to NASA's Photojournal today, familiar landmarks from years of pictures sent by the rover fit into a single landscape in Gusev Crater.",
+      "The image identifies Bonneville Crater, which Spirit examined soon after landing, and Husband Hill, which it climbed during its traverse. NASA has marked four places of interest in the image. The parachute and protective back shell are visible in one area, the lander lies near a crater the team nicknamed Sleepy Hollow, and the heat shield rests near the edge of Bonneville Crater. Farther along the rover's route, Spirit and some of its tracks are visible near the layered plateau called Home Plate.",
+      "The view comes from HiRISE, the high-resolution camera on the Mars Reconnaissance Orbiter. NASA's Jet Propulsion Laboratory announced images of Spirit and the two Viking sites on December 4. NASA said Spirit's orbital image was already helping people plan its daily activities. Scientists can also compare orbital imagery of known terrain with photographs taken by the machines on the ground. NASA's team cited the second Viking site as a useful reference for evaluating ground roughness and boulders while studying possible landing areas for the planned Phoenix mission.",
+      "This is not a live position fix or a photograph of the rover's whole route. It shows what the orbiter could resolve in this particular observation. Comparing it with the rover's own pictures is how a tiny object in the frame becomes part of a usable view of the terrain.",
+      "**Related on Robot Radio**",
+      "*Cover: NASA/JPL-Caltech/University of Arizona, HiRISE image PIA01879. Cropped, shaded and typeset; courtesy of NASA's Photojournal.*"
+    ],
+    "audio": {
+      "id": "0f31b3b7-90a5-58b2-ad87-70476fb2bf8a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0f31b3b7-90a5-58b2-ad87-70476fb2bf8a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "vertical-flight",
+    "show_name": "Vertical Flight",
+    "key": "nasas-sierra-samples-greenhouse-gases-near-the-ground-2011-12-05",
+    "lang": "en",
+    "title": "NASA’s SIERRA Samples Greenhouse Gases Near the Ground",
+    "description": "**Vertical Flight · December 5, 2011**",
+    "original": "2011-12-05",
+    "published": "2011-12-05",
+    "source": "https://web.archive.org/web/20120108022456id_/http://www.nasa.gov:80/centers/ames/news/releases/2011/11-101AR.html",
+    "paragraphs": [
+      "**Vertical Flight · December 5, 2011**",
+      "A tower can record the air passing one point. A satellite can observe a broad region. NASA Ames Research Center is testing a way to connect those views: an uncrewed research aircraft called SIERRA, which the agency says collected measurements close to the surface at sites in California and Nevada.",
+      "The aircraft carried instruments to measure carbon dioxide, methane and water vapor, along with a wind probe. Taken together, gas concentration and vertical air motion can help researchers estimate how rapidly a gas moves between the surface and the atmosphere. Principal investigator Laura Iraci noted that an aircraft can sample places where a permanent tower does not exist, including desert areas where moist soil can shift with the season.",
+      "A concentration tells scientists how much of a gas is in a sample of air. It does not, by itself, tell them how rapidly that gas is moving into or out of the atmosphere. In the method NASA describes, known as eddy covariance, scientists look for a relationship between fluctuations in concentration and the vertical movement of air. That lets them estimate an exchange, rather than presenting a single reading as a measurement of how much the land emitted. In the NASA account, the aircraft complements instruments on the ground; it does not replace their continuous view of a fixed location.",
+      "SIERRA took part in a June U.S.–Japan campaign that supported calibration and validation of Japan’s Greenhouse Gases Observing Satellite and investigated local sources and sinks of carbon dioxide and methane. NASA Ames researcher Matt Fladeland was scheduled to discuss the work at the American Geophysical Union meeting in San Francisco on December 5. The agency described support for future satellite data products as a goal, not as a result already delivered.",
+      "The distinction matters because none of these observations alone answers the larger question of how carbon moves between land, ocean and air. A satellite can put local measurements into a wider geographic context; the nearer readings can help researchers understand the signals the satellite sees. NASA reported a demonstration of one way to make those readings. It did not report a comprehensive estimate of greenhouse-gas exchange for either state.",
+      "**Related on Robot Radio**",
+      "*Cover photo: Dan Dawson, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SIERRA-Systems_Integration_Evaluation_Remote_Research_Aircraft.jpg). This photo shows SIERRA on display at Palo Alto Airport Day on September 10, 2011, not on a greenhouse-gas measurement flight. Cropped with typography and shading added.*"
+    ],
+    "audio": {
+      "id": "70136b11-0955-57f1-a384-c5277cf765fa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/70136b11-0955-57f1-a384-c5277cf765fa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "fleet-control",
     "show_name": "Fleet Control",
     "key": "hexagon-and-mineral-resources-plan-to-automate-mine-haulage-2021-12-06",
