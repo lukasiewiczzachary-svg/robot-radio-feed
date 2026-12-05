@@ -328,5 +328,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/8e0927b1-33d5-5ad2-868e-7df98b804cc3-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e0927b1-33d5-5ad2-868e-7df98b804cc3.mp3" length="2652412" type="audio/mpeg"/>
 </item>
+<item>
+<title>RISE Gives Researchers a View Inside a Robot’s Conversation</title>
+<description>A Bielefeld University team published RISE, an open-source architecture for human-robot interaction research, on December 6, 2023 in Frontiers in Robotics and AI. The system aims to make dialogue behavior configurable, visible and easier to reproduce across interdisciplinary research teams.
+
+The authors describe a small installation and configuration exercise with seven testers using the virtual robot Floka and physical NAO, plus tutorial tests with five participants. Their examples include a Pepper study in which a researcher manually triggered robot behaviors and an automated study in which Floka gave verbal instructions to participants using a touchscreen.
+
+The architecture is intended to support researchers and developers with different technical backgrounds. New robot types or new actions still require integration work. The paper describes research tools and initial examples, not evidence of reliable autonomous assistance or clinical outcomes across real-world environments.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/rise-gives-researchers-a-view-inside-a-robots-conversation-2023-12-06/
+
+Original source: https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1245501/full
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml
+• Remote Hands: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>284</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/rise-gives-researchers-a-view-inside-a-robots-conversation-2023-12-06/</link>
+<guid isPermaLink="false">f82d48ed-13c9-5f65-8701-74bc61dee602</guid>
+<pubDate>Sat, 05 Dec 2026 07:53:28 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/f82d48ed-13c9-5f65-8701-74bc61dee602-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f82d48ed-13c9-5f65-8701-74bc61dee602.mp3" length="2276248" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

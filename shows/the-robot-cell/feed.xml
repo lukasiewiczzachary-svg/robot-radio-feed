@@ -1010,5 +1010,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/e8e3aea3-dbed-583b-898f-b44241a2082c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8e3aea3-dbed-583b-898f-b44241a2082c.mp3" length="2748333" type="audio/mpeg"/>
 </item>
+<item>
+<title>ABB Puts Three Robot Applications in One Connected-Factory Exhibit</title>
+<description>ABB announced on December 6, 2016 that its planned exhibit at the World Intelligent Manufacturing Summit in Nanjing would bring robot demonstrations together with connected power distribution, motor and drive monitoring, and manufacturing execution software.
+
+The company described an IRB 1200 labelling example, an IRB 120 face-painting demonstration and several YuMi collaborative robot applications for electronics product assembly, testing and packaging. ABB said visitors would be able to approach YuMi without fencing at the exhibit, a claim about the planned demonstration rather than evidence of safe unfenced use in every factory.
+
+ABB also planned a keynote by its technology chief Bazmi Husain. The 510-square-meter exhibit illustrated its approach to digital manufacturing in the context of the Made in China 2025 initiative. The release describes what ABB intended to show, not verified exhibition results, factory adoption or measured productivity improvements.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/abb-puts-three-robot-applications-in-one-connected-factory-exhibit-2016-12-06/
+
+Original source: https://new.abb.com/news/detail/45165/abb-displays-digital-solutions-at-the-world-intelligent-manufacturing-summit
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>272</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/abb-puts-three-robot-applications-in-one-connected-factory-exhibit-2016-12-06/</link>
+<guid isPermaLink="false">33736af0-d661-51c2-b8c8-cb0cd4489e08</guid>
+<pubDate>Sat, 05 Dec 2026 07:53:28 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/33736af0-d661-51c2-b8c8-cb0cd4489e08-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33736af0-d661-51c2-b8c8-cb0cd4489e08.mp3" length="2176774" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

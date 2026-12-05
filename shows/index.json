@@ -2157,6 +2157,18 @@
    "feed": "shows/remote-hands/feed.xml",
    "items": [
     {
+     "audio": "audio/fa123217-9303-540a-8a5d-29748c8a9da7.mp3",
+     "audio_bytes": 2418145,
+     "audio_sha256": "a807b4ec37fa3a0d7718c858110126a36e728752f3ebf446479273f9d35a04a9",
+     "event_id": "remote-hands-a-radiologist-in-toulon-examines-a-patient-at-sea-by-robot-2002-12-06",
+     "guid": "fa123217-9303-540a-8a5d-29748c8a9da7",
+     "locale": "en-us",
+     "source_ids": [
+      "e42bb9d82dd1ba045a812a04f6d52250adc5134301ed5a4f256ade4210d1d787"
+     ],
+     "source_url": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-76-2002-space-science-for-life-on-earth-future-astronaut-diagnostics-for-the-iss-brings-advances"
+    },
+    {
      "audio": "audio/cad5ea31-9fff-fcfd-1e28-104b4b95a477.mp3",
      "audio_bytes": 2938714,
      "audio_sha256": "cad5ea319ffffcfd1e28104b4b95a4778118aaf4a315a1b24c302890ff7e8012",
@@ -3303,6 +3315,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/f82d48ed-13c9-5f65-8701-74bc61dee602.mp3",
+     "audio_bytes": 2276248,
+     "audio_sha256": "6eb232af59bb0fc02dd231f9affa24b85028e62d3478ac2ef50ffe4eafa1e38b",
+     "event_id": "the-human-shift-rise-gives-researchers-a-view-inside-a-robots-conversation-2023-12-06",
+     "guid": "f82d48ed-13c9-5f65-8701-74bc61dee602",
+     "locale": "en-us",
+     "source_ids": [
+      "f062165e96147fc96690dd01df21e58ef570e834ed4ea0eb64027f9663df6f99"
+     ],
+     "source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1245501/full"
+    },
+    {
      "audio": "audio/8e0927b1-33d5-5ad2-868e-7df98b804cc3.mp3",
      "audio_bytes": 2652412,
      "audio_sha256": "d5925d9fc053431842a65aee7e4f62613781ac7ec846f890f6b2a4df6cca4b53",
@@ -3652,6 +3676,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/33736af0-d661-51c2-b8c8-cb0cd4489e08.mp3",
+     "audio_bytes": 2176774,
+     "audio_sha256": "821bf77f69ce9c0283dc319586490faf37c4360702279a9b2826ee396610123c",
+     "event_id": "the-robot-cell-abb-puts-three-robot-applications-in-one-connected-factory-exhibit-2016-12-06",
+     "guid": "33736af0-d661-51c2-b8c8-cb0cd4489e08",
+     "locale": "en-us",
+     "source_ids": [
+      "cf64ebf29baeefc4c865845f198d9a6670a8354db76773a97e752ede2ca293f0"
+     ],
+     "source_url": "https://new.abb.com/news/detail/45165/abb-displays-digital-solutions-at-the-world-intelligent-manufacturing-summit"
+    },
     {
      "audio": "audio/e8e3aea3-dbed-583b-898f-b44241a2082c.mp3",
      "audio_bytes": 2748333,

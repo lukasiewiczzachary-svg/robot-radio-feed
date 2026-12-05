@@ -1,6 +1,72 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "rise-gives-researchers-a-view-inside-a-robots-conversation-2023-12-06",
+    "lang": "en",
+    "title": "RISE Gives Researchers a View Inside a Robot’s Conversation",
+    "description": "A Bielefeld University team published RISE, an open-source architecture for human-robot interaction research, on December 6, 2023 in Frontiers in Robotics and AI. The system aims to make dialogue behavior configurable, visible and easier to reproduce across interdisciplinary research teams.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1245501/full",
+    "paragraphs": [
+      "A Bielefeld University team published RISE, an open-source architecture for human-robot interaction research, on December 6, 2023 in Frontiers in Robotics and AI. The system aims to make dialogue behavior configurable, visible and easier to reproduce across interdisciplinary research teams.",
+      "The authors describe a small installation and configuration exercise with seven testers using the virtual robot Floka and physical NAO, plus tutorial tests with five participants. Their examples include a Pepper study in which a researcher manually triggered robot behaviors and an automated study in which Floka gave verbal instructions to participants using a touchscreen.",
+      "The architecture is intended to support researchers and developers with different technical backgrounds. New robot types or new actions still require integration work. The paper describes research tools and initial examples, not evidence of reliable autonomous assistance or clinical outcomes across real-world environments."
+    ],
+    "audio": {
+      "id": "f82d48ed-13c9-5f65-8701-74bc61dee602",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f82d48ed-13c9-5f65-8701-74bc61dee602.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "abb-puts-three-robot-applications-in-one-connected-factory-exhibit-2016-12-06",
+    "lang": "en",
+    "title": "ABB Puts Three Robot Applications in One Connected-Factory Exhibit",
+    "description": "ABB announced on December 6, 2016 that its planned exhibit at the World Intelligent Manufacturing Summit in Nanjing would bring robot demonstrations together with connected power distribution, motor and drive monitoring, and manufacturing execution software.",
+    "original": "2016-12-06",
+    "published": "2016-12-06",
+    "source": "https://new.abb.com/news/detail/45165/abb-displays-digital-solutions-at-the-world-intelligent-manufacturing-summit",
+    "paragraphs": [
+      "ABB announced on December 6, 2016 that its planned exhibit at the World Intelligent Manufacturing Summit in Nanjing would bring robot demonstrations together with connected power distribution, motor and drive monitoring, and manufacturing execution software.",
+      "The company described an IRB 1200 labelling example, an IRB 120 face-painting demonstration and several YuMi collaborative robot applications for electronics product assembly, testing and packaging. ABB said visitors would be able to approach YuMi without fencing at the exhibit, a claim about the planned demonstration rather than evidence of safe unfenced use in every factory.",
+      "ABB also planned a keynote by its technology chief Bazmi Husain. The 510-square-meter exhibit illustrated its approach to digital manufacturing in the context of the Made in China 2025 initiative. The release describes what ABB intended to show, not verified exhibition results, factory adoption or measured productivity improvements."
+    ],
+    "audio": {
+      "id": "33736af0-d661-51c2-b8c8-cb0cd4489e08",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33736af0-d661-51c2-b8c8-cb0cd4489e08.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "a-radiologist-in-toulon-examines-a-patient-at-sea-by-robot-2002-12-06",
+    "lang": "en",
+    "title": "A Radiologist in Toulon Examines a Patient at Sea by Robot",
+    "description": "On December 6, 2002, the European Space Agency reported that a radiologist at St Anne's Hospital in Toulon had used a teleoperated robot arm to examine a test patient aboard the French hospital ship Sirocco the previous day. The project combined the arm, videoconferencing and satellite communications. ESA described it as the first real-time demonstration of teleoperated robotic echographic diagnosis in a remote situation.",
+    "original": "2002-12-06",
+    "published": "2002-12-06",
+    "source": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-76-2002-space-science-for-life-on-earth-future-astronaut-diagnostics-for-the-iss-brings-advances",
+    "paragraphs": [
+      "On December 6, 2002, the European Space Agency reported that a radiologist at St Anne's Hospital in Toulon had used a teleoperated robot arm to examine a test patient aboard the French hospital ship Sirocco the previous day. The project combined the arm, videoconferencing and satellite communications. ESA described it as the first real-time demonstration of teleoperated robotic echographic diagnosis in a remote situation.",
+      "ESA initiated the project with researchers from the University of Tours, the Vision and Robotics Laboratory at Bourges, Sinters Toulouse and the French space agency CNES. The agency said the work might help investigate remote diagnostic care aboard the International Space Station and in places where radiologists were difficult to reach, including rural hospitals and ships at sea.",
+      "The demonstration showed a reported remote examination in a particular setting. The announcement did not provide comparative clinical accuracy, examination duration or evidence of routine deployment. ESA's plans for spaceflight and wider medical use were prospective."
+    ],
+    "audio": {
+      "id": "fa123217-9303-540a-8a5d-29748c8a9da7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fa123217-9303-540a-8a5d-29748c8a9da7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "two-bakery-simulations-two-different-gains-from-robot-automation-2024-12-06",

@@ -224,5 +224,29 @@ Original source: https://patents.google.com/patent/DE2000013A1/de</description>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/dc2aebf6-fb8f-203e-ae25-0c21956a362b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc2aebf6-fb8f-203e-ae25-0c21956a362b.mp3" length="2370498" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Radiologist in Toulon Examines a Patient at Sea by Robot</title>
+<description>On December 6, 2002, the European Space Agency reported that a radiologist at St Anne&#x27;s Hospital in Toulon had used a teleoperated robot arm to examine a test patient aboard the French hospital ship Sirocco the previous day. The project combined the arm, videoconferencing and satellite communications. ESA described it as the first real-time demonstration of teleoperated robotic echographic diagnosis in a remote situation.
+
+ESA initiated the project with researchers from the University of Tours, the Vision and Robotics Laboratory at Bourges, Sinters Toulouse and the French space agency CNES. The agency said the work might help investigate remote diagnostic care aboard the International Space Station and in places where radiologists were difficult to reach, including rural hospitals and ships at sea.
+
+The demonstration showed a reported remote examination in a particular setting. The announcement did not provide comparative clinical accuracy, examination duration or evidence of routine deployment. ESA&#x27;s plans for spaceflight and wider medical use were prospective.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/a-radiologist-in-toulon-examines-a-patient-at-sea-by-robot-2002-12-06/
+
+Original source: https://www.esa.int/media-advisories/news-media/media/media-advisories/n-76-2002-space-science-for-life-on-earth-future-astronaut-diagnostics-for-the-iss-brings-advances
+
+Related on Robot Radio:
+• Remote Hands: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>302</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/remote-hands/en/a-radiologist-in-toulon-examines-a-patient-at-sea-by-robot-2002-12-06/</link>
+<guid isPermaLink="false">fa123217-9303-540a-8a5d-29748c8a9da7</guid>
+<pubDate>Sat, 05 Dec 2026 07:53:28 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/fa123217-9303-540a-8a5d-29748c8a9da7-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fa123217-9303-540a-8a5d-29748c8a9da7.mp3" length="2418145" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
