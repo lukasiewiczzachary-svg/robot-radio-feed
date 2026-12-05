@@ -169,25 +169,8 @@ Original source: https://patentimages.storage.googleapis.com/53/cf/d0/47c056d759
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/58eb961e-5e8a-1753-bf54-be36ea2dceb0.mp3" length="3060549" type="audio/mpeg"/>
 </item>
 <item>
-<title>How a Collator Remembers a Bad Book</title>
-<description>A patent issued August 25, 1970 describes keeping the conveyor moving while precisely tracking a defective book until it reaches a rejection point.
-
-Patent number three million five hundred twenty five thousand five hundred sixteen was granted this day to describe a signature collating system, the kind of machine that gathers printed signatures from a row of feeders and assembles them into a complete book before it goes on to binding.
-
-The patent opens by describing how collating lines have long worked. A series of feeders, each holding its own signature, deposits sheets in sequence onto a moving conveyor. A caliper at each feeder measures what passes through, checking for a missing sheet, an extra sheet, or some other delivery fault. In older designs, any single fault detected by any caliper stopped the whole line so an attendant could find and fix the problem by hand.
-
-The inventors propose a different approach, one meant to keep the line running at full speed. Each feeder still gets its own caliper, but instead of halting the machine the moment a fault is caught, the fault is recorded as an electrical pulse and fed into a shift register, a chain of connected memory elements that advances one step every time the conveyor advances one station. Because the register moves in step with the physical book, the pulse representing the fault stays tied to the specific book that caused it as that book continues down the line.
-
-When the marked book reaches a reject station positioned beyond the last feeder, the stored pulse reaches the end of the register and triggers a solenoid that kicks the imperfect book out of the delivery path. The patent is explicit that this ejection happens without any slowdown or stoppage of the conveyor. Other books on the line, undisturbed, continue straight through to binding.
-
-This is presented as a proposed design rather than a report of results from a running installation. The document describes how the mechanism is meant to function, including gate logic and station spacing, without reporting measured production rates or field performance figures.
-
-The patent separately addresses why calipering a finished book at the end of the line, rather than at each feeder, was found unreliable. Paper stock supplied to printers varies in thickness from sheet to sheet, and when several signatures are gathered into one book those small variations accumulate. The patent states that this cumulative thickness variation can exceed the thickness of a single signature, which means a caliper reading taken only at the end of the line cannot reliably tell a genuinely defective book from one that is simply built from thicker or thinner paper. That is the stated reason for putting a caliper at each individual feeder instead.
-
-The design also distinguishes between a single transient fault and a pattern of repeated faults from the same feeder. One isolated malfunction signal from a given caliper results only in that one book being rejected downstream, with the conveyor continuing to run. But the patent describes a second monitoring path built from AND gates that watches for a train of malfunction signals coming from the same feeder's switch in direct succession. In the specific example given in the patent, two malfunction signals in a row from one feeder are treated as a gross malfunction, and that condition trips a relay that cuts power to the drive and stops the entire collating system, rather than simply ejecting another book.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/how-a-collator-remembers-a-bad-book-1970-08-25/
-Original source: https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf</description>
+<title>A Book Collator Tracks Defective Copies to the Rejection Point</title>
+<description>&lt;p&gt;US Patent 3525516, issued August 25, 1970, described a book-signature collating system that detects feed problems and follows defective copies through the production line until they can be rejected. The design distinguishes removing an individual defective book from stopping the line after repeated problems. The patent reports a proposed system, not measured reliability or a documented commercial installation.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/how-a-collator-remembers-a-bad-book-1970-08-25/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-a-letter-has-to-wait-1970-07-07/&quot;&gt;A Letter-Sorting Buffer Keeps Envelopes and Addresses Together&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>353</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -505,6 +488,30 @@ Related on Robot Radio:
 <pubDate>Sat, 05 Dec 2026 13:02:28 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/4189e06a-6899-55bf-a27f-4a2f5096bff6-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4189e06a-6899-55bf-a27f-4a2f5096bff6.mp3" length="2081479" type="audio/mpeg"/>
+</item>
+<item>
+<title>Kardex Reports a Live Robotic Picking Pilot at Bleckmann</title>
+<description>&lt;p&gt;Kardex reported on a pilot at Bleckmann&amp;#x27;s fulfillment operation in Bergen op Zoom, Netherlands, combining AutoStore CarouselAI robotic picking with automated order allocation. According to the supplier, the installation has been operating since July 1, 2026.&lt;/p&gt;&lt;p&gt;The order was placed in late 2025, with commissioning and final testing preceding the July go-live. The pilot is intended to run for three years. The December announcement describes an existing collaboration, not a new December launch or independently measured performance.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/kardex-reports-a-live-robotic-picking-pilot-at-bleckmann-2026-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>273</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/kardex-reports-a-live-robotic-picking-pilot-at-bleckmann-2026-12-03/</link>
+<guid isPermaLink="false">b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3</guid>
+<pubDate>Sat, 05 Dec 2026 13:15:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3.mp3" length="2187014" type="audio/mpeg"/>
+</item>
+<item>
+<title>Festo Commissions KNAPP for Three European Logistics Projects</title>
+<description>&lt;p&gt;KNAPP announced three logistics projects for Festo: warehouse software modernization at the Rohrbach and Scharnhausen manufacturing centers in Germany and an expansion of warehouse automation at Pieterlen, Switzerland.&lt;/p&gt;&lt;p&gt;The supplier described the plans as part of Festo&amp;#x27;s wider software and logistics strategy. The announcement concerns commissions and planned work, not completed installations or measured performance. The original press information is dated November 30; its December 2 category timestamp is not a new release.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/festo-commissions-knapp-for-three-european-logistics-projects-2026-11-30/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.knapp.com/en/newsroom/press/festo-commissions-knapp-to-modernize-their-software-and-implement-a-new-logistics-system/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>283</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/festo-commissions-knapp-for-three-european-logistics-projects-2026-11-30/</link>
+<guid isPermaLink="false">1f2aeb64-0162-5b5e-9503-b74bc9ece44b</guid>
+<pubDate>Sat, 05 Dec 2026 13:15:01 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/1f2aeb64-0162-5b5e-9503-b74bc9ece44b-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f2aeb64-0162-5b5e-9503-b74bc9ece44b.mp3" length="2268098" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>

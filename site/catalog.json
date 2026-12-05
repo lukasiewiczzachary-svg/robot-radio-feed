@@ -1,6 +1,112 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "macao-polytechnic-university-and-ep-equipment-establish-a-logistics-research-center-2026-12-03",
+    "lang": "en",
+    "title": "Macao Polytechnic University and EP Equipment Establish a Logistics Research Center",
+    "description": "Macao Polytechnic University reported on the December 1 inauguration of its joint industry-university-research innovation center with Zhejiang E-P Equipment. The cooperation agreement connects university research and education with industrial logistics expertise.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.gcs.gov.mo/news/detail/en/N26LCpIzyL",
+    "paragraphs": [
+      "Macao Polytechnic University reported on the December 1 inauguration of its joint industry-university-research innovation center with Zhejiang E-P Equipment. The cooperation agreement connects university research and education with industrial logistics expertise.",
+      "The partners described plans for a showroom, research institute, testing base and industrial facilities in Hengqin, alongside talent development. These plans are prospective; the report does not establish that every proposed facility exists or document educational and commercial outcomes."
+    ],
+    "audio": {
+      "id": "d3c00c76-3015-5e9b-ae81-8fcfc565e80a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d3c00c76-3015-5e9b-ae81-8fcfc565e80a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "festo-commissions-knapp-for-three-european-logistics-projects-2026-11-30",
+    "lang": "en",
+    "title": "Festo Commissions KNAPP for Three European Logistics Projects",
+    "description": "KNAPP announced three logistics projects for Festo: warehouse software modernization at the Rohrbach and Scharnhausen manufacturing centers in Germany and an expansion of warehouse automation at Pieterlen, Switzerland.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://www.knapp.com/en/newsroom/press/festo-commissions-knapp-to-modernize-their-software-and-implement-a-new-logistics-system/",
+    "paragraphs": [
+      "KNAPP announced three logistics projects for Festo: warehouse software modernization at the Rohrbach and Scharnhausen manufacturing centers in Germany and an expansion of warehouse automation at Pieterlen, Switzerland.",
+      "The supplier described the plans as part of Festo's wider software and logistics strategy. The announcement concerns commissions and planned work, not completed installations or measured performance. The original press information is dated November 30; its December 2 category timestamp is not a new release."
+    ],
+    "audio": {
+      "id": "1f2aeb64-0162-5b5e-9503-b74bc9ece44b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f2aeb64-0162-5b5e-9503-b74bc9ece44b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "kardex-reports-a-live-robotic-picking-pilot-at-bleckmann-2026-12-03",
+    "lang": "en",
+    "title": "Kardex Reports a Live Robotic Picking Pilot at Bleckmann",
+    "description": "Kardex reported on a pilot at Bleckmann's fulfillment operation in Bergen op Zoom, Netherlands, combining AutoStore CarouselAI robotic picking with automated order allocation. According to the supplier, the installation has been operating since July 1, 2026.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai",
+    "paragraphs": [
+      "Kardex reported on a pilot at Bleckmann's fulfillment operation in Bergen op Zoom, Netherlands, combining AutoStore CarouselAI robotic picking with automated order allocation. According to the supplier, the installation has been operating since July 1, 2026.",
+      "The order was placed in late 2025, with commissioning and final testing preceding the July go-live. The pilot is intended to run for three years. The December announcement describes an existing collaboration, not a new December launch or independently measured performance."
+    ],
+    "audio": {
+      "id": "b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "agibot-signs-separate-cooperation-agreements-with-macao-and-hengqin-2026-12-04",
+    "lang": "en",
+    "title": "AGIBOT Signs Separate Cooperation Agreements With Macao and Hengqin",
+    "description": "AGIBOT announced that it signed a memorandum of understanding with Macao's Economic and Technological Development Bureau and a separate framework cooperation agreement with Hengqin's Industrial Development Bureau. The Macao government issued a corroborating report.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+    "paragraphs": [
+      "AGIBOT announced that it signed a memorandum of understanding with Macao's Economic and Technological Development Bureau and a separate framework cooperation agreement with Hengqin's Industrial Development Bureau. The Macao government issued a corroborating report.",
+      "The company described plans to expand local business relationships and explore opportunities in tourism, hospitality and other services, including a planned local operating entity in Macao. The agreements establish a framework for cooperation rather than evidence of completed new deployments, sales or guaranteed outcomes.",
+      "[Official Macao government report](https://www.gov.mo/pt/noticias/858050/)"
+    ],
+    "audio": {
+      "id": "94a0a52c-c7f4-57e7-8deb-fd2c71eb9889",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/94a0a52c-c7f4-57e7-8deb-fd2c71eb9889.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "tactilia-opens-its-munich-robotics-development-site-2026-12-04",
+    "lang": "en",
+    "title": "TACTILIA Opens Its Munich Robotics Development Site",
+    "description": "TACTILIA Robotics, a technology spin-off of SCHUNK focused on industrial robotic hands, reported that it had formally opened its Munich location on December 2. Its new premises include offices, a showroom, workshops and testing facilities.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.tactilia-robotics.com/tactilia-munich-site/",
+    "paragraphs": [
+      "TACTILIA Robotics, a technology spin-off of SCHUNK focused on industrial robotic hands, reported that it had formally opened its Munich location on December 2. Its new premises include offices, a showroom, workshops and testing facilities.",
+      "The company expects its team to grow to approximately 30 employees by early 2027 and describes its existing connection to SCHUNK's industrial experience. The opening is an organizational milestone; the announcement does not establish independently verified industrial performance or completed future hiring."
+    ],
+    "audio": {
+      "id": "d10b82c0-c823-5945-ac2d-f26cf79b7c70",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d10b82c0-c823-5945-ac2d-f26cf79b7c70.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "varner-separates-online-orders-from-store-supply-with-a-second-autostore-2023-12-06",
@@ -10961,8 +11067,8 @@
     "show_name": "The Automated Port",
     "key": "how-a-container-changed-cranes-at-the-dock-1970-12-01",
     "lang": "en",
-    "title": "How a Container Changed Cranes at the Dock",
-    "description": "A 1970 port patent divided unloading, transfer and vertical storage among separate machines. The proposal put a deliberate handoff between the ship and the storage building, without documenting a working installation.",
+    "title": "A Container Terminal Divides the Work Between Separate Cranes",
+    "description": "On December 1, 1970, Robert R. Young’s US Patent 3543952, assigned to Kaiser Industries Corporation, described a freight terminal that separated vessel-side handling, dockside transfer and storage. Rather than assigning every move to one crane, the patent proposed distinct roles and handoffs for container handling and vertical storage. It was a design proposal, not a documented operating installation.",
     "original": "1970-12-01",
     "published": "1970-12-01",
     "source": "https://patentimages.storage.googleapis.com/6e/d6/f6/55ba40d6958c75/US3543952.pdf",
@@ -11439,8 +11545,8 @@
     "show_name": "Machine Senses",
     "key": "photoelectric-bottle-shape-1970-09-15",
     "lang": "en",
-    "title": "What a Bottle’s Shadow Can Tell You",
-    "description": "A 1970 patent puts paired light sensors on either side of the expected edge to check the shape of a rotating bottle.",
+    "title": "A Bottle’s Shadow Checks Its Shape",
+    "description": "On September 15, 1970, Richard Heaney and George Sarnack received US Patent 3529169, describing a way to inspect the outline of rotating glass bottles using light and paired sensors. The proposal compared the silhouette with an acceptable shape, illustrating a way to distinguish a deviation from ordinary variation on a production line. The grant describes the method, not measured defect rates or commercial installation.",
     "original": "1970-09-15",
     "published": "1970-09-15",
     "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169",
@@ -11491,8 +11597,8 @@
     "show_name": "Machine Senses",
     "key": "how-fillers-get-feedback-1970-09-08",
     "lang": "en",
-    "title": "How Fillers Get Feedback",
-    "description": "Two patents describe different feedback in factory filling: sensing the liquid level during a fill and weighing packages after filling.",
+    "title": "Two Filling Patents Contrast Immediate Cutoff and Later Feedback",
+    "description": "US Patent 3527267, granted to A. Moore on September 8, 1970, and US Patent 3367433, granted February 6, 1968, address different questions in automated filling. One describes sensing a liquid level to stop an individual fill; the other describes feedback from weighing finished packages to correct future fills. The two separate disclosures illustrate immediate cutoff versus measurement after completion, not a demonstrated combined system.",
     "original": "1970-09-08",
     "published": "1970-09-08",
     "source": "https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf",
@@ -11611,8 +11717,8 @@
     "show_name": "Warehouse on Wheels",
     "key": "where-the-warehouse-stops-1970-09-01",
     "lang": "en",
-    "title": "Where the Warehouse Stops",
-    "description": "Two 1970 patents distinguish sharing a route between warehouse vehicles from aligning a retrieval carrier with an exact storage opening.",
+    "title": "A Warehouse Design Separates Full Loads From Small Orders",
+    "description": "Wayne G. Atwater’s US Patent 3526327, issued September 1, 1970, proposed dividing warehouse handling between full loads and smaller orders. US Patent 3516557, issued June 23, 1970, describes positioning a retrieval carrier opposite a selected storage opening. Together the separate grants illustrate distinct storage-and-retrieval challenges; neither reports a combined system or measured operating performance.",
     "original": "1970-09-01",
     "published": "1970-09-01",
     "source": "https://patentimages.storage.googleapis.com/63/10/ba/0d9c340d46f7da/US3526327.pdf",
@@ -11748,8 +11854,8 @@
     "show_name": "Pick, Pack, Sort",
     "key": "how-a-collator-remembers-a-bad-book-1970-08-25",
     "lang": "en",
-    "title": "How a Collator Remembers a Bad Book",
-    "description": "Robot Radio archival coverage, August 25, 1970: US Patent 3525516 describes a signature collating system in which calipers at each feeder detect malfunctions, a shift register tracks the faulty book through the line, and the system ejects single bad books downstream while stopping entirely only after repeated faults at one station.",
+    "title": "A Book Collator Tracks Defective Copies to the Rejection Point",
+    "description": "US Patent 3525516, issued August 25, 1970, described a book-signature collating system that detects feed problems and follows defective copies through the production line until they can be rejected. The design distinguishes removing an individual defective book from stopping the line after repeated problems. The patent reports a proposed system, not measured reliability or a documented commercial installation.",
     "original": "1970-08-25",
     "published": "1970-08-25",
     "source": "https://patentimages.storage.googleapis.com/20/56/86/34d9097471f791/US3525516.pdf",

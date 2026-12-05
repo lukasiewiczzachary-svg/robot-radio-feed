@@ -1838,6 +1838,30 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/1f2aeb64-0162-5b5e-9503-b74bc9ece44b.mp3",
+     "audio_bytes": 2268098,
+     "audio_sha256": "8da669bbe3ff2b746be883966be8865b31e12da965c646580b0bc9640387a17c",
+     "event_id": "pick-pack-sort-festo-commissions-knapp-for-three-european-logistics-projects-2026-11-30",
+     "guid": "1f2aeb64-0162-5b5e-9503-b74bc9ece44b",
+     "locale": "en-us",
+     "source_ids": [
+      "f16991edaf4b72e7237402343e235d104460398b7d123484ab72a5a2ed0ea567"
+     ],
+     "source_url": "https://www.knapp.com/en/newsroom/press/festo-commissions-knapp-to-modernize-their-software-and-implement-a-new-logistics-system/"
+    },
+    {
+     "audio": "audio/b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3.mp3",
+     "audio_bytes": 2187014,
+     "audio_sha256": "c6a938dac2d2c68507b57a8eb179267394fc17285a80e5d4a092f5bfb5e5f0a3",
+     "event_id": "pick-pack-sort-kardex-reports-a-live-robotic-picking-pilot-at-bleckmann-2026-12-03",
+     "guid": "b3a1963a-d9d4-5f2e-b7df-42a6b5b4b9e3",
+     "locale": "en-us",
+     "source_ids": [
+      "09a6bc097eeae262cbcf72384a9ac6951b4839bea0e631548df6b35002fcd6d9"
+     ],
+     "source_url": "https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai"
+    },
+    {
      "audio": "audio/4189e06a-6899-55bf-a27f-4a2f5096bff6.mp3",
      "audio_bytes": 2081479,
      "audio_sha256": "b569558850ae3ca6c59bb07252241596987932f1e5803019618e5132a41de667",
@@ -2901,6 +2925,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/94a0a52c-c7f4-57e7-8deb-fd2c71eb9889.mp3",
+     "audio_bytes": 2169251,
+     "audio_sha256": "a1985958239353c12fc957ce731dd3ae00b5ea28ac61a7254428f6907e43b9a9",
+     "event_id": "robotics-capital-agibot-signs-separate-cooperation-agreements-with-macao-and-hengqin-2026-12-04",
+     "guid": "94a0a52c-c7f4-57e7-8deb-fd2c71eb9889",
+     "locale": "en-us",
+     "source_ids": [
+      "ab1c511c23babed4211bcb462e1a70031b87c709fe50e9420423241693ff6762"
+     ],
+     "source_url": "https://agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+    },
+    {
+     "audio": "audio/d10b82c0-c823-5945-ac2d-f26cf79b7c70.mp3",
+     "audio_bytes": 2172594,
+     "audio_sha256": "f91a0d7d38d5c6e7a429fa4f4f287f2e3611fd08e56db419a090c6b8d571819d",
+     "event_id": "robotics-capital-tactilia-opens-its-munich-robotics-development-site-2026-12-04",
+     "guid": "d10b82c0-c823-5945-ac2d-f26cf79b7c70",
+     "locale": "en-us",
+     "source_ids": [
+      "af77eb444c9ab7500284a1e1721f12ac5a80ccf1af6210cb875e3014cccc9b1c"
+     ],
+     "source_url": "https://www.tactilia-robotics.com/tactilia-munich-site/"
+    },
+    {
      "audio": "audio/b3caf0ae-793b-5dc4-a5fd-09902d14b0f6.mp3",
      "audio_bytes": 2274576,
      "audio_sha256": "2a883cf43bec4d1d373c2ec7cf8f9fc552bdcdf961970d8857a448248efa024e",
@@ -3914,6 +3962,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/d3c00c76-3015-5e9b-ae81-8fcfc565e80a.mp3",
+     "audio_bytes": 2337897,
+     "audio_sha256": "e3631ebe3fc70bc912c03b94ee8354bb4f1ac65e8cb7d9f4fcd416045bd27489",
+     "event_id": "the-human-shift-macao-polytechnic-university-and-ep-equipment-establish-a-logistics-research-center-2026-12-03",
+     "guid": "d3c00c76-3015-5e9b-ae81-8fcfc565e80a",
+     "locale": "en-us",
+     "source_ids": [
+      "91fff545f25eb19fe9bd36157dc2adb7b5994120b8f358b990dece3f87688fe0"
+     ],
+     "source_url": "https://www.gcs.gov.mo/news/detail/en/N26LCpIzyL"
+    },
     {
      "audio": "audio/c4b2b0ee-2074-594a-9a86-9604ea445a7e.mp3",
      "audio_bytes": 2343331,

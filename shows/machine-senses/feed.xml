@@ -189,23 +189,8 @@ Original source: https://patentimages.storage.googleapis.com/2d/44/fb/dab8f87012
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/de004201-ef97-e984-043d-720b4055b203.mp3" length="2734958" type="audio/mpeg"/>
 </item>
 <item>
-<title>How Fillers Get Feedback</title>
-<description>A patent issued September 8, 1970 describes a way to stop filling at a specified liquid level. An earlier grant dated February 6, 1968 describes measuring filled packages and controlling corrections to a filler. The records distinguish an immediate cutoff from feedback based on finished packages.
-
-A moving line of containers presents a deceptively simple question. How does a machine know when it has put in enough? That question can refer to the container under the nozzle now, or to the behavior of the filler over a run of many containers. A patent issued September 8, 1970 describes a way to answer the first question by detecting a liquid level. A patent from two years earlier describes a system that weighs filled packages and can adjust the machine that filled them. Those are two different kinds of feedback, even though both concern the amount a machine dispenses.
-
-Start with the newer patent. It describes a line in which containers move through a filling machine. A filling head has a nozzle that enters a container during filling and is withdrawn afterward. Inside that nozzle is an air sensing tube. The tube gives the control system a way to recognize a condition inside the container while the product is still flowing. That matters because the design is not simply waiting a set amount of time and hoping each container has reached the intended level when the time is up.
-
-The patent describes what happens at the tube opening. Before the product reaches it, air can pass through. When the product rises high enough to block the opening, the pressure in the tube rises. The control unit uses that change to shut off the product fill valve. The amount of air pressure is not a measurement of the weight of the product. It is a signal that the liquid has reached the position of the tube opening. The nozzle, the tube and the valve together connect a point inside a moving container to the decision to stop that fill.
-
-There is a distinction between the pressure signal and the event it stands for. The machine wants to know whether the product has reached a height. The control responds to a change in air pressure, which the patent ties to that height by placing the tube where the product can reach it. The machine does not need a person watching the bottle or reading a mark. What its control sees is a change in the sensing line. The filling mechanism responds to that change while the container is still being filled.
-
-Now consider the earlier patent. Its device is a checkweigher. A package reaches the scale after it has already been filled. The system is meant to let packages in the accepted weight range pass through. It can divert packages that weigh too little to one path and packages that weigh too much to another. The comparison here is about the weight of a filled article. It is not about whether liquid has reached the height of a tube while a nozzle is in the container.
-
-The earlier patent does not end at sorting. It also describes a connection back to the filler. The complete system can take weight samples periodically and use those results to control a motor that corrects the fill. This is easy to confuse with shutting off the fill valve in the newer patent, but it is a separate action. The container on the checkweigher is finished. A correction made in response to a weight sample is directed back to the filling device. It cannot change how much was already put in the package that supplied the sample.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/how-fillers-get-feedback-1970-09-08/
-Original source: https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf</description>
+<title>Two Filling Patents Contrast Immediate Cutoff and Later Feedback</title>
+<description>&lt;p&gt;US Patent 3527267, granted to A. Moore on September 8, 1970, and US Patent 3367433, granted February 6, 1968, address different questions in automated filling. One describes sensing a liquid level to stop an individual fill; the other describes feedback from weighing finished packages to correct future fills. The two separate disclosures illustrate immediate cutoff versus measurement after completion, not a demonstrated combined system.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/how-fillers-get-feedback-1970-09-08/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/07/ec/7a/e7658cdd9b043f/US3527267.pdf&quot;&gt;Original source&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/79/55/90/804b965bb941fd/US3367433.pdf&quot;&gt;Earlier original patent&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses&quot;&gt;Machine Senses&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-light-decides-which-sheet-moves-on-1970-10-20/&quot;&gt;Optical Inspection Distinguishes Sheet Defects from Normal Openings&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>366</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -254,15 +239,8 @@ Original source: https://ntrs.nasa.gov/api/citations/19770017890/downloads/19770
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/76722210-3aa6-a411-1830-854e195f7d8a.mp3" length="2310939" type="audio/mpeg"/>
 </item>
 <item>
-<title>What a Bottle’s Shadow Can Tell You</title>
-<description>A U.S. patent issued September 15, 1970 describes an inspection station that uses the edge of a bottle’s shadow to check its shape. A conveyor brings glassware in single file. At the station, a belt rotates each bottle around its upright axis while a beam of light projects its profile onto an array of sensors.
-
-Each pair of sensors straddles the position of an acceptable edge. As the bottle turns, an edge that moves too far inward or outward can change one of the sensor signals. The distance between the sensors sets the permitted amount of deviation at that point.
-
-The patent shows how that signal could operate an indicator or a reject gate. It is a proposal for gauging external shape, not proof of a production installation or a machine that detects every defect inside a bottle.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/photoelectric-bottle-shape-1970-09-15/
-Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169</description>
+<title>A Bottle’s Shadow Checks Its Shape</title>
+<description>&lt;p&gt;On September 15, 1970, Richard Heaney and George Sarnack received US Patent 3529169, describing a way to inspect the outline of rotating glass bottles using light and paired sensors. The proposal compared the silhouette with an acceptable shape, illustrating a way to distinguish a deviation from ordinary variation on a production line. The grant describes the method, not measured defect rates or commercial installation.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/photoelectric-bottle-shape-1970-09-15/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3529169&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses&quot;&gt;Machine Senses&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-light-decides-which-sheet-moves-on-1970-10-20/&quot;&gt;Optical Inspection Distinguishes Sheet Defects from Normal Openings&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>272</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
