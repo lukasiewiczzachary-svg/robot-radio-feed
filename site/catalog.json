@@ -1,6 +1,91 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "hang-feng-signs-a-1-million-firm-order-for-construction-robot-training-data-2026-12-04",
+    "lang": "en",
+    "title": "Hang Feng Signs a $1 Million Firm Order for Construction Robot Training Data",
+    "description": "Hang Feng Technology Innovation (Nasdaq: FOFO) announced on December 4, 2026 that Singapore subsidiary HF Helios AI Pte Limited entered a robot training-data agreement with Hong Kong foundation and construction services group Advance JV Group.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html",
+    "paragraphs": [
+      "Hang Feng Technology Innovation (Nasdaq: FOFO) announced on December 4, 2026 that Singapore subsidiary HF Helios AI Pte Limited entered a robot training-data agreement with Hong Kong foundation and construction services group Advance JV Group.",
+      "The agreement includes a firm $1 million first-phase commitment, with December delivery and payment scheduled by January 15, 2027, conditional on acceptance. Up to $2 million more depends on later orders that the supplier accepts. It is separate from the parties' December 3 nonbinding memorandum.",
+      "The announcement concerns data supply for planned construction robotics development, not a deployed robot fleet, accepted deliveries, guaranteed $3 million revenue or a safety result."
+    ],
+    "audio": {
+      "id": "44ff561b-78fa-5a07-9f9c-fe416084e963",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/44ff561b-78fa-5a07-9f9c-fe416084e963.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "unimation-tackles-the-changing-dynamics-of-a-loaded-robot-arm-1982-12-07",
+    "lang": "en",
+    "title": "Unimation Tackles the Changing Dynamics of a Loaded Robot Arm",
+    "description": "On December 7, 1982, US patent 4362978, assigned to Unimation in Danbury, Connecticut, was granted to Brian W. Pollard, William Perzley and Stanley J. Blanchard. The invention concerns a programmable manipulator whose dynamic behavior changes with the arm's configuration and load.",
+    "original": "1982-12-07",
+    "published": "1982-12-07",
+    "source": "https://patents.google.com/patent/US4362978A/en",
+    "paragraphs": [
+      "On December 7, 1982, US patent 4362978, assigned to Unimation in Danbury, Connecticut, was granted to Brian W. Pollard, William Perzley and Stanley J. Blanchard. The invention concerns a programmable manipulator whose dynamic behavior changes with the arm's configuration and load.",
+      "The patent proposes a control approach accounting for those variations to improve dynamic behavior across operating conditions. It documents an engineering proposal rather than measured production reliability, a commercial launch or a safety certification."
+    ],
+    "audio": {
+      "id": "319182d3-05bd-55b4-b67c-648b3d9b8584",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/319182d3-05bd-55b4-b67c-648b3d9b8584.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07",
+    "lang": "en",
+    "title": "A Tool Gripper Designed to Hold the Cutter Between Operations",
+    "description": "Alfred Geissler's tool-gripper patent, assigned to Maho Aktiengesellschaft in Germany, was granted on December 7, 1993 (US patent 5267766). The invention addresses the transfer of tools between machine-tool spindles and magazines. It describes a simplified closing and locking approach intended to reduce the complexity of dedicated jaw drives.",
+    "original": "1993-12-07",
+    "published": "1993-12-07",
+    "source": "https://patents.google.com/patent/US5267766A/en",
+    "paragraphs": [
+      "Alfred Geissler's tool-gripper patent, assigned to Maho Aktiengesellschaft in Germany, was granted on December 7, 1993 (US patent 5267766). The invention addresses the transfer of tools between machine-tool spindles and magazines. It describes a simplified closing and locking approach intended to reduce the complexity of dedicated jaw drives.",
+      "The patent describes the proposed design and its intended advantages, not field reliability data, a production release or a safety certification."
+    ],
+    "audio": {
+      "id": "b40853b7-a6cc-58fc-a6db-daa7a1950bf2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b40853b7-a6cc-58fc-a6db-daa7a1950bf2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "vertical-flight",
+    "show_name": "Vertical Flight",
+    "key": "ehang-introduces-its-passenger-aircraft-to-an-overseas-audience-in-bangkok-2026-12-04",
+    "lang": "en",
+    "title": "EHang Introduces Its Passenger Aircraft to an Overseas Audience in Bangkok",
+    "description": "EHang said on December 4, 2026 that its VT35 passenger aircraft made its first overseas public exhibition at the International Civil Aviation Organization's second Advanced Air Mobility Symposium in Bangkok. The company reported visits from civil aviation officials and the King of Thailand, and participation in a panel on airworthiness and certification.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.ehang.com/news/1423.html",
+    "paragraphs": [
+      "EHang said on December 4, 2026 that its VT35 passenger aircraft made its first overseas public exhibition at the International Civil Aviation Organization's second Advanced Air Mobility Symposium in Bangkok. The company reported visits from civil aviation officials and the King of Thailand, and participation in a panel on airworthiness and certification.",
+      "This is an international exhibition milestone, not a launch of scheduled passenger services, a new Thai operating authorization, or an independent safety finding. The company framed participation as part of broader international discussions about governance and commercialization."
+    ],
+    "audio": {
+      "id": "bfd40294-60c2-59aa-9ecb-cde07dd3fda3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bfd40294-60c2-59aa-9ecb-cde07dd3fda3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "a-robot-learns-four-farm-movements-from-digging-to-harvesting-2023-12-07",

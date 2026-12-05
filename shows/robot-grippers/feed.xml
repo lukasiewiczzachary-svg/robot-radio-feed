@@ -184,5 +184,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/9329442e-b886-5e8c-a107-ce08b031a41e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3" length="2555236" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Tool Gripper Designed to Hold the Cutter Between Operations</title>
+<description>Alfred Geissler&#x27;s tool-gripper patent, assigned to Maho Aktiengesellschaft in Germany, was granted on December 7, 1993 (US patent 5267766). The invention addresses the transfer of tools between machine-tool spindles and magazines. It describes a simplified closing and locking approach intended to reduce the complexity of dedicated jaw drives.
+
+The patent describes the proposed design and its intended advantages, not field reliability data, a production release or a safety certification.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07/
+
+Original source: https://patents.google.com/patent/US5267766A/en
+
+Related on Robot Radio:
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>276</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07/</link>
+<guid isPermaLink="false">b40853b7-a6cc-58fc-a6db-daa7a1950bf2</guid>
+<pubDate>Sat, 05 Dec 2026 09:47:05 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/b40853b7-a6cc-58fc-a6db-daa7a1950bf2-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b40853b7-a6cc-58fc-a6db-daa7a1950bf2.mp3" length="2204986" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

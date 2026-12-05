@@ -1056,5 +1056,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/9b16882d-8d94-574c-b0dc-4a490490332f-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b16882d-8d94-574c-b0dc-4a490490332f.mp3" length="2305087" type="audio/mpeg"/>
 </item>
+<item>
+<title>Unimation Tackles the Changing Dynamics of a Loaded Robot Arm</title>
+<description>On December 7, 1982, US patent 4362978, assigned to Unimation in Danbury, Connecticut, was granted to Brian W. Pollard, William Perzley and Stanley J. Blanchard. The invention concerns a programmable manipulator whose dynamic behavior changes with the arm&#x27;s configuration and load.
+
+The patent proposes a control approach accounting for those variations to improve dynamic behavior across operating conditions. It documents an engineering proposal rather than measured production reliability, a commercial launch or a safety certification.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/unimation-tackles-the-changing-dynamics-of-a-loaded-robot-arm-1982-12-07/
+
+Original source: https://patents.google.com/patent/US4362978A/en
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>286</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/unimation-tackles-the-changing-dynamics-of-a-loaded-robot-arm-1982-12-07/</link>
+<guid isPermaLink="false">319182d3-05bd-55b4-b67c-648b3d9b8584</guid>
+<pubDate>Sat, 05 Dec 2026 09:47:05 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/319182d3-05bd-55b4-b67c-648b3d9b8584-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/319182d3-05bd-55b4-b67c-648b3d9b8584.mp3" length="2291713" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

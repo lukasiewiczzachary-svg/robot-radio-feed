@@ -2421,6 +2421,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/b40853b7-a6cc-58fc-a6db-daa7a1950bf2.mp3",
+     "audio_bytes": 2204986,
+     "audio_sha256": "04ee1aa4a0f84927b123c43d6f981594b3be09a241cc8a2f97d7291b4e7fd2d1",
+     "event_id": "robot-grippers-a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07",
+     "guid": "b40853b7-a6cc-58fc-a6db-daa7a1950bf2",
+     "locale": "en-us",
+     "source_ids": [
+      "f177f4669d9073036c906b8cdffc74fc45a7a614e15cf3d79b29fb055db434e5"
+     ],
+     "source_url": "https://patents.google.com/patent/US5267766A/en"
+    },
+    {
      "audio": "audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3",
      "audio_bytes": 2555236,
      "audio_sha256": "37ffe93f1d512bb06b61cfceee21a043668e38173158824fdd6098d195c12819",
@@ -2708,6 +2720,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/44ff561b-78fa-5a07-9f9c-fe416084e963.mp3",
+     "audio_bytes": 2311148,
+     "audio_sha256": "3d4251b6e73e679e603737ed88a708b28da2244458f705f58084699ee4a474d1",
+     "event_id": "robotics-capital-hang-feng-signs-a-1-million-firm-order-for-construction-robot-training-data-2026-12-04",
+     "guid": "44ff561b-78fa-5a07-9f9c-fe416084e963",
+     "locale": "en-us",
+     "source_ids": [
+      "518432c8c219ccc19e36f6d7b4a5a2a095dd7fdf0f0f3372f964f08f02d5d850"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html"
+    },
     {
      "audio": "audio/1f8f40f8-3a7a-54de-832e-8d6f46b2a3ae.mp3",
      "audio_bytes": 2122439,
@@ -3917,6 +3941,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/319182d3-05bd-55b4-b67c-648b3d9b8584.mp3",
+     "audio_bytes": 2291713,
+     "audio_sha256": "0e038cf92e4106f3373ac3514da2a8618e94ea9740f7d366f48d261702f6a0c8",
+     "event_id": "the-robot-cell-unimation-tackles-the-changing-dynamics-of-a-loaded-robot-arm-1982-12-07",
+     "guid": "319182d3-05bd-55b4-b67c-648b3d9b8584",
+     "locale": "en-us",
+     "source_ids": [
+      "b93c4e81c43a70abfca28e1c88533eb33a6dd8a6bcce2e1ac77a62deae4e8148"
+     ],
+     "source_url": "https://patents.google.com/patent/US4362978A/en"
+    },
+    {
      "audio": "audio/9b16882d-8d94-574c-b0dc-4a490490332f.mp3",
      "audio_bytes": 2305087,
      "audio_sha256": "7f595c1e61eec21cfd003a070cd18bcb5cf133ba74a144616a3c6e200a687036",
@@ -4758,6 +4794,18 @@
   "vertical-flight": {
    "feed": "shows/vertical-flight/feed.xml",
    "items": [
+    {
+     "audio": "audio/bfd40294-60c2-59aa-9ecb-cde07dd3fda3.mp3",
+     "audio_bytes": 2451582,
+     "audio_sha256": "7dc63ff6bf650000feb21f3bd73cc168a8b8d92e84a78cfda40ad3fe94faa946",
+     "event_id": "vertical-flight-ehang-introduces-its-passenger-aircraft-to-an-overseas-audience-in-bangkok-2026-12-04",
+     "guid": "bfd40294-60c2-59aa-9ecb-cde07dd3fda3",
+     "locale": "en-us",
+     "source_ids": [
+      "9f2a2d781c5a841e7a7c081d3cde0fc3bfa14a040d9ebac0285a9c9d045a5461"
+     ],
+     "source_url": "https://www.ehang.com/news/1423.html"
+    },
     {
      "audio": "audio/70136b11-0955-57f1-a384-c5277cf765fa.mp3",
      "audio_bytes": 1973855,
