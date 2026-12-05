@@ -4419,6 +4419,30 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/add8d4b8-9879-5700-a23e-b0fa3dedd4a2.mp3",
+     "audio_bytes": 2367154,
+     "audio_sha256": "08f763c4a6dffdbb053ba4e5ec78cb7cb7e3377cb1a8fd798c329b6cce733607",
+     "event_id": "the-human-shift-toyota-unveils-a-violin-playing-robot-and-a-personal-mobility-concept-2007-12-06",
+     "guid": "add8d4b8-9879-5700-a23e-b0fa3dedd4a2",
+     "locale": "en-us",
+     "source_ids": [
+      "0cec60c5943ec01cd1a5eab4b54e2098ad3d43ffed11d5b0cb67a82dffee49b9"
+     ],
+     "source_url": "https://global.toyota/en/detail/275807"
+    },
+    {
+     "audio": "audio/53b00613-dc29-5f9c-894c-e342530f9e89.mp3",
+     "audio_bytes": 2324105,
+     "audio_sha256": "47bb6ab730bdeb2bb4bfe05e79b828bfb385a18dd60af7c1a9e935627694626e",
+     "event_id": "the-human-shift-dalhousie-uses-robotics-to-introduce-students-to-computing-2010-12-06",
+     "guid": "53b00613-dc29-5f9c-894c-e342530f9e89",
+     "locale": "en-us",
+     "source_ids": [
+      "0c6603540af161e1fe6933fc33e18488c0c40367c4dfeca2c3afcbc426ac1b8f"
+     ],
+     "source_url": "https://www.dal.ca/news/2010/12/06/animation.html"
+    },
+    {
      "audio": "audio/46a428c3-ea03-5316-ac57-56680a6a3e01.mp3",
      "audio_bytes": 2183879,
      "audio_sha256": "a40a9a9226e63de4bf1f556ac450da61fde4d9a2d04fcbc30d417e46252eed0d",

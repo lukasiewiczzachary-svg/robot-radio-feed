@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Toyota Unveils a Violin-Playing Robot and a Personal Mobility Concept",
+    "description": "Toyota introduced a violin-playing robot and a personal mobility development as additions to its Partner Robot program. The company described possible future uses in domestic activities, care, manufacturing and short-distance transport, building on its earlier public robot demonstrations.",
+    "date": "2026-12-05T17:35:49.030Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/add8d4b8-9879-5700-a23e-b0fa3dedd4a2.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 296,
+    "guid": "add8d4b8-9879-5700-a23e-b0fa3dedd4a2"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Dalhousie Uses Robotics to Introduce Students to Computing",
+    "description": "Dalhousie University described its Animated Computing course, CSCI 1106, which combines robotics, web design and games to introduce students to computing through practical activities. Professor Alex Brodsky and the teaching team had revised the course over the summer after earlier teaching experience.",
+    "date": "2026-12-05T17:35:49.030Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53b00613-dc29-5f9c-894c-e342530f9e89.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 290,
+    "guid": "53b00613-dc29-5f9c-894c-e342530f9e89"
+  },
+  {
+    "lang": "en",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "title": "Macao’s AIE Expo Puts Humanoid Robot Football on Its Program",
