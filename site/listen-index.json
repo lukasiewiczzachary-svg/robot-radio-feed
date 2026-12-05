@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Ekso Bionics Acquires Parker Hannifin Motion-Control Business Assets for $10 Million",
+    "description": "Ekso Bionics reported acquiring certain Parker Hannifin assets associated with its human motion and control business, including the Indego product line. Its SEC filing specifies $5 million cash and a $5 million promissory note.",
+    "date": "2026-12-05T21:56:52.378Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ed5f441-5945-5c35-9ac5-25b6d1dae415.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 246,
+    "guid": "9ed5f441-5945-5c35-9ac5-25b6d1dae415"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Hue University Opens Student Engineering Forum With Robotics and Automation on the Agenda",
+    "description": "Hue University reported the opening of the seventh Student Forum, its first time hosting the event. The university describes about 400 students, 100 researchers, 12 institutions and 128 selected research works across a range of engineering subjects, including robotics and automation.",
+    "date": "2026-12-05T21:56:52.378Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb34359c-7bba-5584-9b65-ba2b05960a44.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 257,
+    "guid": "bb34359c-7bba-5584-9b65-ba2b05960a44"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Humanoid Global Names Boston Dynamics Executive Marc Theermann to Advisory Committee",
+    "description": "Humanoid Global Holdings Corp. announced that Marc Theermann, then chief strategy officer of Boston Dynamics, had joined its Technical Advisory Committee.",
+    "date": "2026-12-05T21:56:52.378Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a9004fe1-5631-5453-a1a7-10772fb55257.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 267,
+    "guid": "a9004fe1-5631-5453-a1a7-10772fb55257"
+  },
+  {
+    "lang": "en",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "title": "Serve Robotics Announces Fort Lauderdale Delivery Launch With Uber Eats",
+    "description": "Serve Robotics announced expansion of its delivery service into Fort Lauderdale with Uber Eats. The announcement records a new city launch within its South Florida growth strategy.",
+    "date": "2026-12-05T21:56:52.378Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aeb3c3b8-86c0-5045-a64a-96b73c1d37f2.mp3",
+    "feed": "/robot-radio-feed/shows/sidewalk-dispatch/feed.xml",
+    "duration": 242,
+    "guid": "aeb3c3b8-86c0-5045-a64a-96b73c1d37f2"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Stryker and CMR Surgical Announce $400 Million Strategic Investment and Alliance",
+    "description": "Stryker and CMR Surgical announced an approximately $400 million (£300 million) strategic investment by Stryker, an exclusive option relating to the remaining CMR equity, and an exclusive U.S. commercial agency agreement for the Versius portfolio.",
+    "date": "2026-12-05T21:56:52.378Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/56271dbd-014f-5eae-8a10-75c08a0669e0.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 284,
+    "guid": "56271dbd-014f-5eae-8a10-75c08a0669e0"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Florida Atlantic University Receives $500,000 for Robotics Workforce Training",

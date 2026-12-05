@@ -3273,6 +3273,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/9ed5f441-5945-5c35-9ac5-25b6d1dae415.mp3",
+     "audio_bytes": 1965078,
+     "audio_sha256": "70beecfd0eebc747715157a12668e864c5dcc50cc7f74bed4252bebec1f24792",
+     "event_id": "robotics-capital-ekso-bionics-acquires-parker-hannifin-motion-control-business-assets-for-10-million-2022-12-05",
+     "guid": "9ed5f441-5945-5c35-9ac5-25b6d1dae415",
+     "locale": "en-us",
+     "source_ids": [
+      "78af8c576c7a40cec46a0b0fe4cca3aa0de4b4882dbdf7701ea1e3c36a8f4dfd"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1549084/000154908422000075/ekso-20221205.htm"
+    },
+    {
+     "audio": "audio/a9004fe1-5631-5453-a1a7-10772fb55257.mp3",
+     "audio_bytes": 2138740,
+     "audio_sha256": "7d0f1e9f091a3d19c4de8dad2814767459bbd7beb10f6f0f6c58b2d9b1e47f5f",
+     "event_id": "robotics-capital-humanoid-global-names-boston-dynamics-executive-marc-theermann-to-advisory-committee-2025-12-05",
+     "guid": "a9004fe1-5631-5453-a1a7-10772fb55257",
+     "locale": "en-us",
+     "source_ids": [
+      "b41e87f1e680791fb92caaee1ee74057a7eeb67753aaff2ccaa1c7fc65994ee3"
+     ],
+     "source_url": "https://webfiles.thecse.com/2025-12-05_NR_-_Marc_Theermann.pdf"
+    },
+    {
+     "audio": "audio/56271dbd-014f-5eae-8a10-75c08a0669e0.mp3",
+     "audio_bytes": 2271442,
+     "audio_sha256": "8e7dfd34c6d06545885c6fab44db5e71568d3e96c5f2bf3812655fe2657b886f",
+     "event_id": "robotics-capital-stryker-and-cmr-surgical-announce-400-million-strategic-investment-and-alliance-2026-10-12",
+     "guid": "56271dbd-014f-5eae-8a10-75c08a0669e0",
+     "locale": "en-us",
+     "source_ids": [
+      "545df68a1d1830d5c6393afce3171d07c789828135918e803317291ce6ce480d"
+     ],
+     "source_url": "https://investors.stryker.com/press-releases/news-details/2026/Stryker-and-CMR-Surgical-announce-strategic-alliance-to-advance-robotic-assisted-surgery/default.aspx"
+    },
+    {
      "audio": "audio/a334e408-1961-5842-a882-2c5002a1163e.mp3",
      "audio_bytes": 2128918,
      "audio_sha256": "98a11306e1f1fedc2e266fafde180133dc635fd72dd7be0a1dec2af754e33e7f",
@@ -4167,6 +4203,18 @@
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/aeb3c3b8-86c0-5045-a64a-96b73c1d37f2.mp3",
+     "audio_bytes": 1938119,
+     "audio_sha256": "cc8a96407eef8a31a6179a59d88e6c4ef76a58d49f7f78302d633fb0caefe66e",
+     "event_id": "sidewalk-dispatch-serve-robotics-announces-fort-lauderdale-delivery-launch-with-uber-eats-2025-12-05",
+     "guid": "aeb3c3b8-86c0-5045-a64a-96b73c1d37f2",
+     "locale": "en-us",
+     "source_ids": [
+      "581ebd15cf6027c01f2eac5db8d908952470ab77f983eddbdf8bd3fdabde25bb"
+     ],
+     "source_url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-expands-south-florida-launching-autonomous"
+    },
+    {
      "audio": "audio/6780bd05-755e-5d53-9315-ef30fe4bd465.mp3",
      "audio_bytes": 2176356,
      "audio_sha256": "fb001c6cc965eae74a440ac98dc02478e092b538ae9cddb76b3f742e2d711312",
@@ -4766,6 +4814,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/bb34359c-7bba-5584-9b65-ba2b05960a44.mp3",
+     "audio_bytes": 2053476,
+     "audio_sha256": "1f1c4fba847502018d7df1eef894de44bf8e9aaf9e2e71cd58a5229d0cfdb7ea",
+     "event_id": "the-human-shift-hue-university-opens-student-engineering-forum-with-robotics-and-automation-on-the-agenda-2026-12-05",
+     "guid": "bb34359c-7bba-5584-9b65-ba2b05960a44",
+     "locale": "en-us",
+     "source_ids": [
+      "90b71435ca476b06590f367f5aa474da01a6db883b00351cda0b58152bb49e44"
+     ],
+     "source_url": "https://hueuni.edu.vn/portal/vi/index.php/News/dai-hoc-hue-dang-cai-dien-dan-sinh-vien-nghien-cuu-khoa-hoc-cac-truong-dai-hoc-ky-thuat-nam-2026.html"
+    },
     {
      "audio": "audio/f9fc4bd0-f911-5f35-9983-7923be4494a6.mp3",
      "audio_bytes": 2117842,
