@@ -185,5 +185,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/5e10bcde-57d1-52fd-8de7-9f8619c7771c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5e10bcde-57d1-52fd-8de7-9f8619c7771c.mp3" length="2025473" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Knee Exoskeleton Reduces Unwanted Brace Loads in an Initial Test</title>
+<description>Researchers from the Tokyo Institute of Technology reported on December 6, 2023 in Frontiers in Robotics and AI that an asymmetric dual four-bar knee mechanism reduced undesired loads at a lower leg brace compared with a traditional revolute joint. They designed the mechanism to better follow the movement of a biological knee, with hydraulic artificial muscles providing assistance.
+
+The reported mean peak loads fell from 14.15 and 18.32 newtons on the medial and lateral sides to 1.88 and 1.07 newtons respectively. In a separate stair-ascent experiment with a healthy participant, the researchers reported a 55.94% reduction in a peak processed surface electromyography signal from the rectus femoris during one assisted condition.
+
+These experimental measurements do not establish fall prevention, clinical efficacy, long-term comfort or safe use across a wider population. The work investigates a mechanical fit and initial stair-assistance result.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06/
+
+Original source: https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1285520/full
+
+Related on Robot Radio:
+• Wearable Assistance: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml
+• Recovery Machines: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>278</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06/</link>
+<guid isPermaLink="false">18cad24d-a1cf-50a8-a456-d10b995b6a10</guid>
+<pubDate>Sat, 05 Dec 2026 07:54:43 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/18cad24d-a1cf-50a8-a456-d10b995b6a10-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/18cad24d-a1cf-50a8-a456-d10b995b6a10.mp3" length="2225257" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

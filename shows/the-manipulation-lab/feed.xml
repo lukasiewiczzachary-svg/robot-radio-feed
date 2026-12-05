@@ -307,5 +307,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/60a54da3-20e4-5592-86e9-9af83c43a1a0-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/60a54da3-20e4-5592-86e9-9af83c43a1a0.mp3" length="2161727" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Hand Lifts Soft Objects Without Treating Them as Rigid</title>
+<description>A December 6, 2020 study in Applied Sciences by Lazher Zaidi and colleagues describes an industrial robot grasp-planning approach that accounts for the deformation of soft objects. The researchers model both the contact between the fingers and object and the changing shape of the object itself.
+
+After testing initial grasp configurations in simulation on a sphere, cube and cylinder, they used an Adept industrial arm and three-finger Barrett hand to grasp, lift and move a foam cube and cylinder. Both reported physical pick-and-place tests transported the objects without slipping.
+
+The tests demonstrate the approach in those particular examples, not reliable handling of every material or shape, industrial throughput or certification. The team identified different sensing and more complex manipulation as potential future extensions.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06/
+
+Original source: https://www.mdpi.com/2076-3417/10/23/8736
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06/</link>
+<guid isPermaLink="false">a67113de-c246-598a-8348-0760c0008bad</guid>
+<pubDate>Sat, 05 Dec 2026 07:54:43 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/a67113de-c246-598a-8348-0760c0008bad-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a67113de-c246-598a-8348-0760c0008bad.mp3" length="2147726" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

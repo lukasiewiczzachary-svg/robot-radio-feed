@@ -3503,6 +3503,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/a67113de-c246-598a-8348-0760c0008bad.mp3",
+     "audio_bytes": 2147726,
+     "audio_sha256": "0b1057d7921e4c996ef6d74e496516244ca11aea91ebbc5524144f8981397ea7",
+     "event_id": "the-manipulation-lab-a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06",
+     "guid": "a67113de-c246-598a-8348-0760c0008bad",
+     "locale": "en-us",
+     "source_ids": [
+      "55f8b8bc0bf4e760e5c0d89d294aba7508e4afcf554ff2a094d618706572c175"
+     ],
+     "source_url": "https://www.mdpi.com/2076-3417/10/23/8736"
+    },
+    {
      "audio": "audio/60a54da3-20e4-5592-86e9-9af83c43a1a0.mp3",
      "audio_bytes": 2161727,
      "audio_sha256": "ad38e79acb2dfeb903165c55ba26878e57b5528bee55d40cce2da59b8345cb92",
@@ -4646,6 +4658,18 @@
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
+    {
+     "audio": "audio/18cad24d-a1cf-50a8-a456-d10b995b6a10.mp3",
+     "audio_bytes": 2225257,
+     "audio_sha256": "614a1dca009fd53b85c875c66a38917ad830da7d6270c1b3485cdcadcd367a0f",
+     "event_id": "wearable-assistance-a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06",
+     "guid": "18cad24d-a1cf-50a8-a456-d10b995b6a10",
+     "locale": "en-us",
+     "source_ids": [
+      "98efa85768719dcdf113a7ebb69f4839fba06237bb99712ea5a088d332511b5a"
+     ],
+     "source_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1285520/full"
+    },
     {
      "audio": "audio/5e10bcde-57d1-52fd-8de7-9f8619c7771c.mp3",
      "audio_bytes": 2025473,

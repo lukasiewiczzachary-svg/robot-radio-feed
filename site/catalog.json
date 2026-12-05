@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06",
+    "lang": "en",
+    "title": "A Knee Exoskeleton Reduces Unwanted Brace Loads in an Initial Test",
+    "description": "Researchers from the Tokyo Institute of Technology reported on December 6, 2023 in Frontiers in Robotics and AI that an asymmetric dual four-bar knee mechanism reduced undesired loads at a lower leg brace compared with a traditional revolute joint. They designed the mechanism to better follow the movement of a biological knee, with hydraulic artificial muscles providing assistance.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1285520/full",
+    "paragraphs": [
+      "Researchers from the Tokyo Institute of Technology reported on December 6, 2023 in Frontiers in Robotics and AI that an asymmetric dual four-bar knee mechanism reduced undesired loads at a lower leg brace compared with a traditional revolute joint. They designed the mechanism to better follow the movement of a biological knee, with hydraulic artificial muscles providing assistance.",
+      "The reported mean peak loads fell from 14.15 and 18.32 newtons on the medial and lateral sides to 1.88 and 1.07 newtons respectively. In a separate stair-ascent experiment with a healthy participant, the researchers reported a 55.94% reduction in a peak processed surface electromyography signal from the rectus femoris during one assisted condition.",
+      "These experimental measurements do not establish fall prevention, clinical efficacy, long-term comfort or safe use across a wider population. The work investigates a mechanical fit and initial stair-assistance result."
+    ],
+    "audio": {
+      "id": "18cad24d-a1cf-50a8-a456-d10b995b6a10",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/18cad24d-a1cf-50a8-a456-d10b995b6a10.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06",
+    "lang": "en",
+    "title": "A Robot Hand Lifts Soft Objects Without Treating Them as Rigid",
+    "description": "A December 6, 2020 study in Applied Sciences by Lazher Zaidi and colleagues describes an industrial robot grasp-planning approach that accounts for the deformation of soft objects. The researchers model both the contact between the fingers and object and the changing shape of the object itself.",
+    "original": "2020-12-06",
+    "published": "2020-12-06",
+    "source": "https://www.mdpi.com/2076-3417/10/23/8736",
+    "paragraphs": [
+      "A December 6, 2020 study in Applied Sciences by Lazher Zaidi and colleagues describes an industrial robot grasp-planning approach that accounts for the deformation of soft objects. The researchers model both the contact between the fingers and object and the changing shape of the object itself.",
+      "After testing initial grasp configurations in simulation on a sphere, cube and cylinder, they used an Adept industrial arm and three-finger Barrett hand to grasp, lift and move a foam cube and cylinder. Both reported physical pick-and-place tests transported the objects without slipping.",
+      "The tests demonstrate the approach in those particular examples, not reliable handling of every material or shape, industrial throughput or certification. The team identified different sensing and more complex manipulation as potential future extensions."
+    ],
+    "audio": {
+      "id": "a67113de-c246-598a-8348-0760c0008bad",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a67113de-c246-598a-8348-0760c0008bad.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "rise-gives-researchers-a-view-inside-a-robots-conversation-2023-12-06",
