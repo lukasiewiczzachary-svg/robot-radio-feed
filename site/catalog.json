@@ -1,6 +1,112 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "urban-robotics-foundation-offers-cities-help-governing-sidewalk-robots-2021-12-09",
+    "lang": "en",
+    "title": "Urban Robotics Foundation Offers Cities Help Governing Sidewalk Robots",
+    "description": "On December 9, 2021, the Urban Robotics Foundation issued a statement describing services for municipal members as small, low-speed robots began appearing beyond university campuses. The foundation proposed helping local governments develop operational and governance guidance, alongside research and education.",
+    "original": "2021-12-09",
+    "published": "2021-12-09",
+    "source": "https://cdn.nwe.io/files/x/00/80/1d51d3a49f6bff6657cf0613ddb1.pdf",
+    "paragraphs": [
+      "On December 9, 2021, the Urban Robotics Foundation issued a statement describing services for municipal members as small, low-speed robots began appearing beyond university campuses. The foundation proposed helping local governments develop operational and governance guidance, alongside research and education.",
+      "The statement recognizes that pedestrian accessibility, cyclists and different public-space conditions matter when municipalities consider allowing sidewalk robots. It advocates the benefits of possible delivery applications; these are proposed benefits, not results demonstrated by an independent comparative study or a new universal operating standard."
+    ],
+    "audio": {
+      "id": "a2126c6a-bf61-5411-98d3-8a472edc51c3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a2126c6a-bf61-5411-98d3-8a472edc51c3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09",
+    "lang": "en",
+    "title": "A German Research Team Tests Gecko-Inspired Gripper Sensors",
+    "description": "On December 9, 2022, Fraunhofer IZFP announced a milestone in the GecKI project, a collaboration with INNOCISE and NEXT. robotics. The team had created a demonstrator for examining contact during gripping and developed early sensor prototypes for bio-inspired industrial grippers.",
+    "original": "2022-12-09",
+    "published": "2022-12-09",
+    "source": "https://www.izfp.fraunhofer.de/content/dam/izfp/en/documents/2022/PI_GecKI2022_EN_V4_final.pdf",
+    "paragraphs": [
+      "On December 9, 2022, Fraunhofer IZFP announced a milestone in the GecKI project, a collaboration with INNOCISE and NEXT. robotics. The team had created a demonstrator for examining contact during gripping and developed early sensor prototypes for bio-inspired industrial grippers.",
+      "The German Federal Ministry of Education and Research was funding the project with approximately €1.5 million over a September 2021–August 2024 term. The objective was more adaptable handling in variable manufacturing environments. Fraunhofer did not report a commercially proven general-purpose gripper or validated production-line performance."
+    ],
+    "audio": {
+      "id": "93ab939a-cf2a-5c5e-9bee-ef506e1ce090",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "kuka-and-5north-plan-an-automated-timber-panel-factory-in-adelaide-2025-12-09",
+    "lang": "en",
+    "title": "KUKA and 5North Plan an Automated Timber Panel Factory in Adelaide",
+    "description": "On December 9, 2025, KUKA announced a collaboration with Australian construction specialist 5North to build an automated timber-panel production facility in Adelaide. The planned factory combines robotics and material handling equipment to manufacture flat prefabricated building components.",
+    "original": "2025-12-09",
+    "published": "2025-12-09",
+    "source": "https://www.kuka.com/en-us/company/press/news/2025/12/5north",
+    "paragraphs": [
+      "On December 9, 2025, KUKA announced a collaboration with Australian construction specialist 5North to build an automated timber-panel production facility in Adelaide. The planned factory combines robotics and material handling equipment to manufacture flat prefabricated building components.",
+      "KUKA projected one completed panel every ten minutes and said production was scheduled to begin in mid-2026. These are announced targets, not measured results from operating production. Prefabricated panels are intended to be assembled at construction sites, and the release distinguishes component manufacturing from building the finished home."
+    ],
+    "audio": {
+      "id": "9f7f0f9a-a726-5429-851b-a2fb6d09eac9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f7f0f9a-a726-5429-851b-a2fb6d09eac9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "clevon-reports-its-first-u-s-robot-courier-delivery-2022-12-09",
+    "lang": "en",
+    "title": "Clevon Reports Its First U.S. Robot Courier Delivery",
+    "description": "On December 9, 2022, Hillwood announced that Clevon completed its first U.S. autonomous delivery at the AllianceTexas Mobility Innovation Zone in Fort Worth. A Clevon 1 electric robot courier carried meals from O’Neill’s Inflight Catering to Alliance Aviation Services employees at Perot Field Fort Worth Alliance Airport.",
+    "original": "2022-12-09",
+    "published": "2022-12-09",
+    "source": "https://www.hillwood.com/newsroom/press-releases/clevon-completes-first-north-american-autonomous-delivery-in-fort-worth/",
+    "paragraphs": [
+      "On December 9, 2022, Hillwood announced that Clevon completed its first U.S. autonomous delivery at the AllianceTexas Mobility Innovation Zone in Fort Worth. A Clevon 1 electric robot courier carried meals from O’Neill’s Inflight Catering to Alliance Aviation Services employees at Perot Field Fort Worth Alliance Airport.",
+      "The announcement came less than three months after the Estonian company moved its U.S. headquarters into the zone. Hillwood reported a completed demonstration and described the company's experience in Europe; it did not establish a citywide commercial service, comparative accident rates, or measured delivery economics."
+    ],
+    "audio": {
+      "id": "4d6041c8-5580-5f38-bc3d-ee9ed79f0dd4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4d6041c8-5580-5f38-bc3d-ee9ed79f0dd4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08",
+    "lang": "en",
+    "title": "Hai Robotics Announces Separate Certifications for Robots and Workstations",
+    "description": "On December 8, 2021, Hai Robotics announced that SGS had certified its HaiPick A42 robot family and Intertek had certified the HaiPort-powered workstation. The company identified ANSI/UL 3100 for the robots and three machinery and electrical standards for the workstation.",
+    "original": "2021-12-08",
+    "published": "2021-12-08",
+    "source": "https://www.prnewswire.com/news-releases/hai-robotics-earns-key-certifications-for-high-growth-robot-system-301439872.html",
+    "paragraphs": [
+      "On December 8, 2021, Hai Robotics announced that SGS had certified its HaiPick A42 robot family and Intertek had certified the HaiPort-powered workstation. The company identified ANSI/UL 3100 for the robots and three machinery and electrical standards for the workstation.",
+      "The announcement distinguishes two parts of a warehouse system: automated case-handling robots that move cases to a work area and a workstation that handles their transfer. Hai's release lists several A42 variants.",
+      "The announcement is evidence of the manufacturer's reported product certifications, not a certification of every warehouse installation or evidence that any particular site's residual risks have been accepted."
+    ],
+    "audio": {
+      "id": "edc333f3-46f0-5a0c-b236-6272f9a411d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/edc333f3-46f0-5a0c-b236-6272f9a411d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "daniela-rus-shares-the-john-scott-award-for-robotics-research-2024-12-09",

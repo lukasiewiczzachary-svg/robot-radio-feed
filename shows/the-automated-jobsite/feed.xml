@@ -166,5 +166,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/b3829d96-7b14-5831-9379-953e428785b0-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b3829d96-7b14-5831-9379-953e428785b0.mp3" length="2226302" type="audio/mpeg"/>
 </item>
+<item>
+<title>KUKA and 5North Plan an Automated Timber Panel Factory in Adelaide</title>
+<description>On December 9, 2025, KUKA announced a collaboration with Australian construction specialist 5North to build an automated timber-panel production facility in Adelaide. The planned factory combines robotics and material handling equipment to manufacture flat prefabricated building components.
+
+KUKA projected one completed panel every ten minutes and said production was scheduled to begin in mid-2026. These are announced targets, not measured results from operating production. Prefabricated panels are intended to be assembled at construction sites, and the release distinguishes component manufacturing from building the finished home.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/kuka-and-5north-plan-an-automated-timber-panel-factory-in-adelaide-2025-12-09/
+
+Original source: https://www.kuka.com/en-us/company/press/news/2025/12/5north
+
+Related on Robot Radio:
+• The Automated Jobsite: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-automated-jobsite
+• Tecnalia Plans a Robot Team for Timber Construction: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/tecnalia-plans-a-robot-team-for-timber-construction-2026-11-19/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>282</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-automated-jobsite/en/kuka-and-5north-plan-an-automated-timber-panel-factory-in-adelaide-2025-12-09/</link>
+<guid isPermaLink="false">9f7f0f9a-a726-5429-851b-a2fb6d09eac9</guid>
+<pubDate>Sat, 05 Dec 2026 10:34:08 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/9f7f0f9a-a726-5429-851b-a2fb6d09eac9-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f7f0f9a-a726-5429-851b-a2fb6d09eac9.mp3" length="2253887" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

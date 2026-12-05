@@ -238,5 +238,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/a312a5d6-dd38-5918-86dc-85ab50b4ae72-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3" length="2286488" type="audio/mpeg"/>
 </item>
+<item>
+<title>Hai Robotics Announces Separate Certifications for Robots and Workstations</title>
+<description>On December 8, 2021, Hai Robotics announced that SGS had certified its HaiPick A42 robot family and Intertek had certified the HaiPort-powered workstation. The company identified ANSI/UL 3100 for the robots and three machinery and electrical standards for the workstation.
+
+The announcement distinguishes two parts of a warehouse system: automated case-handling robots that move cases to a work area and a workstation that handles their transfer. Hai&#x27;s release lists several A42 variants.
+
+The announcement is evidence of the manufacturer&#x27;s reported product certifications, not a certification of every warehouse installation or evidence that any particular site&#x27;s residual risks have been accepted.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08/
+
+Original source: https://www.prnewswire.com/news-releases/hai-robotics-earns-key-certifications-for-high-growth-robot-system-301439872.html
+
+Related on Robot Radio:
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
+• High AI Performance Was Not Enough to Meet a Safety Requirement: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>285</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08/</link>
+<guid isPermaLink="false">edc333f3-46f0-5a0c-b236-6272f9a411d4</guid>
+<pubDate>Sat, 05 Dec 2026 10:34:08 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/edc333f3-46f0-5a0c-b236-6272f9a411d4-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/edc333f3-46f0-5a0c-b236-6272f9a411d4.mp3" length="2279174" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

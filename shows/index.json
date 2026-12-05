@@ -2469,6 +2469,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3",
+     "audio_bytes": 2380947,
+     "audio_sha256": "54f1560cb8863dfc7f27eae36b6452f64f93dcce617ec5c503916bab73077ba3",
+     "event_id": "robot-grippers-a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09",
+     "guid": "93ab939a-cf2a-5c5e-9bee-ef506e1ce090",
+     "locale": "en-us",
+     "source_ids": [
+      "09ae7d42ccc50f34816c552bfbd49f28c693ecd2f2787b5415c998a8d3eb3a17"
+     ],
+     "source_url": "https://www.izfp.fraunhofer.de/content/dam/izfp/en/documents/2022/PI_GecKI2022_EN_V4_final.pdf"
+    },
+    {
      "audio": "audio/7c4e7c79-c428-5436-a5a0-4c280018cef0.mp3",
      "audio_bytes": 2134769,
      "audio_sha256": "b53aa41ad98670a72daf20c146d6621a6feb06e2c6c1fdcb30b61935fcd1b99a",
@@ -3099,6 +3111,30 @@
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/a2126c6a-bf61-5411-98d3-8a472edc51c3.mp3",
+     "audio_bytes": 2298609,
+     "audio_sha256": "2c723395db4a2d978af26e11c5a06e226749413425394d27821ba9efd311eb96",
+     "event_id": "sidewalk-dispatch-urban-robotics-foundation-offers-cities-help-governing-sidewalk-robots-2021-12-09",
+     "guid": "a2126c6a-bf61-5411-98d3-8a472edc51c3",
+     "locale": "en-us",
+     "source_ids": [
+      "1ce5fcb7d2ddb659689b08a90f133f7e9bd25224a833ae8196b341f80e6da3e8"
+     ],
+     "source_url": "https://cdn.nwe.io/files/x/00/80/1d51d3a49f6bff6657cf0613ddb1.pdf"
+    },
+    {
+     "audio": "audio/4d6041c8-5580-5f38-bc3d-ee9ed79f0dd4.mp3",
+     "audio_bytes": 2161936,
+     "audio_sha256": "4e9c67f309a9a4e00191db069fcd2c32f5fabdea40d8adc1122b8fa5e8a4c936",
+     "event_id": "sidewalk-dispatch-clevon-reports-its-first-u-s-robot-courier-delivery-2022-12-09",
+     "guid": "4d6041c8-5580-5f38-bc3d-ee9ed79f0dd4",
+     "locale": "en-us",
+     "source_ids": [
+      "91d3d830ff2f092d8963360f16b419981092e9de7fc97c129868bcfcb1e191e1"
+     ],
+     "source_url": "https://www.hillwood.com/newsroom/press-releases/clevon-completes-first-north-american-autonomous-delivery-in-fort-worth/"
+    },
+    {
      "audio": "audio/d220b78d-2213-59b6-91d3-ac74e9164c96.mp3",
      "audio_bytes": 2330583,
      "audio_sha256": "97312ed567365547a89d6b4b4c2f8935c3361fe21b8d0f3f00161981ea0428c3",
@@ -3422,6 +3458,18 @@
   "the-automated-jobsite": {
    "feed": "shows/the-automated-jobsite/feed.xml",
    "items": [
+    {
+     "audio": "audio/9f7f0f9a-a726-5429-851b-a2fb6d09eac9.mp3",
+     "audio_bytes": 2253887,
+     "audio_sha256": "bacf8e4d7db771d52b5deac4d48c532ab216e07970466599f036cc643769202c",
+     "event_id": "the-automated-jobsite-kuka-and-5north-plan-an-automated-timber-panel-factory-in-adelaide-2025-12-09",
+     "guid": "9f7f0f9a-a726-5429-851b-a2fb6d09eac9",
+     "locale": "en-us",
+     "source_ids": [
+      "8f9404b31ddc5a051aa03916e81ee775b284e7591b29bbfbbbd38f84c1b80564"
+     ],
+     "source_url": "https://www.kuka.com/en-us/company/press/news/2025/12/5north"
+    },
     {
      "audio": "audio/b3829d96-7b14-5831-9379-953e428785b0.mp3",
      "audio_bytes": 2226302,
@@ -4712,6 +4760,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/edc333f3-46f0-5a0c-b236-6272f9a411d4.mp3",
+     "audio_bytes": 2279174,
+     "audio_sha256": "229568fb3bf6a2aa3295aea40b11be003f3910cc410030b9ef88354f0470835b",
+     "event_id": "the-safety-case-hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08",
+     "guid": "edc333f3-46f0-5a0c-b236-6272f9a411d4",
+     "locale": "en-us",
+     "source_ids": [
+      "11e4cf18493cd301ef2c65b829c33842ca039e9dbbad6138f6c54bb764e63706"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/hai-robotics-earns-key-certifications-for-high-growth-robot-system-301439872.html"
+    },
     {
      "audio": "audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3",
      "audio_bytes": 2286488,

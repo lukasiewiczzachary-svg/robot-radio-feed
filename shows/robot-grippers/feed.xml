@@ -228,5 +228,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/7c4e7c79-c428-5436-a5a0-4c280018cef0-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7c4e7c79-c428-5436-a5a0-4c280018cef0.mp3" length="2134769" type="audio/mpeg"/>
 </item>
+<item>
+<title>A German Research Team Tests Gecko-Inspired Gripper Sensors</title>
+<description>On December 9, 2022, Fraunhofer IZFP announced a milestone in the GecKI project, a collaboration with INNOCISE and NEXT. robotics. The team had created a demonstrator for examining contact during gripping and developed early sensor prototypes for bio-inspired industrial grippers.
+
+The German Federal Ministry of Education and Research was funding the project with approximately €1.5 million over a September 2021–August 2024 term. The objective was more adaptable handling in variable manufacturing environments. Fraunhofer did not report a commercially proven general-purpose gripper or validated production-line performance.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09/
+
+Original source: https://www.izfp.fraunhofer.de/content/dam/izfp/en/documents/2022/PI_GecKI2022_EN_V4_final.pdf
+
+Related on Robot Radio:
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>298</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09/</link>
+<guid isPermaLink="false">93ab939a-cf2a-5c5e-9bee-ef506e1ce090</guid>
+<pubDate>Sat, 05 Dec 2026 10:34:08 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/93ab939a-cf2a-5c5e-9bee-ef506e1ce090-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3" length="2380947" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
