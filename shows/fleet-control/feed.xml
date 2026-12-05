@@ -174,5 +174,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/3208ab74-1422-56fa-8217-5c4ebccee781-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3208ab74-1422-56fa-8217-5c4ebccee781.mp3" length="2244274" type="audio/mpeg"/>
 </item>
+<item>
+<title>The Last Few Centimeters: Testing Visual Docking for Factory Mobile Robots</title>
+<description>Researchers from Xi&#x27;an Jiaotong University and Shenzhen Youibot Robotics published an investigation of the FiMa-Reader visual docking system on December 7, 2023 in Applied Sciences. The study examined a composite marker that communicates target identity and position, and tested detection in different lighting and positioning accuracy relative to traditional navigation.
+
+The authors reported improved accuracy in the specific experimental tests. Limitations included reduced detection at long distances and single-camera input. The work was a research evaluation, not evidence of a fleet-wide deployment, operational reliability or safety certification.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/the-last-few-centimeters-testing-visual-docking-for-factory-mobile-robots-2023-12-07/
+
+Original source: https://doi.org/10.3390/app132413079
+
+Related on Robot Radio:
+• Fleet Control: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=fleet-control
+• A Mobile Robot’s Travel Time Becomes a Measure of Route Cost: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>298</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/the-last-few-centimeters-testing-visual-docking-for-factory-mobile-robots-2023-12-07/</link>
+<guid isPermaLink="false">2eb31981-dd06-53dc-9135-527b547efbec</guid>
+<pubDate>Sat, 05 Dec 2026 09:27:51 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/2eb31981-dd06-53dc-9135-527b547efbec-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2eb31981-dd06-53dc-9135-527b547efbec.mp3" length="2383664" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

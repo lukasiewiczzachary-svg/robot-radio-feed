@@ -494,5 +494,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/db8d53b7-0d08-5b78-8485-7897536bc057-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db8d53b7-0d08-5b78-8485-7897536bc057.mp3" length="1955465" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Learns Four Farm Movements, From Digging to Harvesting</title>
+<description>A December 7, 2023 paper in Robotics investigates how learned robot movements represent the changing orientation of a tool. Clemente Lauretti and colleagues used a physical Tiago robot developed by PAL Robotics, in experiments involving digging, seeding, irrigation and harvesting.
+
+The proposed representation managed orientation discontinuity for all tested target positions and activities, outperforming two conventional approaches on that specific measure. The finding is not a guarantee of farm-task completion, crop yield, safe operation or commercial deployment. Adding activities and investigating obstacle avoidance were identified as future work.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-learns-four-farm-movements-from-digging-to-harvesting-2023-12-07/
+
+Original source: https://doi.org/10.3390/robotics12060166
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics
+• One Farm Robot, More Than One Tool: A Grape-Harvesting Prototype: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/one-farm-robot-more-than-one-tool-a-grape-harvesting-prototype-2022-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>289</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-robot-learns-four-farm-movements-from-digging-to-harvesting-2023-12-07/</link>
+<guid isPermaLink="false">77c47ab8-b498-5321-9b36-83ed06d91167</guid>
+<pubDate>Sat, 05 Dec 2026 09:27:51 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/77c47ab8-b498-5321-9b36-83ed06d91167-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/77c47ab8-b498-5321-9b36-83ed06d91167.mp3" length="2315536" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

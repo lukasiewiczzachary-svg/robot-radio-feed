@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-robot-learns-four-farm-movements-from-digging-to-harvesting-2023-12-07",
+    "lang": "en",
+    "title": "A Robot Learns Four Farm Movements, From Digging to Harvesting",
+    "description": "A December 7, 2023 paper in Robotics investigates how learned robot movements represent the changing orientation of a tool. Clemente Lauretti and colleagues used a physical Tiago robot developed by PAL Robotics, in experiments involving digging, seeding, irrigation and harvesting.",
+    "original": "2023-12-07",
+    "published": "2023-12-07",
+    "source": "https://doi.org/10.3390/robotics12060166",
+    "paragraphs": [
+      "A December 7, 2023 paper in Robotics investigates how learned robot movements represent the changing orientation of a tool. Clemente Lauretti and colleagues used a physical Tiago robot developed by PAL Robotics, in experiments involving digging, seeding, irrigation and harvesting.",
+      "The proposed representation managed orientation discontinuity for all tested target positions and activities, outperforming two conventional approaches on that specific measure. The finding is not a guarantee of farm-task completion, crop yield, safe operation or commercial deployment. Adding activities and investigating obstacle avoidance were identified as future work."
+    ],
+    "audio": {
+      "id": "77c47ab8-b498-5321-9b36-83ed06d91167",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/77c47ab8-b498-5321-9b36-83ed06d91167.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "the-last-few-centimeters-testing-visual-docking-for-factory-mobile-robots-2023-12-07",
+    "lang": "en",
+    "title": "The Last Few Centimeters: Testing Visual Docking for Factory Mobile Robots",
+    "description": "Researchers from Xi'an Jiaotong University and Shenzhen Youibot Robotics published an investigation of the FiMa-Reader visual docking system on December 7, 2023 in Applied Sciences. The study examined a composite marker that communicates target identity and position, and tested detection in different lighting and positioning accuracy relative to traditional navigation.",
+    "original": "2023-12-07",
+    "published": "2023-12-07",
+    "source": "https://doi.org/10.3390/app132413079",
+    "paragraphs": [
+      "Researchers from Xi'an Jiaotong University and Shenzhen Youibot Robotics published an investigation of the FiMa-Reader visual docking system on December 7, 2023 in Applied Sciences. The study examined a composite marker that communicates target identity and position, and tested detection in different lighting and positioning accuracy relative to traditional navigation.",
+      "The authors reported improved accuracy in the specific experimental tests. Limitations included reduced detection at long distances and single-camera input. The work was a research evaluation, not evidence of a fleet-wide deployment, operational reliability or safety certification."
+    ],
+    "audio": {
+      "id": "2eb31981-dd06-53dc-9135-527b547efbec",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2eb31981-dd06-53dc-9135-527b547efbec.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-robot-faces-the-precision-challenge-of-installing-a-large-aircraft-panel-2020-12-07",

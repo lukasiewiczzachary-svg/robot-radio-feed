@@ -63,6 +63,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/77c47ab8-b498-5321-9b36-83ed06d91167.mp3",
+     "audio_bytes": 2315536,
+     "audio_sha256": "b5edc110f3b038dec94e2834a225b5110c19bbde92927c0ec7afa41721baf69b",
+     "event_id": "agricultural-robotics-a-robot-learns-four-farm-movements-from-digging-to-harvesting-2023-12-07",
+     "guid": "77c47ab8-b498-5321-9b36-83ed06d91167",
+     "locale": "en-us",
+     "source_ids": [
+      "dc50ee97f4d833353c2fbd8dd6f4094ba0e5038c394d49b7a5d60a238c282011"
+     ],
+     "source_url": "https://doi.org/10.3390/robotics12060166"
+    },
+    {
      "audio": "audio/db8d53b7-0d08-5b78-8485-7897536bc057.mp3",
      "audio_bytes": 1955465,
      "audio_sha256": "b710a6e5efa564347889747cdb5d82fbefc29b95e7b7005126a4257dc9382a38",
@@ -715,6 +727,18 @@
   "fleet-control": {
    "feed": "shows/fleet-control/feed.xml",
    "items": [
+    {
+     "audio": "audio/2eb31981-dd06-53dc-9135-527b547efbec.mp3",
+     "audio_bytes": 2383664,
+     "audio_sha256": "ea94fb2c5d7c124df4abd11343710cdf557cf63d538acc262d9641c0883fa7db",
+     "event_id": "fleet-control-the-last-few-centimeters-testing-visual-docking-for-factory-mobile-robots-2023-12-07",
+     "guid": "2eb31981-dd06-53dc-9135-527b547efbec",
+     "locale": "en-us",
+     "source_ids": [
+      "d66bee4f37da239fcf610ae77065d7600483140c3cb33ce1fdc82c2ceea88b20"
+     ],
+     "source_url": "https://doi.org/10.3390/app132413079"
+    },
     {
      "audio": "audio/3208ab74-1422-56fa-8217-5c4ebccee781.mp3",
      "audio_bytes": 2244274,
