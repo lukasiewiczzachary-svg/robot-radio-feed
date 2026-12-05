@@ -6500,6 +6500,18 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/873358db-9fd4-50b9-8966-77339830a911.mp3",
+     "audio_bytes": 2329120,
+     "audio_sha256": "cb4bceb4b375c81a7c81bd051a1bb4684b1269ded78b52aff44a2bdefd7dc20c",
+     "event_id": "warehouse-on-wheels-maersk-puma-network-2026-09-24",
+     "guid": "873358db-9fd4-50b9-8966-77339830a911",
+     "locale": "en-us",
+     "source_ids": [
+      "d5938dbb061881717d5d91c2ce2a5c72966b8fbbf63afb627501e72dd9c23f76"
+     ],
+     "source_url": "https://www.maersk.com.cn/news/articles/2026/09/24/maersk-puma-expand-partnership-us-distribution-network"
+    },
+    {
      "audio": "audio/89bd040c-7293-5f50-bc90-eac13abf01f3.mp3",
      "audio_bytes": 2359631,
      "audio_sha256": "b1ce6323cbf8a1e16e5bfc22927c6df3c2009c80503144695b2a1e30a4010d50",
