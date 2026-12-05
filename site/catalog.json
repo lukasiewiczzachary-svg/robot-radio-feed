@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "rose-hulman-turns-a-robotics-challenge-into-a-first-year-engineering-lesson-2023-12-01",
+    "lang": "en",
+    "title": "Rose-Hulman Turns a Robotics Challenge Into a First-Year Engineering Lesson",
+    "description": "Rose-Hulman Institute of Technology reported that first-year electrical and computer engineering students applied teamwork, design, programming and documentation during a bounded Engineering Practice competition. Teams built small robots to move model flowerpots across a playing field, combining remote operation with optional autonomous portions.",
+    "original": "2023-12-01",
+    "published": "2023-12-01",
+    "source": "https://rose-hulman.edu/news/2023/first-year-students-mix-learning-and-fun-in-fall-robotics-challenge.html",
+    "paragraphs": [
+      "Rose-Hulman Institute of Technology reported that first-year electrical and computer engineering students applied teamwork, design, programming and documentation during a bounded Engineering Practice competition. Teams built small robots to move model flowerpots across a playing field, combining remote operation with optional autonomous portions.",
+      "Team Gamma led the competition, with Robot Revolution finishing second. Instructors Deborah Walter and Chris Miller used the project to introduce students to the practical work of translating specifications into working prototypes. The report is an account of educational practice rather than evidence of industrial performance or comparative learning outcomes."
+    ],
+    "audio": {
+      "id": "7c4fea6f-ab26-5af6-b13a-10573371b157",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7c4fea6f-ab26-5af6-b13a-10573371b157.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "iowa-4-h-brings-young-learners-behind-the-scenes-of-robotics-2026-12-03",
+    "lang": "en",
+    "title": "Iowa 4-H Brings Young Learners Behind the Scenes of Robotics",
+    "description": "Iowa State University Extension and Outreach reported on a November 21 event that brought 21 youth from 16 counties to the Student Innovation Center in Ames. Participants visited laboratories and a university robotics competition, learned from six student mentors, and worked together on Edison educational robots.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.extension.iastate.edu/news/iowa-4-h-youth-explore-robotics-innovation-and-future-pathways-iowa-state-universitys-cyber",
+    "paragraphs": [
+      "Iowa State University Extension and Outreach reported on a November 21 event that brought 21 youth from 16 counties to the Student Innovation Center in Ames. Participants visited laboratories and a university robotics competition, learned from six student mentors, and worked together on Edison educational robots.",
+      "The Iowa 4-H program was designed to give young people experience with university engineering environments, teamwork and iteration. The Iowa 4-H Foundation supported the educational equipment. The account reports immediate engagement, not longitudinal evidence of educational or employment outcomes."
+    ],
+    "audio": {
+      "id": "6ecd45a6-d977-5f18-8ee4-fa6cb8e7e4bb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6ecd45a6-d977-5f18-8ee4-fa6cb8e7e4bb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "wpi-expects-80-teams-for-an-international-robotics-competition-2024-12-05",
+    "lang": "en",
+    "title": "WPI Expects 80 Teams for an International Robotics Competition",
+    "description": "Worcester Polytechnic Institute announced that 80 teams from 11 states and three countries were expected for its sixth annual WAVE competition, a VEX V5 event for middle and high school students. The planned event runs December 5–7 on the Massachusetts campus.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.wpi.edu/news/hundreds-high-school-students-compete-high-stakes-robotics-competition-wpi",
+    "paragraphs": [
+      "Worcester Polytechnic Institute announced that 80 teams from 11 states and three countries were expected for its sixth annual WAVE competition, a VEX V5 event for middle and high school students. The planned event runs December 5–7 on the Massachusetts campus.",
+      "A team from Worcester, South Africa, is among the expected participants, continuing an educational connection with WPI. The event includes campus and lab visits, as well as opportunities to apply for a scholarship. The announcement describes planned attendance and activities, rather than verified results."
+    ],
+    "audio": {
+      "id": "84b05285-f68a-5b49-98e7-deb58dd97f3b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/84b05285-f68a-5b49-98e7-deb58dd97f3b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "dobot-publishes-its-proposed-hong-kong-listing-prospectus-2024-12-13",

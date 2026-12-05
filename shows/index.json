@@ -3891,6 +3891,42 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/7c4fea6f-ab26-5af6-b13a-10573371b157.mp3",
+     "audio_bytes": 2157339,
+     "audio_sha256": "e1727bdb84516cf2b6f6515ea850bb05b001232a9d8fc0ee24c3ae64ab42f26f",
+     "event_id": "the-human-shift-rose-hulman-turns-a-robotics-challenge-into-a-first-year-engineering-lesson-2023-12-01",
+     "guid": "7c4fea6f-ab26-5af6-b13a-10573371b157",
+     "locale": "en-us",
+     "source_ids": [
+      "895678cbfeef14b7a0599e695e423b109ea9a38c5ca27b589e6949b93a7449bc"
+     ],
+     "source_url": "https://rose-hulman.edu/news/2023/first-year-students-mix-learning-and-fun-in-fall-robotics-challenge.html"
+    },
+    {
+     "audio": "audio/6ecd45a6-d977-5f18-8ee4-fa6cb8e7e4bb.mp3",
+     "audio_bytes": 2276039,
+     "audio_sha256": "72ec9bf63e0aac4db0c74d92f1dec765427dd07cb0387decb00aa1479e60f7a5",
+     "event_id": "the-human-shift-iowa-4-h-brings-young-learners-behind-the-scenes-of-robotics-2026-12-03",
+     "guid": "6ecd45a6-d977-5f18-8ee4-fa6cb8e7e4bb",
+     "locale": "en-us",
+     "source_ids": [
+      "80559a9fc11447d80042247c68d4d09e56fb14b889da3d3f6d563c0d5b4d74cd"
+     ],
+     "source_url": "https://www.extension.iastate.edu/news/iowa-4-h-youth-explore-robotics-innovation-and-future-pathways-iowa-state-universitys-cyber"
+    },
+    {
+     "audio": "audio/84b05285-f68a-5b49-98e7-deb58dd97f3b.mp3",
+     "audio_bytes": 2042609,
+     "audio_sha256": "f3fc4821c4ccbe481062b91ee9c4f2b56500b49101b8f5e6c36337c9d533c8d6",
+     "event_id": "the-human-shift-wpi-expects-80-teams-for-an-international-robotics-competition-2024-12-05",
+     "guid": "84b05285-f68a-5b49-98e7-deb58dd97f3b",
+     "locale": "en-us",
+     "source_ids": [
+      "ee04010e356ef970cd6b2faeb37038d2d63917a705f26f73d439aaedb465027c"
+     ],
+     "source_url": "https://www.wpi.edu/news/hundreds-high-school-students-compete-high-stakes-robotics-competition-wpi"
+    },
+    {
      "audio": "audio/a6323f10-f729-5e60-a5cb-248e48bc76a6.mp3",
      "audio_bytes": 2153577,
      "audio_sha256": "bf2fb9626e7ed5519c45b11dc9b3cbdf4f7344acc4021c228fd42e09c429d786",
