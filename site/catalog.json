@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "element-logic-announces-costo-acquisition-with-70-employees-set-to-join-2026-12-03",
+    "lang": "en",
+    "title": "Element Logic Announces Costo Acquisition, With 70 Employees Set to Join",
+    "description": "Element Logic announced an acquisition of Costo Intralogistics, an automation integration company with operations in the Netherlands and Portugal. The buyer says the transaction remains subject to customary closing conditions and 70 Costo employees are expected to join its business, which intends to integrate Costo under the Element Logic name and continue serving existing customers.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.elementlogic.net/news/element-logic-acquires-costo-intralogistics/",
+    "paragraphs": [
+      "Element Logic announced an acquisition of Costo Intralogistics, an automation integration company with operations in the Netherlands and Portugal. The buyer says the transaction remains subject to customary closing conditions and 70 Costo employees are expected to join its business, which intends to integrate Costo under the Element Logic name and continue serving existing customers.",
+      "The announcement presents the deal as an expansion of Element Logic's business in European warehouse automation. The release did not disclose a price or demonstrate an achieved improvement in customer performance. Plans for integration and growth remain separate from the announced transaction, which has not yet been confirmed as closed."
+    ],
+    "audio": {
+      "id": "2391e95d-b388-57eb-a9c5-48147ad5cfed",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2391e95d-b388-57eb-a9c5-48147ad5cfed.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "china-publishes-ethics-guidance-for-intelligent-robot-research-2026-11-30",

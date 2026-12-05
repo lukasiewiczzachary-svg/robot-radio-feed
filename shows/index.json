@@ -3105,6 +3105,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/2391e95d-b388-57eb-a9c5-48147ad5cfed.mp3",
+     "audio_bytes": 2334554,
+     "audio_sha256": "8ee69b9c2e566e83f4fd223e91e9f7eaba7bd8decd39303f07ba7bba1d36701a",
+     "event_id": "robotics-capital-element-logic-announces-costo-acquisition-with-70-employees-set-to-join-2026-12-03",
+     "guid": "2391e95d-b388-57eb-a9c5-48147ad5cfed",
+     "locale": "en-us",
+     "source_ids": [
+      "fe24c6cd5dfc6df52c196d111d10d7ee9f76c5106efc379babad1c522244c71c"
+     ],
+     "source_url": "https://www.elementlogic.net/news/element-logic-acquires-costo-intralogistics/"
+    },
+    {
      "audio": "audio/f8791713-4fc2-5977-b0a3-662939e5f0bd.mp3",
      "audio_bytes": 2156921,
      "audio_sha256": "9dbee81ad79a2aafb84d231f9abf4182939834d22ae753ebc962f77dfd2631cc",
