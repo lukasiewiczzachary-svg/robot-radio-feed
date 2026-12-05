@@ -2877,6 +2877,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e80de92d-4211-5764-91aa-8ab2030e429b.mp3",
+     "audio_bytes": 2251380,
+     "audio_sha256": "6cce312b8ca3b914985f61332e4edf81090716906188357dccc7d2829a7f0b48",
+     "event_id": "robotics-capital-serve-robotics-raises-its-2026-revenue-forecast-to-12-million-2026-11-05",
+     "guid": "e80de92d-4211-5764-91aa-8ab2030e429b",
+     "locale": "en-us",
+     "source_ids": [
+      "3b4dae91a646669d3eec4e18e3efed870279b14ab0cdc47246c8d59173c2f544"
+     ],
+     "source_url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-third-quarter-2026-results"
+    },
+    {
      "audio": "audio/9f099350-895b-5808-99ce-18e6fc8c096d.mp3",
      "audio_bytes": 2269352,
      "audio_sha256": "6d64f11f7af967be6eeb0950aebec79ca3411b6e560c981477f39c8d813a5cf4",
@@ -5835,6 +5847,42 @@
    "feed": "shows/food-service-robotics/feed.xml",
    "title": "Food Service Robotics",
    "items": [
+    {
+     "audio": "audio/400f7d39-cf4e-5bd9-861a-f52a84f3cbca.mp3",
+     "audio_bytes": 2225884,
+     "audio_sha256": "742f5339471f09fd4943c4fe1c99f6fa5531d9c92b773d6db67f46ba2b9671e2",
+     "event_id": "food-service-robotics-jack-in-the-box-plans-tests-of-fry-and-drink-automation-2022-04-26",
+     "guid": "400f7d39-cf4e-5bd9-861a-f52a84f3cbca",
+     "locale": "en-us",
+     "source_ids": [
+      "e5226e61ddb41a926f3c9a49c4fb6f87cc349e32806fb3f4c1eef535cdcbffa0"
+     ],
+     "source_url": "https://info.misorobotics.com/newsroom/jack-in-the-box-partners-with-miso-robotics-to-begin-pilot-for-flippy-2-and-sippy-product-lines"
+    },
+    {
+     "audio": "audio/5cec6700-8807-585e-8fe7-11084e0141b0.mp3",
+     "audio_bytes": 2361094,
+     "audio_sha256": "3b6126894fbf227e1fc92c79ca4efe656512ce1e3d21497abf99c3c8c025f60f",
+     "event_id": "food-service-robotics-ecolab-invests-in-miso-robotics-and-forms-a-partnership-2023-05-17",
+     "guid": "5cec6700-8807-585e-8fe7-11084e0141b0",
+     "locale": "en-us",
+     "source_ids": [
+      "040ec757c0c65fe46fb40e2dc60b9531169ac00f004e2b8fc78b69ab92d85090"
+     ],
+     "source_url": "https://info.misorobotics.com/newsroom/miso-robotics-announces-ecolab-partnership-and-investment"
+    },
+    {
+     "audio": "audio/bad9762a-8b3e-5052-8e3f-8e1c1680edec.mp3",
+     "audio_bytes": 2222123,
+     "audio_sha256": "d8839fbf6e2d26ef65a35d6f85c2890a87e50f2b8503f0cd44b902c8b68b9ae5",
+     "event_id": "food-service-robotics-white-castle-plans-to-test-misos-robotic-kitchen-assistant-2020-07-14",
+     "guid": "bad9762a-8b3e-5052-8e3f-8e1c1680edec",
+     "locale": "en-us",
+     "source_ids": [
+      "3dc0c9b7bec0349beab44dab865d09b1088a56bf42c550cc66eac57fbf77d569"
+     ],
+     "source_url": "https://info.misorobotics.com/newsroom/white-castle-selects-miso-robotics-for-a-new-era-of-artificial-intelligence-in-the-fast-food-industry"
+    },
     {
      "audio": "audio/0eb09950-3194-5e6b-80df-241583aab573.mp3",
      "audio_bytes": 2273740,
