@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "title": "Seoul Facilities Corporation and Hanyang University Plan Snow-Clearing Robot Research",
+    "description": "Seoul Facilities Corporation announced a research collaboration with Hanyang University to develop a robot intended to support winter public maintenance. The project was selected for national research funding of KRW900 million, the corporation said, and a cooperation agreement was planned for December 7.",
+    "date": "2026-12-05T17:16:35.967Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4f37751-d547-5867-8ea4-fcc3b2cfde86.mp3",
+    "feed": "/robot-radio-feed/shows/sidewalk-dispatch/feed.xml",
+    "duration": 278,
+    "guid": "f4f37751-d547-5867-8ea4-fcc3b2cfde86"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Cheetah Mobile’s Robotics and Others Revenue Rises 48.3% in Q3",
+    "description": "Cheetah Mobile reported third-quarter unaudited revenue of RMB62.2 million for its combined Robotics and others segment, up 48.3% year over year and 14.1% from the previous quarter. It attributed the increase to robotic product sales volume and, for the year-over-year comparison, its acquisition of UFACTORY.",
+    "date": "2026-12-05T17:16:35.967Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ac5855d5-53a4-5252-bbc8-12bedeecb50c.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 292,
+    "guid": "ac5855d5-53a4-5252-bbc8-12bedeecb50c"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Enchanted Tools Seeks a Buyer Following Judicial Liquidation",
+    "description": "Enchanted Tools, the French maker of Mirokaï service robots, said it had entered judicial liquidation after failing to close financing needed for continued activity. The company said operations would continue until mid-December while it sought a buyer.",
+    "date": "2026-12-05T17:16:35.967Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6ceb0c35-bdae-5036-a770-7a9b0af806f5.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 275,
+    "guid": "6ceb0c35-bdae-5036-a770-7a9b0af806f5"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "FIRST and National FFA Connect Robotics With Agricultural Education",

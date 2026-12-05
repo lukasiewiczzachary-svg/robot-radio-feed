@@ -1,6 +1,70 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "seoul-facilities-corporation-and-hanyang-university-plan-snow-clearing-robot-research-2026-12-04",
+    "lang": "en",
+    "title": "Seoul Facilities Corporation and Hanyang University Plan Snow-Clearing Robot Research",
+    "description": "Seoul Facilities Corporation announced a research collaboration with Hanyang University to develop a robot intended to support winter public maintenance. The project was selected for national research funding of KRW900 million, the corporation said, and a cooperation agreement was planned for December 7.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.sisul.or.kr/open_content/publicity/bbs/bbsMsgDetail.do?bcd=pub_news&msg_seq=996",
+    "paragraphs": [
+      "Seoul Facilities Corporation announced a research collaboration with Hanyang University to develop a robot intended to support winter public maintenance. The project was selected for national research funding of KRW900 million, the corporation said, and a cooperation agreement was planned for December 7.",
+      "Hanyang University would lead research, with the public facilities organization supporting evaluation and verification. The announcement describes development and potential later assessment, not a deployed citywide service or demonstrated safety or accessibility outcomes."
+    ],
+    "audio": {
+      "id": "f4f37751-d547-5867-8ea4-fcc3b2cfde86",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4f37751-d547-5867-8ea4-fcc3b2cfde86.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "cheetah-mobiles-robotics-and-others-revenue-rises-48-3-in-q3-2026-12-04",
+    "lang": "en",
+    "title": "Cheetah Mobile’s Robotics and Others Revenue Rises 48.3% in Q3",
+    "description": "Cheetah Mobile reported third-quarter unaudited revenue of RMB62.2 million for its combined Robotics and others segment, up 48.3% year over year and 14.1% from the previous quarter. It attributed the increase to robotic product sales volume and, for the year-over-year comparison, its acquisition of UFACTORY.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://www.sec.gov/Archives/edgar/data/1597835/000119312526487677/cmcm-ex99_1.htm",
+    "paragraphs": [
+      "Cheetah Mobile reported third-quarter unaudited revenue of RMB62.2 million for its combined Robotics and others segment, up 48.3% year over year and 14.1% from the previous quarter. It attributed the increase to robotic product sales volume and, for the year-over-year comparison, its acquisition of UFACTORY.",
+      "The combined segment's adjusted operating loss narrowed to RMB23.9 million from RMB46.1 million. Company-wide revenue fell 16.1%, and the company's positive shareholder-attributable net income was driven mainly by an equity investment sale, not robotics profitability. The segment is not a robotics-only revenue disclosure."
+    ],
+    "audio": {
+      "id": "ac5855d5-53a4-5252-bbc8-12bedeecb50c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ac5855d5-53a4-5252-bbc8-12bedeecb50c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "enchanted-tools-seeks-a-buyer-following-judicial-liquidation-2026-12-02",
+    "lang": "en",
+    "title": "Enchanted Tools Seeks a Buyer Following Judicial Liquidation",
+    "description": "Enchanted Tools, the French maker of Mirokaï service robots, said it had entered judicial liquidation after failing to close financing needed for continued activity. The company said operations would continue until mid-December while it sought a buyer.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://fr.linkedin.com/posts/enchantedtools_enchanted-tools-est-plac%C3%A9e-en-liquidation-activity-7533905573927391232-07ls",
+    "paragraphs": [
+      "Enchanted Tools, the French maker of Mirokaï service robots, said it had entered judicial liquidation after failing to close financing needed for continued activity. The company said operations would continue until mid-December while it sought a buyer.",
+      "The appointed administrator's public notice confirms a December 11 bid deadline and reports 102 employees as of December 1, about €60 million raised since 2021, and 50 robots sold. These figures describe the business to date, not a guarantee of ongoing operations or employment. No buyer or completed sale was announced.",
+      "Sources: [Enchanted Tools, December 2, 2026](https://fr.linkedin.com/posts/enchantedtools_enchanted-tools-est-plac%C3%A9e-en-liquidation-activity-7533905573927391232-07ls); court-appointed administrator 2M & Associés."
+    ],
+    "audio": {
+      "id": "6ceb0c35-bdae-5036-a770-7a9b0af806f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6ceb0c35-bdae-5036-a770-7a9b0af806f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "first-and-national-ffa-connect-robotics-with-agricultural-education-2026-12-03",
