@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "samsara-expands-its-fleet-management-offering-to-mixed-fleets-2026-12-03",
+    "lang": "en",
+    "title": "Samsara Expands Its Fleet Management Offering to Mixed Fleets",
+    "description": "Samsara announced an expansion of its connected operations offering to cover fleets that include both conventional and autonomous vehicles. The company introduced safety reporting and electronic logging capabilities for supported fleets. It credited collaboration with Kodiak AI and Atlas Energy Solutions in developing part of the offering.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.samsara.com/company/news/press-releases/samsara-expands-orchestration-layer-to-autonomous-assets",
+    "paragraphs": [
+      "Samsara announced an expansion of its connected operations offering to cover fleets that include both conventional and autonomous vehicles. The company introduced safety reporting and electronic logging capabilities for supported fleets. It credited collaboration with Kodiak AI and Atlas Energy Solutions in developing part of the offering.",
+      "The announcement concerns product availability and organizational oversight, not a demonstration of lower crash rates, universal compatibility, or regulatory approval."
+    ],
+    "audio": {
+      "id": "65a576ab-4833-5f4d-8f29-e1418055050d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65a576ab-4833-5f4d-8f29-e1418055050d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "zoox-adds-uber-as-a-ride-hailing-channel-in-las-vegas-2026-11-16",
+    "lang": "en",
+    "title": "Zoox Adds Uber as a Ride-Hailing Channel in Las Vegas",
+    "description": "Uber and Zoox announced that Zoox's driverless ride service is available through Uber in Las Vegas. The companies describe this as Zoox's first relationship with a third-party ride-hailing platform; its own service remains available. They also announced a multiyear commercial relationship with MGM Resorts International.",
+    "original": "2026-11-16",
+    "published": "2026-11-16",
+    "source": "https://investor.uber.com/news-events/news/press-release-details/2026/Zoox-Is-Now-Available-on-Uber-in-Las-Vegas/",
+    "paragraphs": [
+      "Uber and Zoox announced that Zoox's driverless ride service is available through Uber in Las Vegas. The companies describe this as Zoox's first relationship with a third-party ride-hailing platform; its own service remains available. They also announced a multiyear commercial relationship with MGM Resorts International.",
+      "A Los Angeles rollout through Uber is a stated plan for 2027, not a service launched there today. The announcement does not indicate how many passenger trips the new channel has generated, the fleet size, or measured safety or financial performance."
+    ],
+    "audio": {
+      "id": "a3706b49-438b-5ac7-bf8a-16005403c322",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a3706b49-438b-5ac7-bf8a-16005403c322.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "motional-and-uber-announce-driverless-commercial-rides-in-las-vegas-2026-12-02",
+    "lang": "en",
+    "title": "Motional and Uber Announce Driverless Commercial Rides in Las Vegas",
+    "description": "Motional and Uber announced the availability of commercial driverless rides through Uber in Las Vegas. The announcement follows their supervised pilot program that began in 2022. Motional is majority-owned by Hyundai Motor Group.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx",
+    "paragraphs": [
+      "Motional and Uber announced the availability of commercial driverless rides through Uber in Las Vegas. The announcement follows their supervised pilot program that began in 2022. Motional is majority-owned by Hyundai Motor Group.",
+      "The companies described prior operational experience and an independent assessment of Motional's safety case program. Those are specific company-reported milestones, not evidence of an incident-free service or a universal guarantee of safety. The release does not disclose fleet size or passenger totals."
+    ],
+    "audio": {
+      "id": "1b5477d4-1a50-5831-8c7d-9aacd95fbe39",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1b5477d4-1a50-5831-8c7d-9aacd95fbe39.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "mazor-robotics-agrees-to-equity-financing-of-up-to-15-million-2012-08-13",
+    "lang": "en",
+    "title": "Mazor Robotics Agrees to Equity Financing of Up to $15 Million",
+    "description": "Mazor Robotics announced an agreement for a private equity transaction of up to $15 million, structured in two portions of $7.5 million each. Oracle Investment Management led the investor group. The first portion remained subject to closing conditions, and the second was tied to additional conditions, including the company's planned U.S. exchange listing effort.",
+    "original": "2012-08-13",
+    "published": "2012-08-13",
+    "source": "https://www.biospace.com/mazor-robotics-enters-into-agreement-with-investors-to-receive-up-to-15-million",
+    "paragraphs": [
+      "Mazor Robotics announced an agreement for a private equity transaction of up to $15 million, structured in two portions of $7.5 million each. Oracle Investment Management led the investor group. The first portion remained subject to closing conditions, and the second was tied to additional conditions, including the company's planned U.S. exchange listing effort.",
+      "The financing maximum was not cash already received, and a planned American Depositary Receipt program was not a confirmed listing. The announcement described a financing arrangement, not evidence of clinical performance."
+    ],
+    "audio": {
+      "id": "0212e3db-79ee-5104-be48-9fa80fd8ff1e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0212e3db-79ee-5104-be48-9fa80fd8ff1e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "medrobotics-discloses-nearly-20-million-in-equity-financing-2017-01-26",

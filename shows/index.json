@@ -764,6 +764,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/65a576ab-4833-5f4d-8f29-e1418055050d.mp3",
+     "audio_bytes": 2229437,
+     "audio_sha256": "503e8a9ec32aed07435a893b9d4c719862e0d0643f357c59b1215f886bfd8346",
+     "event_id": "fleet-control-samsara-expands-its-fleet-management-offering-to-mixed-fleets-2026-12-03",
+     "guid": "65a576ab-4833-5f4d-8f29-e1418055050d",
+     "locale": "en-us",
+     "source_ids": [
+      "cfbe95f01a839fb697d74164006c1aff6702bdeb7179b40ea65ea682af5d073f"
+     ],
+     "source_url": "https://www.samsara.com/company/news/press-releases/samsara-expands-orchestration-layer-to-autonomous-assets"
+    },
+    {
      "audio": "audio/47a43d51-6c73-5217-9105-203e3a07a88e.mp3",
      "audio_bytes": 2141038,
      "audio_sha256": "99a445b43d15f282df4940dfe03b21849581a3a510964785b8690222f9b2d9e3",
@@ -2979,6 +2991,30 @@
    "feed": "shows/robotaxi-report/feed.xml",
    "items": [
     {
+     "audio": "audio/a3706b49-438b-5ac7-bf8a-16005403c322.mp3",
+     "audio_bytes": 2127455,
+     "audio_sha256": "bcf78afebd3ac5ceb0387b5e8162b918790f9420a6b95960d9f382715a1ebe2d",
+     "event_id": "robotaxi-report-zoox-adds-uber-as-a-ride-hailing-channel-in-las-vegas-2026-11-16",
+     "guid": "a3706b49-438b-5ac7-bf8a-16005403c322",
+     "locale": "en-us",
+     "source_ids": [
+      "5c2cfd97ae565a748495ae5f9ad795c5e33284cd2cfd9930505a9934e39da7a4"
+     ],
+     "source_url": "https://investor.uber.com/news-events/news/press-release-details/2026/Zoox-Is-Now-Available-on-Uber-in-Las-Vegas/"
+    },
+    {
+     "audio": "audio/1b5477d4-1a50-5831-8c7d-9aacd95fbe39.mp3",
+     "audio_bytes": 2115125,
+     "audio_sha256": "a0bd939124bc2d376b759346cfe819420a32823cc0873ff55a0608e7886637dc",
+     "event_id": "robotaxi-report-motional-and-uber-announce-driverless-commercial-rides-in-las-vegas-2026-12-02",
+     "guid": "1b5477d4-1a50-5831-8c7d-9aacd95fbe39",
+     "locale": "en-us",
+     "source_ids": [
+      "d9903235376bdc60fa131c8d0f79a9c9fc6b034805812d01690355b556e480d2"
+     ],
+     "source_url": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx"
+    },
+    {
      "audio": "audio/c2d85b3f-6c33-5c7a-94fa-8caeeec1abac.mp3",
      "audio_bytes": 2222749,
      "audio_sha256": "12151b48453442933b4743aece9750ebea61e7e4108cb47b4a3d56a22353df02",
@@ -3020,6 +3056,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/0212e3db-79ee-5104-be48-9fa80fd8ff1e.mp3",
+     "audio_bytes": 2199971,
+     "audio_sha256": "3d763915821193f6dea859a890eaf44de3e361f94a10c322ef2cbc5f1af32a6f",
+     "event_id": "robotics-capital-mazor-robotics-agrees-to-equity-financing-of-up-to-15-million-2012-08-13",
+     "guid": "0212e3db-79ee-5104-be48-9fa80fd8ff1e",
+     "locale": "en-us",
+     "source_ids": [
+      "18719fb6201594e80fb6891b6380f71479112bfe19fe0b56d748eeb883cf63fd"
+     ],
+     "source_url": "https://www.biospace.com/mazor-robotics-enters-into-agreement-with-investors-to-receive-up-to-15-million"
+    },
     {
      "audio": "audio/bc8724cb-473e-5926-921b-0952ef89549b.mp3",
      "audio_bytes": 2213554,
