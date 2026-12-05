@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "fanuc-pledges-a-million-dollars-for-manufacturing-scholarships-2024-08-13",
+    "lang": "en",
+    "title": "FANUC Pledges a Million Dollars for Manufacturing Scholarships",
+    "description": "FANUC America announced a scholarship endowment with the SME Education Foundation, intended to support students pursuing manufacturing and automation careers in the United States and Canada. The company and its participating partners intend to contribute at least $1 million over four years; the endowment is expected to support annual awards of at least $50,000.",
+    "original": "2024-08-13",
+    "published": "2024-08-13",
+    "source": "https://www.fanucamerica.com/press-releases/fanuc-america-establishes-1m-scholarship-fund-with-sme-education-foundation-to-elevate-advanced-manufacturing-skills",
+    "paragraphs": [
+      "FANUC America announced a scholarship endowment with the SME Education Foundation, intended to support students pursuing manufacturing and automation careers in the United States and Canada. The company and its participating partners intend to contribute at least $1 million over four years; the endowment is expected to support annual awards of at least $50,000.",
+      "The announcement joins a broader discussion about who can afford to train for manufacturing careers. It describes a future scholarship program, not awards already made, and does not establish that the initiative will eliminate labor shortages. Applications for the 2025–26 school year are scheduled to open November 1."
+    ],
+    "audio": {
+      "id": "c96b65b4-ded4-5624-872b-86886deb0fd0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c96b65b4-ded4-5624-872b-86886deb0fd0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-1988-patent-tackles-the-problem-of-stacking-plastic-cups-for-packaging-1988-12-06",
+    "lang": "en",
+    "title": "A 1988 Patent Tackles the Problem of Stacking Plastic Cups for Packaging",
+    "description": "US Patent 4789290, granted to Gary A. Barnhart, David E. Carson and Gerald L. Criss, describes a proposed machine for arranging newly formed cups in a common orientation and stacking them for packaging.",
+    "original": "1988-12-06",
+    "published": "1988-12-06",
+    "source": "https://patents.google.com/patent/US4789290A/en",
+    "paragraphs": [
+      "US Patent 4789290, granted to Gary A. Barnhart, David E. Carson and Gerald L. Criss, describes a proposed machine for arranging newly formed cups in a common orientation and stacking them for packaging.",
+      "The invention illustrates why packaging automation must often manage the condition and order of products received from earlier manufacturing processes. The patent is a design proposal, not an independently measured report of output or a particular installed system."
+    ],
+    "audio": {
+      "id": "f8cadc7c-c9c9-59ad-af6d-d1730b9bb441",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "a-1988-patent-addresses-color-differences-in-produce-sorting-1988-12-06",

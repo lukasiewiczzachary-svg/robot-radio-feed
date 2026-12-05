@@ -1898,6 +1898,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441.mp3",
+     "audio_bytes": 2139158,
+     "audio_sha256": "1769b18ae7b92779df9d4f7206a77f78af12aeeb2366b6c8daba4130d320a58d",
+     "event_id": "pick-pack-sort-a-1988-patent-tackles-the-problem-of-stacking-plastic-cups-for-packaging-1988-12-06",
+     "guid": "f8cadc7c-c9c9-59ad-af6d-d1730b9bb441",
+     "locale": "en-us",
+     "source_ids": [
+      "e10787174f3d1857d4a96219469ca2d1f104ae639122c31ea599abf79144036e"
+     ],
+     "source_url": "https://patents.google.com/patent/US4789290A/en"
+    },
+    {
      "audio": "audio/1f2aeb64-0162-5b5e-9503-b74bc9ece44b.mp3",
      "audio_bytes": 2268098,
      "audio_sha256": "8da669bbe3ff2b746be883966be8865b31e12da965c646580b0bc9640387a17c",
@@ -4142,6 +4154,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/c96b65b4-ded4-5624-872b-86886deb0fd0.mp3",
+     "audio_bytes": 2353780,
+     "audio_sha256": "6c276d16efc08d77501237c91f82290c445ada9931dd400644775f07dff1af57",
+     "event_id": "the-human-shift-fanuc-pledges-a-million-dollars-for-manufacturing-scholarships-2024-08-13",
+     "guid": "c96b65b4-ded4-5624-872b-86886deb0fd0",
+     "locale": "en-us",
+     "source_ids": [
+      "2655867f07371ee51026c29543948add6c1be146e27a847ebbeabe5fe6351d46"
+     ],
+     "source_url": "https://www.fanucamerica.com/press-releases/fanuc-america-establishes-1m-scholarship-fund-with-sme-education-foundation-to-elevate-advanced-manufacturing-skills"
+    },
     {
      "audio": "audio/0b139261-da92-5736-a622-3c4c5aa1f014.mp3",
      "audio_bytes": 2197463,

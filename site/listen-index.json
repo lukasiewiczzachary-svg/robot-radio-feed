@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "FANUC Pledges a Million Dollars for Manufacturing Scholarships",
+    "description": "FANUC America announced a scholarship endowment with the SME Education Foundation, intended to support students pursuing manufacturing and automation careers in the United States and Canada. The company and its participating partners intend to contribute at least $1 million over four years; the endowment is expected to support annual awards of at least $50,000.",
+    "date": "2026-12-05T14:55:59.104Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c96b65b4-ded4-5624-872b-86886deb0fd0.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 294,
+    "guid": "c96b65b4-ded4-5624-872b-86886deb0fd0"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A 1988 Patent Tackles the Problem of Stacking Plastic Cups for Packaging",
+    "description": "US Patent 4789290, granted to Gary A. Barnhart, David E. Carson and Gerald L. Criss, describes a proposed machine for arranging newly formed cups in a common orientation and stacking them for packaging.",
+    "date": "2026-12-05T14:55:59.104Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 267,
+    "guid": "f8cadc7c-c9c9-59ad-af6d-d1730b9bb441"
+  },
+  {
+    "lang": "en",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "title": "A 1988 Patent Addresses Color Differences in Produce Sorting",
