@@ -179,5 +179,30 @@ Original source: https://www.jstage.jst.go.jp/article/jsmemag/73/618/73_KJ000030
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/52e1458a-c457-58db-314b-1d8fc1bf12d1-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/52e1458a-c457-58db-314b-1d8fc1bf12d1.mp3" length="3153127" type="audio/mpeg"/>
 </item>
+<item>
+<title>Predictions Cut the Taps Needed to Read an Edge</title>
+<description>Uriel Martinez-Hernandez, Adrian Rubio-Solis and Tony J. Prescott reported an adaptive tactile exploration method in *Neurocomputing*, first online December 5, 2019. They mounted an iCub fingertip sensor on a separate laboratory platform, gathered pressure readings by tapping across the edge of a plastic disk, and kept separate tap data for training and testing.
+
+Their adaptive methods used predictions alongside observed contact data. One altered the initial expectation before incorporating the newest reading; the other used predictions alongside an updated estimate. At the reported operating points for edge angle, the adaptive approach reached a 2.8-degree error in one tap, compared with five degrees in five taps for the baseline. The best position errors were comparable, around 0.18 millimeters.
+
+The comparison used recorded contact data in offline contour-following tests. It does not establish the same performance for unfamiliar or deformable objects, under field conditions, or in a real-time manipulation task. It shows how predictions can change the amount of contact evidence needed for one specific decision.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/predictions-cut-the-taps-needed-to-read-an-edge-2019-12-05/
+
+Original source: https://www.sciencedirect.com/science/article/pii/S092523121931642X
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml
+• Grasp Stability From Touch: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/grasp-stability-from-touch-2022-11-30/
+• A Robot Fits an Aircraft Wall Panel by Seeing and Feeling: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-fits-an-aircraft-wall-panel-by-seeing-and-feeling-2020-12-07/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>261</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/predictions-cut-the-taps-needed-to-read-an-edge-2019-12-05/</link>
+<guid isPermaLink="false">7650c31d-1529-5b0b-8046-bc8dd2b3a0aa</guid>
+<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa.mp3" length="2085450" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

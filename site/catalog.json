@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05",
+    "lang": "en",
+    "title": "A Robotic Surgery Study Found Shorter Operations, With Recovery Unclear",
+    "description": "Xiao-Lu Jiang and colleagues reported a retrospective comparison of 41 robot-assisted prostate operations in *BMC Urology* on December 5, 2023. All patients had previously undergone abdominal surgery, and one surgeon performed the procedures at a hospital in Yantai, China. Twenty-three operations used catheter traction to improve the view in a small surgical workspace; 18 used the study’s standard three-arm setup.",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://link.springer.com/article/10.1186/s12894-023-01377-5",
+    "paragraphs": [
+      "Xiao-Lu Jiang and colleagues reported a retrospective comparison of 41 robot-assisted prostate operations in *BMC Urology* on December 5, 2023. All patients had previously undergone abdominal surgery, and one surgeon performed the procedures at a hospital in Yantai, China. Twenty-three operations used catheter traction to improve the view in a small surgical workspace; 18 used the study’s standard three-arm setup.",
+      "In the catheter-traction group, mean operating time was about 110 minutes and mean estimated blood loss was about 178 milliliters, compared with about 143 minutes and 348 milliliters in the standard group. The authors did not find statistically significant differences in hospital stay, return of urinary continence or positive surgical margins. They recorded no complications during surgery in either group, though complications occurred afterward.",
+      "This was a small, single-center review, not a randomized comparison. Its group differences cannot establish causation, comparative safety or equivalence in recovery. It did not compare robotic with nonrobotic care or test autonomous surgery."
+    ],
+    "audio": {
+      "id": "73ee1a2d-f492-5b0d-bbb4-4035971fac0e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "ocean-instruments",
+    "show_name": "Ocean Instruments",
+    "key": "a-sonar-map-stayed-more-consistent-in-a-replay-2024-12-05",
+    "lang": "en",
+    "title": "A Sonar Map Stayed More Consistent in a Replay",
+    "description": "Xu Han and colleagues at Ocean University of China and the University of Portsmouth reported a sonar-mapping method in the *Journal of Marine Science and Engineering* on December 5, 2024. It uses the image around selected echoes to refine an initial estimate based on matching points between frames.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://www.mdpi.com/2077-1312/12/12/2234",
+    "paragraphs": [
+      "Xu Han and colleagues at Ocean University of China and the University of Portsmouth reported a sonar-mapping method in the *Journal of Marine Science and Engineering* on December 5, 2024. It uses the image around selected echoes to refine an initial estimate based on matching points between frames.",
+      "The team’s own remotely operated vehicle collected sonar imagery at a yacht center in Qingdao. It did not collect velocity and orientation measurements on that outing, so those images were used to assess only part of the method. To compare the full mapping process, the team used a previously published dataset with sonar, velocity and orientation readings.",
+      "The new comparison showed fewer visually inconsistent trajectory crossings in the replay. This was a qualitative result, with no independently surveyed map for measuring full-route error. The paper also limits the model to movement in a horizontal plane; it does not establish accuracy at arbitrary depths or orientations or document a new deployment."
+    ],
+    "audio": {
+      "id": "783bf690-1a65-5505-8007-e4beda51bcb8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/783bf690-1a65-5505-8007-e4beda51bcb8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "predictions-cut-the-taps-needed-to-read-an-edge-2019-12-05",
+    "lang": "en",
+    "title": "Predictions Cut the Taps Needed to Read an Edge",
+    "description": "Uriel Martinez-Hernandez, Adrian Rubio-Solis and Tony J. Prescott reported an adaptive tactile exploration method in *Neurocomputing*, first online December 5, 2019. They mounted an iCub fingertip sensor on a separate laboratory platform, gathered pressure readings by tapping across the edge of a plastic disk, and kept separate tap data for training and testing.",
+    "original": "2019-12-05",
+    "published": "2019-12-05",
+    "source": "https://www.sciencedirect.com/science/article/pii/S092523121931642X",
+    "paragraphs": [
+      "Uriel Martinez-Hernandez, Adrian Rubio-Solis and Tony J. Prescott reported an adaptive tactile exploration method in *Neurocomputing*, first online December 5, 2019. They mounted an iCub fingertip sensor on a separate laboratory platform, gathered pressure readings by tapping across the edge of a plastic disk, and kept separate tap data for training and testing.",
+      "Their adaptive methods used predictions alongside observed contact data. One altered the initial expectation before incorporating the newest reading; the other used predictions alongside an updated estimate. At the reported operating points for edge angle, the adaptive approach reached a 2.8-degree error in one tap, compared with five degrees in five taps for the baseline. The best position errors were comparable, around 0.18 millimeters.",
+      "The comparison used recorded contact data in offline contour-following tests. It does not establish the same performance for unfamiliar or deformable objects, under field conditions, or in a real-time manipulation task. It shows how predictions can change the amount of contact evidence needed for one specific decision."
+    ],
+    "audio": {
+      "id": "7650c31d-1529-5b0b-8046-bc8dd2b3a0aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05",
+    "lang": "en",
+    "title": "A Robot’s Sensors Beat Its Model on Two Lab Routes",
+    "description": "Sebastian Dudzik of Częstochowa University of Technology used eight external infrared motion-capture cameras to track a small QBot 2e robot indoors. In an expanded study published in *Energies* on December 5, 2020, he compared the camera reference with two position estimates: a kinematic model driven by the path-following controller’s commands, and dead reckoning based on wheel-encoder and gyroscope measurements.",
+    "original": "2020-12-05",
+    "published": "2020-12-05",
+    "source": "https://www.mdpi.com/1996-1073/13/23/6437",
+    "paragraphs": [
+      "Sebastian Dudzik of Częstochowa University of Technology used eight external infrared motion-capture cameras to track a small QBot 2e robot indoors. In an expanded study published in *Energies* on December 5, 2020, he compared the camera reference with two position estimates: a kinematic model driven by the path-following controller’s commands, and dead reckoning based on wheel-encoder and gyroscope measurements.",
+      "The measurement-based approach more closely tracked the robot on both test routes. In one run of the second route, the largest position error based on sensor readings was no more than five centimeters, while the kinematic model’s error approached 70 centimeters and grew over time. Those figures describe one run on one platform, not the typical accuracy of mobile robots.",
+      "The study separated the geometry of a route from how an estimate diverged over time. The calibrated camera setup was a laboratory reference for testing algorithms, not a proposed field navigation system."
+    ],
+    "audio": {
+      "id": "67944784-c609-5a09-a7f5-7d0857c34650",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "volvo-backs-apex-ais-bid-to-certify-robotics-software-2019-12-05",
+    "lang": "en",
+    "title": "Volvo Backs Apex.AI’s Bid to Certify Robotics Software",
+    "description": "On December 5, 2019, Volvo Group Venture Capital said it had invested in Apex.AI, a Palo Alto startup working to adapt open-source robotics software for the automotive industry. Apex.AI was founded in 2017. Its work starts with the Robot Operating System, or ROS, a set of tools widely used to connect software components in robotics research.",
+    "original": "2019-12-05",
+    "published": "2019-12-05",
+    "source": "https://www.volvogroup.com/en/news-and-media/news/2019/dec/news-3508480.html",
+    "paragraphs": [
+      "On December 5, 2019, Volvo Group Venture Capital said it had invested in Apex.AI, a Palo Alto startup working to adapt open-source robotics software for the automotive industry. Apex.AI was founded in 2017. Its work starts with the Robot Operating System, or ROS, a set of tools widely used to connect software components in robotics research.",
+      "Volvo said the investment would support a framework intended for certification to ISO 26262, the automotive functional safety standard. That is a development goal for the software, not an awarded certificate, a vehicle-level safety finding, or a commercial deployment. The announcement did not disclose an investment amount or valuation, a named production vehicle, a deployment date, or comparative performance results.",
+      "The stakes are different from those of a demonstration vehicle: a framework has to help teams explain how components work together and what their software can and cannot guarantee when something malfunctions. Volvo’s announcement identifies the engineering problem and the investor backing it, not its eventual outcome."
+    ],
+    "audio": {
+      "id": "3a0a1842-2b16-522a-a4a9-dc3ed0449661",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3a0a1842-2b16-522a-a4a9-dc3ed0449661.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "sandvik-splits-its-innovation-prize-between-mine-automation-and-toolpath-software-2026-12-04",
@@ -2375,7 +2485,7 @@
     "audio": {
       "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3f03d61e-bf4d-48d8-d243-bb34e1ec9860.mp3",
       "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/feed.xml",
-      "duration": 1200.0
+      "duration": 1200
     },
     "sources": [
       {

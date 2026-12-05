@@ -102,5 +102,30 @@ Original source: https://www.ngpcap.com/insights/anybotics-secures-50m-series-b-
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/3cec76f0-33ee-5123-9432-355d980b206a-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3cec76f0-33ee-5123-9432-355d980b206a.mp3" length="2311775" type="audio/mpeg"/>
 </item>
+<item>
+<title>Volvo Backs Apex.AI’s Bid to Certify Robotics Software</title>
+<description>On December 5, 2019, Volvo Group Venture Capital said it had invested in Apex.AI, a Palo Alto startup working to adapt open-source robotics software for the automotive industry. Apex.AI was founded in 2017. Its work starts with the Robot Operating System, or ROS, a set of tools widely used to connect software components in robotics research.
+
+Volvo said the investment would support a framework intended for certification to ISO 26262, the automotive functional safety standard. That is a development goal for the software, not an awarded certificate, a vehicle-level safety finding, or a commercial deployment. The announcement did not disclose an investment amount or valuation, a named production vehicle, a deployment date, or comparative performance results.
+
+The stakes are different from those of a demonstration vehicle: a framework has to help teams explain how components work together and what their software can and cannot guarantee when something malfunctions. Volvo’s announcement identifies the engineering problem and the investor backing it, not its eventual outcome.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/volvo-backs-apex-ais-bid-to-certify-robotics-software-2019-12-05/
+
+Original source: https://www.volvogroup.com/en/news-and-media/news/2019/dec/news-3508480.html
+
+Related on Robot Radio:
+• Robotics Capital: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml
+• What Locus Raised to Scale: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/what-locus-raised-to-scale-2022-11-29/
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>267</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/volvo-backs-apex-ais-bid-to-certify-robotics-software-2019-12-05/</link>
+<guid isPermaLink="false">3a0a1842-2b16-522a-a4a9-dc3ed0449661</guid>
+<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/3a0a1842-2b16-522a-a4a9-dc3ed0449661-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3a0a1842-2b16-522a-a4a9-dc3ed0449661.mp3" length="2136441" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

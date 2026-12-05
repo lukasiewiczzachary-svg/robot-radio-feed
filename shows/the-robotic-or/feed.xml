@@ -54,5 +54,30 @@ Original source: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cf
 <pubDate>Thu, 14 Mar 2024 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/506af68c-5d0e-c0fa-8262-29a994b25bf9-cover.jpg"/><enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3" length="2115334" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robotic Surgery Study Found Shorter Operations, With Recovery Unclear</title>
+<description>Xiao-Lu Jiang and colleagues reported a retrospective comparison of 41 robot-assisted prostate operations in *BMC Urology* on December 5, 2023. All patients had previously undergone abdominal surgery, and one surgeon performed the procedures at a hospital in Yantai, China. Twenty-three operations used catheter traction to improve the view in a small surgical workspace; 18 used the study’s standard three-arm setup.
+
+In the catheter-traction group, mean operating time was about 110 minutes and mean estimated blood loss was about 178 milliliters, compared with about 143 minutes and 348 milliliters in the standard group. The authors did not find statistically significant differences in hospital stay, return of urinary continence or positive surgical margins. They recorded no complications during surgery in either group, though complications occurred afterward.
+
+This was a small, single-center review, not a randomized comparison. Its group differences cannot establish causation, comparative safety or equivalence in recovery. It did not compare robotic with nonrobotic care or test autonomous surgery.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05/
+
+Original source: https://link.springer.com/article/10.1186/s12894-023-01377-5
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml
+• When a Study Measured Posture at a Surgical Console: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-a-study-measured-posture-at-a-surgical-console-2024-12-03/
+• When Sysmex Announced Japan’s hinotori Rollout: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>252</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05/</link>
+<guid isPermaLink="false">73ee1a2d-f492-5b0d-bbb4-4035971fac0e</guid>
+<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/73ee1a2d-f492-5b0d-bbb4-4035971fac0e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3" length="2014815" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

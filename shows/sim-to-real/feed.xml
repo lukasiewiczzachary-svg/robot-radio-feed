@@ -144,5 +144,30 @@ Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/e618616a-9fa7-96de-c5da-5078e6e7d9c1-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3" length="3301084" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot’s Sensors Beat Its Model on Two Lab Routes</title>
+<description>Sebastian Dudzik of Częstochowa University of Technology used eight external infrared motion-capture cameras to track a small QBot 2e robot indoors. In an expanded study published in *Energies* on December 5, 2020, he compared the camera reference with two position estimates: a kinematic model driven by the path-following controller’s commands, and dead reckoning based on wheel-encoder and gyroscope measurements.
+
+The measurement-based approach more closely tracked the robot on both test routes. In one run of the second route, the largest position error based on sensor readings was no more than five centimeters, while the kinematic model’s error approached 70 centimeters and grew over time. Those figures describe one run on one platform, not the typical accuracy of mobile robots.
+
+The study separated the geometry of a route from how an estimate diverged over time. The calibrated camera setup was a laboratory reference for testing algorithms, not a proposed field navigation system.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05/
+
+Original source: https://www.mdpi.com/1996-1073/13/23/6437
+
+Related on Robot Radio:
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
+• When a Robot Path Looked Different on the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/
+• When a Robot Could Not Trust Its Model: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>264</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05/</link>
+<guid isPermaLink="false">67944784-c609-5a09-a7f5-7d0857c34650</guid>
+<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/67944784-c609-5a09-a7f5-7d0857c34650-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3" length="2111363" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

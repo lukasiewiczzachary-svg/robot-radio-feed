@@ -1218,6 +1218,18 @@
    "feed": "shows/ocean-instruments/feed.xml",
    "items": [
     {
+     "audio": "audio/783bf690-1a65-5505-8007-e4beda51bcb8.mp3",
+     "audio_bytes": 2120976,
+     "audio_sha256": "4606dbe5f4041f6ea20c62d65f333d50dcfa8bca70d3cd12f39230458a492e2b",
+     "event_id": "ocean-instruments-a-sonar-map-stayed-more-consistent-in-a-replay-2024-12-05",
+     "guid": "783bf690-1a65-5505-8007-e4beda51bcb8",
+     "locale": "en-us",
+     "source_ids": [
+      "9a1b1082dc7097bc1eaa1d3435b98abbb7aa1e9f8275dcd48cffbc1e5cecdd79"
+     ],
+     "source_url": "https://www.mdpi.com/2077-1312/12/12/2234"
+    },
+    {
      "audio": "audio/a25213cc-8fa9-200d-c5f0-88212c3eddec.mp3",
      "audio_bytes": 6319167,
      "audio_sha256": "a25213cc8fa9200dc5f088212c3eddece9ef77426af0bdd563e7184bb6e0e27a",
@@ -2289,6 +2301,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/3a0a1842-2b16-522a-a4a9-dc3ed0449661.mp3",
+     "audio_bytes": 2136441,
+     "audio_sha256": "123884c6551d7485fc42d4637dfcd9b016b7bca1c3e437b3d998aecb08f90a02",
+     "event_id": "robotics-capital-volvo-backs-apex-ais-bid-to-certify-robotics-software-2019-12-05",
+     "guid": "3a0a1842-2b16-522a-a4a9-dc3ed0449661",
+     "locale": "en-us",
+     "source_ids": [
+      "50cfc9392dc3c55ac04df2b153f8527e99b0f96dc6adf08c009d00a908692e1f"
+     ],
+     "source_url": "https://www.volvogroup.com/en/news-and-media/news/2019/dec/news-3508480.html"
+    },
+    {
      "audio": "audio/513b0ca9-6498-de1f-4a39-e9bb31dd48ef.mp3",
      "audio_bytes": 2673936,
      "audio_sha256": "513b0ca96498de1f4a39e9bb31dd48efb83ede87c5306878dff429ff4295c991",
@@ -2504,6 +2528,18 @@
   "sim-to-real": {
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
+    {
+     "audio": "audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3",
+     "audio_bytes": 2111363,
+     "audio_sha256": "551bbb6cadf7c4e072432f3b0b823afe5b05023ed7d6860a97e82f63a9152563",
+     "event_id": "sim-to-real-a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05",
+     "guid": "67944784-c609-5a09-a7f5-7d0857c34650",
+     "locale": "en-us",
+     "source_ids": [
+      "478f1c29c261f28c0ea35a173f37c07fe6ffd2a94a1c3d75258f1a5880dfd5fa"
+     ],
+     "source_url": "https://www.mdpi.com/1996-1073/13/23/6437"
+    },
     {
      "audio": "audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3",
      "audio_bytes": 2672474,
@@ -2938,6 +2974,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/7650c31d-1529-5b0b-8046-bc8dd2b3a0aa.mp3",
+     "audio_bytes": 2085450,
+     "audio_sha256": "06ce16a898b6ff5b08554238ed9aad93d926f9728d88277bc515ff9d6b208636",
+     "event_id": "the-manipulation-lab-predictions-cut-the-taps-needed-to-read-an-edge-2019-12-05",
+     "guid": "7650c31d-1529-5b0b-8046-bc8dd2b3a0aa",
+     "locale": "en-us",
+     "source_ids": [
+      "4ca6ec2c48180db7ce8bdf84f38464605a65edfff536cad4e2ac784bc1e2a55a"
+     ],
+     "source_url": "https://www.sciencedirect.com/science/article/pii/S092523121931642X"
+    },
     {
      "audio": "audio/79c2296a-5259-f38f-a0e6-86a2c3bfc229.mp3",
      "audio_bytes": 2570492,
@@ -3458,6 +3506,18 @@
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
+    {
+     "audio": "audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3",
+     "audio_bytes": 2014815,
+     "audio_sha256": "a6f363d1c4a2050f99f894520d6c0af650601ccb90343563e63352f00df862a3",
+     "event_id": "the-robotic-or-a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05",
+     "guid": "73ee1a2d-f492-5b0d-bbb4-4035971fac0e",
+     "locale": "en-us",
+     "source_ids": [
+      "bfc968950282630e7a9699a986c072dc515e2a55cdd6b3cb723c4ae7612974a0"
+     ],
+     "source_url": "https://link.springer.com/article/10.1186/s12894-023-01377-5"
+    },
     {
      "audio": "audio/e8a9c696-3f63-a383-fb78-db76dd8c72da.mp3",
      "audio_bytes": 3616852,
