@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "title": "When Changing an Arm’s Shape Changed Its Motion",
+    "description": "Nikolaos Stravopodis and Vassilis Moulianitis reported laboratory free-motion comparisons of a configurable robot arm in Applied Sciences. Their reported comparisons included a 41% reduction in median torque norm and a 35% reduction in the median torque-norm-to-velocity-norm ratio. The researchers also reported position deviations of one to two centimetres under some conditions.",
+    "date": "2026-12-05T20:35:30.455Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b94288f-80d8-599f-801c-9aa7e2fe4d68.mp3",
+    "feed": "/robot-radio-feed/shows/the-manipulation-lab/feed.xml",
+    "duration": 266,
+    "guid": "8b94288f-80d8-599f-801c-9aa7e2fe4d68"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "The Sorter That Can Wait",
+    "description": "United States patent 3525432, granted August 25, 1970 to Rudolf F. Zurcher, describes a miniature-component sorting system. The patent addresses a coordination problem: a new component may be prepared while an earlier one is still being tested and classified, without advancing the next part before the first decision is complete.",
+    "date": "2026-12-05T20:35:30.455Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33666711-1072-5edf-bf44-a9807553a4d2.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 277,
+    "guid": "33666711-1072-5edf-bf44-a9807553a4d2"
+  },
+  {
+    "lang": "en",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "title": "Speria and Apelie Robotics Explore Poultry-Farm Automation",
+    "description": "Speria and Apelie Robotics announced a research and development partnership to explore potential robotics applications in poultry farming. The companies cite labor availability, routine workload, economic practicality and animal welfare as research objectives while emphasizing the continuing responsibility of farmers for animal care and decisions.",
+    "date": "2026-12-05T20:35:30.455Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e092bacf-ddfe-59c7-9a0f-cf2d2e77e570.mp3",
+    "feed": "/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+    "duration": 270,
+    "guid": "e092bacf-ddfe-59c7-9a0f-cf2d2e77e570"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "b2venture Leads Olivaw Seed Round for Commercial Robotics Software",
+    "description": "Venture investor b2venture announced it led Olivaw's seed round alongside xdeck and DnA Ventures. The Munich-based business is developing software for commercial robotics customers using equipment from multiple manufacturers. The investor described the rationale for its participation but did not disclose the size of the round or valuation.",
+    "date": "2026-12-05T20:35:30.455Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b0844b8-8c73-54c4-a9b4-f5e2da44965d.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 253,
+    "guid": "9b0844b8-8c73-54c4-a9b4-f5e2da44965d"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Asset Chain Explores a Minority Stake in Wellness Robotics Brand MasAI",
+    "description": "Asset Chain disclosed a nonbinding memorandum for a possible subscription for approximately 20% of the enlarged equity of a Chinese wellness robotics business operating under the MasAI brand. The indicative consideration is around RMB 28 million and preliminary valuation around RMB 140 million, both subject to further work and final terms.",
+    "date": "2026-12-05T20:35:30.455Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cf37a408-4992-50af-ae16-4b5ed28c1958.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 262,
+    "guid": "cf37a408-4992-50af-ae16-4b5ed28c1958"
+  },
+  {
+    "lang": "en",
     "show": "the-shared-workcell",
     "show_name": "The Shared Workcell",
     "title": "Verne Unveils Ardan for Everyday Work",

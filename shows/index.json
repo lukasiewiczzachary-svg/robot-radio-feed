@@ -75,6 +75,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/e092bacf-ddfe-59c7-9a0f-cf2d2e77e570.mp3",
+     "audio_bytes": 2161100,
+     "audio_sha256": "469d206c41096ea15e4343dd43717adfbfd9784cd822ac73fa3a4573016fcf64",
+     "event_id": "agricultural-robotics-speria-and-apelie-robotics-explore-poultry-farm-automation-2026-12-02",
+     "guid": "e092bacf-ddfe-59c7-9a0f-cf2d2e77e570",
+     "locale": "en-us",
+     "source_ids": [
+      "2786053317d855b89699ba87dc5c3237b8f80fe769871fd6c238904e58eeca81"
+     ],
+     "source_url": "https://speria.com/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/"
+    },
+    {
      "audio": "audio/dd35d56a-99c0-5e08-a4dc-ba5cde200eda.mp3",
      "audio_bytes": 2207494,
      "audio_sha256": "faf41cebb7a76dce87b0976e4c21b4e63894c21a78b8574a67760714bc872b71",
@@ -2018,6 +2030,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/33666711-1072-5edf-bf44-a9807553a4d2.mp3",
+     "audio_bytes": 2215017,
+     "audio_sha256": "68d194e64f55d07610dce465b0c7a6f02604aea9e609b0ce319c47bdda2e4ecc",
+     "event_id": "pick-pack-sort-miniature-chip-sorter-1970-08-25",
+     "guid": "33666711-1072-5edf-bf44-a9807553a4d2",
+     "locale": "en-us",
+     "source_ids": [
+      "456b887cee9ce465021a3bd93693626885b8400b849d3291b37ba1e4625adc44"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf"
+    },
+    {
      "audio": "audio/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441.mp3",
      "audio_bytes": 2139158,
      "audio_sha256": "1769b18ae7b92779df9d4f7206a77f78af12aeeb2366b6c8daba4130d320a58d",
@@ -3188,6 +3212,30 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/9b0844b8-8c73-54c4-a9b4-f5e2da44965d.mp3",
+     "audio_bytes": 2028189,
+     "audio_sha256": "acdac91f80e1d8ac69490f4b4a36878b8585854c4499fe5ccddfedeb20d310ed",
+     "event_id": "robotics-capital-b2venture-leads-olivaw-seed-round-for-commercial-robotics-software-2026-12-03",
+     "guid": "9b0844b8-8c73-54c4-a9b4-f5e2da44965d",
+     "locale": "en-us",
+     "source_ids": [
+      "6d8b3e5913075a87fc56a8bc449ad04b6a88cfee223094df4355de5d1070269e"
+     ],
+     "source_url": "https://b2venture.vc/stories/why-we-invested-in-olivaw"
+    },
+    {
+     "audio": "audio/cf37a408-4992-50af-ae16-4b5ed28c1958.mp3",
+     "audio_bytes": 2095063,
+     "audio_sha256": "1a4eb9b984de1af138c33227c0d330566d9e9c439ef146a7d750011f6977e024",
+     "event_id": "robotics-capital-asset-chain-explores-a-minority-stake-in-wellness-robotics-brand-masai-2026-12-03",
+     "guid": "cf37a408-4992-50af-ae16-4b5ed28c1958",
+     "locale": "en-us",
+     "source_ids": [
+      "d96d0cb5fe44fed54f899cec2cd3d90997dd011d288a039a1d65dbcae4c32c9d"
+     ],
+     "source_url": "https://assetchain.com.hk/wp-content/uploads/2026/12/E_26100137AN-E-ASSET-CHAIN_1400-HKEx.pdf"
+    },
     {
      "audio": "audio/57f746f6-357f-519f-bd9c-176ea85366fd.mp3",
      "audio_bytes": 2264127,
@@ -5242,6 +5290,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/8b94288f-80d8-599f-801c-9aa7e2fe4d68.mp3",
+     "audio_bytes": 2131843,
+     "audio_sha256": "f72aa83b349edd72f523785d8c3021e8ec3add7362acac0e497f6e55bd18ef58",
+     "event_id": "the-manipulation-lab-when-changing-an-arms-shape-changed-its-motion-2024-12-03",
+     "guid": "8b94288f-80d8-599f-801c-9aa7e2fe4d68",
+     "locale": "en-us",
+     "source_ids": [
+      "bd529a6dd6cdad0af0cd5a6567064e5a46ece43cfcd6b568e789adfaefb375c3"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-11265/article_deploy/applsci-14-11265.pdf"
+    },
     {
      "audio": "audio/69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1.mp3",
      "audio_bytes": 2131843,

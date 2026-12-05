@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "speria-and-apelie-robotics-explore-poultry-farm-automation-2026-12-02",
+    "lang": "en",
+    "title": "Speria and Apelie Robotics Explore Poultry-Farm Automation",
+    "description": "Speria and Apelie Robotics announced a research and development partnership to explore potential robotics applications in poultry farming. The companies cite labor availability, routine workload, economic practicality and animal welfare as research objectives while emphasizing the continuing responsibility of farmers for animal care and decisions.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://speria.com/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/",
+    "paragraphs": [
+      "Speria and Apelie Robotics announced a research and development partnership to explore potential robotics applications in poultry farming. The companies cite labor availability, routine workload, economic practicality and animal welfare as research objectives while emphasizing the continuing responsibility of farmers for animal care and decisions.",
+      "The announcement is an exploratory agreement, not a commercial rollout, validated animal-welfare outcome or measured cost reduction."
+    ],
+    "audio": {
+      "id": "e092bacf-ddfe-59c7-9a0f-cf2d2e77e570",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e092bacf-ddfe-59c7-9a0f-cf2d2e77e570.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "b2venture-leads-olivaw-seed-round-for-commercial-robotics-software-2026-12-03",
+    "lang": "en",
+    "title": "b2venture Leads Olivaw Seed Round for Commercial Robotics Software",
+    "description": "Venture investor b2venture announced it led Olivaw's seed round alongside xdeck and DnA Ventures. The Munich-based business is developing software for commercial robotics customers using equipment from multiple manufacturers. The investor described the rationale for its participation but did not disclose the size of the round or valuation.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://b2venture.vc/stories/why-we-invested-in-olivaw",
+    "paragraphs": [
+      "Venture investor b2venture announced it led Olivaw's seed round alongside xdeck and DnA Ventures. The Munich-based business is developing software for commercial robotics customers using equipment from multiple manufacturers. The investor described the rationale for its participation but did not disclose the size of the round or valuation.",
+      "The financing announcement conveys the investor's market thesis, rather than independently demonstrated future performance or an amount that can be added to disclosed funding totals."
+    ],
+    "audio": {
+      "id": "9b0844b8-8c73-54c4-a9b4-f5e2da44965d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b0844b8-8c73-54c4-a9b4-f5e2da44965d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "asset-chain-explores-a-minority-stake-in-wellness-robotics-brand-masai-2026-12-03",
+    "lang": "en",
+    "title": "Asset Chain Explores a Minority Stake in Wellness Robotics Brand MasAI",
+    "description": "Asset Chain disclosed a nonbinding memorandum for a possible subscription for approximately 20% of the enlarged equity of a Chinese wellness robotics business operating under the MasAI brand. The indicative consideration is around RMB 28 million and preliminary valuation around RMB 140 million, both subject to further work and final terms.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://assetchain.com.hk/wp-content/uploads/2026/12/E_26100137AN-E-ASSET-CHAIN_1400-HKEx.pdf",
+    "paragraphs": [
+      "Asset Chain disclosed a nonbinding memorandum for a possible subscription for approximately 20% of the enlarged equity of a Chinese wellness robotics business operating under the MasAI brand. The indicative consideration is around RMB 28 million and preliminary valuation around RMB 140 million, both subject to further work and final terms.",
+      "No binding definitive agreement or financing commitment had been entered into. The transaction may not proceed; the disclosure neither establishes investment proceeds received nor independently validates health or wellness outcomes."
+    ],
+    "audio": {
+      "id": "cf37a408-4992-50af-ae16-4b5ed28c1958",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cf37a408-4992-50af-ae16-4b5ed28c1958.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "the-national-robotarium-announces-neural-network-safety-training-2026-12-03",
@@ -8463,7 +8526,11 @@
       "In a comparison on the same circular path, a configuration selected for that task had joint speeds similar to those of the reference arrangement. The median combined torque measure was 41% lower, and the selected arrangement showed lower torque for 74% of the run. It did not have the advantage throughout the comparison. The paper did not report that the robot consumed 41% less electricity.",
       "A separate comparison asked how closely the arm’s tip followed its intended path. In lower-performing stretches of the two paths shown, horizontal errors persisted and vertical errors reached about 1.5 to 2 centimeters, even though the movements were meant to stay in a plane. The physical tests therefore supported a narrower conclusion than a general performance claim: the arm’s arrangement mattered for the tested movements, but matching the model’s broad trends did not eliminate errors on the bench. The study did not test handling an external load or working in contact with a surface."
     ],
-    "audio": null
+    "audio": {
+      "id": "8b94288f-80d8-599f-801c-9aa7e2fe4d68",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b94288f-80d8-599f-801c-9aa7e2fe4d68.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -13490,7 +13557,11 @@
       "The proposed design keeps the motor running but gives the arm a clutch. The arm can bring a new chip partway toward the test platform and wait there while the current chip is classified. The next chip is closer when the platform is ready, without arriving before there is room for it.",
       "The patent also describes sharing test equipment among multiple stations. Both ideas address the same problem: one part of a machine often finishes before the other. The patent proposes ways to use that time, rather than reporting how much a particular factory saved."
     ],
-    "audio": null
+    "audio": {
+      "id": "33666711-1072-5edf-bf44-a9807553a4d2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33666711-1072-5edf-bf44-a9807553a4d2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
   },
   {
     "show": "pick-pack-sort",

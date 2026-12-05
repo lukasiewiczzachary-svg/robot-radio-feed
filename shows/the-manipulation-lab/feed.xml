@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When Changing an Arm’s Shape Changed Its Motion</title>
+<description>&lt;p&gt;Nikolaos Stravopodis and Vassilis Moulianitis reported laboratory free-motion comparisons of a configurable robot arm in Applied Sciences. Their reported comparisons included a 41% reduction in median torque norm and a 35% reduction in the median torque-norm-to-velocity-norm ratio. The researchers also reported position deviations of one to two centimetres under some conditions.&lt;/p&gt;&lt;p&gt;These are bounded prototype observations, not proof of broad energy savings, external-load performance, commercial manipulation capability or safe deployment.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/when-changing-an-arms-shape-changed-its-motion-2024-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/applsci/applsci-14-11265/article_deploy/applsci-14-11265.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab&quot;&gt;The Manipulation Lab&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real&quot;&gt;Sim to Real&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/when-changing-an-arms-shape-changed-its-motion-2024-12-03/</link>
+<guid isPermaLink="false">8b94288f-80d8-599f-801c-9aa7e2fe4d68</guid>
+<pubDate>Sat, 05 Dec 2026 20:35:30 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/8b94288f-80d8-599f-801c-9aa7e2fe4d68-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b94288f-80d8-599f-801c-9aa7e2fe4d68.mp3" length="2131843" type="audio/mpeg"/>
+</item>
+<item>
 <title>How a Cable Bent a Soft Robot Arm</title>
 <description>Henan Polytechnic University researchers used simulations and a controlled bending test to study how a cable changes the shape of a soft robot arm. Their December 4, 2024 paper in Actuators separates what the model predicts about the arm from what a physical test of a single section actually measured.
 
