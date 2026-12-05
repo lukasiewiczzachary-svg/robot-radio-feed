@@ -209,5 +209,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/18cad24d-a1cf-50a8-a456-d10b995b6a10-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/18cad24d-a1cf-50a8-a456-d10b995b6a10.mp3" length="2225257" type="audio/mpeg"/>
 </item>
+<item>
+<title>An Ankle Exoskeleton’s Effects Change When Walking Uphill</title>
+<description>On December 6, 2023, James Williamson, Glen Lichtwark and Taylor Dick published a study in Machines examining how passive ankle assistance affected walking on level, uphill and downhill surfaces. Fifteen participants without pre-existing neuromuscular disorders walked on an instrumented treadmill while the researchers varied the stiffness of an ankle-assistance device and collected movement, joint-mechanics and muscle-activation measurements.
+
+During incline walking, the device was associated with increased negative work and power at the knee and increased positive work and power at the hip. During decline walking, the researchers found no effect on knee or hip energetics. The authors suggest that the different behavior of the spring-and-clutch mechanism under varying conditions may partly explain the findings.
+
+There were no metabolic measurements in this study, so it cannot establish a reduction in energy expenditure for uphill or downhill walking. The results are limited to this experimental setup and participant group. The authors recommend further exploration of passive-device designs for sloped terrain.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/an-ankle-exoskeletons-effects-change-when-walking-uphill-2023-12-06/
+
+Original source: https://doi.org/10.3390/machines11121071
+
+Related on Robot Radio:
+• Wearable Assistance: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance
+• A Knee Exoskeleton Reduces Unwanted Brace Loads in an Initial Test: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/a-knee-exoskeleton-reduces-unwanted-brace-loads-in-an-initial-test-2023-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>328</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/an-ankle-exoskeletons-effects-change-when-walking-uphill-2023-12-06/</link>
+<guid isPermaLink="false">47d541f9-cd3b-5d36-b90e-160ae6d359ff</guid>
+<pubDate>Sat, 05 Dec 2026 08:45:24 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/47d541f9-cd3b-5d36-b90e-160ae6d359ff-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/47d541f9-cd3b-5d36-b90e-160ae6d359ff.mp3" length="2624408" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

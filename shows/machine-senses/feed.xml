@@ -609,5 +609,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/89ec9ae3-2876-5541-80c9-327162e2269c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3" length="1967167" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Measures How Trampoline Stiffness Changes Across the Mat</title>
+<description>On December 6, 2023, Gunseok Park and colleagues at the Korea Institute of Industrial Technology and Kyungpook National University published a study in Sensors using a robotic test system to investigate trampolines. Foot-shaped test fixtures applied repeatable loads at different positions; sensors measured the resulting forces.
+
+The researchers compared models for estimating the relation between depression of the trampoline mat and the force it exerted. A model including both horizontal position dimensions and spacing between the fixtures produced modestly better fit statistics than a model using one position dimension and fixture spacing: mean absolute error decreased from 17.9702 to 15.7347, and R-squared increased from 0.9840 to 0.9854. These are experimental model-fit results, not the accuracy of a medical or safety assessment for an individual.
+
+The authors caution that the linear approximation is useful over a limited depression range and that the trampoline&#x27;s response may become nonlinear at larger loads. They recommend further work on nonlinear modeling. The experiment measures an exercise device; it did not involve human-subject testing or determine whether a jumping exercise prevents injury or improves clinical rehabilitation.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06/
+
+Original source: https://doi.org/10.3390/s23249645
+
+Related on Robot Radio:
+• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses
+• Ten Optical Sensors Show Where a Robot Finger Presses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>316</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06/</link>
+<guid isPermaLink="false">718ee6dc-485f-5439-90fe-84d12f4e5abe</guid>
+<pubDate>Sat, 05 Dec 2026 08:45:24 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/718ee6dc-485f-5439-90fe-84d12f4e5abe-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/718ee6dc-485f-5439-90fe-84d12f4e5abe.mp3" length="2527860" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

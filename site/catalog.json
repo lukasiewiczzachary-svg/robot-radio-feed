@@ -1,6 +1,73 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "an-ankle-exoskeletons-effects-change-when-walking-uphill-2023-12-06",
+    "lang": "en",
+    "title": "An Ankle Exoskeleton’s Effects Change When Walking Uphill",
+    "description": "On December 6, 2023, James Williamson, Glen Lichtwark and Taylor Dick published a study in Machines examining how passive ankle assistance affected walking on level, uphill and downhill surfaces. Fifteen participants without pre-existing neuromuscular disorders walked on an instrumented treadmill while the researchers varied the stiffness of an ankle-assistance device and collected movement, joint-mechanics and muscle-activation measurements.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://doi.org/10.3390/machines11121071",
+    "paragraphs": [
+      "On December 6, 2023, James Williamson, Glen Lichtwark and Taylor Dick published a study in Machines examining how passive ankle assistance affected walking on level, uphill and downhill surfaces. Fifteen participants without pre-existing neuromuscular disorders walked on an instrumented treadmill while the researchers varied the stiffness of an ankle-assistance device and collected movement, joint-mechanics and muscle-activation measurements.",
+      "During incline walking, the device was associated with increased negative work and power at the knee and increased positive work and power at the hip. During decline walking, the researchers found no effect on knee or hip energetics. The authors suggest that the different behavior of the spring-and-clutch mechanism under varying conditions may partly explain the findings.",
+      "There were no metabolic measurements in this study, so it cannot establish a reduction in energy expenditure for uphill or downhill walking. The results are limited to this experimental setup and participant group. The authors recommend further exploration of passive-device designs for sloped terrain."
+    ],
+    "audio": {
+      "id": "47d541f9-cd3b-5d36-b90e-160ae6d359ff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/47d541f9-cd3b-5d36-b90e-160ae6d359ff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06",
+    "lang": "en",
+    "title": "A Robot Measures How Trampoline Stiffness Changes Across the Mat",
+    "description": "On December 6, 2023, Gunseok Park and colleagues at the Korea Institute of Industrial Technology and Kyungpook National University published a study in Sensors using a robotic test system to investigate trampolines. Foot-shaped test fixtures applied repeatable loads at different positions; sensors measured the resulting forces.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://doi.org/10.3390/s23249645",
+    "paragraphs": [
+      "On December 6, 2023, Gunseok Park and colleagues at the Korea Institute of Industrial Technology and Kyungpook National University published a study in Sensors using a robotic test system to investigate trampolines. Foot-shaped test fixtures applied repeatable loads at different positions; sensors measured the resulting forces.",
+      "The researchers compared models for estimating the relation between depression of the trampoline mat and the force it exerted. A model including both horizontal position dimensions and spacing between the fixtures produced modestly better fit statistics than a model using one position dimension and fixture spacing: mean absolute error decreased from 17.9702 to 15.7347, and R-squared increased from 0.9840 to 0.9854. These are experimental model-fit results, not the accuracy of a medical or safety assessment for an individual.",
+      "The authors caution that the linear approximation is useful over a limited depression range and that the trampoline's response may become nonlinear at larger loads. They recommend further work on nonlinear modeling. The experiment measures an exercise device; it did not involve human-subject testing or determine whether a jumping exercise prevents injury or improves clinical rehabilitation."
+    ],
+    "audio": {
+      "id": "718ee6dc-485f-5439-90fe-84d12f4e5abe",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/718ee6dc-485f-5439-90fe-84d12f4e5abe.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06",
+    "lang": "en",
+    "title": "A Wheelchair Robot Arm Learns Two Water-Handling Tasks",
+    "description": "A December 6, 2017 paper by Mingshan Chi, Yufeng Yao, Yaxin Liu, Yiqian Teng and Ming Zhong in Advances in Mechanical Engineering explored whether demonstrations could make assistive robot arms easier to teach.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://doi.org/10.1177/1687814017737260",
+    "paragraphs": [
+      "A December 6, 2017 paper by Mingshan Chi, Yufeng Yao, Yaxin Liu, Yiqian Teng and Ming Zhong in Advances in Mechanical Engineering explored whether demonstrations could make assistive robot arms easier to teach.",
+      "The researchers tested a Kinova JACO arm in two everyday-task experiments involving a bottle, straw and cup. In the first experiment they recorded six demonstrations from three bottle locations and examined whether the task could be replayed with the bottle placed somewhere new. The arm was mounted on a table, with a point standing in for a user's mouth. The second experiment involved pouring water from a bottle into a cup. The researchers reported replay in a changed configuration.",
+      "The study explored reusable pieces of a demonstrated movement rather than requiring each new example to be programmed manually. Some segments were merged or differed in the experimental results, and the authors identified additional work on skill management and richer demonstration information.",
+      "This was a laboratory study, not a clinical trial of wheelchair users or a demonstration of safe, dependable use in an uncontrolled home. It provides one approach to teaching assistive manipulation, with further evaluation needed."
+    ],
+    "audio": {
+      "id": "24e89697-f26c-5233-a93a-71e659a24c0b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "a-social-robot-asks-people-to-help-it-mark-a-building-2021-12-06",

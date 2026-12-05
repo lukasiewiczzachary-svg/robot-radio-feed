@@ -1059,6 +1059,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/718ee6dc-485f-5439-90fe-84d12f4e5abe.mp3",
+     "audio_bytes": 2527860,
+     "audio_sha256": "b124432161ab194621f014965a5cd2dadd973fd2ef0c28cb893969d24fafb0f9",
+     "event_id": "machine-senses-a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06",
+     "guid": "718ee6dc-485f-5439-90fe-84d12f4e5abe",
+     "locale": "en-us",
+     "source_ids": [
+      "a681fcc72d8bd3ab3eeb992b95b45458d163c7074290e9893fcbc2ef9f0e7f76"
+     ],
+     "source_url": "https://doi.org/10.3390/s23249645"
+    },
+    {
      "audio": "audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3",
      "audio_bytes": 1967167,
      "audio_sha256": "9b265be89d0e4ccf7a6f05f6a45bd223d81f63c3a31559c0e78d5a03f10ea0dc",
@@ -2426,6 +2438,18 @@
   "robot-imitation-learning": {
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
+    {
+     "audio": "audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3",
+     "audio_bytes": 2576970,
+     "audio_sha256": "32931bf7fe05513a4d5f5a0d76a0e6b944623f012cc1bbf5dacca23234e85504",
+     "event_id": "robot-imitation-learning-a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06",
+     "guid": "24e89697-f26c-5233-a93a-71e659a24c0b",
+     "locale": "en-us",
+     "source_ids": [
+      "3b4e75f8600a35ca5c43e86a8a289952a7d304f08a7d969d68472bb49f94b2f6"
+     ],
+     "source_url": "https://doi.org/10.1177/1687814017737260"
+    },
     {
      "audio": "audio/95d18246-2292-cd80-8450-020284dd3657.mp3",
      "audio_bytes": 2790547,
@@ -4802,6 +4826,18 @@
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
+    {
+     "audio": "audio/47d541f9-cd3b-5d36-b90e-160ae6d359ff.mp3",
+     "audio_bytes": 2624408,
+     "audio_sha256": "aa07e5f5bf97f0b092252bf1b0f175bf81bdee086a6952dea6dee59b0ef6d988",
+     "event_id": "wearable-assistance-an-ankle-exoskeletons-effects-change-when-walking-uphill-2023-12-06",
+     "guid": "47d541f9-cd3b-5d36-b90e-160ae6d359ff",
+     "locale": "en-us",
+     "source_ids": [
+      "da3589fdb23e9a468b74a67399f42e6e15dab63f823c48b52ccd8729b2dea45c"
+     ],
+     "source_url": "https://doi.org/10.3390/machines11121071"
+    },
     {
      "audio": "audio/18cad24d-a1cf-50a8-a456-d10b995b6a10.mp3",
      "audio_bytes": 2225257,

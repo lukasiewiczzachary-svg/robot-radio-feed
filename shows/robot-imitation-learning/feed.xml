@@ -95,5 +95,31 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/74aa44de-ff84-38d1-a3f7-a5b18e15c43b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3" length="2085241" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Wheelchair Robot Arm Learns Two Water-Handling Tasks</title>
+<description>A December 6, 2017 paper by Mingshan Chi, Yufeng Yao, Yaxin Liu, Yiqian Teng and Ming Zhong in Advances in Mechanical Engineering explored whether demonstrations could make assistive robot arms easier to teach.
+
+The researchers tested a Kinova JACO arm in two everyday-task experiments involving a bottle, straw and cup. In the first experiment they recorded six demonstrations from three bottle locations and examined whether the task could be replayed with the bottle placed somewhere new. The arm was mounted on a table, with a point standing in for a user&#x27;s mouth. The second experiment involved pouring water from a bottle into a cup. The researchers reported replay in a changed configuration.
+
+The study explored reusable pieces of a demonstrated movement rather than requiring each new example to be programmed manually. Some segments were merged or differed in the experimental results, and the authors identified additional work on skill management and richer demonstration information.
+
+This was a laboratory study, not a clinical trial of wheelchair users or a demonstration of safe, dependable use in an uncontrolled home. It provides one approach to teaching assistive manipulation, with further evaluation needed.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06/
+
+Original source: https://doi.org/10.1177/1687814017737260
+
+Related on Robot Radio:
+• Robot Imitation Learning: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-imitation-learning
+• Teaching a Robot to Pour, Piece by Piece: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/teaching-a-robot-to-pour-piece-by-piece-2024-12-01/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>322</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06/</link>
+<guid isPermaLink="false">24e89697-f26c-5233-a93a-71e659a24c0b</guid>
+<pubDate>Sat, 05 Dec 2026 08:45:24 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/24e89697-f26c-5233-a93a-71e659a24c0b-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3" length="2576970" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
