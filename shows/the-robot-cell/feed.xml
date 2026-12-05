@@ -915,5 +915,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/ceb66cbf-b4bd-50aa-9edb-15e99050f79f-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ceb66cbf-b4bd-50aa-9edb-15e99050f79f.mp3" length="2071239" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot-Made Grinding Wheel Leaves a Smoother Finish</title>
+<description>**The Robot Cell · Materials · December 6, 2024**
+
+The KUKA arm in Zixuan Wang and colleagues’ study did not grind anything. It helped fabricate a metal-bonded abrasive tool, following a programmed deposition path that laid down six segmented rings of cubic boron nitride. A separate machining center put the wheels to work. The question was whether vibrating the material during fabrication would change the finish those wheels left behind.
+
+In the reported comparison, line roughness on the ground workpiece measured 0.294 micrometers with the vibration-assisted wheel, versus 0.453 micrometers without it. An area measurement pointed the same way. The authors linked the difference to a smoother wheel and more even abrasive grain heights. They report a specific tool and test, not a measured increase in tool life or evidence from factory service.
+
+[Read the original paper in Materials](https://doi.org/10.3390/materials17235985).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/
+
+Original source: https://doi.org/10.3390/ma17235985
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>285</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</link>
+<guid isPermaLink="false">4c261f3f-680d-5c06-b5b7-de09e25080e6</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/4c261f3f-680d-5c06-b5b7-de09e25080e6-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4c261f3f-680d-5c06-b5b7-de09e25080e6.mp3" length="2276666" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

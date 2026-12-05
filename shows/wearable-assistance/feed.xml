@@ -159,5 +159,31 @@ Original source: https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_art
 <pubDate>Fri, 30 Oct 1970 00:00:00 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/2f5a4f0a-28d0-592d-42fa-76bf23128326-cover.jpg"/><enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2f5a4f0a-28d0-592d-42fa-76bf23128326.mp3" length="2329956" type="audio/mpeg"/>
 </item>
+<item>
+<title>Shoulder Exoskeleton Tests Often Miss the Rest of the Shift</title>
+<description>**Wearable Assistance · Actuators · December 6, 2024**
+
+A review by Jin Tian and colleagues looked at 75 publications covering 41 shoulder exoskeletons for industrial work. Thirty-eight articles evaluated device performance. The review describes how passive and powered supports handle arm weight, how fit changes with the motion of the shoulder, and why moving effort away from one muscle does not make the load disappear.
+
+The authors found a gap between how these devices are tested and how people work. Evaluations commonly isolate one task, and most took place within a single day. An overhead test can show whether a particular muscle worked less under those conditions. It cannot by itself show how an exoskeleton feels across a mixed shift or whether it prevents injuries over time.
+
+[Read the original review in Actuators](https://doi.org/10.3390/act13120501).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/shoulder-exoskeleton-tests-often-miss-the-rest-of-the-shift-2024-12-06/
+
+Original source: https://doi.org/10.3390/act13120501
+
+Related on Robot Radio:
+• Wearable Assistance: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>253</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/shoulder-exoskeleton-tests-often-miss-the-rest-of-the-shift-2024-12-06/</link>
+<guid isPermaLink="false">5e10bcde-57d1-52fd-8de7-9f8619c7771c</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/5e10bcde-57d1-52fd-8de7-9f8619c7771c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5e10bcde-57d1-52fd-8de7-9f8619c7771c.mp3" length="2025473" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

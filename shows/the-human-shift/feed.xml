@@ -143,5 +143,31 @@ Original source: https://www.pmo.gov.sg/newsroom/pm-lee-hsien-loong-at-the-offic
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/f8c038b5-722f-74eb-f151-4935afabe9b0-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8c038b5-722f-74eb-f151-4935afabe9b0.mp3" length="2134978" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robotics Class Begins by Asking Students What They Need</title>
+<description>**The Human Shift · Education Sciences · December 6, 2024**
+
+At Furtwangen University, Marie Güntert, Jonas Birkle and Verena Wagner-Hartl used a user-centered design process to investigate what engineering psychology and human factors students might need from an introductory robotics course. Twelve contextual interviews with students and graduates yielded 47 identified needs and 39 derived requirements.
+
+The proposed course combines robot types and programming, physical interaction, safety knowledge and opportunities for practical work. The authors also discuss virtual reality where actual robots are difficult to access. Their study identifies potential learning objectives, not measured training outcomes. Future students and industry stakeholders were not represented in the interviews; the authors recommend further evaluation with a broader group.
+
+[Read the original paper in Education Sciences](https://doi.org/10.3390/educsci14121334).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06/
+
+Original source: https://doi.org/10.3390/educsci14121334
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift
+• Robot Imitation Learning: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-imitation-learning</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>274</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06/</link>
+<guid isPermaLink="false">b2147475-0c6f-53c8-977e-6ec8d8d7deef</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/b2147475-0c6f-53c8-977e-6ec8d8d7deef-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b2147475-0c6f-53c8-977e-6ec8d8d7deef.mp3" length="2191820" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

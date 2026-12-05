@@ -2577,6 +2577,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3",
+     "audio_bytes": 2043445,
+     "audio_sha256": "bce53cabfa34d7f3583e1a6656f007b8f5e11ce8296653b30c96306c7dea0ffa",
+     "event_id": "sim-to-real-a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06",
+     "guid": "7728a17e-f85e-54a8-a1f2-45d3f0ac22a6",
+     "locale": "en-us",
+     "source_ids": [
+      "2b381b08513bb03d4290aa29406d5a4d4104630e4f0d0d7741a9a40a31ea4ac6"
+     ],
+     "source_url": "https://doi.org/10.3390/machines11121072"
+    },
+    {
      "audio": "audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3",
      "audio_bytes": 1996216,
      "audio_sha256": "43dcb561f15fa94d373c31f72fda2bb238eadf8ef615c3d41f72434707779d40",
@@ -2955,6 +2967,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/b2147475-0c6f-53c8-977e-6ec8d8d7deef.mp3",
+     "audio_bytes": 2191820,
+     "audio_sha256": "a034506b210f7dda8e1008bdaae3717505056f78c8e4ea3cea5b5590075ebcbb",
+     "event_id": "the-human-shift-a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06",
+     "guid": "b2147475-0c6f-53c8-977e-6ec8d8d7deef",
+     "locale": "en-us",
+     "source_ids": [
+      "90ba8e07510407829ce7b14ea8db994845be65ad6ff2ae6150634c2a310afd67"
+     ],
+     "source_url": "https://doi.org/10.3390/educsci14121334"
+    },
+    {
      "audio": "audio/57a18ae1-bd41-e379-8122-4bade5749255.mp3",
      "audio_bytes": 5028092,
      "audio_sha256": "57a18ae1bd41e37981224bade57492556be620e025cd1ec9eb6f9385354186d6",
@@ -3046,6 +3070,18 @@
   "the-manipulation-lab": {
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
+    {
+     "audio": "audio/22175514-7846-5774-a034-dd5c6ac816c3.mp3",
+     "audio_bytes": 2110318,
+     "audio_sha256": "132357709f7212beed9c0a6ddc01720468808bce0c019ec642537cc16019dcab",
+     "event_id": "the-manipulation-lab-a-camera-inside-a-soft-robots-tip-sees-contact-2022-12-06",
+     "guid": "22175514-7846-5774-a034-dd5c6ac816c3",
+     "locale": "en-us",
+     "source_ids": [
+      "243007fbc20d8f33f53a8efe2aed0bb84ef71f6cf7a46003fcdbae2b1563c6a2"
+     ],
+     "source_url": "https://doi.org/10.1088/1361-665X/aca3e1"
+    },
     {
      "audio": "audio/9461983e-f124-59b1-947d-ea6aa4112787.mp3",
      "audio_bytes": 1939582,
@@ -3184,6 +3220,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/4c261f3f-680d-5c06-b5b7-de09e25080e6.mp3",
+     "audio_bytes": 2276666,
+     "audio_sha256": "32df2e51178c4ca0c8aca918cc8c05d23e2a40b5a12540c059a000f9a416101c",
+     "event_id": "the-robot-cell-a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06",
+     "guid": "4c261f3f-680d-5c06-b5b7-de09e25080e6",
+     "locale": "en-us",
+     "source_ids": [
+      "d5c61234b06db1a09f84a2a15d785101345193ae4c6309205494e3b33735d01a"
+     ],
+     "source_url": "https://doi.org/10.3390/ma17235985"
+    },
     {
      "audio": "audio/ceb66cbf-b4bd-50aa-9edb-15e99050f79f.mp3",
      "audio_bytes": 2071239,
@@ -4010,6 +4058,18 @@
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
+    {
+     "audio": "audio/5e10bcde-57d1-52fd-8de7-9f8619c7771c.mp3",
+     "audio_bytes": 2025473,
+     "audio_sha256": "7d10beb772a7e025a5b7d8fb3a799393b60e69afc9c4219da0226b7fa29bc439",
+     "event_id": "wearable-assistance-shoulder-exoskeleton-tests-often-miss-the-rest-of-the-shift-2024-12-06",
+     "guid": "5e10bcde-57d1-52fd-8de7-9f8619c7771c",
+     "locale": "en-us",
+     "source_ids": [
+      "1868edfeb35f24933753ad8bc102dc6dd11baa5eec78db0b5ea72dcf250cc434"
+     ],
+     "source_url": "https://doi.org/10.3390/act13120501"
+    },
     {
      "audio": "audio/b36ba6a5-6cea-819e-d113-56a9b3343f8d.mp3",
      "audio_bytes": 2629424,

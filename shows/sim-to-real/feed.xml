@@ -225,5 +225,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cb5ed926-a729-54c7-8c85-04f8a4e91e1d-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3" length="1996216" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Delta Robot Traces a Slide, Probes a Wafer and Aligns a Fiber</title>
+<description>**Sim to Real · Machines · December 6, 2023**
+
+University of Sussex researchers Xiaoyu Huang, Elizabeth Rendon-Morales and Rodrigo Aviles-Espinosa used three bench tasks to test the same linear delta robot. ROMI followed an irregular feature on a fixed microscope slide, positioned a fine probe over silicon wafer pads, and aligned an optical fiber with a focused beam.
+
+The team reported a 7.54-micrometer average path error around the feature. Its straight-section resolution, 2.91 micrometers, measured something different. The researchers also observed repeatable offsets in their open-loop system and reduced them with software compensation. These were laboratory demonstrations, not surgery on a patient, production wafer inspection or evidence of accuracy across every tool and fixture.
+
+[Read the original paper in Machines](https://doi.org/10.3390/machines11121072).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06/
+
+Original source: https://doi.org/10.3390/machines11121072
+
+Related on Robot Radio:
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>255</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06/</link>
+<guid isPermaLink="false">7728a17e-f85e-54a8-a1f2-45d3f0ac22a6</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3" length="2043445" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

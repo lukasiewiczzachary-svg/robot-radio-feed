@@ -1,6 +1,121 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-robotics-class-begins-by-asking-students-what-they-need-2024-12-06",
+    "lang": "en",
+    "title": "A Robotics Class Begins by Asking Students What They Need",
+    "description": "**The Human Shift · Education Sciences · December 6, 2024**",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/educsci14121334",
+    "paragraphs": [
+      "**The Human Shift · Education Sciences · December 6, 2024**",
+      "At Furtwangen University, Marie Güntert, Jonas Birkle and Verena Wagner-Hartl used a user-centered design process to investigate what engineering psychology and human factors students might need from an introductory robotics course. Twelve contextual interviews with students and graduates yielded 47 identified needs and 39 derived requirements.",
+      "The proposed course combines robot types and programming, physical interaction, safety knowledge and opportunities for practical work. The authors also discuss virtual reality where actual robots are difficult to access. Their study identifies potential learning objectives, not measured training outcomes. Future students and industry stakeholders were not represented in the interviews; the authors recommend further evaluation with a broader group.",
+      "[Read the original paper in Education Sciences](https://doi.org/10.3390/educsci14121334)."
+    ],
+    "audio": {
+      "id": "b2147475-0c6f-53c8-977e-6ec8d8d7deef",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b2147475-0c6f-53c8-977e-6ec8d8d7deef.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-camera-inside-a-soft-robots-tip-sees-contact-2022-12-06",
+    "lang": "en",
+    "title": "A Camera Inside a Soft Robot’s Tip Sees Contact",
+    "description": "**The Manipulation Lab · Smart Materials and Structures · December 6, 2022**",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://doi.org/10.1088/1361-665X/aca3e1",
+    "paragraphs": [
+      "**The Manipulation Lab · Smart Materials and Structures · December 6, 2022**",
+      "Chaoqun Xiang and colleagues at Guangdong University of Technology and Bristol Robotics Laboratory combined soft pneumatic links with the TacTip optical touch sensor. The camera does not watch the object approach. It watches pins on the inside of a soft tip change position as the skin deforms.",
+      "The research compared sensing-tip designs and measured how the robot moved with different counterweights. In a bench demonstration, a contact changed the pin pattern and the team compared it with reference patterns from six directions. That is evidence of contact sensing in this setup, not proof of object identification, collision avoidance or production sorting.",
+      "[Read the original study in Smart Materials and Structures](https://doi.org/10.1088/1361-665X/aca3e1)."
+    ],
+    "audio": {
+      "id": "22175514-7846-5774-a034-dd5c6ac816c3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/22175514-7846-5774-a034-dd5c6ac816c3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "shoulder-exoskeleton-tests-often-miss-the-rest-of-the-shift-2024-12-06",
+    "lang": "en",
+    "title": "Shoulder Exoskeleton Tests Often Miss the Rest of the Shift",
+    "description": "**Wearable Assistance · Actuators · December 6, 2024**",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/act13120501",
+    "paragraphs": [
+      "**Wearable Assistance · Actuators · December 6, 2024**",
+      "A review by Jin Tian and colleagues looked at 75 publications covering 41 shoulder exoskeletons for industrial work. Thirty-eight articles evaluated device performance. The review describes how passive and powered supports handle arm weight, how fit changes with the motion of the shoulder, and why moving effort away from one muscle does not make the load disappear.",
+      "The authors found a gap between how these devices are tested and how people work. Evaluations commonly isolate one task, and most took place within a single day. An overhead test can show whether a particular muscle worked less under those conditions. It cannot by itself show how an exoskeleton feels across a mixed shift or whether it prevents injuries over time.",
+      "[Read the original review in Actuators](https://doi.org/10.3390/act13120501)."
+    ],
+    "audio": {
+      "id": "5e10bcde-57d1-52fd-8de7-9f8619c7771c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5e10bcde-57d1-52fd-8de7-9f8619c7771c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06",
+    "lang": "en",
+    "title": "A Delta Robot Traces a Slide, Probes a Wafer and Aligns a Fiber",
+    "description": "**Sim to Real · Machines · December 6, 2023**",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://doi.org/10.3390/machines11121072",
+    "paragraphs": [
+      "**Sim to Real · Machines · December 6, 2023**",
+      "University of Sussex researchers Xiaoyu Huang, Elizabeth Rendon-Morales and Rodrigo Aviles-Espinosa used three bench tasks to test the same linear delta robot. ROMI followed an irregular feature on a fixed microscope slide, positioned a fine probe over silicon wafer pads, and aligned an optical fiber with a focused beam.",
+      "The team reported a 7.54-micrometer average path error around the feature. Its straight-section resolution, 2.91 micrometers, measured something different. The researchers also observed repeatable offsets in their open-loop system and reduced them with software compensation. These were laboratory demonstrations, not surgery on a patient, production wafer inspection or evidence of accuracy across every tool and fixture.",
+      "[Read the original paper in Machines](https://doi.org/10.3390/machines11121072)."
+    ],
+    "audio": {
+      "id": "7728a17e-f85e-54a8-a1f2-45d3f0ac22a6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06",
+    "lang": "en",
+    "title": "A Robot-Made Grinding Wheel Leaves a Smoother Finish",
+    "description": "**The Robot Cell · Materials · December 6, 2024**",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/ma17235985",
+    "paragraphs": [
+      "**The Robot Cell · Materials · December 6, 2024**",
+      "The KUKA arm in Zixuan Wang and colleagues’ study did not grind anything. It helped fabricate a metal-bonded abrasive tool, following a programmed deposition path that laid down six segmented rings of cubic boron nitride. A separate machining center put the wheels to work. The question was whether vibrating the material during fabrication would change the finish those wheels left behind.",
+      "In the reported comparison, line roughness on the ground workpiece measured 0.294 micrometers with the vibration-assisted wheel, versus 0.453 micrometers without it. An area measurement pointed the same way. The authors linked the difference to a smoother wheel and more even abrasive grain heights. They report a specific tool and test, not a measured increase in tool life or evidence from factory service.",
+      "[Read the original paper in Materials](https://doi.org/10.3390/materials17235985)."
+    ],
+    "audio": {
+      "id": "4c261f3f-680d-5c06-b5b7-de09e25080e6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4c261f3f-680d-5c06-b5b7-de09e25080e6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "a-garlic-harvester-uses-a-camera-to-adjust-the-root-cut-2024-12-06",

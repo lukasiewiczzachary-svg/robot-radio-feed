@@ -232,5 +232,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/9461983e-f124-59b1-947d-ea6aa4112787-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9461983e-f124-59b1-947d-ea6aa4112787.mp3" length="1939582" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Camera Inside a Soft Robot’s Tip Sees Contact</title>
+<description>**The Manipulation Lab · Smart Materials and Structures · December 6, 2022**
+
+Chaoqun Xiang and colleagues at Guangdong University of Technology and Bristol Robotics Laboratory combined soft pneumatic links with the TacTip optical touch sensor. The camera does not watch the object approach. It watches pins on the inside of a soft tip change position as the skin deforms.
+
+The research compared sensing-tip designs and measured how the robot moved with different counterweights. In a bench demonstration, a contact changed the pin pattern and the team compared it with reference patterns from six directions. That is evidence of contact sensing in this setup, not proof of object identification, collision avoidance or production sorting.
+
+[Read the original study in Smart Materials and Structures](https://doi.org/10.1088/1361-665X/aca3e1).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-camera-inside-a-soft-robots-tip-sees-contact-2022-12-06/
+
+Original source: https://doi.org/10.1088/1361-665X/aca3e1
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>264</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-camera-inside-a-soft-robots-tip-sees-contact-2022-12-06/</link>
+<guid isPermaLink="false">22175514-7846-5774-a034-dd5c6ac816c3</guid>
+<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/22175514-7846-5774-a034-dd5c6ac816c3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/22175514-7846-5774-a034-dd5c6ac816c3.mp3" length="2110318" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
