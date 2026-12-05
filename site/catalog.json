@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "lg-plans-to-reveal-a-bipedal-cloid-humanoid-at-ces-2027-2026-12-01",
+    "lang": "en",
+    "title": "LG Plans to Reveal a Bipedal CLOiD Humanoid at CES 2027",
+    "description": "LG Electronics announced that its CES 2027 presentation will introduce a bipedal version of its humanoid robot CLOiD for the first time. The company says that the presentation will focus on its vision for physical AI in daily life and that innovations announced there will be shown at the trade exhibition.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.lg.com/us/newsroom/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027",
+    "paragraphs": [
+      "LG Electronics announced that its CES 2027 presentation will introduce a bipedal version of its humanoid robot CLOiD for the first time. The company says that the presentation will focus on its vision for physical AI in daily life and that innovations announced there will be shown at the trade exhibition.",
+      "The December 1 announcement is a preview of plans, not a report that the new humanoid has been unveiled or supplied to customers. It does not establish price, availability, independently validated capabilities or suitability for home use."
+    ],
+    "audio": {
+      "id": "65ea27d0-546d-54e9-91c7-c74e038cfd38",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65ea27d0-546d-54e9-91c7-c74e038cfd38.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "carnegie-mellon-researchers-join-the-founding-board-of-science-robotics-2016-12-06",

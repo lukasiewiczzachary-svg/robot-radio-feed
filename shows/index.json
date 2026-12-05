@@ -945,6 +945,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/65ea27d0-546d-54e9-91c7-c74e038cfd38.mp3",
+     "audio_bytes": 2182834,
+     "audio_sha256": "3faabf304187fa87fdcc776bfc52ec0765ddd476da09c258c34ca0cf30afd929",
+     "event_id": "humanoid-dispatch-lg-plans-to-reveal-a-bipedal-cloid-humanoid-at-ces-2027-2026-12-01",
+     "guid": "65ea27d0-546d-54e9-91c7-c74e038cfd38",
+     "locale": "en-us",
+     "source_ids": [
+      "7824c20a66bd8469799c9c1562ebc2e7c5321779b609f780dd2d65fd66685ff9"
+     ],
+     "source_url": "https://www.lg.com/us/newsroom/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027"
+    },
+    {
      "audio": "audio/5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d.mp3",
      "audio_bytes": 2224839,
      "audio_sha256": "2495ce13f912ccd41916485d75422f2e2f75fab26affa7ccf50848d9e3b5e219",
