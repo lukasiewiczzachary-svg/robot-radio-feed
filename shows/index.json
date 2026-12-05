@@ -945,6 +945,18 @@
    "feed": "shows/humanoid-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/b2271eae-9473-505c-bc32-f661b68fe841.mp3",
+     "audio_bytes": 2345420,
+     "audio_sha256": "ac7134294dbc3d96f8c370e51be501fa61d874a401252c0545e29b74151d62d0",
+     "event_id": "humanoid-dispatch-ff-eai-robotics-reports-its-first-public-school-district-delivery-2026-12-03",
+     "guid": "b2271eae-9473-505c-bc32-f661b68fe841",
+     "locale": "en-us",
+     "source_ids": [
+      "75c2248975a098cd50e766688b70cee2d0c7d4914ae085a7e3ec1367dce9adb1"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-completes-first-k12-public-school-district-delivery-launches-1-000-school-physical-ai-robotics-education-expansion-initiative-and-a-series-of-school-deliveries-302956298.html"
+    },
+    {
      "audio": "audio/929b8906-b69d-50e6-a856-11045edc2500.mp3",
      "audio_bytes": 2264127,
      "audio_sha256": "c85f727feaef112431dd1fc41ff168cc62568f85f8ac5671dade74e90fd2d6d9",
@@ -3057,6 +3069,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/92a2bd32-edf8-5c73-bed8-9467720f7682.mp3",
+     "audio_bytes": 2442178,
+     "audio_sha256": "27e593950465cc78d36965ca711fb09ab3963f4af00afd3e5ec8642a5ee8d485",
+     "event_id": "robotics-capital-amp-raises-91-million-to-expand-facility-scale-recycling-2024-12-05",
+     "guid": "92a2bd32-edf8-5c73-bed8-9467720f7682",
+     "locale": "en-us",
+     "source_ids": [
+      "d65b28ced168478d086b3a1bdbb682b504e19855f34f00f4939a75f4aa791222"
+     ],
+     "source_url": "https://ampsortation.com/articles/amp-raises-91m-seriesd"
+    },
+    {
      "audio": "audio/5a7f38e0-5d0b-5827-9088-b6f05f58650e.mp3",
      "audio_bytes": 2349809,
      "audio_sha256": "e324603fe39d5ceedb4041d22b58dea283ca125e94bd35f3cac47985cd70e164",
@@ -4334,6 +4358,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/1867070a-c41a-5d09-8654-f968f6b19e1a.mp3",
+     "audio_bytes": 2405816,
+     "audio_sha256": "593d064ff493f16b09a1223ebd820b4c0158b435a0697cce8733a76026e059de",
+     "event_id": "the-human-shift-galbot-becomes-an-official-world-cup-partner-of-the-table-tennis-federation-2026-12-03",
+     "guid": "1867070a-c41a-5d09-8654-f968f6b19e1a",
+     "locale": "en-us",
+     "source_ids": [
+      "4c0d476a40145e86484caaab9ebd4618c9f88a554166eeca7a32c74ab7643b02"
+     ],
+     "source_url": "https://www.ittf.com/2026/12/03/ittf-welcomes-its-first-embodied-ai-partner-galbot-joins-to-build-a-new-ecosystem-for-table-tennis/"
+    },
     {
      "audio": "audio/ded9c242-2bad-59c9-8d5d-bc56dc9b4870.mp3",
      "audio_bytes": 2243020,

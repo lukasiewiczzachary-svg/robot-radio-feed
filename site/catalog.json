@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "ff-eai-robotics-reports-its-first-public-school-district-delivery-2026-12-03",
+    "lang": "en",
+    "title": "FF EAI Robotics Reports Its First Public School District Delivery",
+    "description": "FF EAI Robotics Ecosystem said it supplied education robots and curriculum materials to an unnamed California public school district in the first district delivery under its education initiative. Its announcement described a compact humanoid, a four-legged education robot, and intended teacher support, curriculum development and career exploration.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-completes-first-k12-public-school-district-delivery-launches-1-000-school-physical-ai-robotics-education-expansion-initiative-and-a-series-of-school-deliveries-302956298.html",
+    "paragraphs": [
+      "FF EAI Robotics Ecosystem said it supplied education robots and curriculum materials to an unnamed California public school district in the first district delivery under its education initiative. Its announcement described a compact humanoid, a four-legged education robot, and intended teacher support, curriculum development and career exploration.",
+      "The company also announced a 1,000-school expansion initiative as a future target, not completed installations. The issuer statement did not disclose the district's name, the number of machines, financial terms or educational outcomes; no separate district confirmation was identified."
+    ],
+    "audio": {
+      "id": "b2271eae-9473-505c-bc32-f661b68fe841",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b2271eae-9473-505c-bc32-f661b68fe841.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "galbot-becomes-an-official-world-cup-partner-of-the-table-tennis-federation-2026-12-03",
+    "lang": "en",
+    "title": "Galbot Becomes an Official World Cup Partner of the Table Tennis Federation",
+    "description": "The International Table Tennis Federation announced Galbot as an official World Cup partner at the Mixed Team World Cup in Chengdu, China, in the federation's centenary year. ITTF President Petra Sörling and Galbot founder Wang He described possible roles for robots in tournament services, spectators' experiences, training and future participation formats.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.ittf.com/2026/12/03/ittf-welcomes-its-first-embodied-ai-partner-galbot-joins-to-build-a-new-ecosystem-for-table-tennis/",
+    "paragraphs": [
+      "The International Table Tennis Federation announced Galbot as an official World Cup partner at the Mixed Team World Cup in Chengdu, China, in the federation's centenary year. ITTF President Petra Sörling and Galbot founder Wang He described possible roles for robots in tournament services, spectators' experiences, training and future participation formats.",
+      "Two Galbot robots appeared at the tournament, the federation said. The parties intend to show their joint work at the 2027 singles World Cup in Montpellier, France. Financial terms, finalized competition rule changes and training outcomes were not disclosed; these goals are not evidence of completed implementations."
+    ],
+    "audio": {
+      "id": "1867070a-c41a-5d09-8654-f968f6b19e1a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1867070a-c41a-5d09-8654-f968f6b19e1a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "amp-raises-91-million-to-expand-facility-scale-recycling-2024-12-05",
+    "lang": "en",
+    "title": "AMP Raises $91 Million to Expand Facility-Scale Recycling",
+    "description": "AMP Robotics announced $91 million in Series D corporate equity financing led by Congruent Ventures. It said the capital would support expansion of its facility-scale sorting business for municipal waste and single-stream recycling, extending beyond its original individual sorting robots.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://ampsortation.com/articles/amp-raises-91m-seriesd",
+    "paragraphs": [
+      "AMP Robotics announced $91 million in Series D corporate equity financing led by Congruent Ventures. It said the capital would support expansion of its facility-scale sorting business for municipal waste and single-stream recycling, extending beyond its original individual sorting robots.",
+      "The company cited more than 400 AI systems across multiple regions and three full-scale facilities, distinct measures, and a November agreement with Waste Connections concerning a Colorado facility. Tim Stuart had become chief executive while founder Matanya Horowitz moved to the CTO role. The financing is evidence of capital raised, not independently measured savings, environmental results, or future facilities delivered."
+    ],
+    "audio": {
+      "id": "92a2bd32-edf8-5c73-bed8-9467720f7682",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/92a2bd32-edf8-5c73-bed8-9467720f7682.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "robocaths-1-7-million-capital-increase-brings-its-2017-funding-to-6-4-million-2017-12-06",

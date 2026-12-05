@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "title": "FF EAI Robotics Reports Its First Public School District Delivery",
+    "description": "FF EAI Robotics Ecosystem said it supplied education robots and curriculum materials to an unnamed California public school district in the first district delivery under its education initiative. Its announcement described a compact humanoid, a four-legged education robot, and intended teacher support, curriculum development and career exploration.",
+    "date": "2026-12-05T16:59:09.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b2271eae-9473-505c-bc32-f661b68fe841.mp3",
+    "feed": "/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
+    "duration": 293,
+    "guid": "b2271eae-9473-505c-bc32-f661b68fe841"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Galbot Becomes an Official World Cup Partner of the Table Tennis Federation",
+    "description": "The International Table Tennis Federation announced Galbot as an official World Cup partner at the Mixed Team World Cup in Chengdu, China, in the federation's centenary year. ITTF President Petra Sörling and Galbot founder Wang He described possible roles for robots in tournament services, spectators' experiences, training and future participation formats.",
+    "date": "2026-12-05T16:59:09.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1867070a-c41a-5d09-8654-f968f6b19e1a.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 301,
+    "guid": "1867070a-c41a-5d09-8654-f968f6b19e1a"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "AMP Raises $91 Million to Expand Facility-Scale Recycling",
+    "description": "AMP Robotics announced $91 million in Series D corporate equity financing led by Congruent Ventures. It said the capital would support expansion of its facility-scale sorting business for municipal waste and single-stream recycling, extending beyond its original individual sorting robots.",
+    "date": "2026-12-05T16:59:09.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/92a2bd32-edf8-5c73-bed8-9467720f7682.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 305,
+    "guid": "92a2bd32-edf8-5c73-bed8-9467720f7682"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Robocath’s €1.7 Million Capital Increase Brings Its 2017 Funding to €6.4 Million",
