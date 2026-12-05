@@ -198,11 +198,7 @@ Original source: https://patents.google.com/patent/US3517845A/en</description>
 </item>
 <item>
 <title>A floor wire tells a driverless cart where to go, but not when to stop</title>
-<description>A guidance patent published February 17, 1970 describes an automated cart that follows a path defined by a floor wire. Staying on that path is not enough to decide when the cart has reached its assigned station. The proposal uses separate location codes and compares the station it encounters with the destination it was given.
-
-The episode looks at why these two signals serve different jobs. One answers where to steer; the other answers whether to stop or continue. A line on a floor can be a useful reference without carrying every instruction for the trip. The patent gives the proposed controls, not an account of a fleet operating unattended in a warehouse.
-
-Original source: https://patents.google.com/patent/US3495677A/en</description>
+<description><![CDATA[<p>The wire tells the cart where to steer. It does not tell it when the trip is over. In U.S. patent 3495677, granted on February 17, 1970, inventor Kenneth A. Wilson of the American Chain and Cable Company describes a self-propelled vehicle guided by a wire in the floor. A separate reader detects codes at stations and decision points; the cart compares a station’s code with its selected destination to decide whether to stop.</p><p>This episode separates three jobs that are easy to confuse: following the wire, deciding which branch to take, and recognizing the destination. The patent describes proposed controls, not the performance of an unattended production fleet.</p><p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels">Warehouse on Wheels</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/burch-aisle-transfer-cart-1970-03-31/">A Cart That Changes Aisles</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/gxo-tests-whether-digit-can-move-totes-from-mobile-robots-to-conveyors-2023-12-06/">GXO Tests Whether Digit Can Move Totes From Mobile Robots to Conveyors</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>253</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

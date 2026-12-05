@@ -122,11 +122,7 @@ Original source: https://ntrs.nasa.gov/citations/20150012208</description>
 </item>
 <item>
 <title>A mechanical hand that changes its grip when it touches an object</title>
-<description>A patent published on May 5, 1970 describes an electromechanical hand with pressure sensors at points where its hinged fingers can touch a load. Instead of controlling the grip only from the starting position of the fingers, the proposal gives the mechanism information about contact while the grasp forms.
-
-The episode asks what that change buys a manipulator: objects of different shapes may touch different parts of a finger, and sensing there can help a system respond to the contact it actually made. The patent discusses manipulator and prosthetic applications. It is a description of a device and its intended behavior, not evidence that a particular user or production task benefited.
-
-Original source: https://patents.google.com/patent/US3509583A/en</description>
+<description><![CDATA[<p>Closing a mechanical hand is only the first part of picking something up. In U.S. patent 3509583, granted May 5, 1970, Anthony V. Fraioli proposed giving the finger links their own touch sensors. As each link meets an object, the pressure at that contact helps control the corresponding motor. The hand is intended to curl around what it touches rather than follow one fixed closing motion.</p><p>The design, assigned to the Bendix Corporation, separates the operator’s command to grip from the local adjustment made after contact. The patent supplies a proposed mechanism and examples of objects the hand might hold, not measured grasp reliability or clinical evidence.</p><p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers">Robot Grippers</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/what-a-tendon-does-in-a-robot-hand-2016-11-29/">What a Tendon Does in a Robot Hand</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>255</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
