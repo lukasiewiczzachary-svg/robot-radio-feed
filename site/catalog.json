@@ -3,6 +3,94 @@
     "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
+    "key": "dhl-reports-first-commercial-deployment-of-stretch-2023-01-31",
+    "lang": "en",
+    "title": "DHL Reports First Commercial Deployment of Stretch",
+    "description": "DHL Supply Chain announced the commercial use of Boston Dynamics' Stretch robot to unload cartons from trailers and shipping containers. The logistics company said the deployment followed four years of collaboration and a $15 million robotics investment announced the previous year.",
+    "original": "2023-01-31",
+    "published": "2023-01-31",
+    "source": "https://www.dhl.com/us-en/home/press/press-archive/2023/dhl-supply-chain-achieves-first-commercial-deployment-of-boston-dynamics-stretch-robot.html",
+    "paragraphs": [
+      "DHL Supply Chain announced the commercial use of Boston Dynamics' Stretch robot to unload cartons from trailers and shipping containers. The logistics company said the deployment followed four years of collaboration and a $15 million robotics investment announced the previous year.",
+      "DHL described unloading as physically demanding work and said that unloading speeds in its tested environments had exceeded the manual approach, though performance varied by product. The statement did not provide detailed independent measurements or establish repeatable performance for every facility.",
+      "DHL said it intended to deploy Stretch across multiple warehouse operations over the coming year and continue evaluating performance and consistency with Boston Dynamics."
+    ],
+    "audio": {
+      "id": "98bd3ce2-b0cc-53fd-986d-f256ee1a4bf6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/98bd3ce2-b0cc-53fd-986d-f256ee1a4bf6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "cornell-s-student-robotics-final-pits-team-36-against-asml-2022-12-09",
+    "lang": "en",
+    "title": "Cornell's Student Robotics Final Pits Team 36 Against ASML",
+    "description": "Cornell Chronicle reported on the December 1 final of Cornell University's annual mechatronics robotics competition. Fifty-three engineering student teams entered. Team 36, comprising Young June Park, Will Campisi and Christina Wang, won the student bracket before contesting a best-of-three series against the robot entered by corporate sponsor ASML.",
+    "original": "2022-12-09",
+    "published": "2022-12-09",
+    "source": "https://news.cornell.edu/stories/2022/12/cube-crazy-simple-strategy-pays-robotics-final",
+    "paragraphs": [
+      "Cornell Chronicle reported on the December 1 final of Cornell University's annual mechatronics robotics competition. Fifty-three engineering student teams entered. Team 36, comprising Young June Park, Will Campisi and Christina Wang, won the student bracket before contesting a best-of-three series against the robot entered by corporate sponsor ASML.",
+      "The students won the first match of that series, but ASML took the remaining two. The winning student team credited simplicity and reliability rather than the adoption of additional features.",
+      "Instructor Hadas Kress-Gazit described the contest as a chance for students to experience the full process of developing and testing a product as a team. The event provides an example of robotics education, not evidence of performance in a commercial application."
+    ],
+    "audio": {
+      "id": "99db23a4-3d5c-55fe-9b5f-5abc254fefc7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/99db23a4-3d5c-55fe-9b5f-5abc254fefc7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "fiu-names-a-director-of-robotic-cardiac-surgery-2024-12-12",
+    "lang": "en",
+    "title": "FIU Names a Director of Robotic Cardiac Surgery",
+    "description": "Florida International University and Baptist Health South Florida announced their first major joint recruitment: cardiac surgeon Makoto Hashimoto has been appointed professor and director of robotic cardiac surgery at FIU's Herbert Wertheim College of Medicine.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://news.fiu.edu/2024/fiu-and-baptist-health-hire-world-renowned-robotic-cardiac-surgeon",
+    "paragraphs": [
+      "Florida International University and Baptist Health South Florida announced their first major joint recruitment: cardiac surgeon Makoto Hashimoto has been appointed professor and director of robotic cardiac surgery at FIU's Herbert Wertheim College of Medicine.",
+      "The university said Hashimoto would see patients at Baptist Health Miami Cardiac & Vascular Institute and perform surgery at Baptist Hospital and Baptist Health South Miami Hospital. His previous experience included leading minimally invasive and robotic cardiac surgery at Sapporo University in Japan.",
+      "The appointment is a milestone in the institutions' collaboration, integrating academic and clinical work. The announcement does not report a new surgical trial, the outcome of a procedure in Florida, or comparative patient-level evidence."
+    ],
+    "audio": {
+      "id": "26a144eb-4ce3-5c84-a813-364ff8077e6f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/26a144eb-4ce3-5c84-a813-364ff8077e6f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "brightpick-reaches-100-000-orders-at-rohlik-s-prague-fulfillment-center-2023-01-23",
+    "lang": "en",
+    "title": "Brightpick Reaches 100,000 Orders at Rohlik's Prague Fulfillment Center",
+    "description": "Brightpick reported that its warehouse automation system had fulfilled 100,000 orders at European online grocer Rohlik's Prague facility, where the supplier said its equipment had been in use since October 2022. The company described the installation as combining mobile robots and robotic picking arms to pick and consolidate grocery orders.",
+    "original": "2023-01-23",
+    "published": "2023-01-23",
+    "source": "https://brightpick.ai/resources/brightpick-fulfills-100000th-order-at-rohliks-prague-fulfillment-center/",
+    "paragraphs": [
+      "Brightpick reported that its warehouse automation system had fulfilled 100,000 orders at European online grocer Rohlik's Prague facility, where the supplier said its equipment had been in use since October 2022. The company described the installation as combining mobile robots and robotic picking arms to pick and consolidate grocery orders.",
+      "The original note says the installation made use of existing shelving and required few changes to the facility layout. It gives a cumulative order count, not a daily rate, and does not establish the proportion of all site orders handled by the equipment or independently measured savings.",
+      "The milestone is useful evidence of a supplier-reported operating history in a grocery fulfillment center, with the caveat that product variety, operating conditions and fulfillment processes differ from site to site."
+    ],
+    "audio": {
+      "id": "d7ce1672-89fb-5220-ad24-eeac46774a51",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7ce1672-89fb-5220-ad24-eeac46774a51.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
     "key": "corvus-robotics-recruits-a-former-kiva-executive-to-its-board-2024-12-12",
     "lang": "en",
     "title": "Corvus Robotics Recruits a Former Kiva Executive to Its Board",

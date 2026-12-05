@@ -1838,6 +1838,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/d7ce1672-89fb-5220-ad24-eeac46774a51.mp3",
+     "audio_bytes": 2345003,
+     "audio_sha256": "5741d69e11aca3e8093a6ca55744390323b284f107c87783a95e42e7e859208c",
+     "event_id": "pick-pack-sort-brightpick-reaches-100-000-orders-at-rohlik-s-prague-fulfillment-center-2023-01-23",
+     "guid": "d7ce1672-89fb-5220-ad24-eeac46774a51",
+     "locale": "en-us",
+     "source_ids": [
+      "5b6a582100afb1ba72f01b4c42962777faf81153b8da5f53e69b5edf1eb22426"
+     ],
+     "source_url": "https://brightpick.ai/resources/brightpick-fulfills-100000th-order-at-rohliks-prague-fulfillment-center/"
+    },
+    {
      "audio": "audio/4964c8cb-8fa5-5969-95c8-b0ade023fade.mp3",
      "audio_bytes": 2150234,
      "audio_sha256": "d76a96239b69c150af077ed2177f64e66a34f32bc25246fba003c43816dfbd78",
@@ -3771,6 +3783,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/99db23a4-3d5c-55fe-9b5f-5abc254fefc7.mp3",
+     "audio_bytes": 2277711,
+     "audio_sha256": "a855c8d12f7694d0c354da4ac355721c751ff5fc3968828271e7164a1aced888",
+     "event_id": "the-human-shift-cornell-s-student-robotics-final-pits-team-36-against-asml-2022-12-09",
+     "guid": "99db23a4-3d5c-55fe-9b5f-5abc254fefc7",
+     "locale": "en-us",
+     "source_ids": [
+      "4b3771e813c2d7787fc24301fa46763e78e12c9ab96865c6317729c74a6904d0"
+     ],
+     "source_url": "https://news.cornell.edu/stories/2022/12/cube-crazy-simple-strategy-pays-robotics-final"
+    },
+    {
      "audio": "audio/7d3a65a0-0d13-5972-bd8e-0586bf307a28.mp3",
      "audio_bytes": 2236333,
      "audio_sha256": "3c3cb03f57b9916c78c553b359b1cbe76a737820789cedc6178a4fb1c2fb03e3",
@@ -4815,6 +4839,18 @@
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
     {
+     "audio": "audio/26a144eb-4ce3-5c84-a813-364ff8077e6f.mp3",
+     "audio_bytes": 2416056,
+     "audio_sha256": "8693e414a2733d7a2c7b2974892fa5744b94752e42b08b8e77c1d0444cc5ddb7",
+     "event_id": "the-robotic-or-fiu-names-a-director-of-robotic-cardiac-surgery-2024-12-12",
+     "guid": "26a144eb-4ce3-5c84-a813-364ff8077e6f",
+     "locale": "en-us",
+     "source_ids": [
+      "08f9b6537761bd3b68f4daa6a4a6486b579d0f9b4ee02ff5672ff206632fe9cd"
+     ],
+     "source_url": "https://news.fiu.edu/2024/fiu-and-baptist-health-hire-world-renowned-robotic-cardiac-surgeon"
+    },
+    {
      "audio": "audio/c8b55602-ce4a-5a93-9ff1-92f62fc17a1e.mp3",
      "audio_bytes": 2318044,
      "audio_sha256": "8763bea7f019af40c0eb188bd4a45793645c3122c2e536e40befc1a013c9f0b7",
@@ -5323,6 +5359,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/98bd3ce2-b0cc-53fd-986d-f256ee1a4bf6.mp3",
+     "audio_bytes": 2297982,
+     "audio_sha256": "4a6aab29a71de656d16de2f83962562b960951e9ecb3dde73cf1a2e61aa30067",
+     "event_id": "warehouse-on-wheels-dhl-reports-first-commercial-deployment-of-stretch-2023-01-31",
+     "guid": "98bd3ce2-b0cc-53fd-986d-f256ee1a4bf6",
+     "locale": "en-us",
+     "source_ids": [
+      "84918b6e400ad1893587e628dbc7bbee0aa07bffeb33cffcfd7a4c353831dac7"
+     ],
+     "source_url": "https://www.dhl.com/us-en/home/press/press-archive/2023/dhl-supply-chain-achieves-first-commercial-deployment-of-boston-dynamics-stretch-robot.html"
+    },
     {
      "audio": "audio/429f6626-6e53-5481-b8ce-1b0f52e1ebb1.mp3",
      "audio_bytes": 2431102,
