@@ -3273,6 +3273,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/1203955b-3e3d-550b-9a17-5d3562a51943.mp3",
+     "audio_bytes": 2189731,
+     "audio_sha256": "0d61792503dac10701622620607c1c7cef0212b9f0514147bce596deab74968e",
+     "event_id": "robotics-capital-agility-robotics-reports-completed-business-combination-and-465-million-in-gross-capital-2026-11-05",
+     "guid": "1203955b-3e3d-550b-9a17-5d3562a51943",
+     "locale": "en-us",
+     "source_ids": [
+      "c66507c0b8936ef644f44b196bc89d720ca13caab3a378e30c4b24d2ec87fb6f"
+     ],
+     "source_url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-becomes-first-us-publicly-listed-pure-play-humanoid"
+    },
+    {
+     "audio": "audio/8b241e74-f7c9-5cc2-89b3-e1c7fd329c03.mp3",
+     "audio_bytes": 2028189,
+     "audio_sha256": "aa7a4903bd667b24c1d120b0cf66ed1fb80fe2c023f56e243b121be1930d26cb",
+     "event_id": "robotics-capital-vlai-robotics-reports-three-angel-financing-rounds-without-disclosing-amounts-2026-12-01",
+     "guid": "8b241e74-f7c9-5cc2-89b3-e1c7fd329c03",
+     "locale": "en-us",
+     "source_ids": [
+      "b854b10ec8e7a3e7b8cebc8e16cef9e94816f2984e9378c48f72dfcb9c199551"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html"
+    },
+    {
+     "audio": "audio/a5b1a708-523a-59a8-8d7e-c525136f0180.mp3",
+     "audio_bytes": 2053058,
+     "audio_sha256": "2a0a9c74da9cfa6b786368aef5df2fead9a0e8dbf279e6f1044d137d562f1270",
+     "event_id": "robotics-capital-korben-announces-10-2-million-seed-round-and-36-2-million-valuation-2026-11-26",
+     "guid": "a5b1a708-523a-59a8-8d7e-c525136f0180",
+     "locale": "en-us",
+     "source_ids": [
+      "cc55e2f732ac9ca87e16e4e99cc4824dc855c41eaf0f899608f1cccc96fb8b21"
+     ],
+     "source_url": "https://www.korbenforpeople.com/assets/presse/cp/2026-11-26-korben-levee-de-fonds-en.pdf"
+    },
+    {
      "audio": "audio/a0208311-d753-52ea-953d-22d67097f5c6.mp3",
      "audio_bytes": 2010008,
      "audio_sha256": "bc95226d4c06254f632c33e9b9258f4c95235fc088e9a4ce98267e1495f6d2d1",
@@ -4839,6 +4875,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/02c99a92-f0e3-5b97-bc1c-68ecda5c357f.mp3",
+     "audio_bytes": 2055148,
+     "audio_sha256": "6f617bf7c2b7d863a152c2803ba82549c4dfcc21b7931c3140cf9ed88c5e7b8b",
+     "event_id": "the-human-shift-cal-poly-pomona-reports-applied-mathematics-lab-connecting-students-with-robotics-2025-12-05",
+     "guid": "02c99a92-f0e3-5b97-bc1c-68ecda5c357f",
+     "locale": "en-us",
+     "source_ids": [
+      "710a82d80f81435e42319c57c8d001757ad7ef7951183b92eaa713df60b8a1bf"
+     ],
+     "source_url": "https://www.cpp.edu/sci/newsletter/robotics-fueled-by-math.shtml"
+    },
+    {
      "audio": "audio/d9b049cd-897c-5d3e-8ac9-3df6547c50fd.mp3",
      "audio_bytes": 2136441,
      "audio_sha256": "8d172993ee7c9310048c51cf189c3c7e78cc7da5569c313b5c2a757667e59477",
@@ -6338,6 +6386,18 @@
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
+    {
+     "audio": "audio/f0001b27-cd0e-5beb-8b99-0efa9043b44e.mp3",
+     "audio_bytes": 2048043,
+     "audio_sha256": "601ff654a448540589c89b5d352e84b83cafadf9631f552ac6ebe643b1aec9e8",
+     "event_id": "the-robotic-or-bristol-charity-launches-600-000-appeal-for-planned-pediatric-surgical-robot-purchase-2026-12-01",
+     "guid": "f0001b27-cd0e-5beb-8b99-0efa9043b44e",
+     "locale": "en-us",
+     "source_ids": [
+      "7920aa33e56874aa8cf019bf461bcdd614b8154d453eab40d13b41370b145a55"
+     ],
+     "source_url": "https://www.bristolft.nhs.uk/about-us/news-and-media/newsroom/2026/appeal-launched-fund-childrens-surgical-robot"
+    },
     {
      "audio": "audio/bb60f73f-ed1c-5430-bc8b-65085bc09b21.mp3",
      "audio_bytes": 2280428,
