@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "nasa-outlines-a-rover-mission-to-investigate-lunar-resources-2015-12-14",
+    "lang": "en",
+    "title": "NASA Outlines a Rover Mission to Investigate Lunar Resources",
+    "description": "NASA's Resource Prospector team described a lunar rover mission under study to investigate materials relevant to future lunar exploration. The paper reported an initial prototype and further development plans, with 2020 as a proposed launch date.",
+    "original": "2015-12-14",
+    "published": "2015-12-14",
+    "source": "https://ntrs.nasa.gov/citations/20190000455",
+    "paragraphs": [
+      "NASA's Resource Prospector team described a lunar rover mission under study to investigate materials relevant to future lunar exploration. The paper reported an initial prototype and further development plans, with 2020 as a proposed launch date.",
+      "NASA's archive lists December 14, 2015 as the publication date; the original paper identifies the symposium in the Netherlands as December 15–16. The report concerns a planned mission and early development, not actual measurements or resource extraction on the Moon."
+    ],
+    "audio": {
+      "id": "2ab720bd-edd2-5525-8a3e-3957832ca780",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2ab720bd-edd2-5525-8a3e-3957832ca780.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12",
+    "lang": "en",
+    "title": "MIT Tests the Limits of Open-Ended Robot Tasks in the Laboratory",
+    "description": "MIT CSAIL reported research led by Nishanth Kumar and Aidan Curtis into whether broadly described tasks can be carried out within the limitations of robotic equipment. The study included simulated shapes and object-arrangement tasks and bounded demonstrations with a physical robotic arm.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://news.mit.edu/2024/teaching-robot-its-limits-complete-open-ended-tasks-safely-1212",
+    "paragraphs": [
+      "MIT CSAIL reported research led by Nishanth Kumar and Aidan Curtis into whether broadly described tasks can be carried out within the limitations of robotic equipment. The study included simulated shapes and object-arrangement tasks and bounded demonstrations with a physical robotic arm.",
+      "The team presented the work at the Conference on Robot Learning in Munich. The laboratory results do not establish general home deployment readiness, certification or safe performance across unpredictable environments."
+    ],
+    "audio": {
+      "id": "35637843-bb92-5e13-90db-28b695eec3fb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "a-december-2017-law-restores-earlier-faa-drone-registration-rules-2017-12-12",

@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "NASA Outlines a Rover Mission to Investigate Lunar Resources",
+    "description": "NASA's Resource Prospector team described a lunar rover mission under study to investigate materials relevant to future lunar exploration. The paper reported an initial prototype and further development plans, with 2020 as a proposed launch date.",
+    "date": "2026-12-05T13:36:21.960Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2ab720bd-edd2-5525-8a3e-3957832ca780.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 294,
+    "guid": "2ab720bd-edd2-5525-8a3e-3957832ca780"
+  },
+  {
+    "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "MIT Tests the Limits of Open-Ended Robot Tasks in the Laboratory",
+    "description": "MIT CSAIL reported research led by Nishanth Kumar and Aidan Curtis into whether broadly described tasks can be carried out within the limitations of robotic equipment. The study included simulated shapes and object-arrangement tasks and bounded demonstrations with a physical robotic arm.",
+    "date": "2026-12-05T13:36:21.960Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 280,
+    "guid": "35637843-bb92-5e13-90db-28b695eec3fb"
+  },
+  {
+    "lang": "en",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "title": "A December 2017 Law Restores Earlier FAA Drone Registration Rules",

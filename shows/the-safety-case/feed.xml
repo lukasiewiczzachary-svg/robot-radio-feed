@@ -274,5 +274,17 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/14463f2f-0a33-560a-88c5-32bdfa93421f-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14463f2f-0a33-560a-88c5-32bdfa93421f.mp3" length="2186596" type="audio/mpeg"/>
 </item>
+<item>
+<title>MIT Tests the Limits of Open-Ended Robot Tasks in the Laboratory</title>
+<description>&lt;p&gt;MIT CSAIL reported research led by Nishanth Kumar and Aidan Curtis into whether broadly described tasks can be carried out within the limitations of robotic equipment. The study included simulated shapes and object-arrangement tasks and bounded demonstrations with a physical robotic arm.&lt;/p&gt;&lt;p&gt;The team presented the work at the Conference on Robot Learning in Munich. The laboratory results do not establish general home deployment readiness, certification or safe performance across unpredictable environments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://news.mit.edu/2024/teaching-robot-its-limits-complete-open-ended-tasks-safely-1212&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case&quot;&gt;The Safety Case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/&quot;&gt;High AI Performance Was Not Enough to Meet a Safety Requirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12/</link>
+<guid isPermaLink="false">35637843-bb92-5e13-90db-28b695eec3fb</guid>
+<pubDate>Sat, 05 Dec 2026 13:36:21 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/35637843-bb92-5e13-90db-28b695eec3fb-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3" length="2243647" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

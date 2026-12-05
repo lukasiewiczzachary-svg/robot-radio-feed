@@ -2192,6 +2192,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/2ab720bd-edd2-5525-8a3e-3957832ca780.mp3",
+     "audio_bytes": 2349809,
+     "audio_sha256": "0a50bcacd69dc04ccd5003eebc90191e77496d043eb4f0f685852cd3bf7a66b0",
+     "event_id": "planetary-rovers-nasa-outlines-a-rover-mission-to-investigate-lunar-resources-2015-12-14",
+     "guid": "2ab720bd-edd2-5525-8a3e-3957832ca780",
+     "locale": "en-us",
+     "source_ids": [
+      "77ccb9be2853f6be202b3eb85b392fbb9472fc7d77b20c00df32ace57960344a"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20190000455"
+    },
+    {
      "audio": "audio/c90757f9-8be3-58e0-9e4b-f36fc1b357aa.mp3",
      "audio_bytes": 2292967,
      "audio_sha256": "93ea742a6ea8927a3541f3260587e18828fce1c02fcc8972c53cb7a4ef36f882",
@@ -5324,6 +5336,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3",
+     "audio_bytes": 2243647,
+     "audio_sha256": "1d1980fc6d3a90fed429862a907b0c2a79eb97f46c5a5860340413d6607a3773",
+     "event_id": "the-safety-case-mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12",
+     "guid": "35637843-bb92-5e13-90db-28b695eec3fb",
+     "locale": "en-us",
+     "source_ids": [
+      "71a0865a227a35dae7ead209dc2863ffbbc22dda1e6d0836df07ec475434365f"
+     ],
+     "source_url": "https://news.mit.edu/2024/teaching-robot-its-limits-complete-open-ended-tasks-safely-1212"
+    },
     {
      "audio": "audio/14463f2f-0a33-560a-88c5-32bdfa93421f.mp3",
      "audio_bytes": 2186596,
