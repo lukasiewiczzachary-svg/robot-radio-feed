@@ -75,6 +75,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/dd35d56a-99c0-5e08-a4dc-ba5cde200eda.mp3",
+     "audio_bytes": 2207494,
+     "audio_sha256": "faf41cebb7a76dce87b0976e4c21b4e63894c21a78b8574a67760714bc872b71",
+     "event_id": "agricultural-robotics-delaval-acquires-hetwin-to-expand-automated-dairy-feeding-2026-12-03",
+     "guid": "dd35d56a-99c0-5e08-a4dc-ba5cde200eda",
+     "locale": "en-us",
+     "source_ids": [
+      "8508e9466b24927c885c25d0147c3d9ee627f4c559b32966ca73bef5c8d0c128"
+     ],
+     "source_url": "https://www.delaval.com/en-gb/knowledge-hub/news-events/news/delaval-acquires-hetwin/"
+    },
+    {
      "audio": "audio/208cd1c9-1001-5317-aef7-73076115fd0a.mp3",
      "audio_bytes": 2180745,
      "audio_sha256": "e77c3597dab02848722fcfb1cb58ce63f043e3cafc25ab6c3d95aeaf3f908497",
@@ -3020,6 +3032,18 @@
   "robot-radio": {
    "feed": "shows/robot-radio/feed.xml",
    "items": [
+    {
+     "audio": "audio/febd45f9-a42a-52ef-a70c-ca9614acf34a.mp3",
+     "audio_bytes": 2035504,
+     "audio_sha256": "dd8738dfb677de0c83dfb6fff10938ac1538c533a540999457a7cd2228d5dc59",
+     "event_id": "robot-radio-when-hyundai-unveiled-the-production-version-of-mobed-2025-12-03",
+     "guid": "febd45f9-a42a-52ef-a70c-ca9614acf34a",
+     "locale": "en-us",
+     "source_ids": [
+      "0ae4feb61e6de8c0714c81db8f17fab4a5c94d1a63fd91d1c732bc39cf2003ed"
+     ],
+     "source_url": "https://mmx.prnewswire.com/media/2836266/Press_release__Hyundai_Motor_Group_Unveils_Production_Ready_Autonomous_Mobility_Robot_Platform__MobE.pdf?p=pdf"
+    },
     {
      "audio": "audio/2e94d1e8-4321-37e8-4ea3-4604b117e6a7.mp3",
      "audio_bytes": 2745616,
@@ -6165,6 +6189,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/12cbf133-452d-5e4f-b690-d5af79f8c5a3.mp3",
+     "audio_bytes": 2225675,
+     "audio_sha256": "e57ba942b6ff92ccdb0cbdeb1a8c4d17bee3b8bb314a11e567198419bd171119",
+     "event_id": "the-safety-case-the-national-robotarium-announces-neural-network-safety-training-2026-12-03",
+     "guid": "12cbf133-452d-5e4f-b690-d5af79f8c5a3",
+     "locale": "en-us",
+     "source_ids": [
+      "2847d2dc134cc3626b5bb5defcf71a2252b3c23f014247de8ddba7aab41f1a93"
+     ],
+     "source_url": "https://www.hw.ac.uk/news/2026/heriot-watt-launches-robotics-and-ai-training-course-in-neural-network-safety"
+    },
+    {
      "audio": "audio/42a33399-6157-5435-bcc4-9eca2ba9df29.mp3",
      "audio_bytes": 2312402,
      "audio_sha256": "921824ce7684ddb4a47b069f870ea1ee81bc1187771d9bcbe54840d2b1fb931a",
@@ -6362,6 +6398,18 @@
   "the-shared-workcell": {
    "feed": "shows/the-shared-workcell/feed.xml",
    "items": [
+    {
+     "audio": "audio/9196bf5f-db69-515d-a1dc-121b072c103d.mp3",
+     "audio_bytes": 2022338,
+     "audio_sha256": "64725d57e93f103e840485c03589e93bfa89b70f01e6a46513d2a94cf7351640",
+     "event_id": "the-shared-workcell-verne-unveils-ardan-for-everyday-work-2026-11-30",
+     "guid": "9196bf5f-db69-515d-a1dc-121b072c103d",
+     "locale": "en-us",
+     "source_ids": [
+      "a2b86bb891f3efc5efa4d3d1050808d5f4a71b2df37eb7ac58ab58b5cc5d5258"
+     ],
+     "source_url": "https://www.roboticstomorrow.com/news/2026/11/30/verne-robotics-introduces-ardan-the-robot-youll-want-to-hug-pairing-approachable-design-with-frontier-physical-ai/27450/"
+    },
     {
      "audio": "audio/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db.mp3",
      "audio_bytes": 2312611,
@@ -6607,6 +6655,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/20f1a583-23cd-5c83-976f-8a052e2dfa6c.mp3",
+     "audio_bytes": 2165907,
+     "audio_sha256": "6fad506fc1e343520552704120c09e73fae3f6ea06c539956aae1a4514b10b81",
+     "event_id": "warehouse-on-wheels-when-an-inventory-robot-started-scanning-a-columbus-warehouse-2025-12-03",
+     "guid": "20f1a583-23cd-5c83-976f-8a052e2dfa6c",
+     "locale": "en-us",
+     "source_ids": [
+      "be40d91e719a075371cae1fe9f6a2210856459056cb6873a7ed4e94854ed78a0"
+     ],
+     "source_url": "https://www.dexory.com/insights/odw-logistics-and-raymond-storage-concepts-enhances-warehouse-performance-with-dexorys-real-time-data-and-automation"
+    },
     {
      "audio": "audio/873358db-9fd4-50b9-8966-77339830a911.mp3",
      "audio_bytes": 2329120,

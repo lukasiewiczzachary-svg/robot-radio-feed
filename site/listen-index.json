@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-shared-workcell",
+    "show_name": "The Shared Workcell",
+    "title": "Verne Unveils Ardan for Everyday Work",
+    "description": "Verne Robotics introduced a workplace robot named Ardan and credited industrial design consultancy Heirloom with developing its approachable appearance. The company positions visual warmth and accessibility as part of its ambition to bring robotics to more everyday businesses.",
+    "date": "2026-12-05T20:23:21.229Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9196bf5f-db69-515d-a1dc-121b072c103d.mp3",
+    "feed": "/robot-radio-feed/shows/the-shared-workcell/feed.xml",
+    "duration": 253,
+    "guid": "9196bf5f-db69-515d-a1dc-121b072c103d"
+  },
+  {
+    "lang": "en",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "title": "When Hyundai Unveiled the Production Version of MobED",
+    "description": "Hyundai Motor Group unveiled the production-ready MobED mobility platform at the 2025 International Robot Exhibition. The group had previously presented the concept at CES 2022 and now identified Basic and Pro versions with sales planned for the first half of 2026.",
+    "date": "2026-12-05T20:23:21.229Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/febd45f9-a42a-52ef-a70c-ca9614acf34a.mp3",
+    "feed": "/robot-radio-feed/shows/robot-radio/feed.xml",
+    "duration": 254,
+    "guid": "febd45f9-a42a-52ef-a70c-ca9614acf34a"
+  },
+  {
+    "lang": "en",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "title": "When an Inventory Robot Started Scanning a Columbus Warehouse",
+    "description": "Dexory announced that its robotics and inventory data technology had been deployed for ODW Logistics through its partnership with Raymond Storage Concepts. The commercial implementation is intended to improve the customer's inventory reconciliation and information available to warehouse employees.",
+    "date": "2026-12-05T20:23:21.229Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20f1a583-23cd-5c83-976f-8a052e2dfa6c.mp3",
+    "feed": "/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+    "duration": 271,
+    "guid": "20f1a583-23cd-5c83-976f-8a052e2dfa6c"
+  },
+  {
+    "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "The National Robotarium Announces Neural Network Safety Training",
+    "description": "Heriot-Watt University announced a new two-day continuing professional development course in neural network safety at the National Robotarium, planned for March 2027. The university says the course is intended for engineers, robotics and safety specialists, researchers and technical leaders and is part of its growing professional training programme.",
+    "date": "2026-12-05T20:23:21.229Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12cbf133-452d-5e4f-b690-d5af79f8c5a3.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 278,
+    "guid": "12cbf133-452d-5e4f-b690-d5af79f8c5a3"
+  },
+  {
+    "lang": "en",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "title": "DeLaval Acquires HETWIN to Expand Automated Dairy Feeding",
+    "description": "DeLaval announced that it acquired HETWIN Automation Systems GmbH, a specialist in feeding and barn automation, with the acquisition effectively completed on December 1. DeLaval says the purchase expands the range of equipment and services it can offer dairy farmers, including feeding robots and other daily barn-management products.",
+    "date": "2026-12-05T20:23:21.229Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd35d56a-99c0-5e08-a4dc-ba5cde200eda.mp3",
+    "feed": "/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+    "duration": 276,
+    "guid": "dd35d56a-99c0-5e08-a4dc-ba5cde200eda"
+  },
+  {
+    "lang": "en",
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "title": "When Yaskawa and SoftBank Proposed a Physical AI Partnership",

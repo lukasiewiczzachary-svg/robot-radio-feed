@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "the-national-robotarium-announces-neural-network-safety-training-2026-12-03",
+    "lang": "en",
+    "title": "The National Robotarium Announces Neural Network Safety Training",
+    "description": "Heriot-Watt University announced a new two-day continuing professional development course in neural network safety at the National Robotarium, planned for March 2027. The university says the course is intended for engineers, robotics and safety specialists, researchers and technical leaders and is part of its growing professional training programme.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.hw.ac.uk/news/2026/heriot-watt-launches-robotics-and-ai-training-course-in-neural-network-safety",
+    "paragraphs": [
+      "Heriot-Watt University announced a new two-day continuing professional development course in neural network safety at the National Robotarium, planned for March 2027. The university says the course is intended for engineers, robotics and safety specialists, researchers and technical leaders and is part of its growing professional training programme.",
+      "This is an education announcement, not a completed course, a new certification, validated learning outcomes, or evidence that any particular AI system meets safety requirements."
+    ],
+    "audio": {
+      "id": "12cbf133-452d-5e4f-b690-d5af79f8c5a3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12cbf133-452d-5e4f-b690-d5af79f8c5a3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "delaval-acquires-hetwin-to-expand-automated-dairy-feeding-2026-12-03",
+    "lang": "en",
+    "title": "DeLaval Acquires HETWIN to Expand Automated Dairy Feeding",
+    "description": "DeLaval announced that it acquired HETWIN Automation Systems GmbH, a specialist in feeding and barn automation, with the acquisition effectively completed on December 1. DeLaval says the purchase expands the range of equipment and services it can offer dairy farmers, including feeding robots and other daily barn-management products.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.delaval.com/en-gb/knowledge-hub/news-events/news/delaval-acquires-hetwin/",
+    "paragraphs": [
+      "DeLaval announced that it acquired HETWIN Automation Systems GmbH, a specialist in feeding and barn automation, with the acquisition effectively completed on December 1. DeLaval says the purchase expands the range of equipment and services it can offer dairy farmers, including feeding robots and other daily barn-management products.",
+      "The company describes efficiency, reduced waste and support for animal welfare as objectives. The acquisition release does not disclose a purchase price or independently demonstrate faster work, better welfare, higher milk yield or financial returns attributable to the transaction."
+    ],
+    "audio": {
+      "id": "dd35d56a-99c0-5e08-a4dc-ba5cde200eda",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd35d56a-99c0-5e08-a4dc-ba5cde200eda.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "singapore-publishes-its-first-autonomous-vehicle-safety-and-deployment-report-2026-12-04",
@@ -6080,7 +6122,11 @@
       "Verne identified Delphon, a specialty-materials supplier to the semiconductor industry, as a pilot customer for Verne robots. Delphon chief operating officer Pradeep Mishra said the machines were handling some processes at the company. The release does not identify those machines as Ardan. It separately quoted Adrian Mifsud, founder and chief executive of apparel brands À main levée and Kynd Society, about interest in Ardan and changing assortments. Mifsud said Verne was helping with repetitive picking and packing after his team brought fulfillment in-house. The release did not announce that Ardan had arrived at those businesses.",
       "The company said it had released its V0.5 research model on November 4 and cited results from tests in simulation. Those results are separate from what a store or manufacturer would need to know: whether a particular installation can handle the actual mix of work, what staff have to do when the work changes, and how the machine fits around people already there. As of November 30, the company had shown a new robot, described earlier pilots without naming the model, and put Ardan deliveries on its 2027 calendar as an expectation."
     ],
-    "audio": null
+    "audio": {
+      "id": "9196bf5f-db69-515d-a1dc-121b072c103d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9196bf5f-db69-515d-a1dc-121b072c103d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -7556,7 +7602,11 @@
       "Hyundai listed delivery, moving goods and broadcasting among the examples at its show booth. Those examples illustrated why it wanted to offer a common base rather than a machine built around one job. An example shown at the booth says little about how a final application will perform under everyday conditions. The issuer did not report customer rollout, independent performance results or measured safety outcomes.",
       "The announcement made the commercial plan more specific than the original concept. It described a version for teams building their own applications and a version with navigation included, and it outlined when Hyundai expected to turn the display models into a product offering."
     ],
-    "audio": null
+    "audio": {
+      "id": "febd45f9-a42a-52ef-a70c-ca9614acf34a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/febd45f9-a42a-52ef-a70c-ca9614acf34a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -7622,7 +7672,11 @@
       "The deployment also supported rental-pallet auditing. The issuer’s distributed copy named CHEP and PECO pallets as examples. Pallets can be worth tracking separately from the goods they support. Both accounts came from the same December announcement, so the distributor’s copy is context for the claim, not an independent assessment.",
       "ODW senior inventory manager Kayla Watson said the observations helped her team respond to discrepancies faster. Dexory described the changes in similarly positive terms. The announcement did not give a before-and-after discrepancy rate, a measured labor saving, or an independently checked accuracy comparison. The news was that a specific distribution center was collecting observations automatically and using them to inform decisions people still made."
     ],
-    "audio": null
+    "audio": {
+      "id": "20f1a583-23cd-5c83-976f-8a052e2dfa6c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20f1a583-23cd-5c83-976f-8a052e2dfa6c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
