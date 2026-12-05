@@ -2432,6 +2432,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/2af44fbc-5deb-522d-8f3e-736ab4689fde.mp3",
+     "audio_bytes": 2221705,
+     "audio_sha256": "f73872c1c3c68455a41a7ae2358c39e48fb885a53e98c75181c23ff418ebdb39",
+     "event_id": "planetary-rovers-perseverance-surpasses-opportunitys-mars-distance-record-2026-10-12",
+     "guid": "2af44fbc-5deb-522d-8f3e-736ab4689fde",
+     "locale": "en-us",
+     "source_ids": [
+      "ca4beb2b1fd4716d740f67eecfc406f7cea07924476ac90eef9325e460950da2"
+     ],
+     "source_url": "https://www.jpl.nasa.gov/news/nasas-perseverance-sets-off-world-record-for-total-distance-driven/"
+    },
+    {
      "audio": "audio/2ab720bd-edd2-5525-8a3e-3957832ca780.mp3",
      "audio_bytes": 2349809,
      "audio_sha256": "0a50bcacd69dc04ccd5003eebc90191e77496d043eb4f0f685852cd3bf7a66b0",
@@ -3272,6 +3284,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/07597af2-e505-59cc-ab89-10694670eee8.mp3",
+     "audio_bytes": 2273532,
+     "audio_sha256": "4c6f8414266728a4ac4261323ab5ace627bd56db1d654b38e927306f0f845ba3",
+     "event_id": "robotics-capital-myomo-prices-common-stock-offering-with-expected-15-million-gross-proceeds-2024-12-05",
+     "guid": "07597af2-e505-59cc-ab89-10694670eee8",
+     "locale": "en-us",
+     "source_ids": [
+      "b96e0b912977b916800c46bc6787aa07517f223b0285b771643b08b986964a85"
+     ],
+     "source_url": "https://myomo.com/wp-content/uploads/2024/12/Project-Momentum-Pricing-Press-Release-.pdf"
+    },
     {
      "audio": "audio/108f0529-9e01-5ccf-bd55-c43500af64b3.mp3",
      "audio_bytes": 2414384,
@@ -4898,6 +4922,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f9b2173d-7fb0-504e-9597-f591bc8eeff2.mp3",
+     "audio_bytes": 2364647,
+     "audio_sha256": "eaea3af971fdddb83ad00f5c6004898db5316bbd4a8c4c09c8f36176be144e26",
+     "event_id": "the-human-shift-massrobotics-names-allison-okamura-and-ayoung-kim-as-2026-medal-recipients-2026-06-09",
+     "guid": "f9b2173d-7fb0-504e-9597-f591bc8eeff2",
+     "locale": "en-us",
+     "source_ids": [
+      "abd413871046769fab9ed1ffdc0d9ca556bb1947c6b148e65e643d440d5032e1"
+     ],
+     "source_url": "https://www.massrobotics.org/massrobotics-announces-recipients-of-2026-robotics-medal-recognizing-accomplishments-of-women-in-robotics/"
+    },
+    {
+     "audio": "audio/6d111050-0d30-5fc8-bb57-eedcda135d33.mp3",
+     "audio_bytes": 2269352,
+     "audio_sha256": "7357fe1e7040ea9f1affa8c249e447e1fe73974a93cde42e0bc11487c3888916",
+     "event_id": "the-human-shift-binghamton-professor-receives-663-724-nsf-award-to-center-nurses-in-robotics-research-2026-08-18",
+     "guid": "6d111050-0d30-5fc8-bb57-eedcda135d33",
+     "locale": "en-us",
+     "source_ids": [
+      "7c1b49a57b3b7091a29a9e1e99f65692aacb097df10770d6371997b3f97db826"
+     ],
+     "source_url": "https://www.binghamton.edu/news/story/6412/nsf-career-award-to-use-cognitive-modeling-to-help-robots-assist-nurses"
+    },
+    {
+     "audio": "audio/afaaabe5-17f3-54cd-9c96-cc2765ab9fe4.mp3",
+     "audio_bytes": 2351899,
+     "audio_sha256": "322a36f5995f60593806402bc1e4c895dcdfa50574286dbf74ad424388736e49",
+     "event_id": "the-human-shift-kennesaw-state-receives-399-953-nsf-grant-for-undergraduate-robotics-education-2026-10-08",
+     "guid": "afaaabe5-17f3-54cd-9c96-cc2765ab9fe4",
+     "locale": "en-us",
+     "source_ids": [
+      "31db98be9eade24b5f4630a8431cbd2b82deec32de88b401bd0d8b1ed7f36918"
+     ],
+     "source_url": "https://www.kennesaw.edu/news/stories/2026/ksu-researchers-receive-nsf-grant-soft-robotics.php"
+    },
     {
      "audio": "audio/65244c05-4e76-52d9-9562-0da7ef2d5db4.mp3",
      "audio_bytes": 2270188,

@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "Perseverance Surpasses Opportunity’s Mars Distance Record",
+    "description": "NASA JPL reported that Perseverance surpassed Opportunity's cumulative distance record on October 11. NASA reported a new total of 45.22 kilometers compared with Opportunity's 45.16 kilometers. The milestone belongs to the long history of scientific exploration on Mars and is distinct from a scientific discovery.",
+    "date": "2026-12-05T22:57:16.027Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2af44fbc-5deb-522d-8f3e-736ab4689fde.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 278,
+    "guid": "2af44fbc-5deb-522d-8f3e-736ab4689fde"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "MassRobotics Names Allison Okamura and Ayoung Kim as 2026 Medal Recipients",
+    "description": "MassRobotics named Stanford University professor Allison Okamura recipient of its $50,000 Robotics Medal and Seoul National University professor Ayoung Kim recipient of its $5,000 Rising Star Medal. The organization cited their research and community contributions. The announcement precedes the planned ceremony.",
+    "date": "2026-12-05T22:57:16.027Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9b2173d-7fb0-504e-9597-f591bc8eeff2.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 296,
+    "guid": "f9b2173d-7fb0-504e-9597-f591bc8eeff2"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Myomo Prices Common Stock Offering With Expected $15 Million Gross Proceeds",
+    "description": "Myomo announced the pricing of 3 million common shares at $5 each for expected gross proceeds of $15 million. The underwriter had an option for up to 450,000 additional shares. Closing was anticipated around December 6, subject to conditions. The transaction was not reported as closed in the December 5 announcement.",
+    "date": "2026-12-05T22:57:16.027Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/07597af2-e505-59cc-ab89-10694670eee8.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 284,
+    "guid": "07597af2-e505-59cc-ab89-10694670eee8"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Binghamton Professor Receives $663,724 NSF Award to Center Nurses in Robotics Research",
+    "description": "Binghamton University announced a $663,724 NSF CAREER award for Stephanie Tulk Jesso. Her project centers nurses’ perspectives in human-centered robotics research and includes planned education for nursing students. The funding announcement does not establish completed implementation or clinical results.",
+    "date": "2026-12-05T22:57:16.027Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6d111050-0d30-5fc8-bb57-eedcda135d33.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 284,
+    "guid": "6d111050-0d30-5fc8-bb57-eedcda135d33"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Kennesaw State Receives $399,953 NSF Grant for Undergraduate Robotics Education",
+    "description": "Kennesaw State University reported a $399,953 National Science Foundation award, the first NSF grant for its Mobility for Everyone Center. The award supports planned undergraduate robotics education; the university reported 44 registrations for a training program. The project aims to share educational resources with other institutions. It does not establish completed training or clinical outcomes.",
+    "date": "2026-12-05T22:57:16.027Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/afaaabe5-17f3-54cd-9c96-cc2765ab9fe4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 294,
+    "guid": "afaaabe5-17f3-54cd-9c96-cc2765ab9fe4"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "fruitcore robotics Raises €23 Million in Series B",
