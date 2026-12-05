@@ -1,6 +1,120 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-mushroom-picker-bent-to-the-cap-but-held-firm-for-the-twist-1995-12-05",
+    "lang": "en",
+    "title": "A Mushroom Picker Bent to the Cap but Held Firm for the Twist",
+    "description": "**Agricultural Robotics · December 5, 1995**",
+    "original": "1995-12-05",
+    "published": "1995-12-05",
+    "source": "https://patents.google.com/patent/US5471827A/en",
+    "paragraphs": [
+      "**Agricultural Robotics · December 5, 1995**",
+      "A slanted mushroom cap can make a flat suction cup hard to seat. In United States Patent 5471827, Joseph Janssen, Josephus van Nunen and Marc Giebels proposed a picking head that could bend sideways to meet the cap but still transmit the twist used to detach it. Cameras guided the head toward an individual mushroom on a growing bed; the patent also described trimming the stalk base and collecting it separately. The grant documents a design, not measured harvest rates or proof of deployment on working farms.",
+      "[Original U.S. patent](https://patents.google.com/patent/US5471827A/en)"
+    ],
+    "audio": {
+      "id": "728a5795-167d-5ee1-867f-ea9261523c4c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/728a5795-167d-5ee1-867f-ea9261523c4c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05",
+    "lang": "en",
+    "title": "A Walking Robot Cleared an Obstacle Course. Its Follower Stayed in Simulation.",
+    "description": "**Sim to Real · December 5, 2024**",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://link.springer.com/article/10.1007/s43684-024-00084-8",
+    "paragraphs": [
+      "**Sim to Real · December 5, 2024**",
+      "Zongrui Ji and Yi Dong tested two separate ideas in *Autonomous Intelligent Systems*. A physical quadruped mapped and navigated a test area past objects including boxes and flowerpots. A separate simulation modeled a wheeled follower trying to keep its place behind a walking leader while moving obstacles changed the route. The lab demonstration supported single-robot navigation in that setting, not the claim that a mixed formation had run together on hardware.",
+      "[Original research paper](https://link.springer.com/article/10.1007/s43684-024-00084-8)"
+    ],
+    "audio": {
+      "id": "e98de372-7a62-531a-9a5b-fae03bfcd102",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e98de372-7a62-531a-9a5b-fae03bfcd102.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05",
+    "lang": "en",
+    "title": "A Robot Fingertip Sent Its Touch Readings Through Air",
+    "description": "**Machine Senses · December 5, 2017**",
+    "original": "2017-12-05",
+    "published": "2017-12-05",
+    "source": "https://www.nature.com/articles/s41598-017-17277-2",
+    "paragraphs": [
+      "**Machine Senses · December 5, 2017**",
+      "A tactile sensor didn't have to put its electronics at the point of contact. Sunjong Oh and colleagues at the Korea Institute of Machinery and Materials and the Daegu Gyeongbuk Institute of Science and Technology used a soft touch tip to send pressure changes down an air tube to a magnetic reader. In the study published in *Scientific Reports*, they tested small changes in pressure and surface texture, compared signals in air and water, and separately fitted the tip to an Allegro robot hand to register a pulse at a wrist. These were controlled demonstrations, not field durability or clinical validation.",
+      "[Original research paper](https://www.nature.com/articles/s41598-017-17277-2)"
+    ],
+    "audio": {
+      "id": "a5403159-c348-55d3-b6ec-c6a24bf315aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05",
+    "lang": "en",
+    "title": "A Robot Arm Slowed Near a Person and Stopped for a Reach",
+    "description": "**The Safety Case · December 5, 2025**",
+    "original": "2025-12-05",
+    "published": "2025-12-05",
+    "source": "https://link.springer.com/article/10.1007/s10846-025-02268-7",
+    "paragraphs": [
+      "**The Safety Case · December 5, 2025**",
+      "A person carrying a glass approached a SCHUNK robot arm, then reached into its work area. An experiment reported by Jinzhu Peng and colleagues in the *Journal of Intelligent & Robotic Systems* followed how those movements affected the space the arm needed. A depth camera tracked body points. The arm slowed as it moved toward the person, then stopped when the person’s hand came closer and slowing was no longer sufficient in the study setup.",
+      "Across ten repetitions of each method in the reported handling-task comparison, the proposed approach averaged 51.88 seconds, compared with 56.74 and 59.86 seconds under the two comparison methods. These were task times in one experimental setup, not measurements of injury risk, proof of certification, or predictions for a production line.",
+      "[Original research article](https://link.springer.com/article/10.1007/s10846-025-02268-7)",
+      "Image: Robot Radio conceptual illustration of a shared laboratory work area, not a photograph of the experiment."
+    ],
+    "audio": {
+      "id": "f1346fa3-fa6e-53f6-a863-c79669d22175",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-robots-hug-felt-more-natural-with-a-rub-than-a-squeeze-2023-12-05",
+    "lang": "en",
+    "title": "A Robot’s Hug Felt More Natural With a Rub Than a Squeeze",
+    "description": "**The Human Shift · December 5, 2023**",
+    "original": "2023-12-05",
+    "published": "2023-12-05",
+    "source": "https://link.springer.com/article/10.1007/s12369-023-01070-5",
+    "paragraphs": [
+      "**The Human Shift · December 5, 2023**",
+      "A human-sized robotic teddy bear helped Yuya Onishi, Hidenobu Sumioka, and Masahiro Shiomi test a detail that disappears when a machine is simply described as giving a hug: what one hand does after contact. In four brief, counterbalanced trials, 30 adults in Japan compared rubbing with squeezing at the head and back. Rubbing scored higher across five impression measures, including enjoyment and perceived safety. The latter reflects participant ratings, not an engineering safety assessment.",
+      "Head rubbing was preferred to each squeezing option, but the preference comparison found no statistically significant difference between head and back rubbing. The December 5 paper in the *International Journal of Social Robotics* draws its evidence from one prototype and short encounters. It does not establish therapeutic benefit, long-term acceptance or a universal preference for head contact.",
+      "[Original research paper](https://link.springer.com/article/10.1007/s12369-023-01070-5)",
+      "Image: Figure 1 from Onishi, Sumioka and Shiomi, *International Journal of Social Robotics* (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, shaded and typeset for Robot Radio."
+    ],
+    "audio": {
+      "id": "5373853d-81f8-5211-b196-286e01366eab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5373853d-81f8-5211-b196-286e01366eab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "spider-web-geometry-gives-robot-touch-sensors-a-new-pattern-2026-12-04",

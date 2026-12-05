@@ -251,5 +251,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3" length="2043445" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Walking Robot Cleared an Obstacle Course. Its Follower Stayed in Simulation.</title>
+<description>**Sim to Real · December 5, 2024**
+
+Zongrui Ji and Yi Dong tested two separate ideas in *Autonomous Intelligent Systems*. A physical quadruped mapped and navigated a test area past objects including boxes and flowerpots. A separate simulation modeled a wheeled follower trying to keep its place behind a walking leader while moving obstacles changed the route. The lab demonstration supported single-robot navigation in that setting, not the claim that a mixed formation had run together on hardware.
+
+[Original research paper](https://link.springer.com/article/10.1007/s43684-024-00084-8)
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05/
+
+Original source: https://link.springer.com/article/10.1007/s43684-024-00084-8
+
+Related on Robot Radio:
+• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real
+• When a Robot Could Not Trust Its Model: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>246</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05/</link>
+<guid isPermaLink="false">e98de372-7a62-531a-9a5b-fae03bfcd102</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/e98de372-7a62-531a-9a5b-fae03bfcd102-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e98de372-7a62-531a-9a5b-fae03bfcd102.mp3" length="1965287" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

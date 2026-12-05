@@ -161,5 +161,34 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/7b12914f-6407-587e-9530-cdff26709930-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b12914f-6407-587e-9530-cdff26709930.mp3" length="2031533" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Arm Slowed Near a Person and Stopped for a Reach</title>
+<description>**The Safety Case · December 5, 2025**
+
+A person carrying a glass approached a SCHUNK robot arm, then reached into its work area. An experiment reported by Jinzhu Peng and colleagues in the *Journal of Intelligent &amp; Robotic Systems* followed how those movements affected the space the arm needed. A depth camera tracked body points. The arm slowed as it moved toward the person, then stopped when the person’s hand came closer and slowing was no longer sufficient in the study setup.
+
+Across ten repetitions of each method in the reported handling-task comparison, the proposed approach averaged 51.88 seconds, compared with 56.74 and 59.86 seconds under the two comparison methods. These were task times in one experimental setup, not measurements of injury risk, proof of certification, or predictions for a production line.
+
+[Original research article](https://link.springer.com/article/10.1007/s10846-025-02268-7)
+
+Image: Robot Radio conceptual illustration of a shared laboratory work area, not a photograph of the experiment.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05/
+
+Original source: https://link.springer.com/article/10.1007/s10846-025-02268-7
+
+Related on Robot Radio:
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
+• Veo Proposes Showing Workers Why a Robot Slows Down: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/veo-proposes-showing-workers-why-a-robot-slows-down-2022-12-06/
+• A Lab Robot Tests How to Follow Without Crowding: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-lab-robot-tests-how-to-follow-without-crowding-2024-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>248</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05/</link>
+<guid isPermaLink="false">f1346fa3-fa6e-53f6-a863-c79669d22175</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/f1346fa3-fa6e-53f6-a863-c79669d22175-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3" length="1988483" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

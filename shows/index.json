@@ -63,6 +63,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/728a5795-167d-5ee1-867f-ea9261523c4c.mp3",
+     "audio_bytes": 2057865,
+     "audio_sha256": "bc84d7e2b4f6a97c70533fc0f9c210d17e6e118969bbae8c93d188aa955737af",
+     "event_id": "agricultural-robotics-a-mushroom-picker-bent-to-the-cap-but-held-firm-for-the-twist-1995-12-05",
+     "guid": "728a5795-167d-5ee1-867f-ea9261523c4c",
+     "locale": "en-us",
+     "source_ids": [
+      "5b489a1742849df3687927e289f745cb34a5225efa483cccf3f45a5bdb2df96a"
+     ],
+     "source_url": "https://patents.google.com/patent/US5471827A/en"
+    },
+    {
      "audio": "audio/35e3e838-a816-50b3-b54d-beccc2e62d3e.mp3",
      "audio_bytes": 2026936,
      "audio_sha256": "b3c3fe337a99148fb25e4debe8e34014320168558f7128f245c4ba95260867cc",
@@ -1010,6 +1022,18 @@
   "machine-senses": {
    "feed": "shows/machine-senses/feed.xml",
    "items": [
+    {
+     "audio": "audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3",
+     "audio_bytes": 1987438,
+     "audio_sha256": "d53418d8ed03fa634ccef91f933d7019c2a2ee450f9967a4e55d1d33b82edf4f",
+     "event_id": "machine-senses-a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05",
+     "guid": "a5403159-c348-55d3-b6ec-c6a24bf315aa",
+     "locale": "en-us",
+     "source_ids": [
+      "3a6ae0f81169598f9f2d816de0f80e2487090bde243c5004d07424401bc0faf3"
+     ],
+     "source_url": "https://www.nature.com/articles/s41598-017-17277-2"
+    },
     {
      "audio": "audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3",
      "audio_bytes": 1998514,
@@ -2769,6 +2793,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/e98de372-7a62-531a-9a5b-fae03bfcd102.mp3",
+     "audio_bytes": 1965287,
+     "audio_sha256": "ce792a4d8d76696b182caec99e73c8905994254c6176fcd89fe3d78bdc3f5460",
+     "event_id": "sim-to-real-a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05",
+     "guid": "e98de372-7a62-531a-9a5b-fae03bfcd102",
+     "locale": "en-us",
+     "source_ids": [
+      "4fd79856043aaf655912eee9f0af90111f0b5acbf29fdedb9046d63d9f0ecf02"
+     ],
+     "source_url": "https://link.springer.com/article/10.1007/s43684-024-00084-8"
+    },
+    {
      "audio": "audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3",
      "audio_bytes": 2043445,
      "audio_sha256": "bce53cabfa34d7f3583e1a6656f007b8f5e11ce8296653b30c96306c7dea0ffa",
@@ -3158,6 +3194,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/5373853d-81f8-5211-b196-286e01366eab.mp3",
+     "audio_bytes": 2132888,
+     "audio_sha256": "f63ebd7b0ab0066e1ab32a0faf8e6654fb04dc230839af7828f9312c135d0cb4",
+     "event_id": "the-human-shift-a-robots-hug-felt-more-natural-with-a-rub-than-a-squeeze-2023-12-05",
+     "guid": "5373853d-81f8-5211-b196-286e01366eab",
+     "locale": "en-us",
+     "source_ids": [
+      "ca973acb54e3d25fe68199f4e70abd8c12d74cc62faa4308567770c10dbdad33"
+     ],
+     "source_url": "https://link.springer.com/article/10.1007/s12369-023-01070-5"
+    },
     {
      "audio": "audio/348ca9a3-1262-59b8-bdc0-02343842ffba.mp3",
      "audio_bytes": 2068732,
@@ -3968,6 +4016,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3",
+     "audio_bytes": 1988483,
+     "audio_sha256": "6e7b6b647609b35b7771a32b38dacde3058a12d664a2e104d3a84bf0a8e97c17",
+     "event_id": "the-safety-case-a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05",
+     "guid": "f1346fa3-fa6e-53f6-a863-c79669d22175",
+     "locale": "en-us",
+     "source_ids": [
+      "329b946db70aa5d64c1e1d530a27c2f872da25c948b774b5c50eb250b0fc6b9c"
+     ],
+     "source_url": "https://link.springer.com/article/10.1007/s10846-025-02268-7"
+    },
     {
      "audio": "audio/7b12914f-6407-587e-9530-cdff26709930.mp3",
      "audio_bytes": 2031533,

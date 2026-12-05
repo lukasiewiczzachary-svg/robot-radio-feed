@@ -564,5 +564,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/eccc4653-b590-5edf-bd30-aae4ca5438c8-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3" length="1998514" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Fingertip Sent Its Touch Readings Through Air</title>
+<description>**Machine Senses · December 5, 2017**
+
+A tactile sensor didn&#x27;t have to put its electronics at the point of contact. Sunjong Oh and colleagues at the Korea Institute of Machinery and Materials and the Daegu Gyeongbuk Institute of Science and Technology used a soft touch tip to send pressure changes down an air tube to a magnetic reader. In the study published in *Scientific Reports*, they tested small changes in pressure and surface texture, compared signals in air and water, and separately fitted the tip to an Allegro robot hand to register a pulse at a wrist. These were controlled demonstrations, not field durability or clinical validation.
+
+[Original research paper](https://www.nature.com/articles/s41598-017-17277-2)
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05/
+
+Original source: https://www.nature.com/articles/s41598-017-17277-2
+
+Related on Robot Radio:
+• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses
+• When a Robot Notices Its Guess Was Wrong: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/nasa-error-correction-1977-04-15/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>248</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05/</link>
+<guid isPermaLink="false">a5403159-c348-55d3-b6ec-c6a24bf315aa</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/a5403159-c348-55d3-b6ec-c6a24bf315aa-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3" length="1987438" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

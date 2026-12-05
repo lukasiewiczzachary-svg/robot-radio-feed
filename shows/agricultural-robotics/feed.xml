@@ -419,5 +419,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/35e3e838-a816-50b3-b54d-beccc2e62d3e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35e3e838-a816-50b3-b54d-beccc2e62d3e.mp3" length="2026936" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Mushroom Picker Bent to the Cap but Held Firm for the Twist</title>
+<description>**Agricultural Robotics · December 5, 1995**
+
+A slanted mushroom cap can make a flat suction cup hard to seat. In United States Patent 5471827, Joseph Janssen, Josephus van Nunen and Marc Giebels proposed a picking head that could bend sideways to meet the cap but still transmit the twist used to detach it. Cameras guided the head toward an individual mushroom on a growing bed; the patent also described trimming the stalk base and collecting it separately. The grant documents a design, not measured harvest rates or proof of deployment on working farms.
+
+[Original U.S. patent](https://patents.google.com/patent/US5471827A/en)
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-mushroom-picker-bent-to-the-cap-but-held-firm-for-the-twist-1995-12-05/
+
+Original source: https://patents.google.com/patent/US5471827A/en
+
+Related on Robot Radio:
+• Agricultural Robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics
+• A Hop Picker That Supports the Vine: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/hops-picker-1970-09-08/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>257</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/agricultural-robotics/en/a-mushroom-picker-bent-to-the-cap-but-held-firm-for-the-twist-1995-12-05/</link>
+<guid isPermaLink="false">728a5795-167d-5ee1-867f-ea9261523c4c</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/728a5795-167d-5ee1-867f-ea9261523c4c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/728a5795-167d-5ee1-867f-ea9261523c4c.mp3" length="2057865" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

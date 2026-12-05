@@ -220,5 +220,33 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/348ca9a3-1262-59b8-bdc0-02343842ffba-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/348ca9a3-1262-59b8-bdc0-02343842ffba.mp3" length="2068732" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot’s Hug Felt More Natural With a Rub Than a Squeeze</title>
+<description>**The Human Shift · December 5, 2023**
+
+A human-sized robotic teddy bear helped Yuya Onishi, Hidenobu Sumioka, and Masahiro Shiomi test a detail that disappears when a machine is simply described as giving a hug: what one hand does after contact. In four brief, counterbalanced trials, 30 adults in Japan compared rubbing with squeezing at the head and back. Rubbing scored higher across five impression measures, including enjoyment and perceived safety. The latter reflects participant ratings, not an engineering safety assessment.
+
+Head rubbing was preferred to each squeezing option, but the preference comparison found no statistically significant difference between head and back rubbing. The December 5 paper in the *International Journal of Social Robotics* draws its evidence from one prototype and short encounters. It does not establish therapeutic benefit, long-term acceptance or a universal preference for head contact.
+
+[Original research paper](https://link.springer.com/article/10.1007/s12369-023-01070-5)
+
+Image: Figure 1 from Onishi, Sumioka and Shiomi, *International Journal of Social Robotics* (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, shaded and typeset for Robot Radio.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-robots-hug-felt-more-natural-with-a-rub-than-a-squeeze-2023-12-05/
+
+Original source: https://link.springer.com/article/10.1007/s12369-023-01070-5
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml
+• A Lab Robot Tests How to Follow Without Crowding: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-lab-robot-tests-how-to-follow-without-crowding-2024-12-05/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>267</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/a-robots-hug-felt-more-natural-with-a-rub-than-a-squeeze-2023-12-05/</link>
+<guid isPermaLink="false">5373853d-81f8-5211-b196-286e01366eab</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/5373853d-81f8-5211-b196-286e01366eab-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5373853d-81f8-5211-b196-286e01366eab.mp3" length="2132888" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
