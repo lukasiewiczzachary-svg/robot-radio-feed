@@ -113,27 +113,8 @@ Original source: https://patentimages.storage.googleapis.com/f9/52/98/02b56aa193
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8a1005b-30cc-2985-8b1d-731448ab9ee1.mp3" length="2850524" type="audio/mpeg"/>
 </item>
 <item>
-<title>When Light Decides Which Sheet Moves On</title>
-<description>A patent issued October 20, 1970 describes shining light at a shallow angle so ordinary openings in a moving sheet can be distinguished from larger holes.
-
-Today we look at a patent for checking sheet material as it runs past a light. Think of paper, thin cloth, or fine mesh moving fast on rollers. The maker wants to catch bad spots, holes that should not be there, or lumps, or creases. He does this without ever touching the sheet.
-
-The method holds a section of the material flat and taut between two rollers. A lamp sends a beam of light across that flat section at a slight slant, not straight down. On the other side, a photocell waits to catch whatever light gets through. If nothing unusual is there, the photocell should see very little light, because the beam is aimed so shallow that it should not pass through the small normal openings in the weave.
-
-Here is the heart of the idea. Many sheet materials are not solid all over. A piece of filter paper or fine cloth has tiny gaps built into it by its own weave or structure. Those gaps are supposed to be there. They are not flaws. But if you shine a light straight through, a photocell cannot easily tell a normal tiny gap from a real defect gap, because both let some light through.
-
-The answer here is the angle. The inventor found that if you tilt the beam low enough, just right for the thickness of the material and the size of its normal openings, the light will not sneak through the small natural gaps at all. It gets blocked by the surrounding solid parts of the sheet, even though the gap itself is open, because the beam is coming in sideways rather than straight on.
-
-A true flaw is different. A real defect hole is bigger than the normal weave gaps. Because it is bigger, the same slanted beam can pass through it even at that shallow angle. So the photocell sees almost nothing during normal passage, then a spike of light the moment a genuine larger hole goes by. That spike is the signal. That spike tells the system something is wrong with this part of the sheet.
-
-The patent gives a simple way to pick the right angle. Take the thickness of the material. Divide it by the size of the largest normal gap in the unblemished sheet. That ratio sets the angle to use. Thicker material allows a wider angle and more light gets through a real defect, so sensitivity goes up. Thinner material needs a narrower angle, and detection gets harder, because there is less material to block the beam in the first place.
-
-Thickness is part of the calculation, not a detail that can be ignored once the light is set. If two sheets have the same usual opening sizes but one is thicker, the patent says the thicker sheet can allow a steeper angle while still blocking light through its ordinary openings. A larger defect can then let more light reach the detector. With very thin tissue, the required angle is much shallower, and the description says that sensitivity suffers. The proposed setting has to suit the particular material, rather than work the same way for every roll.
-
-The same setup catches more than holes. If a lump or a crease passes over one of the rollers, it changes the shape of that flat stretched section of material. That change also shifts how the light travels through at the critical angle. So the same beam and same photocell can pick up a raised spot or a fold, not just a torn or missing bit of material.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-light-decides-which-sheet-moves-on-1970-10-20/
-Original source: https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf</description>
+<title>Optical Inspection Distinguishes Sheet Defects from Normal Openings</title>
+<description>&lt;p&gt;Paul Nash received US Patent 3535535 on October 20, 1970 for photoelectric inspection and sorting of sheet materials. The design addresses an optical inspection problem: ordinary openings in semi-transparent materials such as woven sheets can resemble defects. The proposed method aims to distinguish those normal features from larger holes or abnormalities before material is sorted. The filing documents the intended sensing approach, not independently measured accuracy or factory-wide performance.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-light-decides-which-sheet-moves-on-1970-10-20/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/77/b3/29/7f6304fbc7c733/US3535535.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses&quot;&gt;Machine Senses&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/photoelectric-bottle-shape-1970-09-15/&quot;&gt;What a Bottle’s Shadow Can Tell You&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>331</itunes:duration>
 <itunes:explicit>false</itunes:explicit>

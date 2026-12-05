@@ -2877,6 +2877,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/0dd8b1e4-2da5-5c7e-a12e-339c8cbd105a.mp3",
+     "audio_bytes": 2275203,
+     "audio_sha256": "2458b36df8dd8581435c0f222e05c66551134c6803fcc84b30fc76d5b0da95f0",
+     "event_id": "robotics-capital-anybotics-raises-another-60-million-for-global-expansion-2024-12-12",
+     "guid": "0dd8b1e4-2da5-5c7e-a12e-339c8cbd105a",
+     "locale": "en-us",
+     "source_ids": [
+      "dfbed2e959ab248d4a6de1747bddae0b89e6de9c7d790300fc4769f1c11f3f47"
+     ],
+     "source_url": "https://www.anybotics.com/news/anybotics-raises-additional-60-million-to-drive-u-s-expansion/"
+    },
+    {
+     "audio": "audio/0019cc3b-9a4f-5b69-9620-3371759868bc.mp3",
+     "audio_bytes": 2300699,
+     "audio_sha256": "cfcdb1d442251186b58020d3e1e231f762daa1a666b053f551871fb36a9df6c2",
+     "event_id": "robotics-capital-eureka-robotics-raises-10-5-million-in-series-a-financing-2024-12-12",
+     "guid": "0019cc3b-9a4f-5b69-9620-3371759868bc",
+     "locale": "en-us",
+     "source_ids": [
+      "439090cfd4d2681c468fe91d901cc6ddc9dcea0abd53f04b4d3add5afe7ff0cf"
+     ],
+     "source_url": "https://eurekarobotics.com/resources/eureka-robotics-raises-usd-10-5-million-series-a"
+    },
+    {
+     "audio": "audio/00446b24-b91e-56f6-8a6f-3366c1b710de.mp3",
+     "audio_bytes": 2298400,
+     "audio_sha256": "36b21cbd45b79fa2a106d466c46037e33523726473e1476c28c42f66daf463be",
+     "event_id": "robotics-capital-rhoda-ai-announces-450-million-in-series-a-financing-2026-03-10",
+     "guid": "00446b24-b91e-56f6-8a6f-3366c1b710de",
+     "locale": "en-us",
+     "source_ids": [
+      "eb11d74025ea79ccc486691fa7954fa521e510644c7b44b16303fd605c1c6188"
+     ],
+     "source_url": "https://www.rhoda.ai/news/press-release"
+    },
+    {
      "audio": "audio/e80de92d-4211-5764-91aa-8ab2030e429b.mp3",
      "audio_bytes": 2251380,
      "audio_sha256": "6cce312b8ca3b914985f61332e4edf81090716906188357dccc7d2829a7f0b48",
@@ -3842,6 +3878,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f615de78-e105-5dba-81bc-5b4e12c81f96.mp3",
+     "audio_bytes": 2282727,
+     "audio_sha256": "bc26fe288e9494a2faeb31bbbdf494f5cf8c0246cf3b68bfbce51ab9c098b030",
+     "event_id": "the-human-shift-maryland-students-learn-robotics-through-prototype-failure-2023-12-13",
+     "guid": "f615de78-e105-5dba-81bc-5b4e12c81f96",
+     "locale": "en-us",
+     "source_ids": [
+      "9c5e9aa46e8da0f9948ececa3eedccbffc2055758e3c7a040e70ce2974c896a7"
+     ],
+     "source_url": "https://www.cs.umd.edu/node/24912"
+    },
     {
      "audio": "audio/1b9915cf-fc30-5c79-8aca-1e07d9b4bf6b.mp3",
      "audio_bytes": 2238214,
