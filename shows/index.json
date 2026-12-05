@@ -975,6 +975,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/12fb271b-4398-558a-b929-b87d2301c49b.mp3",
+     "audio_bytes": 2244901,
+     "audio_sha256": "2c08cdc044df5238ed6da231dee6383d0c669c3b23b335af02ddad5f50dcdb56",
+     "event_id": "machine-senses-pleora-moves-camera-reception-off-the-main-processor-2026-12-01",
+     "guid": "12fb271b-4398-558a-b929-b87d2301c49b",
+     "locale": "en-us",
+     "source_ids": [
+      "692628b2896670cd08c7d367f59911af9635385a4ef077f19f8d062c5b2a4144"
+     ],
+     "source_url": "https://www.pleora.com/news-and-events/news/pleora-maximizes-cpu-resources-for-high-bandwidth-imaging-with-the-iport-gev-pcie-frame-grabber/"
+    },
+    {
      "audio": "audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3",
      "audio_bytes": 1961107,
      "audio_sha256": "024750d9c03a81286f7b48509f32876f94a91bc816da3302a01a78fcd93d3893",
@@ -2361,6 +2373,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/3292332f-0b47-53ca-98c8-8ea6fb5ba3b2.mp3",
+     "audio_bytes": 2093182,
+     "audio_sha256": "fce2a32fb9999c34a4404682ddb289c912c80fa8961065acda959d193863aa53",
+     "event_id": "robotics-capital-av-r-and-intec-robotics-form-a-surface-finishing-automation-group-2026-12-04",
+     "guid": "3292332f-0b47-53ca-98c8-8ea6fb5ba3b2",
+     "locale": "en-us",
+     "source_ids": [
+      "2da516ac69aae9a10f743d19513941e46f05da8366c502c52546e7f69dea04d4"
+     ],
+     "source_url": "https://avr-global.com/wp-content/uploads/2026/12/Press-release-AVR-Intec-New-Platform-FINAL-1.pdf"
+    },
+    {
+     "audio": "audio/264ac71c-edbe-5a65-b694-b2a44cf1404c.mp3",
+     "audio_bytes": 2289414,
+     "audio_sha256": "9e500f81649d234bd32b9ef3cfd9220fc115dae34ec3ba37818422d21b673735",
+     "event_id": "robotics-capital-serve-robotics-raises-13-million-to-expand-sidewalk-delivery-2021-12-06",
+     "guid": "264ac71c-edbe-5a65-b694-b2a44cf1404c",
+     "locale": "en-us",
+     "source_ids": [
+      "3f36f744d92b9cc969d1eb0ce6cd47c57d48902781e0c52a5269476b33a4ea5d"
+     ],
+     "source_url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-secures-funding-strategic-investors-uber-delivery"
+    },
+    {
      "audio": "audio/3a0a1842-2b16-522a-a4a9-dc3ed0449661.mp3",
      "audio_bytes": 2136441,
      "audio_sha256": "123884c6551d7485fc42d4637dfcd9b016b7bca1c3e437b3d998aecb08f90a02",
@@ -3245,6 +3281,18 @@
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
     {
+     "audio": "audio/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2.mp3",
+     "audio_bytes": 1990573,
+     "audio_sha256": "b4f4119bcf1ae7b91252924985fd9956db54d1c64e4280126af9a6d88b874b2b",
+     "event_id": "the-robot-cell-matsushita-teaches-two-robots-the-path-of-the-part-they-share-1994-12-06",
+     "guid": "8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2",
+     "locale": "en-us",
+     "source_ids": [
+      "b0fd1c9af975bede09eadc3be295677ddec319a986b2164522103df71f1b559e"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/6c/3b/c5/3e6a40ac0fc52f/US5371836.pdf"
+    },
+    {
      "audio": "audio/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5.mp3",
      "audio_bytes": 2022129,
      "audio_sha256": "9be17fc9758e2f0e114ccd6a5ddc7472d31dee7b949c7224a062ba5bb368ad93",
@@ -3991,6 +4039,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/93766d55-3ac1-5bd9-865f-47d118c15e04.mp3",
+     "audio_bytes": 1996425,
+     "audio_sha256": "8ada5a0f7c26acf86d67021a15e20a3c825424e71f8f40ce23a24ea5ece8e882",
+     "event_id": "warehouse-on-wheels-yusen-puts-pickle-robots-to-work-unloading-imports-in-long-beach-2023-12-06",
+     "guid": "93766d55-3ac1-5bd9-865f-47d118c15e04",
+     "locale": "en-us",
+     "source_ids": [
+      "26492d34d4e077a3515a2849ab6b57b32ab01f58e3a719de36a8dbf4b4db9af9"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2023/12/06/2791782/0/en/yusen-logistics-partners-with-pickle-robot-to-streamline-container-unloading-enhancing-worker-safety-and-efficiency.html"
+    },
     {
      "audio": "audio/2cb9555f-5094-5507-b071-e3cfaf591eda.mp3",
      "audio_bytes": 2077300,

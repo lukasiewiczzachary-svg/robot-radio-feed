@@ -504,5 +504,33 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/e8afb003-3763-5083-a500-e88f0dfb0e56-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3" length="1961107" type="audio/mpeg"/>
 </item>
+<item>
+<title>Pleora Moves Camera Reception Off the Main Processor</title>
+<description>**Machine Senses · December 1, 2026**
+
+Pleora Technologies announced availability of its **iPORT GEV-PCIe Frame Grabber** on December 1. The Ottawa company’s receiver moves GigE Vision image acquisition into dedicated hardware. It takes image streams from Ethernet cameras and transfers the data directly to host memory over PCI Express. Image analysis, visualization and recording remain separate: the receiver delivers frames, but does not decide what they show.
+
+The distinction matters in a factory inspection system where the host computer is already busy looking for defects or keeping a record of what the cameras saw. Pleora product manager Aditya Dabbiru says the point is to leave more processor time for tasks such as analysis and visualization. The announcement lists hardware-managed packet resend and a 1 GB onboard frame buffer. Pleora describes the resulting acquisition delay as low and predictable, but supplies no measurements of CPU savings, inspection cycle time, missed frames or safety outcomes for a working robot or an installed line.
+
+The board supports GigE Vision 2.2 and earlier versions, compatibility with GenICam cameras, and devices with Ethernet rates of 1, 2.5, 5 or 10 Gb/s. It supports both area-scan and line-scan imaging. Those figures are camera link rates, not rates at which an application can analyze images. Pleora says the receiver is available in a single-channel configuration as a frame-grabber kit, development kit or development bundle; its statement about up to four channels applies to future configurations.
+
+This is not the same release as Pleora’s November 17 eBUS SDK 7.1 software update, which added support for GigE Vision 3.0, or its September 15 iPORT CL-Deca bridge for existing Camera Link cameras. The December board works with the eBUS software toolkit, but its own stated standard is GigE Vision 2.2. Pleora is announcing a way to move a specific part of an imaging workload, not a claim that an entire inspection system will run faster.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/pleora-moves-camera-reception-off-the-main-processor-2026-12-01/
+
+Original source: https://www.pleora.com/news-and-events/news/pleora-maximizes-cpu-resources-for-high-bandwidth-imaging-with-the-iport-gev-pcie-frame-grabber/
+
+Related on Robot Radio:
+• More from Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses
+• Related episode: When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>281</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/pleora-moves-camera-reception-off-the-main-processor-2026-12-01/</link>
+<guid isPermaLink="false">12fb271b-4398-558a-b929-b87d2301c49b</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:10 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/12fb271b-4398-558a-b929-b87d2301c49b-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12fb271b-4398-558a-b929-b87d2301c49b.mp3" length="2244901" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

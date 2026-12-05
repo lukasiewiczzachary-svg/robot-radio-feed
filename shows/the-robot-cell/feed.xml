@@ -965,5 +965,26 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8a5e7ec-f19e-5ffa-9658-e2b933c708e5.mp3" length="2022129" type="audio/mpeg"/>
 </item>
+<item>
+<title>Matsushita Teaches Two Robots the Path of the Part They Share</title>
+<description>U.S. patent 5371836, issued December 6, 1994 and assigned to Matsushita Electric Industrial, describes how a controller can teach the path of a workpiece separately from the position and orientation of each robot hand holding it. The inventors are Takashi Mitomi, Takafumi Tetsuya and Katsuyoshi Satoh. In the cooperative example, the operator records points on the actual workpiece to establish a reference, and teaches where each hand sits relative to it. The controller then calculates the hand positions from intermediate workpiece positions.
+
+The distinction matters when the intended path is the same but the place one robot grips the part moves. The document presents several ways to establish the reference but does not report a commercial installation, cycle-time improvement or safety validation.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/matsushita-teaches-two-robots-the-path-of-the-part-they-share-1994-12-06/
+
+Original source: https://patentimages.storage.googleapis.com/6c/3b/c5/3e6a40ac0fc52f/US5371836.pdf
+
+Related on Robot Radio:
+• Related show: The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>249</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/matsushita-teaches-two-robots-the-path-of-the-part-they-share-1994-12-06/</link>
+<guid isPermaLink="false">8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2</guid>
+<pubDate>Sat, 05 Dec 2026 07:20:10 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2.mp3" length="1990573" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

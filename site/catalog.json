@@ -3,6 +3,114 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "matsushita-teaches-two-robots-the-path-of-the-part-they-share-1994-12-06",
+    "lang": "en",
+    "title": "Matsushita Teaches Two Robots the Path of the Part They Share",
+    "description": "U.S. patent 5371836, issued December 6, 1994 and assigned to Matsushita Electric Industrial, describes how a controller can teach the path of a workpiece separately from the position and orientation of each robot hand holding it. The inventors are Takashi Mitomi, Takafumi Tetsuya and Katsuyoshi Satoh. In the cooperative example, the operator records points on the actual workpiece to establish a reference, and teaches where each hand sits relative to it. The controller then calculates the hand positions from intermediate workpiece positions.",
+    "original": "1994-12-06",
+    "published": "1994-12-06",
+    "source": "https://patentimages.storage.googleapis.com/6c/3b/c5/3e6a40ac0fc52f/US5371836.pdf",
+    "paragraphs": [
+      "U.S. patent 5371836, issued December 6, 1994 and assigned to Matsushita Electric Industrial, describes how a controller can teach the path of a workpiece separately from the position and orientation of each robot hand holding it. The inventors are Takashi Mitomi, Takafumi Tetsuya and Katsuyoshi Satoh. In the cooperative example, the operator records points on the actual workpiece to establish a reference, and teaches where each hand sits relative to it. The controller then calculates the hand positions from intermediate workpiece positions.",
+      "The distinction matters when the intended path is the same but the place one robot grips the part moves. The document presents several ways to establish the reference but does not report a commercial installation, cycle-time improvement or safety validation."
+    ],
+    "audio": {
+      "id": "8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "pleora-moves-camera-reception-off-the-main-processor-2026-12-01",
+    "lang": "en",
+    "title": "Pleora Moves Camera Reception Off the Main Processor",
+    "description": "**Machine Senses · December 1, 2026**",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.pleora.com/news-and-events/news/pleora-maximizes-cpu-resources-for-high-bandwidth-imaging-with-the-iport-gev-pcie-frame-grabber/",
+    "paragraphs": [
+      "**Machine Senses · December 1, 2026**",
+      "Pleora Technologies announced availability of its **iPORT GEV-PCIe Frame Grabber** on December 1. The Ottawa company’s receiver moves GigE Vision image acquisition into dedicated hardware. It takes image streams from Ethernet cameras and transfers the data directly to host memory over PCI Express. Image analysis, visualization and recording remain separate: the receiver delivers frames, but does not decide what they show.",
+      "The distinction matters in a factory inspection system where the host computer is already busy looking for defects or keeping a record of what the cameras saw. Pleora product manager Aditya Dabbiru says the point is to leave more processor time for tasks such as analysis and visualization. The announcement lists hardware-managed packet resend and a 1 GB onboard frame buffer. Pleora describes the resulting acquisition delay as low and predictable, but supplies no measurements of CPU savings, inspection cycle time, missed frames or safety outcomes for a working robot or an installed line.",
+      "The board supports GigE Vision 2.2 and earlier versions, compatibility with GenICam cameras, and devices with Ethernet rates of 1, 2.5, 5 or 10 Gb/s. It supports both area-scan and line-scan imaging. Those figures are camera link rates, not rates at which an application can analyze images. Pleora says the receiver is available in a single-channel configuration as a frame-grabber kit, development kit or development bundle; its statement about up to four channels applies to future configurations.",
+      "This is not the same release as Pleora’s November 17 eBUS SDK 7.1 software update, which added support for GigE Vision 3.0, or its September 15 iPORT CL-Deca bridge for existing Camera Link cameras. The December board works with the eBUS software toolkit, but its own stated standard is GigE Vision 2.2. Pleora is announcing a way to move a specific part of an imaging workload, not a claim that an entire inspection system will run faster."
+    ],
+    "audio": {
+      "id": "12fb271b-4398-558a-b929-b87d2301c49b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12fb271b-4398-558a-b929-b87d2301c49b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "av-r-and-intec-robotics-form-a-surface-finishing-automation-group-2026-12-04",
+    "lang": "en",
+    "title": "AV&R and INTEC Robotics Form a Surface-Finishing Automation Group",
+    "description": "Canada’s AV&R and Italy’s INTEC ROBOTICS announced on December 4, 2026 that they are forming a Canadian-based group for robotic surface finishing and inspection, with support from BDG & Partners. AV&R brings finishing, machine vision and robotics software used in areas including aerospace and energy; INTEC brings process and machinery expertise, including finishing automation for orthopedic manufacturing.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://avr-global.com/wp-content/uploads/2026/12/Press-release-AVR-Intec-New-Platform-FINAL-1.pdf",
+    "paragraphs": [
+      "Canada’s AV&R and Italy’s INTEC ROBOTICS announced on December 4, 2026 that they are forming a Canadian-based group for robotic surface finishing and inspection, with support from BDG & Partners. AV&R brings finishing, machine vision and robotics software used in areas including aerospace and energy; INTEC brings process and machinery expertise, including finishing automation for orthopedic manufacturing.",
+      "Co-founder Jean-François Dupont will lead the group and Silvio Vanali will remain CEO of INTEC. The businesses say they will retain separate teams and products while looking for ways to combine capabilities and add other specialists. Their stated footprint of more than 2,600 machines installed or in production across 25 countries describes the existing businesses, not new orders or active deployments attributable to the deal. No price or ownership split was disclosed."
+    ],
+    "audio": {
+      "id": "3292332f-0b47-53ca-98c8-8ea6fb5ba3b2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3292332f-0b47-53ca-98c8-8ea6fb5ba3b2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "yusen-puts-pickle-robots-to-work-unloading-imports-in-long-beach-2023-12-06",
+    "lang": "en",
+    "title": "Yusen Puts Pickle Robots to Work Unloading Imports in Long Beach",
+    "description": "On December 6, 2023, Yusen Logistics and Pickle Robot Company disclosed a partnership to unload imports at Yusen’s Long Beach, California, transloading facility. The companies said the robots had been working alongside Yusen employees since September. The partnership starts with Pickle Unload systems under a robotics-as-a-service arrangement.",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://www.globenewswire.com/news-release/2023/12/06/2791782/0/en/yusen-logistics-partners-with-pickle-robot-to-streamline-container-unloading-enhancing-worker-safety-and-efficiency.html",
+    "paragraphs": [
+      "On December 6, 2023, Yusen Logistics and Pickle Robot Company disclosed a partnership to unload imports at Yusen’s Long Beach, California, transloading facility. The companies said the robots had been working alongside Yusen employees since September. The partnership starts with Pickle Unload systems under a robotics-as-a-service arrangement.",
+      "Yusen operations executive John Rae said the company transloads more than 200,000 ocean freight containers annually. That is a company figure, not the output of the Long Beach robots. Pickle CEO AJ Meyer said a meaningful share of the freight was suitable for the machines, without giving a percentage. The release reports no measured labor savings, injury reduction, prices or units on order."
+    ],
+    "audio": {
+      "id": "93766d55-3ac1-5bd9-865f-47d118c15e04",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93766d55-3ac1-5bd9-865f-47d118c15e04.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "serve-robotics-raises-13-million-to-expand-sidewalk-delivery-2021-12-06",
+    "lang": "en",
+    "title": "Serve Robotics Raises $13 Million to Expand Sidewalk Delivery",
+    "description": "Serve Robotics said on December 6, 2021 that it closed a $13 million expanded seed round for its sidewalk delivery robots. The company named Uber Technologies, Delivery Hero-backed DX Ventures, 7-Eleven’s 7-Ventures, Wavemaker Partners and Wavemaker Labs among participants; returning investors included Neo, Western Technology Investment and Scott Banister. Key goals include increasing the fleet, expanding to new markets and continuing product development.",
+    "original": "2021-12-06",
+    "published": "2021-12-06",
+    "source": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-secures-funding-strategic-investors-uber-delivery",
+    "paragraphs": [
+      "Serve Robotics said on December 6, 2021 that it closed a $13 million expanded seed round for its sidewalk delivery robots. The company named Uber Technologies, Delivery Hero-backed DX Ventures, 7-Eleven’s 7-Ventures, Wavemaker Partners and Wavemaker Labs among participants; returning investors included Neo, Western Technology Investment and Scott Banister. Key goals include increasing the fleet, expanding to new markets and continuing product development.",
+      "Serve started as a robotics division of Postmates and says its robots have made tens of thousands of contactless deliveries in Los Angeles and San Francisco. The announcement does not spell out unit economics, delivery reliability, fleet targets, new-market dates or investors’ individual contributions. For the company and its backers, the test is whether the operational experience of those two cities can support a wider delivery service."
+    ],
+    "audio": {
+      "id": "264ac71c-edbe-5a65-b694-b2a44cf1404c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/264ac71c-edbe-5a65-b694-b2a44cf1404c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "asea-makes-room-for-a-factory-robots-arm-to-swing-1988-12-06",
     "lang": "en",
     "title": "Asea Makes Room for a Factory Robot’s Arm to Swing",
