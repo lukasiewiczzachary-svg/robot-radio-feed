@@ -1838,6 +1838,30 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/4189e06a-6899-55bf-a27f-4a2f5096bff6.mp3",
+     "audio_bytes": 2081479,
+     "audio_sha256": "b569558850ae3ca6c59bb07252241596987932f1e5803019618e5132a41de667",
+     "event_id": "pick-pack-sort-varner-separates-online-orders-from-store-supply-with-a-second-autostore-2023-12-06",
+     "guid": "4189e06a-6899-55bf-a27f-4a2f5096bff6",
+     "locale": "en-us",
+     "source_ids": [
+      "4d2a6abc8ae6554a760edf0a507e24d31ba7c7a5f7eb76c1599c544f52c8a868"
+     ],
+     "source_url": "https://www.swisslog.com/en-gb/about-swisslog/newsroom/news-press-releases-blog-posts/2023/12/varners-new-swisslog-autostore-soon-to-be-fully-operational"
+    },
+    {
+     "audio": "audio/73d4a396-f80d-5cca-a434-1c1e967fee35.mp3",
+     "audio_bytes": 2269561,
+     "audio_sha256": "995e82377c61e294daf19fc428659cb81d35ea26a492fb4dd144ecf95413d9d9",
+     "event_id": "pick-pack-sort-nowaste-chooses-swisslog-for-a-56-000-pallet-warehouse-in-sweden-2024-12-06",
+     "guid": "73d4a396-f80d-5cca-a434-1c1e967fee35",
+     "locale": "en-us",
+     "source_ids": [
+      "9f90e1fb3e9f6572d19b7a4acb10fa7745eccc0bfe96dfca35d95b0b57d657d6"
+     ],
+     "source_url": "https://www.swisslog.com/en-gb/about-swisslog/newsroom/news-press-releases-blog-posts/2024/12/nowaste-logistics-automated-logistics-center"
+    },
+    {
      "audio": "audio/8387f171-539b-5d0d-8c7b-7ccb74324b33.mp3",
      "audio_bytes": 2218779,
      "audio_sha256": "109c4aed2510410da7b80bcefcbdadea5d4aebf8fcc8e3033db1b3891e8b1298",
@@ -3890,6 +3914,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/c4b2b0ee-2074-594a-9a86-9604ea445a7e.mp3",
+     "audio_bytes": 2343331,
+     "audio_sha256": "fd35094300837fabd46ba8131996e45a006f7c565692b6282d6c8bcf761cbf94",
+     "event_id": "the-human-shift-boston-dynamics-makes-its-case-for-changing-warehouse-work-2026-12-04",
+     "guid": "c4b2b0ee-2074-594a-9a86-9604ea445a7e",
+     "locale": "en-us",
+     "source_ids": [
+      "cafeee7460bc202b10e7bc24eecdcb5aba503c89258ce1a2e83d338c42d2e787"
+     ],
+     "source_url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/"
+    },
     {
      "audio": "audio/3c44d376-2b51-581d-8a1d-ae636ad757dd.mp3",
      "audio_bytes": 2179700,
