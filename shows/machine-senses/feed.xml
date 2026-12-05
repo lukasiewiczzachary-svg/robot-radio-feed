@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Compared Conversation Cues</title>
+<description>&lt;p&gt;Prasertsak Tiawongsombat and colleagues compared a proposed robot interpretation of recorded social interactions with the judgments of ten human observers. The researchers used ten recorded sequences containing 7,567 frames and reported approximately 76% on their defined most-attentive-person selection measure and around 75% on their prioritization measure.&lt;/p&gt;&lt;p&gt;The human comparison was itself a judgment under the experiment&amp;#x27;s constraints, not direct verification of a person&amp;#x27;s thoughts or subjective attention. The paper reported mismatches and changes in interpretation; the findings do not establish reliable knowledge of human intentions outside the study.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-a-robot-compared-conversation-cues-2019-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/sensors/sensors-19-05331/article_deploy/sensors-19-05331.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses&quot;&gt;Machine Senses&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-a-robot-compared-conversation-cues-2019-12-03/</link>
+<guid isPermaLink="false">fbf68a63-851f-5dce-a494-31211aa24d5f</guid>
+<pubDate>Sat, 05 Dec 2026 20:08:48 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/fbf68a63-851f-5dce-a494-31211aa24d5f-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3" length="2241349" type="audio/mpeg"/>
+</item>
+<item>
 <title>A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment</title>
 <description><![CDATA[<p>Chanwoo Moon of Kookmin University studied whether vibration readings could distinguish rail and ball-screw misalignment on a one-axis semiconductor wafer robot. The proposed long short-term memory classifier averaged 95.6% diagnostic accuracy in the reported tests.</p>
 <p>The study still missed some rail faults and tested severe deviations, so the result does not establish early warning on factory equipment or performance on robots with several axes. The episode explains why detecting an abnormal reading and identifying the component causing it are separate problems.</p>

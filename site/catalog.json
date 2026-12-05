@@ -6212,7 +6212,11 @@
       "Each partner brings a different part of the project. Brussels mobility consultancy Espaces-Mobilités coordinates the project and the work with authorities. Neolix supplies the autonomous vehicles and technology. The Brussels nonprofit STALEM coordinates local logistics activity and already uses cargo bikes and trailers for deliveries and waste collection. The people organizing the work, the vehicle supplier and the authorities approving the trial are answering different questions.",
       "The cabinet called the historic center a demanding setting because the streets are narrow, pedestrian activity is high and public space is limited. It set out questions about whether the pilot could help avoid some unnecessary trips and reduce congestion, emissions or noise. It also said it would involve residents, businesses and transport professionals. Those are aims and plans, not benefits the announcement measured. The test began with two vans and a defined period, not a decision to introduce the service permanently across Brussels."
     ],
-    "audio": null
+    "audio": {
+      "id": "aaa1b887-df12-57a1-b1f4-58821b4202f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aaa1b887-df12-57a1-b1f4-58821b4202f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml"
+    }
   },
   {
     "show": "robot-training-data",
@@ -7076,7 +7080,11 @@
       "The review with Hyundai covered the integration of the vehicle and automated driving system. The review with Uber covered the company’s planned operation against Uber’s safety guidelines. Motional also says the partners tested elements of the rider experience, including use of the app.",
       "Each review addresses a different part of the case for starting service. The announcement describes preparation for driverless commercial rides, not the start of those rides or a new government approval."
     ],
-    "audio": null
+    "audio": {
+      "id": "42a33399-6157-5435-bcc4-9eca2ba9df29",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/42a33399-6157-5435-bcc4-9eca2ba9df29.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
   },
   {
     "show": "hospital-rounds",
@@ -7743,7 +7751,11 @@
       "That distinction makes the shelf more than an object-recognition exercise. A camera might help identify a phone, but it cannot answer, by itself, why that phone is the one needed. A building record might help settle the question without showing whether the object is physically where the system expects it to be. The companies were proposing one way to bring those two kinds of information together. The shelf example did not establish that the same robot could move between unrelated office jobs or use the records of a different building.",
       "The companies cited Japan’s labor shortages and the challenges of automating spaces with many people. Those were reasons for pursuing the project, not results of it. As of the announcement, it described a signed agreement, a specific scenario and a scheduled exhibition. It did not report a workplace installation, measured performance, a reduction in staffing needs or a demonstration that people could safely share a working space with the robot."
     ],
-    "audio": null
+    "audio": {
+      "id": "be69c6f7-6934-5ef4-b53e-5b1292edbbba",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/be69c6f7-6934-5ef4-b53e-5b1292edbbba.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -8464,7 +8476,11 @@
       "The study also reported separate comparisons using recorded three-dimensional views of the plants. One involved relatively favorable views and another involved views with shadows, uneven angles or obscured parts of the bush. The team compared how well different methods fitted a proposed harvest line to the recorded data. Those comparisons did not count intact or usable buds. During field harvesting, the authors still reported delays in some circumstances and occasional errors in estimating where the buds were.",
       "The paper documents physical harvests in two seasons, not just an image test. It does not show that the change in intact share was caused by the machine getting better, that it would hold on other plots or varieties, or that a farm would produce more tea by switching to the robot."
     ],
-    "audio": null
+    "audio": {
+      "id": "208cd1c9-1001-5317-aef7-73076115fd0a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/208cd1c9-1001-5317-aef7-73076115fd0a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -11088,7 +11104,11 @@
       "The authors compared their model with two simpler approaches. One relied on a set of event rules; the other gave a fixed relative weight to different clues. In the authors’ measure for selecting the person rated most attentive, the proposed approach scored about 76%. The authors separately measured how well it agreed with the ordering of several people. Neither measure established that any person was actually paying attention.",
       "The model still picked a different person from the human reference in some scenes. The paper illustrates one stretch of unwanted switching associated with errors in estimating head direction, and another possible mistake after repeated incorrect indications that someone was speaking. In a separate example, two people at similar distances led the model and human raters to different selections. Those cases show why a visible cue is not the same as a reliable answer about a person."
     ],
-    "audio": null
+    "audio": {
+      "id": "fbf68a63-851f-5dce-a494-31211aa24d5f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

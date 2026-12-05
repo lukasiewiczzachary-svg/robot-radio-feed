@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "title": "When Yaskawa and SoftBank Proposed a Physical AI Partnership",
+    "description": "SoftBank and Yaskawa Electric announced a memorandum of understanding for collaboration on physical AI. They described a jointly developed office-oriented use case, for which a virtual building environment was used in a demonstration, and a planned appearance at the forthcoming International Robot Exhibition.",
+    "date": "2026-12-05T20:08:48.337Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/be69c6f7-6934-5ef4-b53e-5b1292edbbba.mp3",
+    "feed": "/robot-radio-feed/shows/robot-foundation-models/feed.xml",
+    "duration": 273,
+    "guid": "be69c6f7-6934-5ef4-b53e-5b1292edbbba"
+  },
+  {
+    "lang": "en",
+    "show": "autonomous-delivery-vans",
+    "show_name": "Autonomous Delivery Vans",
+    "title": "Brussels Began Testing Autonomous Delivery Vans",
+    "description": "The City of Brussels announced the beginning of its AutoLog pilot with Espaces-Mobilités, Neolix and STALEM. The municipality is investigating whether autonomous electric delivery vehicles could complement existing urban logistics for delivery and waste collection, while examining road safety, public space, congestion and environmental objectives.",
+    "date": "2026-12-05T20:08:48.337Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aaa1b887-df12-57a1-b1f4-58821b4202f5.mp3",
+    "feed": "/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml",
+    "duration": 266,
+    "guid": "aaa1b887-df12-57a1-b1f4-58821b4202f5"
+  },
+  {
+    "lang": "en",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "title": "When a Robot Compared Conversation Cues",
+    "description": "Prasertsak Tiawongsombat and colleagues compared a proposed robot interpretation of recorded social interactions with the judgments of ten human observers. The researchers used ten recorded sequences containing 7,567 frames and reported approximately 76% on their defined most-attentive-person selection measure and around 75% on their prioritization measure.",
+    "date": "2026-12-05T20:08:48.337Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3",
+    "feed": "/robot-radio-feed/shows/machine-senses/feed.xml",
+    "duration": 280,
+    "guid": "fbf68a63-851f-5dce-a494-31211aa24d5f"
+  },
+  {
+    "lang": "en",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "title": "When a Robot Harvested Oolong Tea in Two Seasons",
+    "description": "Ruidong Yu and colleagues reported two field experiments with an oolong tea harvesting robot in Agriculture. Their April 22 trial recorded 242 leaves, including 192 intact and 167 suitable for production. Their September 27 trial recorded 228 leaves, 186 intact and 158 suitable for production. The reported intact rate increased from 79.34% to 81.57%, while the separate usable rate was 86.98% and 84.94% respectively.",
+    "date": "2026-12-05T20:08:48.337Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/208cd1c9-1001-5317-aef7-73076115fd0a.mp3",
+    "feed": "/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+    "duration": 273,
+    "guid": "208cd1c9-1001-5317-aef7-73076115fd0a"
+  },
+  {
+    "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "Three Reviews Before Driverless Rides",
+    "description": "Motional says it completed an independent safety assessment with TÜV SÜD and separate readiness reviews with Hyundai Motor Group and Uber. Its announcement describes the scope of the relationships before planned commercial service; it does not establish that all three reviews were independent assessments.",
+    "date": "2026-12-05T20:08:48.337Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/42a33399-6157-5435-bcc4-9eca2ba9df29.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 289,
+    "guid": "42a33399-6157-5435-bcc4-9eca2ba9df29"
+  },
+  {
+    "lang": "en",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "title": "One Arm, Two Kinds of Control",

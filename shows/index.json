@@ -75,6 +75,18 @@
    "feed": "shows/agricultural-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/208cd1c9-1001-5317-aef7-73076115fd0a.mp3",
+     "audio_bytes": 2180745,
+     "audio_sha256": "e77c3597dab02848722fcfb1cb58ce63f043e3cafc25ab6c3d95aeaf3f908497",
+     "event_id": "agricultural-robotics-when-a-robot-harvested-oolong-tea-in-two-seasons-2024-12-03",
+     "guid": "208cd1c9-1001-5317-aef7-73076115fd0a",
+     "locale": "en-us",
+     "source_ids": [
+      "3677a5f5c4cf3bb5f979e552f2fc4a5b5220bbb2efd87e69637fd79bdfb6b801"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/agriculture/agriculture-14-02213/article_deploy/agriculture-14-02213.pdf"
+    },
+    {
      "audio": "audio/d0e15c06-d7c7-5315-8187-7797cf38ba2b.mp3",
      "audio_bytes": 2384082,
      "audio_sha256": "505efe1959863a43ed9d1d77f5139722d8c40ecec335600924f5b0b522282639",
@@ -349,6 +361,18 @@
   "autonomous-delivery-vans": {
    "feed": "shows/autonomous-delivery-vans/feed.xml",
    "items": [
+    {
+     "audio": "audio/aaa1b887-df12-57a1-b1f4-58821b4202f5.mp3",
+     "audio_bytes": 2130380,
+     "audio_sha256": "53cc81091a3d552bea41d87358351b523115b784ff387114c675f595bd516f84",
+     "event_id": "autonomous-delivery-vans-brussels-began-testing-autonomous-delivery-vans-2026-11-30",
+     "guid": "aaa1b887-df12-57a1-b1f4-58821b4202f5",
+     "locale": "en-us",
+     "source_ids": [
+      "799ea5aa7191db05b12260afe338c3e96226672884b01ef64e6e875ad8adebec"
+     ],
+     "source_url": "https://anais-maes.prezly.com/bruxelles-lance-un-projet-pilote-de-camionnettes-autonomes-pour-la-logistique-urbaine"
+    },
     {
      "audio": "audio/c82618f5-e5bc-5d11-bcfc-b82646cadfb8.mp3",
      "audio_bytes": 2034459,
@@ -1226,6 +1250,18 @@
   "machine-senses": {
    "feed": "shows/machine-senses/feed.xml",
    "items": [
+    {
+     "audio": "audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3",
+     "audio_bytes": 2241349,
+     "audio_sha256": "074bacb84468f94ac1e91ec665cd83e0e0688822511fe6aff2e10ac7e00e5baf",
+     "event_id": "machine-senses-when-a-robot-compared-conversation-cues-2019-12-03",
+     "guid": "fbf68a63-851f-5dce-a494-31211aa24d5f",
+     "locale": "en-us",
+     "source_ids": [
+      "26b819b2626836ae7500300d557cdd3893eadae4460590a041368f1ab7ddeadf"
+     ],
+     "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-19-05331/article_deploy/sensors-19-05331.pdf"
+    },
     {
      "audio": "audio/718ee6dc-485f-5439-90fe-84d12f4e5abe.mp3",
      "audio_bytes": 2527860,
@@ -2690,6 +2726,18 @@
   "robot-foundation-models": {
    "feed": "shows/robot-foundation-models/feed.xml",
    "items": [
+    {
+     "audio": "audio/be69c6f7-6934-5ef4-b53e-5b1292edbbba.mp3",
+     "audio_bytes": 2181789,
+     "audio_sha256": "e2d7c4f038978d8331daa5be2e2b45ceeb13e6a717bbf49bd5e4dbfa1843caf7",
+     "event_id": "robot-foundation-models-when-yaskawa-and-softbank-proposed-a-physical-ai-partnership-2025-12-01",
+     "guid": "be69c6f7-6934-5ef4-b53e-5b1292edbbba",
+     "locale": "en-us",
+     "source_ids": [
+      "53f3bd32302e83c08c18a33e1706cc896c124724ecd7d2000cd521d1cd7fbfbb"
+     ],
+     "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251201_02/"
+    },
     {
      "audio": "audio/cfbc9f9a-f428-a7df-3587-eecc49cb6687.mp3",
      "audio_bytes": 3132856,
@@ -6116,6 +6164,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/42a33399-6157-5435-bcc4-9eca2ba9df29.mp3",
+     "audio_bytes": 2312402,
+     "audio_sha256": "921824ce7684ddb4a47b069f870ea1ee81bc1187771d9bcbe54840d2b1fb931a",
+     "event_id": "the-safety-case-motional-robotaxi-review-scope-2026-11-19",
+     "guid": "42a33399-6157-5435-bcc4-9eca2ba9df29",
+     "locale": "en-us",
+     "source_ids": [
+      "34cf85bba943500a90d0b766e4a83191d126a0d9066a2191b476b55caff297cc"
+     ],
+     "source_url": "https://motional.com/news/put-test-motional-completes-independent-and-partner-safety-reviews-advance-driverless"
+    },
     {
      "audio": "audio/febc18de-2af5-5660-9d23-932d81dba8aa.mp3",
      "audio_bytes": 2212927,
