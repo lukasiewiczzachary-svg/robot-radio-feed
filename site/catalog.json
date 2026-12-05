@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "ossurs-integrated-prosthetic-leg-receives-a-popular-science-award-2012-11-14",
+    "lang": "en",
+    "title": "Össur’s Integrated Prosthetic Leg Receives a Popular Science Award",
+    "description": "Icelandic prosthetics company Össur announced that its Symbionic Leg received a 2012 Popular Science technology award. The product combines a prosthetic knee and ankle in a single system and is intended to support mobility. The company celebrated the recognition as an innovation milestone.",
+    "original": "2012-11-14",
+    "published": "2012-11-14",
+    "source": "https://www.globenewswire.com/news-release/2012/11/14/976717/0/en/symbionic-leg-named-best-of-what-s-new-by-popular-science-magazine.html",
+    "paragraphs": [
+      "Icelandic prosthetics company Össur announced that its Symbionic Leg received a 2012 Popular Science technology award. The product combines a prosthetic knee and ankle in a single system and is intended to support mobility. The company celebrated the recognition as an innovation milestone.",
+      "The award is editorial recognition, not a clinical study. The announcement reports positive user feedback without data that would establish how the product compares with alternatives or its suitability for any individual."
+    ],
+    "audio": {
+      "id": "b9b759f3-d9ee-5cbc-a052-8cf46c79f520",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b9b759f3-d9ee-5cbc-a052-8cf46c79f520.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "three-student-teams-share-the-2011-first-robotics-championship-2011-05-01",

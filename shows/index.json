@@ -6207,6 +6207,18 @@
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
     {
+     "audio": "audio/b9b759f3-d9ee-5cbc-a052-8cf46c79f520.mp3",
+     "audio_bytes": 2340823,
+     "audio_sha256": "53f039967023ddf3513bc8cd0f4ab580452dfc979f5a5d49dc3349e434928145",
+     "event_id": "wearable-assistance-ossurs-integrated-prosthetic-leg-receives-a-popular-science-award-2012-11-14",
+     "guid": "b9b759f3-d9ee-5cbc-a052-8cf46c79f520",
+     "locale": "en-us",
+     "source_ids": [
+      "938a4f3b984e5d702faf1ccb68f76b6bf89dfc86b8f53fd80739ffd81c9163b0"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2012/11/14/976717/0/en/symbionic-leg-named-best-of-what-s-new-by-popular-science-magazine.html"
+    },
+    {
      "audio": "audio/472f31de-24fb-5955-bba8-43fe5e421730.mp3",
      "audio_bytes": 2348764,
      "audio_sha256": "420a49e3dd70d8064d8af8a4ba78c0894727f43e8b7971b56defeb17e20ef22b",
