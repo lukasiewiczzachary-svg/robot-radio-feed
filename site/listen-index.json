@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "RIA Honors Heinz-Dieter Schunk and Scott Deming With 2010 Engelberger Awards",
+    "description": "RIA reported the 2010 Engelberger Awards to Heinz-Dieter Schunk for leadership and Scott W. Deming for application. It cited their commercial and engineering careers, industry service, and Deming’s educational contributions. The association’s award categories recognize distinct achievements.",
+    "date": "2026-12-05T23:50:58.359Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0026e25-14bf-5dbb-a289-1c3839dd2659.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 297,
+    "guid": "a0026e25-14bf-5dbb-a289-1c3839dd2659"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Kinova and Q-Bot Share the 2015 Invention and Entrepreneurship Award",
+    "description": "IFR reported that François Boucher of Kinova and Tom Lipinski of Q-Bot shared the 2015 IERA award, announced May 28. Ten applicants produced three finalists and the six-member judging panel selected two joint winners. The $2,000 cash prize is shared; the recognition does not establish clinical or environmental benefits.",
+    "date": "2026-12-05T23:50:58.359Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ecfecb7e-35a5-53c4-b9c1-2867cff560e7.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 281,
+    "guid": "ecfecb7e-35a5-53c4-b9c1-2867cff560e7"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "RIA Names Gudrun Litzenberger and Esben Østergaard as 2018 Engelberger Honorees",
+    "description": "RIA announced its 2018 Engelberger awards: Gudrun Litzenberger for leadership and Esben Østergaard for technology. The announcement recognizes their distinct contributions to robotics statistics and the robotics industry. The formal ceremony was still ahead.",
+    "date": "2026-12-05T23:50:58.359Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/543c4f63-fdda-520c-95dc-094109959d81.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 284,
+    "guid": "543c4f63-fdda-520c-95dc-094109959d81"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Microsoft Reports Expansion of FIRST Robotics Education Partnership",
+    "description": "Microsoft Research reported that FIRST planned to add Kinect technology to its standard 2012 competition materials. The company described 51,800 participants in the 2011 season and estimated 60,000 would have access in 2012. Scholarship opportunities were available to apply for, not necessarily awarded.",
+    "date": "2026-12-05T23:50:58.359Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9fb15c21-3cec-5e83-9fd8-ef0b839bab4a.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 291,
+    "guid": "9fb15c21-3cec-5e83-9fd8-ef0b839bab4a"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "ABB Robotics Receives the 2016 IERA Invention and Entrepreneurship Award",
+    "description": "The International Federation of Robotics and IEEE Robotics and Automation Society jointly recognized ABB Robotics for YuMi with the 12th IERA Award. Universal Robots and OpiFlex Automation were the other finalists. It is an industry invention and entrepreneurship honor, not a certification or a universal performance finding.",
+    "date": "2026-12-05T23:50:58.359Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05f61d1e-831e-56cf-ae1f-cb228e169eca.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 287,
+    "guid": "05f61d1e-831e-56cf-ae1f-cb228e169eca"
+  },
+  {
+    "lang": "en",
     "show": "mit-robotics-desk",
     "show_name": "MIT Robotics Desk",
     "title": "MIT FIRST Alumni Club Connects Robotics Experience With STEM Outreach",

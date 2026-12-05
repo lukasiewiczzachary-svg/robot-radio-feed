@@ -3285,6 +3285,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/ecfecb7e-35a5-53c4-b9c1-2867cff560e7.mp3",
+     "audio_bytes": 2252007,
+     "audio_sha256": "5ba242e5e1c52f6f881cbd7401c459614cf11297ee80b68223fdbc8d9699db56",
+     "event_id": "robotics-capital-kinova-and-q-bot-share-the-2015-invention-and-entrepreneurship-award-2015-06-26",
+     "guid": "ecfecb7e-35a5-53c4-b9c1-2867cff560e7",
+     "locale": "en-us",
+     "source_ids": [
+      "802fa981f1e4d672f3a9894592c5edddbb38fc79c445313b1b697d83c3d596cc"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/2015-iera-award-joint-winners-announced-in-seattle"
+    },
+    {
+     "audio": "audio/05f61d1e-831e-56cf-ae1f-cb228e169eca.mp3",
+     "audio_bytes": 2298818,
+     "audio_sha256": "c17bc735de83ecf0babd3522ca1b844c4e8f2d83a85bfe21ed264593a45d91da",
+     "event_id": "robotics-capital-abb-robotics-receives-the-2016-iera-invention-and-entrepreneurship-award-2016-06-21",
+     "guid": "05f61d1e-831e-56cf-ae1f-cb228e169eca",
+     "locale": "en-us",
+     "source_ids": [
+      "bd3c24e133c2457d45548b9efc30d3c4c0e287cdc204c941569b76513333a966"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/iera-award-2016"
+    },
+    {
      "audio": "audio/e0a995bb-5f21-5c7a-91d6-0a4f842897c1.mp3",
      "audio_bytes": 2427967,
      "audio_sha256": "eb6b77eceb5a718ba99f4f05186a94fb18085134a97ff4ba06e2f60667135977",
@@ -4982,6 +5006,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/a0026e25-14bf-5dbb-a289-1c3839dd2659.mp3",
+     "audio_bytes": 2380529,
+     "audio_sha256": "35f0c2b24c8d92c4728efcf10c3a14405b764d81de47ab6b6614bf32294bf824",
+     "event_id": "the-human-shift-ria-honors-heinz-dieter-schunk-and-scott-deming-with-2010-engelberger-awards-2010-06-09",
+     "guid": "a0026e25-14bf-5dbb-a289-1c3839dd2659",
+     "locale": "en-us",
+     "source_ids": [
+      "3dc44a76f4ea17e2d9a1f11c4ba63a1d258bba1142382e11e5b5ebc82b4ad06d"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/2010-engelberger-robotics-awards-presented-to-heinz-dieter-schunk-and-scott-w-deming"
+    },
+    {
+     "audio": "audio/543c4f63-fdda-520c-95dc-094109959d81.mp3",
+     "audio_bytes": 2270397,
+     "audio_sha256": "dd578849b9eb198a76f2dc14ad54aa04d13c33e8bc937a070b25634d44d83059",
+     "event_id": "the-human-shift-ria-names-gudrun-litzenberger-and-esben-stergaard-as-2018-engelberger-honorees-2018-05-22",
+     "guid": "543c4f63-fdda-520c-95dc-094109959d81",
+     "locale": "en-us",
+     "source_ids": [
+      "b59887507b9faf235236480ae3b63c489f885edb53434af1c53908a0738f3449"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/ria-to-present-gudrun-litzenberger-and-esben-ostergaard-with-engelberger-robotics-awards"
+    },
+    {
+     "audio": "audio/9fb15c21-3cec-5e83-9fd8-ef0b839bab4a.mp3",
+     "audio_bytes": 2326403,
+     "audio_sha256": "4db2bcb6e33dfd30fe3c963fb6d88fdde5aee720bc1ef272fe75dbbcca79f8a5",
+     "event_id": "the-human-shift-microsoft-reports-expansion-of-first-robotics-education-partnership-2011-10-13",
+     "guid": "9fb15c21-3cec-5e83-9fd8-ef0b839bab4a",
+     "locale": "en-us",
+     "source_ids": [
+      "e5d02720abb25f87d1d60e9c5b41ad65202bca302af9875c126b5dcedc7a8705"
+     ],
+     "source_url": "https://www.microsoft.com/en-us/research/blog/first-adds-kinect-technology-to-robotics-competition-tool-kit/"
+    },
     {
      "audio": "audio/d319b54e-fe2e-5028-a776-d4d3af8f2fee.mp3",
      "audio_bytes": 2284816,
