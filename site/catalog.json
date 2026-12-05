@@ -1,6 +1,71 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-faces-the-precision-challenge-of-installing-a-large-aircraft-panel-2020-12-07",
+    "lang": "en",
+    "title": "A Robot Faces the Precision Challenge of Installing a Large Aircraft Panel",
+    "description": "A December 7, 2020 IEEE Access paper from researchers affiliated with Italy's National Research Council, University of Padova and IT + Robotics compared three approaches to handling and assembling a bulky aircraft sidewall panel. The experiment separately examined visually informed positioning, compliant interaction, and their combination.",
+    "original": "2020-12-07",
+    "published": "2020-12-07",
+    "source": "https://doi.org/10.1109/ACCESS.2020.3043069",
+    "paragraphs": [
+      "A December 7, 2020 IEEE Access paper from researchers affiliated with Italy's National Research Council, University of Padova and IT + Robotics compared three approaches to handling and assembling a bulky aircraft sidewall panel. The experiment separately examined visually informed positioning, compliant interaction, and their combination.",
+      "Recognition of the panel alone did not guarantee successful assembly. The combined approach completed nine of ten assemblies in a further test with varied relative positions. This is evidence for the specific experimental arrangement, not a factory rollout, safety certification or universal success rate."
+    ],
+    "audio": {
+      "id": "9b16882d-8d94-574c-b0dc-4a490490332f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b16882d-8d94-574c-b0dc-4a490490332f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "perseverance-adds-two-samples-of-martian-dust-to-its-rock-collection-2022-12-07",
+    "lang": "en",
+    "title": "Perseverance Adds Two Samples of Martian Dust to Its Rock Collection",
+    "description": "NASA's Perseverance rover collected its first loose Martian surface material on December 2 and 6, 2022. The Jet Propulsion Laboratory reported the milestone on December 7. Alongside 15 earlier rock cores, the mission now had two samples of windblown sand and dust in metal tubes.",
+    "original": "2022-12-07",
+    "published": "2022-12-07",
+    "source": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-gets-the-dirt-on-mars/",
+    "paragraphs": [
+      "NASA's Perseverance rover collected its first loose Martian surface material on December 2 and 6, 2022. The Jet Propulsion Laboratory reported the milestone on December 7. Alongside 15 earlier rock cores, the mission now had two samples of windblown sand and dust in metal tubes.",
+      "Regolith is important to geological research and engineering: tiny particles can affect mechanical components, instruments and future equipment. A different drill bit was used for loose material, developed through Earth-based tests with simulated Martian regolith and the rover replica Optimism. A possible deposit of one sample was planned later in December, not yet completed.",
+      "The milestone is collection, not return to Earth or a laboratory discovery."
+    ],
+    "audio": {
+      "id": "c90757f9-8be3-58e0-9e4b-f36fc1b357aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c90757f9-8be3-58e0-9e4b-f36fc1b357aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "key": "mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07",
+    "lang": "en",
+    "title": "MIT and Autodesk Test Assembly Planning on Thousands of Digital Products",
+    "description": "On December 7, 2022, MIT News described research by MIT CSAIL, Autodesk Research and Texas A&M University into automated assembly planning. The researchers tested a computational method for identifying possible assembly sequences and movements using physically realistic simulations of rigid parts.",
+    "original": "2022-12-07",
+    "published": "2022-12-07",
+    "source": "https://news.mit.edu/2022/automated-way-assemble-thousands-objects-1207",
+    "paragraphs": [
+      "On December 7, 2022, MIT News described research by MIT CSAIL, Autodesk Research and Texas A&M University into automated assembly planning. The researchers tested a computational method for identifying possible assembly sequences and movements using physically realistic simulations of rigid parts.",
+      "MIT reported a dataset of thousands of mechanically valid assemblies, and said the method could find plans for nearly all the tested examples, including assemblies involving rotational movements. It also reported that assemblies with up to 80 parts could be planned in several minutes.",
+      "The research did not assemble thousands of physical products. A physical robot setup and work on deformable assemblies remained future objectives. The potential applications include more flexible manufacturing and eventually disassembly for recycling, but neither was demonstrated as an operational production system."
+    ],
+    "audio": {
+      "id": "12ecb6c3-2bfb-5602-a7f7-fabd046be0ef",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pittsburgh-robotics",
     "show_name": "Pittsburgh Robotics",
     "key": "pittsburghs-robotics-factory-launches-with-three-paths-for-startups-2023-01-18",

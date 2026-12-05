@@ -1034,5 +1034,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/33736af0-d661-51c2-b8c8-cb0cd4489e08-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33736af0-d661-51c2-b8c8-cb0cd4489e08.mp3" length="2176774" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Robot Faces the Precision Challenge of Installing a Large Aircraft Panel</title>
+<description>A December 7, 2020 IEEE Access paper from researchers affiliated with Italy&#x27;s National Research Council, University of Padova and IT + Robotics compared three approaches to handling and assembling a bulky aircraft sidewall panel. The experiment separately examined visually informed positioning, compliant interaction, and their combination.
+
+Recognition of the panel alone did not guarantee successful assembly. The combined approach completed nine of ten assemblies in a further test with varied relative positions. This is evidence for the specific experimental arrangement, not a factory rollout, safety certification or universal success rate.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-faces-the-precision-challenge-of-installing-a-large-aircraft-panel-2020-12-07/
+
+Original source: https://doi.org/10.1109/ACCESS.2020.3043069
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>288</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-faces-the-precision-challenge-of-installing-a-large-aircraft-panel-2020-12-07/</link>
+<guid isPermaLink="false">9b16882d-8d94-574c-b0dc-4a490490332f</guid>
+<pubDate>Sat, 05 Dec 2026 09:25:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/9b16882d-8d94-574c-b0dc-4a490490332f-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b16882d-8d94-574c-b0dc-4a490490332f.mp3" length="2305087" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

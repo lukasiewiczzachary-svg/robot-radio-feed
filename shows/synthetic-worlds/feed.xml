@@ -164,5 +164,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/253f7f35-de9b-5d55-b349-81171bfcd740-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3" length="2408114" type="audio/mpeg"/>
 </item>
+<item>
+<title>MIT and Autodesk Test Assembly Planning on Thousands of Digital Products</title>
+<description>On December 7, 2022, MIT News described research by MIT CSAIL, Autodesk Research and Texas A&amp;M University into automated assembly planning. The researchers tested a computational method for identifying possible assembly sequences and movements using physically realistic simulations of rigid parts.
+
+MIT reported a dataset of thousands of mechanically valid assemblies, and said the method could find plans for nearly all the tested examples, including assemblies involving rotational movements. It also reported that assemblies with up to 80 parts could be planned in several minutes.
+
+The research did not assemble thousands of physical products. A physical robot setup and work on deformable assemblies remained future objectives. The potential applications include more flexible manufacturing and eventually disassembly for recycling, but neither was demonstrated as an operational production system.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07/
+
+Original source: https://news.mit.edu/2022/automated-way-assemble-thousands-objects-1207
+
+Related on Robot Radio:
+• Synthetic Worlds: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds
+• MIT’s Evolution Gym Puts Robot Bodies to the Test: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mits-evolution-gym-puts-robot-bodies-to-the-test-2021-12-07/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>264</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07/</link>
+<guid isPermaLink="false">12ecb6c3-2bfb-5602-a7f7-fabd046be0ef</guid>
+<pubDate>Sat, 05 Dec 2026 09:25:13 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef.mp3" length="2108647" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

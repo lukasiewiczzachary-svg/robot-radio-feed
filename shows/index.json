@@ -1976,6 +1976,18 @@
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
     {
+     "audio": "audio/c90757f9-8be3-58e0-9e4b-f36fc1b357aa.mp3",
+     "audio_bytes": 2292967,
+     "audio_sha256": "93ea742a6ea8927a3541f3260587e18828fce1c02fcc8972c53cb7a4ef36f882",
+     "event_id": "planetary-rovers-perseverance-adds-two-samples-of-martian-dust-to-its-rock-collection-2022-12-07",
+     "guid": "c90757f9-8be3-58e0-9e4b-f36fc1b357aa",
+     "locale": "en-us",
+     "source_ids": [
+      "f80b93399472c37653fe059e0ad7d6212625159eb4b6e3760fd2baccebf79295"
+     ],
+     "source_url": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-gets-the-dirt-on-mars/"
+    },
+    {
      "audio": "audio/d09611b1-65cc-5fb8-870a-81853ecfb216.mp3",
      "audio_bytes": 2670802,
      "audio_sha256": "a4e57dad29427a2eb9c1e9a10316ad4272a5af03002882ebff4958e53d15d3c3",
@@ -3179,6 +3191,18 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef.mp3",
+     "audio_bytes": 2108647,
+     "audio_sha256": "633b1d1be0c1a699b1b26d68bed9f200d0777be3a4d7c8f8bcb458829ac1e9b7",
+     "event_id": "synthetic-worlds-mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07",
+     "guid": "12ecb6c3-2bfb-5602-a7f7-fabd046be0ef",
+     "locale": "en-us",
+     "source_ids": [
+      "08daaf0b8789c5fa2bc88a0d2035eeee3fca79057c5380510bb5c2f9c1dbcce5"
+     ],
+     "source_url": "https://news.mit.edu/2022/automated-way-assemble-thousands-objects-1207"
+    },
+    {
      "audio": "audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3",
      "audio_bytes": 2408114,
      "audio_sha256": "251b670115f1a7d1184d63dd0bb9c2bb934c25ae566b17bda65210938a242f4d",
@@ -3868,6 +3892,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/9b16882d-8d94-574c-b0dc-4a490490332f.mp3",
+     "audio_bytes": 2305087,
+     "audio_sha256": "7f595c1e61eec21cfd003a070cd18bcb5cf133ba74a144616a3c6e200a687036",
+     "event_id": "the-robot-cell-a-robot-faces-the-precision-challenge-of-installing-a-large-aircraft-panel-2020-12-07",
+     "guid": "9b16882d-8d94-574c-b0dc-4a490490332f",
+     "locale": "en-us",
+     "source_ids": [
+      "701eaf580b6dd1f472f941864905426f93bed25c4ab6e6685a3a6d47c4829664"
+     ],
+     "source_url": "https://doi.org/10.1109/ACCESS.2020.3043069"
+    },
     {
      "audio": "audio/33736af0-d661-51c2-b8c8-cb0cd4489e08.mp3",
      "audio_bytes": 2176774,
