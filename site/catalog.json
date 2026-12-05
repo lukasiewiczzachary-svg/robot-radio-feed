@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pittsburgh-robotics",
+    "show_name": "Pittsburgh Robotics",
+    "key": "pittsburghs-robotics-factory-launches-with-three-paths-for-startups-2023-01-18",
+    "lang": "en",
+    "title": "Pittsburgh’s Robotics Factory Launches With Three Paths for Startups",
+    "description": "On January 18, 2023, Innovation Works announced the Robotics Factory, a Pittsburgh-area initiative involving the Pittsburgh Robotics Network and other regional partners. The initiative is one of five projects supported by a regional $63 million Build Back Better Regional Challenge grant. Innovation Works reported that the Economic Development Administration provided $12 million for the Robotics Factory, with additional matching capital planned by Innovation Works.",
+    "original": "2023-01-18",
+    "published": "2023-01-18",
+    "source": "https://www.pghtech.org/news-and-publications/Robotics_Factory",
+    "paragraphs": [
+      "On January 18, 2023, Innovation Works announced the Robotics Factory, a Pittsburgh-area initiative involving the Pittsburgh Robotics Network and other regional partners. The initiative is one of five projects supported by a regional $63 million Build Back Better Regional Challenge grant. Innovation Works reported that the Economic Development Administration provided $12 million for the Robotics Factory, with additional matching capital planned by Innovation Works.",
+      "The three programs are intended to help entrepreneurs identify industry problems, accelerate early robotics companies and connect startups with manufacturing and product-development resources. The planned seven-month accelerator would offer up to six pre-seed companies up to $100,000 each, alongside mentorship and shared facilities. Applications were scheduled to open February 1, 2023.",
+      "The announcement sets out a regional development program, not evidence that a particular startup has been funded, reached production or created jobs. This Pittsburgh-focused edition examines the proposed links between research, entrepreneurs and regional manufacturing."
+    ],
+    "audio": {
+      "id": "76dd5232-43d9-53c4-84ea-c490553d7efa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/76dd5232-43d9-53c4-84ea-c490553d7efa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pittsburgh-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "key": "a-kiwi-picking-robot-tests-grasp-choices-in-crowded-fruit-clusters-2022-12-07",
