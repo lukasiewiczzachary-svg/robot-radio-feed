@@ -1,6 +1,72 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "recovery-machines",
+    "show_name": "Recovery Machines",
+    "key": "a-finger-rehabilitation-robot-tests-individual-joint-movement-2024-12-06",
+    "lang": "en",
+    "title": "A Finger Rehabilitation Robot Tests Individual Joint Movement",
+    "description": "On December 6, 2024, Gazi Akgun, Erkan Kaplanoglu and Gokhan Erdemir published research in Actuators examining a wearable robotic hand-rehabilitation concept. The research goal was to support movement at individual finger joints.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://doi.org/10.3390/act13120500",
+    "paragraphs": [
+      "On December 6, 2024, Gazi Akgun, Erkan Kaplanoglu and Gokhan Erdemir published research in Actuators examining a wearable robotic hand-rehabilitation concept. The research goal was to support movement at individual finger joints.",
+      "The team developed a simulation and conducted experiments with a physical system. The paper describes joint motion and experiments representing different ways a person and a rehabilitation robot might contribute to movement. The authors reported that individual joints could be controlled within the experimental system.",
+      "The study concerns engineering development and validation. It does not establish patient recovery, clinical safety or superiority to established therapy. Its authors' proposed applications need further clinical evaluation; the article is not medical or exercise guidance."
+    ],
+    "audio": {
+      "id": "3c3ba243-7836-554b-962f-8c62ce0a343e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c3ba243-7836-554b-962f-8c62ce0a343e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "a-study-tests-learning-a-robot-arms-compliance-from-demonstrations-2024-12-05",
+    "lang": "en",
+    "title": "A Study Tests Learning a Robot Arm’s Compliance From Demonstrations",
+    "description": "On December 5, 2024, Feifei Zhong, Lingyan Hu and Yingli Chen published research in Mathematics examining how a robot could learn variable compliance from several demonstrations. The researchers tested their approach on a self-designed robotic arm and reported improved trajectory accuracy across four joints relative to selected alternative variable-impedance methods.",
+    "original": "2024-12-05",
+    "published": "2024-12-05",
+    "source": "https://doi.org/10.3390/math12233840",
+    "paragraphs": [
+      "On December 5, 2024, Feifei Zhong, Lingyan Hu and Yingli Chen published research in Mathematics examining how a robot could learn variable compliance from several demonstrations. The researchers tested their approach on a self-designed robotic arm and reported improved trajectory accuracy across four joints relative to selected alternative variable-impedance methods.",
+      "The reported improvements were 57.23%, 3.66%, 5.36% and 20.16%, respectively, for the four joints under the study's comparison. The variation across joints is important: a result measured at one joint is not a uniform performance increase for the entire machine.",
+      "The study investigated adaptability and motion accuracy under experimental conditions. It did not establish certification, injury prevention, or dependable safety across arbitrary human–robot interactions. The authors' proposal is evidence from one research system, not a deployment or a universal safety measure."
+    ],
+    "audio": {
+      "id": "aa3b8a25-9225-560f-8af3-76535334cef7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa3b8a25-9225-560f-8af3-76535334cef7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robotic-or",
+    "show_name": "The Robotic OR",
+    "key": "an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06",
+    "lang": "en",
+    "title": "An Anesthesia Robot Prototype Is Tested on a Medical Manikin",
+    "description": "On December 6, 2021, Xuesong Ma, Bo Pan, Tao Song, Yanwen Sun and Yili Fu published research in Sensors describing an early robotic prototype for anesthesia airway management. The research involves institutions in Harbin, China.",
+    "original": "2021-12-06",
+    "published": "2021-12-06",
+    "source": "https://doi.org/10.3390/s21238144",
+    "paragraphs": [
+      "On December 6, 2021, Xuesong Ma, Bo Pan, Tao Song, Yanwen Sun and Yili Fu published research in Sensors describing an early robotic prototype for anesthesia airway management. The research involves institutions in Harbin, China.",
+      "The authors evaluated the behavior of mechanical components and used a medical manikin in simulated experiments at the Fourth Affiliated Hospital of Harbin Medical University. They reported encouraging results in that controlled setup. The paper presents prototype validation rather than a clinical trial.",
+      "The researchers identified comfort, safety and the possible scope of clinical applications as issues for future investigation. They did not establish patient outcomes, effectiveness in clinical practice, or regulatory clearance. The study is a report on robotics research, not guidance on performing anesthesia or using an airway device."
+    ],
+    "audio": {
+      "id": "14e43764-c563-58b4-9ec1-7cce9c6fe343",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06",

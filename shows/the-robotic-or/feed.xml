@@ -180,5 +180,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/8e38079d-ffaf-58c9-b857-290fa9de46f2-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3" length="2662025" type="audio/mpeg"/>
 </item>
+<item>
+<title>An Anesthesia Robot Prototype Is Tested on a Medical Manikin</title>
+<description>On December 6, 2021, Xuesong Ma, Bo Pan, Tao Song, Yanwen Sun and Yili Fu published research in Sensors describing an early robotic prototype for anesthesia airway management. The research involves institutions in Harbin, China.
+
+The authors evaluated the behavior of mechanical components and used a medical manikin in simulated experiments at the Fourth Affiliated Hospital of Harbin Medical University. They reported encouraging results in that controlled setup. The paper presents prototype validation rather than a clinical trial.
+
+The researchers identified comfort, safety and the possible scope of clinical applications as issues for future investigation. They did not establish patient outcomes, effectiveness in clinical practice, or regulatory clearance. The study is a report on robotics research, not guidance on performing anesthesia or using an airway device.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06/
+
+Original source: https://doi.org/10.3390/s21238144
+
+Related on Robot Radio:
+• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
+• A Review Asks What Surgical Robots Must Prove Beyond Precision: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>301</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06/</link>
+<guid isPermaLink="false">14e43764-c563-58b4-9ec1-7cce9c6fe343</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/14e43764-c563-58b4-9ec1-7cce9c6fe343-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3" length="2404771" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

@@ -121,5 +121,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/24e89697-f26c-5233-a93a-71e659a24c0b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3" length="2576970" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Study Tests Learning a Robot Arm’s Compliance From Demonstrations</title>
+<description>On December 5, 2024, Feifei Zhong, Lingyan Hu and Yingli Chen published research in Mathematics examining how a robot could learn variable compliance from several demonstrations. The researchers tested their approach on a self-designed robotic arm and reported improved trajectory accuracy across four joints relative to selected alternative variable-impedance methods.
+
+The reported improvements were 57.23%, 3.66%, 5.36% and 20.16%, respectively, for the four joints under the study&#x27;s comparison. The variation across joints is important: a result measured at one joint is not a uniform performance increase for the entire machine.
+
+The study investigated adaptability and motion accuracy under experimental conditions. It did not establish certification, injury prevention, or dependable safety across arbitrary human–robot interactions. The authors&#x27; proposal is evidence from one research system, not a deployment or a universal safety measure.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-study-tests-learning-a-robot-arms-compliance-from-demonstrations-2024-12-05/
+
+Original source: https://doi.org/10.3390/math12233840
+
+Related on Robot Radio:
+• Robot Imitation Learning: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-imitation-learning
+• A Wheelchair Robot Arm Learns Two Water-Handling Tasks: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>282</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-study-tests-learning-a-robot-arms-compliance-from-demonstrations-2024-12-05/</link>
+<guid isPermaLink="false">aa3b8a25-9225-560f-8af3-76535334cef7</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/aa3b8a25-9225-560f-8af3-76535334cef7-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa3b8a25-9225-560f-8af3-76535334cef7.mp3" length="2255977" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

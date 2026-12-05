@@ -2151,6 +2151,18 @@
    "feed": "shows/recovery-machines/feed.xml",
    "items": [
     {
+     "audio": "audio/3c3ba243-7836-554b-962f-8c62ce0a343e.mp3",
+     "audio_bytes": 2236751,
+     "audio_sha256": "cfd95cb75ca610373acfae7c3c771ab2acaae26a5760bb56aa062da3a589bb0c",
+     "event_id": "recovery-machines-a-finger-rehabilitation-robot-tests-individual-joint-movement-2024-12-06",
+     "guid": "3c3ba243-7836-554b-962f-8c62ce0a343e",
+     "locale": "en-us",
+     "source_ids": [
+      "99727f11608fd5484b69bda16385c00a9695ae25cd88af81bf5761dbe90d1318"
+     ],
+     "source_url": "https://doi.org/10.3390/act13120500"
+    },
+    {
      "audio": "audio/48919764-5cda-52cb-a91f-ec7a150c86c6.mp3",
      "audio_bytes": 2617303,
      "audio_sha256": "687247fbf142a527b8b300940b7aad7181915752a50031dad77c64ba4a1569dc",
@@ -2450,6 +2462,18 @@
   "robot-imitation-learning": {
    "feed": "shows/robot-imitation-learning/feed.xml",
    "items": [
+    {
+     "audio": "audio/aa3b8a25-9225-560f-8af3-76535334cef7.mp3",
+     "audio_bytes": 2255977,
+     "audio_sha256": "9f295d3787b095be6367ae8bfdf6085709b5c22fde3afc299975d026ad8a34a0",
+     "event_id": "robot-imitation-learning-a-study-tests-learning-a-robot-arms-compliance-from-demonstrations-2024-12-05",
+     "guid": "aa3b8a25-9225-560f-8af3-76535334cef7",
+     "locale": "en-us",
+     "source_ids": [
+      "0261ddab48fa3fdfea64bcb8939d182036014e3ff7854ac566a81389abdcedca"
+     ],
+     "source_url": "https://doi.org/10.3390/math12233840"
+    },
     {
      "audio": "audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3",
      "audio_bytes": 2576970,
@@ -4298,6 +4322,18 @@
   "the-robotic-or": {
    "feed": "shows/the-robotic-or/feed.xml",
    "items": [
+    {
+     "audio": "audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3",
+     "audio_bytes": 2404771,
+     "audio_sha256": "ed6f3fd9290fd09f37f1903c801b3123d709763cee49f587b3812c29f0b1a098",
+     "event_id": "the-robotic-or-an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06",
+     "guid": "14e43764-c563-58b4-9ec1-7cce9c6fe343",
+     "locale": "en-us",
+     "source_ids": [
+      "81976228a220cf35e0abdee60cf66fe9b2de6adde848ac9e53a3154d954dd7cd"
+     ],
+     "source_url": "https://doi.org/10.3390/s21238144"
+    },
     {
      "audio": "audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3",
      "audio_bytes": 2662025,

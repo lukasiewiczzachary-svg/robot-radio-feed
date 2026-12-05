@@ -99,5 +99,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/48919764-5cda-52cb-a91f-ec7a150c86c6-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48919764-5cda-52cb-a91f-ec7a150c86c6.mp3" length="2617303" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Finger Rehabilitation Robot Tests Individual Joint Movement</title>
+<description>On December 6, 2024, Gazi Akgun, Erkan Kaplanoglu and Gokhan Erdemir published research in Actuators examining a wearable robotic hand-rehabilitation concept. The research goal was to support movement at individual finger joints.
+
+The team developed a simulation and conducted experiments with a physical system. The paper describes joint motion and experiments representing different ways a person and a rehabilitation robot might contribute to movement. The authors reported that individual joints could be controlled within the experimental system.
+
+The study concerns engineering development and validation. It does not establish patient recovery, clinical safety or superiority to established therapy. Its authors&#x27; proposed applications need further clinical evaluation; the article is not medical or exercise guidance.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/recovery-machines/en/a-finger-rehabilitation-robot-tests-individual-joint-movement-2024-12-06/
+
+Original source: https://doi.org/10.3390/act13120500
+
+Related on Robot Radio:
+• Recovery Machines: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=recovery-machines
+• A Rehabilitation Research Robot Records More Than Motion: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/recovery-machines/en/a-rehabilitation-research-robot-records-more-than-motion-2022-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/recovery-machines/en/a-finger-rehabilitation-robot-tests-individual-joint-movement-2024-12-06/</link>
+<guid isPermaLink="false">3c3ba243-7836-554b-962f-8c62ce0a343e</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/3c3ba243-7836-554b-962f-8c62ce0a343e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c3ba243-7836-554b-962f-8c62ce0a343e.mp3" length="2236751" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
