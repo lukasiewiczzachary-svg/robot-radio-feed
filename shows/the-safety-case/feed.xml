@@ -286,5 +286,17 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/35637843-bb92-5e13-90db-28b695eec3fb-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3" length="2243647" type="audio/mpeg"/>
 </item>
+<item>
+<title>SafeWorld and NVIDIA Announce a Public Robot Safety Benchmark</title>
+<description>&lt;p&gt;SafeWorld announced a collaboration with NVIDIA and introduced a public robot safety benchmark intended to give developers a shared reference for discussing robot behavior around people. Cofounder and Carnegie Mellon robotics professor Ding Zhao framed the effort around the evidence needed when software changes.&lt;/p&gt;&lt;p&gt;The announcement describes a testing and assessment initiative and prospective expansion. It does not establish independent certification, a new regulatory standard, physical trial results or measured reductions in harm. The distinction between comparative evidence, its relevance to the intended application, and responsibility for decisions remains central to the safety discussion.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/safeworld-and-nvidia-announce-a-public-robot-safety-benchmark-2026-12-01/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.webwire.com/ViewPressRel.asp?aId=364886&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case&quot;&gt;The Safety Case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12/&quot;&gt;Locus Reports CE Certification for Its Vector Warehouse Robot&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>293</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/safeworld-and-nvidia-announce-a-public-robot-safety-benchmark-2026-12-01/</link>
+<guid isPermaLink="false">20f52b08-8f5c-59ec-8baf-b653a7bee660</guid>
+<pubDate>Sat, 05 Dec 2026 16:35:51 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/20f52b08-8f5c-59ec-8baf-b653a7bee660-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20f52b08-8f5c-59ec-8baf-b653a7bee660.mp3" length="2347719" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

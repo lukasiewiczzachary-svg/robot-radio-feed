@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "SafeWorld and NVIDIA Announce a Public Robot Safety Benchmark",
+    "description": "SafeWorld announced a collaboration with NVIDIA and introduced a public robot safety benchmark intended to give developers a shared reference for discussing robot behavior around people. Cofounder and Carnegie Mellon robotics professor Ding Zhao framed the effort around the evidence needed when software changes.",
+    "date": "2026-12-05T16:35:51.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20f52b08-8f5c-59ec-8baf-b653a7bee660.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 293,
+    "guid": "20f52b08-8f5c-59ec-8baf-b653a7bee660"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Miele Plans a €40 Million Investment in Yujin Robot",
+    "description": "Miele says it intends to invest €40 million as part of an equity increase at its existing South Korean robotics partner, Yujin Robot. The two companies began collaborating on a domestic robotic vacuum in 2012 and had marketed the Scout RX1 since 2014. Their jointly developed successor was expected around the turn of the year.",
+    "date": "2026-12-05T16:35:51.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/68307439-b31f-5722-b0be-b501d5e291b5.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 279,
+    "guid": "68307439-b31f-5722-b0be-b501d5e291b5"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Intel Capital Leads a $13 Million Investment in Aldebaran Robotics",

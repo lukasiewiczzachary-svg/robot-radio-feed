@@ -3057,6 +3057,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/68307439-b31f-5722-b0be-b501d5e291b5.mp3",
+     "audio_bytes": 2235706,
+     "audio_sha256": "01b643396464b5bd3cf1a6ac78d27b59c1f26311f3e3e34a200af5b29609cba3",
+     "event_id": "robotics-capital-miele-plans-a-40-million-investment-in-yujin-robot-2017-12-06",
+     "guid": "68307439-b31f-5722-b0be-b501d5e291b5",
+     "locale": "en-us",
+     "source_ids": [
+      "711c1713d19d13070f4a990619b87b7c0cd4521a38e11fb7744b6a0aa06760c4"
+     ],
+     "source_url": "https://www.miele.de/en/m/miele-to-increase-its-stake-in-korean-partner-yujin-robot-4353.htm"
+    },
+    {
      "audio": "audio/02ccf1a4-8860-5c5d-a0d9-56ac71446741.mp3",
      "audio_bytes": 2193074,
      "audio_sha256": "7c2ccdb477e17cf000f04a14df3d6c945f413a3b6e17aaa010d27238e316f833",
@@ -5744,6 +5756,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/20f52b08-8f5c-59ec-8baf-b653a7bee660.mp3",
+     "audio_bytes": 2347719,
+     "audio_sha256": "d7a89df40978678f15450f3b62b50ae979535e73122e9ccb2d16e55ffad6c6d4",
+     "event_id": "the-safety-case-safeworld-and-nvidia-announce-a-public-robot-safety-benchmark-2026-12-01",
+     "guid": "20f52b08-8f5c-59ec-8baf-b653a7bee660",
+     "locale": "en-us",
+     "source_ids": [
+      "baf04849289b02e4bb5dcc335ec9b456aafc25e851fa502b7d86335840b0181b"
+     ],
+     "source_url": "https://www.webwire.com/ViewPressRel.asp?aId=364886"
+    },
     {
      "audio": "audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3",
      "audio_bytes": 2243647,
