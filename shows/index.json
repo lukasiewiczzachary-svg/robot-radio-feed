@@ -3057,6 +3057,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/5a7f38e0-5d0b-5827-9088-b6f05f58650e.mp3",
+     "audio_bytes": 2349809,
+     "audio_sha256": "e324603fe39d5ceedb4041d22b58dea283ca125e94bd35f3cac47985cd70e164",
+     "event_id": "robotics-capital-robocaths-1-7-million-capital-increase-brings-its-2017-funding-to-6-4-million-2017-12-06",
+     "guid": "5a7f38e0-5d0b-5827-9088-b6f05f58650e",
+     "locale": "en-us",
+     "source_ids": [
+      "112f48a840a7d7061e08990d81c58231e5c979ecbec51f0f093ba629ce8d119e"
+     ],
+     "source_url": "https://www.robocath.com/robocath-porte-sa-levee-de-fonds-2017-a-64-me/"
+    },
+    {
      "audio": "audio/68307439-b31f-5722-b0be-b501d5e291b5.mp3",
      "audio_bytes": 2235706,
      "audio_sha256": "01b643396464b5bd3cf1a6ac78d27b59c1f26311f3e3e34a200af5b29609cba3",
@@ -4322,6 +4334,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/ded9c242-2bad-59c9-8d5d-bc56dc9b4870.mp3",
+     "audio_bytes": 2243020,
+     "audio_sha256": "1159006b673c0d5ce997a63a6460450fe6e4c7fc38996a8f33833e778554db75",
+     "event_id": "the-human-shift-michigan-awards-robotics-grants-covering-more-than-2-300-teams-2018-12-06",
+     "guid": "ded9c242-2bad-59c9-8d5d-bc56dc9b4870",
+     "locale": "en-us",
+     "source_ids": [
+      "a18fbe3f912c41fa57ca5854d903e4c28d30008c790107c5e71f2c902a46d10e"
+     ],
+     "source_url": "https://www.michigan.gov/-/media/Project/Websites/mde/2018/12/06/Robotics_Award_Notice.pdf?rev=52782a5d85bd4020bb2e285f74dde644"
+    },
     {
      "audio": "audio/7009394f-66b8-5085-ade1-304e7331ae06.mp3",
      "audio_bytes": 2230482,

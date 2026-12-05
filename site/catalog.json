@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "robocaths-1-7-million-capital-increase-brings-its-2017-funding-to-6-4-million-2017-12-06",
+    "lang": "en",
+    "title": "Robocath’s €1.7 Million Capital Increase Brings Its 2017 Funding to €6.4 Million",
+    "description": "Robocath announced a €1.7 million capital increase, including €1.25 million from Crédit Agricole Innovations et Territoires, a fund managed by Supernova Invest, and €450,000 from Cardio Participation. Following €4.7 million raised in May, the Rouen-based medical robotics company's announced fundraising for the year reached €6.4 million.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://www.robocath.com/robocath-porte-sa-levee-de-fonds-2017-a-64-me/",
+    "paragraphs": [
+      "Robocath announced a €1.7 million capital increase, including €1.25 million from Crédit Agricole Innovations et Territoires, a fund managed by Supernova Invest, and €450,000 from Cardio Participation. Following €4.7 million raised in May, the Rouen-based medical robotics company's announced fundraising for the year reached €6.4 million.",
+      "The company said additional funds would support commercial preparation of its existing platform and research on future products. Planned marketing in 2018 was not a completed launch, regulatory outcome or demonstration of clinical efficacy. The release did not disclose a valuation or resulting ownership percentages."
+    ],
+    "audio": {
+      "id": "5a7f38e0-5d0b-5827-9088-b6f05f58650e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5a7f38e0-5d0b-5827-9088-b6f05f58650e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-awards-robotics-grants-covering-more-than-2-300-teams-2018-12-06",
+    "lang": "en",
+    "title": "Michigan Awards Robotics Grants Covering More Than 2,300 Teams",
+    "description": "The Michigan Department of Education announced Section 99h competitive robotics grants to 506 public and nonpublic districts covering more than 2,300 FIRST Robotics and VEX teams. Deputy Superintendent Venessa Keesler said the awards were intended to support mathematics, science and technology education and participation in events, with longer-term college and career readiness goals.",
+    "original": "2018-12-06",
+    "published": "2018-12-06",
+    "source": "https://www.michigan.gov/-/media/Project/Websites/mde/2018/12/06/Robotics_Award_Notice.pdf?rev=52782a5d85bd4020bb2e285f74dde644",
+    "paragraphs": [
+      "The Michigan Department of Education announced Section 99h competitive robotics grants to 506 public and nonpublic districts covering more than 2,300 FIRST Robotics and VEX teams. Deputy Superintendent Venessa Keesler said the awards were intended to support mathematics, science and technology education and participation in events, with longer-term college and career readiness goals.",
+      "The memorandum outlined official award notifications and December payment arrangements. Its figures describe districts and teams, not individual students, and it supplies no aggregate dollar amount or measured education outcomes."
+    ],
+    "audio": {
+      "id": "ded9c242-2bad-59c9-8d5d-bc56dc9b4870",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ded9c242-2bad-59c9-8d5d-bc56dc9b4870.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "safeworld-and-nvidia-announce-a-public-robot-safety-benchmark-2026-12-01",
