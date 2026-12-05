@@ -1,6 +1,112 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "daniela-rus-shares-the-john-scott-award-for-robotics-research-2024-12-09",
+    "lang": "en",
+    "title": "Daniela Rus Shares the John Scott Award for Robotics Research",
+    "description": "MIT reported on December 9, 2024 that CSAIL director and professor Daniela Rus was named a co-recipient of the 2024 John Scott Award alongside Takeo Kanade of Carnegie Mellon University and Vijay Kumar of the University of Pennsylvania.",
+    "original": "2024-12-09",
+    "published": "2024-12-09",
+    "source": "https://news.mit.edu/2024/daniela-rus-wins-john-scott-award-1209",
+    "paragraphs": [
+      "MIT reported on December 9, 2024 that CSAIL director and professor Daniela Rus was named a co-recipient of the 2024 John Scott Award alongside Takeo Kanade of Carnegie Mellon University and Vijay Kumar of the University of Pennsylvania.",
+      "The recognition concerns long-term robotics research and the breadth of possible robotic forms and capabilities. MIT's account also highlights Rus's emphasis on mentorship and the next generation of researchers.",
+      "This is an award report, not a new robot deployment, product-performance ranking or clinical or safety finding."
+    ],
+    "audio": {
+      "id": "0bc7a395-b229-59ac-aca7-daa16bde0737",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0bc7a395-b229-59ac-aca7-daa16bde0737.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "smc-expands-distribution-for-soft-robotics-grippers-2020-12-08",
+    "lang": "en",
+    "title": "SMC Expands Distribution for Soft Robotics Grippers",
+    "description": "A dated December 8, 2020 SMC Corporation of America release announced a master distributor agreement with Soft Robotics Inc. for strategic global markets. The companies discussed expanding commercial access to soft gripping products in food processing, packaging, consumer goods and logistics, building on previous engineering collaboration.",
+    "original": "2020-12-08",
+    "published": "2020-12-08",
+    "source": "https://cdn.thomasnet.com/ccp/00476533/303805.pdf",
+    "paragraphs": [
+      "A dated December 8, 2020 SMC Corporation of America release announced a master distributor agreement with Soft Robotics Inc. for strategic global markets. The companies discussed expanding commercial access to soft gripping products in food processing, packaging, consumer goods and logistics, building on previous engineering collaboration.",
+      "Yoshiki Takada, Jeff Beck and Mark Chiappetta described the relationship's aims. The announcement concerns distribution, not a new robot launch, a revenue result or independent customer performance/safety evidence."
+    ],
+    "audio": {
+      "id": "7c4e7c79-c428-5436-a5a0-4c280018cef0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7c4e7c79-c428-5436-a5a0-4c280018cef0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "three-companies-make-odenses-2020-robotics-award-shortlist-2020-12-08",
+    "lang": "en",
+    "title": "Three Companies Make Odense’s 2020 Robotics Award Shortlist",
+    "description": "Odense Robotics announced the three finalists for its 2020 Robotics Company of the Year award on December 8: Gibotech, UVD Robots and Mobile Industrial Robots. Members of the regional CEO Network nominated companies based on growth or startup potential, contributions to the Funen robotics cluster and strategic management during the coronavirus crisis.",
+    "original": "2020-12-08",
+    "published": "2020-12-08",
+    "source": "https://www.odenserobotics.dk/finalists-announced-for-robotics-award/",
+    "paragraphs": [
+      "Odense Robotics announced the three finalists for its 2020 Robotics Company of the Year award on December 8: Gibotech, UVD Robots and Mobile Industrial Robots. Members of the regional CEO Network nominated companies based on growth or startup potential, contributions to the Funen robotics cluster and strategic management during the coronavirus crisis.",
+      "Mikkel Christoffersen explained that nominees were selected by peers. The final CEO vote and online ceremony were planned for December 17. The shortlist is not a winner announcement, audited growth ranking or product safety/performance certification."
+    ],
+    "audio": {
+      "id": "94b96a0b-1737-59b4-a0c5-8ffec092785a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/94b96a0b-1737-59b4-a0c5-8ffec092785a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-modular-robot-arm-gets-shorter-in-a-dexterity-design-study-2023-12-08",
+    "lang": "en",
+    "title": "A Modular Robot Arm Gets Shorter in a Dexterity Design Study",
+    "description": "Xianhua Li and colleagues published a design study of a six-degree-of-freedom modular manipulator in Machines on December 8, 2023. The researchers compared arm dimensions using mathematical models and computational experiments focused on selected dexterity measures.",
+    "original": "2023-12-08",
+    "published": "2023-12-08",
+    "source": "https://doi.org/10.3390/machines11121074",
+    "paragraphs": [
+      "Xianhua Li and colleagues published a design study of a six-degree-of-freedom modular manipulator in Machines on December 8, 2023. The researchers compared arm dimensions using mathematical models and computational experiments focused on selected dexterity measures.",
+      "They reported improved measures with a slightly reduced overall arm length. The result applies to the studied configuration and design indices; it is not a demonstration of production capacity, reliability or operating safety. Further dynamic research was identified as a next step."
+    ],
+    "audio": {
+      "id": "69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "robot-grinding-study-compares-surface-finish-on-irregular-castings-2023-12-08",
+    "lang": "en",
+    "title": "Robot Grinding Study Compares Surface Finish on Irregular Castings",
+    "description": "Minghui Meng and colleagues at Chongqing University of Science and Technology published a study on December 8, 2023 in Machines investigating robot-assisted grinding of irregular castings. Differences between casting surfaces and their digital models can cause uneven finishing; the study examined physical interaction information in comparison with conventional teaching-based grinding.",
+    "original": "2023-12-08",
+    "published": "2023-12-08",
+    "source": "https://doi.org/10.3390/machines11121075",
+    "paragraphs": [
+      "Minghui Meng and colleagues at Chongqing University of Science and Technology published a study on December 8, 2023 in Machines investigating robot-assisted grinding of irregular castings. Differences between casting surfaces and their digital models can cause uneven finishing; the study examined physical interaction information in comparison with conventional teaching-based grinding.",
+      "The authors reported improved force consistency and smoother, more uniform surfaces in their experiments. These are results for the specific test arrangement, not a factory-wide productivity, reliability or safety assessment."
+    ],
+    "audio": {
+      "id": "05b2e4cd-f2da-536c-948b-ae6f2afab0c4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05b2e4cd-f2da-536c-948b-ae6f2afab0c4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "canada-awards-the-initial-requirements-contract-for-canadarm3-2020-12-08",

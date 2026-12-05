@@ -2469,6 +2469,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/7c4e7c79-c428-5436-a5a0-4c280018cef0.mp3",
+     "audio_bytes": 2134769,
+     "audio_sha256": "b53aa41ad98670a72daf20c146d6621a6feb06e2c6c1fdcb30b61935fcd1b99a",
+     "event_id": "robot-grippers-smc-expands-distribution-for-soft-robotics-grippers-2020-12-08",
+     "guid": "7c4e7c79-c428-5436-a5a0-4c280018cef0",
+     "locale": "en-us",
+     "source_ids": [
+      "68718672c1c13c57b44a532fa7c11ba37953406950c324c8dd69e12b642a705b"
+     ],
+     "source_url": "https://cdn.thomasnet.com/ccp/00476533/303805.pdf"
+    },
+    {
      "audio": "audio/b40853b7-a6cc-58fc-a6db-daa7a1950bf2.mp3",
      "audio_bytes": 2204986,
      "audio_sha256": "04ee1aa4a0f84927b123c43d6f981594b3be09a241cc8a2f97d7291b4e7fd2d1",
@@ -2768,6 +2780,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/94b96a0b-1737-59b4-a0c5-8ffec092785a.mp3",
+     "audio_bytes": 2091510,
+     "audio_sha256": "a48b8ddd4aaccde4e793498050630beb503a3cc0a8ae3d7be546bd572b1d6181",
+     "event_id": "robotics-capital-three-companies-make-odenses-2020-robotics-award-shortlist-2020-12-08",
+     "guid": "94b96a0b-1737-59b4-a0c5-8ffec092785a",
+     "locale": "en-us",
+     "source_ids": [
+      "1682eddf52d81159c82eb4ea690e30291fdbceba9ee96b6254fbf72fba28f2d5"
+     ],
+     "source_url": "https://www.odenserobotics.dk/finalists-announced-for-robotics-award/"
+    },
     {
      "audio": "audio/44ff561b-78fa-5a07-9f9c-fe416084e963.mp3",
      "audio_bytes": 2311148,
@@ -3579,6 +3603,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/0bc7a395-b229-59ac-aca7-daa16bde0737.mp3",
+     "audio_bytes": 2209375,
+     "audio_sha256": "b4094eaf73ca2621ffa95ab760e7cc327882ec00c8387444373b20a876d0a281",
+     "event_id": "the-human-shift-daniela-rus-shares-the-john-scott-award-for-robotics-research-2024-12-09",
+     "guid": "0bc7a395-b229-59ac-aca7-daa16bde0737",
+     "locale": "en-us",
+     "source_ids": [
+      "20e9f5d2f9d13e12ad825ff3fb146c6a9d93510a54fe4cdb1441ae4b7630ba7a"
+     ],
+     "source_url": "https://news.mit.edu/2024/daniela-rus-wins-john-scott-award-1209"
+    },
+    {
      "audio": "audio/79c8407b-526f-5c4b-8603-0b24d2f82232.mp3",
      "audio_bytes": 2147308,
      "audio_sha256": "10049671c662362eb7e9fb51a8442c87823ae302f9c9f0845cff9b15a2cbe620",
@@ -3803,6 +3839,18 @@
    "feed": "shows/the-manipulation-lab/feed.xml",
    "items": [
     {
+     "audio": "audio/69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1.mp3",
+     "audio_bytes": 2131843,
+     "audio_sha256": "044a41649c656c263c6967e735a7c63b7097565f7a46a9b849f8879dd1db4e1c",
+     "event_id": "the-manipulation-lab-a-modular-robot-arm-gets-shorter-in-a-dexterity-design-study-2023-12-08",
+     "guid": "69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1",
+     "locale": "en-us",
+     "source_ids": [
+      "fa4783a8fc4b5896f23337392ef05197b42541be40ee97807bb971e96a817d7c"
+     ],
+     "source_url": "https://doi.org/10.3390/machines11121074"
+    },
+    {
      "audio": "audio/f0e9eb7b-e664-5175-b5dd-0f67e74405bc.mp3",
      "audio_bytes": 2475406,
      "audio_sha256": "71706625b2a051b172e0828e3c775b9fb3e091fa4e30bcf7dc1f9c87c3402599",
@@ -4000,6 +4048,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/05b2e4cd-f2da-536c-948b-ae6f2afab0c4.mp3",
+     "audio_bytes": 2147099,
+     "audio_sha256": "83c94fd28e5fb3dc2ae04d0972dfd6f6ec48720931145b7e793f68c977f65615",
+     "event_id": "the-robot-cell-robot-grinding-study-compares-surface-finish-on-irregular-castings-2023-12-08",
+     "guid": "05b2e4cd-f2da-536c-948b-ae6f2afab0c4",
+     "locale": "en-us",
+     "source_ids": [
+      "74d9374b299a89fe917689548f5f741bdb358b99e36e8e2a5c96036b2b98ba55"
+     ],
+     "source_url": "https://doi.org/10.3390/machines11121075"
+    },
     {
      "audio": "audio/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94.mp3",
      "audio_bytes": 2207285,

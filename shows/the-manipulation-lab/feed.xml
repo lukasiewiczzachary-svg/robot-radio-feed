@@ -356,5 +356,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/f0e9eb7b-e664-5175-b5dd-0f67e74405bc-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f0e9eb7b-e664-5175-b5dd-0f67e74405bc.mp3" length="2475406" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Modular Robot Arm Gets Shorter in a Dexterity Design Study</title>
+<description>Xianhua Li and colleagues published a design study of a six-degree-of-freedom modular manipulator in Machines on December 8, 2023. The researchers compared arm dimensions using mathematical models and computational experiments focused on selected dexterity measures.
+
+They reported improved measures with a slightly reduced overall arm length. The result applies to the studied configuration and design indices; it is not a demonstration of production capacity, reliability or operating safety. Further dynamic research was identified as a next step.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-modular-robot-arm-gets-shorter-in-a-dexterity-design-study-2023-12-08/
+
+Original source: https://doi.org/10.3390/machines11121074
+
+Related on Robot Radio:
+• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
+• ARIA’s Robot Dexterity Thesis Puts Hardware Back at the Center: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/arias-robot-dexterity-thesis-puts-hardware-back-at-the-center-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>266</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-modular-robot-arm-gets-shorter-in-a-dexterity-design-study-2023-12-08/</link>
+<guid isPermaLink="false">69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1</guid>
+<pubDate>Sat, 05 Dec 2026 10:18:37 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69dc5dd0-e9c1-5dc4-8ccd-7f02c7f71af1.mp3" length="2131843" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

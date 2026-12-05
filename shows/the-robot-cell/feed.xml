@@ -1120,5 +1120,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c0f7ec8c-bfad-5a6e-b49f-a7f276b8fe94.mp3" length="2207285" type="audio/mpeg"/>
 </item>
+<item>
+<title>Robot Grinding Study Compares Surface Finish on Irregular Castings</title>
+<description>Minghui Meng and colleagues at Chongqing University of Science and Technology published a study on December 8, 2023 in Machines investigating robot-assisted grinding of irregular castings. Differences between casting surfaces and their digital models can cause uneven finishing; the study examined physical interaction information in comparison with conventional teaching-based grinding.
+
+The authors reported improved force consistency and smoother, more uniform surfaces in their experiments. These are results for the specific test arrangement, not a factory-wide productivity, reliability or safety assessment.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/robot-grinding-study-compares-surface-finish-on-irregular-castings-2023-12-08/
+
+Original source: https://doi.org/10.3390/machines11121075
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• A Robot-Made Grinding Wheel Leaves a Smoother Finish: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-robot-made-grinding-wheel-leaves-a-smoother-finish-2024-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/robot-grinding-study-compares-surface-finish-on-irregular-castings-2023-12-08/</link>
+<guid isPermaLink="false">05b2e4cd-f2da-536c-948b-ae6f2afab0c4</guid>
+<pubDate>Sat, 05 Dec 2026 10:18:37 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/05b2e4cd-f2da-536c-948b-ae6f2afab0c4-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05b2e4cd-f2da-536c-948b-ae6f2afab0c4.mp3" length="2147099" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
