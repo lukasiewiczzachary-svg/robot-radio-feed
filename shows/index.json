@@ -1838,6 +1838,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/4964c8cb-8fa5-5969-95c8-b0ade023fade.mp3",
+     "audio_bytes": 2150234,
+     "audio_sha256": "d76a96239b69c150af077ed2177f64e66a34f32bc25246fba003c43816dfbd78",
+     "event_id": "pick-pack-sort-exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12",
+     "guid": "4964c8cb-8fa5-5969-95c8-b0ade023fade",
+     "locale": "en-us",
+     "source_ids": [
+      "1c0f3bff802b8c49737a736105aa217f4ea834bb5900ba5505cee660120b04e2"
+     ],
+     "source_url": "https://www.exotec.com/news/exotec-warehouse-robots-surpass-one-million-container-presentations-daily-maintaining-99-uptime-globally/"
+    },
+    {
      "audio": "audio/36767b01-7710-5058-b3a9-8bd3678b8032.mp3",
      "audio_bytes": 2302162,
      "audio_sha256": "e7799297fb66721a17c9278bee2ca073ca0aaeccc62453f58c0c8521c3fcfafc",
@@ -2841,6 +2853,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/129d4707-4313-55f3-8a49-abbd526f0d28.mp3",
+     "audio_bytes": 2252425,
+     "audio_sha256": "ea4ccf94a2bad384394c1424e7a04fce9d6327509ae0e085c1b64d238ce69d59",
+     "event_id": "robotics-capital-symbotic-completes-its-ohmnilabs-acquisition-2024-12-12",
+     "guid": "129d4707-4313-55f3-8a49-abbd526f0d28",
+     "locale": "en-us",
+     "source_ids": [
+      "160e0b93835c703d36510c5c60482736867060ab40e1c585ec1a40fa9b99150d"
+     ],
+     "source_url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-announces-acquisition-ohmnilabs"
+    },
+    {
+     "audio": "audio/b0f1222e-9b4a-5e65-a5c6-07d86f1447f7.mp3",
+     "audio_bytes": 2228810,
+     "audio_sha256": "1b13a1df5d8ea561bc303af983611a2cfc449de64b50f80fe6dab5de4c6c6994",
+     "event_id": "robotics-capital-gmex-closes-its-initial-30-investment-in-mediameta-2026-10-14",
+     "guid": "b0f1222e-9b4a-5e65-a5c6-07d86f1447f7",
+     "locale": "en-us",
+     "source_ids": [
+      "a3714509f83ee025077145b481872980e3349fcc25d71046415b89fe06d78ee2"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1928581/000149315226047148/ex99-1.htm"
+    },
+    {
      "audio": "audio/8daa15dc-1ae7-5c7d-bdf5-64449cee1353.mp3",
      "audio_bytes": 2404771,
      "audio_sha256": "d565e72b39a9b38ab4bd89a8f2f50e4309462ed12f8ca66681987745dfb6c7ba",
@@ -3182,6 +3218,18 @@
   "sidewalk-dispatch": {
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
+    {
+     "audio": "audio/8a76cf11-d832-58df-b49a-240bf352f383.mp3",
+     "audio_bytes": 2142710,
+     "audio_sha256": "acc2355d9f180dd4650342356d3d6af6af7ffc8e84d5923aac1a25b69606ba05",
+     "event_id": "sidewalk-dispatch-serve-reports-reaching-its-2-000-robot-delivery-fleet-goal-2025-12-12",
+     "guid": "8a76cf11-d832-58df-b49a-240bf352f383",
+     "locale": "en-us",
+     "source_ids": [
+      "3b3b0490cc626be9d70d7bc27ad669110f56264fb2647ae9d1974b335cbcd4f2"
+     ],
+     "source_url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-builds-2000-autonomous-delivery-robots-creating"
+    },
     {
      "audio": "audio/a2126c6a-bf61-5411-98d3-8a472edc51c3.mp3",
      "audio_bytes": 2298609,

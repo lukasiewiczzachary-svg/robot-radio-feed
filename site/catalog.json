@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "symbotic-completes-its-ohmnilabs-acquisition-2024-12-12",
+    "lang": "en",
+    "title": "Symbotic Completes Its OhmniLabs Acquisition",
+    "description": "On December 12, 2024, Symbotic announced that it had completed the acquisition of OhmniLabs, a Silicon Valley healthcare robotics company founded in 2015. The release’s legal wording specifies acquisition of substantially all OhmniLabs assets.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-announces-acquisition-ohmnilabs",
+    "paragraphs": [
+      "On December 12, 2024, Symbotic announced that it had completed the acquisition of OhmniLabs, a Silicon Valley healthcare robotics company founded in 2015. The release’s legal wording specifies acquisition of substantially all OhmniLabs assets.",
+      "Symbotic described an intention to combine its supply-chain automation expertise with OhmniLabs’ robotics team and healthcare experience. The announcement does not state a purchase price, a new combined product, realized revenue, or measured clinical outcomes."
+    ],
+    "audio": {
+      "id": "129d4707-4313-55f3-8a49-abbd526f0d28",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/129d4707-4313-55f3-8a49-abbd526f0d28.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12",
+    "lang": "en",
+    "title": "Exotec Reports One Million Warehouse Container Presentations Per Day",
+    "description": "On December 12, 2024, Exotec reported that its global Skypod fleet was completing more than one million container presentations daily, with 99% global uptime in its announcement headline. A presentation is a robot retrieving a container and bringing it to a workstation; it is not a single completed order.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://www.exotec.com/news/exotec-warehouse-robots-surpass-one-million-container-presentations-daily-maintaining-99-uptime-globally/",
+    "paragraphs": [
+      "On December 12, 2024, Exotec reported that its global Skypod fleet was completing more than one million container presentations daily, with 99% global uptime in its announcement headline. A presentation is a robot retrieving a container and bringing it to a workstation; it is not a single completed order.",
+      "Exotec reported more than 135 customer sites and a workforce of 1,300. The figures are company-reported aggregate metrics, not independent audits or a guarantee of the same uptime and throughput at an individual warehouse."
+    ],
+    "audio": {
+      "id": "4964c8cb-8fa5-5969-95c8-b0ade023fade",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4964c8cb-8fa5-5969-95c8-b0ade023fade.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "serve-reports-reaching-its-2-000-robot-delivery-fleet-goal-2025-12-12",
+    "lang": "en",
+    "title": "Serve Reports Reaching Its 2,000-Robot Delivery Fleet Goal",
+    "description": "On December 12, 2025, Serve Robotics announced that it had reached its goal of deploying more than 2,000 sidewalk delivery robots during 2025, reporting twentyfold fleet growth since the start of the year. The company identified seven metropolitan markets and 110 high-density neighborhoods launched during the year.",
+    "original": "2025-12-12",
+    "published": "2025-12-12",
+    "source": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-builds-2000-autonomous-delivery-robots-creating",
+    "paragraphs": [
+      "On December 12, 2025, Serve Robotics announced that it had reached its goal of deploying more than 2,000 sidewalk delivery robots during 2025, reporting twentyfold fleet growth since the start of the year. The company identified seven metropolitan markets and 110 high-density neighborhoods launched during the year.",
+      "Serve reported a 99.8% delivery completion rate and described plans for additional markets. These are issuer-reported results and plans, not independent safety measurements, proof of profitable unit economics, or a count of simultaneously active robots."
+    ],
+    "audio": {
+      "id": "8a76cf11-d832-58df-b49a-240bf352f383",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a76cf11-d832-58df-b49a-240bf352f383.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "gmex-closes-its-initial-30-investment-in-mediameta-2026-10-14",
+    "lang": "en",
+    "title": "GMEX Closes Its Initial 30% Investment in MediaMeta",
+    "description": "On October 14, 2026, GMEX Robotics announced completion of an initial 30% fully diluted equity investment in Alpha Meta AI Pte. Ltd., operating through MediaMeta.ai and related businesses. GMEX said it retained an option to increase its stake and had obtained exclusive access to MediaMeta’s technology.",
+    "original": "2026-10-14",
+    "published": "2026-10-14",
+    "source": "https://www.sec.gov/Archives/edgar/data/1928581/000149315226047148/ex99-1.htm",
+    "paragraphs": [
+      "On October 14, 2026, GMEX Robotics announced completion of an initial 30% fully diluted equity investment in Alpha Meta AI Pte. Ltd., operating through MediaMeta.ai and related businesses. GMEX said it retained an option to increase its stake and had obtained exclusive access to MediaMeta’s technology.",
+      "The issuer reported a revised consideration mix of 15% cash and 85% equity, with a 24-month share lockup. MediaMeta’s robotics-related capabilities remained in development. The transaction establishes a minority investment and intended collaboration, not a commercial robot rollout or realized operational results."
+    ],
+    "audio": {
+      "id": "b0f1222e-9b4a-5e65-a5c6-07d86f1447f7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b0f1222e-9b4a-5e65-a5c6-07d86f1447f7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "azores-researchers-test-a-classroom-robotics-learning-assessment-2024-12-11",
@@ -10514,7 +10598,7 @@
     "key": "lining-up-a-piece-of-cloth-before-sewing-1970-09-29",
     "lang": "en",
     "title": "Lining Up a Piece of Cloth Before Sewing",
-    "description": "A patent-grounded Robot Radio segment on apparatus and methods for automatically registering limp fabric workpieces before a combining or sewing operation, using pulsating air jets and vibrating reed elements along with suction-holding movable heads, as disclosed in United States Patent 3531107, issued September twenty nine, nineteen seventy.",
+    "description": "On September 29, 1970, Herman Rovin and Fred J. Schiffmacher received US Patent 3531107, assigned to Ivanhoe Research Corporation, for positioning and combining fabric workpieces ahead of joining operations. The invention addresses a familiar problem in apparel manufacturing: a loose piece of cloth can wrinkle, shift, or distort before sewing. The design aims to establish a known alignment before transferring the pieces onward. A patent describes a proposed mechanism, not measured production throughput or evidence of widespread deployment.",
     "original": "1970-09-29",
     "published": "1970-09-29",
     "source": "https://patentimages.storage.googleapis.com/25/91/a8/b3b1ead6645eda/US3531107.pdf",
@@ -11023,7 +11107,7 @@
     "key": "feeding-a-book-one-fold-at-a-time-1970-08-04",
     "lang": "en",
     "title": "Feeding a Book One Fold at a Time",
-    "description": "Archival Robot Radio segment dated August 4, 1970, covering US Patent 3522943, Kermit E. Swanson's signature feeder for a bookbinding gathering machine, assigned to R. R. Donnelley & Sons Company.",
+    "description": "On August 4, 1970, the United States Patent Office granted US Patent 3522943 to Kermit E. Swanson, assigned to R. R. Donnelley & Sons Company. The patent describes a way to replenish a bookbinding gathering machine with folded printed sections, called signatures, as those sections are consumed. This episode examines the practical relationship between handling paper and assembling books: a steady supply of correctly ordered sections matters as much as the binding operation itself. The patent states a design objective, not results from a measured book-production line.",
     "original": "1970-08-04",
     "published": "1970-08-04",
     "source": "https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf",
@@ -11054,7 +11138,7 @@
     "key": "when-the-label-meets-the-bottle-1970-07-28",
     "lang": "en",
     "title": "When the Label Meets the Bottle",
-    "description": "A 1970 patent proposes a bottle-labeling machine whose applicators pivot as they travel, changing the way each label makes contact with a moving bottle.",
+    "description": "On July 28, 1970, US Patent 3522134 was granted to George W. Von Hofe and John F. Spano, assigned to New Jersey Machine Corporation. The high-speed labeling machine proposed a way to coordinate labeling equipment with articles traveling through a production line. This episode considers why making the label and bottle meet consistently is a different challenge from simply moving a container on a conveyor. The grant describes an industrial design, not an observed improvement in packaging speed or quality at a specific factory.",
     "original": "1970-07-28",
     "published": "1970-07-28",
     "source": "https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf",
@@ -11289,7 +11373,7 @@
     "key": "crate-bottle-pallet-transfer-1970-06-30",
     "lang": "en",
     "title": "A Machine for Bottles and Crates",
-    "description": "A 1970 patent for a pallet loading and unloading machine that uses simultaneous dual transfer hands to load and unload bottles and crates with no empty return trips.",
+    "description": "On June 30, 1970, Winfried Hahn was granted US Patent 3517831, assigned to Holstein und Kappert Maschinenfabrik Phönix. The proposed machine handles two different classes of goods in beverage packaging: bottles and their crates. The design addresses pallet loading and unloading, and the need to coordinate movement of filled or empty containers with other equipment in a bottling operation. The patent proposes a more efficient use of machinery but does not supply measured productivity, reliability or safety outcomes from a running plant.",
     "original": "1970-06-30",
     "published": "1970-06-30",
     "source": "https://patentimages.storage.googleapis.com/76/40/ba/77c466798f3c6c/US3517831.pdf",
@@ -11539,7 +11623,7 @@
     "key": "keeping-newspapers-on-course-1970-05-12",
     "lang": "en",
     "title": "Keeping Newspapers on Course",
-    "description": "A May 1970 design lets a press operator steer a moving stream of folded newspapers by shifting the delivery roller sideways while the conveyor entrance stays fixed.",
+    "description": "On May 12, 1970, Ernest F. Urban received US Patent 3511361 for an apparatus intended to correct drift in a stream of folded newspapers between a press and downstream handling equipment. The patent describes a newspaper production problem: newspapers vary in thickness and weight, and misalignment can interrupt the handling process. The episode examines the role of an operator in maintaining a consistent flow of material through the publishing plant. The proposed machine is a patent disclosure, not a measured reduction in downtime.",
     "original": "1970-05-12",
     "published": "1970-05-12",
     "source": "https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf",

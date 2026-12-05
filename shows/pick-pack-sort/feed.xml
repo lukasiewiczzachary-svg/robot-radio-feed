@@ -171,24 +171,7 @@ Original source: https://patentimages.storage.googleapis.com/d7/5c/db/c4d38c0a13
 </item>
 <item>
 <title>Feeding a Book One Fold at a Time</title>
-<description>A patent issued August 4, 1970 describes replenishing a book gatherer with an overlapping stream of folded bundles, instead of turning its small working box into a large storage stack.
-
-Today's patent comes from the bindery floor. Its subject is not how to stitch a book, but how to keep the right bundles of folded pages coming to the machine that gathers them. The patent calls each of those bundles a signature.
-
-Before describing the apparatus, it helps to say what a signature means in this setting. A signature, in bookbinding, is not a handwritten name. It is a single folded printed sheet that forms one section of a book, holding several pages at once before the sections are gathered together into a complete volume. A gathering machine assembles a book by moving a long conveyor past a row of supply boxes, one box for each signature, drawing one signature from the bottom of each box in turn so that every station on the conveyor ends up holding one complete set.
-
-The patent explains that gathering machines of this kind must be filled by hand. Helpers take packs of signatures from larger stacks stored on pallets behind the machine and place them into the supply boxes, winding the sheets to separate them, jogging their edges into alignment, and checking index marks printed along the folded edges to be sure each box receives the correct signature. The patent states that large catalogs and metropolitan telephone directories can require anywhere from ninety to one hundred thirty signatures, and that machines built for this kind of work have needed roughly one unskilled helper for every four or five supply boxes.
-
-The apparatus described in the patent begins with a tall reserve stack of signatures, set well above the first conveyor, held in place by a pair of guide plates that keep the trailing edges of the sheets aligned. The patent describes this stack as being several times higher than the supply that the gathering machine's own box could ever hold directly, which is the point of placing it there in the first place.
-
-From that reserve stack, the signatures move onto the first endless conveyor, which is inclined upward in the direction of travel. As the sheets pass beneath a set of metering rollers positioned above the belt, they are released from vertical alignment and allowed to slide forward and down, forming what the patent calls a shingled stream, with the leading edges of the signatures uppermost and their folded edges visible for inspection as they travel.
-
-The patent is specific that the height of this stack, and the depth of the shingled stream it produces, is not interchangeable from one paper stock to the next. Signatures made of relatively heavy coated stock, the patent states, form a shallower stream that occupies a smaller angle against the first conveyor, and for this stock the metering rollers are set close to the belt surface. Signatures made of thinner, uncoated stock, of the kind used for telephone directories, require a stream that stands much more nearly upright and deep against the belt, and for this stock the patent describes raising the metering rollers correspondingly higher, in part to reduce damage to the individual sheets as they pass beneath them.
-
-The shingled stream leaves the first conveyor at its discharge end and is received by a second endless conveyor, whose receiving end overlaps the first so that the stream of signatures is carried onward without disruption. This second conveyor is inclined downward and terminates at the rear of the gathering machine's signature supply box, where it feeds signatures directly onto the top of whatever supply remains there, abutting them against a stop.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/feeding-a-book-one-fold-at-a-time-1970-08-04/
-Original source: https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf</description>
+<description>&lt;p&gt;On August 4, 1970, the United States Patent Office granted US Patent 3522943 to Kermit E. Swanson, assigned to R. R. Donnelley &amp;amp; Sons Company. The patent describes a way to replenish a bookbinding gathering machine with folded printed sections, called signatures, as those sections are consumed. This episode examines the practical relationship between handling paper and assembling books: a steady supply of correctly ordered sections matters as much as the binding operation itself. The patent states a design objective, not results from a measured book-production line.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/feeding-a-book-one-fold-at-a-time-1970-08-04/&quot;&gt;Read the whole article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/46/60/e9/51d844fd5d27e3/US3522943.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/how-a-collator-remembers-a-bad-book-1970-08-25/&quot;&gt;How a Collator Remembers a Bad Book&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>383</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -241,24 +224,7 @@ Original source: https://patentimages.storage.googleapis.com/20/56/86/34d9097471
 </item>
 <item>
 <title>When the Label Meets the Bottle</title>
-<description>A patent issued July 28, 1970 proposes a bottle-labeling machine with applicators that pivot as they travel. The compound motion changes how each label approaches and makes contact with a moving article.
-
-A filing from eighteen years earlier, continued and finally granted, describes a labeling machine built around one idea. The applicator that carries the label does not simply swing past the article on a fixed arc. It pivots.
-
-As drawn in the figures, each applicator sits on a slide, and the slide sits on a block mounted to a shaft. A cam track controls the pivot of the block, and a second cam surface controls the slide's reach outward. Near the labeling station, the two motions combine. The applicator leaves its curved path around the central shaft and briefly travels in a straight line, matching the article's own straight line movement on the conveyor. The text describes this geometrically, tracing a perpendicular line through the pivot point as it swings from one side of the central axis to the other while the applicator covers that stretch.
-
-This is proposed design, worked out through cam profiles and linkage described on paper. The document does not report a built machine running at a verified rate. The one number offered, two hundred articles per minute, appears only as an example to explain gear ratios for the feed screw, phrased as what would follow if the machine were set up that way. It is a design target expressed through the mechanism, not a measurement taken from a working line.
-
-The kinematics are laid out in detail: how the pivot angle changes, how the slide advances under spring tension, how the combined path becomes rectilinear for roughly two to three inches. Separate from this are the claimed benefits. The document states that smoothing the applicator's motion in this way should allow higher speeds without excessive wear, and should reduce maintenance costs. Those are objectives stated in the introduction. The geometry that follows is offered as the means toward them, but the document itself does not present wear data or speed trials to confirm the claim. The two threads, the traced motion and the stated savings, are presented separately, one as mechanism and one as intention.
-
-What changes as the applicator enters contact with the article is described precisely. Vacuum, which has held the label flat against the applicator's rubber face since pickup, is broken shortly after the applicator passes the point of initial contact. The label stays pressed to the article under sustained force through the straight line portion of travel, then the applicator pivots away again as it returns to its curved path. A compressible layer backing the label surface is mentioned as helping the initial pressing engagement.
-
-The machine is built around a single source of label supply for each drum, one stack held in a hopper that oscillates in timed relation with the drum's rotation. The hopper's oscillation is linked by cam and shaft to the same drive that turns the applicators, so the terminal label in the stack and the approaching applicator move together for a moment, long enough for the label to be drawn off cleanly. The document states this single supply arrangement is meant to keep the machine simple, compared to designs needing separate feed paths.
-
-On change parts, the applicators are described as flat and separable, bolted to their slides so they can be removed and replaced. The stated purpose is to let an operator fit the machine for a different label size without replacing the larger drum structure underneath, keeping the cost of adapting to a new label format lower than refitting the whole mechanism.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-the-label-meets-the-bottle-1970-07-28/
-Original source: https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf</description>
+<description>&lt;p&gt;On July 28, 1970, US Patent 3522134 was granted to George W. Von Hofe and John F. Spano, assigned to New Jersey Machine Corporation. The high-speed labeling machine proposed a way to coordinate labeling equipment with articles traveling through a production line. This episode considers why making the label and bottle meet consistently is a different challenge from simply moving a container on a conveyor. The grant describes an industrial design, not an observed improvement in packaging speed or quality at a specific factory.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-the-label-meets-the-bottle-1970-07-28/&quot;&gt;Read the whole article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210ee1b/US3522134.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/crate-bottle-pallet-transfer-1970-06-30/&quot;&gt;A Machine for Bottles and Crates&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>333</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -270,24 +236,7 @@ Original source: https://patentimages.storage.googleapis.com/ce/39/20/dfdc76d210
 </item>
 <item>
 <title>Keeping Newspapers on Course</title>
-<description>A patent issued May 12, 1970 gives press operators a way to steer a conveyor full of folded newspapers. The delivery roller moves sideways to correct drift, but the entry end continues receiving papers from the same place.
-
-The daily paper can leave the folder in good order and still arrive at the stacker crooked. The trouble starts in the stretch of conveyor between the two. A patent issued May 12, 1970 describes a way to move the delivery end of that conveyor sideways while keeping its entry end in place. A press operator can use it to correct the line of overlapping newspapers before they make the turn to the floor above.
-
-Picture the papers coming off the folding machine. Their folded edges run across the conveyor rather than along it, and each paper overlaps the one in front. They move in a continuous stream. The horizontal belts deliver the papers to a vertical conveyor, where wires hold them between opposing runs. The wires carry the papers around a right angle and up to stacking or handling equipment. A little sideways error at the bottom can become a much bigger problem by the time the upstairs machinery tries to take the papers.
-
-The patent points out a nuisance peculiar to a press room. The paper is not necessarily the same load on every run. The number of pages changes with the day or the edition, and that changes the weight of the folded newspaper. The inventor says that this change can send the stream off to one side or the other. If the papers enter the vertical conveyor on the wrong line, they can climb at an angle and end up too far out of alignment to be handled. Then the trouble is no longer just at the conveyor. It can delay the printing operation.
-
-The proposed correction takes place before the climb. Four belts run from the entry roller to the delivery roller in the drawing, although the description does not make the number of belts essential. The roller at the entry end turns freely. The roller at the delivery end is driven by a shaft. The two rollers have parallel axes, and when the machine is centered the belts travel at right angles to them. The novelty is that the driven roller can also slide left or right along its own axis.
-
-The shaft has to keep driving the roller even when the roller slides. The drawing shows keys fitting into slots, so that the shaft and roller turn together while still allowing movement along the length of the shaft. Each belt runs between flanges on its pulley. As the driven roller slides sideways, the flanges take the delivery ends of the belts along with it. The pulley is not being tipped at an angle. Its position changes, and that changes the line the belts take as they approach the handoff.
-
-At the other end, an aligning roller keeps the returning belts in their usual crosswise positions before they reach the entry roller. The belts therefore still meet the folder at the same place. They do not need to run along the same line on the return side that they follow on the delivery side. The return path bends around the aligning roller and a tensioning roller. A spring presses the tensioning roller against the belts. The adjustment can redirect one end of the working run without moving the feeder or sliding both ends together.
-
-The mechanism is operated by a handwheel. A chain connects the wheel to a sprocket with a threaded center. The sprocket turns in its frame but stays in place along its axis. That lets its threads push or pull the shaft that connects to the shifting collar. The collar slides the driven roller without stopping it from turning. The drawing even provides a pointer and a reference mark, so the operator can see which side of the centered position the roller occupies.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/keeping-newspapers-on-course-1970-05-12/
-Original source: https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf</description>
+<description>&lt;p&gt;On May 12, 1970, Ernest F. Urban received US Patent 3511361 for an apparatus intended to correct drift in a stream of folded newspapers between a press and downstream handling equipment. The patent describes a newspaper production problem: newspapers vary in thickness and weight, and misalignment can interrupt the handling process. The episode examines the role of an operator in maintaining a consistent flow of material through the publishing plant. The proposed machine is a patent disclosure, not a measured reduction in downtime.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/keeping-newspapers-on-course-1970-05-12/&quot;&gt;Read the whole article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/ca/3a/31/2400bb7cd311cc/US3511361.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/document-feeding-1970-04-14/&quot;&gt;One Sheet at a Time&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>336</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -326,24 +275,7 @@ Original source: https://patentimages.storage.googleapis.com/22/d7/3b/8934c11c86
 </item>
 <item>
 <title>A Machine for Bottles and Crates</title>
-<description>A United States patent issued June 30, 1970 sets out the machinery in this story. The grant describes a design, not a measurement of performance in a working plant.
-
-A patent issued on June thirty proposes a machine for moving bottles and crates on or off a pallet. The problem named in the grant is that a transfer can carry goods in one direction and come back empty. The proposed layout gives it two different tools, each assigned a different kind of load. The intent is to let one tool do useful work on a movement that would otherwise be a return trip.
-
-The proposed machine aims to fix this by doing two jobs at once. Picture a workspace with three conveyor belts running side by side. The left belt moves bottles. The right belt moves crates or boxes. The middle belt is different - it is a table that goes up and down, and that is where the pallets sit while work happens to them. This middle table has mechanical means to lift and lower it in steps, controlled perhaps by pneumatic cylinders or hydraulic pressure. The table can support pallets, and it can rise or fall to bring different levels of a loaded pallet within reach of the working hands.
-
-Above these three belts, there is a moving arm or carriage that shifts back and forth along a horizontal path. This moving arm has two separate grabbers or hands. One hand is shaped to hold bottles - it has fingers designed to grip and lift individual bottles without harm. The other is shaped to hold crates - it has tongs or prongs that can grip the sides or corners of crates. Here is the new idea: before the carriage travels, the bottle gripper lifts the bottles at the pallet station and then carries them toward the bottle conveyor. At that same moment, the crate hand is picking up an empty crate from somewhere else. So instead of moving empty and coming back full, both hands are working during the move. Work happens in both directions.
-
-Let us trace through what happens when unloading a pallet. A loaded pallet arrives on the middle table - imagine it stacked with five layers of crates, and inside each crate are bottles. The machine is ready to take this pallet apart. The moving arm is off to one side, positioned above the loaded pallet. The bottle hand reaches down into the topmost crate and grabs the bottles from it. Special hardware at the end of the bottle hand, perhaps a small platform or cup that flexes or adjusts, grips the head of each bottle and holds it secure during movement. These bottles come up and out of the crate.
-
-Then the entire arm shifts to the left. As it moves, the bottle hand is still holding the bottles, and it swings over the left conveyor belt. The bottles get set down on that belt, which now starts to move them away - maybe to a cleaning station, or a filling station, or somewhere bottles need to go. The left belt advances one step or one layer's worth of motion. The movement takes time, and during this time, the bottles are being delivered.
-
-While this is happening, the crate hand has been in a different position. When the arm shifted left, the crate hand moved from above to the middle table - to exactly where the bottles just came out. Now it reaches down and grabs that now-empty crate and lifts it up and away. Its tongs or fingers secure the frame of the crate firmly.
-
-The arm moves back to the right. The crate hand still holding the empty crate swings out over the right conveyor belt, and the empty crate is set down. That belt moves it away too. The right belt advances. Meanwhile, the table in the middle where the pallet sits has risen up by one step, by mechanical command. This brings the second layer of the loaded pallet into reach of the bottle hand.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/crate-bottle-pallet-transfer-1970-06-30/
-Original source: https://patentimages.storage.googleapis.com/76/40/ba/77c466798f3c6c/US3517831.pdf</description>
+<description>&lt;p&gt;On June 30, 1970, Winfried Hahn was granted US Patent 3517831, assigned to Holstein und Kappert Maschinenfabrik Phönix. The proposed machine handles two different classes of goods in beverage packaging: bottles and their crates. The design addresses pallet loading and unloading, and the need to coordinate movement of filled or empty containers with other equipment in a bottling operation. The patent proposes a more efficient use of machinery but does not supply measured productivity, reliability or safety outcomes from a running plant.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/crate-bottle-pallet-transfer-1970-06-30/&quot;&gt;Read the whole article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/76/40/ba/77c466798f3c6c/US3517831.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/when-the-label-meets-the-bottle-1970-07-28/&quot;&gt;When the Label Meets the Bottle&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>349</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -538,6 +470,28 @@ Related on Robot Radio:
 <pubDate>Sat, 05 Dec 2026 10:49:19 +0000</pubDate>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/36767b01-7710-5058-b3a9-8bd3678b8032-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/36767b01-7710-5058-b3a9-8bd3678b8032.mp3" length="2302162" type="audio/mpeg"/>
+</item>
+<item>
+<title>Exotec Reports One Million Warehouse Container Presentations Per Day</title>
+<description>On December 12, 2024, Exotec reported that its global Skypod fleet was completing more than one million container presentations daily, with 99% global uptime in its announcement headline. A presentation is a robot retrieving a container and bringing it to a workstation; it is not a single completed order.
+
+Exotec reported more than 135 customer sites and a workforce of 1,300. The figures are company-reported aggregate metrics, not independent audits or a guarantee of the same uptime and throughput at an individual warehouse.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/
+
+Original source: https://www.exotec.com/news/exotec-warehouse-robots-surpass-one-million-container-presentations-daily-maintaining-99-uptime-globally/
+
+Related on Robot Radio:
+• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort
+• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>269</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/</link>
+<guid isPermaLink="false">4964c8cb-8fa5-5969-95c8-b0ade023fade</guid>
+<pubDate>Sat, 05 Dec 2026 11:14:04 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/4964c8cb-8fa5-5969-95c8-b0ade023fade-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4964c8cb-8fa5-5969-95c8-b0ade023fade.mp3" length="2150234" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
