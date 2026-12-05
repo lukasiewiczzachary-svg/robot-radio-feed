@@ -3273,6 +3273,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/a0208311-d753-52ea-953d-22d67097f5c6.mp3",
+     "audio_bytes": 2010008,
+     "audio_sha256": "bc95226d4c06254f632c33e9b9258f4c95235fc088e9a4ce98267e1495f6d2d1",
+     "event_id": "robotics-capital-mujin-opens-first-european-office-in-the-netherlands-2023-12-05",
+     "guid": "a0208311-d753-52ea-953d-22d67097f5c6",
+     "locale": "en-us",
+     "source_ids": [
+      "4b08240ef6dc4de2f74dc596a8b9e3d7824eaba40eb3bb9b42e697c18f6f044a"
+     ],
+     "source_url": "https://2024.modexshow.com/press/release/7483"
+    },
+    {
+     "audio": "audio/775e2bd8-7955-588a-88c7-8b4d20ea965d.mp3",
+     "audio_bytes": 2147308,
+     "audio_sha256": "8a0229933586202e11634895064d0ecef28f34eb1a522bfb6a63141bbe99b95c",
+     "event_id": "robotics-capital-insight-medbotics-appoints-abhijit-saxena-chief-technology-officer-2023-12-05",
+     "guid": "775e2bd8-7955-588a-88c7-8b4d20ea965d",
+     "locale": "en-us",
+     "source_ids": [
+      "258fd3d4ccde555994d0c2e2387bc051bb83a7fae87274efac3949db311a4588"
+     ],
+     "source_url": "https://www.insightmedbotics.com/news/2023-12-05-insight-medbotics-appoints-abhijit-saxena-as-cto"
+    },
+    {
      "audio": "audio/9ed5f441-5945-5c35-9ac5-25b6d1dae415.mp3",
      "audio_bytes": 1965078,
      "audio_sha256": "70beecfd0eebc747715157a12668e864c5dcc50cc7f74bed4252bebec1f24792",
@@ -4814,6 +4838,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/d9b049cd-897c-5d3e-8ac9-3df6547c50fd.mp3",
+     "audio_bytes": 2136441,
+     "audio_sha256": "8d172993ee7c9310048c51cf189c3c7e78cc7da5569c313b5c2a757667e59477",
+     "event_id": "the-human-shift-texas-robotics-celebrates-its-first-undergraduate-robotics-minor-graduates-2025-05-09",
+     "guid": "d9b049cd-897c-5d3e-8ac9-3df6547c50fd",
+     "locale": "en-us",
+     "source_ids": [
+      "79c3357f295511c93d503b1716ed8c01074f02aa0fa8dd6f8e1b263dfab78eb6"
+     ],
+     "source_url": "https://robotics.utexas.edu/index.php/news/315"
+    },
+    {
+     "audio": "audio/6fba89b4-a0ff-58c3-aa19-3bd864b84e92.mp3",
+     "audio_bytes": 1984722,
+     "audio_sha256": "556fe8e571734c7fa13e70da1c1ff280bb575f4735cd12674c55bbc0bc95e9f7",
+     "event_id": "the-human-shift-siena-students-present-semester-robotics-projects-at-annual-roboshow-2024-12-20",
+     "guid": "6fba89b4-a0ff-58c3-aa19-3bd864b84e92",
+     "locale": "en-us",
+     "source_ids": [
+      "3d99514038a9c82f4100f9126b50e8ddf9e29b0ab4311da8800be1f13bf5ca9d"
+     ],
+     "source_url": "https://www.siena.edu/news/story/turn-the-robots-loose/"
+    },
     {
      "audio": "audio/bb34359c-7bba-5584-9b65-ba2b05960a44.mp3",
      "audio_bytes": 2053476,
@@ -6943,6 +6991,18 @@
   "warehouse-on-wheels": {
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
+    {
+     "audio": "audio/8a0aaa4b-ba8e-583a-8b50-140750781ce9.mp3",
+     "audio_bytes": 2155876,
+     "audio_sha256": "878672fa222fb1771b6f9847820a4529599c6a09e224b9e860968d2c6840c4d2",
+     "event_id": "warehouse-on-wheels-onward-robotics-announces-2023-supply-chain-technology-startup-recognition-2023-12-05",
+     "guid": "8a0aaa4b-ba8e-583a-8b50-140750781ce9",
+     "locale": "en-us",
+     "source_ids": [
+      "ffa8762cf91a45803797be92860776e2cc9f4c0f3dfae9421cd14608dc65f8ce"
+     ],
+     "source_url": "https://onwardrobotics.com/onward-robotics-named-top-tech-startup/"
+    },
     {
      "audio": "audio/20f1a583-23cd-5c83-976f-8a052e2dfa6c.mp3",
      "audio_bytes": 2165907,

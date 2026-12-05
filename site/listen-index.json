@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Texas Robotics Celebrates Its First Undergraduate Robotics Minor Graduates",
+    "description": "Texas Robotics at UT Austin recognized the first cohort to complete its Undergraduate Minor in Robotics, introduced in the 2023–24 academic year. The celebration also recognized five graduates of its separate Robotics Graduate Portfolio Program.",
+    "date": "2026-12-05T22:06:03.483Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d9b049cd-897c-5d3e-8ac9-3df6547c50fd.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 267,
+    "guid": "d9b049cd-897c-5d3e-8ac9-3df6547c50fd"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Siena Students Present Semester Robotics Projects at Annual RoboShow",
+    "description": "Siena College reported that four teams from its Robotics 370 course, taught by Ting Liu, presented semester projects at RoboShow on December 5. Students also prepared posters and received feedback; one project explored reproducing a drawing.",
+    "date": "2026-12-05T22:06:03.483Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6fba89b4-a0ff-58c3-aa19-3bd864b84e92.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 248,
+    "guid": "6fba89b4-a0ff-58c3-aa19-3bd864b84e92"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Mujin Opens First European Office in the Netherlands",
+    "description": "Mujin announced its first European office, naming Lukasz Drewnowski as chief executive of Mujin Europe. The company identifies its earlier $85 million Series C as part of the context for international expansion.",
+    "date": "2026-12-05T22:06:03.483Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0208311-d753-52ea-953d-22d67097f5c6.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 251,
+    "guid": "a0208311-d753-52ea-953d-22d67097f5c6"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Insight Medbotics Appoints Abhijit Saxena Chief Technology Officer",
+    "description": "Insight Medbotics announced Abhijit Saxena's appointment as CTO. The company describes 14 years of medical-device development experience and previous engineering leadership at Intellijoint Surgical, Bionik and Synaptive Medical.",
+    "date": "2026-12-05T22:06:03.483Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/775e2bd8-7955-588a-88c7-8b4d20ea965d.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 268,
+    "guid": "775e2bd8-7955-588a-88c7-8b4d20ea965d"
+  },
+  {
+    "lang": "en",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "title": "Onward Robotics Announces 2023 Supply Chain Technology Startup Recognition",
+    "description": "Onward Robotics announced that Supply & Demand Chain Executive and Food Logistics recognized it among the 2023 Top Tech Startups in supply chain and logistics. The company described its earlier product launch and rebrand as background.",
+    "date": "2026-12-05T22:06:03.483Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a0aaa4b-ba8e-583a-8b50-140750781ce9.mp3",
+    "feed": "/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+    "duration": 269,
+    "guid": "8a0aaa4b-ba8e-583a-8b50-140750781ce9"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Ekso Bionics Acquires Parker Hannifin Motion-Control Business Assets for $10 Million",
