@@ -4023,6 +4023,30 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/26c6b20e-88bf-542e-8739-dab321cb691f.mp3",
+     "audio_bytes": 2284189,
+     "audio_sha256": "7a5c15224233d45b8b17ab89dc749068305816d6f97ef3fa935a63a2826f8339",
+     "event_id": "the-human-shift-east-carolinas-robotics-team-wins-a-second-consecutive-national-championship-2026-12-04",
+     "guid": "26c6b20e-88bf-542e-8739-dab321cb691f",
+     "locale": "en-us",
+     "source_ids": [
+      "664e6ad2f78971ab75ef67ce049ef39d9d248981cf29806fc7d750c7d7b270fc"
+     ],
+     "source_url": "https://news.ecu.edu/2026/12/04/ecu-robotics-team-wins-second-straight-national-competition/"
+    },
+    {
+     "audio": "audio/41206694-cff8-5e81-b4cc-9c0ecfbba00e.mp3",
+     "audio_bytes": 2228601,
+     "audio_sha256": "9436bbd3d88fe7c26c8e4cc424d69dbd78685353cca3c02622b45dccaf4a568b",
+     "event_id": "the-human-shift-mit-economists-find-a-modest-robot-tax-could-address-wage-inequality-2022-12-21",
+     "guid": "41206694-cff8-5e81-b4cc-9c0ecfbba00e",
+     "locale": "en-us",
+     "source_ids": [
+      "407ffa057eb40ca1994a95c8d9f94b87577a51d6e5d35358081effcb3af3af80"
+     ],
+     "source_url": "https://news.mit.edu/2022/robot-tax-income-inequality-1221"
+    },
+    {
      "audio": "audio/ec6858ec-842f-5056-821b-2daf7a8af067.mp3",
      "audio_bytes": 2077300,
      "audio_sha256": "13ea20aeadba7252f38b2b335f6c63a4fb9a3fcbe1c4462e00000088325486bf",
@@ -5954,6 +5978,18 @@
   "wearable-assistance": {
    "feed": "shows/wearable-assistance/feed.xml",
    "items": [
+    {
+     "audio": "audio/472f31de-24fb-5955-bba8-43fe5e421730.mp3",
+     "audio_bytes": 2348764,
+     "audio_sha256": "420a49e3dd70d8064d8af8a4ba78c0894727f43e8b7971b56defeb17e20ef22b",
+     "event_id": "wearable-assistance-mit-studies-how-people-adapt-their-walking-without-losing-stability-2024-12-18",
+     "guid": "472f31de-24fb-5955-bba8-43fe5e421730",
+     "locale": "en-us",
+     "source_ids": [
+      "52ccb0196ad2983cdb2149bfb8cafeab150a69508fba5afdf4ed8f86279212e7"
+     ],
+     "source_url": "https://news.mit.edu/2024/how-humans-continuously-adapt-while-walking-stably-1218"
+    },
     {
      "audio": "audio/67299f21-3c52-5058-a488-be2cce803f17.mp3",
      "audio_bytes": 2297982,

@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "east-carolinas-robotics-team-wins-a-second-consecutive-national-championship-2026-12-04",
+    "lang": "en",
+    "title": "East Carolina’s Robotics Team Wins a Second Consecutive National Championship",
+    "description": "East Carolina University reports that its student robotics team won the Association of Technology, Management and Applied Engineering's national competition for the second consecutive year, at the association's conference in New Orleans last month.",
+    "original": "2026-12-04",
+    "published": "2026-12-04",
+    "source": "https://news.ecu.edu/2026/12/04/ecu-robotics-team-wins-second-straight-national-competition/",
+    "paragraphs": [
+      "East Carolina University reports that its student robotics team won the Association of Technology, Management and Applied Engineering's national competition for the second consecutive year, at the association's conference in New Orleans last month.",
+      "The result follows months of extracurricular work by students in engineering, technology systems and computer science. Team president Caleb Gay emphasizes the value of the collaboration and mentoring younger team members, even as the team earned awards for design, documentation and its presentation."
+    ],
+    "audio": {
+      "id": "26c6b20e-88bf-542e-8739-dab321cb691f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/26c6b20e-88bf-542e-8739-dab321cb691f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "mit-studies-how-people-adapt-their-walking-without-losing-stability-2024-12-18",
+    "lang": "en",
+    "title": "MIT Studies How People Adapt Their Walking Without Losing Stability",
+    "description": "Research reported by MIT's Department of Brain and Cognitive Sciences explores adaptation during continuous human movement. The authors report that their theoretical work agrees with observations from ten prior studies and predicts the behavior observed in two new experiments.",
+    "original": "2024-12-18",
+    "published": "2024-12-18",
+    "source": "https://news.mit.edu/2024/how-humans-continuously-adapt-while-walking-stably-1218",
+    "paragraphs": [
+      "Research reported by MIT's Department of Brain and Cognitive Sciences explores adaptation during continuous human movement. The authors report that their theoretical work agrees with observations from ten prior studies and predicts the behavior observed in two new experiments.",
+      "The researchers describe possible future applications for rehabilitation and wearable assistance. Their study is not a clinical trial of a therapeutic device, a recommendation for treatment or evidence of a deployed assistive robot."
+    ],
+    "audio": {
+      "id": "472f31de-24fb-5955-bba8-43fe5e421730",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/472f31de-24fb-5955-bba8-43fe5e421730.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "mit-economists-find-a-modest-robot-tax-could-address-wage-inequality-2022-12-21",
+    "lang": "en",
+    "title": "MIT Economists Find a Modest Robot Tax Could Address Wage Inequality",
+    "description": "An analysis by MIT economists Arnaud Costinot and Iván Werning estimates that a relatively small levy on robot value might address some distributional effects of automation, assuming the existing U.S. income-tax system. Their model considers the effects on earnings throughout the income distribution, not only the number of jobs displaced.",
+    "original": "2022-12-21",
+    "published": "2022-12-21",
+    "source": "https://news.mit.edu/2022/robot-tax-income-inequality-1221",
+    "paragraphs": [
+      "An analysis by MIT economists Arnaud Costinot and Iván Werning estimates that a relatively small levy on robot value might address some distributional effects of automation, assuming the existing U.S. income-tax system. Their model considers the effects on earnings throughout the income distribution, not only the number of jobs displaced.",
+      "The numbers describe conditional estimates from an economic model, not an enacted tax or a universal prescription for employers. The study also considers how existing income-tax policy and declining marginal impacts might affect the balance between technology adoption and distribution."
+    ],
+    "audio": {
+      "id": "41206694-cff8-5e81-b4cc-9c0ecfbba00e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/41206694-cff8-5e81-b4cc-9c0ecfbba00e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "permission-to-operate",
     "show_name": "Permission to Operate",
     "key": "canyon-county-responds-to-community-concerns-about-drone-delivery-2026-11-25",
