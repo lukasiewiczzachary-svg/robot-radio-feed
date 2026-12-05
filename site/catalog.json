@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
+    "key": "kuka-buys-uticas-plant-engineering-business-and-adds-300-michigan-workers-2013-04-19",
+    "lang": "en",
+    "title": "KUKA Buys Utica’s Plant Engineering Business and Adds 300 Michigan Workers",
+    "description": "KUKA Systems Group announced the purchase of the plant engineering business of Utica Companies, a privately owned Michigan automotive manufacturing equipment supplier. The exact purchase price was undisclosed; KUKA described it as in the low tens of millions of euros.",
+    "original": "2013-04-19",
+    "published": "2013-04-19",
+    "source": "https://www.prnewswire.com/news-releases/kuka-systems-becomes-number-1-automotive-systems-supplier-in-north-america-acquisition-of-utica-companies-plant-engineering-business-203812331.html",
+    "paragraphs": [
+      "KUKA Systems Group announced the purchase of the plant engineering business of Utica Companies, a privately owned Michigan automotive manufacturing equipment supplier. The exact purchase price was undisclosed; KUKA described it as in the low tens of millions of euros.",
+      "Roughly 300 Utica employees joined KUKA's existing southeastern Michigan workforce. KUKA's management said a substantial backlog meant it did not plan to eliminate jobs. The company characterized the acquisition as strengthening its North American automotive systems business; it did not supply independent market-share measurements or post-acquisition results."
+    ],
+    "audio": {
+      "id": "1d0d9e25-2c60-5eb3-85e5-257660b62e0f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1d0d9e25-2c60-5eb3-85e5-257660b62e0f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
     "key": "global-factory-robot-density-more-than-doubles-in-seven-years-2024-11-20",
     "lang": "en",
     "title": "Global Factory Robot Density More Than Doubles in Seven Years",
