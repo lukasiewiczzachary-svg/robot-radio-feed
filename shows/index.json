@@ -1758,6 +1758,30 @@
    "feed": "shows/permission-to-operate/feed.xml",
    "items": [
     {
+     "audio": "audio/4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c.mp3",
+     "audio_bytes": 2186387,
+     "audio_sha256": "0faccdf036ca55efef606af7de0ab2c9d7ebd616eef6d0ada17fb637f044cd32",
+     "event_id": "permission-to-operate-a-december-2017-law-restores-earlier-faa-drone-registration-rules-2017-12-12",
+     "guid": "4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c",
+     "locale": "en-us",
+     "source_ids": [
+      "4aad71419eceda62201e3aab22390ba6a2dd4177da5e384cb2e0b810463dc14b"
+     ],
+     "source_url": "https://www.govinfo.gov/content/pkg/PLAW-115publ91/pdf/PLAW-115publ91.pdf#page=329"
+    },
+    {
+     "audio": "audio/4300d028-53ea-5a8a-b98a-ec27d9613503.mp3",
+     "audio_bytes": 2267889,
+     "audio_sha256": "cd45bc3ad0ee67fae4de6ea9b50d4e66c990992457f85dc84a4f7ebd95bc6ae4",
+     "event_id": "permission-to-operate-european-commission-receives-industrial-ai-recommendations-that-include-robotics-2026-11-30",
+     "guid": "4300d028-53ea-5a8a-b98a-ec27d9613503",
+     "locale": "en-us",
+     "source_ids": [
+      "ff589ed6f177f13e13742acc725528a7b0b9bb9e2f64c6fdc441d1f23c594baa"
+     ],
+     "source_url": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en"
+    },
+    {
      "audio": "audio/56514a15-c665-03c1-8719-6dee9b15cea6.mp3",
      "audio_bytes": 2780934,
      "audio_sha256": "56514a15c66503c187196dee9b15cea6d373d354616dd10ee7e6f8c8376c1b39",
@@ -3963,6 +3987,30 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/ec6858ec-842f-5056-821b-2daf7a8af067.mp3",
+     "audio_bytes": 2077300,
+     "audio_sha256": "13ea20aeadba7252f38b2b335f6c63a4fb9a3fcbe1c4462e00000088325486bf",
+     "event_id": "the-human-shift-studio-drift-brings-a-flying-sculpture-to-art-basel-miami-beach-2017-12-07",
+     "guid": "ec6858ec-842f-5056-821b-2daf7a8af067",
+     "locale": "en-us",
+     "source_ids": [
+      "235820f1a5ef393012f46dbca462232f5aec427cb622a2fc8ae171ffe6cc06b9"
+     ],
+     "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0276887EN/world-premiere-of-%E2%80%9Cfranchise-freedom%E2%80%9D-has-the-ocean-front-night-sky-of-miami-beach-abuzz-with-300-flying-drones-studio-drift-in-partnership-with-bmw-created-an-airborne-sculpture-illuminating-the-heavens-during-art-basel-in-miami-beach"
+    },
+    {
+     "audio": "audio/c33d6fd0-4f47-5047-8701-ee782f32156b.mp3",
+     "audio_bytes": 2317417,
+     "audio_sha256": "a1007b176a7f5ef04a0390db14969a8f8e762f1c65abdeec28bfc3a3c425f8cb",
+     "event_id": "the-human-shift-nasas-terry-fong-examines-human-expectations-of-robotic-teammates-2018-12-07",
+     "guid": "c33d6fd0-4f47-5047-8701-ee782f32156b",
+     "locale": "en-us",
+     "source_ids": [
+      "3adfffc9c8d26db060ee82fbb9c7655cfbaa4469618b2bb70ac8e1983aad7744"
+     ],
+     "source_url": "https://ntrs.nasa.gov/citations/20190025136"
+    },
+    {
      "audio": "audio/d3c00c76-3015-5e9b-ae81-8fcfc565e80a.mp3",
      "audio_bytes": 2337897,
      "audio_sha256": "e3631ebe3fc70bc912c03b94ee8354bb4f1ac65e8cb7d9f4fcd416045bd27489",
@@ -6063,6 +6111,18 @@
    "feed": "shows/food-service-robotics/feed.xml",
    "title": "Food Service Robotics",
    "items": [
+    {
+     "audio": "audio/b6d373be-210b-518c-a7ec-4f843003edeb.mp3",
+     "audio_bytes": 2082733,
+     "audio_sha256": "c21a883604d11e3296b5fe915b47a81b688612017d21c53843e097fa80ccd6af",
+     "event_id": "food-service-robotics-richtechs-adam-brings-robotic-drink-service-to-a-las-vegas-hockey-arena-2025-12-12",
+     "guid": "b6d373be-210b-518c-a7ec-4f843003edeb",
+     "locale": "en-us",
+     "source_ids": [
+      "cf4689cfa4b5968815abcab1bbc52fb266bce86fbcb3b9a51d344f7f92acc029"
+     ],
+     "source_url": "https://blogs.nvidia.com/blog/adam-robot-vegas-golden-knights-thor/"
+    },
     {
      "audio": "audio/400f7d39-cf4e-5bd9-861a-f52a84f3cbca.mp3",
      "audio_bytes": 2225884,

@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "A December 2017 Law Restores Earlier FAA Drone Registration Rules",
+    "description": "Public Law 115-91, enacted on December 12, 2017, restored earlier Federal Aviation Administration rules concerning registration and marking of small unmanned aircraft. Section 1092(d) refers to the December 2015 rule and the May 19, 2017 Taylor v. Huerta court decision that vacated it.",
+    "date": "2026-12-05T13:33:27.782Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 273,
+    "guid": "4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Studio Drift Brings a Flying Sculpture to Art Basel Miami Beach",
+    "description": "BMW Group reported on the December 6 world premiere of Studio Drift's Franchise Freedom at Art Basel Miami Beach. The partnership presented an illuminated airborne sculpture that evoked the visual impression of a flock of birds, bringing robotic technology into a public cultural performance.",
+    "date": "2026-12-05T13:33:27.782Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec6858ec-842f-5056-821b-2daf7a8af067.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 260,
+    "guid": "ec6858ec-842f-5056-821b-2daf7a8af067"
+  },
+  {
+    "lang": "en",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "title": "Richtech’s ADAM Brings Robotic Drink Service to a Las Vegas Hockey Arena",
+    "description": "NVIDIA reported that Richtech Robotics’ ADAM was serving drinks at the T-Mobile Arena during Vegas Golden Knights hockey games. Richtech president Matt Casella described the robotic service as an attempt to address hospitality staffing challenges and provide a distinctive visitor experience.",
+    "date": "2026-12-05T13:33:27.782Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b6d373be-210b-518c-a7ec-4f843003edeb.mp3",
+    "feed": "/robot-radio-feed/shows/food-service-robotics/feed.xml",
+    "duration": 260,
+    "guid": "b6d373be-210b-518c-a7ec-4f843003edeb"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "NASA’s Terry Fong Examines Human Expectations of Robotic Teammates",
+    "description": "NASA Ames chief roboticist Terry Fong's presentation for the Stanford Robotics Seminar examined human-robot teamwork, emphasizing shared goals, communication, coordination and collaboration. The discussion distinguished individual capabilities from the relationships among participants, including the limitations of both people and machines and the risk of mistaken expectations about robotic capabilities.",
+    "date": "2026-12-05T13:33:27.782Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c33d6fd0-4f47-5047-8701-ee782f32156b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 290,
+    "guid": "c33d6fd0-4f47-5047-8701-ee782f32156b"
+  },
+  {
+    "lang": "en",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "title": "European Commission Receives Industrial AI Recommendations That Include Robotics",
+    "description": "European Commission President Ursula von der Leyen received an industrial AI blueprint from special envoy Jim Hagemann Snabe. Robotics is identified as one of the priority economic sectors, while the Commission's summary highlights human agency, governance, regulatory clarity and certification.",
+    "date": "2026-12-05T13:33:27.782Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4300d028-53ea-5a8a-b98a-ec27d9613503.mp3",
+    "feed": "/robot-radio-feed/shows/permission-to-operate/feed.xml",
+    "duration": 283,
+    "guid": "4300d028-53ea-5a8a-b98a-ec27d9613503"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Macao Polytechnic University and EP Equipment Establish a Logistics Research Center",

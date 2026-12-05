@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "a-december-2017-law-restores-earlier-faa-drone-registration-rules-2017-12-12",
+    "lang": "en",
+    "title": "A December 2017 Law Restores Earlier FAA Drone Registration Rules",
+    "description": "Public Law 115-91, enacted on December 12, 2017, restored earlier Federal Aviation Administration rules concerning registration and marking of small unmanned aircraft. Section 1092(d) refers to the December 2015 rule and the May 19, 2017 Taylor v. Huerta court decision that vacated it.",
+    "original": "2017-12-12",
+    "published": "2017-12-12",
+    "source": "https://www.govinfo.gov/content/pkg/PLAW-115publ91/pdf/PLAW-115publ91.pdf#page=329",
+    "paragraphs": [
+      "Public Law 115-91, enacted on December 12, 2017, restored earlier Federal Aviation Administration rules concerning registration and marking of small unmanned aircraft. Section 1092(d) refers to the December 2015 rule and the May 19, 2017 Taylor v. Huerta court decision that vacated it.",
+      "The provision illustrates the distinction between agency rulemaking, judicial review and subsequent legislation. This is historical reporting on the specific restoration, not guidance about operating an aircraft or current legal requirements."
+    ],
+    "audio": {
+      "id": "4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4fdc10a9-f5f9-5b97-9e74-bd36d99e3e0c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "studio-drift-brings-a-flying-sculpture-to-art-basel-miami-beach-2017-12-07",
+    "lang": "en",
+    "title": "Studio Drift Brings a Flying Sculpture to Art Basel Miami Beach",
+    "description": "BMW Group reported on the December 6 world premiere of Studio Drift's Franchise Freedom at Art Basel Miami Beach. The partnership presented an illuminated airborne sculpture that evoked the visual impression of a flock of birds, bringing robotic technology into a public cultural performance.",
+    "original": "2017-12-07",
+    "published": "2017-12-07",
+    "source": "https://www.press.bmwgroup.com/global/article/detail/T0276887EN/world-premiere-of-%E2%80%9Cfranchise-freedom%E2%80%9D-has-the-ocean-front-night-sky-of-miami-beach-abuzz-with-300-flying-drones-studio-drift-in-partnership-with-bmw-created-an-airborne-sculpture-illuminating-the-heavens-during-art-basel-in-miami-beach",
+    "paragraphs": [
+      "BMW Group reported on the December 6 world premiere of Studio Drift's Franchise Freedom at Art Basel Miami Beach. The partnership presented an illuminated airborne sculpture that evoked the visual impression of a flock of birds, bringing robotic technology into a public cultural performance.",
+      "The release documents the premiere and the organizers’ artistic collaboration; it is not a technical flight guide or an evaluation of the equipment for other purposes."
+    ],
+    "audio": {
+      "id": "ec6858ec-842f-5056-821b-2daf7a8af067",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec6858ec-842f-5056-821b-2daf7a8af067.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "richtechs-adam-brings-robotic-drink-service-to-a-las-vegas-hockey-arena-2025-12-12",
+    "lang": "en",
+    "title": "Richtech’s ADAM Brings Robotic Drink Service to a Las Vegas Hockey Arena",
+    "description": "NVIDIA reported that Richtech Robotics’ ADAM was serving drinks at the T-Mobile Arena during Vegas Golden Knights hockey games. Richtech president Matt Casella described the robotic service as an attempt to address hospitality staffing challenges and provide a distinctive visitor experience.",
+    "original": "2025-12-12",
+    "published": "2025-12-12",
+    "source": "https://blogs.nvidia.com/blog/adam-robot-vegas-golden-knights-thor/",
+    "paragraphs": [
+      "NVIDIA reported that Richtech Robotics’ ADAM was serving drinks at the T-Mobile Arena during Vegas Golden Knights hockey games. Richtech president Matt Casella described the robotic service as an attempt to address hospitality staffing challenges and provide a distinctive visitor experience.",
+      "The report comes from a technology supplier and contains attributed developer claims; it does not establish independently measured staffing changes, customer satisfaction, reliability or financial returns. The episode focuses on the hospitality use of ADAM rather than its engineering or drink recipes."
+    ],
+    "audio": {
+      "id": "b6d373be-210b-518c-a7ec-4f843003edeb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b6d373be-210b-518c-a7ec-4f843003edeb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "nasas-terry-fong-examines-human-expectations-of-robotic-teammates-2018-12-07",
+    "lang": "en",
+    "title": "NASA’s Terry Fong Examines Human Expectations of Robotic Teammates",
+    "description": "NASA Ames chief roboticist Terry Fong's presentation for the Stanford Robotics Seminar examined human-robot teamwork, emphasizing shared goals, communication, coordination and collaboration. The discussion distinguished individual capabilities from the relationships among participants, including the limitations of both people and machines and the risk of mistaken expectations about robotic capabilities.",
+    "original": "2018-12-07",
+    "published": "2018-12-07",
+    "source": "https://ntrs.nasa.gov/citations/20190025136",
+    "paragraphs": [
+      "NASA Ames chief roboticist Terry Fong's presentation for the Stanford Robotics Seminar examined human-robot teamwork, emphasizing shared goals, communication, coordination and collaboration. The discussion distinguished individual capabilities from the relationships among participants, including the limitations of both people and machines and the risk of mistaken expectations about robotic capabilities.",
+      "NASA's Technical Reports Server records the publication and seminar date as December 7, 2018; the accompanying slides are dated December 2. The discussion is a research presentation, not a measured safety assessment or demonstration of broad deployment readiness."
+    ],
+    "audio": {
+      "id": "c33d6fd0-4f47-5047-8701-ee782f32156b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c33d6fd0-4f47-5047-8701-ee782f32156b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "permission-to-operate",
+    "show_name": "Permission to Operate",
+    "key": "european-commission-receives-industrial-ai-recommendations-that-include-robotics-2026-11-30",
+    "lang": "en",
+    "title": "European Commission Receives Industrial AI Recommendations That Include Robotics",
+    "description": "European Commission President Ursula von der Leyen received an industrial AI blueprint from special envoy Jim Hagemann Snabe. Robotics is identified as one of the priority economic sectors, while the Commission's summary highlights human agency, governance, regulatory clarity and certification.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en",
+    "paragraphs": [
+      "European Commission President Ursula von der Leyen received an industrial AI blueprint from special envoy Jim Hagemann Snabe. Robotics is identified as one of the priority economic sectors, while the Commission's summary highlights human agency, governance, regulatory clarity and certification.",
+      "The Commission said it would review the recommendations, seek feedback by January 22, 2027, and take stock in March. Publication of the advisory blueprint is not enactment of a law, a new certification obligation or evidence that a specific robot meets a regulatory requirement."
+    ],
+    "audio": {
+      "id": "4300d028-53ea-5a8a-b98a-ec27d9613503",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4300d028-53ea-5a8a-b98a-ec27d9613503.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "macao-polytechnic-university-and-ep-equipment-establish-a-logistics-research-center-2026-12-03",
