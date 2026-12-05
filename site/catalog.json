@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "cornells-robotics-day-puts-student-teams-against-an-industry-robot-2019-12-12",
+    "lang": "en",
+    "title": "Cornell’s Robotics Day Puts Student Teams Against an Industry Robot",
+    "description": "On December 12, 2019, Cornell Chronicle reported on the university’s annual Robotics Day competition held December 10. More than 100 engineering students took part in maze-mapping and cube-collection events tied to their coursework.",
+    "original": "2019-12-12",
+    "published": "2019-12-12",
+    "source": "https://news.cornell.edu/stories/2019/12/students-go-all-robotics-competition",
+    "paragraphs": [
+      "On December 12, 2019, Cornell Chronicle reported on the university’s annual Robotics Day competition held December 10. More than 100 engineering students took part in maze-mapping and cube-collection events tied to their coursework.",
+      "Secondhand Salt won the maze event. Birthday Bot won the cube event and defeated an entry from long-term sponsor ASML, the first time a Cornell champion beat that company's robot. The competitions were educational exercises, not validated benchmarks for industrial robot performance."
+    ],
+    "audio": {
+      "id": "339994eb-1853-5e22-9a05-8fff8122d81b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/339994eb-1853-5e22-9a05-8fff8122d81b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "geekplus-and-boreal-bring-mobile-picking-robots-to-chilean-retailer-sp-digital-2021-12-08",
+    "lang": "en",
+    "title": "Geekplus and Boreal Bring Mobile Picking Robots to Chilean Retailer SP Digital",
+    "description": "On December 8, 2021, Geekplus announced the deployment of mobile robots at Chilean computer hardware and gaming retailer SP Digital, in collaboration with Boreal Technologies.",
+    "original": "2021-12-08",
+    "published": "2021-12-08",
+    "source": "https://www.geekplus.com/resources/news/geek-and-boreal-upgrade-sp-digital",
+    "paragraphs": [
+      "On December 8, 2021, Geekplus announced the deployment of mobile robots at Chilean computer hardware and gaming retailer SP Digital, in collaboration with Boreal Technologies.",
+      "The company described the installation as a response to increases in e-commerce demand and a way to support picking during peak periods. It did not publish a site-level comparative throughput or accuracy dataset, the fleet size, or independent operational results."
+    ],
+    "audio": {
+      "id": "36767b01-7710-5058-b3a9-8bd3678b8032",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/36767b01-7710-5058-b3a9-8bd3678b8032.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-campus-helper-robot-gives-northeastern-students-a-real-world-classroom-2024-12-10",
+    "lang": "en",
+    "title": "A Campus Helper Robot Gives Northeastern Students a Real-World Classroom",
+    "description": "On December 10, 2024, Northeastern Global News described an experimental helper robot nicknamed Marlo. Assistant professor Zhi Tan and students Althea Masetti Zanini and Emily Taylor worked with a Hello Robot Stretch 3 in a campus building in Boston.",
+    "original": "2024-12-10",
+    "published": "2024-12-10",
+    "source": "https://news.northeastern.edu/2024/12/10/robot-training-lab/",
+    "paragraphs": [
+      "On December 10, 2024, Northeastern Global News described an experimental helper robot nicknamed Marlo. Assistant professor Zhi Tan and students Althea Masetti Zanini and Emily Taylor worked with a Hello Robot Stretch 3 in a campus building in Boston.",
+      "The project explored human-robot interaction in a real shared environment and involved students applying engineering and computer science skills outside the laboratory. Some limited guidance tasks had been demonstrated. Other requested services and more extensive deployment remained future work."
+    ],
+    "audio": {
+      "id": "89ed9aa8-888b-5b29-ab26-24afc5ef1353",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89ed9aa8-888b-5b29-ab26-24afc5ef1353.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10",
+    "lang": "en",
+    "title": "MIT and Stanford Test Soft Gripping on Fragile Objects",
+    "description": "On December 10, 2025, MIT News reported work by MIT and Stanford researchers on a soft robotic gripper inspired by plants. Published in Science Advances, the study demonstrated handling of objects including a glass vase, watermelon, and metal rods.",
+    "original": "2025-12-10",
+    "published": "2025-12-10",
+    "source": "https://news.mit.edu/2025/vine-inspired-robotic-gripper-gently-lifts-heavy-and-fragile-objects-1210",
+    "paragraphs": [
+      "On December 10, 2025, MIT News reported work by MIT and Stanford researchers on a soft robotic gripper inspired by plants. Published in Science Advances, the study demonstrated handling of objects including a glass vase, watermelon, and metal rods.",
+      "The researchers described possible future applications in agriculture, warehouses and assistive technology. The experiments are demonstrations of a research prototype, not evidence of a commercially validated gripper, clinical safety, or performance in an operating warehouse."
+    ],
+    "audio": {
+      "id": "05f75b1e-642b-5b4f-bfb2-cdd303704f19",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05f75b1e-642b-5b4f-bfb2-cdd303704f19.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "agility-adds-finance-and-legal-leaders-as-it-scales-digit-2024-12-09",
+    "lang": "en",
+    "title": "Agility Adds Finance and Legal Leaders as It Scales Digit",
+    "description": "On December 9, 2024, Agility Robotics announced Jennifer Hunter as chief financial officer and Anastasia Lang as general counsel. Hunter’s remit includes finance, manufacturing, supply chain and quality operations. Co-founder Damion Shelton became chief engagement officer, and Daniel Diez’s chief strategy officer role expanded to include business development and the project management office.",
+    "original": "2024-12-09",
+    "published": "2024-12-09",
+    "source": "https://www.agilityrobotics.com/content/agility-robotics-bolsters-leadership-team",
+    "paragraphs": [
+      "On December 9, 2024, Agility Robotics announced Jennifer Hunter as chief financial officer and Anastasia Lang as general counsel. Hunter’s remit includes finance, manufacturing, supply chain and quality operations. Co-founder Damion Shelton became chief engagement officer, and Daniel Diez’s chief strategy officer role expanded to include business development and the project management office.",
+      "Agility framed the appointments as part of commercializing Digit. The changes identify leadership responsibilities, not an increase in production volumes, new customer deployment, or evidence of product safety certification."
+    ],
+    "audio": {
+      "id": "8daa15dc-1ae7-5c7d-bdf5-64449cee1353",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8daa15dc-1ae7-5c7d-bdf5-64449cee1353.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "wisconsin-selects-vernon-health-for-a-grant-that-includes-surgical-robotics-2026-11-24",

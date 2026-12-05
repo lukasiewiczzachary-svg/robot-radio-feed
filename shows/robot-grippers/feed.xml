@@ -250,5 +250,27 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/93ab939a-cf2a-5c5e-9bee-ef506e1ce090-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3" length="2380947" type="audio/mpeg"/>
 </item>
+<item>
+<title>MIT and Stanford Test Soft Gripping on Fragile Objects</title>
+<description>On December 10, 2025, MIT News reported work by MIT and Stanford researchers on a soft robotic gripper inspired by plants. Published in Science Advances, the study demonstrated handling of objects including a glass vase, watermelon, and metal rods.
+
+The researchers described possible future applications in agriculture, warehouses and assistive technology. The experiments are demonstrations of a research prototype, not evidence of a commercially validated gripper, clinical safety, or performance in an operating warehouse.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10/
+
+Original source: https://news.mit.edu/2025/vine-inspired-robotic-gripper-gently-lifts-heavy-and-fragile-objects-1210
+
+Related on Robot Radio:
+• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
+• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>298</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10/</link>
+<guid isPermaLink="false">05f75b1e-642b-5b4f-bfb2-cdd303704f19</guid>
+<pubDate>Sat, 05 Dec 2026 10:49:19 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/05f75b1e-642b-5b4f-bfb2-cdd303704f19-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05f75b1e-642b-5b4f-bfb2-cdd303704f19.mp3" length="2384709" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

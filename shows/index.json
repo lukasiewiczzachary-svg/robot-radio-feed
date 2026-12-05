@@ -1826,6 +1826,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/36767b01-7710-5058-b3a9-8bd3678b8032.mp3",
+     "audio_bytes": 2302162,
+     "audio_sha256": "e7799297fb66721a17c9278bee2ca073ca0aaeccc62453f58c0c8521c3fcfafc",
+     "event_id": "pick-pack-sort-geekplus-and-boreal-bring-mobile-picking-robots-to-chilean-retailer-sp-digital-2021-12-08",
+     "guid": "36767b01-7710-5058-b3a9-8bd3678b8032",
+     "locale": "en-us",
+     "source_ids": [
+      "f4171ad3826ae1bde6d9ac147accb56320efcfea392637f58fa94679936aab5f"
+     ],
+     "source_url": "https://www.geekplus.com/resources/news/geek-and-boreal-upgrade-sp-digital"
+    },
+    {
      "audio": "audio/49775719-257b-5021-901c-667200040c39.mp3",
      "audio_bytes": 2173639,
      "audio_sha256": "3f3304c378d5236e61c54b8113d198c16c8cc4346305f1108a05d2a9c7182a77",
@@ -2481,6 +2493,18 @@
    "feed": "shows/robot-grippers/feed.xml",
    "items": [
     {
+     "audio": "audio/05f75b1e-642b-5b4f-bfb2-cdd303704f19.mp3",
+     "audio_bytes": 2384709,
+     "audio_sha256": "7ad9c95ffc3086bb3a0ca092c5c1c5534f4f966bd7acd6301b2b8891261787c6",
+     "event_id": "robot-grippers-mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10",
+     "guid": "05f75b1e-642b-5b4f-bfb2-cdd303704f19",
+     "locale": "en-us",
+     "source_ids": [
+      "47b44dc095455f609d9e77fb2bf906857e4f67eecc6708c55b3d40ea60d58739"
+     ],
+     "source_url": "https://news.mit.edu/2025/vine-inspired-robotic-gripper-gently-lifts-heavy-and-fragile-objects-1210"
+    },
+    {
      "audio": "audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3",
      "audio_bytes": 2380947,
      "audio_sha256": "54f1560cb8863dfc7f27eae36b6452f64f93dcce617ec5c503916bab73077ba3",
@@ -2804,6 +2828,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/8daa15dc-1ae7-5c7d-bdf5-64449cee1353.mp3",
+     "audio_bytes": 2404771,
+     "audio_sha256": "d565e72b39a9b38ab4bd89a8f2f50e4309462ed12f8ca66681987745dfb6c7ba",
+     "event_id": "robotics-capital-agility-adds-finance-and-legal-leaders-as-it-scales-digit-2024-12-09",
+     "guid": "8daa15dc-1ae7-5c7d-bdf5-64449cee1353",
+     "locale": "en-us",
+     "source_ids": [
+      "908004d67ec2cd642645dcf4ae2cbe88d22e7f8006a46ad8e40d8bb41033f1aa"
+     ],
+     "source_url": "https://www.agilityrobotics.com/content/agility-robotics-bolsters-leadership-team"
+    },
     {
      "audio": "audio/7c913af1-80a6-51d6-a0b2-a9b3c2654da9.mp3",
      "audio_bytes": 2303625,
@@ -3674,6 +3710,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/339994eb-1853-5e22-9a05-8fff8122d81b.mp3",
+     "audio_bytes": 2239886,
+     "audio_sha256": "6b4af63d457b0dcf4e51d4a463527744f01ab6c1f5f0576098dab076261056c7",
+     "event_id": "the-human-shift-cornells-robotics-day-puts-student-teams-against-an-industry-robot-2019-12-12",
+     "guid": "339994eb-1853-5e22-9a05-8fff8122d81b",
+     "locale": "en-us",
+     "source_ids": [
+      "a2eec8fcd3d8b10e7783aae36e98f2ae013879247cf6fb04d00e2ff08d51bd3e"
+     ],
+     "source_url": "https://news.cornell.edu/stories/2019/12/students-go-all-robotics-competition"
+    },
+    {
+     "audio": "audio/89ed9aa8-888b-5b29-ab26-24afc5ef1353.mp3",
+     "audio_bytes": 2276248,
+     "audio_sha256": "96fea38c5645e001d7fccd685c9eb61149be538944abaf6743aa17d670b7c7c0",
+     "event_id": "the-human-shift-a-campus-helper-robot-gives-northeastern-students-a-real-world-classroom-2024-12-10",
+     "guid": "89ed9aa8-888b-5b29-ab26-24afc5ef1353",
+     "locale": "en-us",
+     "source_ids": [
+      "de1dc5ba850de37f738e40bd9f4a90f20f04bae1970ce8e2128289f1ced2f876"
+     ],
+     "source_url": "https://news.northeastern.edu/2024/12/10/robot-training-lab/"
+    },
     {
      "audio": "audio/0bc7a395-b229-59ac-aca7-daa16bde0737.mp3",
      "audio_bytes": 2209375,
