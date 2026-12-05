@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "west-virginia-plans-a-student-digital-futures-expo-featuring-robotics-2026-12-03",
+    "lang": "en",
+    "title": "West Virginia Plans a Student Digital Futures Expo Featuring Robotics",
+    "description": "The West Virginia Department of Education announced that eight student teams are expected at its upcoming Digital Futures Expo, formerly Country Roads Codes Day. The program will provide opportunities to share computing, engineering and robotics work and connect classroom learning with career exploration.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://wvde.us/articles/students-showcase-career-readiness-during-digital-futures-expo-charleston",
+    "paragraphs": [
+      "The West Virginia Department of Education announced that eight student teams are expected at its upcoming Digital Futures Expo, formerly Country Roads Codes Day. The program will provide opportunities to share computing, engineering and robotics work and connect classroom learning with career exploration.",
+      "The department describes the event alongside its statewide AI and Digital Science Framework. Eight teams is planned event participation, not a statewide robotics education count or completed attendance. No learning or employment outcomes from the event were reported."
+    ],
+    "audio": {
+      "id": "f78a2554-9afb-5670-b906-08a481300c80",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f78a2554-9afb-5670-b906-08a481300c80.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "vgo-reports-a-noninfringement-verdict-in-its-patent-dispute-with-intouch-2012-12-03",
+    "lang": "en",
+    "title": "VGo Reports a Noninfringement Verdict in Its Patent Dispute With InTouch",
+    "description": "VGo Communications said a federal district court jury returned a November 29 verdict finding that it did not infringe the patent claims asserted by InTouch Technologies, doing business as InTouch Health. VGo's December 3 release recounted an earlier licensing discussion and litigation filed in 2011.",
+    "original": "2012-12-03",
+    "published": "2012-12-03",
+    "source": "https://www.vgocom.com/vgo-prevails-robotic-telepresence-patent-lawsuit-brought-intouch-health",
+    "paragraphs": [
+      "VGo Communications said a federal district court jury returned a November 29 verdict finding that it did not infringe the patent claims asserted by InTouch Technologies, doing business as InTouch Health. VGo's December 3 release recounted an earlier licensing discussion and litigation filed in 2011.",
+      "The announcement presents one party's account of the verdict; it does not establish the outcome of any later proceedings or other patent disputes. Separate patent-office reexamination requests are distinct from the jury verdict. The company did not demonstrate measured healthcare cost or patient outcomes attributable to the decision."
+    ],
+    "audio": {
+      "id": "f8791713-4fc2-5977-b0a3-662939e5f0bd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8791713-4fc2-5977-b0a3-662939e5f0bd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "toyota-unveils-a-violin-playing-robot-and-a-personal-mobility-concept-2007-12-06",
     "lang": "en",
     "title": "Toyota Unveils a Violin-Playing Robot and a Personal Mobility Concept",

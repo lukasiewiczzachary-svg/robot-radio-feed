@@ -3081,6 +3081,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/f8791713-4fc2-5977-b0a3-662939e5f0bd.mp3",
+     "audio_bytes": 2156921,
+     "audio_sha256": "9dbee81ad79a2aafb84d231f9abf4182939834d22ae753ebc962f77dfd2631cc",
+     "event_id": "robotics-capital-vgo-reports-a-noninfringement-verdict-in-its-patent-dispute-with-intouch-2012-12-03",
+     "guid": "f8791713-4fc2-5977-b0a3-662939e5f0bd",
+     "locale": "en-us",
+     "source_ids": [
+      "df23dc9955ab3d18529ccd08710288cf091741e90c4f86365e81c5f186654881"
+     ],
+     "source_url": "https://www.vgocom.com/vgo-prevails-robotic-telepresence-patent-lawsuit-brought-intouch-health"
+    },
+    {
      "audio": "audio/ac5855d5-53a4-5252-bbc8-12bedeecb50c.mp3",
      "audio_bytes": 2332673,
      "audio_sha256": "a29ae38147612531ac3de66bbcc8e0672891cf02119bc85e5f968830542bbc0f",
@@ -4418,6 +4430,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f78a2554-9afb-5670-b906-08a481300c80.mp3",
+     "audio_bytes": 2173012,
+     "audio_sha256": "e02356303b953a8c6b30d465f7c407110602014d0e83e7cad83e79362c198bb3",
+     "event_id": "the-human-shift-west-virginia-plans-a-student-digital-futures-expo-featuring-robotics-2026-12-03",
+     "guid": "f78a2554-9afb-5670-b906-08a481300c80",
+     "locale": "en-us",
+     "source_ids": [
+      "74fcdf3c62362407a0967845bc6c09edbc509ab2e894cfa859e3f408de2f05ba"
+     ],
+     "source_url": "https://wvde.us/articles/students-showcase-career-readiness-during-digital-futures-expo-charleston"
+    },
     {
      "audio": "audio/add8d4b8-9879-5700-a23e-b0fa3dedd4a2.mp3",
      "audio_bytes": 2367154,
