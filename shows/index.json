@@ -570,6 +570,18 @@
    "feed": "shows/driverless-transit/feed.xml",
    "items": [
     {
+     "audio": "audio/37415940-eaf1-5baa-9f1f-af27fb0eff2a.mp3",
+     "audio_bytes": 2145009,
+     "audio_sha256": "1783337665d76a13877dd59dedea95b3c4d6e42d68d505d67d29530097c18aba",
+     "event_id": "driverless-transit-north-carolina-a-t-builds-accessibility-into-an-automated-research-van-2026-12-01",
+     "guid": "37415940-eaf1-5baa-9f1f-af27fb0eff2a",
+     "locale": "en-us",
+     "source_ids": [
+      "c28d4345ca6de8f1503bfd679a31d7da2130523f6cd816b45fbc7a029f0e00b4"
+     ],
+     "source_url": "https://www.ncat.edu/news/2026/12/ada-accessible-van.php"
+    },
+    {
      "audio": "audio/4ac1315d-cfb7-8281-8b95-edd7a270d90a.mp3",
      "audio_bytes": 2559416,
      "audio_sha256": "4ac1315dcfb782818b95edd7a270d90a98f5b557dd9082becded2cdf3e43be66",
@@ -1598,6 +1610,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/b8955dd0-d8f4-5294-ba7d-f61d094c717e.mp3",
+     "audio_bytes": 2238632,
+     "audio_sha256": "8494350ab030fa88b67ce699543143fee4a94f35a2cdb511eb5e065a37cb91cb",
+     "event_id": "pick-pack-sort-id-logistics-iberia-plans-three-new-autostore-systems-2026-12-03",
+     "guid": "b8955dd0-d8f4-5294-ba7d-f61d094c717e",
+     "locale": "en-us",
+     "source_ids": [
+      "6ec1495953db3d3a8fd81b83253f16b43f46202c053d92b6dd7a6fa249517a48"
+     ],
+     "source_url": "https://www.id-logistics.com/media/sites/3/2026/12/PR-ID-Logistics-Iberia.pdf"
+    },
+    {
      "audio": "audio/ab763a96-4e48-4ae2-5ce7-735d2542687f.mp3",
      "audio_bytes": 2583239,
      "audio_sha256": "ab763a964e484ae25ce7735d2542687fe1a17f8a2455a24a802e937134d48671",
@@ -1807,6 +1831,30 @@
   "planetary-rovers": {
    "feed": "shows/planetary-rovers/feed.xml",
    "items": [
+    {
+     "audio": "audio/b084f2d8-66c8-5c36-98e1-515fba924eee.mp3",
+     "audio_bytes": 2160892,
+     "audio_sha256": "b6db1639bc62db7687bffe7b3233601f82a64f9a6a97be28fd38608443bfb352",
+     "event_id": "planetary-rovers-opportunity-uses-north-facing-slopes-to-work-through-a-martian-winter-2017-12-06",
+     "guid": "b084f2d8-66c8-5c36-98e1-515fba924eee",
+     "locale": "en-us",
+     "source_ids": [
+      "adf0848b76f0c767d7dcc2d49f84d39c6344a357ac554b0a2830459507dbf3c0"
+     ],
+     "source_url": "https://www.jpl.nasa.gov/news/nasa-mars-rover-teams-tilted-winter-strategy-works/"
+    },
+    {
+     "audio": "audio/5864f401-a561-5fc0-b91e-40fad827f43a.mp3",
+     "audio_bytes": 2128291,
+     "audio_sha256": "16228068ae8f145e6d33c8befdf269c88a282b47f8fff8ee619c7ce63c7624f3",
+     "event_id": "planetary-rovers-insights-arm-takes-stock-of-its-martian-worksite-2018-12-06",
+     "guid": "5864f401-a561-5fc0-b91e-40fad827f43a",
+     "locale": "en-us",
+     "source_ids": [
+      "56027606245feb1f9a3df6458f71041a37adfbfc1c702424536d78227e63ccdf"
+     ],
+     "source_url": "https://www.jpl.nasa.gov/news/nasas-mars-insight-flexes-its-arm/"
+    },
     {
      "audio": "audio/dd4e5c3a-4c96-1c36-10ce-020c3801a6be.mp3",
      "audio_bytes": 2677907,
@@ -2372,6 +2420,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/226bc5a2-592c-5402-8f86-92bd8c4ae83a.mp3",
+     "audio_bytes": 2075628,
+     "audio_sha256": "172d94e6140a5362c7c5af736c6e5297271b0781c4f8bda61d0d9eb7a8ff9537",
+     "event_id": "robotics-capital-france-backs-carvolixs-stroke-robotics-program-ahead-of-a-first-human-study-2026-12-03",
+     "guid": "226bc5a2-592c-5402-8f86-92bd8c4ae83a",
+     "locale": "en-us",
+     "source_ids": [
+      "5bd54c4e4be0686af59194646b1e6d2d1b71ef0b2e7837c0cfa25eb580498e4f"
+     ],
+     "source_url": "https://nwr.eqs-cockpit.com/fncls2.ssx?code_str=RALAMYXIJV&fn=download2_file"
+    },
     {
      "audio": "audio/3292332f-0b47-53ca-98c8-8ea6fb5ba3b2.mp3",
      "audio_bytes": 2093182,

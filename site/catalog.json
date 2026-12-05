@@ -1,6 +1,113 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "france-backs-carvolixs-stroke-robotics-program-ahead-of-a-first-human-study-2026-12-03",
+    "lang": "en",
+    "title": "France Backs Carvolix’s Stroke Robotics Program Ahead of a First Human Study",
+    "description": "Carvolix announced €1.98 million in funding for ARTEDRONE under France 2030. Bpifrance is administering the award for the French government. Half is a grant and half a repayable advance; Carvolix did not specify the repayment terms. The company expects to use the money to finish development and prepare a regulatory submission for a first study in people, which it plans for late 2027. It did not announce that the study had started, that the device was authorized for marketing, or that it had shown benefit in patients.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://nwr.eqs-cockpit.com/fncls2.ssx?code_str=RALAMYXIJV&fn=download2_file",
+    "paragraphs": [
+      "Carvolix announced €1.98 million in funding for ARTEDRONE under France 2030. Bpifrance is administering the award for the French government. Half is a grant and half a repayable advance; Carvolix did not specify the repayment terms. The company expects to use the money to finish development and prepare a regulatory submission for a first study in people, which it plans for late 2027. It did not announce that the study had started, that the device was authorized for marketing, or that it had shown benefit in patients.",
+      "The award is one of four under a France 2030 call for implantable medical devices and surgical robotics. It is distinct from the €20 million private placement Carvolix announced earlier the same day. Those financings support different kinds of work: the public award is for getting this research program ready for regulatory review, while the equity raise gives the company capital across its operations. The next milestone to watch is not a larger number. It is evidence that the planned study has actually moved beyond preparation.",
+      "Cover: AI-generated editorial illustration of a generic French research institution. It does not depict a Carvolix facility or device."
+    ],
+    "audio": {
+      "id": "226bc5a2-592c-5402-8f86-92bd8c4ae83a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/226bc5a2-592c-5402-8f86-92bd8c4ae83a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "id-logistics-iberia-plans-three-new-autostore-systems-2026-12-03",
+    "lang": "en",
+    "title": "ID Logistics Iberia Plans Three New AutoStore Systems",
+    "description": "ID Logistics Iberia plans three AutoStore installations for 2027, designed for customers in healthcare, fast-moving consumer goods and cosmetics. In its December 3 announcement, the company pointed to an existing operation in Catalonia as a concrete example. The company said the system has run since July, handling more than 20,000 product references with 46 robots and 37,500 bins. Some 4,800 bins sit in a temperature-controlled area. That indicates different storage needs within the same operation; it does not establish a throughput, fulfillment or labor result.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.id-logistics.com/media/sites/3/2026/12/PR-ID-Logistics-Iberia.pdf",
+    "paragraphs": [
+      "ID Logistics Iberia plans three AutoStore installations for 2027, designed for customers in healthcare, fast-moving consumer goods and cosmetics. In its December 3 announcement, the company pointed to an existing operation in Catalonia as a concrete example. The company said the system has run since July, handling more than 20,000 product references with 46 robots and 37,500 bins. Some 4,800 bins sit in a temperature-controlled area. That indicates different storage needs within the same operation; it does not establish a throughput, fulfillment or labor result.",
+      "Two warehouse openings are on a separate timetable: an 80,000-square-meter campus in Tórtola de Henares, Guadalajara, in May 2027, and a 13,000-square-meter warehouse serving healthcare and consumer-goods customers in Las Palmas, in the first quarter of 2027. The release does not identify which buildings will house the three new systems. The story to follow is how much of each order the new equipment handles, and which picking work remains outside the system.",
+      "Related listening:"
+    ],
+    "audio": {
+      "id": "b8955dd0-d8f4-5294-ba7d-f61d094c717e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b8955dd0-d8f4-5294-ba7d-f61d094c717e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "driverless-transit",
+    "show_name": "Driverless Transit",
+    "key": "north-carolina-a-t-builds-accessibility-into-an-automated-research-van-2026-12-01",
+    "lang": "en",
+    "title": "North Carolina A&T Builds Accessibility Into an Automated Research Van",
+    "description": "North Carolina A&T State University unveiled an adapted Chrysler Pacifica at Gateway Research Park’s North Campus in Browns Summit on December 1, 2026. The university says the automated research van lowers toward the pavement and extends a passenger-side wheelchair ramp. Its Center for Regional and Rural Connected Communities will use the van to study boarding, automated navigation and the needs of riders with disabilities, including people in rural areas with few other transportation options.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.ncat.edu/news/2026/12/ada-accessible-van.php",
+    "paragraphs": [
+      "North Carolina A&T State University unveiled an adapted Chrysler Pacifica at Gateway Research Park’s North Campus in Browns Summit on December 1, 2026. The university says the automated research van lowers toward the pavement and extends a passenger-side wheelchair ramp. Its Center for Regional and Rural Connected Communities will use the van to study boarding, automated navigation and the needs of riders with disabilities, including people in rural areas with few other transportation options.",
+      "Doctoral student Ja’Quan Blanks helped inform the project from his experience as a mobility-scooter user who does not drive. The research builds on the university’s earlier AggieAuto shuttle work in Greensboro. Audio, visual and tactile interfaces are prospective studies, not features verified in the current vehicle. The demonstration did not announce a public route, schedule, unattended service or independent accessibility and safety results."
+    ],
+    "audio": {
+      "id": "37415940-eaf1-5baa-9f1f-af27fb0eff2a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/37415940-eaf1-5baa-9f1f-af27fb0eff2a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "opportunity-uses-north-facing-slopes-to-work-through-a-martian-winter-2017-12-06",
+    "lang": "en",
+    "title": "Opportunity Uses North-Facing Slopes to Work Through a Martian Winter",
+    "description": "NASA reported on December 6, 2017 that Opportunity had passed the darkest weeks of its eighth Martian winter while continuing to study Perseverance Valley. JPL’s team picked a series of north-facing stops along the south edge of the valley channel. Tilting the rover’s solar panels toward the winter Sun helped supply power for observations between drives.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://www.jpl.nasa.gov/news/nasa-mars-rover-teams-tilted-winter-strategy-works/",
+    "paragraphs": [
+      "NASA reported on December 6, 2017 that Opportunity had passed the darkest weeks of its eighth Martian winter while continuing to study Perseverance Valley. JPL’s team picked a series of north-facing stops along the south edge of the valley channel. Tilting the rover’s solar panels toward the winter Sun helped supply power for observations between drives.",
+      "JPL power operations lead Jennifer Herman described recent dust clearing on the arrays, not a guarantee against future dust storms. Project scientist Matt Golombek said the team was still looking for evidence about how the valley formed. The flatter deposits lower in the valley could offer clues, but would give the rover fewer options for favorable solar tilt."
+    ],
+    "audio": {
+      "id": "b084f2d8-66c8-5c36-98e1-515fba924eee",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b084f2d8-66c8-5c36-98e1-515fba924eee.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "insights-arm-takes-stock-of-its-martian-worksite-2018-12-06",
+    "lang": "en",
+    "title": "InSight’s Arm Takes Stock of Its Martian Worksite",
+    "description": "NASA’s Jet Propulsion Laboratory released images on December 6, 2018 of InSight’s unstowed robotic arm and the surface at Elysium Planitia. The pictures were received December 4. The nearly two-meter arm carries the elbow-mounted Instrument Deployment Camera, which the team plans to use to survey potential positions for a seismometer and heat flow probe before placing either one on the ground.",
+    "original": "2018-12-06",
+    "published": "2018-12-06",
+    "source": "https://www.jpl.nasa.gov/news/nasas-mars-insight-flexes-its-arm/",
+    "paragraphs": [
+      "NASA’s Jet Propulsion Laboratory released images on December 6, 2018 of InSight’s unstowed robotic arm and the surface at Elysium Planitia. The pictures were received December 4. The nearly two-meter arm carries the elbow-mounted Instrument Deployment Camera, which the team plans to use to survey potential positions for a seismometer and heat flow probe before placing either one on the ground.",
+      "Principal investigator Bruce Banerdt said the team planned to assemble a more detailed mosaic. Project manager Tom Hoffman said dust on the separate, under-deck Instrument Context Camera would not prevent it from providing useful views. Early fault monitoring briefly interrupted imaging; pictures resumed the next day. This was preparation for deployment, not a report that either instrument had been placed or calibrated."
+    ],
+    "audio": {
+      "id": "5864f401-a561-5fc0-b91e-40fad827f43a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5864f401-a561-5fc0-b91e-40fad827f43a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "matsushita-teaches-two-robots-the-path-of-the-part-they-share-1994-12-06",
