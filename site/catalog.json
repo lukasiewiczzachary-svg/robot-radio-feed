@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06",
+    "lang": "en",
+    "title": "A Mobile Robot’s Travel Time Becomes a Measure of Route Cost",
+    "description": "Pragna Das and Lluís Ribas-Xirgo published a study on December 6, 2024 in the World Electric Vehicle Journal investigating indoor robot route planning through observed travel times rather than separately modeling every physical factor that affects a journey.",
+    "original": "2024-12-06",
+    "published": "2024-12-06",
+    "source": "https://www.mdpi.com/2032-6653/15/12/565",
+    "paragraphs": [
+      "Pragna Das and Lluís Ribas-Xirgo published a study on December 6, 2024 in the World Electric Vehicle Journal investigating indoor robot route planning through observed travel times rather than separately modeling every physical factor that affects a journey.",
+      "The researchers gathered observations with physical robots in a small-scale transportation system and compared paths computed using heuristic, static and dynamic travel-time estimates. The abstract reports an average 15% saving in transportation time in the authors' comparisons; the detailed results vary across maps and methods.",
+      "The study is not a report of commercial fleet operation or guaranteed time savings. It investigates how the observed time needed to move between points can inform route-cost estimates under changing conditions."
+    ],
+    "audio": {
+      "id": "3208ab74-1422-56fa-8217-5c4ebccee781",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3208ab74-1422-56fa-8217-5c4ebccee781.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-robot-programming-course-in-ulm-prepares-to-make-room-for-more-students-2017-12-06",
+    "lang": "en",
+    "title": "A Robot-Programming Course in Ulm Prepares to Make Room for More Students",
+    "description": "KUKA reported on December 6, 2017 that an elective robotics course at Ulm University of Applied Sciences had more demand than available places. Professors Klaus Schlickenrieder and Manfred Wehrheim combined theory with group projects using a KR 3 AGILUS robot cell and a KR 30 robot.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://www.kuka.com/hu-hu/v%C3%A1llalat/sajt%C3%B3/news/2017/11/robotprogramoz%C3%A1st-tanulnak-a-hallgat%C3%B3k",
+    "paragraphs": [
+      "KUKA reported on December 6, 2017 that an elective robotics course at Ulm University of Applied Sciences had more demand than available places. Professors Klaus Schlickenrieder and Manfred Wehrheim combined theory with group projects using a KR 3 AGILUS robot cell and a KR 30 robot.",
+      "One student group programmed the smaller robot to pick up a pencil and draw shapes, and to arrange cylindrical pieces into a pyramid. Another group was developing the application and improving the gripper. The college was installing virtual-controller and simulation software to let students prepare programs offline.",
+      "The software was planned for a future winter semester. The report does not establish increased enrollment, measured teaching outcomes, or a completed cloud connection."
+    ],
+    "audio": {
+      "id": "fbdadfa6-641f-5b71-9ca3-e092ca68fdfe",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbdadfa6-641f-5b71-9ca3-e092ca68fdfe.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "a-remotely-steerable-catheter-idea-wins-recognition-at-an-inventors-competition-2018-12-06",

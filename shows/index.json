@@ -692,6 +692,18 @@
    "feed": "shows/fleet-control/feed.xml",
    "items": [
     {
+     "audio": "audio/3208ab74-1422-56fa-8217-5c4ebccee781.mp3",
+     "audio_bytes": 2244274,
+     "audio_sha256": "fb63819b1e971b6ef37dc37a563c06774ab2db40f5e1f23072fccb792b052934",
+     "event_id": "fleet-control-a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06",
+     "guid": "3208ab74-1422-56fa-8217-5c4ebccee781",
+     "locale": "en-us",
+     "source_ids": [
+      "c3dfac14c74f378cc62d3c415036897bc1ccb4147e2887227525862f02cd8011"
+     ],
+     "source_url": "https://www.mdpi.com/2032-6653/15/12/565"
+    },
+    {
      "audio": "audio/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa.mp3",
      "audio_bytes": 1951703,
      "audio_sha256": "a4164efae2655c5845436998e17927f090de2f1b3ff06311b959898b87554172",
@@ -3326,6 +3338,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/fbdadfa6-641f-5b71-9ca3-e092ca68fdfe.mp3",
+     "audio_bytes": 1951703,
+     "audio_sha256": "dc7f71d71b12378b5093c46e2008969932ad3e1bd89727a4fdfdea83fc3832bb",
+     "event_id": "the-human-shift-a-robot-programming-course-in-ulm-prepares-to-make-room-for-more-students-2017-12-06",
+     "guid": "fbdadfa6-641f-5b71-9ca3-e092ca68fdfe",
+     "locale": "en-us",
+     "source_ids": [
+      "d95685a0c67fb837b7f443bb882210352bdf40d596292425fbec8b52aa35dfce"
+     ],
+     "source_url": "https://www.kuka.com/hu-hu/v%C3%A1llalat/sajt%C3%B3/news/2017/11/robotprogramoz%C3%A1st-tanulnak-a-hallgat%C3%B3k"
+    },
     {
      "audio": "audio/f82d48ed-13c9-5f65-8701-74bc61dee602.mp3",
      "audio_bytes": 2276248,

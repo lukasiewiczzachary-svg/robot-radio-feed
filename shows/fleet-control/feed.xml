@@ -150,5 +150,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e4f4f690-8bb0-5cc0-b264-d7b17c1234aa.mp3" length="1951703" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Mobile Robot’s Travel Time Becomes a Measure of Route Cost</title>
+<description>Pragna Das and Lluís Ribas-Xirgo published a study on December 6, 2024 in the World Electric Vehicle Journal investigating indoor robot route planning through observed travel times rather than separately modeling every physical factor that affects a journey.
+
+The researchers gathered observations with physical robots in a small-scale transportation system and compared paths computed using heuristic, static and dynamic travel-time estimates. The abstract reports an average 15% saving in transportation time in the authors&#x27; comparisons; the detailed results vary across maps and methods.
+
+The study is not a report of commercial fleet operation or guaranteed time savings. It investigates how the observed time needed to move between points can inform route-cost estimates under changing conditions.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06/
+
+Original source: https://www.mdpi.com/2032-6653/15/12/565
+
+Related on Robot Radio:
+• Fleet Control: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml
+• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/a-mobile-robots-travel-time-becomes-a-measure-of-route-cost-2024-12-06/</link>
+<guid isPermaLink="false">3208ab74-1422-56fa-8217-5c4ebccee781</guid>
+<pubDate>Sat, 05 Dec 2026 08:05:04 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/3208ab74-1422-56fa-8217-5c4ebccee781-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3208ab74-1422-56fa-8217-5c4ebccee781.mp3" length="2244274" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>
