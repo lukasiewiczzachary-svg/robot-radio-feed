@@ -3105,6 +3105,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/d057682e-21d9-5e03-a105-1a289d3e4dec.mp3",
+     "audio_bytes": 2223794,
+     "audio_sha256": "a92887721a5869a99b7fe69f10c69958b7c58c743fc8fdc5f0dc763b8a1da86b",
+     "event_id": "robotics-capital-fort-listing-disclosure-2026-11-16",
+     "guid": "d057682e-21d9-5e03-a105-1a289d3e4dec",
+     "locale": "en-us",
+     "source_ids": [
+      "f30cb586d6e4e1c999bda4104169256d3cfd6c3255e07f7dec9cee1a825b119d"
+     ],
+     "source_url": "https://www.fortrobotics.com/news/fort-robotics-reports-strong-2026-momentum-as-company-progresses-towards-a-public-listing-in-partnership-with-newbury-street-ii-acquisition-corp"
+    },
+    {
      "audio": "audio/2391e95d-b388-57eb-a9c5-48147ad5cfed.mp3",
      "audio_bytes": 2334554,
      "audio_sha256": "8ee69b9c2e566e83f4fd223e91e9f7eaba7bd8decd39303f07ba7bba1d36701a",
