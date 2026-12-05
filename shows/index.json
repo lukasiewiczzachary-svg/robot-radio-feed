@@ -4953,6 +4953,18 @@
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
     {
+     "audio": "audio/14463f2f-0a33-560a-88c5-32bdfa93421f.mp3",
+     "audio_bytes": 2186596,
+     "audio_sha256": "9a9ddf98251daf15f7ae6421410953038a1974f2dda62210f796da6fbb83cf87",
+     "event_id": "the-safety-case-locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12",
+     "guid": "14463f2f-0a33-560a-88c5-32bdfa93421f",
+     "locale": "en-us",
+     "source_ids": [
+      "de0f5b590b3b5e04db7a3db95cb8f569eea17e999b4cfb09e13e539ee8b767ad"
+     ],
+     "source_url": "https://locusrobotics.com/news/ce-certification-vector-robot/"
+    },
+    {
      "audio": "audio/edc333f3-46f0-5a0c-b236-6272f9a411d4.mp3",
      "audio_bytes": 2279174,
      "audio_sha256": "229568fb3bf6a2aa3295aea40b11be003f3910cc410030b9ef88354f0470835b",
@@ -5312,6 +5324,30 @@
    "feed": "shows/warehouse-on-wheels/feed.xml",
    "items": [
     {
+     "audio": "audio/429f6626-6e53-5481-b8ce-1b0f52e1ebb1.mp3",
+     "audio_bytes": 2431102,
+     "audio_sha256": "dbc5c26b8a59180ea8ff9170095cca5f8848177e4c4dab5e56ece8449a90c3e6",
+     "event_id": "warehouse-on-wheels-corvus-robotics-recruits-a-former-kiva-executive-to-its-board-2024-12-12",
+     "guid": "429f6626-6e53-5481-b8ce-1b0f52e1ebb1",
+     "locale": "en-us",
+     "source_ids": [
+      "0ea9d6d3fe6ab67bac73ea95407e838d98b6d447d972062a6940dcf138018661"
+     ],
+     "source_url": "https://www.corvus-robotics.com/pr-rob-stevens"
+    },
+    {
+     "audio": "audio/8cafcd2b-d8d4-5225-bb15-61f2eae5d80e.mp3",
+     "audio_bytes": 2410831,
+     "audio_sha256": "f51d62c7789645ce0673a0033ebbe78cb32329a1394b34c4b27fe2c75aaa70e7",
+     "event_id": "warehouse-on-wheels-numove-builds-a-warehouse-automation-test-center-in-montreal-2024-12-12",
+     "guid": "8cafcd2b-d8d4-5225-bb15-61f2eae5d80e",
+     "locale": "en-us",
+     "source_ids": [
+      "27ea356ed9099c09c0fc473b8b468a0c3c2a430171d148977e06002936b293f8"
+     ],
+     "source_url": "https://numovegroup.com/2024/12/12/center-excellence-automated-warehouse/"
+    },
+    {
      "audio": "audio/ef70364c-2975-5c2b-b459-3969f3fd72ee.mp3",
      "audio_bytes": 2163399,
      "audio_sha256": "d22007aa24e5fdd6d26ced9958bf707fcb8b610daf572e9dc550e64517ecf7e8",
@@ -5619,6 +5655,18 @@
    "feed": "shows/mit-robotics-desk/feed.xml",
    "title": "MIT Robotics Desk",
    "items": [
+    {
+     "audio": "audio/1c5a753d-792c-5fdb-8157-27e8ec224522.mp3",
+     "audio_bytes": 2389097,
+     "audio_sha256": "d03b25c97c5bc0b7fe0cee882161110f3209606a64da4327826fc881bbd6d91d",
+     "event_id": "mit-robotics-desk-mit-brings-robotics-into-its-generative-ai-symposium-2023-12-11",
+     "guid": "1c5a753d-792c-5fdb-8157-27e8ec224522",
+     "locale": "en-us",
+     "source_ids": [
+      "afe2b5142ea37f0025fb1de6865821334bcb09bd5c1ae1efa1d70ff816fc7254"
+     ],
+     "source_url": "https://news.mit.edu/2023/mit-generative-ai-week-fosters-dialogue-across-disciplines-1211"
+    },
     {
      "audio": "audio/f93ed2e2-83c2-5599-b87d-738e87382ebb.mp3",
      "audio_bytes": 2313029,

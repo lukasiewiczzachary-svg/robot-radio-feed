@@ -1,6 +1,92 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "corvus-robotics-recruits-a-former-kiva-executive-to-its-board-2024-12-12",
+    "lang": "en",
+    "title": "Corvus Robotics Recruits a Former Kiva Executive to Its Board",
+    "description": "Corvus Robotics announced the appointment of Rob Stevens, a former Kiva Systems commercial executive, to its board. The Mountain View company sells warehouse inventory management systems and said Stevens would advise on sales, commercial strategy and partnerships.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://www.corvus-robotics.com/pr-rob-stevens",
+    "paragraphs": [
+      "Corvus Robotics announced the appointment of Rob Stevens, a former Kiva Systems commercial executive, to its board. The Mountain View company sells warehouse inventory management systems and said Stevens would advise on sales, commercial strategy and partnerships.",
+      "Stevens joined Kiva early and held responsibilities in business development, sales, product management and international expansion before its acquisition by Amazon in March 2012. Corvus cited that commercial experience as a reason for the appointment, not as evidence of equivalent future growth.",
+      "The announcement illustrates the business challenges facing companies bringing robotics products into established distribution operations. It does not announce a new customer deployment or an independent measure of inventory performance."
+    ],
+    "audio": {
+      "id": "429f6626-6e53-5481-b8ce-1b0f52e1ebb1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/429f6626-6e53-5481-b8ce-1b0f52e1ebb1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "numove-builds-a-warehouse-automation-test-center-in-montreal-2024-12-12",
+    "lang": "en",
+    "title": "NūMove Builds a Warehouse Automation Test Center in Montreal",
+    "description": "Canadian warehouse automation supplier NūMove Robotics & Vision announced that it was developing a dedicated Center of Excellence in Anjou, Montreal. Its planned 20,000-square-foot facility represents an investment exceeding C$2 million, according to the company. Rather than a customer distribution center, the site is intended to demonstrate and test how several types of automation can work together.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://numovegroup.com/2024/12/12/center-excellence-automated-warehouse/",
+    "paragraphs": [
+      "Canadian warehouse automation supplier NūMove Robotics & Vision announced that it was developing a dedicated Center of Excellence in Anjou, Montreal. Its planned 20,000-square-foot facility represents an investment exceeding C$2 million, according to the company. Rather than a customer distribution center, the site is intended to demonstrate and test how several types of automation can work together.",
+      "The company said its mixed-palletizing system and a compact version of InnoPick automated storage had already been integrated into the demonstration line. Other cells were being installed, and a formal launch was planned for 2025. NūMove presented the project as a space to test customers' products, develop its technology, train staff and collaborate with suppliers.",
+      "The project is an example of the importance of integration and representative testing in warehouse automation. The announcement does not establish the completed center's performance, customer results or a launch date beyond the stated year."
+    ],
+    "audio": {
+      "id": "8cafcd2b-d8d4-5225-bb15-61f2eae5d80e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8cafcd2b-d8d4-5225-bb15-61f2eae5d80e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12",
+    "lang": "en",
+    "title": "Locus Reports CE Certification for Its Vector Warehouse Robot",
+    "description": "In a release dated December 12, 2024, Locus Robotics announced that its Locus Vector mobile warehouse robot had achieved what the company called CE certification. The issuer described Vector as complementing its existing Origin fleets for case handling, replenishment and returns.",
+    "original": "2024-12-12",
+    "published": "2024-12-12",
+    "source": "https://locusrobotics.com/news/ce-certification-vector-robot/",
+    "paragraphs": [
+      "In a release dated December 12, 2024, Locus Robotics announced that its Locus Vector mobile warehouse robot had achieved what the company called CE certification. The issuer described Vector as complementing its existing Origin fleets for case handling, replenishment and returns.",
+      "Locus reported existing use at multiple customer sites. Its announcement does not supply the underlying declaration, certificate scope or independent evaluation results, nor does it establish conformance or safety of every integrated warehouse installation."
+    ],
+    "audio": {
+      "id": "14463f2f-0a33-560a-88c5-32bdfa93421f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14463f2f-0a33-560a-88c5-32bdfa93421f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "mit-robotics-desk",
+    "show_name": "MIT Robotics Desk",
+    "key": "mit-brings-robotics-into-its-generative-ai-symposium-2023-12-11",
+    "lang": "en",
+    "title": "MIT Brings Robotics Into Its Generative AI Symposium",
+    "description": "On December 11, 2023, MIT News published a report on MIT’s late-November Generative AI Week, including a keynote from robotics professor emeritus Rodney Brooks on the intersection of robotics and generative AI. The flagship symposium was chaired by Daniela Rus and co-chaired by Cynthia Breazeal and Sertac Karaman.",
+    "original": "2023-12-11",
+    "published": "2023-12-11",
+    "source": "https://news.mit.edu/2023/mit-generative-ai-week-fosters-dialogue-across-disciplines-1211",
+    "paragraphs": [
+      "On December 11, 2023, MIT News published a report on MIT’s late-November Generative AI Week, including a keynote from robotics professor emeritus Rodney Brooks on the intersection of robotics and generative AI. The flagship symposium was chaired by Daniela Rus and co-chaired by Cynthia Breazeal and Sertac Karaman.",
+      "The report describes discussion and cross-disciplinary programming, not a new experiment, product release, or proof that generative models can reliably control physical robots."
+    ],
+    "audio": {
+      "id": "1c5a753d-792c-5fdb-8157-27e8ec224522",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1c5a753d-792c-5fdb-8157-27e8ec224522.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/mit-robotics-desk/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "symbotic-completes-its-ohmnilabs-acquisition-2024-12-12",
