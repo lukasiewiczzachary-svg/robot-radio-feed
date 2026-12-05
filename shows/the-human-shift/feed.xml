@@ -302,5 +302,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/23cd85b4-2aae-5d2c-8825-37c18c34e93d-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/23cd85b4-2aae-5d2c-8825-37c18c34e93d.mp3" length="2516366" type="audio/mpeg"/>
 </item>
+<item>
+<title>Penn State AI Students Build a Rover Around a Simple Request</title>
+<description>**The Human Shift · Penn State University · December 3, 2026**
+
+Penn State World Campus students Matthew Chiaravalloti, Damon Reddy and Mia Schulze created a small rover for their master&#x27;s capstone while working full-time. They want the robot to identify and approach a requested boot in an indoor environment. Their work brings together a physical machine, AI research and a user interface.
+
+Capstone instructor Youakim Badr describes the project as an opportunity to connect coursework with practical engineering judgment. The students narrowed an outdoor concept to an indoor task and deferred additional objectives. The university describes ongoing educational development, not a completed object-retrieval system, assistive device or validated commercial deployment.
+
+[Original Penn State University report](https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/penn-state-ai-students-build-a-rover-around-a-simple-request-2026-12-03/
+
+Original source: https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot
+
+Related on Robot Radio:
+• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift
+• Robot Imitation Learning: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-imitation-learning</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>331</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-human-shift/en/penn-state-ai-students-build-a-rover-around-a-simple-request-2026-12-03/</link>
+<guid isPermaLink="false">8e0927b1-33d5-5ad2-868e-7df98b804cc3</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/8e0927b1-33d5-5ad2-868e-7df98b804cc3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e0927b1-33d5-5ad2-868e-7df98b804cc3.mp3" length="2652412" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

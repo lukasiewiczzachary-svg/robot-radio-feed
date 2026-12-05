@@ -91,5 +91,32 @@ Original source: https://www.multivu.com/players/English/8398251-sodexo-starship
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/7b5bf503-f5b3-4281-d4fc-78f3cadd0893-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b5bf503-f5b3-4281-d4fc-78f3cadd0893.mp3" length="2053058" type="audio/mpeg"/>
 </item>
+<item>
+<title>Serve Introduces a New Model for Its Sidewalk Delivery Robots</title>
+<description>December 2, 2026 | Sidewalk Dispatch
+
+Serve Robotics introduced its Shared-Space Foundation Model, describing a new software approach for robots operating in places shared with people. A company article published the same day by Rajesh Radhakrishan, Nitish Srivastava, Pranav Bajoria and Abhishek Bhatia explains the public-space challenge motivating the work.
+
+The team says the model draws on experience from more than 2,000 Serve robots that have operated in more than 150 U.S. neighborhoods. Those are issuer-reported figures about its delivery network, not the number of completed model upgrades or independently verified safety outcomes. The announcement concerns new software rather than a new city launch. It does not establish safety certification, reduced injuries, universal rollout or independent evidence of accessibility improvements.
+
+[Serve&#x27;s original company article](https://www.serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sidewalk-dispatch/en/serve-introduces-a-new-model-for-its-sidewalk-delivery-robots-2026-12-02/
+
+Original source: https://www.serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html
+
+Related on Robot Radio:
+• Sidewalk Dispatch: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sidewalk-dispatch
+• When Serve Robots Talked With Soccer Fans: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sidewalk-dispatch/en/when-serve-robots-talked-with-soccer-fans-2026-12-01/
+• What Just Eat’s Delivery Robot Survey Found: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sidewalk-dispatch/en/what-just-eats-delivery-robot-survey-found-2026-11-30/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>291</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sidewalk-dispatch/en/serve-introduces-a-new-model-for-its-sidewalk-delivery-robots-2026-12-02/</link>
+<guid isPermaLink="false">d220b78d-2213-59b6-91d3-ac74e9164c96</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/d220b78d-2213-59b6-91d3-ac74e9164c96-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d220b78d-2213-59b6-91d3-ac74e9164c96.mp3" length="2330583" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

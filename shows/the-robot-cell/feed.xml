@@ -986,5 +986,29 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2.mp3" length="1990573" type="audio/mpeg"/>
 </item>
+<item>
+<title>Schneider Electric and Delta Begin Joint Motion Hardware Research</title>
+<description>**The Robot Cell · Schneider Electric and Delta Electronics · December 2, 2026**
+
+Schneider Electric and Delta Electronics announced a research and development partnership covering selected industrial motion hardware, including servo drives, servomotors and functional-safety components. Both companies describe applications in robotics, material handling, packaging, electronics and other manufacturing equipment.
+
+The suppliers plan to maintain their separate platforms, proprietary software and customer relationships. Intended compatibility with their existing offerings remains subject to product-specific validation. Executives Gwenaelle Huet and Lisa Kao described the partnership as a way to broaden motion options and improve development speed; neither announcement establishes a new product launch, certification, deployment or measured performance result.
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/schneider-electric-and-delta-begin-joint-motion-hardware-research-2026-12-02/
+
+Original source: https://www.se.com/ww/en/about-us/newsroom/news/press-releases/Schneider-Electric-and-Delta-Electronics-partner-to-accelerate-nextgeneration-motion-technology-6b0ef945d3051b9e370580d3/
+
+Related on Robot Radio:
+• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>343</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/schneider-electric-and-delta-begin-joint-motion-hardware-research-2026-12-02/</link>
+<guid isPermaLink="false">e8e3aea3-dbed-583b-898f-b44241a2082c</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/e8e3aea3-dbed-583b-898f-b44241a2082c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8e3aea3-dbed-583b-898f-b44241a2082c.mp3" length="2748333" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

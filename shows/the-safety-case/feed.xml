@@ -190,5 +190,31 @@ Related on Robot Radio:
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/f1346fa3-fa6e-53f6-a863-c79669d22175-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3" length="1988483" type="audio/mpeg"/>
 </item>
+<item>
+<title>High AI Performance Was Not Enough to Meet a Safety Requirement</title>
+<description>**The Safety Case · Electronics · December 6, 2023**
+
+Antonio V. Silva Neto, Henrique L. Silva, João B. Camargo Jr., Jorge R. Almeida Jr. and Paulo S. Cugnasca of the University of São Paulo examined safety assurance for AI-based systems using configurable electronic hardware. Their Safety ArtISt research included a laboratory vehicle-related case study. The researchers reported strong conventional performance measures, yet concluded that their research system did not meet its specified quantitative safety requirements.
+
+The paper highlights the distinction between model performance and evidence of safety for a particular system and intended use. It is a research finding, not a certification result, road deployment or universal judgment about AI.
+
+[Original research in Electronics](https://doi.org/10.3390/electronics12244903).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/
+
+Original source: https://doi.org/10.3390/electronics12244903
+
+Related on Robot Radio:
+• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
+• Permission to Operate: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=permission-to-operate</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>345</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/</link>
+<guid isPermaLink="false">ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3" length="2761081" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

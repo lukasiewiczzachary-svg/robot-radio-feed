@@ -72,5 +72,32 @@ Original source: https://news.mit.edu/2014/mit-robot-may-accelerate-trials-for-s
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/30fbdd3c-e984-5b29-01c8-76e02550df83-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30fbdd3c-e984-5b29-01c8-76e02550df83.mp3" length="2249081" type="audio/mpeg"/>
 </item>
+<item>
+<title>A Rehabilitation Research Robot Records More Than Motion</title>
+<description>December 6, 2022 | Recovery Machines
+
+Arezki Abderrahim Chellal, José Lima, José Gonçalves, Florbela P. Fernandes, Fátima Pacheco, Fernando Monteiro, Thadeu Brito and Salviano Soares described a research platform integrating a commercially available UR3 robot arm with SmartHealth software and force and electromyography sensors. The team included researchers at Instituto Politécnico de Bragança and partner institutions in Portugal.
+
+In their preliminary feasibility study, the authors recorded data from four categories of upper-limb activity with the same healthy 24-year-old male subject. The robot&#x27;s range of motion and its cost were among the limitations identified. The research explores how different measurements can be collected, monitored and exported for later examination, not whether the system improves patient outcomes. Clinical trials remained future work, and the paper emphasizes the importance of therapist supervision.
+
+[Original study in Sensors](https://doi.org/10.3390/s22239532).
+
+Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/recovery-machines/en/a-rehabilitation-research-robot-records-more-than-motion-2022-12-06/
+
+Original source: https://doi.org/10.3390/s22239532
+
+Related on Robot Radio:
+• Recovery Machines: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=recovery-machines
+• Wearable Assistance: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance
+• When a Wrist Interface Was Tested on the Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/when-a-wrist-interface-was-tested-on-the-bench-2021-12-02/</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>327</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/recovery-machines/en/a-rehabilitation-research-robot-records-more-than-motion-2022-12-06/</link>
+<guid isPermaLink="false">48919764-5cda-52cb-a91f-ec7a150c86c6</guid>
+<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/48919764-5cda-52cb-a91f-ec7a150c86c6-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48919764-5cda-52cb-a91f-ec7a150c86c6.mp3" length="2617303" type="audio/mpeg"/>
+</item>
 </channel>
 </rss>

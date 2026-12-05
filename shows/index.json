@@ -2103,6 +2103,18 @@
    "feed": "shows/recovery-machines/feed.xml",
    "items": [
     {
+     "audio": "audio/48919764-5cda-52cb-a91f-ec7a150c86c6.mp3",
+     "audio_bytes": 2617303,
+     "audio_sha256": "687247fbf142a527b8b300940b7aad7181915752a50031dad77c64ba4a1569dc",
+     "event_id": "recovery-machines-a-rehabilitation-research-robot-records-more-than-motion-2022-12-06",
+     "guid": "48919764-5cda-52cb-a91f-ec7a150c86c6",
+     "locale": "en-us",
+     "source_ids": [
+      "ec2134bffad24713910734f8a384bb43909a74d065c820c3a10b29cb3c65fd8a"
+     ],
+     "source_url": "https://doi.org/10.3390/s22239532"
+    },
+    {
      "audio": "audio/ace481e7-2f0b-6e9f-8794-09251ceb99cc.mp3",
      "audio_bytes": 2605182,
      "audio_sha256": "ace481e72f0b6e9f879409251ceb99cc4076b39a3e538f79a8c3e04f28a833c6",
@@ -2823,6 +2835,18 @@
    "feed": "shows/sidewalk-dispatch/feed.xml",
    "items": [
     {
+     "audio": "audio/d220b78d-2213-59b6-91d3-ac74e9164c96.mp3",
+     "audio_bytes": 2330583,
+     "audio_sha256": "97312ed567365547a89d6b4b4c2f8935c3361fe21b8d0f3f00161981ea0428c3",
+     "event_id": "sidewalk-dispatch-serve-introduces-a-new-model-for-its-sidewalk-delivery-robots-2026-12-02",
+     "guid": "d220b78d-2213-59b6-91d3-ac74e9164c96",
+     "locale": "en-us",
+     "source_ids": [
+      "da11ba4b07b3882eaa09bd6fa2e774de9a6ec98c7325bdd5292ba0bc2e6a2e73"
+     ],
+     "source_url": "https://www.serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html"
+    },
+    {
      "audio": "audio/7e2f2c8d-7f91-695c-15aa-77584fdb4592.mp3",
      "audio_bytes": 2423579,
      "audio_sha256": "7e2f2c8d7f91695c15aa77584fdb45920b32df0a98b13101826aee28410a9bd8",
@@ -3267,6 +3291,18 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/8e0927b1-33d5-5ad2-868e-7df98b804cc3.mp3",
+     "audio_bytes": 2652412,
+     "audio_sha256": "d5925d9fc053431842a65aee7e4f62613781ac7ec846f890f6b2a4df6cca4b53",
+     "event_id": "the-human-shift-penn-state-ai-students-build-a-rover-around-a-simple-request-2026-12-03",
+     "guid": "8e0927b1-33d5-5ad2-868e-7df98b804cc3",
+     "locale": "en-us",
+     "source_ids": [
+      "7b0f0042413c3a67863149df9d9729499a05e1f4bdd67b18315279dd104d12e7"
+     ],
+     "source_url": "https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot"
+    },
+    {
      "audio": "audio/23cd85b4-2aae-5d2c-8825-37c18c34e93d.mp3",
      "audio_bytes": 2516366,
      "audio_sha256": "eb1edda18671350a6b880c7efdba17b2aa365c0b6d39576a13595a6982c1c82a",
@@ -3604,6 +3640,18 @@
   "the-robot-cell": {
    "feed": "shows/the-robot-cell/feed.xml",
    "items": [
+    {
+     "audio": "audio/e8e3aea3-dbed-583b-898f-b44241a2082c.mp3",
+     "audio_bytes": 2748333,
+     "audio_sha256": "fe8f65cd4c1e1803507d7fec8e1c6f066084b5e34eaa7160a86d3c7c4b435348",
+     "event_id": "the-robot-cell-schneider-electric-and-delta-begin-joint-motion-hardware-research-2026-12-02",
+     "guid": "e8e3aea3-dbed-583b-898f-b44241a2082c",
+     "locale": "en-us",
+     "source_ids": [
+      "edbef5d2642f275a58a55b7d3a904f1ce6f447cafa8ee3e45eaabf7e9a6cede3"
+     ],
+     "source_url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/Schneider-Electric-and-Delta-Electronics-partner-to-accelerate-nextgeneration-motion-technology-6b0ef945d3051b9e370580d3/"
+    },
     {
      "audio": "audio/8fa22dfe-ba8c-5b79-81f7-5ae2cd4700c2.mp3",
      "audio_bytes": 1990573,
@@ -4136,6 +4184,18 @@
   "the-safety-case": {
    "feed": "shows/the-safety-case/feed.xml",
    "items": [
+    {
+     "audio": "audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3",
+     "audio_bytes": 2761081,
+     "audio_sha256": "ede8672a2ff8661ddd572f84a8a49fa07398c884cc04dc784e3023012e7479f7",
+     "event_id": "the-safety-case-high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06",
+     "guid": "ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7",
+     "locale": "en-us",
+     "source_ids": [
+      "946bd38a7605f793e5d94c4707eee826daa761b317bb10d3f1aca50f206526fd"
+     ],
+     "source_url": "https://doi.org/10.3390/electronics12244903"
+    },
     {
      "audio": "audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3",
      "audio_bytes": 1988483,

@@ -1,6 +1,120 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "serve-introduces-a-new-model-for-its-sidewalk-delivery-robots-2026-12-02",
+    "lang": "en",
+    "title": "Serve Introduces a New Model for Its Sidewalk Delivery Robots",
+    "description": "December 2, 2026 | Sidewalk Dispatch",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html",
+    "paragraphs": [
+      "December 2, 2026 | Sidewalk Dispatch",
+      "Serve Robotics introduced its Shared-Space Foundation Model, describing a new software approach for robots operating in places shared with people. A company article published the same day by Rajesh Radhakrishan, Nitish Srivastava, Pranav Bajoria and Abhishek Bhatia explains the public-space challenge motivating the work.",
+      "The team says the model draws on experience from more than 2,000 Serve robots that have operated in more than 150 U.S. neighborhoods. Those are issuer-reported figures about its delivery network, not the number of completed model upgrades or independently verified safety outcomes. The announcement concerns new software rather than a new city launch. It does not establish safety certification, reduced injuries, universal rollout or independent evidence of accessibility improvements.",
+      "[Serve's original company article](https://www.serverobotics.com/blog/sidewalks-and-shared-spaces-the-next-frontier-for-autonomous-robots/index.html)."
+    ],
+    "audio": {
+      "id": "d220b78d-2213-59b6-91d3-ac74e9164c96",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d220b78d-2213-59b6-91d3-ac74e9164c96.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "schneider-electric-and-delta-begin-joint-motion-hardware-research-2026-12-02",
+    "lang": "en",
+    "title": "Schneider Electric and Delta Begin Joint Motion Hardware Research",
+    "description": "**The Robot Cell · Schneider Electric and Delta Electronics · December 2, 2026**",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/Schneider-Electric-and-Delta-Electronics-partner-to-accelerate-nextgeneration-motion-technology-6b0ef945d3051b9e370580d3/",
+    "paragraphs": [
+      "**The Robot Cell · Schneider Electric and Delta Electronics · December 2, 2026**",
+      "Schneider Electric and Delta Electronics announced a research and development partnership covering selected industrial motion hardware, including servo drives, servomotors and functional-safety components. Both companies describe applications in robotics, material handling, packaging, electronics and other manufacturing equipment.",
+      "The suppliers plan to maintain their separate platforms, proprietary software and customer relationships. Intended compatibility with their existing offerings remains subject to product-specific validation. Executives Gwenaelle Huet and Lisa Kao described the partnership as a way to broaden motion options and improve development speed; neither announcement establishes a new product launch, certification, deployment or measured performance result."
+    ],
+    "audio": {
+      "id": "e8e3aea3-dbed-583b-898f-b44241a2082c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8e3aea3-dbed-583b-898f-b44241a2082c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06",
+    "lang": "en",
+    "title": "High AI Performance Was Not Enough to Meet a Safety Requirement",
+    "description": "**The Safety Case · Electronics · December 6, 2023**",
+    "original": "2023-12-06",
+    "published": "2023-12-06",
+    "source": "https://doi.org/10.3390/electronics12244903",
+    "paragraphs": [
+      "**The Safety Case · Electronics · December 6, 2023**",
+      "Antonio V. Silva Neto, Henrique L. Silva, João B. Camargo Jr., Jorge R. Almeida Jr. and Paulo S. Cugnasca of the University of São Paulo examined safety assurance for AI-based systems using configurable electronic hardware. Their Safety ArtISt research included a laboratory vehicle-related case study. The researchers reported strong conventional performance measures, yet concluded that their research system did not meet its specified quantitative safety requirements.",
+      "The paper highlights the distinction between model performance and evidence of safety for a particular system and intended use. It is a research finding, not a certification result, road deployment or universal judgment about AI.",
+      "[Original research in Electronics](https://doi.org/10.3390/electronics12244903)."
+    ],
+    "audio": {
+      "id": "ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "recovery-machines",
+    "show_name": "Recovery Machines",
+    "key": "a-rehabilitation-research-robot-records-more-than-motion-2022-12-06",
+    "lang": "en",
+    "title": "A Rehabilitation Research Robot Records More Than Motion",
+    "description": "December 6, 2022 | Recovery Machines",
+    "original": "2022-12-06",
+    "published": "2022-12-06",
+    "source": "https://doi.org/10.3390/s22239532",
+    "paragraphs": [
+      "December 6, 2022 | Recovery Machines",
+      "Arezki Abderrahim Chellal, José Lima, José Gonçalves, Florbela P. Fernandes, Fátima Pacheco, Fernando Monteiro, Thadeu Brito and Salviano Soares described a research platform integrating a commercially available UR3 robot arm with SmartHealth software and force and electromyography sensors. The team included researchers at Instituto Politécnico de Bragança and partner institutions in Portugal.",
+      "In their preliminary feasibility study, the authors recorded data from four categories of upper-limb activity with the same healthy 24-year-old male subject. The robot's range of motion and its cost were among the limitations identified. The research explores how different measurements can be collected, monitored and exported for later examination, not whether the system improves patient outcomes. Clinical trials remained future work, and the paper emphasizes the importance of therapist supervision.",
+      "[Original study in Sensors](https://doi.org/10.3390/s22239532)."
+    ],
+    "audio": {
+      "id": "48919764-5cda-52cb-a91f-ec7a150c86c6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48919764-5cda-52cb-a91f-ec7a150c86c6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "penn-state-ai-students-build-a-rover-around-a-simple-request-2026-12-03",
+    "lang": "en",
+    "title": "Penn State AI Students Build a Rover Around a Simple Request",
+    "description": "**The Human Shift · Penn State University · December 3, 2026**",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot",
+    "paragraphs": [
+      "**The Human Shift · Penn State University · December 3, 2026**",
+      "Penn State World Campus students Matthew Chiaravalloti, Damon Reddy and Mia Schulze created a small rover for their master's capstone while working full-time. They want the robot to identify and approach a requested boot in an indoor environment. Their work brings together a physical machine, AI research and a user interface.",
+      "Capstone instructor Youakim Badr describes the project as an opportunity to connect coursework with practical engineering judgment. The students narrowed an outdoor concept to an indoor task and deferred additional objectives. The university describes ongoing educational development, not a completed object-retrieval system, assistive device or validated commercial deployment.",
+      "[Original Penn State University report](https://www.psu.edu/news/world-campus/story/bringing-vision-language-action-models-student-built-robot)."
+    ],
+    "audio": {
+      "id": "8e0927b1-33d5-5ad2-868e-7df98b804cc3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e0927b1-33d5-5ad2-868e-7df98b804cc3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robotic-or",
     "show_name": "The Robotic OR",
     "key": "a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04",
