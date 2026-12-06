@@ -5799,6 +5799,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/27558642-e6d8-5328-a946-dfa87fc5f829.mp3",
+     "audio_bytes": 2589091,
+     "audio_sha256": "861e007daca160f1c0e765402fd852f7a4eacff3bf6d2326753882191c2ea07f",
+     "event_id": "the-human-shift-carnegie-mellon-reports-howie-choset-elected-aaas-fellow-2025-03-27",
+     "guid": "27558642-e6d8-5328-a946-dfa87fc5f829",
+     "locale": "en-us",
+     "source_ids": [
+      "19a95c92f6c5cc374c7899e8777375ac5cf0b88a84df4a600afc853d6f756ddc"
+     ],
+     "source_url": "https://www.ri.cmu.edu/howie-choset-elected-aaas-fellow/"
+    },
+    {
+     "audio": "audio/de9d4319-6fc3-50f8-99e6-767ef0fdd76c.mp3",
+     "audio_bytes": 2410622,
+     "audio_sha256": "b1beb1cbc32a0f8ec3fa146b9c02f38a54c37f68ecf72d68ce5eba878d847254",
+     "event_id": "the-human-shift-carnegie-mellon-team-receives-inaugural-human-robot-interaction-test-of-time-award-2026-04-01",
+     "guid": "de9d4319-6fc3-50f8-99e6-767ef0fdd76c",
+     "locale": "en-us",
+     "source_ids": [
+      "f814f5625f7f328faec1eae7bfb9856624d14362d1cdfc35dd8df244482b4d2b"
+     ],
+     "source_url": "https://www.ri.cmu.edu/steinfeld-receives-2026-test-of-time-award/"
+    },
+    {
+     "audio": "audio/20efd047-39f7-5a39-8d51-41a75f3110c1.mp3",
+     "audio_bytes": 2511350,
+     "audio_sha256": "e91e6e2c175b69366a242eca9175ee3cf17d6f77e2e766e3d087ba9c787918d2",
+     "event_id": "the-human-shift-johns-hopkins-reports-russell-taylor-selected-for-2027-ieee-robotics-and-automation-award-2026-09-24",
+     "guid": "20efd047-39f7-5a39-8d51-41a75f3110c1",
+     "locale": "en-us",
+     "source_ids": [
+      "6cad20678dcddfa6acbe7ba8324f69855f05b8450e2db83a4d29c9eab2cb1fe0"
+     ],
+     "source_url": "https://www.cs.jhu.edu/news/russell-taylor-to-receive-2027-ieee-robotics-and-automation-award/"
+    },
+    {
+     "audio": "audio/c820e497-0919-52c4-80f7-8615b9c8a3f3.mp3",
+     "audio_bytes": 2556281,
+     "audio_sha256": "15a0be2e80a17b0ca399d8083b0a0c7f28a47b52b54977397446d45108a8e27d",
+     "event_id": "the-human-shift-massrobotics-fourth-women-in-robotics-gala-celebrates-mentorship-and-leadership-2026-11-10",
+     "guid": "c820e497-0919-52c4-80f7-8615b9c8a3f3",
+     "locale": "en-us",
+     "source_ids": [
+      "d0b79f6802a56b0aee6e04fac5b74a6b234c62d872712fce3cc0655d2b720ed3"
+     ],
+     "source_url": "https://www.massrobotics.org/celebrating-leadership-and-community-highlights-from-the-4th-annual-women-in-robotics-medal-gala/"
+    },
+    {
+     "audio": "audio/57982f07-49f9-5e4a-88c3-abc648a5abec.mp3",
+     "audio_bytes": 2593479,
+     "audio_sha256": "734e13e81d173c3b04dda8777c3ce14558862db8278a13466716584e1dd2f79a",
+     "event_id": "the-human-shift-massrobotics-reports-third-women-in-robotics-medal-gala-2025-10-29",
+     "guid": "57982f07-49f9-5e4a-88c3-abc648a5abec",
+     "locale": "en-us",
+     "source_ids": [
+      "2f64612df5e29a7e902e559d9f214ce30f9770deb3ab627947635960f6d60802"
+     ],
+     "source_url": "https://www.massrobotics.org/celebrating-innovation-leadership-and-community-highlights-from-the-3rd-annual-women-in-robotics-medal-gala/"
+    },
+    {
      "audio": "audio/a1fcf422-2643-58aa-b11a-2385b1c1b843.mp3",
      "audio_bytes": 2467047,
      "audio_sha256": "9eeae5c96e2d8303137012b75d19dce5cac15542bfec1a07f987c1d8d4876b8d",

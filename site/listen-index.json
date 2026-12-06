@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Reports Howie Choset Elected AAAS Fellow",
+    "description": "Carnegie Mellon reports Howie Choset's election to the 2024 class of fellows of the American Association for the Advancement of Science, alongside 470 other honorees. The university recognizes his career and academic leadership, with formal induction still planned as of its report.",
+    "date": "2026-12-06T05:51:13.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/27558642-e6d8-5328-a946-dfa87fc5f829.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 324,
+    "guid": "27558642-e6d8-5328-a946-dfa87fc5f829"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Team Receives Inaugural Human-Robot Interaction Test of Time Award",
+    "description": "Carnegie Mellon's April 1 report describes the inaugural Test of Time Award received by Aaron Steinfeld on behalf of his academic team for their 2006 paper Common Metrics for Human Robot Interaction. The recognition concerns enduring scholarly influence rather than a newly published result.",
+    "date": "2026-12-06T05:51:13.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/de9d4319-6fc3-50f8-99e6-767ef0fdd76c.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 301,
+    "guid": "de9d4319-6fc3-50f8-99e6-767ef0fdd76c"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Johns Hopkins Reports Russell Taylor Selected for 2027 IEEE Robotics and Automation Award",
+    "description": "Johns Hopkins reports that Professor Russell Taylor has been selected for the 2027 IEEE Robotics and Automation Award, with recognition of his career and professional leadership. His academic honors and aggregate publications and patents provide career context; the award had not yet been presented.",
+    "date": "2026-12-06T05:51:13.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/20efd047-39f7-5a39-8d51-41a75f3110c1.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 314,
+    "guid": "20efd047-39f7-5a39-8d51-41a75f3110c1"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "MassRobotics Fourth Women in Robotics Gala Celebrates Mentorship and Leadership",
+    "description": "MassRobotics' recap of its fourth Women in Robotics Medal Gala celebrates Allison Okamura of Stanford and Ayoung Kim of Seoul National University, separately from the earlier recipient selection. It highlights mentorship, institutional support and the reported aggregate of 115 Jumpstart graduates.",
+    "date": "2026-12-06T05:51:13.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c820e497-0919-52c4-80f7-8615b9c8a3f3.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 319,
+    "guid": "c820e497-0919-52c4-80f7-8615b9c8a3f3"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "MassRobotics Reports Third Women in Robotics Medal Gala",
+    "description": "MassRobotics' account of the third Women in Robotics Medal Gala recognizes Maja Matarić of USC and Tania Morimoto of UC San Diego, with a $50000 prize attached to the Robotics Medal. The recap also recognizes mentorship and the aggregate educational milestone of the Jumpstart Fellowship.",
+    "date": "2026-12-06T05:51:13.402Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/57982f07-49f9-5e4a-88c3-abc648a5abec.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 324,
+    "guid": "57982f07-49f9-5e4a-88c3-abc648a5abec"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "IFR Reports Professional Service Robot Shipments Rose 24 Percent in 2025",
