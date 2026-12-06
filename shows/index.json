@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/7b8f4fc2-784d-5a08-812c-8f833b7d65ab.mp3",
+     "audio_bytes": 2336434,
+     "audio_sha256": "645d5dd58c42bba04db3b4900300a4af52df52de99669611414348815f1a582b",
+     "event_id": "robotics-capital-softbank-reports-regulatory-obstacle-in-proposed-abb-robotics-acquisition-2026-11-06",
+     "guid": "7b8f4fc2-784d-5a08-812c-8f833b7d65ab",
+     "locale": "en-us",
+     "source_ids": [
+      "247409764292140df012a1c6063d84015b811075ccdb14f49b450dc81547731b"
+     ],
+     "source_url": "https://group.softbank/en/news/press/20261106"
+    },
+    {
+     "audio": "audio/fe3b50ee-6d05-5945-8d6a-1e31b1b6dc41.mp3",
+     "audio_bytes": 2317208,
+     "audio_sha256": "6649d55efc017337157fe5200432e8e633807e65a9615ad350df35d9e5942759",
+     "event_id": "robotics-capital-softbank-signs-agreement-to-acquire-abb-robotics-business-for-5-375-billion-dollars-2025-10-08",
+     "guid": "fe3b50ee-6d05-5945-8d6a-1e31b1b6dc41",
+     "locale": "en-us",
+     "source_ids": [
+      "ca002ce4cbe76f1b0507060c2333074ab01585e687f5121a93b684c5fc89fd43"
+     ],
+     "source_url": "https://group.softbank/en/news/press/20251008"
+    },
+    {
+     "audio": "audio/a1cc3e89-63b4-53c6-a7b3-b45cc4a9bee5.mp3",
+     "audio_bytes": 2343958,
+     "audio_sha256": "919de0b059682156da9103529f61a4bf1fbc5fe7cabdeeef84cfb3de4377b6e3",
+     "event_id": "robotics-capital-neato-robotics-announces-twelve-point-two-million-dollar-series-d-financing-2012-04-19",
+     "guid": "a1cc3e89-63b4-53c6-a7b3-b45cc4a9bee5",
+     "locale": "en-us",
+     "source_ids": [
+      "5517b24bf0e513c820bd94f0dd23a96197263614f40d09edb8df5ad1ea5cd5ec"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/neato-robotics-raises-122-million-in-series-d-funding-148089525.html"
+    },
+    {
+     "audio": "audio/39a8d746-7a8c-5347-ad63-fa491c6247a5.mp3",
+     "audio_bytes": 2265590,
+     "audio_sha256": "a764f48420993918ce745b10ff429dd0b5100e4a4c4f381accd44bc0711f744d",
+     "event_id": "robotics-capital-neato-robotics-reports-fourteen-point-one-million-dollars-sold-in-securities-offering-2013-08-13",
+     "guid": "39a8d746-7a8c-5347-ad63-fa491c6247a5",
+     "locale": "en-us",
+     "source_ids": [
+      "9fd802d9834da4523e5689a40c2d048c8ca8981b9e37df7f1125c7fdf47aabb4"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1387459/000138745913000002/xslFormDX01/primary_doc.xml"
+    },
+    {
+     "audio": "audio/7e3ea4ca-4d91-51ec-be73-10e65d79e3fa.mp3",
+     "audio_bytes": 2225675,
+     "audio_sha256": "4d0c20b1004fa730b3ec2d7a33b884220cf309fd5a41755d7eecadb1b6b99511",
+     "event_id": "robotics-capital-corindus-raises-2017-revenue-guidance-to-thirteen-to-fifteen-million-dollars-2017-01-17",
+     "guid": "7e3ea4ca-4d91-51ec-be73-10e65d79e3fa",
+     "locale": "en-us",
+     "source_ids": [
+      "6be3001488467fc1b3e94f2e3bb37dfe45bff02c8373d74fb9bc1976dc16c861"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1528557/000138713117000204/ex99-1.htm"
+    },
+    {
      "audio": "audio/efe78ebd-7564-5de6-9743-fa2414f82a15.mp3",
      "audio_bytes": 2373842,
      "audio_sha256": "f52503196b87ab1b000c6fa55f8ada5b6875d5400729a9f18273308993c09934",
