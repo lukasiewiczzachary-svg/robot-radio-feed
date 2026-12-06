@@ -3321,6 +3321,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e01959fe-64ce-59d8-92d2-7e81bc30909a.mp3",
+     "audio_bytes": 2497767,
+     "audio_sha256": "d9b0e2b2820d4bbd93011f939058654c8724b448ca4fd1a129b0a0194eb990f4",
+     "event_id": "robotics-capital-european-robotics-association-calls-for-dedicated-eu-research-funding-2026-12-02",
+     "guid": "e01959fe-64ce-59d8-92d2-7e81bc30909a",
+     "locale": "en-us",
+     "source_ids": [
+      "7c5dfac854044e6a7496b5e8b8d3c79ca75875ff410f75a25fd752c044bcce0c"
+     ],
+     "source_url": "https://eu-robotics.net/press-release-position-paper-fp10"
+    },
+    {
      "audio": "audio/3059f1e9-590a-578d-8b4b-c50a9d984605.mp3",
      "audio_bytes": 2238005,
      "audio_sha256": "73b5cee06af9908e0ef664dbe7f9e9b0133a5545521686c39d97408ab748a199",
@@ -5162,6 +5174,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/3ea70ab5-2c4d-5f6f-86eb-4b984eb531f6.mp3",
+     "audio_bytes": 2531621,
+     "audio_sha256": "4930ea17ba8ef2a8f8020609149be9bf9abe49e656189c43d2cf5c12a7767da4",
+     "event_id": "the-human-shift-carnegie-mellon-reports-continuing-community-partnerships-in-robotics-2026-03-17",
+     "guid": "3ea70ab5-2c4d-5f6f-86eb-4b984eb531f6",
+     "locale": "en-us",
+     "source_ids": [
+      "8d655a37742e7cc44ef630341124c0dd0fa22e287c98d69def7830e803b81308"
+     ],
+     "source_url": "https://www.cmu.edu/news/stories/archives/2026/march/with-robotics-innovation-center-cmu-and-hazelwood-partners-sustain-community-collaborations"
+    },
+    {
+     "audio": "audio/e80d0b80-6125-5866-8927-50d993014253.mp3",
+     "audio_bytes": 2432983,
+     "audio_sha256": "60d3d26423a51f409c0fe3d3081d410f9564146664c73cfbccedad244cceab24",
+     "event_id": "the-human-shift-carnegie-mellon-opens-free-pilot-of-online-robotics-teacher-training-2026-11-06",
+     "guid": "e80d0b80-6125-5866-8927-50d993014253",
+     "locale": "en-us",
+     "source_ids": [
+      "e3ddbe08aa6a9c829cf6753745a5006386b6128f6cc9cdcefe9b328a584a9566"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/legocsai-onlinetraining-blog.html"
+    },
+    {
+     "audio": "audio/1b3ba098-7511-5655-ae29-d22607f76f88.mp3",
+     "audio_bytes": 2388470,
+     "audio_sha256": "679f7270e79add51567f1146f9c712c343c83c5ada875274a2be50541e20b973",
+     "event_id": "the-human-shift-pittsburgh-discovery-day-connects-robotics-education-and-industry-2025-11-07",
+     "guid": "1b3ba098-7511-5655-ae29-d22607f76f88",
+     "locale": "en-us",
+     "source_ids": [
+      "1730640ba823845e76f63f948852a2fe26bf49d05d1d211be0a1d9a81053470c"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2025/2025_robotics_discovery_day.html"
+    },
+    {
+     "audio": "audio/6021045e-976b-53ae-bb0d-c12adb5b9737.mp3",
+     "audio_bytes": 2488154,
+     "audio_sha256": "671d70ae43dbe37bec366988504a16bdd9379ec617ab09d22d0a2440544ce18f",
+     "event_id": "the-human-shift-carnegie-mellon-links-competition-robotics-to-educational-credentials-2026-12-03",
+     "guid": "6021045e-976b-53ae-bb0d-c12adb5b9737",
+     "locale": "en-us",
+     "source_ids": [
+      "55ec213db526988e062164b23c957fbdec9af101a51f00971b8d7b3e26c6c25e"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/gobilda.html"
+    },
     {
      "audio": "audio/1a05260b-6d32-5f51-8c7b-a7f688e8b7d1.mp3",
      "audio_bytes": 2448238,
