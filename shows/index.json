@@ -5463,6 +5463,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/5c6f70f2-eb2d-57ce-ba18-74411f0e5e6b.mp3",
+     "audio_bytes": 2411249,
+     "audio_sha256": "e016f9e48f520b5b92b2bcbcee4edce7430af858e329105cba4ff33f02c0a9f9",
+     "event_id": "the-human-shift-boston-university-announces-robotics-and-autonomous-systems-masters-degree-2019-11-01",
+     "guid": "5c6f70f2-eb2d-57ce-ba18-74411f0e5e6b",
+     "locale": "en-us",
+     "source_ids": [
+      "f24b2de14b405944fd35199f793feb9bcd7690a5f887d7d63c74be5b88f7a20a"
+     ],
+     "source_url": "https://www.bu.edu/eng/2019/11/01/masters-in-robotics-autonomous-systems-launched/"
+    },
+    {
+     "audio": "audio/e10a9479-533e-50e7-bfc9-f07ced6408b2.mp3",
+     "audio_bytes": 2355660,
+     "audio_sha256": "d2d453f7ec12259d3d18e6533955163daf73da93958984b60bac3fc7053cd6f1",
+     "event_id": "the-human-shift-university-of-minnesota-announces-new-robotics-masters-degree-2020-01-29",
+     "guid": "e10a9479-533e-50e7-bfc9-f07ced6408b2",
+     "locale": "en-us",
+     "source_ids": [
+      "dff13f839a0f49c72e397f91d1c66f8ced0965b6e3ad5b0a0e999858ee3cadbc"
+     ],
+     "source_url": "https://cse.umn.edu/cs/news/university-minnesota-offer-new-masters-degree-robotics"
+    },
+    {
+     "audio": "audio/9ed1c23c-df39-5de3-9536-c7eafd7c1e15.mp3",
+     "audio_bytes": 2453463,
+     "audio_sha256": "3a61d43b1425ca92ed1ed941aaf4a380daa3751889226705e5f41e77c6f0710e",
+     "event_id": "the-human-shift-trine-announces-mechatronics-and-robotics-engineering-degree-2020-02-10",
+     "guid": "9ed1c23c-df39-5de3-9536-c7eafd7c1e15",
+     "locale": "en-us",
+     "source_ids": [
+      "7ce3838ec4ee60ddba53ff75de01d25b6b8dd7bfbb3996d0da5da5c489a2649a"
+     ],
+     "source_url": "https://www.trine.edu/news/2020/mechatronics.aspx"
+    },
+    {
+     "audio": "audio/311736cd-cce8-50ef-98ad-c90b00bb38a9.mp3",
+     "audio_bytes": 2322433,
+     "audio_sha256": "8f060c3fb0ae0298c36e1de12f7d6c6d34187a551c0ac1593e22bade13b37816",
+     "event_id": "the-human-shift-suny-plattsburgh-announces-its-first-robotics-major-2018-03-20",
+     "guid": "311736cd-cce8-50ef-98ad-c90b00bb38a9",
+     "locale": "en-us",
+     "source_ids": [
+      "0bf4e80d38313d6e3219974a1507d0206dac592877ac9dde2e7ef72a376506e5"
+     ],
+     "source_url": "https://www.plattsburgh.edu/news/news-archive/robotics.html"
+    },
+    {
+     "audio": "audio/4c79a0ef-db42-57da-a085-44036e8c78dd.mp3",
+     "audio_bytes": 2529949,
+     "audio_sha256": "fac5f5767064251e1a7c765ce2f516656bfc3bf86a2e41e929e0c18566d6a7ae",
+     "event_id": "the-human-shift-hartford-details-planned-undergraduate-robotics-engineering-degree-2019-10-24",
+     "guid": "4c79a0ef-db42-57da-a085-44036e8c78dd",
+     "locale": "en-us",
+     "source_ids": [
+      "2240cf80e1d89cde3f6beb864a4e8b2d47b97e67ef713d6dabb2abf28c822be2"
+     ],
+     "source_url": "https://www-failover-01.hartford.edu/news/press-releases/2019/10/ns-ceta-new-robotics-program.aspx"
+    },
+    {
      "audio": "audio/61adb68d-ab50-58dd-88aa-5fa444b7a361.mp3",
      "audio_bytes": 2445104,
      "audio_sha256": "82f3818569dbac9af11c1c0184c7d7bc437bb7ed6b46a5688beaf028e028d9e9",
