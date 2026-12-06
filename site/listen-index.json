@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Announces Acquisition of Swiss Air Purifier Company Aeris",
+    "description": "iRobot's November 18, 2021 announcement reports its acquisition of Aeris Cleantec AG, a privately held Swiss air purifier business. Financial terms were not disclosed. The staffing plans and expected earnings dilution in 2022 and accretion in 2023 were forecasts, not observed results.",
+    "date": "2026-12-06T05:10:21.339Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/94e56a1e-9243-5e46-bbc6-4433b030eeec.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 298,
+    "guid": "94e56a1e-9243-5e46-bbc6-4433b030eeec"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Omron Reports Completion of Adept Technology Acquisition",
+    "description": "Omron announced the completed Adept acquisition, with 83.32% of outstanding Adept shares tendered and accepted before a second-stage merger created a consolidated subsidiary. The report uses an October 23 U.S. dateline and October 24 Japan header; future financial effects had not yet been reported.",
+    "date": "2026-12-06T05:10:21.339Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4d1f7078-874b-5e70-8a07-27c3217a2d77.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 295,
+    "guid": "4d1f7078-874b-5e70-8a07-27c3217a2d77"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Adept Reaches Agreement to Acquire Denmark-Based InMoTx",
+    "description": "Adept announced an agreement to buy privately held InMoTx, with operations in Denmark, for potential cash and stock consideration of up to $4.3 million. The transaction, contingent earnout and planned closing were prospective as of this release.",
+    "date": "2026-12-06T05:10:21.339Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7043311c-aac2-5f1d-939e-229b5643c024.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 299,
+    "guid": "7043311c-aac2-5f1d-939e-229b5643c024"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Closes Evolution Robotics Purchase for Approximately $74.9 Million",
+    "description": "iRobot's October 1, 2012 SEC filing records the completed acquisition of Evolution Robotics, with approximately $74.9 million cash paid and portions of the purchase price placed in escrow for specified matters. Further financial and pro forma information was to follow.",
+    "date": "2026-12-06T05:10:21.339Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5c56f15-03d2-57fb-9c33-fed7d694d8bd.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 301,
+    "guid": "a5c56f15-03d2-57fb-9c33-fed7d694d8bd"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Adept Reports MobileRobots Acquisition Closed and Shares Issued",
+    "description": "Adept's amended current report confirms that its MobileRobots purchase closed June 25, 2010. It records the issuance of 763,359 common shares, with portions subject to continued-employment vesting and escrow. This closing is distinct from the earlier agreement disclosure.",
+    "date": "2026-12-06T05:10:21.339Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a9754228-3c3e-5c5a-a9a1-fdcd8809e65b.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 295,
+    "guid": "a9754228-3c3e-5c5a-a9a1-fdcd8809e65b"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Boston Museum of Science Announces Exploring AI Exhibition",

@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/94e56a1e-9243-5e46-bbc6-4433b030eeec.mp3",
+     "audio_bytes": 2381574,
+     "audio_sha256": "94bee98003cb30cd4d0188bc54571f7337b6c9d9b6c5eb2f7f0ae405c87163d8",
+     "event_id": "robotics-capital-irobot-announces-acquisition-of-swiss-air-purifier-company-aeris-2021-11-18",
+     "guid": "94e56a1e-9243-5e46-bbc6-4433b030eeec",
+     "locale": "en-us",
+     "source_ids": [
+      "54b0bbf68ebf29ce18fbc3c3d8031d27db1fe5fedb8bc652d1ad5816b791e9ad"
+     ],
+     "source_url": "https://media.irobot.com/2021-11-18-iRobot-Acquires-Air-Purification-Company%2C-Aeris-Cleantec-AG"
+    },
+    {
+     "audio": "audio/4d1f7078-874b-5e70-8a07-27c3217a2d77.mp3",
+     "audio_bytes": 2362766,
+     "audio_sha256": "761e83e8c2361a5a4eef6fcfd27a7e7a5f8c1993e250e84e1dea8af1c44ecc55",
+     "event_id": "robotics-capital-omron-reports-completion-of-adept-technology-acquisition-2015-10-23",
+     "guid": "4d1f7078-874b-5e70-8a07-27c3217a2d77",
+     "locale": "en-us",
+     "source_ids": [
+      "2818811c47fe03059c8b530437ea3aa408dd2acda1e21934f26152ee4a5e7047"
+     ],
+     "source_url": "https://www.omron.com/media/press/2015/10/c1024.html"
+    },
+    {
+     "audio": "audio/7043311c-aac2-5f1d-939e-229b5643c024.mp3",
+     "audio_bytes": 2389306,
+     "audio_sha256": "853638b1520cd883ed4190d59515ba18d10e40ab767bf18e9634a9a8a91e2745",
+     "event_id": "robotics-capital-adept-reaches-agreement-to-acquire-denmark-based-inmotx-2011-01-05",
+     "guid": "7043311c-aac2-5f1d-939e-229b5643c024",
+     "locale": "en-us",
+     "source_ids": [
+      "f2cc102299408246909fcc3f1b9856a249ec89fa5900452a2a7b6c0901723b74"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/865415/000117184311000037/exh_991.htm"
+    },
+    {
+     "audio": "audio/a5c56f15-03d2-57fb-9c33-fed7d694d8bd.mp3",
+     "audio_bytes": 2407069,
+     "audio_sha256": "02c1822ac1cd9795222c441ce38b2ec81199517ab7561a394d195e23b66e1433",
+     "event_id": "robotics-capital-irobot-closes-evolution-robotics-purchase-for-approximately-74-9-million-2012-10-01",
+     "guid": "a5c56f15-03d2-57fb-9c33-fed7d694d8bd",
+     "locale": "en-us",
+     "source_ids": [
+      "dd6800e27a90887354481f4e25b61f07271778ccea75334be51f856c60372b2b"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1159167/000119312512411327/d419158d8k.htm"
+    },
+    {
+     "audio": "audio/a9754228-3c3e-5c5a-a9a1-fdcd8809e65b.mp3",
+     "audio_bytes": 2361094,
+     "audio_sha256": "a7d313f316e6d2154507d418582d0ac369f456690dadb66021422c8b59a6df8a",
+     "event_id": "robotics-capital-adept-reports-mobilerobots-acquisition-closed-and-shares-issued-2010-06-28",
+     "guid": "a9754228-3c3e-5c5a-a9a1-fdcd8809e65b",
+     "locale": "en-us",
+     "source_ids": [
+      "2c20395f6ed58eca73c271a5faaee50862da48fe7be1f155ac7943efc6dbaebe"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/865415/000117184310001168/f8ka_062810.htm"
+    },
+    {
      "audio": "audio/e178fcfe-df1b-52bb-9fa7-eb41134f6f6c.mp3",
      "audio_bytes": 2393486,
      "audio_sha256": "b0cf65f35b91b7bd263cad1cdd24b0a41f7211b14a309f13ae552294af99410a",
