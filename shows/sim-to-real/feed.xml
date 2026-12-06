@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg?v=ebc160fc3665"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg?v=ebc160fc3665</url><title>Sim to Real</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>When a Robot Could Not Trust Its Model</title>
+<description>&lt;p&gt;UC Berkeley EECS published Ellis Ratner’s technical report on unreliable models on December 1, 2023. It addresses the problem of the limits of representations in robotics; this episode considers the distinction between scholarly research and evidence about actual physical outcomes.&lt;/p&gt;&lt;p&gt;Related shows: - [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift) - [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-243.html&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital&quot;&gt;Robotics Capital&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>303</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</link>
+<guid isPermaLink="false">65bd20fa-2ba9-5814-a620-8213867c0dd3</guid>
+<pubDate>Sun, 06 Dec 2026 00:40:50 +0000</pubDate>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/65bd20fa-2ba9-5814-a620-8213867c0dd3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65bd20fa-2ba9-5814-a620-8213867c0dd3.mp3" length="2421907" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Simulated Fog Looked Too Easy</title>
 <description>A December 2025 benchmark compared car detectors on road recordings with detectors tested on simulated weather. In one daytime fog example the simulated camera score was nearly three times the road score. Other comparisons went the opposite way, showing why a result from one sensor or benchmark cannot substitute for testing an entire driving system.
 

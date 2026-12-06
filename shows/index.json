@@ -1287,6 +1287,18 @@
    "feed": "shows/machine-senses/feed.xml",
    "items": [
     {
+     "audio": "audio/a23e5ecb-4880-5b1d-b172-9bfb4ccad67e.mp3",
+     "audio_bytes": 2374051,
+     "audio_sha256": "7cc0c9712e17e82e6a4a98bbdadf376cb89de5a74a1c84750b5bacd1ad82b7ba",
+     "event_id": "machine-senses-microvision-and-vueron-plan-roadside-sensing-collaboration-2026-11-30",
+     "guid": "a23e5ecb-4880-5b1d-b172-9bfb4ccad67e",
+     "locale": "en-us",
+     "source_ids": [
+      "bfc62d28921752cc806aee617adb0a31467b9cd3c2f2faf4c72fb542e30701ba"
+     ],
+     "source_url": "https://ir.microvision.com/news/press-releases/detail/492/microvision-and-vueron-announce-collaboration-to-deliver"
+    },
+    {
      "audio": "audio/9f0bac6f-2f6e-5d8a-9390-468736d4d398.mp3",
      "audio_bytes": 2004157,
      "audio_sha256": "1b19751d0fc5a211b9dd769dd81b80beddb52a2ec3ace116f9c51ca8b08cb409",
@@ -3297,6 +3309,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/5c910841-9d2c-58c6-bdcd-92b0d590418f.mp3",
+     "audio_bytes": 2199971,
+     "audio_sha256": "86585171792e4bdb459005efa58d88b2facb88eecc35ce2b50c798797691c063",
+     "event_id": "robotics-capital-irobot-acquires-education-startup-root-robotics-2019-06-20",
+     "guid": "5c910841-9d2c-58c6-bdcd-92b0d590418f",
+     "locale": "en-us",
+     "source_ids": [
+      "fc3bc2ad8c8d34113911c3165f5a906d300d5b1614f2c47ab58d21c11d6314a5"
+     ],
+     "source_url": "https://wyss.harvard.edu/news/the-little-robot-that-could/"
+    },
+    {
      "audio": "audio/f7853654-94bd-5959-a874-d5de01d98e26.mp3",
      "audio_bytes": 2316999,
      "audio_sha256": "47fa447fd26abf66672ade840e496357f4c353b1433f4c7b508479d1034da026",
@@ -4581,6 +4605,18 @@
    "feed": "shows/sim-to-real/feed.xml",
    "items": [
     {
+     "audio": "audio/65bd20fa-2ba9-5814-a620-8213867c0dd3.mp3",
+     "audio_bytes": 2421907,
+     "audio_sha256": "d91b5fbaab60b42802de8fb9a13af5c57072f7840f95239602d84e666546e51d",
+     "event_id": "sim-to-real-when-a-robot-could-not-trust-its-model-2023-12-01",
+     "guid": "65bd20fa-2ba9-5814-a620-8213867c0dd3",
+     "locale": "en-us",
+     "source_ids": [
+      "0de30bf4cebb0fb0766d07fd52d97b5274365eb4cc8acfc58918f3ccdfe9bdb6"
+     ],
+     "source_url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-243.html"
+    },
+    {
      "audio": "audio/6727667f-89a1-5037-9919-67f4ca5bcd9c.mp3",
      "audio_bytes": 2797234,
      "audio_sha256": "99f14cfffb42d0f3bfc832e6bd50a1bfee12276bb15e261ab187cbeb7cb9aed1",
@@ -5066,6 +5102,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/b285380c-cad6-5cd2-a6f6-0a632555ad81.mp3",
+     "audio_bytes": 2374887,
+     "audio_sha256": "ed8b7f11cb355ef6862c5f7f3a0ace24ff2502eddae4f7ac1fe4c264fa6cc0d7",
+     "event_id": "the-human-shift-jane-heffner-elected-president-of-the-international-federation-of-robotics-2026-07-02",
+     "guid": "b285380c-cad6-5cd2-a6f6-0a632555ad81",
+     "locale": "en-us",
+     "source_ids": [
+      "49e011ef9b97d747ca51d36f983fe41bf5bf54199c331650292c15739dabb56b"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/jane-heffner-is-new-president-of-ifr"
+    },
+    {
+     "audio": "audio/f1c781b9-044b-59d5-a9ae-0175b0299d18.mp3",
+     "audio_bytes": 2292131,
+     "audio_sha256": "9d85d9e6d44683cedcba28d3e484736006101fcc5009c17558bf98c1b968b209",
+     "event_id": "the-human-shift-takayuki-ito-elected-president-of-the-international-federation-of-robotics-2024-10-16",
+     "guid": "f1c781b9-044b-59d5-a9ae-0175b0299d18",
+     "locale": "en-us",
+     "source_ids": [
+      "98c1fcf339766b1f28f1d945b190a11934d2ae935657432118fcb3b415729b45"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/takayuki-ito-elected-president-of-the-ifr"
+    },
     {
      "audio": "audio/8f21e28d-5826-5106-8d5e-429eeb2f5eaa.mp3",
      "audio_bytes": 2319716,

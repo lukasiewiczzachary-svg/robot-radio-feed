@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
+    "key": "irobot-acquires-education-startup-root-robotics-2019-06-20",
+    "lang": "en",
+    "title": "iRobot Acquires Education Startup Root Robotics",
+    "description": "Harvard's Wyss Institute reported iRobot announced the acquisition of Root Robotics, whose educational project began in 2011 and became a startup in 2017. The institute reported use in more than 500 schools and earlier seed and crowdfunding support. Acquisition terms and future educational or commercial outcomes were not disclosed.",
+    "original": "2019-06-20",
+    "published": "2019-06-20",
+    "source": "https://wyss.harvard.edu/news/the-little-robot-that-could/",
+    "paragraphs": [
+      "Harvard's Wyss Institute reported iRobot announced the acquisition of Root Robotics, whose educational project began in 2011 and became a startup in 2017. The institute reported use in more than 500 schools and earlier seed and crowdfunding support. Acquisition terms and future educational or commercial outcomes were not disclosed.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "5c910841-9d2c-58c6-bdcd-92b0d590418f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5c910841-9d2c-58c6-bdcd-92b0d590418f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "jane-heffner-elected-president-of-the-international-federation-of-robotics-2026-07-02",
+    "lang": "en",
+    "title": "Jane Heffner Elected President of the International Federation of Robotics",
+    "description": "IFR announced Jane Heffner of Teradyne Robotics was elected president, succeeding Takayuki Ito. Adrien Brouillard of Stäubli was appointed vice president. The news marks the association’s leadership transition.",
+    "original": "2026-07-02",
+    "published": "2026-07-02",
+    "source": "https://ifr.org/ifr-press-releases/news/jane-heffner-is-new-president-of-ifr",
+    "paragraphs": [
+      "IFR announced Jane Heffner of Teradyne Robotics was elected president, succeeding Takayuki Ito. Adrien Brouillard of Stäubli was appointed vice president. The news marks the association’s leadership transition.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "b285380c-cad6-5cd2-a6f6-0a632555ad81",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b285380c-cad6-5cd2-a6f6-0a632555ad81.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "takayuki-ito-elected-president-of-the-international-federation-of-robotics-2024-10-16",
+    "lang": "en",
+    "title": "Takayuki Ito Elected President of the International Federation of Robotics",
+    "description": "IFR announced Takayuki Ito of Fanuc was elected president, succeeding Marina Bill of ABB, and Jane Heffner of Mobile Industrial Robots was elected vice president. It documents the association's rotating leadership and the new officeholders’ professional background.",
+    "original": "2024-10-16",
+    "published": "2024-10-16",
+    "source": "https://ifr.org/ifr-press-releases/news/takayuki-ito-elected-president-of-the-ifr",
+    "paragraphs": [
+      "IFR announced Takayuki Ito of Fanuc was elected president, succeeding Marina Bill of ABB, and Jane Heffner of Mobile Industrial Robots was elected vice president. It documents the association's rotating leadership and the new officeholders’ professional background.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "f1c781b9-044b-59d5-a9ae-0175b0299d18",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1c781b9-044b-59d5-a9ae-0175b0299d18.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
     "key": "fetch-robotics-raises-25-million-in-series-b-financing-2017-12-06",
     "lang": "en",
     "title": "Fetch Robotics Raises $25 Million in Series B Financing",
@@ -7510,7 +7573,11 @@
       "Seoul offers a different kind of evidence. A Seoul Facilities Corporation procurement register entry dated November 20, 2024 names Vueron Technology for the purchase of a lidar traffic-information collection system. That is an earlier buyer-side record for the company, not an evaluation of its equipment or a milestone for the November 2026 collaboration. It does not report a commissioning date or results.",
       "The November announcement therefore describes a new commercial plan, not a new field result. Utah shows what an independent team could measure, what it could not verify, and where hardware kept it from finishing. Seoul shows what a public buyer recorded buying. Neither establishes how the new combination would perform."
     ],
-    "audio": null
+    "audio": {
+      "id": "a23e5ecb-4880-5b1d-b172-9bfb4ccad67e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a23e5ecb-4880-5b1d-b172-9bfb4ccad67e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -10553,7 +10620,11 @@
       "The report also describes a controlled test with a TurtleBot and a pedestrian. In the selected example, the person walked toward a destination missing from the robot’s model. One comparison took such a wide detour that it left the test area. Another relied on its prediction too heavily and collided with the pedestrian. Ratner reports that an approach that left more room for a person to behave differently reached the goal without contact in that example. The dissertation presents this as a comparison on a test course, not a validated safeguard for robots working around people.",
       "The experiments expose three different questions behind the phrase “the model was wrong.” Could the robot identify what had changed? Could it make progress without knowing the cause? Could its predictions leave room for a person to do something unexpected? The answers came from different experiments, and their limits matter just as much as the results."
     ],
-    "audio": null
+    "audio": {
+      "id": "65bd20fa-2ba9-5814-a620-8213867c0dd3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65bd20fa-2ba9-5814-a620-8213867c0dd3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

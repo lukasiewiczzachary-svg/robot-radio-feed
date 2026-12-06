@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Acquires Education Startup Root Robotics",
+    "description": "Harvard's Wyss Institute reported iRobot announced the acquisition of Root Robotics, whose educational project began in 2011 and became a startup in 2017. The institute reported use in more than 500 schools and earlier seed and crowdfunding support. Acquisition terms and future educational or commercial outcomes were not disclosed.",
+    "date": "2026-12-06T00:40:50.745Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5c910841-9d2c-58c6-bdcd-92b0d590418f.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 275,
+    "guid": "5c910841-9d2c-58c6-bdcd-92b0d590418f"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Jane Heffner Elected President of the International Federation of Robotics",
+    "description": "IFR announced Jane Heffner of Teradyne Robotics was elected president, succeeding Takayuki Ito. Adrien Brouillard of Stäubli was appointed vice president. The news marks the association’s leadership transition.",
+    "date": "2026-12-06T00:40:50.745Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b285380c-cad6-5cd2-a6f6-0a632555ad81.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 297,
+    "guid": "b285380c-cad6-5cd2-a6f6-0a632555ad81"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Takayuki Ito Elected President of the International Federation of Robotics",
+    "description": "IFR announced Takayuki Ito of Fanuc was elected president, succeeding Marina Bill of ABB, and Jane Heffner of Mobile Industrial Robots was elected vice president. It documents the association's rotating leadership and the new officeholders’ professional background.",
+    "date": "2026-12-06T00:40:50.745Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1c781b9-044b-59d5-a9ae-0175b0299d18.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 286,
+    "guid": "f1c781b9-044b-59d5-a9ae-0175b0299d18"
+  },
+  {
+    "lang": "en",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "title": "When a Robot Could Not Trust Its Model",
+    "description": "UC Berkeley EECS published Ellis Ratner’s technical report on unreliable models on December 1, 2023. It addresses the problem of the limits of representations in robotics; this episode considers the distinction between scholarly research and evidence about actual physical outcomes.",
+    "date": "2026-12-06T00:40:50.745Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65bd20fa-2ba9-5814-a620-8213867c0dd3.mp3",
+    "feed": "/robot-radio-feed/shows/sim-to-real/feed.xml",
+    "duration": 303,
+    "guid": "65bd20fa-2ba9-5814-a620-8213867c0dd3"
+  },
+  {
+    "lang": "en",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "title": "MicroVision and Vueron Plan Roadside Sensing Collaboration",
+    "description": "MicroVision announced a memorandum of understanding with Vueron Technology to pursue commercial transportation market opportunities, in the context of its existing alliance with Blue-Band. The notice establishes the announced business relationship, not completed deployments, commercial results or independently measured safety improvements.",
+    "date": "2026-12-06T00:40:50.745Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a23e5ecb-4880-5b1d-b172-9bfb4ccad67e.mp3",
+    "feed": "/robot-radio-feed/shows/machine-senses/feed.xml",
+    "duration": 297,
+    "guid": "a23e5ecb-4880-5b1d-b172-9bfb4ccad67e"
+  },
+  {
+    "lang": "en",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "title": "When Chang’e-5 Landed on the Moon",
