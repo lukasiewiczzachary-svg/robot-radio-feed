@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "carnegie-mellon-establishes-1-million-robotics-fellowship-in-paul-tompkins-memory-2024-04-25",
+    "lang": "en",
+    "title": "Carnegie Mellon Establishes $1 Million Robotics Fellowship in Paul Tompkins Memory",
+    "description": "Carnegie Mellon University's School of Computer Science announced the Paul David Tompkins Endowed Fellowship, supported by Mimi Tompkins' $1 million commitment. The fellowship is intended for graduate students in the Robotics Institute with interests in space exploration and honours the memory of Paul Tompkins, who earned a robotics doctorate in 2005. The commitment establishes an educational resource, not individual recipient awards or subsequent results.",
+    "original": "2024-04-25",
+    "published": "2024-04-25",
+    "source": "https://www.cs.cmu.edu/news/2024/tompkins-fellowship",
+    "paragraphs": [
+      "Carnegie Mellon University's School of Computer Science announced the Paul David Tompkins Endowed Fellowship, supported by Mimi Tompkins' $1 million commitment. The fellowship is intended for graduate students in the Robotics Institute with interests in space exploration and honours the memory of Paul Tompkins, who earned a robotics doctorate in 2005. The commitment establishes an educational resource, not individual recipient awards or subsequent results.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "8d95079c-c7da-587c-bf6c-449cd89fcab4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8d95079c-c7da-587c-bf6c-449cd89fcab4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-announces-first-eight-ehrenberg-robotics-fellowship-recipients-2022-09-27",
+    "lang": "en",
+    "title": "Michigan Announces First Eight Ehrenberg Robotics Fellowship Recipients",
+    "description": "The University of Michigan reported the inaugural eight graduate recipients of the Roger Ehrenberg and Carin Levine Ehrenberg Fellowship, all incoming robotics master's students. The announced financial assistance is intended to improve access and financial stability during graduate study. The university does not disclose award amounts or measure subsequent educational outcomes.",
+    "original": "2022-09-27",
+    "published": "2022-09-27",
+    "source": "https://robotics.umich.edu/news/2022/first-graduate-recipients-of-the-ehrenberg-fellowship/",
+    "paragraphs": [
+      "The University of Michigan reported the inaugural eight graduate recipients of the Roger Ehrenberg and Carin Levine Ehrenberg Fellowship, all incoming robotics master's students. The announced financial assistance is intended to improve access and financial stability during graduate study. The university does not disclose award amounts or measure subsequent educational outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "76ee4081-7d2a-57b8-ab9e-d0209238e919",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/76ee4081-7d2a-57b8-ab9e-d0209238e919.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "ifr-reports-three-million-industrial-robots-operating-worldwide-in-2020-2021-10-28",
+    "lang": "en",
+    "title": "IFR Reports Three Million Industrial Robots Operating Worldwide in 2020",
+    "description": "The International Federation of Robotics' World Robotics 2021 release reported about three million industrial robots operating worldwide in 2020, an increase of 10%, alongside 384,000 annual shipments, up 0.5%. Asia accounted for 71% of new installations. The historical figures refer to distinct measures within this edition and do not establish forecasts or individual company outcomes.",
+    "original": "2021-10-28",
+    "published": "2021-10-28",
+    "source": "https://ifr.org/news/robot-sales-rise-again/",
+    "paragraphs": [
+      "The International Federation of Robotics' World Robotics 2021 release reported about three million industrial robots operating worldwide in 2020, an increase of 10%, alongside 384,000 annual shipments, up 0.5%. Asia accounted for 71% of new installations. The historical figures refer to distinct measures within this edition and do not establish forecasts or individual company outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "e178fcfe-df1b-52bb-9fa7-eb41134f6f6c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e178fcfe-df1b-52bb-9fa7-eb41134f6f6c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "ifr-reports-record-16-5-billion-industrial-robot-sales-value-in-2018-2019-09-18",
+    "lang": "en",
+    "title": "IFR Reports Record $16.5 Billion Industrial Robot Sales Value in 2018",
+    "description": "The International Federation of Robotics' 2019 World Robotics release reported an estimated record $16.5 billion in industrial robot sales value and 422,000 units shipped in 2018, up 6% in that edition's comparison. Its broader approximately $50 billion estimate includes related system elements and services. The reported 74% share for the five largest markets concerns installations rather than monetary value.",
+    "original": "2019-09-18",
+    "published": "2019-09-18",
+    "source": "https://ifr.org/ifr-press-releases/news/%20robot-investment-reaches-record-16.5-billion-usd",
+    "paragraphs": [
+      "The International Federation of Robotics' 2019 World Robotics release reported an estimated record $16.5 billion in industrial robot sales value and 422,000 units shipped in 2018, up 6% in that edition's comparison. Its broader approximately $50 billion estimate includes related system elements and services. The reported 74% share for the five largest markets concerns installations rather than monetary value.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "6520e5c3-9625-54bd-971b-23c17f537273",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6520e5c3-9625-54bd-971b-23c17f537273.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "ifr-reports-381000-industrial-robots-shipped-in-2017-2018-10-18",
+    "lang": "en",
+    "title": "IFR Reports 381000 Industrial Robots Shipped in 2017",
+    "description": "The International Federation of Robotics' 2018 World Robotics industrial report recorded 381,000 industrial robots shipped worldwide in 2017, up 30% from the previous year as reported in that edition. Annual volume increased 114% over 2013–17, and reported sales value reached $16.2 billion, up 21%. The figures describe annual shipments and sales value, not the complete installed stock or future shipments.",
+    "original": "2018-10-18",
+    "published": "2018-10-18",
+    "source": "https://ifr.org/ifr-press-releases/news/global-industrial-robot-sales-doubled-over-the-past-five-years",
+    "paragraphs": [
+      "The International Federation of Robotics' 2018 World Robotics industrial report recorded 381,000 industrial robots shipped worldwide in 2017, up 30% from the previous year as reported in that edition. Annual volume increased 114% over 2013–17, and reported sales value reached $16.2 billion, up 21%. The figures describe annual shipments and sales value, not the complete installed stock or future shipments.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "793445da-a769-51f0-8ab6-dabccd11960e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/793445da-a769-51f0-8ab6-dabccd11960e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "irobot-closes-japanese-distribution-business-acquisition-2017-04-11",

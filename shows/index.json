@@ -3321,6 +3321,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e178fcfe-df1b-52bb-9fa7-eb41134f6f6c.mp3",
+     "audio_bytes": 2393486,
+     "audio_sha256": "b0cf65f35b91b7bd263cad1cdd24b0a41f7211b14a309f13ae552294af99410a",
+     "event_id": "robotics-capital-ifr-reports-three-million-industrial-robots-operating-worldwide-in-2020-2021-10-28",
+     "guid": "e178fcfe-df1b-52bb-9fa7-eb41134f6f6c",
+     "locale": "en-us",
+     "source_ids": [
+      "8153ca912cab202976b921d3246ab1b8b6524f4139a4f394beb73c7967d69b57"
+     ],
+     "source_url": "https://ifr.org/news/robot-sales-rise-again/"
+    },
+    {
+     "audio": "audio/6520e5c3-9625-54bd-971b-23c17f537273.mp3",
+     "audio_bytes": 2434237,
+     "audio_sha256": "6c5177a7086cca361e53cf2f60c69a272414074c20f1556e718a77dc0e53407a",
+     "event_id": "robotics-capital-ifr-reports-record-16-5-billion-industrial-robot-sales-value-in-2018-2019-09-18",
+     "guid": "6520e5c3-9625-54bd-971b-23c17f537273",
+     "locale": "en-us",
+     "source_ids": [
+      "e9648fb32f59957c920edf6113c1f05557672a7ff64523dfd73b230cf764731f"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/%20robot-investment-reaches-record-16.5-billion-usd"
+    },
+    {
+     "audio": "audio/793445da-a769-51f0-8ab6-dabccd11960e.mp3",
+     "audio_bytes": 2380738,
+     "audio_sha256": "bb2e01710f0053bd3f9e5fce5e13cbafd98b00b17719950691485d8007b3476c",
+     "event_id": "robotics-capital-ifr-reports-381000-industrial-robots-shipped-in-2017-2018-10-18",
+     "guid": "793445da-a769-51f0-8ab6-dabccd11960e",
+     "locale": "en-us",
+     "source_ids": [
+      "f8914790182839b71a07d21f4d1c5ca83f038b7ecfa6e6222912df49bfbfd783"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/global-industrial-robot-sales-doubled-over-the-past-five-years"
+    },
+    {
      "audio": "audio/e562199d-997a-5689-8208-fafded29e89f.mp3",
      "audio_bytes": 2352526,
      "audio_sha256": "7f20c7115fabdec0a391a73a3249391ca9c550a3d77bfb0b0e07c8805c2e8455",
@@ -5522,6 +5558,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/8d95079c-c7da-587c-bf6c-449cd89fcab4.mp3",
+     "audio_bytes": 2450119,
+     "audio_sha256": "c17ce6cd2b54755c7c1acf453e7b98c728411ed14dfbbb2569cddd1e6b8b7d56",
+     "event_id": "the-human-shift-carnegie-mellon-establishes-1-million-robotics-fellowship-in-paul-tompkins-memory-2024-04-25",
+     "guid": "8d95079c-c7da-587c-bf6c-449cd89fcab4",
+     "locale": "en-us",
+     "source_ids": [
+      "4556fd2f1e1d7e50fbc44f46615f59ac1ce54df574d7b53131dba011fa201d78"
+     ],
+     "source_url": "https://www.cs.cmu.edu/news/2024/tompkins-fellowship"
+    },
+    {
+     "audio": "audio/76ee4081-7d2a-57b8-ab9e-d0209238e919.mp3",
+     "audio_bytes": 2439879,
+     "audio_sha256": "4ac128b0f083249a9fb8134cedc844b507326a8c272f01b4627eeb2fb62bc041",
+     "event_id": "the-human-shift-michigan-announces-first-eight-ehrenberg-robotics-fellowship-recipients-2022-09-27",
+     "guid": "76ee4081-7d2a-57b8-ab9e-d0209238e919",
+     "locale": "en-us",
+     "source_ids": [
+      "84f393d469a8242e316123ccab6e5e8a50a187679aec22fbc58566ba1d213506"
+     ],
+     "source_url": "https://robotics.umich.edu/news/2022/first-graduate-recipients-of-the-ehrenberg-fellowship/"
+    },
     {
      "audio": "audio/5c6f70f2-eb2d-57ce-ba18-74411f0e5e6b.mp3",
      "audio_bytes": 2411249,
