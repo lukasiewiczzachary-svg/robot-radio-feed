@@ -3321,6 +3321,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/69562781-0bac-5d03-a974-1625cc23e330.mp3",
+     "audio_bytes": 2168833,
+     "audio_sha256": "3a8c4032ca09c53dc3d3ad90900f54fa3c8fbf197231dce2ec11742ad05181d1",
+     "event_id": "robotics-capital-titan-medical-appoints-david-mcnally-chief-executive-and-director-2017-01-03",
+     "guid": "69562781-0bac-5d03-a974-1625cc23e330",
+     "locale": "en-us",
+     "source_ids": [
+      "39317ca937c7437d8a08e0f8c9319b317fff5a1cc8441f2a24f49d42b4f24c3c"
+     ],
+     "source_url": "https://www.sec.gov/Archives/edgar/data/840551/000106299318002544/exhibit99-8.htm"
+    },
+    {
      "audio": "audio/8a8b7efd-7341-5b80-bcd6-a7ac6bef724f.mp3",
      "audio_bytes": 2327866,
      "audio_sha256": "c367f8594685edc285c184b2b0eb49b3cc15bfbe3884b2dafdef7a48222331fb",
@@ -5246,6 +5258,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/a9d52cf2-bd27-5055-9893-4ac3c06e4ca4.mp3",
+     "audio_bytes": 2233198,
+     "audio_sha256": "40519c4e94136bf705fe07fb29b3ed1ce468948f6dc5a439fdb99a3e321569e0",
+     "event_id": "the-human-shift-a3-names-stuart-shepherd-and-peter-corke-as-2025-engelberger-honorees-2025-04-08",
+     "guid": "a9d52cf2-bd27-5055-9893-4ac3c06e4ca4",
+     "locale": "en-us",
+     "source_ids": [
+      "37ea3111d2b02e02aa1557f3445c5f4135420ac8081069c1dd3db8e29ed7bf2a"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/robotics-leader-stuart-stu-c-shepherd-and-educational-pioneer-dr-peter-corke-selected-for-2025-joseph-f-engelberger-robotics-awards"
+    },
+    {
+     "audio": "audio/c6591480-2376-5df8-939c-7364afe11223.mp3",
+     "audio_bytes": 2294012,
+     "audio_sha256": "221c02684ae3b2b870dff72562d7fc2bfd3b35d237ce9fa501364a07c5e03eac",
+     "event_id": "the-human-shift-a3-selects-roberta-nelson-shea-and-jeff-burnstein-for-engelberger-awards-2023-03-08",
+     "guid": "c6591480-2376-5df8-939c-7364afe11223",
+     "locale": "en-us",
+     "source_ids": [
+      "c9c8d8eca58228a75af09422d29e6949dc000b35a90588bc249a8745a419e4ad"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/roberta-nelson-shea-universal-robots-and-jeff-burnstein-association-for-advancing-automation-selected-for-2023-joseph-f-engelberger-robotics-awards"
+    },
+    {
+     "audio": "audio/3d820820-a2ad-54eb-9bdd-c9b8d3633e0f.mp3",
+     "audio_bytes": 2242185,
+     "audio_sha256": "f260a5d914aa858707622dfbfaf194e662beb2c1ae5067d94946abef8cf5353e",
+     "event_id": "the-human-shift-ria-names-leadership-and-education-honorees-for-the-2011-engelberger-awards-2011-03-01",
+     "guid": "3d820820-a2ad-54eb-9bdd-c9b8d3633e0f",
+     "locale": "en-us",
+     "source_ids": [
+      "c8298ffe9c5e798cc455f7655d67702bbee4d1cacf8633c444bfa1f9280ffa4d"
+     ],
+     "source_url": "https://www.automate.org/robotics/industry-insights/a-preview-of-the-automate-2011-conference"
+    },
+    {
+     "audio": "audio/eefa2486-59ac-5b6a-950e-911f99a98cb4.mp3",
+     "audio_bytes": 2325985,
+     "audio_sha256": "7cafcc920e82995eebf506367e15713c49f12ef9c71db0d7dc91b2dfc6729013",
+     "event_id": "the-human-shift-first-reports-record-participation-at-its-nineteenth-robotics-championship-2010-04-17",
+     "guid": "eefa2486-59ac-5b6a-950e-911f99a98cb4",
+     "locale": "en-us",
+     "source_ids": [
+      "cd722b5d0ba56e679d957b3f33765503ae0768faea9a90d3e466bf0d94a0aa83"
+     ],
+     "source_url": "https://rjwagner49.com/Robotics/BCR/BCR2010/Champs/Post-CMP-Release_4-17.pdf"
+    },
     {
      "audio": "audio/fde26858-903e-5bc5-9687-3a02a26a0f29.mp3",
      "audio_bytes": 2350436,

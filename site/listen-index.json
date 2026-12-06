@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Names Stuart Shepherd and Peter Corke as 2025 Engelberger Honorees",
+    "description": "The Association for Advancing Automation's release datelined April 8, posted April 9, selected Stuart Shepherd for leadership and Peter Corke for education in the 2025 Engelberger Awards. The recognition concerned professional careers, with the presentation still planned.",
+    "date": "2026-12-06T01:50:57.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a9d52cf2-bd27-5055-9893-4ac3c06e4ca4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 279,
+    "guid": "a9d52cf2-bd27-5055-9893-4ac3c06e4ca4"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Selects Roberta Nelson Shea and Jeff Burnstein for Engelberger Awards",
+    "description": "The Association for Advancing Automation named Roberta Nelson Shea for application in robotics safety and Jeff Burnstein for leadership in its March 8 announcement. The awards recognize career contributions, not the safety of a particular product or measured incident rates.",
+    "date": "2026-12-06T01:50:57.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c6591480-2376-5df8-939c-7364afe11223.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 287,
+    "guid": "c6591480-2376-5df8-939c-7364afe11223"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "RIA Names Leadership and Education Honorees for the 2011 Engelberger Awards",
+    "description": "The Robotic Industries Association's March 1 conference preview named Åke Lindqvist for the 2011 leadership award and Henrik Christensen for education. It described the planned presentation, not completion of the awards ceremony.",
+    "date": "2026-12-06T01:50:57.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3d820820-a2ad-54eb-9bdd-c9b8d3633e0f.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 280,
+    "guid": "3d820820-a2ad-54eb-9bdd-c9b8d3633e0f"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "FIRST Reports Record Participation at Its Nineteenth Robotics Championship",
+    "description": "FIRST reported approximately 20,000 participants and supporters, over 500 teams from 30 countries across three programmes, and recognition of $12 million in educational scholarships at its 19th championship. The April 17 original release described a participation record, not measured educational outcomes.",
+    "date": "2026-12-06T01:50:57.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/eefa2486-59ac-5b6a-950e-911f99a98cb4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 291,
+    "guid": "eefa2486-59ac-5b6a-950e-911f99a98cb4"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Titan Medical Appoints David McNally Chief Executive and Director",
+    "description": "Titan Medical announced that David J. McNally had become chief executive and director effective January 1, succeeding interim chief executive John Barker, who would remain a director. The board cited commercial and capital markets experience; no clinical or financial outcomes were established.",
+    "date": "2026-12-06T01:50:57.128Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69562781-0bac-5d03-a974-1625cc23e330.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 271,
+    "guid": "69562781-0bac-5d03-a974-1625cc23e330"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Grishin Robotics Announces Investment in Hardware Incubator Bolt",
