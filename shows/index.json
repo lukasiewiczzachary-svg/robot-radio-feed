@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/5b59a0da-3199-5a6b-8878-ff5495127cef.mp3",
+     "audio_bytes": 2466002,
+     "audio_sha256": "8832e93dd550c853e87ba5afba7abdaee46ad1b2e14530a833def6e1e70d7b76",
+     "event_id": "robotics-capital-ifr-reports-professional-service-robot-shipments-rose-24-percent-in-2025-2026-09-30",
+     "guid": "5b59a0da-3199-5a6b-8878-ff5495127cef",
+     "locale": "en-us",
+     "source_ids": [
+      "1e78f5fd4a5acdc84d3fd8156e9d5d11dd088e4468a54f1a9b65afba240401be"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent"
+    },
+    {
+     "audio": "audio/803a0734-86ea-50e2-a2f1-14925d813f46.mp3",
+     "audio_bytes": 2461195,
+     "audio_sha256": "f6b192dab3903632f1aa84123280c008261a733490b593ffd61410f8329c6e21",
+     "event_id": "robotics-capital-ifr-survey-reports-professional-service-robot-sales-rose-9-percent-in-2024-2025-10-07",
+     "guid": "803a0734-86ea-50e2-a2f1-14925d813f46",
+     "locale": "en-us",
+     "source_ids": [
+      "8ff73b1094952e0be08833dcf21abf3aff1975a9391dffc60cda359964e97166"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/service-robots-see-global-growth-boom"
+    },
+    {
+     "audio": "audio/ed56edf1-311f-511e-b94a-02ef82f158dd.mp3",
+     "audio_bytes": 2472898,
+     "audio_sha256": "b19e83be50ea5146e85ece8d4d94936e0fb31b96222598d3f3a1e6a9c3a8b5b0",
+     "event_id": "robotics-capital-ifr-survey-records-more-than-205000-professional-service-robot-sales-in-2023-2024-10-08",
+     "guid": "ed56edf1-311f-511e-b94a-02ef82f158dd",
+     "locale": "en-us",
+     "source_ids": [
+      "a0e558c26147701e617b84267ef1a46654aa48acacd0350cbf92177d872ba923"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/sales-of-service-robots-up-30-worldwide"
+    },
+    {
+     "audio": "audio/2eb61b4a-1f3b-5939-9b76-4977feb86216.mp3",
+     "audio_bytes": 2452418,
+     "audio_sha256": "249bba51127d93cf052f40d83ad948689241edb6ffef7842086078a25634a574",
+     "event_id": "robotics-capital-ifr-survey-records-158000-professional-service-robot-sales-in-2022-2023-10-12",
+     "guid": "2eb61b4a-1f3b-5939-9b76-4977feb86216",
+     "locale": "en-us",
+     "source_ids": [
+      "a43281cbd39cea129468d4d4260da663e2942cb447d70e68b2a5d7ad4b8c0f2e"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/staff-shortage-boosts-service-robots-sales-up-48"
+    },
+    {
+     "audio": "audio/0af9aa09-ff9a-58b4-ae3c-70b7be8024f4.mp3",
+     "audio_bytes": 2549803,
+     "audio_sha256": "2d2c45aaef50647de128463762f98a032a128de4577006358ee3208aa0776883",
+     "event_id": "robotics-capital-bmw-reports-one-million-automated-vehicle-movements-and-embotech-partnership-2026-10-30",
+     "guid": "0af9aa09-ff9a-58b4-ae3c-70b7be8024f4",
+     "locale": "en-us",
+     "source_ids": [
+      "a3ecf6885fb94fd758e48e0ae01e2b04acf24e342d5f920e1f072fbff3b7156d"
+     ],
+     "source_url": "https://newsroom.bmwgroup.com/global/one-million-vehicles-moved-without-drivers/"
+    },
+    {
      "audio": "audio/fcd30b4a-b49c-564b-976f-eb4ac5eb1f79.mp3",
      "audio_bytes": 2507589,
      "audio_sha256": "685aa7dc89396ab7aa024540dfeb6eaeb5242f6057c664a23e5879076cfcbaae",
