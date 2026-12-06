@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/50ee700c-8836-5374-adde-c37f1588a85d.mp3",
+     "audio_bytes": 2390978,
+     "audio_sha256": "882fb5dcc0ef1e5a9c534f9c04892f6e4b04cbf571fcba04f016bca8519db349",
+     "event_id": "robotics-capital-locus-robotics-reports-twenty-six-million-dollar-series-c-financing-2019-04-22",
+     "guid": "50ee700c-8836-5374-adde-c37f1588a85d",
+     "locale": "en-us",
+     "source_ids": [
+      "633ea8a76cdd4398291f271bc4a344ec0007e02df3de42ef5736b1c556369411"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/locus-robotics-announces-26m-in-series-c-investment-300835135.html"
+    },
+    {
+     "audio": "audio/dbcd96d9-d418-5434-9e88-37c4263f9616.mp3",
+     "audio_bytes": 2340405,
+     "audio_sha256": "ab4e1c0728d01816036014a3c5c515c933d44e54651ef40a7d2315fbc2d045c7",
+     "event_id": "robotics-capital-geekplus-completes-one-hundred-fifty-million-dollar-series-b-financing-2018-11-22",
+     "guid": "dbcd96d9-d418-5434-9e88-37c4263f9616",
+     "locale": "en-us",
+     "source_ids": [
+      "03f1ef25bd4d4024823afce4008061ce09a180af1874d806e271ebe01f59fd1e"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/geek-completes-worlds-largest-series-b-financing-in-logistics-robotics-led-by-warburg-pincus-300754637.html"
+    },
+    {
+     "audio": "audio/efd193ce-d2cc-57d3-bbd9-040b1ba0e3f5.mp3",
+     "audio_bytes": 2342286,
+     "audio_sha256": "063842d27f0008207417c5a0d4c9345ae81a1d38645f50918ffb0562996de453",
+     "event_id": "robotics-capital-invia-robotics-reports-twenty-million-dollar-series-b-financing-2018-08-01",
+     "guid": "efd193ce-d2cc-57d3-bbd9-040b1ba0e3f5",
+     "locale": "en-us",
+     "source_ids": [
+      "37f99f8e188a4fd7a2ef115f5da03eea6c600c13b9f3333f021744568da002b2"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/invia-robotics-raises-20-million-series-b-funding-for-warehouse-automation-robots-300689862.html"
+    },
+    {
+     "audio": "audio/033eac35-afbc-58bb-8dc7-db57e2ef13c1.mp3",
+     "audio_bytes": 2296937,
+     "audio_sha256": "883217b93962cee78a05bd443993324d02ab61b9572c33c14b3b0d738481ea93",
+     "event_id": "robotics-capital-smart-robotics-reports-ten-million-euro-series-a-financing-2026-04-21",
+     "guid": "033eac35-afbc-58bb-8dc7-db57e2ef13c1",
+     "locale": "en-us",
+     "source_ids": [
+      "b6fc615e930e421af1796921478bedab332a0d2121f646fa06d830816a26158c"
+     ],
+     "source_url": "https://smart-robotics.io/news/funding-round/"
+    },
+    {
+     "audio": "audio/e79a53d4-8496-59f5-b016-2f95b84ef92f.mp3",
+     "audio_bytes": 2355869,
+     "audio_sha256": "026a6a2fdaaa92475ae8ff61abbf508d739754664d63c4b581935830a656badb",
+     "event_id": "robotics-capital-mhart-iberica-joins-dfactory-barcelona-industrial-innovation-network-2026-12-01",
+     "guid": "e79a53d4-8496-59f5-b016-2f95b84ef92f",
+     "locale": "en-us",
+     "source_ids": [
+      "5b6eed70a0ae84dbf881349e07e8943e10f81cb6944327985e083a87748710ba"
+     ],
+     "source_url": "https://zfbarcelona.es/en/new/news/mhart-iberica-a-specialist-in-automation-and-technology-for-fashion-intralogistics-joins-dfactory-barcelona/"
+    },
+    {
      "audio": "audio/b0400de4-1788-55f3-8903-3723051480e7.mp3",
      "audio_bytes": 2425042,
      "audio_sha256": "1570df5c068abfffc6e59b538bd71c7050f888b19b23832ce7f080627276204d",

@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "locus-robotics-reports-twenty-six-million-dollar-series-c-financing-2019-04-22",
+    "lang": "en",
+    "title": "Locus Robotics Reports Twenty Six Million Dollar Series C Financing",
+    "description": "Locus Robotics reported $26 million in Series C financing and cumulative funding of more than $66 million. Zebra Ventures and Scale Venture Partners participated; Scale had led the company's 2017 Series B. The release described planned commercial expansion, not measured results attributable to the financing.",
+    "original": "2019-04-22",
+    "published": "2019-04-22",
+    "source": "https://www.prnewswire.com/news-releases/locus-robotics-announces-26m-in-series-c-investment-300835135.html",
+    "paragraphs": [
+      "Locus Robotics reported $26 million in Series C financing and cumulative funding of more than $66 million. Zebra Ventures and Scale Venture Partners participated; Scale had led the company's 2017 Series B. The release described planned commercial expansion, not measured results attributable to the financing.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "50ee700c-8836-5374-adde-c37f1588a85d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/50ee700c-8836-5374-adde-c37f1588a85d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "geekplus-completes-one-hundred-fifty-million-dollar-series-b-financing-2018-11-22",
+    "lang": "en",
+    "title": "Geekplus Completes One Hundred Fifty Million Dollar Series B Financing",
+    "description": "Warburg Pincus reported completion of a $150 million Series B for Geek+. Its approximately $100 million commitment since 2017 refers to a series of investments, not a disclosed allocation in the newly completed round. Other existing investors Volcanics Venture and Vertex Ventures had participated. The financing and the company's intended commercial expansion are distinct from subsequent outcomes.",
+    "original": "2018-11-22",
+    "published": "2018-11-22",
+    "source": "https://www.prnewswire.com/news-releases/geek-completes-worlds-largest-series-b-financing-in-logistics-robotics-led-by-warburg-pincus-300754637.html",
+    "paragraphs": [
+      "Warburg Pincus reported completion of a $150 million Series B for Geek+. Its approximately $100 million commitment since 2017 refers to a series of investments, not a disclosed allocation in the newly completed round. Other existing investors Volcanics Venture and Vertex Ventures had participated. The financing and the company's intended commercial expansion are distinct from subsequent outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "dbcd96d9-d418-5434-9e88-37c4263f9616",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dbcd96d9-d418-5434-9e88-37c4263f9616.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "invia-robotics-reports-twenty-million-dollar-series-b-financing-2018-08-01",
+    "lang": "en",
+    "title": "inVia Robotics Reports Twenty Million Dollar Series B Financing",
+    "description": "inVia Robotics reported a $20 million Series B led by Point72 Ventures, with Upfront Ventures and Embark Ventures participating. The company placed cumulative funding at $29 million and described intended commercial expansion based on its subscription business model. The reported new and cumulative funding figures refer to different scopes.",
+    "original": "2018-08-01",
+    "published": "2018-08-01",
+    "source": "https://www.prnewswire.com/news-releases/invia-robotics-raises-20-million-series-b-funding-for-warehouse-automation-robots-300689862.html",
+    "paragraphs": [
+      "inVia Robotics reported a $20 million Series B led by Point72 Ventures, with Upfront Ventures and Embark Ventures participating. The company placed cumulative funding at $29 million and described intended commercial expansion based on its subscription business model. The reported new and cumulative funding figures refer to different scopes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "efd193ce-d2cc-57d3-bbd9-040b1ba0e3f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/efd193ce-d2cc-57d3-bbd9-040b1ba0e3f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "smart-robotics-reports-ten-million-euro-series-a-financing-2026-04-21",
+    "lang": "en",
+    "title": "Smart Robotics Reports Ten Million Euro Series A Financing",
+    "description": "Smart Robotics reported a €10 million Series A financing led by Rotterdamse Havendraken, Innovation Industries and Ernij Next. The company describes the new financing in the context of a business history extending more than a decade and its intention to grow commercially. The amount raised is not a disclosed valuation or a report of future financial outcomes.",
+    "original": "2026-04-21",
+    "published": "2026-04-21",
+    "source": "https://smart-robotics.io/news/funding-round/",
+    "paragraphs": [
+      "Smart Robotics reported a €10 million Series A financing led by Rotterdamse Havendraken, Innovation Industries and Ernij Next. The company describes the new financing in the context of a business history extending more than a decade and its intention to grow commercially. The amount raised is not a disclosed valuation or a report of future financial outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "033eac35-afbc-58bb-8dc7-db57e2ef13c1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/033eac35-afbc-58bb-8dc7-db57e2ef13c1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "mhart-iberica-joins-dfactory-barcelona-industrial-innovation-network-2026-12-01",
+    "lang": "en",
+    "title": "MHART Ibérica Joins DFactory Barcelona Industrial Innovation Network",
+    "description": "The Consorci de la Zona Franca de Barcelona announced that fashion intralogistics specialist MHART Ibérica had joined DFactory Barcelona, its industrial innovation network. The announcement concerns a business relationship and an intention to explore collaboration; it does not establish an investment amount, a contract or a commercial outcome.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://zfbarcelona.es/en/new/news/mhart-iberica-a-specialist-in-automation-and-technology-for-fashion-intralogistics-joins-dfactory-barcelona/",
+    "paragraphs": [
+      "The Consorci de la Zona Franca de Barcelona announced that fashion intralogistics specialist MHART Ibérica had joined DFactory Barcelona, its industrial innovation network. The announcement concerns a business relationship and an intention to explore collaboration; it does not establish an investment amount, a contract or a commercial outcome.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "e79a53d4-8496-59f5-b016-2f95b84ef92f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e79a53d4-8496-59f5-b016-2f95b84ef92f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "university-of-cebu-reports-multiple-robotics-and-engineering-competition-awards-2026-10-28",
