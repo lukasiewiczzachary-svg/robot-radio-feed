@@ -5799,6 +5799,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/836e7fb0-dc0e-5a7e-9f16-2f2b3b4f92a5.mp3",
+     "audio_bytes": 2512186,
+     "audio_sha256": "9a5c08e13e879ec08c8543ee5d077dd61bb8051861c435491265f5d13055e33c",
+     "event_id": "the-human-shift-carnegie-mellon-reports-tairan-he-receives-nvidia-graduate-fellowship-2025-02-10",
+     "guid": "836e7fb0-dc0e-5a7e-9f16-2f2b3b4f92a5",
+     "locale": "en-us",
+     "source_ids": [
+      "a4538c5faf9db45afe828e93435cd3a13fbc96c0c4974e607eed3cd26a17b3c2"
+     ],
+     "source_url": "https://www.ri.cmu.edu/ri-ph-d-receives-nvidia-graduate-fellowship/"
+    },
+    {
+     "audio": "audio/0d7d1273-9cef-5c31-8224-0c664cc64ef8.mp3",
+     "audio_bytes": 2475824,
+     "audio_sha256": "2e14f44298612dcdd48094864dc53ebc6275af9d3f7425235f652bf0db5358de",
+     "event_id": "the-human-shift-carnegie-mellon-reports-takeo-kanade-among-2024-john-scott-award-recipients-2024-11-20",
+     "guid": "0d7d1273-9cef-5c31-8224-0c664cc64ef8",
+     "locale": "en-us",
+     "source_ids": [
+      "b73f9328e18445f1c4ca1694594fe819be8afa04ef518305531c3c7910d4cd70"
+     ],
+     "source_url": "https://www.ri.cmu.edu/takeo-kanade-among-2024-john-scott-award-recipients/"
+    },
+    {
+     "audio": "audio/5be07774-76e7-5993-b1ea-14d4fee0c170.mp3",
+     "audio_bytes": 2539980,
+     "audio_sha256": "fe3697cfa2b7bf21c1af4d1d14b41af255235c2b4a3d4e72530c20bf8c8af107",
+     "event_id": "the-human-shift-carnegie-mellon-reports-changliu-liu-wins-ifac-robotics-outstanding-young-researcher-award-2025-07-23",
+     "guid": "5be07774-76e7-5993-b1ea-14d4fee0c170",
+     "locale": "en-us",
+     "source_ids": [
+      "a0d3ea27d901cf64729386a5ed7b725482d68dde30ff93b054cdd63de83c7f46"
+     ],
+     "source_url": "https://www.ri.cmu.edu/changliu-liu-earns-ifac-robotics-outstanding-young-researcher-award/"
+    },
+    {
+     "audio": "audio/ea59f149-92c5-5e5c-a5a5-d4fb48d96b7c.mp3",
+     "audio_bytes": 2488572,
+     "audio_sha256": "87bcba2b2d78345425aa5a359aca32217745749818527473533441c47f22f392",
+     "event_id": "the-human-shift-carnegie-mellon-reports-andrea-bajcsy-receives-2026-packard-fellowship-2026-10-15",
+     "guid": "ea59f149-92c5-5e5c-a5a5-d4fb48d96b7c",
+     "locale": "en-us",
+     "source_ids": [
+      "fc5d6513d47d10fddd6beb34f022e08d80ffafae15c0627aceac7f372896178a"
+     ],
+     "source_url": "https://www.cs.cmu.edu/news/2026/bajcsy-packard-fellowship"
+    },
+    {
+     "audio": "audio/f3e6c57c-de65-59ad-9f18-ec4bf0c115e3.mp3",
+     "audio_bytes": 2439252,
+     "audio_sha256": "220b7be35f45f5e5d2b35212f56dcdf1ac83f54a06c79321758d0c0861009b75",
+     "event_id": "the-human-shift-carnegie-mellon-reports-deepak-pathak-receives-2026-pami-young-researcher-award-2026-06-10",
+     "guid": "f3e6c57c-de65-59ad-9f18-ec4bf0c115e3",
+     "locale": "en-us",
+     "source_ids": [
+      "49775d15f9397917bcbffc2f35fdcae623a281a40a3a2f60f7b33bcd365f1445"
+     ],
+     "source_url": "https://www.ri.cmu.edu/pathak-receives-2026-pami-young-researcher-award/"
+    },
+    {
      "audio": "audio/27558642-e6d8-5328-a946-dfa87fc5f829.mp3",
      "audio_bytes": 2589091,
      "audio_sha256": "861e007daca160f1c0e765402fd852f7a4eacff3bf6d2326753882191c2ea07f",
