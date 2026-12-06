@@ -3321,6 +3321,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/b0400de4-1788-55f3-8903-3723051480e7.mp3",
+     "audio_bytes": 2425042,
+     "audio_sha256": "1570df5c068abfffc6e59b538bd71c7050f888b19b23832ce7f080627276204d",
+     "event_id": "robotics-capital-a3-creates-executive-vice-president-role-and-promotes-alex-shikany-2025-01-09",
+     "guid": "b0400de4-1788-55f3-8903-3723051480e7",
+     "locale": "en-us",
+     "source_ids": [
+      "8cd3cb7fe4067b88e8056f74ce26a006dcc94a9da9c9003ca530db91d857f39e"
+     ],
+     "source_url": "https://www.automate.org/news/the-association-for-advancing-automation-promotes-alex-shikany-to-executive-vice-president/aph"
+    },
+    {
      "audio": "audio/419fd00e-0cbb-55a8-a9a4-5e5c43f4eb9c.mp3",
      "audio_bytes": 2085659,
      "audio_sha256": "bd8bcea206b26d655de8a338ed05f498ce62279ab962b89b13c9269b0553bade",
@@ -5282,6 +5294,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/f7669718-c0a2-55fc-97dd-85bfdbafca34.mp3",
+     "audio_bytes": 2385545,
+     "audio_sha256": "75651725e6b5f0f7b97cffc6ef31cff81b91cffdb9b901758f58cbda7ecf0df4",
+     "event_id": "the-human-shift-university-of-cebu-reports-multiple-robotics-and-engineering-competition-awards-2026-10-28",
+     "guid": "f7669718-c0a2-55fc-97dd-85bfdbafca34",
+     "locale": "en-us",
+     "source_ids": [
+      "39ac222c21b3e3e2b22066e454081a6779d149705885443ee251d7e6a4f60124"
+     ],
+     "source_url": "https://uc.edu.ph/news/uclm-robotics-engineering-teams-bag-multiple-awards-at-robolution-visayas/"
+    },
+    {
+     "audio": "audio/e90cb2c6-4d06-5d12-a528-5e669e8cad2e.mp3",
+     "audio_bytes": 2377603,
+     "audio_sha256": "3c87620f5df6df3cbd93c708d4385659b57b7ea6206827626c7e6a91a97a83d3",
+     "event_id": "the-human-shift-warsaw-university-christmas-grant-recognizes-robotics-and-other-student-contributions-2026-12-04",
+     "guid": "e90cb2c6-4d06-5d12-a528-5e669e8cad2e",
+     "locale": "en-us",
+     "source_ids": [
+      "eebbda645e524758a04fe66b1370b8bb9ca76783b927c552d953fb81ecb443db"
+     ],
+     "source_url": "https://eng.pw.edu.pl/News/Who-Has-Received-the-Christmas-Grant-Meet-the-Winners"
+    },
+    {
+     "audio": "audio/6f5a17ef-0a6d-5510-83bc-0eed359ab6b1.mp3",
+     "audio_bytes": 2339987,
+     "audio_sha256": "61f9804ad43a57b782b50c6a316d5b0ffdb6dc85928416ae9c2d243b3c2925f3",
+     "event_id": "the-human-shift-fairmont-state-reports-four-thousand-dollar-robotics-club-scholarship-grant-2026-09-09",
+     "guid": "6f5a17ef-0a6d-5510-83bc-0eed359ab6b1",
+     "locale": "en-us",
+     "source_ids": [
+      "b6b2a7ef58737e6cf4022a12f998bfd38f33ffd3809a0664eb05f55d2e3be366"
+     ],
+     "source_url": "https://www.fairmontstate.edu/news/2026/09/fairmont-state-university-receives-grant-for-robotics-scholarship.aspx"
+    },
+    {
+     "audio": "audio/ba94a089-00b1-56b4-b226-fce8ee26170d.mp3",
+     "audio_bytes": 2390142,
+     "audio_sha256": "54527fdb4ad4f6b62a6b54f6c7c836e1521c8ca1d8e0351660410d08f2b7f75c",
+     "event_id": "the-human-shift-epfl-announces-exhibition-on-robots-and-the-human-experience-of-building-2026-07-07",
+     "guid": "ba94a089-00b1-56b4-b226-fce8ee26170d",
+     "locale": "en-us",
+     "source_ids": [
+      "876e9515e1cb4056a447e6e6004f44d2292bfa6b6e6ae39415da7a0eba84101b"
+     ],
+     "source_url": "https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/do-robots-dream-of-construction-sites-2/"
+    },
     {
      "audio": "audio/8ea0157a-9d0b-5cc8-907e-09685cad145b.mp3",
      "audio_bytes": 2443850,
