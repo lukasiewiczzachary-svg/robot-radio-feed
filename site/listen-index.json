@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "King’s College London Reports Oya Celiktutan Awarded Senior Research Fellowship",
+    "description": "King’s College London reports Reader in AI and Robotics Oya Celiktutan awarded a Royal Academy of Engineering Senior Research Fellowship. The academic recognition and support are distinct from evidence of later scholarly outcomes.",
+    "date": "2026-12-06T23:29:09.313Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3bc817a9-eac5-5dea-8b37-647fae1709ff.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 327,
+    "guid": "3bc817a9-eac5-5dea-8b37-647fae1709ff"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Washington State University Honors Prashanta Dutta With Catalyst Award",
+    "description": "Washington State University’s December 3 report records Prashanta Dutta receiving the Catalyst Award at its annual Research Excellence Awards. His academic leadership includes a National Science Foundation-funded traineeship associated with robotics, leadership and entrepreneurship.",
+    "date": "2026-12-06T23:29:09.313Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd4645e8-079e-58ee-a341-9045aa8d35f1.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 311,
+    "guid": "cd4645e8-079e-58ee-a341-9045aa8d35f1"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Cambridge Reports Hatice Gunes Honored With IEEE Fellowship",
+    "description": "Cambridge reports Professor Hatice Gunes honored with IEEE Fellowship, recognizing scholarly contributions to affective and social artificial intelligence and robotics. The department describes her academic leadership and earlier professional roles, not new research outcomes.",
+    "date": "2026-12-06T23:29:09.313Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b361ee6f-c594-5d42-a99f-2267cbf5372b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 304,
+    "guid": "b361ee6f-c594-5d42-a99f-2267cbf5372b"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Youlife Announces New Business Line Serving AI and Robotics Markets",
+    "description": "Youlife’s December 1 issuer release filed with the SEC announces a new business line serving AI and robotics markets under Lanyu Xingtu and Cyanharvest. The launch represents stated diversification alongside its existing workforce and education business, not a report of realized revenue.",
+    "date": "2026-12-06T23:29:09.313Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8525cc39-504d-5cbe-aa8b-4c6e0ad12ed2.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 305,
+    "guid": "8525cc39-504d-5cbe-aa8b-4c6e0ad12ed2"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Kookmin University Reports Swan Robotics Secures 2.5 Billion Won Investment",
+    "description": "Kookmin University reports its spin-off Swan Robotics secured investment totaling 2.5 billion South Korean won, with 500 million won from the university technology holding consortium and 2 billion won from Shinsung Delta Tech. The investment signing took place November 25; the December 1 report is distinct from the transaction date.",
+    "date": "2026-12-06T23:29:09.313Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c1612b9c-3afa-5b42-afcf-4b4bbbea640a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 323,
+    "guid": "c1612b9c-3afa-5b42-afcf-4b4bbbea640a"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Bedrock Robotics Announces $600 Million Series C at $4.1 Billion Valuation",

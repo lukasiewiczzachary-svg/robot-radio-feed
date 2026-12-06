@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "kings-college-london-reports-oya-celiktutan-awarded-senior-research-fellowship-2026-09-25",
+    "lang": "en",
+    "title": "King’s College London Reports Oya Celiktutan Awarded Senior Research Fellowship",
+    "description": "King’s College London reports Reader in AI and Robotics Oya Celiktutan awarded a Royal Academy of Engineering Senior Research Fellowship. The academic recognition and support are distinct from evidence of later scholarly outcomes.",
+    "original": "2026-09-25",
+    "published": "2026-09-25",
+    "source": "https://www.kcl.ac.uk/news/kings-engineer-awarded-prestigious-senior-research-fellowship",
+    "paragraphs": [
+      "King’s College London reports Reader in AI and Robotics Oya Celiktutan awarded a Royal Academy of Engineering Senior Research Fellowship. The academic recognition and support are distinct from evidence of later scholarly outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "3bc817a9-eac5-5dea-8b37-647fae1709ff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3bc817a9-eac5-5dea-8b37-647fae1709ff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "washington-state-university-honors-prashanta-dutta-with-catalyst-award-2026-12-03",
+    "lang": "en",
+    "title": "Washington State University Honors Prashanta Dutta With Catalyst Award",
+    "description": "Washington State University’s December 3 report records Prashanta Dutta receiving the Catalyst Award at its annual Research Excellence Awards. His academic leadership includes a National Science Foundation-funded traineeship associated with robotics, leadership and entrepreneurship.",
+    "original": "2026-12-03",
+    "published": "2026-12-03",
+    "source": "https://news.wsu.edu/news/2026/12/03/wsu-recognizes-2026-research-excellence-award-recipients/",
+    "paragraphs": [
+      "Washington State University’s December 3 report records Prashanta Dutta receiving the Catalyst Award at its annual Research Excellence Awards. His academic leadership includes a National Science Foundation-funded traineeship associated with robotics, leadership and entrepreneurship.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "cd4645e8-079e-58ee-a341-9045aa8d35f1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd4645e8-079e-58ee-a341-9045aa8d35f1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "cambridge-reports-hatice-gunes-honored-with-ieee-fellowship-2026-12-02",
+    "lang": "en",
+    "title": "Cambridge Reports Hatice Gunes Honored With IEEE Fellowship",
+    "description": "Cambridge reports Professor Hatice Gunes honored with IEEE Fellowship, recognizing scholarly contributions to affective and social artificial intelligence and robotics. The department describes her academic leadership and earlier professional roles, not new research outcomes.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.cst.cam.ac.uk/news/ieee-fellowship-prof-hatice-gunes",
+    "paragraphs": [
+      "Cambridge reports Professor Hatice Gunes honored with IEEE Fellowship, recognizing scholarly contributions to affective and social artificial intelligence and robotics. The department describes her academic leadership and earlier professional roles, not new research outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "b361ee6f-c594-5d42-a99f-2267cbf5372b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b361ee6f-c594-5d42-a99f-2267cbf5372b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "youlife-announces-new-business-line-serving-ai-and-robotics-markets-2026-12-01",
+    "lang": "en",
+    "title": "Youlife Announces New Business Line Serving AI and Robotics Markets",
+    "description": "Youlife’s December 1 issuer release filed with the SEC announces a new business line serving AI and robotics markets under Lanyu Xingtu and Cyanharvest. The launch represents stated diversification alongside its existing workforce and education business, not a report of realized revenue.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/2028177/000121390026125228/ea031405601ex99-1.htm",
+    "paragraphs": [
+      "Youlife’s December 1 issuer release filed with the SEC announces a new business line serving AI and robotics markets under Lanyu Xingtu and Cyanharvest. The launch represents stated diversification alongside its existing workforce and education business, not a report of realized revenue.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "8525cc39-504d-5cbe-aa8b-4c6e0ad12ed2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8525cc39-504d-5cbe-aa8b-4c6e0ad12ed2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "kookmin-university-reports-swan-robotics-secures-2-5-billion-won-investment-2026-12-01",
+    "lang": "en",
+    "title": "Kookmin University Reports Swan Robotics Secures 2.5 Billion Won Investment",
+    "description": "Kookmin University reports its spin-off Swan Robotics secured investment totaling 2.5 billion South Korean won, with 500 million won from the university technology holding consortium and 2 billion won from Shinsung Delta Tech. The investment signing took place November 25; the December 1 report is distinct from the transaction date.",
+    "original": "2026-12-01",
+    "published": "2026-12-01",
+    "source": "https://english.kookmin.ac.kr/kookmin/newsplus/860",
+    "paragraphs": [
+      "Kookmin University reports its spin-off Swan Robotics secured investment totaling 2.5 billion South Korean won, with 500 million won from the university technology holding consortium and 2 billion won from Shinsung Delta Tech. The investment signing took place November 25; the December 1 report is distinct from the transaction date.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "c1612b9c-3afa-5b42-afcf-4b4bbbea640a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c1612b9c-3afa-5b42-afcf-4b4bbbea640a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "bedrock-robotics-announces-600-million-series-c-at-4-1-billion-valuation-2026-10-26",
