@@ -3129,6 +3129,18 @@
    "feed": "shows/robot-radio/feed.xml",
    "items": [
     {
+     "audio": "audio/e38a0c32-cf5e-5288-a999-131a533e1e73.mp3",
+     "audio_bytes": 2200389,
+     "audio_sha256": "e9207f689ffc11408b1a8ed70315c3028d409b1576caf1667a752d3e3d298f40",
+     "event_id": "robot-radio-when-change-5-landed-on-the-moon-2020-12-01",
+     "guid": "e38a0c32-cf5e-5288-a999-131a533e1e73",
+     "locale": "en-us",
+     "source_ids": [
+      "aa69d1506de6bfd73050e2cab6f6a04a009910f8f1171680f5ddeadb3626d379"
+     ],
+     "source_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6810683/content.html"
+    },
+    {
      "audio": "audio/febd45f9-a42a-52ef-a70c-ca9614acf34a.mp3",
      "audio_bytes": 2035504,
      "audio_sha256": "dd8738dfb677de0c83dfb6fff10938ac1538c533a540999457a7cd2228d5dc59",
@@ -3284,6 +3296,18 @@
   "robotics-capital": {
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
+    {
+     "audio": "audio/f7853654-94bd-5959-a874-d5de01d98e26.mp3",
+     "audio_bytes": 2316999,
+     "audio_sha256": "47fa447fd26abf66672ade840e496357f4c353b1433f4c7b508479d1034da026",
+     "event_id": "robotics-capital-fetch-robotics-raises-25-million-in-series-b-financing-2017-12-06",
+     "guid": "f7853654-94bd-5959-a874-d5de01d98e26",
+     "locale": "en-us",
+     "source_ids": [
+      "5fc1a1a528f649c6a0cf64c34a186d800ee4d10a132433bad1ec7909d09e421a"
+     ],
+     "source_url": "https://www.fenwick.com/insights/experience/fenwick-represents-fetch-robotics-in-25-million-series-b-financing"
+    },
     {
      "audio": "audio/eee6017a-7dfc-5ba8-979b-e751217002cb.mp3",
      "audio_bytes": 2353989,
@@ -4715,6 +4739,18 @@
    "feed": "shows/synthetic-worlds/feed.xml",
    "items": [
     {
+     "audio": "audio/b939916a-5f44-57d8-8b02-56c3f917078a.mp3",
+     "audio_bytes": 2285234,
+     "audio_sha256": "50998499915da82ecce4478564a26f4c1187d621aa161885ff4a875988df5cfa",
+     "event_id": "synthetic-worlds-when-robot-simulation-came-to-aws-g6e-2024-12-03",
+     "guid": "b939916a-5f44-57d8-8b02-56c3f917078a",
+     "locale": "en-us",
+     "source_ids": [
+      "e0396727f94a87ccad688bd44ceed6277f6eca2991a0ee0eb4d101c0a6ad5bd2"
+     ],
+     "source_url": "https://blogs.nvidia.com/blog/physical-ai-robotics-isaac-sim-aws/"
+    },
+    {
      "audio": "audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3",
      "audio_bytes": 2238214,
      "audio_sha256": "00ad853746fd949b0850b6b8c17feec572530c6970841fe37dc844d7dded655c",
@@ -5030,6 +5066,18 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/8f21e28d-5826-5106-8d5e-429eeb2f5eaa.mp3",
+     "audio_bytes": 2319716,
+     "audio_sha256": "fb824b6db240d1bb9dd96ba4241c5f686b5fb55eddb0b68a135005048ab796d1",
+     "event_id": "the-human-shift-international-federation-of-robotics-elects-junji-tsuda-as-president-2017-12-06",
+     "guid": "8f21e28d-5826-5106-8d5e-429eeb2f5eaa",
+     "locale": "en-us",
+     "source_ids": [
+      "47658c6f969a9bea1b927a585dbf95e74fb361d770f9a7400fa342bfb4deaca4"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/international-federation-of-robotics-elected-junji-tsuda-as-new-president"
+    },
     {
      "audio": "audio/ec9c2dc7-4c7a-5d28-9685-05304492e67f.mp3",
      "audio_bytes": 2394113,

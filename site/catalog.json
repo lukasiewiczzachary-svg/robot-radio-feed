@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "fetch-robotics-raises-25-million-in-series-b-financing-2017-12-06",
+    "lang": "en",
+    "title": "Fetch Robotics Raises $25 Million in Series B Financing",
+    "description": "Fenwick & West, transaction counsel to Fetch Robotics, reported the $25 million Series B led by Sway Ventures, with existing investors O’Reilly AlphaTech Ventures, Shasta Ventures and SB Group US participating. The stated purpose was to respond to customer demand; no valuation or completed commercial outcomes were disclosed.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://www.fenwick.com/insights/experience/fenwick-represents-fetch-robotics-in-25-million-series-b-financing",
+    "paragraphs": [
+      "Fenwick & West, transaction counsel to Fetch Robotics, reported the $25 million Series B led by Sway Ventures, with existing investors O’Reilly AlphaTech Ventures, Shasta Ventures and SB Group US participating. The stated purpose was to respond to customer demand; no valuation or completed commercial outcomes were disclosed.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "f7853654-94bd-5959-a874-d5de01d98e26",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f7853654-94bd-5959-a874-d5de01d98e26.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "international-federation-of-robotics-elects-junji-tsuda-as-president-2017-12-06",
+    "lang": "en",
+    "title": "International Federation of Robotics Elects Junji Tsuda as President",
+    "description": "IFR reported its executive board elected Junji Tsuda of Yaskawa Electric as president, succeeding Joe Gemma after a two-year term, and named ABB's Steven Wyatt vice president. The transition documents the governance of an international industry association.",
+    "original": "2017-12-06",
+    "published": "2017-12-06",
+    "source": "https://ifr.org/ifr-press-releases/news/international-federation-of-robotics-elected-junji-tsuda-as-new-president",
+    "paragraphs": [
+      "IFR reported its executive board elected Junji Tsuda of Yaskawa Electric as president, succeeding Joe Gemma after a two-year term, and named ABB's Steven Wyatt vice president. The transition documents the governance of an international industry association.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "8f21e28d-5826-5106-8d5e-429eeb2f5eaa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8f21e28d-5826-5106-8d5e-429eeb2f5eaa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "carnegie-mellon-robotics-academy-announces-blue-ridge-boost-partnership-2025-05-05",
@@ -9771,7 +9813,11 @@
       "The announcement listed robotics companies as examples of how the simulator was being used. It said Cohesive Robotics had incorporated Isaac Sim into its software for developing workcells and described Standard Bots as using it to simulate and evaluate a manufacturing robot. These were examples reported by NVIDIA, not independent comparisons or evidence that the G6e announcement had changed what the robots could do.",
       "The useful distinction is between access and evidence. The announcement gave teams another place to run virtual experiments. The experiments could help decide what deserved a closer look. They could not, by themselves, establish that a design worked in the physical world or had been cleared for use there."
     ],
-    "audio": null
+    "audio": {
+      "id": "b939916a-5f44-57d8-8b02-56c3f917078a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b939916a-5f44-57d8-8b02-56c3f917078a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",
@@ -12166,7 +12212,11 @@
       "The landing images illustrate why the distinction matters. A camera can show researchers what surrounds the craft and preserve a record of the terrain. A returned sample would let a laboratory ask other questions, such as what the material is made of. The sample’s context would help researchers judge what an answer meant beyond that individual piece of rock or soil.",
       "The two announcements mark separate milestones. The November release described a launch and the mission’s purpose. The December release reported a landing and pictures from the Moon. For China’s first attempt to bring back material from another celestial body, that was an important step, not the end of the work."
     ],
-    "audio": null
+    "audio": {
+      "id": "e38a0c32-cf5e-5288-a999-131a533e1e73",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e38a0c32-cf5e-5288-a999-131a533e1e73.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml"
+    }
   },
   {
     "date_policy": "editorial-date-v1",

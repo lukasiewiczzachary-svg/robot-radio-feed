@@ -1,6 +1,54 @@
 [
   {
     "lang": "en",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "title": "When Chang’e-5 Landed on the Moon",
+    "description": "China National Space Administration announced December 1, 2020 that Chang’e-5 had landed on the Moon and transmitted images. Its planned collection of lunar samples was still ahead at the time of the report; this historical episode distinguishes the achieved landing from later scientific results.",
+    "date": "2026-12-06T00:32:46.464Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e38a0c32-cf5e-5288-a999-131a533e1e73.mp3",
+    "feed": "/robot-radio-feed/shows/robot-radio/feed.xml",
+    "duration": 275,
+    "guid": "e38a0c32-cf5e-5288-a999-131a533e1e73"
+  },
+  {
+    "lang": "en",
+    "show": "synthetic-worlds",
+    "show_name": "Synthetic Worlds",
+    "title": "When Robot Simulation Came to AWS G6e",
+    "description": "NVIDIA announced December 3, 2024 that its robotics simulation application Isaac Sim was available through an AWS G6e commercial cloud offering. This records the software availability statement, not independent evidence of improvements in physical robot outcomes.",
+    "date": "2026-12-06T00:32:46.464Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b939916a-5f44-57d8-8b02-56c3f917078a.mp3",
+    "feed": "/robot-radio-feed/shows/synthetic-worlds/feed.xml",
+    "duration": 286,
+    "guid": "b939916a-5f44-57d8-8b02-56c3f917078a"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Fetch Robotics Raises $25 Million in Series B Financing",
+    "description": "Fenwick & West, transaction counsel to Fetch Robotics, reported the $25 million Series B led by Sway Ventures, with existing investors O’Reilly AlphaTech Ventures, Shasta Ventures and SB Group US participating. The stated purpose was to respond to customer demand; no valuation or completed commercial outcomes were disclosed.",
+    "date": "2026-12-06T00:32:46.464Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f7853654-94bd-5959-a874-d5de01d98e26.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 290,
+    "guid": "f7853654-94bd-5959-a874-d5de01d98e26"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "International Federation of Robotics Elects Junji Tsuda as President",
+    "description": "IFR reported its executive board elected Junji Tsuda of Yaskawa Electric as president, succeeding Joe Gemma after a two-year term, and named ABB's Steven Wyatt vice president. The transition documents the governance of an international industry association.",
+    "date": "2026-12-06T00:32:46.464Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8f21e28d-5826-5106-8d5e-429eeb2f5eaa.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 290,
+    "guid": "8f21e28d-5826-5106-8d5e-429eeb2f5eaa"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Carnegie Mellon Robotics Academy Announces Blue Ridge Boost Partnership",
