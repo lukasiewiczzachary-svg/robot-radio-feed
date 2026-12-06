@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Announces Permanent Museum Home for Robot Hall of Fame",
+    "description": "Carnegie Mellon University's Robotics Institute announced the Robot Hall of Fame's planned permanent museum home at Carnegie Science Center beginning in 2009. The Hall, created in 2003, recognizes real and fictional robots through a jury drawn from several professional fields. The April 9 announcement also describes four planned inductions; it does not establish that the new museum home has opened.",
+    "date": "2026-12-06T03:00:35.350Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/90db6634-25a8-5662-9412-830163321d32.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 287,
+    "guid": "90db6634-25a8-5662-9412-830163321d32"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Robot Hall of Fame Introduces Public Voting for Its 2012 Induction Class",
+    "description": "Carnegie Mellon University announced that the Robot Hall of Fame would introduce public voting for the first time for its 2012 induction class. Four inductees are to be chosen from 12 nominees selected by a group of 107 experts, industry leaders and enthusiasts. Public and expert perspectives will each account for half of the decision. The announcement establishes the revised process, not the results of the vote.",
+    "date": "2026-12-06T03:00:35.350Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a518a98-cd11-57ff-a0c9-6d9a10bbdfe4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 279,
+    "guid": "7a518a98-cd11-57ff-a0c9-6d9a10bbdfe4"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Springfield Museums Announces Robot Zoo Science Exhibition",
+    "description": "Springfield Museums announced the forthcoming Robot Zoo exhibition, featuring three enlarged mechanical animal representations: a chameleon, a platypus and a housefly. The program links natural science and engineering as cultural and educational interpretation, drawing on a Marshall Editions book and a touring exhibition by Evergreen Exhibitions. The January 9 release describes plans, not attendance or learning outcomes.",
+    "date": "2026-12-06T03:00:35.350Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/862c03db-4bb6-533d-bc82-8b9b07393d55.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 295,
+    "guid": "862c03db-4bb6-533d-bc82-8b9b07393d55"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Smithsonian Announces Experimental Robot Program for Museum Education",
+    "description": "The Smithsonian Institution reported starting an experimental robot program across six Smithsonian spaces, supported by a donation from SoftBank Robotics. The stated aim is to explore possible contributions to educational activities and the visitor experience, including support for docents and educators. The announcement establishes the pilot, not evidence of its eventual effectiveness.",
+    "date": "2026-12-06T03:00:35.350Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/71e66446-d6d3-550d-9108-7d4cf23b551a.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 291,
+    "guid": "71e66446-d6d3-550d-9108-7d4cf23b551a"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Danish Institutions Announce Robot Exhibition Inspired by Hans Christian Andersen",
+    "description": "The Danish Technological Institute announced a collaboration with Danish cultural and municipal institutions and a South Korean robot and AI museum for a planned exhibition inspired by Hans Christian Andersen. Eight specially designed exhibits revisit his literary work, including The Nightingale, and his historical interest in invention. The announced attendance figure of up to 50,000 is an expectation, not a measured result.",
+    "date": "2026-12-06T03:00:35.350Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dde71ac4-5c72-56ed-aef3-3c1fec067e23.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 286,
+    "guid": "dde71ac4-5c72-56ed-aef3-3c1fec067e23"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "SoftBank Reports Regulatory Obstacle in Proposed ABB Robotics Acquisition",

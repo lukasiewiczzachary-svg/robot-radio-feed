@@ -5451,6 +5451,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/90db6634-25a8-5662-9412-830163321d32.mp3",
+     "audio_bytes": 2296519,
+     "audio_sha256": "a788aee86fe7c0f625f4a36f08ec583d09e9adfadbbdba8690b83f9880faf631",
+     "event_id": "the-human-shift-carnegie-mellon-announces-permanent-museum-home-for-robot-hall-of-fame-2008-04-09",
+     "guid": "90db6634-25a8-5662-9412-830163321d32",
+     "locale": "en-us",
+     "source_ids": [
+      "82b6e081a3b80cd5af14c63a1cc6b44f11f42f8784621529f3b4cc595991ae1c"
+     ],
+     "source_url": "https://www.ri.cmu.edu/robot-hall-of-fame-inducts-four-robots/"
+    },
+    {
+     "audio": "audio/7a518a98-cd11-57ff-a0c9-6d9a10bbdfe4.mp3",
+     "audio_bytes": 2229855,
+     "audio_sha256": "905b3b62ebe4eedc27f0f521188676a0ba514e094a512d7b1441f449c545d6c4",
+     "event_id": "the-human-shift-robot-hall-of-fame-introduces-public-voting-for-its-2012-induction-class-2012-08-20",
+     "guid": "7a518a98-cd11-57ff-a0c9-6d9a10bbdfe4",
+     "locale": "en-us",
+     "source_ids": [
+      "27884c0f0621f7a4092ea6cc69b6e1623385d19214a10bca2c0af3b602581e37"
+     ],
+     "source_url": "https://www.cmu.edu/news/stories/archives/2012/august/aug20_robothalloffame.html"
+    },
+    {
+     "audio": "audio/862c03db-4bb6-533d-bc82-8b9b07393d55.mp3",
+     "audio_bytes": 2360258,
+     "audio_sha256": "423d5f05c1d626c52f5d0cb7349470e71a115363c802ca0dcd09c4a02b45cd20",
+     "event_id": "the-human-shift-springfield-museums-announces-robot-zoo-science-exhibition-2025-01-09",
+     "guid": "862c03db-4bb6-533d-bc82-8b9b07393d55",
+     "locale": "en-us",
+     "source_ids": [
+      "150b98dcf89b074fe7d5f85307440c5b32d20e2bf7c47aab6ead9cc925d1870f"
+     ],
+     "source_url": "https://springfieldmuseums.org/press-release/giant-robot-animals-take-up-residence-at-the-springfield-museums/"
+    },
+    {
+     "audio": "audio/71e66446-d6d3-550d-9108-7d4cf23b551a.mp3",
+     "audio_bytes": 2330583,
+     "audio_sha256": "e14a65a732012447365ab190630adcbe55f881ad67b4a5b5d90719e2656f3e23",
+     "event_id": "the-human-shift-smithsonian-announces-experimental-robot-program-for-museum-education-2018-04-24",
+     "guid": "71e66446-d6d3-550d-9108-7d4cf23b551a",
+     "locale": "en-us",
+     "source_ids": [
+      "2a317b7884c16d2262ca35f4cc348012c8c20ff3c379d2f2b03ec1113cd14c78"
+     ],
+     "source_url": "https://www.si.edu/newsdesk/releases/smithsonian-launches-pilot-program-pepper-robots"
+    },
+    {
+     "audio": "audio/dde71ac4-5c72-56ed-aef3-3c1fec067e23.mp3",
+     "audio_bytes": 2287951,
+     "audio_sha256": "eae664f653ba827ec951b0f45d75ee7ee914bded822a5e9103fcb61e00dcdfbb",
+     "event_id": "the-human-shift-danish-institutions-announce-robot-exhibition-inspired-by-hans-christian-andersen-2026-09-11",
+     "guid": "dde71ac4-5c72-56ed-aef3-3c1fec067e23",
+     "locale": "en-us",
+     "source_ids": [
+      "bc0774bbc33981fcfd37e7e7f7be25bbb8ac5e58de8ba3288eeddca260213cb8"
+     ],
+     "source_url": "https://www.dti.dk/services/fairy-tale-robots/48339"
+    },
+    {
      "audio": "audio/8f80836b-13dd-5abb-a9fa-a13270ea8c85.mp3",
      "audio_bytes": 2343540,
      "audio_sha256": "93c58be64087096bfdeffbf261d5cf9bd13e5d3a395eddeef753376373761ec4",
