@@ -3321,6 +3321,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/3059f1e9-590a-578d-8b4b-c50a9d984605.mp3",
+     "audio_bytes": 2238005,
+     "audio_sha256": "73b5cee06af9908e0ef664dbe7f9e9b0133a5545521686c39d97408ab748a199",
+     "event_id": "robotics-capital-globus-medical-reports-completed-acquisition-of-kb-medical-2017-08-02",
+     "guid": "3059f1e9-590a-578d-8b4b-c50a9d984605",
+     "locale": "en-us",
+     "source_ids": [
+      "4b1cd4621407c38af0833a63f7f4f4506d9a90816926950c3fae61c23304f132"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2017/08/02/1071227/0/en/globus-medical-announces-acquisition-of-robotics-developer-kb-medical.html"
+    },
+    {
+     "audio": "audio/9c7436a5-a333-5864-bcb3-9a93ac6cf5b8.mp3",
+     "audio_bytes": 2300490,
+     "audio_sha256": "3e5a9a32cea263ce22006706ca2e87e1a5b069113b11750f1c8f38c0e8be34a7",
+     "event_id": "robotics-capital-robocath-closes-a-4-7-million-financing-round-2017-05-18",
+     "guid": "9c7436a5-a333-5864-bcb3-9a93ac6cf5b8",
+     "locale": "en-us",
+     "source_ids": [
+      "2d0be6d3796e2ed481e873a561d35a1cc85e52549c253c3c1b4be5479ec96bc4"
+     ],
+     "source_url": "https://www.robocath.com/robocath-finalise-une-levee-de-fonds-de-47-me/"
+    },
+    {
+     "audio": "audio/efffe263-5b75-5211-b35d-ae9e9cd8fc4a.mp3",
+     "audio_bytes": 2300908,
+     "audio_sha256": "1448fac1a65071709e7ee7ecde4c23edbfb50cbc72574968863ddc2c82577dcc",
+     "event_id": "robotics-capital-iotamotion-raises-2-million-in-seed-financing-2017-08-16",
+     "guid": "efffe263-5b75-5211-b35d-ae9e9cd8fc4a",
+     "locale": "en-us",
+     "source_ids": [
+      "4a6e2ed80a2a169a2ea11938a5250133fdc9429a71f18ae70ddbd8171b0bc867"
+     ],
+     "source_url": "https://iotamotion.com/press/iotamotion-raises-2-million-to-develop-surgical-robotics-for-cochlear-implantation/"
+    },
+    {
      "audio": "audio/5c910841-9d2c-58c6-bdcd-92b0d590418f.mp3",
      "audio_bytes": 2199971,
      "audio_sha256": "86585171792e4bdb459005efa58d88b2facb88eecc35ce2b50c798797691c063",
@@ -5126,6 +5162,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/4399008a-e901-5636-8dad-9c3c8efb8e1d.mp3",
+     "audio_bytes": 2274576,
+     "audio_sha256": "7bfcfada153bcaba7a5d69d089a875c1e851a1b88655dabb98198a3d092d5c28",
+     "event_id": "the-human-shift-michigan-robotics-recognizes-fifteen-outreach-ambassadors-in-2026-2026-04-29",
+     "guid": "4399008a-e901-5636-8dad-9c3c8efb8e1d",
+     "locale": "en-us",
+     "source_ids": [
+      "4d451ed0e1d525149e88413482def08b59544e5892b8f560d4aae4d5ebe870b2"
+     ],
+     "source_url": "https://www.robotics.umich.edu/news/2026/robotics-outreach-ambassadors-of-2026/"
+    },
+    {
+     "audio": "audio/211b82ed-7b18-5ae4-9257-2c831e9681cc.mp3",
+     "audio_bytes": 2266008,
+     "audio_sha256": "aa07e403a737f299925f7c8f765121f0c7437ba0091c38f77eb02ab1b558be43",
+     "event_id": "the-human-shift-ars-electronica-announces-roboarena-exhibition-for-december-2026-2026-11-30",
+     "guid": "211b82ed-7b18-5ae4-9257-2c831e9681cc",
+     "locale": "en-us",
+     "source_ids": [
+      "d6bfa85db2e40c4fe3af14804d46a2bac9eb7e074f1aa4507a51747500df4479"
+     ],
+     "source_url": "https://ars.electronica.art/mediaservice/en/2026/11/30/roboarena/"
+    },
     {
      "audio": "audio/32919899-7bc0-5f47-b28c-431937aee6eb.mp3",
      "audio_bytes": 2390978,
