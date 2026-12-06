@@ -3321,6 +3321,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/bacc5f6c-7025-52aa-ab70-9bb477dd8eb3.mp3",
+     "audio_bytes": 2454299,
+     "audio_sha256": "4bdbcc9893e636ea68b89878b8da5ac5c7962c151107601be3d91fd40a4fef1c",
+     "event_id": "robotics-capital-ripik-ai-raises-14-million-in-series-b-financing-2026-11-30",
+     "guid": "bacc5f6c-7025-52aa-ab70-9bb477dd8eb3",
+     "locale": "en-us",
+     "source_ids": [
+      "22fe8728e2687441f85a6d583a07d01a3d3561f57d997b96ddbf2dedc2e317b1"
+     ],
+     "source_url": "https://www.ripik.ai/press/ripik-ai-raises-14-million-series-b-led-by-gaja-capital/"
+    },
+    {
      "audio": "audio/7b8f4fc2-784d-5a08-812c-8f833b7d65ab.mp3",
      "audio_bytes": 2336434,
      "audio_sha256": "645d5dd58c42bba04db3b4900300a4af52df52de99669611414348815f1a582b",
@@ -5450,6 +5462,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/61adb68d-ab50-58dd-88aa-5fa444b7a361.mp3",
+     "audio_bytes": 2445104,
+     "audio_sha256": "82f3818569dbac9af11c1c0184c7d7bc437bb7ed6b46a5688beaf028e028d9e9",
+     "event_id": "the-human-shift-uc-merced-announces-omron-endowed-scholarship-for-robotics-minded-students-2021-11-04",
+     "guid": "61adb68d-ab50-58dd-88aa-5fa444b7a361",
+     "locale": "en-us",
+     "source_ids": [
+      "0c49fb20abf4dae22780c58f42d5c10176dc4f507a30559f50d1f05418ee1799"
+     ],
+     "source_url": "https://news.ucmerced.edu/news/2021/omron-endowed-scholarship-help-engineering-students-robotics-field"
+    },
+    {
+     "audio": "audio/e7c44419-09de-5e05-b6a4-26dadbad5b9c.mp3",
+     "audio_bytes": 2596405,
+     "audio_sha256": "dd1df99fda12f17cb0fa36c6840b5d071aea941c84984cf7b911969ffc37b8c3",
+     "event_id": "the-human-shift-george-mason-reports-1-million-collaborative-educational-robotics-grant-2025-01-06",
+     "guid": "e7c44419-09de-5e05-b6a4-26dadbad5b9c",
+     "locale": "en-us",
+     "source_ids": [
+      "d81296effe1f0a852d28e6a09e025999c0e78a16afb9a5cb3d854a47fe6898e4"
+     ],
+     "source_url": "https://cehd.gmu.edu/news/stories/school-of-education%E2%80%99s-erdogan-kaya-is-awarded-nsf-grant-in-support-of-project-focused-on-introducing-linguistically-diverse-elementary-students-to-ai-and-machine-learning"
+    },
+    {
+     "audio": "audio/d0340f55-2e4a-5ee2-b33b-7073b50204e8.mp3",
+     "audio_bytes": 2421489,
+     "audio_sha256": "cd351c16eb6f4beab08639bd49cbc6e15454d00b66b6fd8b40b93c91bad0cb1a",
+     "event_id": "the-human-shift-kettering-robotics-center-receives-20-000-community-impact-grant-2026-01-08",
+     "guid": "d0340f55-2e4a-5ee2-b33b-7073b50204e8",
+     "locale": "en-us",
+     "source_ids": [
+      "ffa55c7ab0500d8bcd0af816c6240184bd712849b5e318f403d8889e70c56a14"
+     ],
+     "source_url": "https://www.kettering.edu/kettering-university-robotics-center-awarded-20000-gm-community-impact-grant"
+    },
+    {
+     "audio": "audio/2844a3bd-b297-507f-ad70-c838e90a906c.mp3",
+     "audio_bytes": 2354616,
+     "audio_sha256": "a06af24407dd5c56d50f3c7151e71a9ec9d1e231849d475f89f8736ea4922d39",
+     "event_id": "the-human-shift-tulsa-announces-graves-gift-for-robotics-institute-2026-04-22",
+     "guid": "2844a3bd-b297-507f-ad70-c838e90a906c",
+     "locale": "en-us",
+     "source_ids": [
+      "8b89a26081d6a0d0975a0aad87762f3f56678d504419ee2fdb95a11b22c847b0"
+     ],
+     "source_url": "https://utulsa.edu/news/gift-from-sarah-and-john-graves-to-support-advanced-robotics-research/"
+    },
     {
      "audio": "audio/ca96ba9f-50e9-5cdb-a7fc-6234562a5a88.mp3",
      "audio_bytes": 2431102,
