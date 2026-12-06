@@ -5283,6 +5283,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/8ea0157a-9d0b-5cc8-907e-09685cad145b.mp3",
+     "audio_bytes": 2443850,
+     "audio_sha256": "e9dff08e1b33def8db50bdbb773bbbb605ad8ed4cd1cc074d6c894d6d7a20156",
+     "event_id": "the-human-shift-a3-appoints-former-newsroom-editor-to-lead-education-strategy-2018-01-10",
+     "guid": "8ea0157a-9d0b-5cc8-907e-09685cad145b",
+     "locale": "en-us",
+     "source_ids": [
+      "f1003d143585c897dfdf4619e7bfa6c58fcf91a1931565ec01d682d3aa807992"
+     ],
+     "source_url": "https://www.automate.org/news/a3-announces-new-hires-and-promotions"
+    },
+    {
+     "audio": "audio/cac10b57-9643-515e-ba20-f7f8daafe117.mp3",
+     "audio_bytes": 2374469,
+     "audio_sha256": "1a8a9d99eec28d11ec2ce6e22155036e81e3e2e10532e6551fe1c8ca58f0f0c6",
+     "event_id": "the-human-shift-carnegie-mellon-reports-digital-robotics-archive-and-preservation-toolkit-2023-05-05",
+     "guid": "cac10b57-9643-515e-ba20-f7f8daafe117",
+     "locale": "en-us",
+     "source_ids": [
+      "9660b9796a2c09a50b1e02c0a9d8ec1b388875e9b5561cdd5283b47f17041084"
+     ],
+     "source_url": "https://www.cmu.edu/news/stories/archives/2023/may/robotics-project-releases-toolkit-digital-robotics-archive"
+    },
+    {
+     "audio": "audio/17342fa2-a5af-586c-b241-fe8b9b5ad64f.mp3",
+     "audio_bytes": 2292549,
+     "audio_sha256": "55d50f35eea4b07a18458110dbdcf6faea693ce7aa28ba6ebd627e3f4cfec8c6",
+     "event_id": "the-human-shift-catalonia-science-museum-opens-exhibition-on-the-history-of-robots-2026-09-21",
+     "guid": "17342fa2-a5af-586c-b241-fe8b9b5ad64f",
+     "locale": "en-us",
+     "source_ids": [
+      "243ec5d0397d8581db2bc7f340ab5c026c2aef1161970828392ef2f9a38aee6d"
+     ],
+     "source_url": "https://www.mnactec.cat/en/the-museum/press-detail/opening-of-the-exhibition-robots"
+    },
+    {
+     "audio": "audio/dfc62b54-bdd7-5ad2-bca3-6405aebb7327.mp3",
+     "audio_bytes": 2408532,
+     "audio_sha256": "96ce77a200fbe7822c1fe3d280935ed059b55d3d6226aa7c502e3701abd3257e",
+     "event_id": "the-human-shift-a3-marks-fifty-years-of-organizing-the-robotics-industry-2024-01-22",
+     "guid": "dfc62b54-bdd7-5ad2-bca3-6405aebb7327",
+     "locale": "en-us",
+     "source_ids": [
+      "62f143435655217097048dc857f541f7bb22635be11bfcb8bb1d1c17cd621c13"
+     ],
+     "source_url": "https://www.automate.org/news/association-for-advancing-automation-celebrates-golden-anniversary"
+    },
+    {
+     "audio": "audio/742a6693-46eb-598a-891b-3ac68e3444ad.mp3",
+     "audio_bytes": 2430057,
+     "audio_sha256": "978a39e278ef0f5dc459679c77e5b14de7ac3af5d01b0f4c0249ceed97911bda",
+     "event_id": "the-human-shift-world-robot-olympiad-adds-constructor-university-as-academic-partner-2026-12-05",
+     "guid": "742a6693-46eb-598a-891b-3ac68e3444ad",
+     "locale": "en-us",
+     "source_ids": [
+      "003a4e1bd388ccba26322e44a16e4b4f1d07996aa805710f67caf9c5e389dcbc"
+     ],
+     "source_url": "https://wro-association.org/constructor-university-new-academic-partner/"
+    },
+    {
      "audio": "audio/62e59198-64e7-5211-915c-5d93bd478f7e.mp3",
      "audio_bytes": 2250126,
      "audio_sha256": "9f6249dd27675e2515a104b6cccb6a338a01a35fe41342b1c437f25f196c11dd",

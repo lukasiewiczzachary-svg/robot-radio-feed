@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Appoints Former Newsroom Editor to Lead Education Strategy",
+    "description": "The Association for Advancing Automation named former Detroit Free Press executive editor Robert Huschka to its newly created education strategy directorship. His appointment was announced alongside other staffing changes and reflects the association's interest in education and professional communication. The announcement describes intended responsibilities, not measured subsequent educational outcomes.",
+    "date": "2026-12-06T02:34:33.714Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8ea0157a-9d0b-5cc8-907e-09685cad145b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 305,
+    "guid": "8ea0157a-9d0b-5cc8-907e-09685cad145b"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Reports Digital Robotics Archive and Preservation Toolkit",
+    "description": "Carnegie Mellon University reported on the conclusion of the first phase of its Robotics Project, including a digital archive and a toolkit for preservation practices. The library and computer science collaboration, supported by the Alfred P. Sloan Foundation, reports more than 60 items represented online. This edition considers the role of archives in preserving the institutional and cultural history of robotics. May 5 is the university's reporting date, not a claim of the original launch date.",
+    "date": "2026-12-06T02:34:33.714Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cac10b57-9643-515e-ba20-f7f8daafe117.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 297,
+    "guid": "cac10b57-9643-515e-ba20-f7f8daafe117"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Catalonia Science Museum Opens Exhibition on the History of Robots",
+    "description": "The National Museum of Science and Technology of Catalonia announced the opening of a robotics exhibition spanning historical automata, fictional figures and early commercial and professional robotics. With around 70 examples and interpretive displays, the exhibition brings together engineering history and public culture. This edition considers the museum's curatorial and educational purpose, not the operational characteristics of its exhibits.",
+    "date": "2026-12-06T02:34:33.714Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17342fa2-a5af-586c-b241-fe8b9b5ad64f.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 286,
+    "guid": "17342fa2-a5af-586c-b241-fe8b9b5ad64f"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Marks Fifty Years of Organizing the Robotics Industry",
+    "description": "The Association for Advancing Automation marked its 50th anniversary in 2024 and traced its origins to the Robot Institute of America, founded in 1974. The association's account describes the emergence of its trade exhibition, industrial robot sales statistics, changes in identity, and the unification of related groups. The anniversary provides a view of the institutions and professional relationships surrounding the industry.",
+    "date": "2026-12-06T02:34:33.714Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dfc62b54-bdd7-5ad2-bca3-6405aebb7327.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 301,
+    "guid": "dfc62b54-bdd7-5ad2-bca3-6405aebb7327"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "World Robot Olympiad Adds Constructor University as Academic Partner",
+    "description": "The World Robot Olympiad Association announced Constructor University as its academic partner for the 2026 and 2027 seasons. The relationship offers educational opportunities and a path to applying for a scholarship toward undergraduate tuition in fall 2027, including the possibility of a tuition deferral. Admission and selection criteria still apply. This edition considers how competitive robotics and continuing education can connect without treating participation as an academic qualification.",
+    "date": "2026-12-06T02:34:33.714Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/742a6693-46eb-598a-891b-3ac68e3444ad.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 304,
+    "guid": "742a6693-46eb-598a-891b-3ac68e3444ad"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "A3 Reports $299,241 U.S. Commerce Department Market Development Award",
