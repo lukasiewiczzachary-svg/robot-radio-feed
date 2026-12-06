@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/fcd30b4a-b49c-564b-976f-eb4ac5eb1f79.mp3",
+     "audio_bytes": 2507589,
+     "audio_sha256": "685aa7dc89396ab7aa024540dfeb6eaeb5242f6057c664a23e5879076cfcbaae",
+     "event_id": "robotics-capital-ifr-reports-five-million-industrial-robots-operating-worldwide-in-2025-2026-09-24",
+     "guid": "fcd30b4a-b49c-564b-976f-eb4ac5eb1f79",
+     "locale": "en-us",
+     "source_ids": [
+      "bad3d5636979c1ec48bd4ccd9c5d32039661c08f7c607e328f4dd1f9c7718f2d"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+     "audio": "audio/bbb12f2e-b793-56af-bd3b-8b88bc424526.mp3",
+     "audio_bytes": 2451373,
+     "audio_sha256": "b24c77f9347b70f0a574c66348036986fde695646f1aa97049fe95543b7a299d",
+     "event_id": "robotics-capital-ifr-reports-fourth-straight-year-above-half-a-million-industrial-robot-installations-2025-09-25",
+     "guid": "bbb12f2e-b793-56af-bd3b-8b88bc424526",
+     "locale": "en-us",
+     "source_ids": [
+      "08731f05d0934d6db7a3d4dfb1fab3bc80769dff6af041fde790c5cf6db4e767"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years"
+    },
+    {
+     "audio": "audio/ecd19611-87f8-5dc1-883c-97c3405944f5.mp3",
+     "audio_bytes": 2431729,
+     "audio_sha256": "8b593807c7b6994a4838e2709e8f037c59b9b31ff7d51a59c5061ba6f3cf54d9",
+     "event_id": "robotics-capital-ifr-reports-4-28-million-industrial-robots-operating-in-2023-2024-09-24",
+     "guid": "ecd19611-87f8-5dc1-883c-97c3405944f5",
+     "locale": "en-us",
+     "source_ids": [
+      "3c199b93d924dacc14be40b541d1759d35b8e6be53fc05133977e88e35268d0e"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide"
+    },
+    {
+     "audio": "audio/8ef402a4-6789-5401-8933-f4a2eb5c6356.mp3",
+     "audio_bytes": 2445731,
+     "audio_sha256": "8b0906b26d778aecb4fbe3cd9078d4291a1d025f33822cd4fa11d188fa1f870f",
+     "event_id": "robotics-capital-ifr-reports-record-553052-industrial-robot-installations-in-2022-2023-09-26",
+     "guid": "8ef402a4-6789-5401-8933-f4a2eb5c6356",
+     "locale": "en-us",
+     "source_ids": [
+      "f4edcc2186abd9c8b7fe7cd69ff7945d26a4316d391a01930cdce3bfded36e07"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/world-robotics-2023-report-asia-ahead-of-europe-and-the-americas"
+    },
+    {
+     "audio": "audio/c080dc3a-1b75-5d5b-94c7-83b76336686e.mp3",
+     "audio_bytes": 2471017,
+     "audio_sha256": "0d90fa6bd9131b483af4e86f1003d6ca51e589fea76dc1136bf8a5a4a769ee90",
+     "event_id": "robotics-capital-ifr-counts-517385-industrial-robot-installations-in-2021-2022-10-13",
+     "guid": "c080dc3a-1b75-5d5b-94c7-83b76336686e",
+     "locale": "en-us",
+     "source_ids": [
+      "c4ebffff436f8bfd0e39debedac42bb8e661827de4441610c5e1b929a167927d"
+     ],
+     "source_url": "https://ifr.org/ifr-press-releases/news/wr-report-all-time-high-with-half-a-million-robots-installed"
+    },
+    {
      "audio": "audio/23b57efd-76cc-5f35-9d89-169ae411fc8b.mp3",
      "audio_bytes": 2397247,
      "audio_sha256": "b5efd8d1da748c2a57487ca45400301b5ea2ef0ebde72d16e11f753149449059",
