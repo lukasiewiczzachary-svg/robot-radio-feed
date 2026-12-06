@@ -3321,6 +3321,30 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/419fd00e-0cbb-55a8-a9a4-5e5c43f4eb9c.mp3",
+     "audio_bytes": 2085659,
+     "audio_sha256": "bd8bcea206b26d655de8a338ed05f498ce62279ab962b89b13c9269b0553bade",
+     "event_id": "robotics-capital-a3-reports-299-241-u-s-commerce-department-market-development-award-2023-10-23",
+     "guid": "419fd00e-0cbb-55a8-a9a4-5e5c43f4eb9c",
+     "locale": "en-us",
+     "source_ids": [
+      "2197902a300acb802b42451f1dd73e9b7d2f07b8ebcc2dbcb891eaaf85eb3fc6"
+     ],
+     "source_url": "https://www.automate.org/news/association-for-advancing-automation-a3-wins-300-000-2023-market-development-cooperator-award-from-u-s-department-of-commerce"
+    },
+    {
+     "audio": "audio/27b8edb9-1f0a-5923-8883-ce3523464a6e.mp3",
+     "audio_bytes": 2113871,
+     "audio_sha256": "bd3ef4381a3447e02bb7fb06029818291037fc8758556434ce58c32dba7ea2fe",
+     "event_id": "robotics-capital-a3-appoints-aaron-prather-to-new-market-intelligence-role-2026-06-19",
+     "guid": "27b8edb9-1f0a-5923-8883-ce3523464a6e",
+     "locale": "en-us",
+     "source_ids": [
+      "cd7d0262fff572d25c1a979f32e888b3cec3cd6b9caab6cb92adfe43e547739d"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/the-association-for-advancing-automation-hires-aaron-prather-as-director-of-market-intelligence"
+    },
+    {
      "audio": "audio/69562781-0bac-5d03-a974-1625cc23e330.mp3",
      "audio_bytes": 2168833,
      "audio_sha256": "3a8c4032ca09c53dc3d3ad90900f54fa3c8fbf197231dce2ec11742ad05181d1",
@@ -5258,6 +5282,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/62e59198-64e7-5211-915c-5d93bd478f7e.mp3",
+     "audio_bytes": 2250126,
+     "audio_sha256": "9f6249dd27675e2515a104b6cccb6a338a01a35fe41342b1c437f25f196c11dd",
+     "event_id": "the-human-shift-a3-selects-jim-devaprasad-for-its-2026-educator-of-the-year-award-2026-05-19",
+     "guid": "62e59198-64e7-5211-915c-5d93bd478f7e",
+     "locale": "en-us",
+     "source_ids": [
+      "64fa965985293f77453bac7d63e1f9329489b5f063b3a6e2066cebf523726766"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/lake-superior-state-universitys-jim-devaprasad-named-2026-a3-educator-of-the-year"
+    },
+    {
+     "audio": "audio/ba17c71a-a00e-5d69-8eae-14eabb185f04.mp3",
+     "audio_bytes": 2304669,
+     "audio_sha256": "ddf4f42de4b88fa83b694b1568acb2b828a4c40faa504d4b6788d48a3f644201",
+     "event_id": "the-human-shift-a3-names-danny-murphy-its-inaugural-educator-of-the-year-2024-04-12",
+     "guid": "ba17c71a-a00e-5d69-8eae-14eabb185f04",
+     "locale": "en-us",
+     "source_ids": [
+      "6982a48a240401bca328535f65410148c63de0dba8acdb1e370c0c3088ce7dab"
+     ],
+     "source_url": "https://www.automate.org/news/virginia-professor-danny-murphy-wins-inaugural-a3-educator-of-the-year-award"
+    },
+    {
+     "audio": "audio/a3717de4-ee7d-58dd-a64c-1219f3d8bab4.mp3",
+     "audio_bytes": 2225048,
+     "audio_sha256": "f707b1898ba7a7f8370b66abc2ebf74734d8f9d4911fa46d22d55ddd968780f0",
+     "event_id": "the-human-shift-a3-reports-ron-potter-plans-retirement-after-53-years-in-robotics-2022-12-02",
+     "guid": "a3717de4-ee7d-58dd-a64c-1219f3d8bab4",
+     "locale": "en-us",
+     "source_ids": [
+      "bfbb79137b3184da5845ed61985b9589512822fe49433dc99a18c404f14a9efe"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/robotics-industry-pioneer-ron-potter-to-retire-after-53-years-in-the-robotics-industry"
+    },
     {
      "audio": "audio/b69655a8-e4e2-5f3a-9fd6-5359d3211f8b.mp3",
      "audio_bytes": 2215644,

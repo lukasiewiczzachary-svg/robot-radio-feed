@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "A3 Reports $299,241 U.S. Commerce Department Market Development Award",
+    "description": "A3 reported a $299,241 Market Development Cooperator Program grant from the U.S. Department of Commerce. The grant is a financial and institutional milestone supporting economic objectives, not evidence of completed export or employment outcomes.",
+    "date": "2026-12-06T02:10:45.731Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/419fd00e-0cbb-55a8-a9a4-5e5c43f4eb9c.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 261,
+    "guid": "419fd00e-0cbb-55a8-a9a4-5e5c43f4eb9c"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "A3 Appoints Aaron Prather to New Market Intelligence Role",
+    "description": "A3 announced that Aaron Prather joined as director of market intelligence, a newly created role. It cited his previous professional experience at ASTM International and FedEx; the appointment does not establish subsequent research outputs.",
+    "date": "2026-12-06T02:10:45.731Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/27b8edb9-1f0a-5923-8883-ce3523464a6e.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 264,
+    "guid": "27b8edb9-1f0a-5923-8883-ce3523464a6e"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Selects Jim Devaprasad for Its 2026 Educator of the Year Award",
+    "description": "A3 selected Jim Devaprasad of Lake Superior State University for its 2026 Educator of the Year award, recognising four decades in education and his role in securing institutional resources. The reported prior funding and equipment values were not the value of the award.",
+    "date": "2026-12-06T02:10:45.731Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/62e59198-64e7-5211-915c-5d93bd478f7e.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 281,
+    "guid": "62e59198-64e7-5211-915c-5d93bd478f7e"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Names Danny Murphy Its Inaugural Educator of the Year",
+    "description": "The Association for Advancing Automation named Danny Murphy of Central Virginia Community College the inaugural Educator of the Year, selected from over 100 nominations. The award recognises his teaching and institutional collaboration rather than measured learner outcomes.",
+    "date": "2026-12-06T02:10:45.731Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ba17c71a-a00e-5d69-8eae-14eabb185f04.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 288,
+    "guid": "ba17c71a-a00e-5d69-8eae-14eabb185f04"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A3 Reports Ron Potter Plans Retirement After 53 Years in Robotics",
+    "description": "A3 reported Ron Potter's planned retirement at the end of 2022 after a 53-year career in robotics, highlighting professional service, mentoring, and the 1995 Engelberger Award. The retirement remained planned as of the report.",
+    "date": "2026-12-06T02:10:45.731Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a3717de4-ee7d-58dd-a64c-1219f3d8bab4.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 278,
+    "guid": "a3717de4-ee7d-58dd-a64c-1219f3d8bab4"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "A3 Announces First Gathering With Relaunched Congressional Robotics Caucus",
