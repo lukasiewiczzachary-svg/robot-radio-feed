@@ -5799,6 +5799,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/2cd7ae98-1ac5-52f9-9710-b44760e63826.mp3",
+     "audio_bytes": 2571327,
+     "audio_sha256": "3a5cf2af0b72d24dbd20027e1b90011283f607e10228b70c142aef4559382df5",
+     "event_id": "the-human-shift-michigan-robotics-names-jason-corso-toyota-professor-of-artificial-intelligence-2026-01-30",
+     "guid": "2cd7ae98-1ac5-52f9-9710-b44760e63826",
+     "locale": "en-us",
+     "source_ids": [
+      "d779af370107c6686b44b9016ca6edb49c91f08ca426a3b1d9ac17c3a1bda4f2"
+     ],
+     "source_url": "https://www.robotics.umich.edu/news/2026/jason-corso-named-toyota-professor-of-artificial-intelligence/"
+    },
+    {
+     "audio": "audio/adad708e-029f-5091-8f50-d8635e6a079c.mp3",
+     "audio_bytes": 2636320,
+     "audio_sha256": "495e8da7f81dbe962b1c6afa8fd5f363a2a4814e81d30b73dc251eb9d9414dd2",
+     "event_id": "the-human-shift-michigan-robotics-reports-chad-jenkins-named-2025-acm-fellow-2026-03-11",
+     "guid": "adad708e-029f-5091-8f50-d8635e6a079c",
+     "locale": "en-us",
+     "source_ids": [
+      "bc8ca3fab14443569097ca6c1f7f21114846f2d0eace67392e2ae4368b1f89d3"
+     ],
+     "source_url": "https://robotics.umich.edu/news/2026/chad-jenkins-named-acm-fellow/"
+    },
+    {
+     "audio": "audio/32b9b3fc-69a3-5bdb-88d1-c33d682cba52.mp3",
+     "audio_bytes": 2519500,
+     "audio_sha256": "a111799abfe9381bea05f38a399129d7ef6b1becc3f53d4348af8712d0cdd6dd",
+     "event_id": "the-human-shift-temple-university-names-philip-dames-a-lindback-distinguished-teaching-award-recipient-2025-04-11",
+     "guid": "32b9b3fc-69a3-5bdb-88d1-c33d682cba52",
+     "locale": "en-us",
+     "source_ids": [
+      "b11313b0c2e17b9e43d428c30f0a5c8309deec61bb1852a3664d51a06f2b2ddf"
+     ],
+     "source_url": "https://engineering.temple.edu/news/2025/04/philip-dames-phd-announced-lindback-distinguished-teaching-award-recipient"
+    },
+    {
+     "audio": "audio/dda5389f-03c5-5bb9-8220-b2cc95413f48.mp3",
+     "audio_bytes": 2429639,
+     "audio_sha256": "6adbd8c249767913e6542249220eeecc7a0e8358be7fbf28a3459f1222c7a961",
+     "event_id": "the-human-shift-barcelona-school-of-informatics-reports-josep-amat-selected-for-gold-medal-for-scientific-merit-2026-12-03",
+     "guid": "dda5389f-03c5-5bb9-8220-b2cc95413f48",
+     "locale": "en-us",
+     "source_ids": [
+      "456b50174df9fb71f15da33e7cb938c51d632cb952998cc222ab3e91b50e71e0"
+     ],
+     "source_url": "https://www.fib.upc.edu/en/fib/school/awards/josep-amat-i-girbau-robotics-pioneer-awarded-barcelonas-gold-medal-scientific-merit"
+    },
+    {
+     "audio": "audio/5bd7430e-0b01-5056-bc6f-4da736d0b0c2.mp3",
+     "audio_bytes": 2579896,
+     "audio_sha256": "8fd9f02f18ebceddebd5ffe653458188429b2a04a43b088f90bb2f8fa52f4c84",
+     "event_id": "the-human-shift-max-planck-school-reports-david-remy-receives-university-of-stuttgart-teaching-award-2026-12-02",
+     "guid": "5bd7430e-0b01-5056-bc6f-4da736d0b0c2",
+     "locale": "en-us",
+     "source_ids": [
+      "3eb5087baae933fa153b21195bdbddf1b48847785c9f3ac7a43312441260f537"
+     ],
+     "source_url": "https://imprs.is.tuebingen.mpg.de/news/imprs-is-faculty-david-remy-receives-university-of-stuttgart-teaching-award"
+    },
+    {
      "audio": "audio/836e7fb0-dc0e-5a7e-9f16-2f2b3b4f92a5.mp3",
      "audio_bytes": 2512186,
      "audio_sha256": "9a5c08e13e879ec08c8543ee5d077dd61bb8051861c435491265f5d13055e33c",
