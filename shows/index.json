@@ -3321,6 +3321,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/efe78ebd-7564-5de6-9743-fa2414f82a15.mp3",
+     "audio_bytes": 2373842,
+     "audio_sha256": "f52503196b87ab1b000c6fa55f8ada5b6875d5400729a9f18273308993c09934",
+     "event_id": "robotics-capital-ieee-robotics-society-reports-record-robotics-funding-in-2024-and-2025-2026-04-30",
+     "guid": "efe78ebd-7564-5de6-9743-fa2414f82a15",
+     "locale": "en-us",
+     "source_ids": [
+      "8ea7b05c7b4c9823b3701f6897734fe369c10b730de0c5a5a65628f3d1056f10"
+     ],
+     "source_url": "https://www.ieee-ras.org/global-robotics-industry-funding-report-2025/"
+    },
+    {
+     "audio": "audio/83c1fc41-4af5-5d1f-aa70-e64d975ef07f.mp3",
+     "audio_bytes": 2295474,
+     "audio_sha256": "2f742864fc26f9683647aae9c74bcdb06c3695f42aabe167379ffb0b56b1b2c9",
+     "event_id": "robotics-capital-robotics-entries-rise-seventy-four-percent-in-ces-innovation-awards-program-2026-11-09",
+     "guid": "83c1fc41-4af5-5d1f-aa70-e64d975ef07f",
+     "locale": "en-us",
+     "source_ids": [
+      "305e0296f0c5194ce2974fccb013e98c94cf1dcb4a385965fc68426065485f9e"
+     ],
+     "source_url": "https://www.ces.tech/press-releases/cta-announces-ces-innovation-awards-2027-honorees"
+    },
+    {
+     "audio": "audio/400fe10e-4b4e-5ce7-968c-8b1e81ada0e9.mp3",
+     "audio_bytes": 2320134,
+     "audio_sha256": "505433dd52900b30c9be980e773d2a576210f2174e9a83b198f462dc8b128f2f",
+     "event_id": "robotics-capital-cta-launches-member-led-robotics-working-group-2026-12-02",
+     "guid": "400fe10e-4b4e-5ce7-968c-8b1e81ada0e9",
+     "locale": "en-us",
+     "source_ids": [
+      "4987571e6cd749114c44412dae3e16a97a6e16444f33b8fc18935bc958f8c77c"
+     ],
+     "source_url": "https://www.cta.tech/press-releases/cta-launches-new-robotics-and-physical-ai-working-group"
+    },
+    {
      "audio": "audio/50ee700c-8836-5374-adde-c37f1588a85d.mp3",
      "audio_bytes": 2390978,
      "audio_sha256": "882fb5dcc0ef1e5a9c534f9c04892f6e4b04cbf571fcba04f016bca8519db349",
@@ -5354,6 +5390,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/8f80836b-13dd-5abb-a9fa-a13270ea8c85.mp3",
+     "audio_bytes": 2343540,
+     "audio_sha256": "93c58be64087096bfdeffbf261d5cf9bd13e5d3a395eddeef753376373761ec4",
+     "event_id": "the-human-shift-exploratory-library-study-finds-patrons-generally-liked-a-social-robot-2026-12-05",
+     "guid": "8f80836b-13dd-5abb-a9fa-a13270ea8c85",
+     "locale": "en-us",
+     "source_ids": [
+      "a37133e64235b4e2d037477be4291ea8a8f49a670e3e8d37076f9a2154216418"
+     ],
+     "source_url": "https://link.springer.com/article/10.1007/s44430-026-00052-2"
+    },
+    {
+     "audio": "audio/e70a5b72-dcdb-5b2e-a0af-98641b91eff9.mp3",
+     "audio_bytes": 2356914,
+     "audio_sha256": "e9c936a2dfa1e9c46d34f233150fdc3f699313d87451f37f7b882ae487b72d93",
+     "event_id": "the-human-shift-cta-announces-agility-robotics-chief-executive-as-ces-2027-keynote-speaker-2026-12-01",
+     "guid": "e70a5b72-dcdb-5b2e-a0af-98641b91eff9",
+     "locale": "en-us",
+     "source_ids": [
+      "209ad6b0ba586cef15eb9a2e01ba5294602fe833c7bb37ff33ec9e610a769765"
+     ],
+     "source_url": "https://www.ces.tech/press-releases/agility-ceo-peggy-johnson-to-keynote-ces-2027-leaders-in-technology-dinner"
+    },
     {
      "audio": "audio/f7669718-c0a2-55fc-97dd-85bfdbafca34.mp3",
      "audio_bytes": 2385545,
