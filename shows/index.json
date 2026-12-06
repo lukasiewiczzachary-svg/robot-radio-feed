@@ -5259,6 +5259,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/b69655a8-e4e2-5f3a-9fd6-5359d3211f8b.mp3",
+     "audio_bytes": 2215644,
+     "audio_sha256": "5d084f955e26225b24473bdd3367e28315811757db5bb825a9638df013b1bf6e",
+     "event_id": "the-human-shift-a3-announces-first-gathering-with-relaunched-congressional-robotics-caucus-2025-12-05",
+     "guid": "b69655a8-e4e2-5f3a-9fd6-5359d3211f8b",
+     "locale": "en-us",
+     "source_ids": [
+      "b29ce53d9d5f68fbeed563a760bb396b67455bafb3cb66364bf61d5d3950ad4c"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/congressional-robotics-caucus-hosts-inaugural-event-on-reshoring-workforce-development-and-advanced-robotics"
+    },
+    {
+     "audio": "audio/2eb3a2c9-0d31-5e40-9b8d-d589be106fba.mp3",
+     "audio_bytes": 2244901,
+     "audio_sha256": "7cc824bfcd1e5a7e4a3b0dfc72dfe22ac92293b90a8069b644d727234524d469",
+     "event_id": "the-human-shift-carnegie-mellon-launches-the-robotics-project-and-virtual-archive-exhibition-2021-07-15",
+     "guid": "2eb3a2c9-0d31-5e40-9b8d-d589be106fba",
+     "locale": "en-us",
+     "source_ids": [
+      "c254522ad90a9f2a4bfcae3b1672d9bdc8e0ffbbb3570741c24238cb348da548"
+     ],
+     "source_url": "https://www.cs.cmu.edu/news/2021/carnegie-mellon-university-launches-robotics-project"
+    },
+    {
+     "audio": "audio/883303cf-9c86-5bc1-9234-fbcc8bdaa5de.mp3",
+     "audio_bytes": 2108438,
+     "audio_sha256": "0333792d8034b9469e3c9bae249c0e7f4b790b6a3e77267ee294fb70c1a3891e",
+     "event_id": "the-human-shift-a3-announces-branded-age-of-automation-film-series-2025-02-18",
+     "guid": "883303cf-9c86-5bc1-9234-fbcc8bdaa5de",
+     "locale": "en-us",
+     "source_ids": [
+      "9291bc0a42551fa1a5f92cd71bd4963302104e5e5af992336fb67377596dd829"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/association-for-advancing-automation-announces-new-branded-digital-series-age-of-automation-produced-by-bbc-storyworks"
+    },
+    {
+     "audio": "audio/4b6cc3fc-553f-5f30-a0eb-ea53c4984d65.mp3",
+     "audio_bytes": 2225884,
+     "audio_sha256": "8bf475ce42de574c5feaa5d3847fc02255eae15365b4b5c6daf564c0c077be3d",
+     "event_id": "the-human-shift-engelberger-foundation-donates-20-000-to-joanne-pransky-scholarship-2023-10-05",
+     "guid": "4b6cc3fc-553f-5f30-a0eb-ea53c4984d65",
+     "locale": "en-us",
+     "source_ids": [
+      "0c8c01f1d70c3a3adbf24d6e9fae1deeb703739432784e3da938965ce6237f6f"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/joseph-f-engelberger-foundation-donates-20-000-to-the-joanne-pransky-scholarship-funded-by-women-in-robotics/aph"
+    },
+    {
+     "audio": "audio/483aa342-b34c-519c-b766-da6d8c750eba.mp3",
+     "audio_bytes": 2274785,
+     "audio_sha256": "85e90ab00dbcfa27bf46fe3d1d1b9d076e2dea62c95b676850c688a3c14061d8",
+     "event_id": "the-human-shift-a3-and-ohio-education-partner-announce-499-000-workforce-grant-2026-08-19",
+     "guid": "483aa342-b34c-519c-b766-da6d8c750eba",
+     "locale": "en-us",
+     "source_ids": [
+      "ee886e7b2f69b7722e6811f62055d3369094b42b1ae82af24bd68361680399f9"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/a3-and-mahoning-county-career-and-technical-center-expand-access-to-no-cost-robotics-training-in-ohio/aph"
+    },
+    {
      "audio": "audio/a9d52cf2-bd27-5055-9893-4ac3c06e4ca4.mp3",
      "audio_bytes": 2233198,
      "audio_sha256": "40519c4e94136bf705fe07fb29b3ed1ce468948f6dc5a439fdb99a3e321569e0",
