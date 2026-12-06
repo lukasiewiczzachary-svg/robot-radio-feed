@@ -3285,6 +3285,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/eee6017a-7dfc-5ba8-979b-e751217002cb.mp3",
+     "audio_bytes": 2353989,
+     "audio_sha256": "ec923bdb002e2f8d9d6d1aba24127fd260f3621ce671fbe6658ab22b56aa0fad",
+     "event_id": "robotics-capital-promise-robotics-closes-a-c-40-million-series-b-2026-11-17",
+     "guid": "eee6017a-7dfc-5ba8-979b-e751217002cb",
+     "locale": "en-us",
+     "source_ids": [
+      "da0bcf743f3493ca9dc8f51acb4f5c885eee90c6153deb9606c6bc2a653da50e"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/promise-robotics-raises-40-million-cad-series-b-to-scale-the-production-infrastructure-powering-homebuilding-302941746.html"
+    },
+    {
      "audio": "audio/20ff61ac-48d8-5cae-a76b-dabc65da0164.mp3",
      "audio_bytes": 2235288,
      "audio_sha256": "65caf14933140a6c20dce93571a8a853ce7c72e43e7befd9061fab8014d5c69e",
@@ -5018,6 +5030,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/ec9c2dc7-4c7a-5d28-9685-05304492e67f.mp3",
+     "audio_bytes": 2394113,
+     "audio_sha256": "ad30fdbab60657d8f80d69cf7fe5979cd7c582259915629a9f93800ac6c0e787",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-announces-blue-ridge-boost-partnership-2025-05-05",
+     "guid": "ec9c2dc7-4c7a-5d28-9685-05304492e67f",
+     "locale": "en-us",
+     "source_ids": [
+      "a5306df70b23bb283641f6a46b7de531e71491a5e3d3a0a7a3cc56a97cf802d7"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2025/cmra_brb.html"
+    },
+    {
+     "audio": "audio/5d49ef45-49b3-5817-b119-d229a31c8b29.mp3",
+     "audio_bytes": 2373842,
+     "audio_sha256": "1058d06cc904129df023fdbd7126690bd0a1c2226934b1e42e03b1cd83631705",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-announces-papyrus-academy-partnership-2025-03-12",
+     "guid": "5d49ef45-49b3-5817-b119-d229a31c8b29",
+     "locale": "en-us",
+     "source_ids": [
+      "4830fd346287b041536b8440ba01aebc2af2dc6e23ff09c4f5e9147f00249603"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2025/cmra_papyrus_academy.html"
+    },
+    {
+     "audio": "audio/6b8ee758-084e-58fa-bb38-219021735ecf.mp3",
+     "audio_bytes": 2363602,
+     "audio_sha256": "fd47077e593018c7c668086ba7617c030212fa9cddb9ac63dbc3ec90d51f5dd8",
+     "event_id": "the-human-shift-ieee-robotics-and-automation-society-proposes-new-early-career-dissertation-award-2026-11-11",
+     "guid": "6b8ee758-084e-58fa-bb38-219021735ecf",
+     "locale": "en-us",
+     "source_ids": [
+      "34707a98629a977691cb3890ee13d3a320a47ad9932aec664f8b4696749a86cf"
+     ],
+     "source_url": "https://www.ieee-ras.org/phd-dissertation-award-by-the-foundation-cluster-2027/"
+    },
+    {
+     "audio": "audio/b9c304ff-7fea-5a1c-8d78-b5716dbd1f75.mp3",
+     "audio_bytes": 2217734,
+     "audio_sha256": "5262af82af46beaab0aa33b713e3ca9dfb322233d6290aaad50ef759608d71d3",
+     "event_id": "the-human-shift-ieee-opens-special-session-proposals-for-case-2027-2026-12-04",
+     "guid": "b9c304ff-7fea-5a1c-8d78-b5716dbd1f75",
+     "locale": "en-us",
+     "source_ids": [
+      "9dd1755bab088ac81250e8155c595f43d078c9464b2ef35a42b5b72dbd7293a2"
+     ],
+     "source_url": "https://www.ieee-ras.org/case-2027-call-for-special-sessions/"
+    },
     {
      "audio": "audio/0c20d0ce-d4ea-561f-be75-bb8ce3bd22a3.mp3",
      "audio_bytes": 2419190,
