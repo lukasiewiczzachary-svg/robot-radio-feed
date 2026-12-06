@@ -3321,6 +3321,42 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/370a088f-1280-55f6-addb-985952bfee6c.mp3",
+     "audio_bytes": 2339360,
+     "audio_sha256": "9aa14effef555d18d4300b432cbbab4ca258e3fe0010430def64a0abcfa0344b",
+     "event_id": "robotics-capital-iotamotion-closes-12-million-series-a-and-expands-its-board-2023-07-26",
+     "guid": "370a088f-1280-55f6-addb-985952bfee6c",
+     "locale": "en-us",
+     "source_ids": [
+      "9eb78d2e6e7b001b2cffd800c03eba1636ce2dfbe2b5f07377378f76c4da8358"
+     ],
+     "source_url": "https://iotamotion.com/press/iotamotion-completes-12m-series-a-raise/"
+    },
+    {
+     "audio": "audio/dcf15b25-9ca3-568a-aab1-c794ec8a2eb0.mp3",
+     "audio_bytes": 2274576,
+     "audio_sha256": "da13d8d5f6d3749aa46725312de4cb2c21497560353ccf69338d8586064e00dd",
+     "event_id": "robotics-capital-robocath-raises-5-million-and-appoints-a-new-chief-executive-2019-09-03",
+     "guid": "dcf15b25-9ca3-568a-aab1-c794ec8a2eb0",
+     "locale": "en-us",
+     "source_ids": [
+      "57c527a7a794976a9c9d4d52c818161af7531236a9f097d73aea27110fdddbd6"
+     ],
+     "source_url": "https://www.robocath.com/robocath-raises-e5-million-and-announces-the-appointment-of-lucien-goffart-as-new-ceo/"
+    },
+    {
+     "audio": "audio/f58fea29-993b-5665-b17f-1b51ebd23ca9.mp3",
+     "audio_bytes": 2304878,
+     "audio_sha256": "c3b2e429a75bbda212dccfd08a579fe0c5a15c432eec10bb91761f472430adcf",
+     "event_id": "robotics-capital-myomo-reports-11-5-million-gross-proceeds-after-offering-option-exercise-2017-12-06",
+     "guid": "f58fea29-993b-5665-b17f-1b51ebd23ca9",
+     "locale": "en-us",
+     "source_ids": [
+      "aa28f2d82d75f8024e85afd15ad03662bf719030aa6290c3a25e14e0b958ca16"
+     ],
+     "source_url": "https://myomo.com/wp-content/uploads/2017/12/MYO-Nov-2017-Full-Shoe-Exercise.pdf"
+    },
+    {
      "audio": "audio/e01959fe-64ce-59d8-92d2-7e81bc30909a.mp3",
      "audio_bytes": 2497767,
      "audio_sha256": "d9b0e2b2820d4bbd93011f939058654c8724b448ca4fd1a129b0a0194eb990f4",
@@ -5174,6 +5210,30 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/6fce6869-3a8d-5d75-baad-0eba3339dbc6.mp3",
+     "audio_bytes": 2387425,
+     "audio_sha256": "d125211954c2c03ba9c5eabe5e1365a192857e2380ed3151ee75c8bcb4e4ce72",
+     "event_id": "the-human-shift-michigan-robotics-honors-its-2023-outreach-ambassadors-2023-08-23",
+     "guid": "6fce6869-3a8d-5d75-baad-0eba3339dbc6",
+     "locale": "en-us",
+     "source_ids": [
+      "8429c8ea8a339fd4cd100fd9cac9557dc573f0b6d72642624e32675ad0d995e4"
+     ],
+     "source_url": "https://www.robotics.umich.edu/news/2023/celebrating-the-robotics-outreach-ambassadors-of-2023/"
+    },
+    {
+     "audio": "audio/5187ffb5-4bb1-5c4c-9aac-7c127184dd88.mp3",
+     "audio_bytes": 2318044,
+     "audio_sha256": "43c6bb8d6d84e05e6b0fbda083179728fa7ba5aacd1c0e5e54ed1e7d7a45d1c4",
+     "event_id": "the-human-shift-penn-reports-a-robotics-assisted-design-installation-in-a-public-library-2022-12-02",
+     "guid": "5187ffb5-4bb1-5c4c-9aac-7c127184dd88",
+     "locale": "en-us",
+     "source_ids": [
+      "1118f84ad0ae3da351fc9e65963cce5e1d54f3783fa08a0ecfddda125d6c2a3d"
+     ],
+     "source_url": "https://www.design.upenn.edu/architecture/graduate/post/relief-wall-thats-window-architectures-future"
+    },
     {
      "audio": "audio/3ea70ab5-2c4d-5f6f-86eb-4b984eb531f6.mp3",
      "audio_bytes": 2531621,
