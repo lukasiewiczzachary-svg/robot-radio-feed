@@ -3285,6 +3285,18 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/20ff61ac-48d8-5cae-a76b-dabc65da0164.mp3",
+     "audio_bytes": 2235288,
+     "audio_sha256": "65caf14933140a6c20dce93571a8a853ce7c72e43e7befd9061fab8014d5c69e",
+     "event_id": "robotics-capital-xpeng-announces-hong-kong-robotics-research-centre-and-2027-international-showroom-plans-2026-11-27",
+     "guid": "20ff61ac-48d8-5cae-a76b-dabc65da0164",
+     "locale": "en-us",
+     "source_ids": [
+      "7b307b6dfec328d5c171a07e59559950b2230fbd3a1678b19c84a8e82d8800c6"
+     ],
+     "source_url": "https://www.xpeng.com/pressroom/news/01a22aa946a7a1e838d68a02a211027f"
+    },
+    {
      "audio": "audio/ecfecb7e-35a5-53c4-b9c1-2867cff560e7.mp3",
      "audio_bytes": 2252007,
      "audio_sha256": "5ba242e5e1c52f6f881cbd7401c459614cf11297ee80b68223fdbc8d9699db56",
@@ -5006,6 +5018,54 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/0c20d0ce-d4ea-561f-be75-bb8ce3bd22a3.mp3",
+     "audio_bytes": 2419190,
+     "audio_sha256": "ae5c1ae840a3f9ae8c77e9dd35638607c1cd43f509ba903b5d312e7719e4706f",
+     "event_id": "the-human-shift-umass-lowell-team-fishies-wins-the-bright-electronics-manufacturing-challenge-2026-11-13",
+     "guid": "0c20d0ce-d4ea-561f-be75-bb8ce3bd22a3",
+     "locale": "en-us",
+     "source_ids": [
+      "4f74ec08e38f1ff73a6927e7fb78f3cad25f60f63f1d3895d8b3abe8ad0be70c"
+     ],
+     "source_url": "https://www.uml.edu/news/stories/2026/engineering-students-win-national-robotics-challenge.aspx"
+    },
+    {
+     "audio": "audio/dc2f1d78-eb97-593e-bfb6-e9f17366b024.mp3",
+     "audio_bytes": 2425042,
+     "audio_sha256": "120d6c7c21953f0a1d81a1fd5001e7c43a2eeb587f7ff558b486be358fbc3971",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-announces-education-partnership-in-panama-2024-05-28",
+     "guid": "dc2f1d78-eb97-593e-bfb6-e9f17366b024",
+     "locale": "en-us",
+     "source_ids": [
+      "7c0acbeb737e23aa171dc9e6e5e507e5a8665ef37a63cf612445a91a17951397"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2024/cmra_isp.html"
+    },
+    {
+     "audio": "audio/a57ae0fa-d19b-519f-86c6-7838d9c0a241.mp3",
+     "audio_bytes": 2456807,
+     "audio_sha256": "0ed2350a8fc83c738c8d918e513a8a5e8a518aa56df036d9c0e33cb5857b0c4e",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-partners-with-robotic-minds-in-ecuador-2025-01-27",
+     "guid": "a57ae0fa-d19b-519f-86c6-7838d9c0a241",
+     "locale": "en-us",
+     "source_ids": [
+      "347c4d73cab7acb494819b0fe660efadb330193e0c29f9e2be8d2a648f0ad463"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2025/cmra_robotic_minds.html"
+    },
+    {
+     "audio": "audio/000bd8b5-6a84-591e-a1f5-d3c0c2a93060.mp3",
+     "audio_bytes": 2319925,
+     "audio_sha256": "7a4d2a844cb1c5f9e627e11e5b62abdb81ad58f381aa24032790603112660c90",
+     "event_id": "the-human-shift-tamim-asfour-receives-the-leopoldina-s-2026-greve-prize-2026-11-30",
+     "guid": "000bd8b5-6a84-591e-a1f5-d3c0c2a93060",
+     "locale": "en-us",
+     "source_ids": [
+      "4de06c999c9b82c6e705e1567fcd43d00eea7f2777c12bea0b2cbfcd5e19c526"
+     ],
+     "source_url": "https://www.kit.edu/kit/english/202611-leopoldina-greve-prize-awarded-to-robotics-researcher-tamim-asfour.php"
+    },
     {
      "audio": "audio/a0026e25-14bf-5dbb-a289-1c3839dd2659.mp3",
      "audio_bytes": 2380529,
