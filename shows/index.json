@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/23b57efd-76cc-5f35-9d89-169ae411fc8b.mp3",
+     "audio_bytes": 2397247,
+     "audio_sha256": "b5efd8d1da748c2a57487ca45400301b5ea2ef0ebde72d16e11f753149449059",
+     "event_id": "robotics-capital-teradyne-reports-81-7-million-autoguide-acquisition-price-2020-03-02",
+     "guid": "23b57efd-76cc-5f35-9d89-169ae411fc8b",
+     "locale": "en-us",
+     "source_ids": [
+      "e818f2ca40897f38da18519f71aac114751bc69f9a0c8e828805f077878ebd5b"
+     ],
+     "source_url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-20-058676/d860886d10k.htm"
+    },
+    {
+     "audio": "audio/33b534ed-667f-5eae-9d67-84fc111052d0.mp3",
+     "audio_bytes": 2449283,
+     "audio_sha256": "9e4fca58dd2fc943ddd82209d513130b1ba7a6ef237b511c58806a8436f9ef2d",
+     "event_id": "robotics-capital-teradyne-discloses-preliminary-196-6-million-mir-purchase-price-2018-08-10",
+     "guid": "33b534ed-667f-5eae-9d67-84fc111052d0",
+     "locale": "en-us",
+     "source_ids": [
+      "8c111a19f907da111c869df7f03aff40bb5e75def3bf83d25437da0efec16a51"
+     ],
+     "source_url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-18-245633/d587623d10q.htm"
+    },
+    {
+     "audio": "audio/0b2a559c-991b-573d-bcf2-b4c81b134563.mp3",
+     "audio_bytes": 2323687,
+     "audio_sha256": "b4948e573e427e6a30f665a5a2ddab8bcc3ab2398219d75e8537fcc7fd5e348f",
+     "event_id": "robotics-capital-siemens-completes-purchase-of-ebm-papsts-industrial-drive-business-2025-07-01",
+     "guid": "0b2a559c-991b-573d-bcf2-b4c81b134563",
+     "locale": "en-us",
+     "source_ids": [
+      "105aa570b23d2dd069269a9313244f35937f6e4fa7321e88279e90f94e695832"
+     ],
+     "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-completed-acquisition-ebm-papsts-industrial-drive-technology-business"
+    },
+    {
+     "audio": "audio/d978e2db-396a-5d87-a1fc-24769aa72191.mp3",
+     "audio_bytes": 2298400,
+     "audio_sha256": "3304dd298f06f4a63bd80604b8bd6f43a928dfd9bc8baffbd4362ddc19ec540b",
+     "event_id": "robotics-capital-abb-announces-acquisition-of-eth-zurich-spin-off-sevensense-2024-01-11",
+     "guid": "d978e2db-396a-5d87-a1fc-24769aa72191",
+     "locale": "en-us",
+     "source_ids": [
+      "e9fd95e786004c98ad086bc44b3e6dd0279a825eb317953dca1f37616f759179"
+     ],
+     "source_url": "https://new.abb.com/news/detail/111398/abb-acquires-sevensense-expanding-leadership-in-next-generation-ai-enabled-mobile-robotics"
+    },
+    {
+     "audio": "audio/8d200df8-6562-558e-a7f7-4e44288032e8.mp3",
+     "audio_bytes": 2232989,
+     "audio_sha256": "b0c3dff0fdb7bf2aaa2fcfd884bb8f3a7cc75a83429f51efaf5ca486c4c17a5f",
+     "event_id": "robotics-capital-abb-announces-deal-to-acquire-spains-asti-mobile-robotics-2021-07-20",
+     "guid": "8d200df8-6562-558e-a7f7-4e44288032e8",
+     "locale": "en-us",
+     "source_ids": [
+      "7f468f101b4584f04616e609bca00f04614de51851c9c95a19f1323e5d5611f9"
+     ],
+     "source_url": "https://new.abb.com/news/detail/80654/abb-to-acquire-asti-mobile-robotics-group-to-drive-next-generation-of-flexible-automation-with-autonomous-mobile-robots"
+    },
+    {
      "audio": "audio/94e56a1e-9243-5e46-bbc6-4433b030eeec.mp3",
      "audio_bytes": 2381574,
      "audio_sha256": "94bee98003cb30cd4d0188bc54571f7337b6c9d9b6c5eb2f7f0ae405c87163d8",
