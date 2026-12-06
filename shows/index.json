@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/d0b4c59a-2a7e-5e35-9112-c12e76542009.mp3",
+     "audio_bytes": 2506335,
+     "audio_sha256": "fedd6ffe7081271d3c6b183bf9c76fae539e5c35aad131a2d4d50aad1a9c02d9",
+     "event_id": "robotics-capital-bedrock-robotics-announces-600-million-series-c-at-4-1-billion-valuation-2026-10-26",
+     "guid": "d0b4c59a-2a7e-5e35-9112-c12e76542009",
+     "locale": "en-us",
+     "source_ids": [
+      "70f74691fa2a7d95e8682f5c7f88694965a441ee04b73d0a67cdbffa4445f215"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600-million-series-c-to-scale-autonomous-construction-equipment-across-u-s-sites.html"
+    },
+    {
+     "audio": "audio/1225a35c-bb3d-503b-bc07-953dc4e8057a.mp3",
+     "audio_bytes": 2437789,
+     "audio_sha256": "24672b0fa89f7a3a95dc0f967b4194c2abf7f19a082b8d2b78dca6f314fee0c4",
+     "event_id": "robotics-capital-vecna-robotics-announces-31-million-funding-round-2026-09-10",
+     "guid": "1225a35c-bb3d-503b-bc07-953dc4e8057a",
+     "locale": "en-us",
+     "source_ids": [
+      "323dcb09a5a7ea719514319d6346983738d2c5b0eb4577475df06d53848ac1c0"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2026/09/10/3359343/0/en/vecna-robotics-raises-31-million-to-meet-demand-for-flexible-dock-to-dock-automation.html"
+    },
+    {
+     "audio": "audio/9469ed26-0ca4-540e-9ba2-a90fd3e22aa1.mp3",
+     "audio_bytes": 2433192,
+     "audio_sha256": "b2cc8ec75e9728f17f78c27a60a1b36ff267f4f6e9885e393480a903c7ef686e",
+     "event_id": "robotics-capital-cognex-reports-completion-of-realsense-acquisition-2026-12-02",
+     "guid": "9469ed26-0ca4-540e-9ba2-a90fd3e22aa1",
+     "locale": "en-us",
+     "source_ids": [
+      "60a139df6d109bce750d6458f2bbc60ead9b86aa2872e9f5ca56aec683e02e1e"
+     ],
+     "source_url": "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx"
+    },
+    {
+     "audio": "audio/0c1510ca-3708-5643-99bf-6db6149904b4.mp3",
+     "audio_bytes": 2411249,
+     "audio_sha256": "898d1b361bf6c61d457695cc2301c6a3fa6ea2a4f815ae1520a60c04aefd50cc",
+     "event_id": "robotics-capital-robostrategy-reports-november-net-asset-value-per-share-rose-to-14-97-2026-12-03",
+     "guid": "0c1510ca-3708-5643-99bf-6db6149904b4",
+     "locale": "en-us",
+     "source_ids": [
+      "b44501891ce8fba4d4bca8c7fbb6e717aa2841d4bd47c8b02a44003c4b8e61a4"
+     ],
+     "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414734/0/en/robostrategy-reports-27-increase-in-nav-per-share.html"
+    },
+    {
+     "audio": "audio/dd06e8c4-631f-53c3-8df3-269328c6892e.mp3",
+     "audio_bytes": 2481884,
+     "audio_sha256": "dc31cfe819919cb883963cc253e4414629ce5ca5b4eec04d423c8e5519005e0a",
+     "event_id": "robotics-capital-sunrise-robotics-announces-40-million-series-a-led-by-atomico-2026-12-01",
+     "guid": "dd06e8c4-631f-53c3-8df3-269328c6892e",
+     "locale": "en-us",
+     "source_ids": [
+      "f9425b030688c79b09c4b5e0ec918751dcf75b86f2675997b52575e5f6c2907c"
+     ],
+     "source_url": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe"
+    },
+    {
      "audio": "audio/5b59a0da-3199-5a6b-8878-ff5495127cef.mp3",
      "audio_bytes": 2466002,
      "audio_sha256": "8832e93dd550c853e87ba5afba7abdaee46ad1b2e14530a833def6e1e70d7b76",

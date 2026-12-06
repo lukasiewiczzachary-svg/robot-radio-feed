@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Bedrock Robotics Announces $600 Million Series C at $4.1 Billion Valuation",
+    "description": "Bedrock Robotics reports a $600 million Series C co-led by CapitalG and Emergence Capital at a $4.1 billion post-money valuation. It reports cumulative funding of nearly $1 billion; the funding, valuation and aggregate historical funding are distinct measures.",
+    "date": "2026-12-06T07:00:39.730Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0b4c59a-2a7e-5e35-9112-c12e76542009.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 313,
+    "guid": "d0b4c59a-2a7e-5e35-9112-c12e76542009"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Vecna Robotics Announces $31 Million Funding Round",
+    "description": "Vecna Robotics reports a $31 million funding round led by Unless, with existing investors Drive Capital, Tiger Global, Highland Capital Partners and Tectonic Ventures. The issuer's announcement does not disclose the individual contributions, instrument terms or valuation.",
+    "date": "2026-12-06T07:00:39.730Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1225a35c-bb3d-503b-bc07-953dc4e8057a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 305,
+    "guid": "1225a35c-bb3d-503b-bc07-953dc4e8057a"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Cognex Reports Completion of RealSense Acquisition",
+    "description": "Cognex reports the completion of its previously announced RealSense acquisition. The closing announcement describes diversification into a related robotics business category, without disclosing the price in that release or establishing future financial benefits.",
+    "date": "2026-12-06T07:00:39.730Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9469ed26-0ca4-540e-9ba2-a90fd3e22aa1.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 304,
+    "guid": "9469ed26-0ca4-540e-9ba2-a90fd3e22aa1"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "RoboStrategy Reports November Net Asset Value per Share Rose to $14.97",
+    "description": "RoboStrategy's December 3 issuer statement reports November 30 net asset value per share of $14.97, up 26.9% from $11.80 on October 31. The fund attributes the latest change to portfolio fair-value updates, not realized cash or share-price return.",
+    "date": "2026-12-06T07:00:39.730Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0c1510ca-3708-5643-99bf-6db6149904b4.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 301,
+    "guid": "0c1510ca-3708-5643-99bf-6db6149904b4"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Sunrise Robotics Announces $40 Million Series A Led by Atomico",
+    "description": "Participating investor Heliad reports Sunrise Robotics announced a $40 million Series A led by Atomico, including equity and debt, with new and existing investors. The release does not disclose the split or company valuation.",
+    "date": "2026-12-06T07:00:39.730Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd06e8c4-631f-53c3-8df3-269328c6892e.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 310,
+    "guid": "dd06e8c4-631f-53c3-8df3-269328c6892e"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Michigan Robotics Names Jason Corso Toyota Professor of Artificial Intelligence",
