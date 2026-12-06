@@ -5451,6 +5451,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/ca96ba9f-50e9-5cdb-a7fc-6234562a5a88.mp3",
+     "audio_bytes": 2431102,
+     "audio_sha256": "b778d11fd9d8fd18d377814f5615039a4b00fb5051040f76ca387e668122ebcd",
+     "event_id": "the-human-shift-university-of-texas-announces-five-million-dollar-matching-gift-for-robotics-education-2025-03-06",
+     "guid": "ca96ba9f-50e9-5cdb-a7fc-6234562a5a88",
+     "locale": "en-us",
+     "source_ids": [
+      "27b535eab92e8087aba0661175b40d143c4ab59189b0f48dee911d93c233497c"
+     ],
+     "source_url": "https://news.utexas.edu/2025/03/06/gurley-investment-will-sustain-texas-robotics-undergraduate-program-as-leader/"
+    },
+    {
+     "audio": "audio/946f1b7a-3572-5a15-b683-62e6a27fdf93.mp3",
+     "audio_bytes": 2411667,
+     "audio_sha256": "e2b81a738fa4e2036a43003d2b0ef5efbe508039307ad2870b93c271cc7adfca",
+     "event_id": "the-human-shift-virginia-tech-reports-endowed-chair-support-for-university-robotics-team-2025-09-02",
+     "guid": "946f1b7a-3572-5a15-b683-62e6a27fdf93",
+     "locale": "en-us",
+     "source_ids": [
+      "234d7ac0b043864fb9f3990b0d47e0a7d3ff8e0bbae25fc7b241a67070ab9aaf"
+     ],
+     "source_url": "https://news.vt.edu/articles/2025/08/eng-philanthropy-supports-vex-team-in-global-robotics-competition.html"
+    },
+    {
+     "audio": "audio/a13f7113-ddc5-5e59-9261-f629fb4bd501.mp3",
+     "audio_bytes": 2467256,
+     "audio_sha256": "8e9c60ff7b03c279ec492c1f3ee731b8b08ea9c67812a3c9a10005cc34ba6cbd",
+     "event_id": "the-human-shift-worcester-polytechnic-institute-reports-two-million-dollar-stem-scholarship-award-2026-09-16",
+     "guid": "a13f7113-ddc5-5e59-9261-f629fb4bd501",
+     "locale": "en-us",
+     "source_ids": [
+      "1fdb68b7f2aa83df547d6b52219bbc9c822a2d57a0a83f66f82a1b865dc63ed7"
+     ],
+     "source_url": "https://www.wpi.edu/news/nsf-awards-2-million-wpi-student-scholarships-and-stem-programs"
+    },
+    {
+     "audio": "audio/de373fcb-5932-5fb1-a04a-a876c9df81c1.mp3",
+     "audio_bytes": 2400382,
+     "audio_sha256": "40c26a4edbf77fe89c5333301f9f2a064d164e35dd5acbd9323c23cb0f0cccda",
+     "event_id": "the-human-shift-harrisburg-university-reports-fifth-gene-haas-foundation-grant-for-robotics-and-manufacturing-education-2026-10-21",
+     "guid": "de373fcb-5932-5fb1-a04a-a876c9df81c1",
+     "locale": "en-us",
+     "source_ids": [
+      "553cb7019253c0aaefc3c063c854e124305cffe98611abaa3f7c922a50447823"
+     ],
+     "source_url": "https://www.harrisburgu.edu/news/2026-10-21-adma-haas-grant/"
+    },
+    {
+     "audio": "audio/2442c162-d3ef-526a-bff6-32e5ac592e08.mp3",
+     "audio_bytes": 2385963,
+     "audio_sha256": "4fa52d0e375eaae14e9b3b884f28421012cbb97d9459c33ede8471736b47471e",
+     "event_id": "the-human-shift-kansas-state-announces-trailblazer-scholarships-including-robotics-degree-students-2026-10-19",
+     "guid": "2442c162-d3ef-526a-bff6-32e5ac592e08",
+     "locale": "en-us",
+     "source_ids": [
+      "2a0ae25f3bef2f252a93310ac14aabd742c4fd33a4e2c27c72c377e282bc2870"
+     ],
+     "source_url": "https://www.k-state.edu/news/articles/2026/10/salina-trailblazer-scholarship.html"
+    },
+    {
      "audio": "audio/90db6634-25a8-5662-9412-830163321d32.mp3",
      "audio_bytes": 2296519,
      "audio_sha256": "a788aee86fe7c0f625f4a36f08ec583d09e9adfadbbdba8690b83f9880faf631",
