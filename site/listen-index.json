@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Closes Japanese Distribution Business Acquisition",
+    "description": "iRobot reported closing its acquisition of the iRobot-related distribution business of Sales On Demand Corporation, previously announced November 21, 2016. The approximate $18 million preliminary purchase price reflects the book value of the acquired assets and remains adjustable. The company also named Hajime Hikino president and representative executive officer of iRobot Japan. The notice records the closed transaction and leadership appointment, not a final adjusted price or future commercial results.",
+    "date": "2026-12-06T03:52:56.046Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e562199d-997a-5689-8208-fafded29e89f.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 294,
+    "guid": "e562199d-997a-5689-8208-fafded29e89f"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Closes Robopolis Acquisition With Preliminary $141 Million Price",
+    "description": "iRobot reported closing its previously announced Robopolis acquisition, with a preliminary purchase price of $141 million subject to adjustments. As historical context, iRobot said the EMEA region represented approximately 25% of 2016 consumer revenue, with Robopolis accounting for nearly half of that region's revenue. The closing is confirmed; the final adjusted price and subsequent commercial results are not.",
+    "date": "2026-12-06T03:52:56.046Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c42df1fd-90f9-538e-bd30-f945464b46f6.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 289,
+    "guid": "c42df1fd-90f9-538e-bd30-f945464b46f6"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Dash Robotics Raises $2.7 Million for Toy Industry Partnerships",
+    "description": "Dash Robotics announced an additional $2.7 million in financing led by Ironfire Ventures. It described plans to develop relationships in the toy and entertainment industries, an existing Mattel partnership and its late-2017 acquisition of Bots Alive. The funding is distinct from the unknown price of that earlier acquisition and later business outcomes.",
+    "date": "2026-12-06T03:52:56.046Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3e98eaf1-0c50-55ed-bf3a-23a5dec621aa.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 311,
+    "guid": "3e98eaf1-0c50-55ed-bf3a-23a5dec621aa"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Agility Robotics Announces $20 Million Investment",
+    "description": "Agility Robotics announced a closed $20 million investment jointly led by DCVC and Playground Global, with other investors participating. The company reported $29 million in cumulative financing since its 2015 founding and said Matt Ocko would join its board. The new investment and governance milestone do not establish eventual commercial performance.",
+    "date": "2026-12-06T03:52:56.046Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4ac76978-527f-5799-a1ee-0fcc7ccebd85.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 300,
+    "guid": "4ac76978-527f-5799-a1ee-0fcc7ccebd85"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Locus Robotics Reports More Than $40 Million in Series D Financing",
+    "description": "Locus Robotics reported more than $40 million in Series D financing, led by Zebra Ventures, with participation from existing investors including Scale Venture Partners. The company reported cumulative funding exceeding $105 million and outlined intended expansion and research investment. The financing is a historical event, distinct from later commercial outcomes.",
+    "date": "2026-12-06T03:52:56.046Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dbbdbe46-6596-5175-8cd5-2e096a5d228b.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 297,
+    "guid": "dbbdbe46-6596-5175-8cd5-2e096a5d228b"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Boston University Announces Robotics and Autonomous Systems Masters Degree",

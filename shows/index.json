@@ -3321,6 +3321,66 @@
    "feed": "shows/robotics-capital/feed.xml",
    "items": [
     {
+     "audio": "audio/e562199d-997a-5689-8208-fafded29e89f.mp3",
+     "audio_bytes": 2352526,
+     "audio_sha256": "7f20c7115fabdec0a391a73a3249391ca9c550a3d77bfb0b0e07c8805c2e8455",
+     "event_id": "robotics-capital-irobot-closes-japanese-distribution-business-acquisition-2017-04-11",
+     "guid": "e562199d-997a-5689-8208-fafded29e89f",
+     "locale": "en-us",
+     "source_ids": [
+      "a2e0bc0abe785c3b6d2f07a904feaf070bd39f2bb37514ea0cf3b08247718629"
+     ],
+     "source_url": "https://media.irobot.com/2017-04-11-iRobot-Launches-Japan-Operation-with-Closing-of-Sales-On-Demand-Corporation-Acquisition"
+    },
+    {
+     "audio": "audio/c42df1fd-90f9-538e-bd30-f945464b46f6.mp3",
+     "audio_bytes": 2313029,
+     "audio_sha256": "2b645e4215d5b12b6cec1465b2d3c82a5e00a6eea095cb6e679a4eaf247d2209",
+     "event_id": "robotics-capital-irobot-closes-robopolis-acquisition-with-preliminary-141-million-price-2017-10-02",
+     "guid": "c42df1fd-90f9-538e-bd30-f945464b46f6",
+     "locale": "en-us",
+     "source_ids": [
+      "e9b3ed7f15325410969195c1a688bfd24d7ee2cc4a33398f4e0c89facef7fe92"
+     ],
+     "source_url": "https://media.irobot.com/2017-10-02-iRobot-Expands-Operations-in-Europe-with-Closing-of-Robopolis-Acquisition"
+    },
+    {
+     "audio": "audio/3e98eaf1-0c50-55ed-bf3a-23a5dec621aa.mp3",
+     "audio_bytes": 2490452,
+     "audio_sha256": "499a3b2e64bb2ea3a8fb31ded0439105f3e3c011f9d28bdc038c8720c2dade63",
+     "event_id": "robotics-capital-dash-robotics-raises-2-7-million-for-toy-industry-partnerships-2018-02-15",
+     "guid": "3e98eaf1-0c50-55ed-bf3a-23a5dec621aa",
+     "locale": "en-us",
+     "source_ids": [
+      "5d2832282b664072306d327be00dd0152ab434ac4fcdce0fdb75920095961a49"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/dash-robotics-raises-27-million-to-focus-on-building-long-term-partnerships-with-major-toy-and-entertainment-brands-300599278.html"
+    },
+    {
+     "audio": "audio/4ac76978-527f-5799-a1ee-0fcc7ccebd85.mp3",
+     "audio_bytes": 2398501,
+     "audio_sha256": "639491f33d7dd822aed2a4c7ef90a2748be52a57bd6129bcf4d1bdbb3a7be121",
+     "event_id": "robotics-capital-agility-robotics-announces-20-million-investment-2020-10-15",
+     "guid": "4ac76978-527f-5799-a1ee-0fcc7ccebd85",
+     "locale": "en-us",
+     "source_ids": [
+      "7683b42711f8eb21306d9b57e2057d1384fcf076f18f5b0fd8e77d21d16305e1"
+     ],
+     "source_url": "https://www.agilityrobotics.com/content/agility-robotics-raises-20-million"
+    },
+    {
+     "audio": "audio/dbbdbe46-6596-5175-8cd5-2e096a5d228b.mp3",
+     "audio_bytes": 2372797,
+     "audio_sha256": "0badfa95309c7f9b05875824b592cf822e70e0ab7ce2db99cff76a7040b49478",
+     "event_id": "robotics-capital-locus-robotics-reports-more-than-40-million-in-series-d-financing-2020-06-02",
+     "guid": "dbbdbe46-6596-5175-8cd5-2e096a5d228b",
+     "locale": "en-us",
+     "source_ids": [
+      "88d2871bf1f01d88bdd47b667fa62e2f9cb794b393a9595471de89c67d956178"
+     ],
+     "source_url": "https://locusrobotics.com/news/locus-robotics-announces-40-million-series-d-investment/"
+    },
+    {
      "audio": "audio/bacc5f6c-7025-52aa-ab70-9bb477dd8eb3.mp3",
      "audio_bytes": 2454299,
      "audio_sha256": "4bdbcc9893e636ea68b89878b8da5ac5c7962c151107601be3d91fd40a4fef1c",
