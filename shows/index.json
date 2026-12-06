@@ -5559,6 +5559,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/a1fcf422-2643-58aa-b11a-2385b1c1b843.mp3",
+     "audio_bytes": 2467047,
+     "audio_sha256": "9eeae5c96e2d8303137012b75d19dce5cac15542bfec1a07f987c1d8d4876b8d",
+     "event_id": "the-human-shift-boston-museum-of-science-announces-exploring-ai-exhibition-2022-09-15",
+     "guid": "a1fcf422-2643-58aa-b11a-2385b1c1b843",
+     "locale": "en-us",
+     "source_ids": [
+      "429072f9a56562ad702c17d168ec043283c7346e417707b85481a25aaf7e27a6"
+     ],
+     "source_url": "https://www.mos.org/press/press-releases/Exploring-AI-Making-the-Invisible-Visible-Exhibit-Announcement?campaign=775636"
+    },
+    {
+     "audio": "audio/0b19472f-83e5-5ae3-8239-6df8e88781ae.mp3",
+     "audio_bytes": 2431102,
+     "audio_sha256": "b70edf49d30dd5f2b2c27dfd80a59ef24009da16144f537989b8a7cfe622ddc8",
+     "event_id": "the-human-shift-chicago-science-museum-reports-robot-revolution-exhibition-2017-06-29",
+     "guid": "0b19472f-83e5-5ae3-8239-6df8e88781ae",
+     "locale": "en-us",
+     "source_ids": [
+      "c72d64d2fb44b904aa6a6fc6eda8e101cef2898d2ce108341c562299f4255b6b"
+     ],
+     "source_url": "https://www.prnewswire.com/news-releases/museum-of-science-and-industry-chicago-exhibits-offer-timely-look-at-robots-climate-change-doomsday-clock-and-more-300481951.html"
+    },
+    {
+     "audio": "audio/cffeded2-6c15-5ac2-969c-34664252d278.mp3",
+     "audio_bytes": 2319716,
+     "audio_sha256": "76b5d1498aeb4e0c4979eab69b3a1950b5973ec2adbfe66d1fb24edb6e9237b7",
+     "event_id": "the-human-shift-bowes-museum-announces-silver-swan-loan-for-robots-exhibition-2016-11-15",
+     "guid": "cffeded2-6c15-5ac2-969c-34664252d278",
+     "locale": "en-us",
+     "source_ids": [
+      "837f176b2748038141a19f6496b81640efb8a6804047f8d6036096946dd00218"
+     ],
+     "source_url": "https://blog.sciencemuseum.org.uk/the-silver-swan/"
+    },
+    {
+     "audio": "audio/c006cfba-4b4c-5c78-8bec-62472e97d26f.mp3",
+     "audio_bytes": 2308640,
+     "audio_sha256": "85dc51bcbba0813f0f3905e1d3a8b3835236538f713e408aa43cb5b42419e266",
+     "event_id": "the-human-shift-science-museum-reports-crowdfunded-eric-robot-replica-on-display-2016-10-19",
+     "guid": "c006cfba-4b4c-5c78-8bec-62472e97d26f",
+     "locale": "en-us",
+     "source_ids": [
+      "c105e9cf0c5f3d4e8b28f96f114898895c7be532c570dc8541fb76b2d98deb89"
+     ],
+     "source_url": "https://blog.sciencemuseum.org.uk/eric-goes-on-display/"
+    },
+    {
+     "audio": "audio/d24fe5f7-88da-5f07-8a49-234439579246.mp3",
+     "audio_bytes": 2406860,
+     "audio_sha256": "ced2a90032a1bc47f5ab8bf6276675f1f75bf6400bd58be25ca72ca722d99c2c",
+     "event_id": "the-human-shift-science-museum-reports-opening-of-five-century-robots-exhibition-2017-02-08",
+     "guid": "d24fe5f7-88da-5f07-8a49-234439579246",
+     "locale": "en-us",
+     "source_ids": [
+      "6fd2b08b28b0c166e359b7570171d5892d87ac5278b656f2b2f851312aee89a2"
+     ],
+     "source_url": "https://blog.sciencemuseum.org.uk/robot-uprising-in-the-science-museum/"
+    },
+    {
      "audio": "audio/c817f291-0548-52fa-9551-25ad402bde4e.mp3",
      "audio_bytes": 2406025,
      "audio_sha256": "8535909d650fa2dcf4f1224568d39c7f6e0a79b30c8c93a877252ac3054f884c",

@@ -3,6 +3,111 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "boston-museum-of-science-announces-exploring-ai-exhibition-2022-09-15",
+    "lang": "en",
+    "title": "Boston Museum of Science Announces Exploring AI Exhibition",
+    "description": "The Museum of Science, Boston, announced the planned exhibition Exploring AI: Making the Invisible Visible, presented in English and Spanish with more than three dozen components, including robotics material and a full-scale model of NASA's Perseverance rover. The exhibition aims to address the role and limitations of artificial intelligence. Its announcement does not establish completed attendance, learning outcomes or the presence of the original rover.",
+    "original": "2022-09-15",
+    "published": "2022-09-15",
+    "source": "https://www.mos.org/press/press-releases/Exploring-AI-Making-the-Invisible-Visible-Exhibit-Announcement?campaign=775636",
+    "paragraphs": [
+      "The Museum of Science, Boston, announced the planned exhibition Exploring AI: Making the Invisible Visible, presented in English and Spanish with more than three dozen components, including robotics material and a full-scale model of NASA's Perseverance rover. The exhibition aims to address the role and limitations of artificial intelligence. Its announcement does not establish completed attendance, learning outcomes or the presence of the original rover.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a1fcf422-2643-58aa-b11a-2385b1c1b843",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1fcf422-2643-58aa-b11a-2385b1c1b843.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "chicago-science-museum-reports-robot-revolution-exhibition-2017-06-29",
+    "lang": "en",
+    "title": "Chicago Science Museum Reports Robot Revolution Exhibition",
+    "description": "The Museum of Science and Industry, Chicago, reported its recently debuted Robot Revolution exhibition, which assembles more than 40 robots and receives support from Google.org and other contributors. The museum describes its educational aims in relation to the role of robotics in human life. The June 29 release is an update about the exhibition, not its initial debut or a measured educational outcome.",
+    "original": "2017-06-29",
+    "published": "2017-06-29",
+    "source": "https://www.prnewswire.com/news-releases/museum-of-science-and-industry-chicago-exhibits-offer-timely-look-at-robots-climate-change-doomsday-clock-and-more-300481951.html",
+    "paragraphs": [
+      "The Museum of Science and Industry, Chicago, reported its recently debuted Robot Revolution exhibition, which assembles more than 40 robots and receives support from Google.org and other contributors. The museum describes its educational aims in relation to the role of robotics in human life. The June 29 release is an update about the exhibition, not its initial debut or a measured educational outcome.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "0b19472f-83e5-5ae3-8239-6df8e88781ae",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0b19472f-83e5-5ae3-8239-6df8e88781ae.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "bowes-museum-announces-silver-swan-loan-for-robots-exhibition-2016-11-15",
+    "lang": "en",
+    "title": "Bowes Museum Announces Silver Swan Loan for Robots Exhibition",
+    "description": "Bowes Museum curator Howard Coutts published a guest article about the Silver Swan on the Science Museum's blog, describing its historical collection record, later acquisition, conservation and planned appearance in the Science Museum's 2017 Robots exhibition. The November 15 article records that planned loan and historical interpretation, not a completed exhibition appearance.",
+    "original": "2016-11-15",
+    "published": "2016-11-15",
+    "source": "https://blog.sciencemuseum.org.uk/the-silver-swan/",
+    "paragraphs": [
+      "Bowes Museum curator Howard Coutts published a guest article about the Silver Swan on the Science Museum's blog, describing its historical collection record, later acquisition, conservation and planned appearance in the Science Museum's 2017 Robots exhibition. The November 15 article records that planned loan and historical interpretation, not a completed exhibition appearance.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "cffeded2-6c15-5ac2-969c-34664252d278",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cffeded2-6c15-5ac2-969c-34664252d278.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "science-museum-reports-crowdfunded-eric-robot-replica-on-display-2016-10-19",
+    "lang": "en",
+    "title": "Science Museum Reports Crowdfunded Eric Robot Replica on Display",
+    "description": "The Science Museum's curator Ben Russell reported that the new replica of Eric was on display. It represents an early robot originally created in 1928, whose fate remains uncertain. The project involved artist Giles Walker and more than £50,000 raised by 861 Kickstarter backers. The replica is a contemporary representation informed by archival evidence, not the recovered original.",
+    "original": "2016-10-19",
+    "published": "2016-10-19",
+    "source": "https://blog.sciencemuseum.org.uk/eric-goes-on-display/",
+    "paragraphs": [
+      "The Science Museum's curator Ben Russell reported that the new replica of Eric was on display. It represents an early robot originally created in 1928, whose fate remains uncertain. The project involved artist Giles Walker and more than £50,000 raised by 861 Kickstarter backers. The replica is a contemporary representation informed by archival evidence, not the recovered original.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "c006cfba-4b4c-5c78-8bec-62472e97d26f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c006cfba-4b4c-5c78-8bec-62472e97d26f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "science-museum-reports-opening-of-five-century-robots-exhibition-2017-02-08",
+    "lang": "en",
+    "title": "Science Museum Reports Opening of Five Century Robots Exhibition",
+    "description": "The Science Museum reported the earlier unveiling of its Robots exhibition, featuring more than 100 machines and considering approximately five centuries of the relationship between robotics, religion, industry and popular culture. Loans such as the Bowes Museum's Silver Swan and support from the Heritage Lottery Fund form part of the institutional context. The February 8 report documents the unveiling, not the outcomes of the planned tour.",
+    "original": "2017-02-08",
+    "published": "2017-02-08",
+    "source": "https://blog.sciencemuseum.org.uk/robot-uprising-in-the-science-museum/",
+    "paragraphs": [
+      "The Science Museum reported the earlier unveiling of its Robots exhibition, featuring more than 100 machines and considering approximately five centuries of the relationship between robotics, religion, industry and popular culture. Loans such as the Bowes Museum's Silver Swan and support from the Heritage Lottery Fund form part of the institutional context. The February 8 report documents the unveiling, not the outcomes of the planned tour.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "d24fe5f7-88da-5f07-8a49-234439579246",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d24fe5f7-88da-5f07-8a49-234439579246.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "massrobotics-reports-second-women-in-robotics-medal-gala-2024-10-29",
     "lang": "en",
     "title": "MassRobotics Reports Second Women in Robotics Medal Gala",
