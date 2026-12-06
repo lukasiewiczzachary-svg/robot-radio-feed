@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/dbeebfb4-3601-5a81-b74b-8db8a4613c04.mp3",
+          "audio_bytes": 2504663,
+          "audio_sha256": "35dc19fa6e8632106cc0bb99bc4872c32af6909c0e0f422a5cc53784358ec0d8",
+          "event_id": "robotics-capital-procept-biorobotics-reports-third-quarter-revenue-of-98-3-million-2026-11-04",
+          "guid": "dbeebfb4-3601-5a81-b74b-8db8a4613c04",
+          "locale": "en-us",
+          "source_ids": [
+            "10e5a02046c90015d4eb0a32c9078268b795a3069bfc98cd7664a85b99cfb620"
+          ],
+          "source_url": "https://www.globenewswire.com/de/news-release/2026/11/04/3395829/0/en/procept-biorobotics-reports-third-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance.html"
+        },
+        {
+          "audio": "audio/12633991-66b6-5604-861c-9028b9f2c668.mp3",
+          "audio_bytes": 2450119,
+          "audio_sha256": "015407cb054f84af7d379982fb01587b369ff842dac3d8b01f5af5c404ae1165",
+          "event_id": "robotics-capital-robosense-reports-quarterly-revenue-of-672-7-million-yuan-2026-11-25",
+          "guid": "12633991-66b6-5604-861c-9028b9f2c668",
+          "locale": "en-us",
+          "source_ids": [
+            "2944e93a3d2ebeef6683aee24dbba33354304cb3e350c26f195d7e889181b147"
+          ],
+          "source_url": "https://www.robosense.ai/en/news-show-2005"
+        },
+        {
           "audio": "audio/8525cc39-504d-5cbe-aa8b-4c6e0ad12ed2.mp3",
           "audio_bytes": 2441342,
           "audio_sha256": "cf201a564753784f7b41558c4493740cf60adad60f50f45014824ac4fb9bce43",
@@ -5882,6 +5906,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/69ec8d27-8165-5fab-aa67-758716c34bfa.mp3",
+          "audio_bytes": 2649277,
+          "audio_sha256": "09038a5469cb11ad8dc1feab093371936637c450c5edbb191923d09acf6b3914",
+          "event_id": "the-human-shift-ohio-state-reports-haijun-su-receives-three-2026-asme-awards-2026-09-03",
+          "guid": "69ec8d27-8165-5fab-aa67-758716c34bfa",
+          "locale": "en-us",
+          "source_ids": [
+            "6d6f42620dd12e221da86ea692459458525c6fbaf5d1f0a5841f60e38cbd7b19"
+          ],
+          "source_url": "https://mae.osu.edu/news/2026/09/mae-professor-honored-three-awards-asme-international-design-engineering-technical-conference"
+        },
+        {
+          "audio": "audio/db1bfacb-3f51-5217-adfd-e75cb6e7e113.mp3",
+          "audio_bytes": 2584911,
+          "audio_sha256": "6ea105064abf0216a3874faac68ff284bb4db1502022e24ac12f82717b1dd7c5",
+          "event_id": "the-human-shift-usc-reports-maja-matari-named-to-2026-forbes-50-over-50-innovation-list-2026-10-01",
+          "guid": "db1bfacb-3f51-5217-adfd-e75cb6e7e113",
+          "locale": "en-us",
+          "source_ids": [
+            "dc72ea3b24b46550ce05d4de772ebd48c32d8d0b41155e4e0b05016a9c553725"
+          ],
+          "source_url": "https://viterbischool.usc.edu/news/2026/10/usc-robotics-leader-maja-mataric-named-to-forbes-50-over-50-innovation-list/"
+        },
+        {
+          "audio": "audio/d07c8b91-1cab-53e9-8624-4e77e8fa119d.mp3",
+          "audio_bytes": 2606436,
+          "audio_sha256": "2bf425cf02a8f61b13726f63605b7a8928d26b3dee309c799ef247e23de39899",
+          "event_id": "the-human-shift-ut-austin-reports-roberto-mart-n-mart-n-receives-2026-toshio-fukuda-young-professional-award-2026-10-07",
+          "guid": "d07c8b91-1cab-53e9-8624-4e77e8fa119d",
+          "locale": "en-us",
+          "source_ids": [
+            "d00f2493c40ee210f97526aed0c9a5c0e42c7b8b2decd78cad0394d384e8ebf6"
+          ],
+          "source_url": "https://www.cs.utexas.edu/news/2026/roberto-martin-martin-earns-2026-iros-toshio-fukuda-young-professional-award"
+        },
         {
           "audio": "audio/3bc817a9-eac5-5dea-8b37-647fae1709ff.mp3",
           "audio_bytes": 2614586,
