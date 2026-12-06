@@ -5559,6 +5559,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/c817f291-0548-52fa-9551-25ad402bde4e.mp3",
+     "audio_bytes": 2406025,
+     "audio_sha256": "8535909d650fa2dcf4f1224568d39c7f6e0a79b30c8c93a877252ac3054f884c",
+     "event_id": "the-human-shift-massrobotics-reports-second-women-in-robotics-medal-gala-2024-10-29",
+     "guid": "c817f291-0548-52fa-9551-25ad402bde4e",
+     "locale": "en-us",
+     "source_ids": [
+      "269346a1b1e9ad066370c7eca2615692c6d9b049833700670c035942a0df85d2"
+     ],
+     "source_url": "https://www.massrobotics.org/massrobotics-honors-women-in-robotics-at-the-2nd-annual-gala/"
+    },
+    {
+     "audio": "audio/a09ba131-b250-5c1c-b3f9-40f00aa8fe8d.mp3",
+     "audio_bytes": 2370080,
+     "audio_sha256": "73c92cef811d9390aaef69dfe5d678605cb1d3158f96100f79e90d0fe2514977",
+     "event_id": "the-human-shift-massrobotics-reports-first-women-in-robotics-medal-gala-2023-10-27",
+     "guid": "a09ba131-b250-5c1c-b3f9-40f00aa8fe8d",
+     "locale": "en-us",
+     "source_ids": [
+      "257450dc2294bd2c69d2797727686026adfb47a481a7be4b26d742075e721211"
+     ],
+     "source_url": "https://www.massrobotics.org/the-vital-role-of-women-in-robotics-and-the-inaugural-women-in-robotics-gala/"
+    },
+    {
+     "audio": "audio/d3d69f94-9988-5513-bdab-e26c5c261224.mp3",
+     "audio_bytes": 2385963,
+     "audio_sha256": "24e010598eca0453b27820c50683ffc16461b7b01f0637f6cd8d36b88fda1904",
+     "event_id": "the-human-shift-a3-names-joe-gemma-reymond-clavel-and-marc-olivier-demaurex-as-2024-engelberger-honorees-2024-04-04",
+     "guid": "d3d69f94-9988-5513-bdab-e26c5c261224",
+     "locale": "en-us",
+     "source_ids": [
+      "e7244234c7616528461c9b66e4a489cd4d41e8e5ad96bac1e0309a70961e1277"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/dr-reymond-clavel-and-marc-olivier-demaurex-pioneers-of-the-delta-robot-and-robotics-leader-joe-gemma-selected-for-2024-joseph-f-engelberger-robotics-awards"
+    },
+    {
+     "audio": "audio/98579acc-b3b5-5ff1-9a81-bc79fa97ba60.mp3",
+     "audio_bytes": 2384291,
+     "audio_sha256": "6d7ff92fa5cd4c412fef55a850fe0080cd3603f3ffdbabb9b2548b35fb4d025e",
+     "event_id": "the-human-shift-ria-names-catherine-morris-and-howie-choset-as-2019-engelberger-honorees-2019-03-06",
+     "guid": "98579acc-b3b5-5ff1-9a81-bc79fa97ba60",
+     "locale": "en-us",
+     "source_ids": [
+      "8f65ae89920378c5d375699d8c6b10fca4fca8811c658adc9c772b3e8774582e"
+     ],
+     "source_url": "https://www.automate.org/robotics/news/ria-to-present-2019-engelberger-robotics-awards-to-catherine-morris-and-dr-howie-choset"
+    },
+    {
+     "audio": "audio/b0072888-04b6-598e-9bd2-a14564a80f82.mp3",
+     "audio_bytes": 2371334,
+     "audio_sha256": "c9963cf9103e81c9f50f287e08ef127776b6ccbadd2b241b95911906731f9a49",
+     "event_id": "the-human-shift-mit-reports-daniela-rus-receives-bavarian-high-tech-prize-2026-07-30",
+     "guid": "b0072888-04b6-598e-9bd2-a14564a80f82",
+     "locale": "en-us",
+     "source_ids": [
+      "3fb8ff13848b4b5ae7f9ef583f442b2c4e04beca3f60c5c9f46303d6e592cda5"
+     ],
+     "source_url": "https://news.mit.edu/2026/daniela-rus-receives-bavarian-minister-presidents-high-tech-prize-0730"
+    },
+    {
      "audio": "audio/8d95079c-c7da-587c-bf6c-449cd89fcab4.mp3",
      "audio_bytes": 2450119,
      "audio_sha256": "c17ce6cd2b54755c7c1acf453e7b98c728411ed14dfbbb2569cddd1e6b8b7d56",
