@@ -2090,6 +2090,18 @@
    "feed": "shows/pick-pack-sort/feed.xml",
    "items": [
     {
+     "audio": "audio/d22fd066-27af-5386-a14b-ec8941116f54.mp3",
+     "audio_bytes": 2303207,
+     "audio_sha256": "c6692ec492c41f39b071c40b8137e3c9672fd2c9121387aebaffccf9140e67f1",
+     "event_id": "pick-pack-sort-turner-baggage-routing-1970-07-14",
+     "guid": "d22fd066-27af-5386-a14b-ec8941116f54",
+     "locale": "en-us",
+     "source_ids": [
+      "2c1f37433828ffd33a4d550b9fd476ce998c19cd61ef56f3ad75e7153e7ecf61"
+     ],
+     "source_url": "https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf"
+    },
+    {
      "audio": "audio/33666711-1072-5edf-bf44-a9807553a4d2.mp3",
      "audio_bytes": 2215017,
      "audio_sha256": "68d194e64f55d07610dce465b0c7a6f02604aea9e609b0ce319c47bdda2e4ecc",
@@ -4757,6 +4769,18 @@
    "feed": "shows/subsea-infrastructure-robotics/feed.xml",
    "items": [
     {
+     "audio": "audio/f810b8f7-d785-5fd2-8b30-46fc09eb7cdb.mp3",
+     "audio_bytes": 2231527,
+     "audio_sha256": "b9e740656383e7abbfbe2e6b039d2a62da3d288c08d55b371b21b829e62ca8aa",
+     "event_id": "subsea-infrastructure-robotics-westinghouse-docking-1970-12-29",
+     "guid": "f810b8f7-d785-5fd2-8b30-46fc09eb7cdb",
+     "locale": "en-us",
+     "source_ids": [
+      "b1704c178efb373bb9b731601e6b3d60238333b71fc9803b61cce5be065b4edb"
+     ],
+     "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3550388"
+    },
+    {
      "audio": "audio/543350a5-9cfe-5558-89a6-40d96da9becf.mp3",
      "audio_bytes": 2238005,
      "audio_sha256": "543350a59cfe555889a640d96da9becff1b5e1e765f0b2440b30d9a49b68a3e7",
@@ -5102,6 +5126,42 @@
   "the-human-shift": {
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
+    {
+     "audio": "audio/32919899-7bc0-5f47-b28c-431937aee6eb.mp3",
+     "audio_bytes": 2390978,
+     "audio_sha256": "0a17629e9ba79482fdf6d258f8c5909006653e1605ae51379035deb3506a52d0",
+     "event_id": "the-human-shift-world-robot-olympiad-announces-return-of-the-mathworks-modeling-award-2026-03-18",
+     "guid": "32919899-7bc0-5f47-b28c-431937aee6eb",
+     "locale": "en-us",
+     "source_ids": [
+      "764361e84481e89bf849e386c89f6c6ad731b1456ba8e6ed87f3f8e95550b473"
+     ],
+     "source_url": "https://wro-association.org/mathworks-modeling-award-returns-to-wro-2026/"
+    },
+    {
+     "audio": "audio/578a700b-6dab-5cdb-a13f-642b3ee83ee5.mp3",
+     "audio_bytes": 2375723,
+     "audio_sha256": "a976cab992b97a1611f5905994ec026f7166187a5839209913b444f50008af6d",
+     "event_id": "the-human-shift-world-robot-olympiad-announces-fischertechnik-as-gold-sponsor-for-two-seasons-2023-12-04",
+     "guid": "578a700b-6dab-5cdb-a13f-642b3ee83ee5",
+     "locale": "en-us",
+     "source_ids": [
+      "6df6fb3924e5b2c5eed0ce4afa29120aa0f8941ab4681312e8818c68208173db"
+     ],
+     "source_url": "https://wro-association.org/world-robot-olympiad-unveils-fischertechnik-as-gold-sponsor-for-2024-and-2025-seasons/"
+    },
+    {
+     "audio": "audio/22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0.mp3",
+     "audio_bytes": 2331628,
+     "audio_sha256": "f637b4c2f13e18a7b424ce6e6b50afe2cf28815ec2f9d25c1d216313d3e98e4b",
+     "event_id": "the-human-shift-ifr-best-paper-award-recognizes-research-on-how-automation-changes-jobs-2026-11-04",
+     "guid": "22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0",
+     "locale": "en-us",
+     "source_ids": [
+      "7639cbbf2fc3b4a96da8456c55a683a3e928fc3fcbbc7827babaaa71c247e421"
+     ],
+     "source_url": "https://ifr.org/post/how-automation-changes-jobs"
+    },
     {
      "audio": "audio/b285380c-cad6-5cd2-a6f6-0a632555ad81.mp3",
      "audio_bytes": 2374887,

@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "world-robot-olympiad-announces-return-of-the-mathworks-modeling-award-2026-03-18",
+    "lang": "en",
+    "title": "World Robot Olympiad Announces Return of the MathWorks Modeling Award",
+    "description": "The World Robot Olympiad Association announced that the MathWorks Modeling Award would return for a second year at its 2026 final, recognising teams in Future Innovators and Future Engineers. The planned awards and recognition are not announced results.",
+    "original": "2026-03-18",
+    "published": "2026-03-18",
+    "source": "https://wro-association.org/mathworks-modeling-award-returns-to-wro-2026/",
+    "paragraphs": [
+      "The World Robot Olympiad Association announced that the MathWorks Modeling Award would return for a second year at its 2026 final, recognising teams in Future Innovators and Future Engineers. The planned awards and recognition are not announced results.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "32919899-7bc0-5f47-b28c-431937aee6eb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/32919899-7bc0-5f47-b28c-431937aee6eb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "world-robot-olympiad-announces-fischertechnik-as-gold-sponsor-for-two-seasons-2023-12-04",
+    "lang": "en",
+    "title": "World Robot Olympiad Announces fischertechnik as Gold Sponsor for Two Seasons",
+    "description": "The World Robot Olympiad Association announced fischertechnik as Gold Sponsor for its 2024 and 2025 seasons. The relationship concerns shared STEM education objectives and resources; the announcement does not disclose its financial terms or completed learning outcomes.",
+    "original": "2023-12-04",
+    "published": "2023-12-04",
+    "source": "https://wro-association.org/world-robot-olympiad-unveils-fischertechnik-as-gold-sponsor-for-2024-and-2025-seasons/",
+    "paragraphs": [
+      "The World Robot Olympiad Association announced fischertechnik as Gold Sponsor for its 2024 and 2025 seasons. The relationship concerns shared STEM education objectives and resources; the announcement does not disclose its financial terms or completed learning outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "578a700b-6dab-5cdb-a13f-642b3ee83ee5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/578a700b-6dab-5cdb-a13f-642b3ee83ee5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "ifr-best-paper-award-recognizes-research-on-how-automation-changes-jobs-2026-11-04",
+    "lang": "en",
+    "title": "IFR Best Paper Award Recognizes Research on How Automation Changes Jobs",
+    "description": "IFR published Mark Hellsten’s account of award-recognized work with Giuseppe Pulito and Sarah Schroeder on changing skill demand in Denmark. The study reports 45–93% within-occupation share of skill-demand changes depending on the group, a 15% increase in retraining participation, and adjustment in hiring. These are study-specific findings, not universal predictions.",
+    "original": "2026-11-04",
+    "published": "2026-11-04",
+    "source": "https://ifr.org/post/how-automation-changes-jobs",
+    "paragraphs": [
+      "IFR published Mark Hellsten’s account of award-recognized work with Giuseppe Pulito and Sarah Schroeder on changing skill demand in Denmark. The study reports 45–93% within-occupation share of skill-demand changes depending on the group, a 15% increase in retraining participation, and adjustment in hiring. These are study-specific findings, not universal predictions.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "irobot-acquires-education-startup-root-robotics-2019-06-20",
@@ -14022,7 +14085,11 @@
       "The drawings show a sloping structure with recessed grooves and a vehicle with adjustable members that engage those grooves. One version shows the vehicle approaching the structure, engaging it and moving into position at the top. The structure itself helps locate the vehicle relative to the place where the transfer would take place.",
       "The grant refers to a related filing that describes the larger offshore facility. The two documents address different parts of the same project: what sits on the seabed and how a vehicle would attach to it to work. Neither the drawings nor the grant establishes that this docking arrangement was installed or used at a working well."
     ],
-    "audio": null
+    "audio": {
+      "id": "f810b8f7-d785-5fd2-8b30-46fc09eb7cdb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f810b8f7-d785-5fd2-8b30-46fc09eb7cdb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/subsea-infrastructure-robotics/feed.xml"
+    }
   },
   {
     "show": "pick-pack-sort",
@@ -15189,7 +15256,11 @@
       "The idea separates three jobs: assigning the destination, recognizing it at the sorting point and moving the bag. A correct read does not prove a successful transfer, and the system cannot independently correct a wrong destination assigned at check-in.",
       "The patent describes a design, not a deployment at a named airport. Its point is that baggage for different flights can share a conveyor while carrying information that lets the equipment separate the bags again."
     ],
-    "audio": null
+    "audio": {
+      "id": "d22fd066-27af-5386-a14b-ec8941116f54",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d22fd066-27af-5386-a14b-ec8941116f54.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
   },
   {
     "show": "pick-pack-sort",

@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "World Robot Olympiad Announces Return of the MathWorks Modeling Award",
+    "description": "The World Robot Olympiad Association announced that the MathWorks Modeling Award would return for a second year at its 2026 final, recognising teams in Future Innovators and Future Engineers. The planned awards and recognition are not announced results.",
+    "date": "2026-12-06T00:51:09.876Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/32919899-7bc0-5f47-b28c-431937aee6eb.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 299,
+    "guid": "32919899-7bc0-5f47-b28c-431937aee6eb"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "World Robot Olympiad Announces fischertechnik as Gold Sponsor for Two Seasons",
+    "description": "The World Robot Olympiad Association announced fischertechnik as Gold Sponsor for its 2024 and 2025 seasons. The relationship concerns shared STEM education objectives and resources; the announcement does not disclose its financial terms or completed learning outcomes.",
+    "date": "2026-12-06T00:51:09.876Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/578a700b-6dab-5cdb-a13f-642b3ee83ee5.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 297,
+    "guid": "578a700b-6dab-5cdb-a13f-642b3ee83ee5"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "IFR Best Paper Award Recognizes Research on How Automation Changes Jobs",
+    "description": "IFR published Mark Hellsten’s account of award-recognized work with Giuseppe Pulito and Sarah Schroeder on changing skill demand in Denmark. The study reports 45–93% within-occupation share of skill-demand changes depending on the group, a 15% increase in retraining participation, and adjustment in hiring. These are study-specific findings, not universal predictions.",
+    "date": "2026-12-06T00:51:09.876Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 291,
+    "guid": "22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "When the Bag Carries Its Own Destination",
+    "description": "U.S. Patent 3520406 was granted July 14, 1970 to John Charles Turner, assigned to Spott Electrical Company. It records an article-sorting invention and cites baggage handling as an intended application. The historical grant does not establish implementation, performance or contemporary system operation.",
+    "date": "2026-12-06T00:51:09.876Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d22fd066-27af-5386-a14b-ec8941116f54.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 288,
+    "guid": "d22fd066-27af-5386-a14b-ec8941116f54"
+  },
+  {
+    "lang": "en",
+    "show": "subsea-infrastructure-robotics",
+    "show_name": "Subsea Infrastructure Robotics",
+    "title": "A Docking Point for a Submersible",
+    "description": "U.S. Patent 3550388, issued December 29, 1970, records a submersible docking invention by Melvin Wilmer Smith and André Georges Brun, assigned to Westinghouse Electric Corporation. Its existence documents a historical engineering proposal, not evidence of a particular deployment or operating outcome.",
+    "date": "2026-12-06T00:51:09.876Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f810b8f7-d785-5fd2-8b30-46fc09eb7cdb.mp3",
+    "feed": "/robot-radio-feed/shows/subsea-infrastructure-robotics/feed.xml",
+    "duration": 279,
+    "guid": "f810b8f7-d785-5fd2-8b30-46fc09eb7cdb"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "iRobot Acquires Education Startup Root Robotics",
