@@ -5163,6 +5163,66 @@
    "feed": "shows/the-human-shift/feed.xml",
    "items": [
     {
+     "audio": "audio/1a05260b-6d32-5f51-8c7b-a7f688e8b7d1.mp3",
+     "audio_bytes": 2448238,
+     "audio_sha256": "fc60b549e666663c91b373e963272f37f3ce570fefd1f821a2f32a3dae072bcd",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-pledges-continued-support-for-lego-spike-classrooms-2026-03-23",
+     "guid": "1a05260b-6d32-5f51-8c7b-a7f688e8b7d1",
+     "locale": "en-us",
+     "source_ids": [
+      "0f8f1f76077bfef986aede24b8e2050881230834bfbc798ccfbfb14edf825ba5"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/lego_spike_support.html"
+    },
+    {
+     "audio": "audio/094d49df-e165-5f18-beb6-fcb8d139cbd1.mp3",
+     "audio_bytes": 2339987,
+     "audio_sha256": "7389fdd0ff010957f34e62fb4fa4dcf51b8f7935adfa67bc4dcb38cbb935511e",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-and-westmoreland-county-community-college-announce-training-grant-2023-10-16",
+     "guid": "094d49df-e165-5f18-beb6-fcb8d139cbd1",
+     "locale": "en-us",
+     "source_ids": [
+      "2e97a06076feb5b2716a900a388b02fbf847b19b4711d07ff76b5f851d1b7bea"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2023/bbb-cmra-wccc-program.html"
+    },
+    {
+     "audio": "audio/33b1dd05-ce73-58e4-aec6-c3714d98e8b3.mp3",
+     "audio_bytes": 2395158,
+     "audio_sha256": "a0e78f404a793d205318bcfadf9203b8cb74eaa4aeeae76ec5aa7b3890e7eb1e",
+     "event_id": "the-human-shift-carnegie-mellon-robotics-academy-welcomes-regional-education-leaders-2026-03-23",
+     "guid": "33b1dd05-ce73-58e4-aec6-c3714d98e8b3",
+     "locale": "en-us",
+     "source_ids": [
+      "225ff73c7bf8416755bd2bc0ed79a924d73127dc5aa4f814742c2c03c88d5741"
+     ],
+     "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/iu9-tour-nrec.html"
+    },
+    {
+     "audio": "audio/389509d7-8615-5245-9547-a405b31016dc.mp3",
+     "audio_bytes": 2303207,
+     "audio_sha256": "e5abf8bc3087b77b48b3dc901f8ca4e9b8071ba0e9607944f785e61e2bf4fb35",
+     "event_id": "the-human-shift-carnegie-mellon-reports-31-educators-attended-its-inaugural-teacher-summer-camp-2026-07-07",
+     "guid": "389509d7-8615-5245-9547-a405b31016dc",
+     "locale": "en-us",
+     "source_ids": [
+      "004c2aec6ffc697b2593e5fb700817d6c83f03629f8633ebadf6094eec5e3cd1"
+     ],
+     "source_url": "https://www.cmu.edu/news/stories/archives/2026/july/k-12-teachers-explore-experiential-learning-through-cmu-summer-camp"
+    },
+    {
+     "audio": "audio/14df9c81-0677-566d-b1f4-68e2a5e96b78.mp3",
+     "audio_bytes": 2107393,
+     "audio_sha256": "5b66c0c23a1212c5dea37eb0be6826b9d6bd03cf312e41296dac397bbd6ebb63",
+     "event_id": "the-human-shift-orylab-reports-opening-of-its-kyoto-remote-work-venue-2026-12-04",
+     "guid": "14df9c81-0677-566d-b1f4-68e2a5e96b78",
+     "locale": "en-us",
+     "source_ids": [
+      "65cda6a4749e97bdcc4387bd00bc644d876faf2dbf40cea0753247069a6910cc"
+     ],
+     "source_url": "https://orylab.com/information/2026/12/04/orysnack-kyoto-grand-opening/"
+    },
+    {
      "audio": "audio/4399008a-e901-5636-8dad-9c3c8efb8e1d.mp3",
      "audio_bytes": 2274576,
      "audio_sha256": "7bfcfada153bcaba7a5d69d089a875c1e851a1b88655dabb98198a3d092d5c28",
