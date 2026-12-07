@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/20565468-fcad-521f-bbc7-615fc63db383.mp3",
+          "audio_bytes": 2690864,
+          "audio_sha256": "fb544832b4777c28073fb5f87d2e09399f7d83cb157ba22148a9f1d22bb867f3",
+          "event_id": "robotics-capital-ffr-reports-faraday-future-expected-to-hold-75-of-shares-2026-11-27",
+          "guid": "20565468-fcad-521f-bbc7-615fc63db383",
+          "locale": "en-us",
+          "source_ids": [
+            "342717ffabc345698efc6ef7cecc0e05c42962904adc11803177c98e2b800dcc"
+          ],
+          "source_url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-parent-company-faraday-future-ownership-approximately-41/"
+        },
+        {
           "audio": "audio/0ffffff9-d7a1-5398-bc6b-b489c72a325a.mp3",
           "audio_bytes": 2604973,
           "audio_sha256": "fbe5a69485af17658558d36e041c68540ce0acfc761435ae36824c04fd144961",
@@ -6098,6 +6110,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/db03ecc1-b184-5b6c-b7ad-5c2c31799140.mp3",
+          "audio_bytes": 2580105,
+          "audio_sha256": "11adf1676caa64e7a1effe05c66bb52f5a5786f3b640ff532b94e0e85f3d32dd",
+          "event_id": "the-human-shift-eth-zurich-reports-two-robotics-professors-received-ieee-awards-2026-06-04",
+          "guid": "db03ecc1-b184-5b6c-b7ad-5c2c31799140",
+          "locale": "en-us",
+          "source_ids": [
+            "a6726d0818c06141caab00302fea2e9e27b2eacb82fdff8da6b73fa7770758df"
+          ],
+          "source_url": "https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/06/two-robotics-professors-receive-ieee-awards.html"
+        },
+        {
+          "audio": "audio/675b5b64-7b4d-597b-a5a6-2c8db087d178.mp3",
+          "audio_bytes": 2679161,
+          "audio_sha256": "a19cb33e74655d4bd96b114ea8ee39f53a10dff71fbb8a1728bc0d0900222121",
+          "event_id": "the-human-shift-symbotic-joins-stanford-robotics-center-as-member-sponsor-2026-08-25",
+          "guid": "675b5b64-7b4d-597b-a5a6-2c8db087d178",
+          "locale": "en-us",
+          "source_ids": [
+            "eaa70d6784e1b27c6335ac08f5c739a4b9feaea18708957947074dc9dfa645b3"
+          ],
+          "source_url": "https://ir.symbotic.com/node/11316/pdf"
+        },
+        {
+          "audio": "audio/42930173-2043-56e4-8177-69117019116d.mp3",
+          "audio_bytes": 2716359,
+          "audio_sha256": "f66ccb6444cbf86a455a805845f95de8985b8129a4eec5e529cb201ee4582150",
+          "event_id": "the-human-shift-chiang-mai-engineering-faculty-signs-three-year-robotics-education-agreement-2026-09-09",
+          "guid": "42930173-2043-56e4-8177-69117019116d",
+          "locale": "en-us",
+          "source_ids": [
+            "14aa77b3c63b4aa83edea487dc214f1d1974601d09dce729ffd707bf27c547a1"
+          ],
+          "source_url": "https://english.eng.cmu.ac.th/?p=5272"
+        },
+        {
+          "audio": "audio/57f9c49e-a868-5017-8d91-0e1a438b9fb1.mp3",
+          "audio_bytes": 2640500,
+          "audio_sha256": "cfcf651f0e4606880ab245de7244b9b05c75e4a36a961639c1520900c2c90faf",
+          "event_id": "the-human-shift-queen-mary-and-kmutt-launch-partnership-including-robotics-degree-2026-10-28",
+          "guid": "57f9c49e-a868-5017-8d91-0e1a438b9fb1",
+          "locale": "en-us",
+          "source_ids": [
+            "fdd8bf2054ee3e543b5ccf9030e2e2fde91779a75d6809673b8d64b4032df540"
+          ],
+          "source_url": "https://www.qmul.ac.uk/news/latest-news/2026/queen-mary-news/pr/queen-mary-launches-pioneering-engineering-education-partnership-in-thailand.html"
+        },
         {
           "audio": "audio/773738df-9042-5d81-bc89-80070696c54e.mp3",
           "audio_bytes": 2568402,
