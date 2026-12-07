@@ -3321,6 +3321,54 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/1ad7ee05-716c-59c6-b64b-ded6a595e9fe.mp3",
+          "audio_bytes": 2577806,
+          "audio_sha256": "d9aafe2b24ca7def184d75dc9e95b3c236668a54dd0312793b961d4931f5fd1a",
+          "event_id": "robotics-capital-sabanto-and-leaps-by-bayer-announce-oversubscribed-series-b-financing-2026-07-14",
+          "guid": "1ad7ee05-716c-59c6-b64b-ded6a595e9fe",
+          "locale": "en-us",
+          "source_ids": [
+            "5e7494a433b8c442d70cb89e68742747228f8b013ba0730b1da314f125619608"
+          ],
+          "source_url": "https://www.bayer.com/media/en-us/sabanto-and-leaps-by-bayer-announce-oversubscribed-series-b-financing-to-scale-autonomous-technology-for-row-crop-farming/"
+        },
+        {
+          "audio": "audio/2bb9f592-5b24-5240-9d11-d14a645978e8.mp3",
+          "audio_bytes": 2516366,
+          "audio_sha256": "aa3dc0eade519e93e757739ab10773927318f3ada1f77d1eff532d5bd0a19216",
+          "event_id": "robotics-capital-university-of-essex-reports-more-than-1-million-in-versatile-robotx-funding-2026-08-13",
+          "guid": "2bb9f592-5b24-5240-9d11-d14a645978e8",
+          "locale": "en-us",
+          "source_ids": [
+            "e824071e022188f79a6d2d256131de8abf6c5b911cf22e7ec71a20c812b0feb5"
+          ],
+          "source_url": "https://www.essex.ac.uk/news/2026/08/13/essex-robotics-spin-out-secures-1-million-pound-funding"
+        },
+        {
+          "audio": "audio/b16ef485-d32b-5e4b-abc3-83db2996cc83.mp3",
+          "audio_bytes": 2437372,
+          "audio_sha256": "77978213f130583114a5046aa573c570f01a1244c2e0e4fcad638dfeca9d7f80",
+          "event_id": "robotics-capital-stord-announces-400-million-credit-facility-and-two-executive-appointments-2026-10-08",
+          "guid": "b16ef485-d32b-5e4b-abc3-83db2996cc83",
+          "locale": "en-us",
+          "source_ids": [
+            "b3d65bd9e2d2425b87dbc3b84a9871a4c752c63e5feb1a40329bc1a039fc18bd"
+          ],
+          "source_url": "https://www.stord.com/newsroom/stord-secures-400m-credit-facility-led-by-citi"
+        },
+        {
+          "audio": "audio/e54c14d2-370c-5c9c-9a06-b3c2609947ea.mp3",
+          "audio_bytes": 2672056,
+          "audio_sha256": "c5a75eda858396058aedbe631590ef02f1170c32096e75e0b4c2b59748c051e5",
+          "event_id": "robotics-capital-autostore-reports-192-1-million-third-quarter-revenue-2026-11-05",
+          "guid": "e54c14d2-370c-5c9c-9a06-b3c2609947ea",
+          "locale": "en-us",
+          "source_ids": [
+            "cc6f44dd6925f991de68cc5f630067b9b99994fc2f14b2e95696bc2e94fcee12"
+          ],
+          "source_url": "https://www.autostoresystem.com/investors/press-releases/autostore-q3-2026-financial-result-33b7a?hsLang=en"
+        },
+        {
           "audio": "audio/258cddd9-635c-596d-90d5-53d5cbfc800e.mp3",
           "audio_bytes": 2460986,
           "audio_sha256": "207164d53cb232d5b05348d1dc5b3c8c940f40e88d39fa6d107d9404b694f4e7",
@@ -6014,6 +6062,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/d44e9701-566d-5bc7-97e8-4814da8b3e28.mp3",
+          "audio_bytes": 2459523,
+          "audio_sha256": "c2f9366944456fcf3f300c49bbb00c9abd7b6a8457b2716751667b921221df28",
+          "event_id": "the-human-shift-essex-robotics-spin-out-versatile-robotx-receives-techworks-breakthrough-technology-award-2026-12-04",
+          "guid": "d44e9701-566d-5bc7-97e8-4814da8b3e28",
+          "locale": "en-us",
+          "source_ids": [
+            "65dfe0d4a11afced9ebbc893884bc14cc845a38b817a2caad8ff924d2887be25"
+          ],
+          "source_url": "https://www.essex.ac.uk/news/2026/12/04/robotics-spin-out-wins-top-tech-award"
+        },
         {
           "audio": "audio/25db2b4e-0468-5ff4-93c3-b3ff82d47d42.mp3",
           "audio_bytes": 2700686,
