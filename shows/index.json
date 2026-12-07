@@ -6351,6 +6351,30 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/a3ece521-1bd8-5276-8f08-17aa4184c1d2.mp3",
+          "audio_bytes": 2356078,
+          "audio_sha256": "5b9521e5dc23aa693c209102680c3ff144d00f2e954c2d009b637f83578ee79b",
+          "event_id": "the-human-shift-wentworth-announces-two-scholarship-programs-for-robotics-minded-students-2023-05-23",
+          "guid": "a3ece521-1bd8-5276-8f08-17aa4184c1d2",
+          "locale": "en-us",
+          "source_ids": [
+            "b6ddf05a4f73da481ac891c82ccc7d1465e8331c73f09be2aecf8fbe8c6b1650"
+          ],
+          "source_url": "https://wit.edu/news/robotics-scholarships-announced"
+        },
+        {
+          "audio": "audio/7dc88b25-20fb-50e4-b778-f833bd46c11a.mp3",
+          "audio_bytes": 2309267,
+          "audio_sha256": "c97b3f4f20250d8bbbbfacf203efb4781dffe09cdb28b97f560690e720edbd8a",
+          "event_id": "the-human-shift-carnegie-mellon-reports-robotics-minded-student-claire-jin-named-goldwater-scholar-2024-04-17",
+          "guid": "7dc88b25-20fb-50e4-b778-f833bd46c11a",
+          "locale": "en-us",
+          "source_ids": [
+            "19418565ebd27eff076327c038cbcf645c263f97874126c88cd985daba552552"
+          ],
+          "source_url": "https://www.cs.cmu.edu/news/2024/goldwater-scholar"
+        },
+        {
           "audio": "audio/eacda1e0-1181-56a0-9070-e620e9d86747.mp3",
           "audio_bytes": 2342077,
           "audio_sha256": "3b7865ee7ee86e158bf50c5065e049a7bb856d5caa095e7a3bccafcddf2a261d",
