@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Arizona State Announces Nine Engineering ARCS Scholars Including Robotics Student",
+    "description": "Arizona State University reported August 20, 2026 that nine doctoral students from its Ira A. Fulton Schools of Engineering were selected as ARCS Scholars for the 2026–27 academic year, including a robotics-focused mechanical engineering student. The foundation’s program provides $8,500 in unrestricted funding to each scholar.",
+    "date": "2026-12-07T23:23:30.976Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/276e632e-7725-5841-99ec-4964f478040b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 302,
+    "guid": "276e632e-7725-5841-99ec-4964f478040b"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Princeton Announces Faculty Appointment of Robotics Scholar Rebecca Kramer-Bottiglio",
+    "description": "Princeton University announced May 6, 2026 that robotics scholar Rebecca Kramer-Bottiglio would join its Department of Mechanical and Aerospace Engineering as a professor on July 1. The announcement describes her academic career at Yale and Purdue, previous academic recognition, and editorial service within the robotics scholarly community.",
+    "date": "2026-12-07T23:23:30.976Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/15ae8633-081a-5109-a7c4-2f971ad44220.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 284,
+    "guid": "15ae8633-081a-5109-a7c4-2f971ad44220"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Penn State Reports Jared Butler Receives ASME Freudenstein Young Investigator Award",
+    "description": "Penn State Engineering reported September 14, 2026 that associate professor Jared Butler was selected for the Freudenstein Young Investigator Award from the American Society of Mechanical Engineers’ mechanics and robotics division. The annual distinction recognizes an early-career academic contribution, and the university highlights his educational and professional background.",
+    "date": "2026-12-07T23:23:30.976Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/655d82a6-9129-58e0-aa87-e65e62ba3f5d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 295,
+    "guid": "655d82a6-9129-58e0-aa87-e65e62ba3f5d"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Sagtec Announces Approximately $3 Million Food-Service Robotics Purchase Order",

@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "arizona-state-announces-nine-engineering-arcs-scholars-including-robotics-student-2026-08-20",
+    "lang": "en",
+    "title": "Arizona State Announces Nine Engineering ARCS Scholars Including Robotics Student",
+    "description": "Arizona State University reported August 20, 2026 that nine doctoral students from its Ira A. Fulton Schools of Engineering were selected as ARCS Scholars for the 2026–27 academic year, including a robotics-focused mechanical engineering student. The foundation’s program provides $8,500 in unrestricted funding to each scholar.",
+    "original": "2026-08-20",
+    "published": "2026-08-20",
+    "source": "https://news.engineering.asu.edu/2026/08/nine-fulton-schools-students-named-arcs-scholars-for-2026-27/",
+    "paragraphs": [
+      "Arizona State University reported August 20, 2026 that nine doctoral students from its Ira A. Fulton Schools of Engineering were selected as ARCS Scholars for the 2026–27 academic year, including a robotics-focused mechanical engineering student. The foundation’s program provides $8,500 in unrestricted funding to each scholar.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "276e632e-7725-5841-99ec-4964f478040b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/276e632e-7725-5841-99ec-4964f478040b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "princeton-announces-faculty-appointment-of-robotics-scholar-rebecca-kramer-bottiglio-2026-05-06",
+    "lang": "en",
+    "title": "Princeton Announces Faculty Appointment of Robotics Scholar Rebecca Kramer-Bottiglio",
+    "description": "Princeton University announced May 6, 2026 that robotics scholar Rebecca Kramer-Bottiglio would join its Department of Mechanical and Aerospace Engineering as a professor on July 1. The announcement describes her academic career at Yale and Purdue, previous academic recognition, and editorial service within the robotics scholarly community.",
+    "original": "2026-05-06",
+    "published": "2026-05-06",
+    "source": "https://mae.princeton.edu/news/2026/rebecca-kramer-bottiglio-appointed-professor-mechanical-and-aerospace-engineering",
+    "paragraphs": [
+      "Princeton University announced May 6, 2026 that robotics scholar Rebecca Kramer-Bottiglio would join its Department of Mechanical and Aerospace Engineering as a professor on July 1. The announcement describes her academic career at Yale and Purdue, previous academic recognition, and editorial service within the robotics scholarly community.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "15ae8633-081a-5109-a7c4-2f971ad44220",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/15ae8633-081a-5109-a7c4-2f971ad44220.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "penn-state-reports-jared-butler-receives-asme-freudenstein-young-investigator-award-2026-09-14",
+    "lang": "en",
+    "title": "Penn State Reports Jared Butler Receives ASME Freudenstein Young Investigator Award",
+    "description": "Penn State Engineering reported September 14, 2026 that associate professor Jared Butler was selected for the Freudenstein Young Investigator Award from the American Society of Mechanical Engineers’ mechanics and robotics division. The annual distinction recognizes an early-career academic contribution, and the university highlights his educational and professional background.",
+    "original": "2026-09-14",
+    "published": "2026-09-14",
+    "source": "https://news.engr.psu.edu/2026/butler-jared-fraudenstein-young-investigator.aspx",
+    "paragraphs": [
+      "Penn State Engineering reported September 14, 2026 that associate professor Jared Butler was selected for the Freudenstein Young Investigator Award from the American Society of Mechanical Engineers’ mechanics and robotics division. The annual distinction recognizes an early-career academic contribution, and the university highlights his educational and professional background.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "655d82a6-9129-58e0-aa87-e65e62ba3f5d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/655d82a6-9129-58e0-aa87-e65e62ba3f5d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "sagtec-announces-approximately-3-million-food-service-robotics-purchase-order-2026-08-18",

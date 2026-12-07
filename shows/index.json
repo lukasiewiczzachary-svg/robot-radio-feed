@@ -6495,6 +6495,42 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/276e632e-7725-5841-99ec-4964f478040b.mp3",
+          "audio_bytes": 2413548,
+          "audio_sha256": "5f65c8b047568181dfe9d0b7d1befd2f0b514b082e0351b77976c39cb8cb7d56",
+          "event_id": "the-human-shift-arizona-state-announces-nine-engineering-arcs-scholars-including-robotics-student-2026-08-20",
+          "guid": "276e632e-7725-5841-99ec-4964f478040b",
+          "locale": "en-us",
+          "source_ids": [
+            "320427f65f951ca9b152fa088e47418c70b37776d942c134ae7a7ce9b0532507"
+          ],
+          "source_url": "https://news.engineering.asu.edu/2026/08/nine-fulton-schools-students-named-arcs-scholars-for-2026-27/"
+        },
+        {
+          "audio": "audio/15ae8633-081a-5109-a7c4-2f971ad44220.mp3",
+          "audio_bytes": 2268516,
+          "audio_sha256": "35c8c86f5806f80ae12ab41529b7d80f834601bdf593489b52db1fe141cf2df3",
+          "event_id": "the-human-shift-princeton-announces-faculty-appointment-of-robotics-scholar-rebecca-kramer-bottiglio-2026-05-06",
+          "guid": "15ae8633-081a-5109-a7c4-2f971ad44220",
+          "locale": "en-us",
+          "source_ids": [
+            "bf67568f1500dc28edf3729e35a8c96e860b825fe766685cfe6b802732be045f"
+          ],
+          "source_url": "https://mae.princeton.edu/news/2026/rebecca-kramer-bottiglio-appointed-professor-mechanical-and-aerospace-engineering"
+        },
+        {
+          "audio": "audio/655d82a6-9129-58e0-aa87-e65e62ba3f5d.mp3",
+          "audio_bytes": 2362557,
+          "audio_sha256": "e4d3c1bbf5741caaf2f78dff17b25f68a1b0418e1787c5b6bb7f880d24087b74",
+          "event_id": "the-human-shift-penn-state-reports-jared-butler-receives-asme-freudenstein-young-investigator-award-2026-09-14",
+          "guid": "655d82a6-9129-58e0-aa87-e65e62ba3f5d",
+          "locale": "en-us",
+          "source_ids": [
+            "6b580b0046774697efb454bd1c90cd3ed04fb6267fc147f4a93794416e6eb729"
+          ],
+          "source_url": "https://news.engr.psu.edu/2026/butler-jared-fraudenstein-young-investigator.aspx"
+        },
+        {
           "audio": "audio/fa346087-6067-5c9e-af83-6d519e78e5b0.mp3",
           "audio_bytes": 2457434,
           "audio_sha256": "db044f0eabe7b18a62e6702805473d0b5c6d6fe98358bb30aa6c9936d79db1fe",
