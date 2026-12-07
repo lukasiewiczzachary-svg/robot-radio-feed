@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "QUT Reports Peter Corke Named Australian University Teacher of the Year",
+    "description": "Queensland University of Technology reported on December 15, 2017 that Distinguished Professor Peter Corke received the Australian University Teacher of the Year award the previous evening, as well as the Teaching Excellence award in physical sciences and related studies. QUT highlighted educational accessibility, the Robot Academy, open online courses, and his textbook Robotics, Vision and Control. The episode examines recognition of teaching as a distinct contribution to robotics education.",
+    "date": "2026-12-07T18:32:23.851Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/02a33ff3-cae1-51a0-8301-2932de8c3b1d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 322,
+    "guid": "02a33ff3-cae1-51a0-8301-2932de8c3b1d"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Red Dot Names Epson Design Its 2026 Design Team of the Year",
+    "description": "The Red Dot Design Award's May 18, 2026 announcement named Epson Design as Design Team of the Year. The annual distinction, in place since 1988, recognizes collective design achievements. The organizer highlighted consistency across a portfolio spanning printing, visual communication, industrial robotics, and wearable and sensing technologies. This episode considers the team recognition in its cultural and institutional context rather than as a product-specific award.",
+    "date": "2026-12-07T18:32:23.851Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d468e2b8-ba03-59c9-8d25-20c3c9028bd9.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 305,
+    "guid": "d468e2b8-ba03-59c9-8d25-20c3c9028bd9"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Cedarobo Announces Financing Round Exceeding 100 Million Yuan",
+    "description": "Cedarobo reported on March 27, 2026 that a financing exceeding RMB 100 million had recently been completed. The company, founded in 2025, described two consecutive rounds within three months and identified Shenzhen Capital Group as a participant in both. Other named participants include Vertex Ventures, Qianhai Ark, Oriza Seed, Welight Capital, Kunlun Capital and Winreal Investment. The episode preserves the announced amount, currency and timing boundaries.",
+    "date": "2026-12-07T18:32:23.851Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/57c4acea-14be-507d-8c48-5fe8dfdd097b.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 301,
+    "guid": "57c4acea-14be-507d-8c48-5fe8dfdd097b"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Sunday Announces $165 Million Series B at $1.15 Billion Valuation",
+    "description": "Sunday announced an oversubscribed $165 million Series B on March 12, 2026, at a reported $1.15 billion valuation. Coatue led the round; participants named by the issuer include Bain Capital Ventures, Fidelity Management & Research Company, Tiger Global, Benchmark and Conviction. This episode separates financing, valuation, and named investor participation from revenue and performance measures.",
+    "date": "2026-12-07T18:32:23.851Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f179cc18-d769-5c16-a39b-a74610e7441d.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 298,
+    "guid": "f179cc18-d769-5c16-a39b-a74610e7441d"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Maytronics Reports Nine-Month Revenue of 1.018 Billion Shekels and Net Loss",
+    "description": "Maytronics' November 29, 2026 financial release reported nine-month revenue of NIS 1,017.6 million, down 15.2%, and gross profit of NIS 326.5 million. Gross margin declined to 32.1% from 34.5%. The company reported an operating loss of NIS 33.7 million, a net loss of NIS 80.8 million and positive operating cash flow of NIS 139.5 million. September 30 inventory was NIS 509.8 million and net debt NIS 508.9 million. The episode distinguishes these consolidated accounting measures across the broader pool equipment business from robot-specific sales.",
+    "date": "2026-12-07T18:32:23.851Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b50fb98-3ec9-543e-908e-d20389314b2a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 319,
+    "guid": "8b50fb98-3ec9-543e-908e-d20389314b2a"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Fluidra Completes Approximately $100 Million Investment for 27% of Aiper",

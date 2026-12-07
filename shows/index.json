@@ -3321,6 +3321,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/57c4acea-14be-507d-8c48-5fe8dfdd097b.mp3",
+          "audio_bytes": 2410622,
+          "audio_sha256": "aeb1d14a34129736f9922cc163eb1cc200a36c68013a11d8bead662131f63ea7",
+          "event_id": "robotics-capital-cedarobo-announces-financing-round-exceeding-100-million-yuan-2026-03-27",
+          "guid": "57c4acea-14be-507d-8c48-5fe8dfdd097b",
+          "locale": "en-us",
+          "source_ids": [
+            "445bf65ad8c07201fc5de6be3bc78686b01c4f5e229b4548e01a5ff52e49cb48"
+          ],
+          "source_url": "https://cedarobo.com/en/news/detail/2093161061503279106"
+        },
+        {
+          "audio": "audio/f179cc18-d769-5c16-a39b-a74610e7441d.mp3",
+          "audio_bytes": 2385754,
+          "audio_sha256": "7572978d2b5c72eea314bca808f01f0e4776d69110a45fa662a0aca5388dbcb4",
+          "event_id": "robotics-capital-sunday-announces-165-million-series-b-at-1-15-billion-valuation-2026-03-12",
+          "guid": "f179cc18-d769-5c16-a39b-a74610e7441d",
+          "locale": "en-us",
+          "source_ids": [
+            "9c025e3673189a8ede70587437941e678078eb185477636d40d65a4268054439"
+          ],
+          "source_url": "https://www.sunday.ai/blog/series-b"
+        },
+        {
+          "audio": "audio/8b50fb98-3ec9-543e-908e-d20389314b2a.mp3",
+          "audio_bytes": 2554609,
+          "audio_sha256": "e97d7bcb83ebe04b7f9a9f48062906d36c4025d2d03384b8d70004c2ec5b3204",
+          "event_id": "robotics-capital-maytronics-reports-nine-month-revenue-of-1-018-billion-shekels-and-net-loss-2026-11-29",
+          "guid": "8b50fb98-3ec9-543e-908e-d20389314b2a",
+          "locale": "en-us",
+          "source_ids": [
+            "5356b5c7c48fd67f67f41a4c33d58ae57420f253d291446d6e2f2ecab386218a"
+          ],
+          "source_url": "https://brand.maytronics.com/asset/d77c4239-68c2-4e43-a16c-32d5c6f706f5/Q3-2026-PR-HEB.pdf"
+        },
+        {
           "audio": "audio/024807ad-1192-56fa-8bca-947213d9babb.mp3",
           "audio_bytes": 2542279,
           "audio_sha256": "fe100becabc0f7af4cb22256f2652463b9282c0a013635cfc8ada162d6a9f84d",
@@ -6242,6 +6278,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/02a33ff3-cae1-51a0-8301-2932de8c3b1d.mp3",
+          "audio_bytes": 2580523,
+          "audio_sha256": "9eef8dbc5b3d9023855a3538b28311363d63296c01d82713ca613f9883ea033a",
+          "event_id": "the-human-shift-qut-reports-peter-corke-named-australian-university-teacher-of-the-year-2017-12-15",
+          "guid": "02a33ff3-cae1-51a0-8301-2932de8c3b1d",
+          "locale": "en-us",
+          "source_ids": [
+            "a019fa844266506a21467001de827bd9d1ad5482bf831093430963936e5ffbd7"
+          ],
+          "source_url": "https://www.qut.edu.au/news?id=126136"
+        },
+        {
+          "audio": "audio/d468e2b8-ba03-59c9-8d25-20c3c9028bd9.mp3",
+          "audio_bytes": 2437372,
+          "audio_sha256": "76c8b97f98aaf881b5282d705d4d70b36bed4b1aec8291b6702433a56be721f6",
+          "event_id": "the-human-shift-red-dot-names-epson-design-its-2026-design-team-of-the-year-2026-05-18",
+          "guid": "d468e2b8-ba03-59c9-8d25-20c3c9028bd9",
+          "locale": "en-us",
+          "source_ids": [
+            "0a14bd0e830e05556517f6728debc5600e87aedcecdf638092da83ff9837db73"
+          ],
+          "source_url": "https://www.mynewsdesk.com/red-dot-design-award/pressreleases/harmony-through-precision-epson-design-is-red-dot-design-team-of-the-year-2026-3447781"
+        },
         {
           "audio": "audio/1432939e-1f43-5140-9682-b04a91fad59b.mp3",
           "audio_bytes": 2510723,
