@@ -3321,6 +3321,54 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/024807ad-1192-56fa-8bca-947213d9babb.mp3",
+          "audio_bytes": 2542279,
+          "audio_sha256": "fe100becabc0f7af4cb22256f2652463b9282c0a013635cfc8ada162d6a9f84d",
+          "event_id": "robotics-capital-fluidra-completes-approximately-100-million-investment-for-27-of-aiper-2025-12-23",
+          "guid": "024807ad-1192-56fa-8bca-947213d9babb",
+          "locale": "en-us",
+          "source_ids": [
+            "b283386f92566ed2a207288a45602d49c89c183fb55874882609c354d67156cb"
+          ],
+          "source_url": "https://www.fluidra.com/press-room/press-release/fluidra-completes-an-initial-27-investment-in-aiper/"
+        },
+        {
+          "audio": "audio/e51d23b7-3b69-5282-ab89-55ad90ddf2c6.mp3",
+          "audio_bytes": 2524098,
+          "audio_sha256": "47350baec5ec1851f03b16fa32c3726cb2c29074fea8d90c5a158a4128664f80",
+          "event_id": "robotics-capital-irobot-completes-transaction-and-becomes-privately-held-by-picea-2026-01-23",
+          "guid": "e51d23b7-3b69-5282-ab89-55ad90ddf2c6",
+          "locale": "en-us",
+          "source_ids": [
+            "d3c7b4fef867654cdf1ead43f1b2b09ecdc7b6d213c3787938432dd77f66feec"
+          ],
+          "source_url": "https://media.irobot.com/2026-01-23-iRobot-Completes-Court-Supervised-Transaction-with-Picea,-Enabling-the-Next-Chapter-of-Growth"
+        },
+        {
+          "audio": "audio/b2d684ec-d8bd-548d-a9e3-1a653870f10a.mp3",
+          "audio_bytes": 2480003,
+          "audio_sha256": "f3de3b363f5dc388ff2b71d658186ca844230dcee350f6d1e9d92177cfc9007d",
+          "event_id": "robotics-capital-pudu-robotics-raises-nearly-150-million-at-valuation-above-1-5-billion-2026-04-23",
+          "guid": "b2d684ec-d8bd-548d-a9e3-1a653870f10a",
+          "locale": "en-us",
+          "source_ids": [
+            "9a94afe16cc411e7c0be5648b073eb32e487ec9accb0cba4955a80b64f9a0558"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751124.html"
+        },
+        {
+          "audio": "audio/a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e.mp3",
+          "audio_bytes": 2547713,
+          "audio_sha256": "12b98353207982123d7d9ec19f3787a5103531cc1613a409d2e2db2ddb2dff6c",
+          "event_id": "robotics-capital-sabo-announces-ldrobots-intention-to-acquire-the-company-2026-10-07",
+          "guid": "a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e",
+          "locale": "en-us",
+          "source_ids": [
+            "05b4576bc4c8ad08e68ab23344a2959714e58f73b6653529b01b3a9f6ef6e4ec"
+          ],
+          "source_url": "https://sabo-online.com/en/ldrobot-intends-acquisition-of-sabo/"
+        },
+        {
           "audio": "audio/37ac0d98-6471-584b-8b0a-2beefea6141c.mp3",
           "audio_bytes": 2484601,
           "audio_sha256": "91e5f187a70dbd146ab45195a29351e3879ffef67d7666d8c86233de20101ba4",
@@ -6194,6 +6242,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/1432939e-1f43-5140-9682-b04a91fad59b.mp3",
+          "audio_bytes": 2510723,
+          "audio_sha256": "e724c79d08b1e4c721291de86b46a479500151c03b2002b4198e97b8f97d1975",
+          "event_id": "the-human-shift-yarbo-announces-limited-edition-pac-man-cultural-collaboration-2026-10-21",
+          "guid": "1432939e-1f43-5140-9682-b04a91fad59b",
+          "locale": "en-us",
+          "source_ids": [
+            "024a7d238a5056d8ab7ab3d2cb95dfc1a846f9027818b2aa5e2294bd29b5bcc3"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/yarbo-and-pac-man-bring-arcade-nostalgia-to-winter-yard-care-302915238.html"
+        },
         {
           "audio": "audio/a9b2b87d-2277-5b72-8874-4bcc66ff4a48.mp3",
           "audio_bytes": 2520127,

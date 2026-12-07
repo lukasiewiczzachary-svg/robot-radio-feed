@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Fluidra Completes Approximately $100 Million Investment for 27% of Aiper",
+    "description": "Fluidra announced on December 23, 2025 that it completed an approximately US$100 million initial investment for a 27% stake in robotic pool-cleaning company Aiper, through issuance of new shares. The investment follows the earlier April announcement. A later increase to majority ownership is proposed subject to financial targets; it is not part of the completed 27% stake.",
+    "date": "2026-12-07T04:42:41.241Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/024807ad-1192-56fa-8bca-947213d9babb.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 318,
+    "guid": "024807ad-1192-56fa-8bca-947213d9babb"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "iRobot Completes Transaction and Becomes Privately Held by Picea",
+    "description": "iRobot announced on January 23, 2026 that it completed a previously announced court-supervised transaction with Shenzhen PICEA Robotics Co., Ltd. and Santrum Hong Kong Co., Limited, collectively Picea. The issuer states that Picea acquired all equity interests in iRobot and that the company emerged from its prepackaged Chapter 11 process as a privately held, wholly owned company. This is a completion announcement, not a proposal.",
+    "date": "2026-12-07T04:42:41.241Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e51d23b7-3b69-5282-ab89-55ad90ddf2c6.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 315,
+    "guid": "e51d23b7-3b69-5282-ab89-55ad90ddf2c6"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Pudu Robotics Raises Nearly $150 Million at Valuation Above $1.5 Billion",
+    "description": "Pudu Robotics’ April 23, 2026 issuer release announced nearly US$150 million in new financing, bringing cumulative fundraising above US$300 million. The company reports that its valuation after the round exceeds US$1.5 billion. The round amount, cumulative capital raised and reported valuation are distinct financial measures; none is a revenue figure.",
+    "date": "2026-12-07T04:42:41.241Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b2d684ec-d8bd-548d-a9e3-1a653870f10a.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 310,
+    "guid": "b2d684ec-d8bd-548d-a9e3-1a653870f10a"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "SABO Announces LDROBOT’s Intention to Acquire the Company",
+    "description": "SABO reported on October 7, 2026 that LDROBOT intends to acquire the lawn care equipment business. The company describes plans to maintain the SABO brand and existing management, with an expanded portfolio. LDROBOT was founded in 2017, while SABO reports over 90 years in its field. The announcement is of an intended acquisition, not confirmation of a closing or purchase price.",
+    "date": "2026-12-07T04:42:41.241Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 318,
+    "guid": "a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Yarbo Announces Limited-Edition PAC-MAN Cultural Collaboration",
+    "description": "Yarbo announced a limited-edition collaboration with the PAC-MAN franchise on October 21, 2026. The issuer’s announcement describes the use of design and storytelling inspired by the arcade game. Bandai Namco Entertainment America’s PAC-MAN brand development representative Susan Tran discussed the theme of nostalgia. The franchise celebrated its 45th anniversary in 2025. This is a cultural collaboration in consumer robotics, not an equipment review or recommendation.",
+    "date": "2026-12-07T04:42:41.241Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1432939e-1f43-5140-9682-b04a91fad59b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 314,
+    "guid": "1432939e-1f43-5140-9682-b04a91fad59b"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Illinois Reports Holly Golecki Receives NSF CAREER Award for Robotics Education",
