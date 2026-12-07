@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/8d0bb1c1-5289-5b00-b74c-7b188fb363c5.mp3",
+          "audio_bytes": 2355452,
+          "audio_sha256": "694389d3ef19600f5acafd041c01a0943c632974e3cf1ce7b0dc22b50bab8c9a",
+          "event_id": "robotics-capital-ff-eai-robotics-reports-termination-of-unused-10-million-equity-facility-2026-12-01",
+          "guid": "8d0bb1c1-5289-5b00-b74c-7b188fb363c5",
+          "locale": "en-us",
+          "source_ids": [
+            "8278fd9e0b58b2b61ce72bc14a595786ae2d3cc8e8593aacd4485fa668067bb6"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054777/ex99-1.htm"
+        },
+        {
+          "audio": "audio/7a52fe64-8c68-58ed-bc09-8a3a80ba5437.mp3",
+          "audio_bytes": 2412503,
+          "audio_sha256": "292874ca2fa46fa5f8ac6349f5ec9e0128f632fdc8786f220c75db1d0f6614c7",
+          "event_id": "robotics-capital-wetour-robotics-discloses-proposed-4-8-million-equity-financing-2026-12-01",
+          "guid": "7a52fe64-8c68-58ed-bc09-8a3a80ba5437",
+          "locale": "en-us",
+          "source_ids": [
+            "3e559e74a7ae4fddeeac6b1805692bb742440a3e2459eb15c5f3f8d90aecd08d"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1941158/000121390026125528/ea0314061-6k_wetour.htm"
+        },
+        {
           "audio": "audio/08397727-587c-596f-922f-766d53d81c28.mp3",
           "audio_bytes": 2504245,
           "audio_sha256": "e663ae87343f1e068bb81273a503ba2643fc4db95e4e54c72b2599916cd0b0ac",
@@ -5918,6 +5942,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/16d5fb15-0daa-55c9-ad60-9970b2e9fffa.mp3",
+          "audio_bytes": 2728062,
+          "audio_sha256": "90876c5e26b66ea827c2e9444de5ba7933c95241c564f8be9b0e3623ae45dc7c",
+          "event_id": "the-human-shift-cincinnati-honors-robotics-educator-janet-dong-with-distinguished-teaching-award-2025-06-16",
+          "guid": "16d5fb15-0daa-55c9-ad60-9970b2e9fffa",
+          "locale": "en-us",
+          "source_ids": [
+            "79745005952a8073aa448cb6b9cc2a3e66ceb87bff275898421818f6a0d960fa"
+          ],
+          "source_url": "https://www.uc.edu/news/articles/2025/06/engineering-professor-honored-distinguished-teaching-award.html"
+        },
+        {
+          "audio": "audio/cc1ec411-ace5-5569-a306-13a13327faae.mp3",
+          "audio_bytes": 2480212,
+          "audio_sha256": "803ed63fdf2e4dd39e825b16964e203f9816c27c6d73dfd28d9b1482b1f194c0",
+          "event_id": "the-human-shift-gonzaga-reports-john-tadrous-receives-2026-teaching-excellence-award-2026-06-08",
+          "guid": "cc1ec411-ace5-5569-a306-13a13327faae",
+          "locale": "en-us",
+          "source_ids": [
+            "7096fd3273bc22ee3eddd3947a4d185f6c5138889b9baeb5d6c0c47c7265d66b"
+          ],
+          "source_url": "https://www.gonzaga.edu/news-events/stories/engineering-faculty-earn-awards-2026"
+        },
+        {
+          "audio": "audio/37fe589a-295a-55e4-9a91-9b76495c6fba.mp3",
+          "audio_bytes": 2546459,
+          "audio_sha256": "b7a2ea660dcb8ede06adae08579cd31dfa83da0d4c5d8ff29ab78e2005f2cd55",
+          "event_id": "the-human-shift-university-of-rochester-reports-thomas-howard-receives-goergen-undergraduate-teaching-award-2026-10-20",
+          "guid": "37fe589a-295a-55e4-9a91-9b76495c6fba",
+          "locale": "en-us",
+          "source_ids": [
+            "69f1f211dead940c2d46933c1dddb11da501259766aca9c4d400759d5385403d"
+          ],
+          "source_url": "https://www.rochester.edu/newscenter/thomas-howard-find-big-problems-keep-you-challenged-723592/"
+        },
         {
           "audio": "audio/96b535a4-e1db-5afd-88c9-85fc0473ee61.mp3",
           "audio_bytes": 2553982,
