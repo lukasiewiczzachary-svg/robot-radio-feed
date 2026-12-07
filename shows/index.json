@@ -3321,6 +3321,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/e2c45227-5482-507a-9244-de5e83408d07.mp3",
+          "audio_bytes": 2226093,
+          "audio_sha256": "5d6f7afe3849d50ad621a4a0e80a2bb76c8729c47585063ebc14d8547c25c0d7",
+          "event_id": "robotics-capital-aim-medical-robotics-closes-8-1-million-series-a-including-converted-notes-2025-09-30",
+          "guid": "e2c45227-5482-507a-9244-de5e83408d07",
+          "locale": "en-us",
+          "source_ids": [
+            "7a912087d7438774080a417e8ec505b966d69bd4d80c84e6c2098752748f178c"
+          ],
+          "source_url": "https://www.aimmedicalrobotics.com/aim-medical-robotics-secures-8-1-million-series-a-financing-to-transform-neurosurgery-with-mri-compatible-surgical-robotics/"
+        },
+        {
+          "audio": "audio/b8c97599-f86f-516d-ac3c-1241ad668fb6.mp3",
+          "audio_bytes": 2188895,
+          "audio_sha256": "2e16901e25001d45366dd7e4ec5a762c4730203085c75d1523565dc931a2afdf",
+          "event_id": "robotics-capital-redefine-surgery-closes-pre-seed-round-and-reports-10-million-in-total-capital-2026-09-24",
+          "guid": "b8c97599-f86f-516d-ac3c-1241ad668fb6",
+          "locale": "en-us",
+          "source_ids": [
+            "96363207f42d733c3b4a3b4d7df8e71fe1aab417fa1273f7381166b4fd697692"
+          ],
+          "source_url": "https://www.redefinesurgery.com/spotlight/redefine-surgery-closes-oversubscribed-pre-seed-round-and-announces-catalyst-orthoscience-partnership"
+        },
+        {
+          "audio": "audio/d440c4f3-7afb-5601-9bd1-c03edc88722f.mp3",
+          "audio_bytes": 2226720,
+          "audio_sha256": "da7b568fc48507b28f14a78ff5e5d4445cafb7197a4fef0acba440b81d80adf7",
+          "event_id": "robotics-capital-nami-surgical-reports-3-4-million-funding-round-extension-2026-10-14",
+          "guid": "d440c4f3-7afb-5601-9bd1-c03edc88722f",
+          "locale": "en-us",
+          "source_ids": [
+            "8b71a74719fab9a1c6fad86d1da540d1702d956868542b74f229f6de40c6a685"
+          ],
+          "source_url": "https://namisurgical.com/2026/10/14/nami-surgical-secures-3-4m-to-advance-ultrasonic-technology-for-robotic-assisted-surgery/"
+        },
+        {
           "audio": "audio/8083d745-cb34-5f34-978c-b3c37860eb0c.mp3",
           "audio_bytes": 2197254,
           "audio_sha256": "a38edb0a2e60d8ac912447d1c5975908ebd9a7fe6fd23aedf382824d66afb1a1",
@@ -6434,6 +6470,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/fa346087-6067-5c9e-af83-6d519e78e5b0.mp3",
+          "audio_bytes": 2457434,
+          "audio_sha256": "db044f0eabe7b18a62e6702805473d0b5c6d6fe98358bb30aa6c9936d79db1fe",
+          "event_id": "the-human-shift-university-of-the-west-indies-reports-three-students-completed-robotics-education-visit-to-leeds-2026-10-27",
+          "guid": "fa346087-6067-5c9e-af83-6d519e78e5b0",
+          "locale": "en-us",
+          "source_ids": [
+            "d5ec1ec13cf0332112f9d6004594bd1623065fe375b201508879bb95981bcc24"
+          ],
+          "source_url": "https://global.uwi.edu/media/news/uwi-students-return-uk-robotics-research-experience-carisurg-prepares-2027-intake"
+        },
+        {
+          "audio": "audio/74322a7a-b970-5d18-8323-ad27ffc98d16.mp3",
+          "audio_bytes": 2435909,
+          "audio_sha256": "1c0c2741ad023f88af24a97961fac6807a4c24c5f944fea47269f4d14dfee189",
+          "event_id": "the-human-shift-duke-describes-required-robotics-ethics-course-in-undergraduate-and-graduate-programs-2025-10-28",
+          "guid": "74322a7a-b970-5d18-8323-ad27ffc98d16",
+          "locale": "en-us",
+          "source_ids": [
+            "648e8f4c9f6bb170ba7a0edf44cdee11d6f99b36f1993ce8a473d3c3eae8d703"
+          ],
+          "source_url": "https://pratt.duke.edu/news/engineering-character-automation/"
+        },
         {
           "audio": "audio/5d3e2c75-47c6-564d-a06b-ad8cae5596c0.mp3",
           "audio_bytes": 2444059,
