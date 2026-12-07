@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/0ffffff9-d7a1-5398-bc6b-b489c72a325a.mp3",
+          "audio_bytes": 2604973,
+          "audio_sha256": "fbe5a69485af17658558d36e041c68540ce0acfc761435ae36824c04fd144961",
+          "event_id": "robotics-capital-fanuc-reports-robot-division-sales-of-194-3-billion-yen-for-half-year-2026-10-23",
+          "guid": "0ffffff9-d7a1-5398-bc6b-b489c72a325a",
+          "locale": "en-us",
+          "source_ids": [
+            "f09d3cb0ed6801aa7ed081ea6409410a57e6c1818baf3a6f0db601c9d4ab8c3b"
+          ],
+          "source_url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202609_e.pdf"
+        },
+        {
           "audio": "audio/7ed83d87-c45f-531a-b462-d827b2cdeda6.mp3",
           "audio_bytes": 2469972,
           "audio_sha256": "765a3e337e5412869e5233f2bc3d023aeb7ec04fe518d26592d20b280a84510d",
@@ -6086,6 +6098,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/773738df-9042-5d81-bc89-80070696c54e.mp3",
+          "audio_bytes": 2568402,
+          "audio_sha256": "cddc455cf94fe2ab103086a5dc565f80114992398fe504843d041f8d367f0877",
+          "event_id": "the-human-shift-scad-announces-bachelor-of-design-in-robotics-for-2026-27-2026-07-16",
+          "guid": "773738df-9042-5d81-bc89-80070696c54e",
+          "locale": "en-us",
+          "source_ids": [
+            "0c6e35c86b8f1ff91a076ddcd853bddfb22d8c552ac49bdcdbf0626c1a6dca14"
+          ],
+          "source_url": "https://www.scad.edu/about/news-press-and-recognition/scad-accelerates-robotics-industry-new-degree-program"
+        },
+        {
+          "audio": "audio/2e430d01-34db-5197-a18e-abbaaa9db1a6.mp3",
+          "audio_bytes": 2489198,
+          "audio_sha256": "66ca54a3739126d19e37d647a42f12932a266715fa2852d2bd399ba211eb4b20",
+          "event_id": "the-human-shift-fanuc-announces-robot-soccer-exhibit-at-tokyo-science-museum-2026-08-27",
+          "guid": "2e430d01-34db-5197-a18e-abbaaa9db1a6",
+          "locale": "en-us",
+          "source_ids": [
+            "882e65afab3a1184e17cbf5f658b980b015cd5f6eabd5dd207bb82bd3ef54f55"
+          ],
+          "source_url": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260827.html"
+        },
+        {
+          "audio": "audio/4918b4f7-ac61-5233-8a08-d5958176769c.mp3",
+          "audio_bytes": 2673309,
+          "audio_sha256": "fe80eea7fc82ff0b3b419f03050ffa85e0d88d4528accff4c4422d0f308e3699",
+          "event_id": "the-human-shift-ucl-recognizes-robotics-teaching-and-engagement-with-two-staff-awards-2026-10-28",
+          "guid": "4918b4f7-ac61-5233-8a08-d5958176769c",
+          "locale": "en-us",
+          "source_ids": [
+            "899339fd0fce106d4f3c4e53b417a0850ac6c5d6f5401c84bbf4f632b57d48c2"
+          ],
+          "source_url": "https://www.ucl.ac.uk/engineering/news/2026/oct/ucl-computer-science-celebrates-staff-and-doctoral-research-award-winners"
+        },
+        {
+          "audio": "audio/aac3d62d-5886-5087-89b5-e6c6255c4c07.mp3",
+          "audio_bytes": 2692327,
+          "audio_sha256": "733a6ef5f695f06fb09de12d6831e5155ea1889ee37a8172a1e69c1e452b8f4e",
+          "event_id": "the-human-shift-southampton-reports-quanser-donated-six-robots-ahead-of-new-degree-2026-11-27",
+          "guid": "aac3d62d-5886-5087-89b5-e6c6255c4c07",
+          "locale": "en-us",
+          "source_ids": [
+            "64161a5a8660c2cd06a75dd627dfbe2f8e679d58fe5ca3b72fb375e4496428a0"
+          ],
+          "source_url": "https://www.southampton.ac.uk/news/2026/11/roboarms-lend-helping-hand-to-southampton-students.page"
+        },
         {
           "audio": "audio/89616417-b86b-579c-b064-f9bccf23af01.mp3",
           "audio_bytes": 2655337,
