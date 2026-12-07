@@ -6279,6 +6279,66 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/120df1fd-538b-51e5-8cce-4c67b47b700f.mp3",
+          "audio_bytes": 2505708,
+          "audio_sha256": "067ee8898257cc8bf8fe0cd05659b8a23f2cf8cff420f2b1271e8a8f99ff8aff",
+          "event_id": "the-human-shift-vanderbilt-reports-kazuhiko-kawamura-receives-ieee-ro-man-lifetime-achievement-award-2024-11-15",
+          "guid": "120df1fd-538b-51e5-8cce-4c67b47b700f",
+          "locale": "en-us",
+          "source_ids": [
+            "ef6964e7c145e354e96e81cb6021aac85fa4edc3217e40a5876073f6d92344a3"
+          ],
+          "source_url": "https://engineering.vanderbilt.edu/2024/11/15/humanoid-robotics-pioneer-kazuhiko-kawamura-receives-ieee-roman-lifetime-achievement-award/"
+        },
+        {
+          "audio": "audio/435db8bd-ce3e-5271-b80d-c8a55daa1126.mp3",
+          "audio_bytes": 2485437,
+          "audio_sha256": "9187e2d472da053521c725f4c37d3ea0a14d8a742549278aa1778343ff59490a",
+          "event_id": "the-human-shift-kit-reports-tamim-asfours-induction-into-the-2026-ieee-fellow-class-2026-02-17",
+          "guid": "435db8bd-ce3e-5271-b80d-c8a55daa1126",
+          "locale": "en-us",
+          "source_ids": [
+            "588e091edaf9fe1a419785260c8d7c74444732d124d2f2693c68d285a9ed4841"
+          ],
+          "source_url": "https://www.informatik.kit.edu/english/11147_15043.php"
+        },
+        {
+          "audio": "audio/5b6c26c9-0abf-5e54-b663-9c9af5f2559b.mp3",
+          "audio_bytes": 2457643,
+          "audio_sha256": "56e61dced143ef4d0816ca12d9a2d34c57ceae158ecd144a8513e279def31dfa",
+          "event_id": "the-human-shift-mk-u-reports-gxo-enrolled-two-employees-in-robotics-engineering-apprenticeship-2026-09-09",
+          "guid": "5b6c26c9-0abf-5e54-b663-9c9af5f2559b",
+          "locale": "en-us",
+          "source_ids": [
+            "86cd5782dc5fe16b115a125efd7bbcc2735e74b02e2989cddba22e8afec1f967"
+          ],
+          "source_url": "https://www.mku.ac.uk/gxo-developing-robotics-talent/"
+        },
+        {
+          "audio": "audio/5aaaf0c3-a7dd-5591-ae3b-a42d6577fe80.mp3",
+          "audio_bytes": 2450537,
+          "audio_sha256": "0f9def5ba90da23c546d81033b84d5535a4e3ea3e22517caba9d45874f6d6f5f",
+          "event_id": "the-human-shift-oklahoma-state-reports-leah-dollars-stem-teaching-honors-and-10-000-robotics-award-2026-11-13",
+          "guid": "5aaaf0c3-a7dd-5591-ae3b-a42d6577fe80",
+          "locale": "en-us",
+          "source_ids": [
+            "2d240a1f5a8d97119f37bb9ab1ad0ef805696ee4bd942fd8522cd26e2d10be4e"
+          ],
+          "source_url": "https://news.okstate.edu/articles/education-human-sciences/2026/oklahoma-state-university-prepared-teacher-recognized-for-excellence-in-stem-education"
+        },
+        {
+          "audio": "audio/1e57ac45-c880-5c7e-9f7d-a656ecbb3215.mp3",
+          "audio_bytes": 2506962,
+          "audio_sha256": "95e67da6e72bbf9a60014b84b01737b2a9ab03eb782de2e8821ddcdff6737d6c",
+          "event_id": "the-human-shift-uwe-bristol-secures-774-300-for-civil-engineering-education-2026-11-25",
+          "guid": "1e57ac45-c880-5c7e-9f7d-a656ecbb3215",
+          "locale": "en-us",
+          "source_ids": [
+            "cf05c28d5debf45c76f1a1b0264c444b8429df73f1eab350bba15a58e2695c90"
+          ],
+          "source_url": "https://www.uwe.ac.uk/news/ofs-capital-funding-announced"
+        },
+        {
           "audio": "audio/02a33ff3-cae1-51a0-8301-2932de8c3b1d.mp3",
           "audio_bytes": 2580523,
           "audio_sha256": "9eef8dbc5b3d9023855a3538b28311363d63296c01d82713ca613f9883ea033a",
