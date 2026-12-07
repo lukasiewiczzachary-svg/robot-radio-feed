@@ -5943,6 +5943,66 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/f538b262-f03a-54cf-b432-47323cb7dc20.mp3",
+          "audio_bytes": 2671011,
+          "audio_sha256": "aefe20812a2c3174ace66164667a56d57e14985cce89fd8584b7ebf06359f490",
+          "event_id": "the-human-shift-tu-darmstadt-reports-georgia-chalvatzaki-receives-1-1-million-euro-krupp-prize-2025-07-04",
+          "guid": "f538b262-f03a-54cf-b432-47323cb7dc20",
+          "locale": "en-us",
+          "source_ids": [
+            "6f663f1ba9480c3b46999ddbeafa255d810218b1df7b76ac0a6453051677c82b"
+          ],
+          "source_url": "https://www.informatik.tu-darmstadt.de/fb20/ueber_uns_details_322816.en.jsp"
+        },
+        {
+          "audio": "audio/fba0e23a-f716-51fd-971b-8300302cb018.mp3",
+          "audio_bytes": 2622736,
+          "audio_sha256": "135594335272448d70a2181111ff16e07947945e96b296a3c4bd8b2eaf8874b5",
+          "event_id": "the-human-shift-wyoming-robotics-faculty-member-chao-jiang-receives-562-580-nsf-career-award-2026-07-27",
+          "guid": "fba0e23a-f716-51fd-971b-8300302cb018",
+          "locale": "en-us",
+          "source_ids": [
+            "75e4059d6fde0713beec742088ee49fadf3ca4daeeb98736c2077d6767fa1fb2"
+          ],
+          "source_url": "https://www.uwyo.edu/news/2026/07/uw-researcher-receives-nsf-career-award-to-advance-robotic-systems.html"
+        },
+        {
+          "audio": "audio/828c6991-4368-5f42-9f7b-2b051f22aed0.mp3",
+          "audio_bytes": 2637574,
+          "audio_sha256": "bea8efd3d4982df53381f87bce7cd16ff9fa956050da5423509450e041e1e137",
+          "event_id": "the-human-shift-tamkang-reports-ching-chang-wong-receives-y-z-hsu-outstanding-professor-award-2026-09-24",
+          "guid": "828c6991-4368-5f42-9f7b-2b051f22aed0",
+          "locale": "en-us",
+          "source_ids": [
+            "09745e24b7c52339884d5c7b777ba4c858d8b090961c6543535c0071e7124370"
+          ],
+          "source_url": "https://events.tku.edu.tw/eFocusDetail.cshtml?sn=3309"
+        },
+        {
+          "audio": "audio/c9899b74-f680-58f6-8456-0c98c49ddee2.mp3",
+          "audio_bytes": 2605809,
+          "audio_sha256": "63800957916a8c3bdc308c87009146e6bc71ee8181c8ae186dec49484872091a",
+          "event_id": "the-human-shift-lam-foundation-commits-15-million-to-lego-education-partnership-2026-11-12",
+          "guid": "c9899b74-f680-58f6-8456-0c98c49ddee2",
+          "locale": "en-us",
+          "source_ids": [
+            "0aac183b8df414789b71eb2d96db5824071630b55fa9fc058f5da10e0be2f802"
+          ],
+          "source_url": "https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-11-12-Lam-Research%2C-LEGO-R-Education-Partner-to-Expand-Access-to-STEM-Learning-for-Kids-Lam-Named-Founding-Sponsor-of-LEGO-R-League.pdf#page=1"
+        },
+        {
+          "audio": "audio/9203e47c-492e-5926-84fa-7386464020a1.mp3",
+          "audio_bytes": 2515530,
+          "audio_sha256": "6fa4fccb2ee12ee07e770cf458002871412ef3738f6f4d7f8d206e6a81bfca03",
+          "event_id": "the-human-shift-uw-and-amazon-science-hub-select-six-robotics-research-awards-2026-11-17",
+          "guid": "9203e47c-492e-5926-84fa-7386464020a1",
+          "locale": "en-us",
+          "source_ids": [
+            "4f302869651284f55697aa6ac4fa284a8ba4c026dd862566ea007da586158510"
+          ],
+          "source_url": "https://www.sciencehub.uw.edu/2026/11/17/amazon-science-hub-2026-robotics-faculty-research-awards/"
+        },
+        {
           "audio": "audio/16d5fb15-0daa-55c9-ad60-9970b2e9fffa.mp3",
           "audio_bytes": 2728062,
           "audio_sha256": "90876c5e26b66ea827c2e9444de5ba7933c95241c564f8be9b0e3623ae45dc7c",
