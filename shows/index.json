@@ -6351,6 +6351,42 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/eacda1e0-1181-56a0-9070-e620e9d86747.mp3",
+          "audio_bytes": 2342077,
+          "audio_sha256": "3b7865ee7ee86e158bf50c5065e049a7bb856d5caa095e7a3bccafcddf2a261d",
+          "event_id": "the-human-shift-georgia-honors-robotics-educator-ramviyas-parasuraman-for-undergraduate-mentorship-2024-05-19",
+          "guid": "eacda1e0-1181-56a0-9070-e620e9d86747",
+          "locale": "en-us",
+          "source_ids": [
+            "9e8a8f72e6b44a39d5b47f5666808b26c17714169754e9fcec4c4a0ec6fa7538"
+          ],
+          "source_url": "https://news.uga.edu/curo-recognizes-faculty-as-best-mentors/"
+        },
+        {
+          "audio": "audio/c9bf8294-eeef-5c22-9481-dafaa53cebfb.mp3",
+          "audio_bytes": 2370080,
+          "audio_sha256": "98935d38b332e03771136dd81fba089c3a734179b8214011eadaea58133aa3d0",
+          "event_id": "the-human-shift-minnesota-robotics-educator-maria-gini-receives-presidential-mentoring-award-2025-01-16",
+          "guid": "c9bf8294-eeef-5c22-9481-dafaa53cebfb",
+          "locale": "en-us",
+          "source_ids": [
+            "de717f2c2330b2f511ab410a91beaaf460632d0e77d66be85c85048840e66fa2"
+          ],
+          "source_url": "https://twin-cities.umn.edu/news-events/university-minnesota-scientist-receives-nations-highest-award-science-and-mathematics"
+        },
+        {
+          "audio": "audio/afbd5570-5e4f-5544-8115-b7439d4ac82c.mp3",
+          "audio_bytes": 2343122,
+          "audio_sha256": "e017bbeb267373bf1560bb2252ffa95cc863326f4c092746b8fd21d2c42660aa",
+          "event_id": "the-human-shift-michigan-honors-robotics-professor-leia-stirling-with-department-faculty-award-2026-02-04",
+          "guid": "afbd5570-5e4f-5544-8115-b7439d4ac82c",
+          "locale": "en-us",
+          "source_ids": [
+            "da3fa70a449e3f80c71742d3094f631f9330fe7c108a74d1e8dd2d12a9c7d7ff"
+          ],
+          "source_url": "https://ioe.engin.umich.edu/2026/02/04/leia-stirling-faculty-award/"
+        },
+        {
           "audio": "audio/4565fc03-7019-5e01-bbd7-82fe2bf1c77f.mp3",
           "audio_bytes": 2313865,
           "audio_sha256": "63f594388a1b0e22bd2302017fdb401f6531931d19f1480a561e3592daae7026",
