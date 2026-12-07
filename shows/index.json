@@ -3321,6 +3321,54 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/04b79c20-012a-5f7b-ab2f-9e6c26cd95a4.mp3",
+          "audio_bytes": 2619184,
+          "audio_sha256": "a14a33a0651bf8ddefc907415c5ff1192105c424d429714d0d1e5d6c5bd07c4a",
+          "event_id": "robotics-capital-monumental-announces-32-million-series-b-led-by-khosla-ventures-2026-07-15",
+          "guid": "04b79c20-012a-5f7b-ab2f-9e6c26cd95a4",
+          "locale": "en-us",
+          "source_ids": [
+            "e486014ea81340d8f42f410d916f7c2092042450813127d767c553ca94885de4"
+          ],
+          "source_url": "https://www.monumental.co/press/announcing-our-32-million-fundraise/"
+        },
+        {
+          "audio": "audio/eef259ef-0ad1-5f06-87f4-fe046a891680.mp3",
+          "audio_bytes": 2418772,
+          "audio_sha256": "8bcc8befc6829754bcebb1d59a36a4f37e83a3242a86865ad77ab0a04338b5df",
+          "event_id": "robotics-capital-lomby-announces-387-million-yen-series-a-with-august-final-close-2026-09-28",
+          "guid": "eef259ef-0ad1-5f06-87f4-fe046a891680",
+          "locale": "en-us",
+          "source_ids": [
+            "d475dde99b12ea0a855758c40badc1208795e88734c123f9228ef926d2979fa9"
+          ],
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000010.000103569.html"
+        },
+        {
+          "audio": "audio/5342d8a5-ffcd-5547-9301-6d6afbc56c12.mp3",
+          "audio_bytes": 2533293,
+          "audio_sha256": "d244ba2e20c486ef389bd2f3ecf11e4b844a4853985fb11812c6078950ed4536",
+          "event_id": "robotics-capital-syncere-announces-11-million-pre-seed-financing-for-home-robotics-2026-11-03",
+          "guid": "5342d8a5-ffcd-5547-9301-6d6afbc56c12",
+          "locale": "en-us",
+          "source_ids": [
+            "1ae1e119d2c71d32ca98aacb13a6ca2201f46e0d9258cc2deb9c8fa02a9167ba"
+          ],
+          "source_url": "https://finance.yahoo.com/technology/ai/articles/syncere-raises-11m-pre-seed-140000816.html"
+        },
+        {
+          "audio": "audio/3ba5a491-62cd-5861-84dc-34394377f7f9.mp3",
+          "audio_bytes": 2451582,
+          "audio_sha256": "b0405b345657fd514d97a6562f75bda081a0b00d69bebd61047e31e8984a5cc5",
+          "event_id": "robotics-capital-botsync-raises-11-million-bringing-reported-total-above-20-million-2026-11-18",
+          "guid": "3ba5a491-62cd-5861-84dc-34394377f7f9",
+          "locale": "en-us",
+          "source_ids": [
+            "b28d97dea3eaabfb4a26cc90fe2d144fbae235fa40a755cbc48f9b5bd37b0a5e"
+          ],
+          "source_url": "https://www.botsync.co/blog/weve-raised-us11-million-to-help-factories-run-as-one"
+        },
+        {
           "audio": "audio/20565468-fcad-521f-bbc7-615fc63db383.mp3",
           "audio_bytes": 2690864,
           "audio_sha256": "fb544832b4777c28073fb5f87d2e09399f7d83cb157ba22148a9f1d22bb867f3",
@@ -6110,6 +6158,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/24596f2a-c914-594e-9c28-4ca6f0bf3344.mp3",
+          "audio_bytes": 2563386,
+          "audio_sha256": "024708fd6bf90c3543016cc0d9f8e76ffd039d786600bc4aa7b0f63d2f2f7e08",
+          "event_id": "the-human-shift-abb-announces-robot-donation-for-marbles-museums-futuropolis-exhibit-2026-04-16",
+          "guid": "24596f2a-c914-594e-9c28-4ca6f0bf3344",
+          "locale": "en-us",
+          "source_ids": [
+            "3129db064f15b56d66bba5c500cfc812188437b18d2a4f5ee40cea7d504d81e4"
+          ],
+          "source_url": "https://new.abb.com/news/detail/135002/abb-donates-gofa-robot-to-new-futuropolis-exhibit-at-marbles-kids-museum-inspiring-future-workforce"
+        },
         {
           "audio": "audio/db03ecc1-b184-5b6c-b7ad-5c2c31799140.mp3",
           "audio_bytes": 2580105,
