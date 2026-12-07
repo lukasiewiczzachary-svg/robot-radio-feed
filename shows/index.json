@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/08397727-587c-596f-922f-766d53d81c28.mp3",
+          "audio_bytes": 2504245,
+          "audio_sha256": "e663ae87343f1e068bb81273a503ba2643fc4db95e4e54c72b2599916cd0b0ac",
+          "event_id": "robotics-capital-symbotic-reports-2-8-billion-fiscal-2026-revenue-and-133-million-net-income-2026-11-23",
+          "guid": "08397727-587c-596f-922f-766d53d81c28",
+          "locale": "en-us",
+          "source_ids": [
+            "f55cde1c28b624e4480485bcdee4b56e109a926e09c817a958e4154de63a8c83"
+          ],
+          "source_url": "https://symbotic.gcs-web.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
+        },
+        {
           "audio": "audio/dbeebfb4-3601-5a81-b74b-8db8a4613c04.mp3",
           "audio_bytes": 2504663,
           "audio_sha256": "35dc19fa6e8632106cc0bb99bc4872c32af6909c0e0f422a5cc53784358ec0d8",
@@ -5906,6 +5918,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/96b535a4-e1db-5afd-88c9-85fc0473ee61.mp3",
+          "audio_bytes": 2553982,
+          "audio_sha256": "3d52b5ee46a9e87de8a1e5931bb6c71ca8cec71fcad00ce77bdd9c464419e5a2",
+          "event_id": "the-human-shift-university-of-sheffield-reports-james-marshall-among-three-new-royal-academy-of-engineering-fellows-2026-09-24",
+          "guid": "96b535a4-e1db-5afd-88c9-85fc0473ee61",
+          "locale": "en-us",
+          "source_ids": [
+            "ef7f70feb70e9808fc97f24c33eaa8db153e1f0992e10ac0036188dea92edb5e"
+          ],
+          "source_url": "https://sheffield.ac.uk/engineering/news/three-academics-faculty-engineering-have-been-elected-royal-academy-engineering-fellows"
+        },
+        {
+          "audio": "audio/bcc8eebe-3252-501e-9055-c4a868a79e67.mp3",
+          "audio_bytes": 2565476,
+          "audio_sha256": "9574e3ee729aee80504e87521241623e97717724fa10e0afd4a6690ffd6ffbe0",
+          "event_id": "the-human-shift-university-of-edinburgh-reports-liang-zhao-awarded-engineering-research-fellowship-2026-09-09",
+          "guid": "bcc8eebe-3252-501e-9055-c4a868a79e67",
+          "locale": "en-us",
+          "source_ids": [
+            "dfd90872ee8daf15a4eaf502848ed5995577f0f1e91d9b691f82d38da2fc452f"
+          ],
+          "source_url": "https://informatics.ed.ac.uk/news/latest-news/informatics-researcher-awarded-royal-academy-of-engineering-fellowship-to-advance"
+        },
+        {
+          "audio": "audio/0ee90e0f-9443-5191-9c97-9e35948903f2.mp3",
+          "audio_bytes": 2642798,
+          "audio_sha256": "762fb3bb00fa87887fe5381fd751a64bdbe09a2a672ab5a65ec3a6073b17fc6f",
+          "event_id": "the-human-shift-cal-poly-pomona-reports-shokoufeh-mirzaei-receives-2026-ieom-distinguished-educator-award-2026-10-29",
+          "guid": "0ee90e0f-9443-5191-9c97-9e35948903f2",
+          "locale": "en-us",
+          "source_ids": [
+            "4efe5b48a5b46fb1fe3fc99a3f4696cd9aea2cf2ca67db4c183512be9cccfcda"
+          ],
+          "source_url": "https://www.cpp.edu/news/content/2026/10/cpp-engineering-professor-receives-ieom-distinguished-educator-award/index.shtml"
+        },
+        {
+          "audio": "audio/49d186c0-3204-5d87-986e-1efb598f36fd.mp3",
+          "audio_bytes": 2538727,
+          "audio_sha256": "da1fe4e64b985b8c7340b93c4f17862036e8f3e9ea7c4f682b592c55f4756720",
+          "event_id": "the-human-shift-illinois-house-adopts-resolution-congratulating-college-of-dupage-robotics-team-2026-12-02",
+          "guid": "49d186c0-3204-5d87-986e-1efb598f36fd",
+          "locale": "en-us",
+          "source_ids": [
+            "21c52df3eb09768f88defb191dc611276d62c82efa78389c6bd67cba41204280"
+          ],
+          "source_url": "https://my.ilga.gov/Legislation/BillStatus?DocNum=1117&DocTypeID=HR&GAID=18&LegId=169271&SessionID=114"
+        },
         {
           "audio": "audio/69ec8d27-8165-5fab-aa67-758716c34bfa.mp3",
           "audio_bytes": 2649277,
