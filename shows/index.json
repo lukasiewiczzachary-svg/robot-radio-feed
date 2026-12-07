@@ -6351,6 +6351,42 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/4565fc03-7019-5e01-bbd7-82fe2bf1c77f.mp3",
+          "audio_bytes": 2313865,
+          "audio_sha256": "63f594388a1b0e22bd2302017fdb401f6531931d19f1480a561e3592daae7026",
+          "event_id": "the-human-shift-carnegie-mellons-hunt-library-presents-robotics-history-exhibition-2022-02-01",
+          "guid": "4565fc03-7019-5e01-bbd7-82fe2bf1c77f",
+          "locale": "en-us",
+          "source_ids": [
+            "2a31e4d85df50a405d980009defe9c3280608462a7a1ebdbe265773520a5ebf8"
+          ],
+          "source_url": "https://hcii.cmu.edu/news/history-robotics-display-cmus-hunt-library"
+        },
+        {
+          "audio": "audio/e3220ac2-f238-59d1-9cd9-0fb69a1a5f23.mp3",
+          "audio_bytes": 2314492,
+          "audio_sha256": "b77aa386a8eab5d3aa4420b7bd1e349aa688a81822118e89beaa0827763adb2c",
+          "event_id": "the-human-shift-kent-state-honors-robotics-educator-tao-shen-for-undergraduate-mentorship-2025-04-10",
+          "guid": "e3220ac2-f238-59d1-9cd9-0fb69a1a5f23",
+          "locale": "en-us",
+          "source_ids": [
+            "520d4efda5a44aa540ff472064ac3a949e66b11020c71c214803768c2d544777"
+          ],
+          "source_url": "https://www.kent.edu/cae/news/building-confidence-through-curiosity"
+        },
+        {
+          "audio": "audio/7ca6838e-5146-54b5-bffa-4477286ca246.mp3",
+          "audio_bytes": 2327030,
+          "audio_sha256": "e7199a5eadb4ecb21e0f0ce9af02b8bce82783cd5fbf92c9fde011ff2b3a6a29",
+          "event_id": "the-human-shift-carnegie-mellon-robotics-professor-zackory-erickson-receives-nsf-career-award-2026-08-11",
+          "guid": "7ca6838e-5146-54b5-bffa-4477286ca246",
+          "locale": "en-us",
+          "source_ids": [
+            "33b88592c393cb1b29a4a2cd2e917913a80134951fc19f69d507345009d44726"
+          ],
+          "source_url": "https://www.ri.cmu.edu/erickson-earns-nsf-career-award/"
+        },
+        {
           "audio": "audio/d436bc5b-51c1-5133-beb0-15f67339ccd5.mp3",
           "audio_bytes": 2324314,
           "audio_sha256": "17573ffdc55993ef09d04dd208c2ba6f5fd12f4cf6a05a2f80f96a6e169bc0a6",

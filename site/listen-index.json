@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon’s Hunt Library Presents Robotics History Exhibition",
+    "description": "Carnegie Mellon University reported on February 1, 2022 that the Hunt Library exhibition Looking Back to Move Forward had opened in January. More than 40 robots and archival artifacts, accompanied by recollections from participants in the field, illustrate the history and preservation work of the university’s Robotics Project. The physical exhibition follows the earlier virtual archive exhibition.",
+    "date": "2026-12-07T23:00:56.659Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4565fc03-7019-5e01-bbd7-82fe2bf1c77f.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 289,
+    "guid": "4565fc03-7019-5e01-bbd7-82fe2bf1c77f"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Kent State Honors Robotics Educator Tao Shen for Undergraduate Mentorship",
+    "description": "Kent State University reported April 10, 2025 that robotics educator Tao Shen received its 2024–25 Undergraduate Research Mentoring Award. The college describes the distinction as based on student nominations and highlights his attention to students’ curiosity, academic interests and professional goals.",
+    "date": "2026-12-07T23:00:56.659Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e3220ac2-f238-59d1-9cd9-0fb69a1a5f23.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 289,
+    "guid": "e3220ac2-f238-59d1-9cd9-0fb69a1a5f23"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Carnegie Mellon Robotics Professor Zackory Erickson Receives NSF CAREER Award",
+    "description": "Carnegie Mellon University’s Robotics Institute reported August 11, 2026 that assistant professor Zackory Erickson had received a National Science Foundation Faculty Early Career Development Award. The institute highlights the program’s recognition of early-career faculty and the educational component involving university courses and a summer program for high school students.",
+    "date": "2026-12-07T23:00:56.659Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7ca6838e-5146-54b5-bffa-4477286ca246.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 291,
+    "guid": "7ca6838e-5146-54b5-bffa-4477286ca246"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "WIRobotics Reports Completed 95 Billion Won Series B Financing",
