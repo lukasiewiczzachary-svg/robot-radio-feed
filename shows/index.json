@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/9260cf67-718c-50b4-a9a9-631b6f1471b1.mp3",
+          "audio_bytes": 2330165,
+          "audio_sha256": "b5698e8ca0550a65934d5d43b328ff12d1cad0ee60a5a0edceb61199da06a9b1",
+          "event_id": "robotics-capital-ge-vernova-announces-agreement-to-acquire-robotech-automation-2026-05-21",
+          "guid": "9260cf67-718c-50b4-a9a9-631b6f1471b1",
+          "locale": "en-us",
+          "source_ids": [
+            "b8db5c26634de41fbbe6504666e9373947014b403d0793673f3de5b06bca8947"
+          ],
+          "source_url": "https://www.gevernova.com/news/press-releases/ge-vernova-to-acquire-robotech-automation"
+        },
+        {
+          "audio": "audio/ff9e0850-0776-5d7b-b31b-7eea615084ce.mp3",
+          "audio_bytes": 2378857,
+          "audio_sha256": "93f0eda246fff71dcb43f09135d45d1815b93bbf92c2fb218bf35930cf0490bf",
+          "event_id": "robotics-capital-enovis-announces-binding-offer-for-ecential-robotics-at-155-million-enterprise-value-2026-09-01",
+          "guid": "ff9e0850-0776-5d7b-b31b-7eea615084ce",
+          "locale": "en-us",
+          "source_ids": [
+            "dd204cb8904b564ac5029c458c17ce8576ccaeccee4cab33c031f3f17c7164d3"
+          ],
+          "source_url": "https://ir.enovis.com/news-releases/news-release-details/enovis-invests-innovation-binding-offer-acquire-ecential"
+        },
+        {
           "audio": "audio/2e4a232d-4b41-5992-ac1d-18fe2d581fa8.mp3",
           "audio_bytes": 2295683,
           "audio_sha256": "62555701a115e4aff46a1d68fc1cddf167eb759368a8d0e1b0b575003ae384fc",
@@ -6302,6 +6326,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/d436bc5b-51c1-5133-beb0-15f67339ccd5.mp3",
+          "audio_bytes": 2324314,
+          "audio_sha256": "17573ffdc55993ef09d04dd208c2ba6f5fd12f4cf6a05a2f80f96a6e169bc0a6",
+          "event_id": "the-human-shift-university-of-washington-announces-karen-leung-as-uw-amazon-science-hub-director-2025-07-15",
+          "guid": "d436bc5b-51c1-5133-beb0-15f67339ccd5",
+          "locale": "en-us",
+          "source_ids": [
+            "0fb2aabf3495dfe3ffe4f789d215a9f18e0b6201312407e612aa1aa39071b18d"
+          ],
+          "source_url": "https://www.engr.washington.edu/news/article/2025-07-15/karen-leung-appointed-uw-amazon-science-hub-director"
+        },
+        {
+          "audio": "audio/75dc58af-958d-502c-af0d-e3aad516bb84.mp3",
+          "audio_bytes": 2371125,
+          "audio_sha256": "30d511b8207193ce431ec1db48f5ecb74c8c5498393fbeecd540562ef16ad832",
+          "event_id": "the-human-shift-university-of-denver-gives-robotics-scholar-mohammad-mahoor-its-highest-faculty-honor-2026-10-15",
+          "guid": "75dc58af-958d-502c-af0d-e3aad516bb84",
+          "locale": "en-us",
+          "source_ids": [
+            "ecb7fc0b867f25ee9b2482f01ba5a43d626070192d9e9543dd74de66bfb78e92"
+          ],
+          "source_url": "https://ritchieschool.du.edu/news/university-denver-recognizes-outstanding-faculty-staff-2026-awards"
+        },
+        {
+          "audio": "audio/ae4d32a9-bb5a-5a8a-9d27-b34b62564c0c.mp3",
+          "audio_bytes": 2406860,
+          "audio_sha256": "5d223d7ff8dac8226de6b02569ad04ee6b63af93248b0f4dd18716a17ef8d898",
+          "event_id": "the-human-shift-northwestern-names-robotics-educator-matt-elwin-assistant-dean-2026-10-21",
+          "guid": "ae4d32a9-bb5a-5a8a-9d27-b34b62564c0c",
+          "locale": "en-us",
+          "source_ids": [
+            "52564360236444bc8500fe13c292054281f3bb7a22f39bf6129a339d234e76de"
+          ],
+          "source_url": "https://www.robotics.northwestern.edu/news-events/articles/2026/matt-elwin-asst-dean.html"
+        },
         {
           "audio": "audio/fee6cbe5-ac78-5de6-91ad-821001afeedf.mp3",
           "audio_bytes": 2429848,
