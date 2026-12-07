@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "stereotaxis-announces-convertible-note-financing-of-up-to-24-million-2026-11-10",
+    "lang": "en",
+    "title": "Stereotaxis Announces Convertible Note Financing of Up to $24 Million",
+    "description": "Stereotaxis announced November 10, 2026 definitive agreements for up to $24 million in convertible note financing, with $12 million initially closing and a further $12 million available at its option after specified conditions. The notes carry 10% annual interest and mature in three years, with a stated conversion price of $1.21 per share.",
+    "original": "2026-11-10",
+    "published": "2026-11-10",
+    "source": "https://ir.stereotaxis.com/news-releases/news-release-details/stereotaxis-announces-convertible-note-financing-24-million",
+    "paragraphs": [
+      "Stereotaxis announced November 10, 2026 definitive agreements for up to $24 million in convertible note financing, with $12 million initially closing and a further $12 million available at its option after specified conditions. The notes carry 10% annual interest and mature in three years, with a stated conversion price of $1.21 per share.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "8083d745-cb34-5f34-978c-b3c37860eb0c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8083d745-cb34-5f34-978c-b3c37860eb0c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "remedy-robotics-announces-62-million-series-b-led-by-dcvc-2026-11-16",
+    "lang": "en",
+    "title": "Remedy Robotics Announces $62 Million Series B Led by DCVC",
+    "description": "Remedy Robotics announced November 16, 2026 that it had raised $62 million in Series B funding led by DCVC. The company identifies new participants including UC Investments, Skip Capital and Hostplus, alongside returning investors. The release does not disclose individual investments or a valuation.",
+    "original": "2026-11-16",
+    "published": "2026-11-16",
+    "source": "https://www.prnewswire.com/news-releases/remedy-robotics-raises-62-million-series-b-to-bring-life-saving-cardiovascular-intervention-to-patients-everywhere-302939871.html",
+    "paragraphs": [
+      "Remedy Robotics announced November 16, 2026 that it had raised $62 million in Series B funding led by DCVC. The company identifies new participants including UC Investments, Skip Capital and Hostplus, alongside returning investors. The release does not disclose individual investments or a valuation.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "0e6a0dd7-94a3-5d32-bb32-fd7c6ee11741",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0e6a0dd7-94a3-5d32-bb32-fd7c6ee11741.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "apricity-robotics-announces-16-1-million-series-a-financing-2026-11-23",
+    "lang": "en",
+    "title": "Apricity Robotics Announces $16.1 Million Series A Financing",
+    "description": "Apricity Robotics announced a $16.1 million Series A financing on November 23, 2026, led by JumpStart Ventures. The company reports $19.1 million in cumulative funding, including earlier seed funding and National Science Foundation grants. The Series A and the cumulative funding figure are distinct financial measures.",
+    "original": "2026-11-23",
+    "published": "2026-11-23",
+    "source": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound",
+    "paragraphs": [
+      "Apricity Robotics announced a $16.1 million Series A financing on November 23, 2026, led by JumpStart Ventures. The company reports $19.1 million in cumulative funding, including earlier seed funding and National Science Foundation grants. The Series A and the cumulative funding figure are distinct financial measures.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "646c1184-4d0d-5c42-89b4-4146fd359428",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/646c1184-4d0d-5c42-89b4-4146fd359428.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "wpi-names-cagdas-onal-interim-head-of-robotics-engineering-2026-06-09",

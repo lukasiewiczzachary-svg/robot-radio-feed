@@ -3321,6 +3321,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/8083d745-cb34-5f34-978c-b3c37860eb0c.mp3",
+          "audio_bytes": 2197254,
+          "audio_sha256": "a38edb0a2e60d8ac912447d1c5975908ebd9a7fe6fd23aedf382824d66afb1a1",
+          "event_id": "robotics-capital-stereotaxis-announces-convertible-note-financing-of-up-to-24-million-2026-11-10",
+          "guid": "8083d745-cb34-5f34-978c-b3c37860eb0c",
+          "locale": "en-us",
+          "source_ids": [
+            "226f36ce2ea2e4b1fdb9b7557da4b5f5f755e0d7064887205414a39da720f331"
+          ],
+          "source_url": "https://ir.stereotaxis.com/news-releases/news-release-details/stereotaxis-announces-convertible-note-financing-24-million"
+        },
+        {
+          "audio": "audio/0e6a0dd7-94a3-5d32-bb32-fd7c6ee11741.mp3",
+          "audio_bytes": 2222958,
+          "audio_sha256": "470a92c86322078f88dc68608114f39eeaed12fb8fe71bba3024e13f5849b10f",
+          "event_id": "robotics-capital-remedy-robotics-announces-62-million-series-b-led-by-dcvc-2026-11-16",
+          "guid": "0e6a0dd7-94a3-5d32-bb32-fd7c6ee11741",
+          "locale": "en-us",
+          "source_ids": [
+            "17c5510a0f21636b802dca03b9b9a5802c4d4d05fd4d3e27e418d5b44c979515"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/remedy-robotics-raises-62-million-series-b-to-bring-life-saving-cardiovascular-intervention-to-patients-everywhere-302939871.html"
+        },
+        {
+          "audio": "audio/646c1184-4d0d-5c42-89b4-4146fd359428.mp3",
+          "audio_bytes": 2273323,
+          "audio_sha256": "dde17d6d87a041c291058e06da084ce716987a2e48ef26a51b5bc6ce36576bfb",
+          "event_id": "robotics-capital-apricity-robotics-announces-16-1-million-series-a-financing-2026-11-23",
+          "guid": "646c1184-4d0d-5c42-89b4-4146fd359428",
+          "locale": "en-us",
+          "source_ids": [
+            "bde221bcc4f3fcb1214bab2dc060f83ffb5a89f0f843714473f7df5f4e98069b"
+          ],
+          "source_url": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound"
+        },
+        {
           "audio": "audio/19d06fc7-e41d-5750-9823-ff7d5249bd51.mp3",
           "audio_bytes": 2279174,
           "audio_sha256": "5956cfd945bf91c588a5b57898afe9e70b4373f2a8349f18778884802842c4c4",
