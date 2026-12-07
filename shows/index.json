@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/7ed83d87-c45f-531a-b462-d827b2cdeda6.mp3",
+          "audio_bytes": 2469972,
+          "audio_sha256": "765a3e337e5412869e5233f2bc3d023aeb7ec04fe518d26592d20b280a84510d",
+          "event_id": "robotics-capital-black-ai-announces-seed-financing-from-incubate-fund-2026-11-25",
+          "guid": "7ed83d87-c45f-531a-b462-d827b2cdeda6",
+          "locale": "en-us",
+          "source_ids": [
+            "b77649d846143b48b7b0b2eece2ffcf9ede9215e85dcc42084c2f0a5c22d3ffc"
+          ],
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000009.000183143.html"
+        },
+        {
+          "audio": "audio/fb9c9890-cd49-5982-bbb0-62281bc28e5a.mp3",
+          "audio_bytes": 2552519,
+          "audio_sha256": "ea2249a31fd836f5403a8e701f81de906f7011eede7d3c27378a2bbed9300c0a",
+          "event_id": "robotics-capital-ff-robotics-reports-429-robots-sold-in-november-and-1-597-year-to-date-2026-12-06",
+          "guid": "fb9c9890-cd49-5982-bbb0-62281bc28e5a",
+          "locale": "en-us",
+          "source_ids": [
+            "810321480e5eebb174074a400323f4c650d5b5606f30edf8b71df045d52fdbab"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-announces-429-robots-sold-in-november-setting-another-monthly-record-and-delivers-first-ff-master-mini-and-fx-aegis-classic-edu-robots-and-educational-materials-to-a-top-california-school-district-302958705.html"
+        },
+        {
           "audio": "audio/1ad7ee05-716c-59c6-b64b-ded6a595e9fe.mp3",
           "audio_bytes": 2577806,
           "audio_sha256": "d9aafe2b24ca7def184d75dc9e95b3c236668a54dd0312793b961d4931f5fd1a",
@@ -6062,6 +6086,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/89616417-b86b-579c-b064-f9bccf23af01.mp3",
+          "audio_bytes": 2655337,
+          "audio_sha256": "e3307ef1020eb41ded8aced0294d2190afaacb55a2ffa5ddffc7bb092f5e51eb",
+          "event_id": "the-human-shift-indiana-university-announces-planned-bachelor-of-science-in-robotics-2025-11-18",
+          "guid": "89616417-b86b-579c-b064-f9bccf23af01",
+          "locale": "en-us",
+          "source_ids": [
+            "a0c61edd5ceb49dc23d06e7e40eac01ba27d40b73d8514859eb3660471139abc"
+          ],
+          "source_url": "https://news.iu.edu/luddy/live/news/48003-transformative-robotics-degree-will-give-students"
+        },
+        {
+          "audio": "audio/967921c3-361b-5b9f-a1c0-643e2487c731.mp3",
+          "audio_bytes": 2552728,
+          "audio_sha256": "2ba0e2a25c36ee19faae4e7fe8e6dbd5ded757034ed4fbe783ddd85b254a2cd7",
+          "event_id": "the-human-shift-stuttgart-names-robotics-professor-philipp-rothemund-a-founding-director-of-connaix-2026-10-09",
+          "guid": "967921c3-361b-5b9f-a1c0-643e2487c731",
+          "locale": "en-us",
+          "source_ids": [
+            "d6ecdc622b5ee0cfa14797be2fb1882bc47304ae34758ecf6a41d5c7f2bee6cc"
+          ],
+          "source_url": "https://www.uni-stuttgart.de/en/university/news/all/Philipp-Rothemund-is-Founding-Director-of-the-new-AI-research-center-connAIx/"
+        },
+        {
+          "audio": "audio/d0fa3439-2db5-5799-ad6f-d0b1497aad83.mp3",
+          "audio_bytes": 2616467,
+          "audio_sha256": "e2f6bad23e55b82a1722d492e0e2c927fc0df9c3a12dce3542e72d31a76fa6b6",
+          "event_id": "the-human-shift-education-university-of-hong-kong-reports-robotics-and-education-symposium-2026-11-04",
+          "guid": "d0fa3439-2db5-5799-ad6f-d0b1497aad83",
+          "locale": "en-us",
+          "source_ids": [
+            "e63f11ccd4fd867b4a04dbde48b9c9d670d4149ec6e9cb85504591918145b9b2"
+          ],
+          "source_url": "https://p-blog.eduhk.hk/en/campus-news/eduhk-hosts-symposium-on-embodied-ai-and-humanoid-robots-in-future-education"
+        },
         {
           "audio": "audio/c5eb5470-e491-5af2-83e0-6bb6b89a56c8.mp3",
           "audio_bytes": 2555445,
