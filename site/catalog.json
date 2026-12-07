@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "wirobotics-reports-completed-95-billion-won-series-b-financing-2026-05-15",
+    "lang": "en",
+    "title": "WIRobotics Reports Completed 95 Billion Won Series B Financing",
+    "description": "WIRobotics reported on May 15, 2026 that it had completed a 95 billion Korean won Series B financing, which it described as approximately US$68 million. The company’s headline rounded the Korean currency figure to about 100 billion won, while the release body provides the more precise figure. JB Investment led the round.",
+    "original": "2026-05-15",
+    "published": "2026-05-15",
+    "source": "https://www.eqs-news.com/news/corporate/wirobotics-sichert-sich-rund-100-milliarden-krw-68-millionen-usd-in-einer-serie-b-finanzierungsrunde/9708ef70-842a-436d-9384-d22d2fef67e4",
+    "paragraphs": [
+      "WIRobotics reported on May 15, 2026 that it had completed a 95 billion Korean won Series B financing, which it described as approximately US$68 million. The company’s headline rounded the Korean currency figure to about 100 billion won, while the release body provides the more precise figure. JB Investment led the round.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a4ab8271-2dcd-527e-af6e-ce3fcbf1199a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a4ab8271-2dcd-527e-af6e-ce3fcbf1199a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "genesis-ai-announces-500-million-series-a-at-3-5-billion-post-money-valuation-2026-11-17",
+    "lang": "en",
+    "title": "Genesis AI Announces $500 Million Series A at $3.5 Billion Post-Money Valuation",
+    "description": "Genesis AI announced a $500 million Series A financing at a $3.5 billion post-money valuation on November 17, 2026. Premji Invest, Khosla Ventures and Eclipse co-led the round, according to the company’s release. The announced financing and valuation refer to different financial measures; the company did not disclose each investor’s individual contribution.",
+    "original": "2026-11-17",
+    "published": "2026-11-17",
+    "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+    "paragraphs": [
+      "Genesis AI announced a $500 million Series A financing at a $3.5 billion post-money valuation on November 17, 2026. Premji Invest, Khosla Ventures and Eclipse co-led the round, according to the company’s release. The announced financing and valuation refer to different financial measures; the company did not disclose each investor’s individual contribution.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "08a3e210-8286-5f61-9111-de5f46751dee",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/08a3e210-8286-5f61-9111-de5f46751dee.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "university-of-washington-announces-karen-leung-as-uw-amazon-science-hub-director-2025-07-15",

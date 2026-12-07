@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/a4ab8271-2dcd-527e-af6e-ce3fcbf1199a.mp3",
+          "audio_bytes": 2256813,
+          "audio_sha256": "5f834992053354849d63b091b4a3575facabebbc7f6dc5ed6c9327674033936b",
+          "event_id": "robotics-capital-wirobotics-reports-completed-95-billion-won-series-b-financing-2026-05-15",
+          "guid": "a4ab8271-2dcd-527e-af6e-ce3fcbf1199a",
+          "locale": "en-us",
+          "source_ids": [
+            "e16c1193b3f8d8b5c6af76b86c7687523a8873f09694dc9669617077c52ddb1a"
+          ],
+          "source_url": "https://www.eqs-news.com/news/corporate/wirobotics-sichert-sich-rund-100-milliarden-krw-68-millionen-usd-in-einer-serie-b-finanzierungsrunde/9708ef70-842a-436d-9384-d22d2fef67e4"
+        },
+        {
+          "audio": "audio/08a3e210-8286-5f61-9111-de5f46751dee.mp3",
+          "audio_bytes": 2253469,
+          "audio_sha256": "502e09eb4c6509e6c8d27da8964274eb99193aaec59c6e2625368a75506f424b",
+          "event_id": "robotics-capital-genesis-ai-announces-500-million-series-a-at-3-5-billion-post-money-valuation-2026-11-17",
+          "guid": "08a3e210-8286-5f61-9111-de5f46751dee",
+          "locale": "en-us",
+          "source_ids": [
+            "6b26179e0b790f034b68251c3eb293be8560d56d1f306ed24f425b6ea3b84191"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"
+        },
+        {
           "audio": "audio/9260cf67-718c-50b4-a9a9-631b6f1471b1.mp3",
           "audio_bytes": 2330165,
           "audio_sha256": "b5698e8ca0550a65934d5d43b328ff12d1cad0ee60a5a0edceb61199da06a9b1",
