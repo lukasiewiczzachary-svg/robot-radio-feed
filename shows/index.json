@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/28f6c24f-3f0a-558c-b335-a21a289bb437.mp3",
+          "audio_bytes": 2529532,
+          "audio_sha256": "46391776d88858c5bbc423d9f1af8b58b82eb118f12b57c4925c27d4c4b55ca4",
+          "event_id": "robotics-capital-coprod-announces-6-million-pre-seed-financing-2026-11-23",
+          "guid": "28f6c24f-3f0a-558c-b335-a21a289bb437",
+          "locale": "en-us",
+          "source_ids": [
+            "3baedd4ce02e70fa49d8a97e635e068cf12e1413af6c5118caf6fb86f574fe75"
+          ],
+          "source_url": "https://coprod.co/blog/pre-seed-round"
+        },
+        {
           "audio": "audio/8d0bb1c1-5289-5b00-b74c-7b188fb363c5.mp3",
           "audio_bytes": 2355452,
           "audio_sha256": "694389d3ef19600f5acafd041c01a0943c632974e3cf1ce7b0dc22b50bab8c9a",
@@ -5942,6 +5954,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/2d2715d3-842c-5b71-82d8-991025a24a11.mp3",
+          "audio_bytes": 2730570,
+          "audio_sha256": "e8b66a28325675fcdaa98259d6db646795387c637d8e4f643be4887911ccbed6",
+          "event_id": "the-human-shift-virginia-tech-names-robotics-educator-dylan-losey-john-r-jones-iii-faculty-fellow-2026-05-11",
+          "guid": "2d2715d3-842c-5b71-82d8-991025a24a11",
+          "locale": "en-us",
+          "source_ids": [
+            "152ea912607a7bd7ef2eff91078c8068b322439469a93459e00fd1a9ea2ffd61"
+          ],
+          "source_url": "https://news.vt.edu/articles/2026/04/eng-me-dylan-losey-john-jones-fellow.html"
+        },
+        {
+          "audio": "audio/74b99a57-a4db-536c-9b87-f9aedfc7e0b4.mp3",
+          "audio_bytes": 2593897,
+          "audio_sha256": "e1291f05389ff2f06bf6ae8e8139d3a744490ae39b0d5aad68fd064c665b1621",
+          "event_id": "the-human-shift-purdue-reports-robotics-scholar-ahmed-qureshi-receives-nsf-career-award-2026-07-29",
+          "guid": "74b99a57-a4db-536c-9b87-f9aedfc7e0b4",
+          "locale": "en-us",
+          "source_ids": [
+            "d934633139069faba4dc22bbe51d70a825cb50dfb25b33bb2d285616736e7aeb"
+          ],
+          "source_url": "https://cs.purdue.edu/news/articles/2026/qureshi-earns-nsf-career-award.html"
+        },
+        {
+          "audio": "audio/52c7f38f-9ece-5b5f-8461-656305a52426.mp3",
+          "audio_bytes": 2561087,
+          "audio_sha256": "731da61a57726be9422254f7b288a1923d969f672e6f66f3288dc3f6b4bc7d40",
+          "event_id": "the-human-shift-uc-irvine-reports-roy-fox-receives-655-580-nsf-career-award-2026-09-16",
+          "guid": "52c7f38f-9ece-5b5f-8461-656305a52426",
+          "locale": "en-us",
+          "source_ids": [
+            "7dd70dbd12cd2b341d80d32d871af62dfa10e72a8ce62076a84a21fed3ec1190"
+          ],
+          "source_url": "https://ics.uci.edu/2026/09/16/roy-fox-receives-nsf-career-award/"
+        },
+        {
+          "audio": "audio/7176c44a-13da-5e19-8b6d-b613a3f0af23.mp3",
+          "audio_bytes": 2558371,
+          "audio_sha256": "22e94e471dbdf6d83cf07b6ef72ccf17b694a6ce238b1266e142172032b7631f",
+          "event_id": "the-human-shift-kaist-reports-hyun-myung-receives-woo-kwang-bang-academic-award-and-fellowship-2026-11-24",
+          "guid": "7176c44a-13da-5e19-8b6d-b613a3f0af23",
+          "locale": "en-us",
+          "source_ids": [
+            "396d824a801392f664a51f63df9ae5da233fb6deaba4e375a98d0b454ea46e4a"
+          ],
+          "source_url": "https://www.kaist.ac.kr/site/newsen/html/news/?GotoPage=1&mng_no=69850&mode=V&sval=KAIST"
+        },
         {
           "audio": "audio/f538b262-f03a-54cf-b432-47323cb7dc20.mp3",
           "audio_bytes": 2671011,
