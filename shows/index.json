@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/2e4a232d-4b41-5992-ac1d-18fe2d581fa8.mp3",
+          "audio_bytes": 2295683,
+          "audio_sha256": "62555701a115e4aff46a1d68fc1cddf167eb759368a8d0e1b0b575003ae384fc",
+          "event_id": "robotics-capital-amd-announces-completed-acquisition-of-robotec-ai-2026-12-07",
+          "guid": "2e4a232d-4b41-5992-ac1d-18fe2d581fa8",
+          "locale": "en-us",
+          "source_ids": [
+            "7f4841d18b384973441f2a180871ea8ef39f5bd8b4cb089d316a9e00597feb83"
+          ],
+          "source_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+        },
+        {
           "audio": "audio/63ca524e-5911-5db2-9bed-23716f8037a2.mp3",
           "audio_bytes": 2319716,
           "audio_sha256": "8c86183a2f20585592083496cdd0eb41a0f3feeb1aadaae326b356736e027226",
@@ -6290,6 +6302,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/fee6cbe5-ac78-5de6-91ad-821001afeedf.mp3",
+          "audio_bytes": 2429848,
+          "audio_sha256": "f5b525f896d4372ae4325d32fee78bf41efbfa7a94d7523124005b23da8b8c7b",
+          "event_id": "the-human-shift-university-of-virginia-reports-yen-ling-kuo-receives-ieee-robotics-early-career-award-2025-11-14",
+          "guid": "fee6cbe5-ac78-5de6-91ad-821001afeedf",
+          "locale": "en-us",
+          "source_ids": [
+            "25b44bdad720bbccba47be211f61c31fcc850c1b37d4964360eb8953f100912f"
+          ],
+          "source_url": "https://engineering.virginia.edu/news-events/news/more-honors-computer-scientist-wins-2025-wira-early-career-contribution-award"
+        },
+        {
+          "audio": "audio/6086baa5-cb73-5131-aafd-1fa5925cb67e.mp3",
+          "audio_bytes": 2452418,
+          "audio_sha256": "160b779e5858aace07382b437d3bee2a09a8d1ac3ddd07e8f465b4a466bd1634",
+          "event_id": "the-human-shift-virginia-honors-george-mason-robotics-scholar-xuesu-xiao-as-rising-star-2026-01-16",
+          "guid": "6086baa5-cb73-5131-aafd-1fa5925cb67e",
+          "locale": "en-us",
+          "source_ids": [
+            "d1ee6c4a5804aee7a3674e919ca172ff3a4f1cb8149d925784246fc49eff3368"
+          ],
+          "source_url": "https://marc.gmu.edu/news/2026-01/george-mason-researchers-honored-schev-outstanding-faculty-awards"
+        },
+        {
+          "audio": "audio/57bf937f-2509-5e0d-bb50-75060dd7f281.mp3",
+          "audio_bytes": 2355243,
+          "audio_sha256": "0f01a3fba61c1ef9066426eee164a2eebf8cb2266dbf93b96349d9b1a347bad3",
+          "event_id": "the-human-shift-stevens-names-robotics-professor-brendan-englot-interim-computing-dean-2026-07-29",
+          "guid": "57bf937f-2509-5e0d-bb50-75060dd7f281",
+          "locale": "en-us",
+          "source_ids": [
+            "8b87de87ff6e06404c0a8b6c50301b66d089c2e156c90ccd44aa15ae15b31102"
+          ],
+          "source_url": "https://www.stevens.edu/news/stevens-institute-of-technology-selects-brendan-englot-as-interim-dean-for-its-new-school-of-computing"
+        },
+        {
+          "audio": "audio/255fde58-8020-583c-8e55-5e550e4ad36e.mp3",
+          "audio_bytes": 2353153,
+          "audio_sha256": "d3fadbdfeb59b9d49e054e8e908680f0e17fcffe526bdbf65a91e92d99967a03",
+          "event_id": "the-human-shift-university-of-maryland-names-ryan-sochol-robotics-center-director-2026-08-25",
+          "guid": "255fde58-8020-583c-8e55-5e550e4ad36e",
+          "locale": "en-us",
+          "source_ids": [
+            "b5fc764623c45d6547aaaa78688575bad8449a087d1bf39aca27deb3007b3c33"
+          ],
+          "source_url": "https://robotics.umd.edu/news/story/sochol-named-maryland-robotics-center-director"
+        },
         {
           "audio": "audio/100bc7f7-c2d9-5b62-93de-b36b82e12165.mp3",
           "audio_bytes": 2276457,
