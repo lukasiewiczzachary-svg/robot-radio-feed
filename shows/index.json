@@ -5955,6 +5955,66 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/25db2b4e-0468-5ff4-93c3-b3ff82d47d42.mp3",
+          "audio_bytes": 2700686,
+          "audio_sha256": "c57db708f3c4861356f5dacc4e6d049f8617e1103ed77d688228ea2a202adb49",
+          "event_id": "the-human-shift-sungkyunkwan-university-reports-100-million-won-neuromeka-robotics-department-gift-2024-01-25",
+          "guid": "25db2b4e-0468-5ff4-93c3-b3ff82d47d42",
+          "locale": "en-us",
+          "source_ids": [
+            "37b3916f84cbe72694f9b208921c028d50af2ef38c007e64857de62a668fcdd4"
+          ],
+          "source_url": "https://www.skku.edu/skku/campus/skk_comm/popup_news_en.do?article.offset=0&articleLimit=10&articleNo=114999&mode=view"
+        },
+        {
+          "audio": "audio/f0feb10b-3151-5d72-bbb5-55861ff2b90c.mp3",
+          "audio_bytes": 2626916,
+          "audio_sha256": "2a602667150a67f3a954bea755464edc417b19a9b1b2ce1157ece4bfffd1a058",
+          "event_id": "the-human-shift-uccs-reports-private-philanthropic-gift-supporting-robotics-education-2026-07-08",
+          "guid": "f0feb10b-3151-5d72-bbb5-55861ff2b90c",
+          "locale": "en-us",
+          "source_ids": [
+            "333f10fe5e3ce9df4c14b4008a2204b5bae98a051eb4c6becc3f91c91c319a21"
+          ],
+          "source_url": "https://news.uccs.edu/2026/07/08/private-gift-brings-two-ami-humanoid-robots-to-uccs-expanding-access-to-robotics-and-physical-ai/"
+        },
+        {
+          "audio": "audio/cd7f3899-104d-51ec-971b-c82ada479120.mp3",
+          "audio_bytes": 2665786,
+          "audio_sha256": "2d47aaf93245b8dec4027b5344c34b46b6639c8343829d461d1ab75e9aa564a9",
+          "event_id": "the-human-shift-university-of-florida-announces-1-million-autodesk-gift-supporting-construction-robotics-education-2026-08-04",
+          "guid": "cd7f3899-104d-51ec-971b-c82ada479120",
+          "locale": "en-us",
+          "source_ids": [
+            "4b6f126efa6e445017ca86df18248530bc1fe548a91e08694562647574689796"
+          ],
+          "source_url": "https://dcp.ufl.edu/news/autodesk-and-uf-open-the-most-advanced-robotics-industrialized-construction-lab-in-the-us/"
+        },
+        {
+          "audio": "audio/afd71651-74fd-543b-9210-15d94b52d150.mp3",
+          "audio_bytes": 2567566,
+          "audio_sha256": "7b2c01a098fbbc8fe5abeb80f9bb0032e0dd41a8036089d5964a93fdd7a88019",
+          "event_id": "the-human-shift-carnegie-mellon-announces-500-million-gift-to-its-school-of-computer-science-2026-09-30",
+          "guid": "afd71651-74fd-543b-9210-15d94b52d150",
+          "locale": "en-us",
+          "source_ids": [
+            "3513aa13144128b3f3b7c7c27dd1a4d393435d0bf8caf30ef74deddcea59cfd0"
+          ],
+          "source_url": "https://www.cmu.edu/news/stories/archives/2026/september/500m-gift-will-fuel-next-era-of-computer-science-at-carnegie-mellon"
+        },
+        {
+          "audio": "audio/2fa858d7-1d5e-5441-b158-678c81c5cacf.mp3",
+          "audio_bytes": 2619602,
+          "audio_sha256": "4cf302a77e298d43f5e23ddd7bab40c68055582090b31214cdb04463bb5d4260",
+          "event_id": "the-human-shift-kaist-announces-100-million-won-robotics-education-equipment-donation-2026-11-13",
+          "guid": "2fa858d7-1d5e-5441-b158-678c81c5cacf",
+          "locale": "en-us",
+          "source_ids": [
+            "55f5d54b1ca3bb5eac1fedfb08b3aae98dc56a2340e00eed30ca40b1f7666653"
+          ],
+          "source_url": "https://www.kaist.ac.kr/site/newsen/html/news/?GotoPage=1&mng_no=69450&mode=V&sval=100"
+        },
+        {
           "audio": "audio/2d2715d3-842c-5b71-82d8-991025a24a11.mp3",
           "audio_bytes": 2730570,
           "audio_sha256": "e8b66a28325675fcdaa98259d6db646795387c637d8e4f643be4887911ccbed6",
