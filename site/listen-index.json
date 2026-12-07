@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "University of Washington Announces Robotics Master’s Degree and Graduate Certificate",
+    "description": "The University of Washington College of Engineering announced on August 28, 2026 two planned fall graduate offerings: a 38-credit Master of Science in Robotics and 16-credit Graduate Certificate in Applied Robotics. The university reported academic approval and collaboration across ten engineering units and research centers.",
+    "date": "2026-12-07T03:05:30.882Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4188ecaf-adf8-5da5-8889-e1fa01c78ee1.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 320,
+    "guid": "4188ecaf-adf8-5da5-8889-e1fa01c78ee1"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "North Dakota State Welcomes First Robotics and Automation Cohort and Andy Paulson",
+    "description": "North Dakota State University reported September 15, 2026 that its new bachelor’s Robotics and Automation program welcomed its first students in fall 2026 and Andy Paulson joined as assistant professor of practice. The department cited his more than 20 years of educational experience and earlier educator awards.",
+    "date": "2026-12-07T03:05:30.882Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/636f12e1-e605-5b26-bde4-2cbb9ef45f48.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 321,
+    "guid": "636f12e1-e605-5b26-bde4-2cbb9ef45f48"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Metropolia Reports Launch of English-Language Robotics Engineering Degree",
+    "description": "Metropolia University of Applied Sciences reported on September 22, 2026 that its English-language Bachelor of Engineering in Robotics Engineering launched in the autumn, with 28 admitted students. The university described the interdisciplinary degree and its emphasis on innovation and entrepreneurship.",
+    "date": "2026-12-07T03:05:30.882Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 322,
+    "guid": "f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "CUHK Announces Planned Bachelor of Engineering in Robotics for 2027 Admissions",
+    "description": "Information supplied by CUHK and published by JUPAS on September 23, 2026 announced a planned Bachelor of Engineering in Robotics for the 2027 admissions exercise. The degree is associated with the Department of Mechanical and Automation Engineering, listed as UGC-funded, and includes interdisciplinary education and a final-year academic project.",
+    "date": "2026-12-07T03:05:30.882Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 331,
+    "guid": "4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "CUHK Faculty of Education and AIRS Announce Academic Collaboration Agreement",
+    "description": "On November 24, 2026 the Chinese University of Hong Kong Faculty of Education reported signing a memorandum of understanding with the Shenzhen Institute of Artificial Intelligence and Robotics for Society. The institutional partnership concerns academic exchange and interdisciplinary cooperation in education, AI and robotics. The announcement did not disclose financial terms or duration.",
+    "date": "2026-12-07T03:05:30.882Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1c161d77-2eb5-5bea-ad58-a5b8ee291cdc.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 337,
+    "guid": "1c161d77-2eb5-5bea-ad58-a5b8ee291cdc"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Sabanto and Leaps by Bayer Announce Oversubscribed Series B Financing",

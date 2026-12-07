@@ -6063,6 +6063,66 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/4188ecaf-adf8-5da5-8889-e1fa01c78ee1.mp3",
+          "audio_bytes": 2557953,
+          "audio_sha256": "b90d84b91d2717ec928b569bcf79ce7f233691955576c1910fefe962ead9bbf6",
+          "event_id": "the-human-shift-university-of-washington-announces-robotics-masters-degree-and-graduate-certificate-2026-08-28",
+          "guid": "4188ecaf-adf8-5da5-8889-e1fa01c78ee1",
+          "locale": "en-us",
+          "source_ids": [
+            "4caa781aa70df279cae742e30d2fa0785eef8642c74532437d405e28bf6049e9"
+          ],
+          "source_url": "https://www.engr.washington.edu/news/article/2026-08-27/uw-engineering-launches-robotics-programs"
+        },
+        {
+          "audio": "audio/636f12e1-e605-5b26-bde4-2cbb9ef45f48.mp3",
+          "audio_bytes": 2570283,
+          "audio_sha256": "b52f44255eea43ef54bacbdc5f4cb1091e18a20b9bab0e36bd74618fe9b7aab6",
+          "event_id": "the-human-shift-north-dakota-state-welcomes-first-robotics-and-automation-cohort-and-andy-paulson-2026-09-15",
+          "guid": "636f12e1-e605-5b26-bde4-2cbb9ef45f48",
+          "locale": "en-us",
+          "source_ids": [
+            "c5096f46ae5c7f2af9e59c9993bc37758589d9ad2f88bbca64bd721a7814619d"
+          ],
+          "source_url": "https://www.ndsu.edu/industrial-manufacturing-systems-engineering/news/2026-09-15-imse-welcomes-andy-paulson-robotics"
+        },
+        {
+          "audio": "audio/f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b.mp3",
+          "audio_bytes": 2575089,
+          "audio_sha256": "b4bab085b1531a877f95701df9898958a5a59f617adcac64b96fd8abc7e37c64",
+          "event_id": "the-human-shift-metropolia-reports-launch-of-english-language-robotics-engineering-degree-2026-09-22",
+          "guid": "f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b",
+          "locale": "en-us",
+          "source_ids": [
+            "dcd0ea6357c8e8b75b25a261b5afc07e1a3db78de810d39a030a9e35e61b1872"
+          ],
+          "source_url": "https://www.metropolia.fi/en/about-us/news/future-engineers-enrol-in-metropolias-new-degree-programme-in-robotics-some-lectures-delivered-by-a-humanoid-robot"
+        },
+        {
+          "audio": "audio/4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18.mp3",
+          "audio_bytes": 2649277,
+          "audio_sha256": "aa75f20d249d722ff42a9c9b405af5d399fac91653e4a054e33120a884ba9735",
+          "event_id": "the-human-shift-cuhk-announces-planned-bachelor-of-engineering-in-robotics-for-2027-admissions-2026-09-23",
+          "guid": "4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18",
+          "locale": "en-us",
+          "source_ids": [
+            "70503c6d7831830f44a4cbb89a4793fc1749c1ff4da5b20545d1420d18981cf4"
+          ],
+          "source_url": "https://www.jupas.edu.hk/en/news/introduction-of-new-cuhk-programme-js4472/"
+        },
+        {
+          "audio": "audio/1c161d77-2eb5-5bea-ad58-a5b8ee291cdc.mp3",
+          "audio_bytes": 2692954,
+          "audio_sha256": "071c09ace56d34bd3c2a875633f9f39db6fad553dd9e642903f15cf9e943127b",
+          "event_id": "the-human-shift-cuhk-faculty-of-education-and-airs-announce-academic-collaboration-agreement-2026-11-24",
+          "guid": "1c161d77-2eb5-5bea-ad58-a5b8ee291cdc",
+          "locale": "en-us",
+          "source_ids": [
+            "845eb544e6f72eeada6448726075ad9ab009add4bc793c2db7dbde894e2e5ecc"
+          ],
+          "source_url": "https://www.fed.cuhk.edu.hk/en/news/event_detail/222/"
+        },
+        {
           "audio": "audio/d44e9701-566d-5bc7-97e8-4814da8b3e28.mp3",
           "audio_bytes": 2459523,
           "audio_sha256": "c2f9366944456fcf3f300c49bbb00c9abd7b6a8457b2716751667b921221df28",
