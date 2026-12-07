@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "medtronic-announces-approximately-700-million-cornerstone-robotics-partnership-investment-2026-09-01",
+    "lang": "en",
+    "title": "Medtronic Announces Approximately $700 Million Cornerstone Robotics Partnership Investment",
+    "description": "Medtronic announced a strategic partnership with Cornerstone Robotics on September 1, 2026 involving an approximately $700 million investment. The announced package also includes certain commercial distribution rights, so the headline amount should not be treated as a disclosed pure-equity purchase price. The release does not announce acquisition of Cornerstone Robotics.",
+    "original": "2026-09-01",
+    "published": "2026-09-01",
+    "source": "https://news.medtronic.com/2026-09-01-Medtronic-Announces-Strategic-Partnership-with-Cornerstone-Robotics-to-Further-Expand-Global-Access-to-Robotic-Assisted-Surgery",
+    "paragraphs": [
+      "Medtronic announced a strategic partnership with Cornerstone Robotics on September 1, 2026 involving an approximately $700 million investment. The announced package also includes certain commercial distribution rights, so the headline amount should not be treated as a disclosed pure-equity purchase price. The release does not announce acquisition of Cornerstone Robotics.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "bb57f95d-5dd7-5cca-a25a-03cc9772af15",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb57f95d-5dd7-5cca-a25a-03cc9772af15.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "medical-microinstruments-announces-125-million-series-d-financing-2026-10-08",
+    "lang": "en",
+    "title": "Medical Microinstruments Announces $125 Million Series D Financing",
+    "description": "Medical Microinstruments announced on October 8, 2026 that it had raised $125 million in Series D financing. Existing investor BioStar Capital led the round, which also included new investors S3 Ventures, Angelini Ventures and an undisclosed corporate investor. The announcement does not provide individual investor allocations.",
+    "original": "2026-10-08",
+    "published": "2026-10-08",
+    "source": "https://www.mmimicro.com/blog/2026/10/08/mmi-series-d-raises-125m/",
+    "paragraphs": [
+      "Medical Microinstruments announced on October 8, 2026 that it had raised $125 million in Series D financing. Existing investor BioStar Capital led the round, which also included new investors S3 Ventures, Angelini Ventures and an undisclosed corporate investor. The announcement does not provide individual investor allocations.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "cc278d31-75d6-5e47-bc31-8da8511432f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cc278d31-75d6-5e47-bc31-8da8511432f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "wentworth-announces-two-scholarship-programs-for-robotics-minded-students-2023-05-23",

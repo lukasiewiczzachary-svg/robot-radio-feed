@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/bb57f95d-5dd7-5cca-a25a-03cc9772af15.mp3",
+          "audio_bytes": 2339151,
+          "audio_sha256": "803d3f0bdfe98b0463e800fc02e374220ce0a360058ac5fe9ec80499212b9f9c",
+          "event_id": "robotics-capital-medtronic-announces-approximately-700-million-cornerstone-robotics-partnership-investment-2026-09-01",
+          "guid": "bb57f95d-5dd7-5cca-a25a-03cc9772af15",
+          "locale": "en-us",
+          "source_ids": [
+            "f823441c9c8629063d752c65c2d9fe4837295d5757a9769bf44b4f9e1a8da80a"
+          ],
+          "source_url": "https://news.medtronic.com/2026-09-01-Medtronic-Announces-Strategic-Partnership-with-Cornerstone-Robotics-to-Further-Expand-Global-Access-to-Robotic-Assisted-Surgery"
+        },
+        {
+          "audio": "audio/cc278d31-75d6-5e47-bc31-8da8511432f5.mp3",
+          "audio_bytes": 2232989,
+          "audio_sha256": "06abd624b72fca3f3e17cac63e4a1fe6be457cfd8bd050c1883abec201b44e5e",
+          "event_id": "robotics-capital-medical-microinstruments-announces-125-million-series-d-financing-2026-10-08",
+          "guid": "cc278d31-75d6-5e47-bc31-8da8511432f5",
+          "locale": "en-us",
+          "source_ids": [
+            "f588a383d4565e4648535cc2be43589bc4538dcb974d91ec6e368e536f22ba19"
+          ],
+          "source_url": "https://www.mmimicro.com/blog/2026/10/08/mmi-series-d-raises-125m/"
+        },
+        {
           "audio": "audio/a4ab8271-2dcd-527e-af6e-ce3fcbf1199a.mp3",
           "audio_bytes": 2256813,
           "audio_sha256": "5f834992053354849d63b091b4a3575facabebbc7f6dc5ed6c9327674033936b",
