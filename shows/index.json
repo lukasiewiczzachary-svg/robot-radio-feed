@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/19d06fc7-e41d-5750-9823-ff7d5249bd51.mp3",
+          "audio_bytes": 2279174,
+          "audio_sha256": "5956cfd945bf91c588a5b57898afe9e70b4373f2a8349f18778884802842c4c4",
+          "event_id": "robotics-capital-distalmotion-closes-150-million-series-g-and-names-executive-chairman-2025-11-18",
+          "guid": "19d06fc7-e41d-5750-9823-ff7d5249bd51",
+          "locale": "en-us",
+          "source_ids": [
+            "fba769bfba4abd25f41e1f433c79130409e323d5a835157c1dda1a31fcaadc2c"
+          ],
+          "source_url": "https://www.distalmotion.com/en-US/news/distalmotion_raises_150_million_to_accelerate_dexter_expansion"
+        },
+        {
+          "audio": "audio/cac4e1f1-f276-55f2-8ea3-d49e2c8af074.mp3",
+          "audio_bytes": 2332464,
+          "audio_sha256": "ced0a849bf68a423062b0f2b1e5bcefcbb5a44dbb3295575dcc102f452cea3f0",
+          "event_id": "robotics-capital-clavystbio-announces-s-20-million-financing-for-biobot-surgical-2026-06-29",
+          "guid": "cac4e1f1-f276-55f2-8ea3-d49e2c8af074",
+          "locale": "en-us",
+          "source_ids": [
+            "c69fb760450e861763d0909f645bf97ed760154c1595e2ed7ac39e34b26d4304"
+          ],
+          "source_url": "https://www.clavystbio.com/press-releases/biobot-surgical-raises-20-million-led-by-clavystbio-and-supported-by-zig-ventures"
+        },
+        {
           "audio": "audio/bb57f95d-5dd7-5cca-a25a-03cc9772af15.mp3",
           "audio_bytes": 2339151,
           "audio_sha256": "803d3f0bdfe98b0463e800fc02e374220ce0a360058ac5fe9ec80499212b9f9c",
@@ -6374,6 +6398,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/2b1ce0bf-2c59-568d-a673-6272e959533b.mp3",
+          "audio_bytes": 2441342,
+          "audio_sha256": "e32c2336b10187a8c3d94ed5b1965ed7388b73ceafa7912e64efb75507695338",
+          "event_id": "the-human-shift-wpi-names-cagdas-onal-interim-head-of-robotics-engineering-2026-06-09",
+          "guid": "2b1ce0bf-2c59-568d-a673-6272e959533b",
+          "locale": "en-us",
+          "source_ids": [
+            "87893ba2615744d832d823b8af23da0d7b11bdf54a715660fba3c5b4c0b5b113"
+          ],
+          "source_url": "https://www.wpi.edu/news/announcements/cagdas-onal-named-interim-department-head-robotics-engineering"
+        },
         {
           "audio": "audio/a3ece521-1bd8-5276-8f08-17aa4184c1d2.mp3",
           "audio_bytes": 2356078,

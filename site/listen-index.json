@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "WPI Names Cagdas Onal Interim Head of Robotics Engineering",
+    "description": "Worcester Polytechnic Institute announced June 9, 2026 that Cagdas Onal would become interim head of its Department of Robotics Engineering on July 1. He succeeds founding department head Jing Xiao and brings experience as the department’s graduate program coordinator. The appointment concerns academic leadership at a standalone robotics engineering department.",
+    "date": "2026-12-07T23:11:32.079Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2b1ce0bf-2c59-568d-a673-6272e959533b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 305,
+    "guid": "2b1ce0bf-2c59-568d-a673-6272e959533b"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Distalmotion Closes $150 Million Series G and Names Executive Chairman",
+    "description": "Distalmotion announced on November 18, 2025 that its $150 million Series G financing had closed, led by Revival Healthcare Capital with participation from existing investors. The company also named Chas McKhann as executive chairman of its board of directors. The announcement combines a completed financing with a corporate governance appointment.",
+    "date": "2026-12-07T23:11:32.079Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/19d06fc7-e41d-5750-9823-ff7d5249bd51.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 285,
+    "guid": "19d06fc7-e41d-5750-9823-ff7d5249bd51"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "ClavystBio Announces S$20 Million Financing for Biobot Surgical",
+    "description": "ClavystBio announced June 29, 2026 that medical robotics company Biobot Surgical had secured 20 million Singapore dollars in its latest financing round. ClavystBio led the financing in partnership with ZIG Ventures. The release does not specify a series designation, valuation or individual investment amounts.",
+    "date": "2026-12-07T23:11:32.079Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cac4e1f1-f276-55f2-8ea3-d49e2c8af074.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 291,
+    "guid": "cac4e1f1-f276-55f2-8ea3-d49e2c8af074"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Medtronic Announces Approximately $700 Million Cornerstone Robotics Partnership Investment",
