@@ -6279,6 +6279,54 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/415a8ae2-0792-53c7-8e60-0e56bb5bddce.mp3",
+          "audio_bytes": 2417727,
+          "audio_sha256": "a3a65ec5714184f8b0b2570c68fce207666471f8405ba71128e4e7472057da8f",
+          "event_id": "the-human-shift-rice-university-names-lydia-kavraki-to-its-highest-faculty-rank-2025-05-20",
+          "guid": "415a8ae2-0792-53c7-8e60-0e56bb5bddce",
+          "locale": "en-us",
+          "source_ids": [
+            "b3e4200b2bafaa198668e9f6475c2d099f4af0ebdd674bb00991b03b22253925"
+          ],
+          "source_url": "https://news.rice.edu/news/2025/lydia-kavraki-named-university-professor-highest-faculty-distinction-rice"
+        },
+        {
+          "audio": "audio/b6cf6df7-1f42-5d1f-b900-183cb2cbbbb8.mp3",
+          "audio_bytes": 2447612,
+          "audio_sha256": "71049d5c1a16a3763ffdef9dc2dcb091b67748debec7b722031db42e45feffc2",
+          "event_id": "the-human-shift-rutgers-reports-jingang-yi-named-ieee-fellow-2026-01-09",
+          "guid": "b6cf6df7-1f42-5d1f-b900-183cb2cbbbb8",
+          "locale": "en-us",
+          "source_ids": [
+            "3b398412ee9f5b52456d12a06b7de1326873fb80b1312158c3d63dd3414849f1"
+          ],
+          "source_url": "https://soe.rutgers.edu/news/mae-professor-jingang-yi-named-ieee-fellow"
+        },
+        {
+          "audio": "audio/e09e7519-fe33-524c-9301-e498e51a5e2c.mp3",
+          "audio_bytes": 2307386,
+          "audio_sha256": "dd41de3069d55a28851f9ed7073b6fb6206152f637a1a170159f1c1de275d36e",
+          "event_id": "the-human-shift-nyu-tandon-names-ludovic-righetti-to-glenn-y-louie-professorship-2026-04-13",
+          "guid": "e09e7519-fe33-524c-9301-e498e51a5e2c",
+          "locale": "en-us",
+          "source_ids": [
+            "ee0dfadc00120d8c5daa7893f6eb5abeb12af4aa445238bcad29d739fa15bc5a"
+          ],
+          "source_url": "https://engineering.nyu.edu/news/ludovic-righetti-named-glenn-y-louie-professor-nyu-tandon"
+        },
+        {
+          "audio": "audio/5bcd76bb-e7c5-56d0-beb0-7c8503ee04da.mp3",
+          "audio_bytes": 2273532,
+          "audio_sha256": "07e17ee56c7c85833a0458d85ecaa53d27854a78c8b1dba127bdccc90f98b21f",
+          "event_id": "the-human-shift-virginia-commonwealth-university-announces-new-undergraduate-robotics-degree-2026-05-19",
+          "guid": "5bcd76bb-e7c5-56d0-beb0-7c8503ee04da",
+          "locale": "en-us",
+          "source_ids": [
+            "a2e7e173a0136cfb8a27d0cdee35cc7792d57258b95d31922cd0ce5a4fcea470"
+          ],
+          "source_url": "https://blogs.vcu.edu/engineering/2026/05/19/new-bachelor-of-science-in-robotics-and-autonomous-systems-engineering-launches-at-vcu-college-of-engineering-in-fall-of-2026/"
+        },
+        {
           "audio": "audio/120df1fd-538b-51e5-8cce-4c67b47b700f.mp3",
           "audio_bytes": 2505708,
           "audio_sha256": "067ee8898257cc8bf8fe0cd05659b8a23f2cf8cff420f2b1271e8a8f99ff8aff",
