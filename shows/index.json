@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/a772af68-719e-5d65-9275-6a2dc66eb774.mp3",
+          "audio_bytes": 2306968,
+          "audio_sha256": "da34caca4777c58a30518a1e65b999f6781c06ab334ec56c438ccea36f4d4152",
+          "event_id": "robotics-capital-sagtec-announces-approximately-3-million-food-service-robotics-purchase-order-2026-08-18",
+          "guid": "a772af68-719e-5d65-9275-6a2dc66eb774",
+          "locale": "en-us",
+          "source_ids": [
+            "beb78e4284e72137f156e96058906879d508a8ebd1df467c3f510462b3c8aaf7"
+          ],
+          "source_url": "https://sagtecglobal.gcs-web.com/news-releases/news-release-details/sagtec-officially-launches-halo-ai-and-secures-us3-million"
+        },
+        {
+          "audio": "audio/74f88170-8db1-5b35-82b8-12d49bcfbbe5.mp3",
+          "audio_bytes": 2366318,
+          "audio_sha256": "97e66418cedac83e442d7a34df9657cfb32815ced25c27381abfbe26b6d137a6",
+          "event_id": "robotics-capital-tensor-reports-start-of-series-production-with-manufacturing-partner-vinfast-2026-12-07",
+          "guid": "74f88170-8db1-5b35-82b8-12d49bcfbbe5",
+          "locale": "en-us",
+          "source_ids": [
+            "b701b68cb2b4f9367569285c364246eecf1dd78f4e9a3d8770aac4b68afc02b4"
+          ],
+          "source_url": "https://www.tensor.auto/press/tensor-robocar-sop"
+        },
+        {
           "audio": "audio/e2c45227-5482-507a-9244-de5e83408d07.mp3",
           "audio_bytes": 2226093,
           "audio_sha256": "5d6f7afe3849d50ad621a4a0e80a2bb76c8729c47585063ebc14d8547c25c0d7",

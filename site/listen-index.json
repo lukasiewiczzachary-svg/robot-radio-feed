@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Sagtec Announces Approximately $3 Million Food-Service Robotics Purchase Order",
+    "description": "Sagtec Global announced August 18, 2026 that it had received a purchase order valued at approximately $3 million for food-service robotics from distributor SMD Tech. The order accompanies a commercial product launch. The purchase order value does not establish completed delivery or recognized revenue.",
+    "date": "2026-12-07T23:21:08.416Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a772af68-719e-5d65-9275-6a2dc66eb774.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 288,
+    "guid": "a772af68-719e-5d65-9275-6a2dc66eb774"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Tensor Reports Start of Series Production with Manufacturing Partner VinFast",
+    "description": "Tensor reported December 7, 2026 that the start of series production for its Robocar had occurred November 28 with manufacturing partner VinFast. The company identifies the milestone as following the vehicle’s public debut in August 2025. The announcement concerns a business manufacturing milestone rather than revenue or confirmed customer deliveries.",
+    "date": "2026-12-07T23:21:08.416Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74f88170-8db1-5b35-82b8-12d49bcfbbe5.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 296,
+    "guid": "74f88170-8db1-5b35-82b8-12d49bcfbbe5"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "University of the West Indies Reports Three Students Completed Robotics Education Visit to Leeds",

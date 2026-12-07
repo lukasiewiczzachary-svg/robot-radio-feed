@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "sagtec-announces-approximately-3-million-food-service-robotics-purchase-order-2026-08-18",
+    "lang": "en",
+    "title": "Sagtec Announces Approximately $3 Million Food-Service Robotics Purchase Order",
+    "description": "Sagtec Global announced August 18, 2026 that it had received a purchase order valued at approximately $3 million for food-service robotics from distributor SMD Tech. The order accompanies a commercial product launch. The purchase order value does not establish completed delivery or recognized revenue.",
+    "original": "2026-08-18",
+    "published": "2026-08-18",
+    "source": "https://sagtecglobal.gcs-web.com/news-releases/news-release-details/sagtec-officially-launches-halo-ai-and-secures-us3-million",
+    "paragraphs": [
+      "Sagtec Global announced August 18, 2026 that it had received a purchase order valued at approximately $3 million for food-service robotics from distributor SMD Tech. The order accompanies a commercial product launch. The purchase order value does not establish completed delivery or recognized revenue.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a772af68-719e-5d65-9275-6a2dc66eb774",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a772af68-719e-5d65-9275-6a2dc66eb774.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "tensor-reports-start-of-series-production-with-manufacturing-partner-vinfast-2026-12-07",
+    "lang": "en",
+    "title": "Tensor Reports Start of Series Production with Manufacturing Partner VinFast",
+    "description": "Tensor reported December 7, 2026 that the start of series production for its Robocar had occurred November 28 with manufacturing partner VinFast. The company identifies the milestone as following the vehicle’s public debut in August 2025. The announcement concerns a business manufacturing milestone rather than revenue or confirmed customer deliveries.",
+    "original": "2026-12-07",
+    "published": "2026-12-07",
+    "source": "https://www.tensor.auto/press/tensor-robocar-sop",
+    "paragraphs": [
+      "Tensor reported December 7, 2026 that the start of series production for its Robocar had occurred November 28 with manufacturing partner VinFast. The company identifies the milestone as following the vehicle’s public debut in August 2025. The announcement concerns a business manufacturing milestone rather than revenue or confirmed customer deliveries.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "74f88170-8db1-5b35-82b8-12d49bcfbbe5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74f88170-8db1-5b35-82b8-12d49bcfbbe5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "university-of-the-west-indies-reports-three-students-completed-robotics-education-visit-to-leeds-2026-10-27",
