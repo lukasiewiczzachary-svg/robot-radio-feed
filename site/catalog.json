@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "jimco-announces-participation-in-maven-robotics-100-million-series-a-2026-11-30",
+    "lang": "en",
+    "title": "JIMCO Announces Participation in Maven Robotics’ $100 Million Series A",
+    "description": "JIMCO announced November 30, 2026 that its Technology Fund is participating in Maven Robotics’ $100 million Series A financing. The investor identifies RoboStrategy as the round’s leader, alongside LocalGlobe, Vine Ventures, XTX Ventures and Shorooq. The announcement provides the aggregate round size, not the amount committed by individual investors.",
+    "original": "2026-11-30",
+    "published": "2026-11-30",
+    "source": "https://jimco.com/en/news/jimco-participates-in-maven-robotics-us-100-million-series-a-funding-round/",
+    "paragraphs": [
+      "JIMCO announced November 30, 2026 that its Technology Fund is participating in Maven Robotics’ $100 million Series A financing. The investor identifies RoboStrategy as the round’s leader, alongside LocalGlobe, Vine Ventures, XTX Ventures and Shorooq. The announcement provides the aggregate round size, not the amount committed by individual investors.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "63ca524e-5911-5db2-9bed-23716f8037a2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/63ca524e-5911-5db2-9bed-23716f8037a2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "virginia-tech-names-robotics-scholar-warren-dixon-engineering-dean-2026-04-20",
+    "lang": "en",
+    "title": "Virginia Tech Names Robotics Scholar Warren Dixon Engineering Dean",
+    "description": "Virginia Tech announced April 20, 2026 that Warren Dixon, an academic leader with a background in robotics, would become dean of its College of Engineering on July 10. He was serving as interim engineering dean at the University of Florida. The announcement describes an academic leadership transition and Dixon’s experience developing programs and partnerships.",
+    "original": "2026-04-20",
+    "published": "2026-04-20",
+    "source": "https://news.vt.edu/articles/2026/04/eng-coe-warren-dixon-named-dean-of-the-college-of-engineering.html",
+    "paragraphs": [
+      "Virginia Tech announced April 20, 2026 that Warren Dixon, an academic leader with a background in robotics, would become dean of its College of Engineering on July 10. He was serving as interim engineering dean at the University of Florida. The announcement describes an academic leadership transition and Dixon’s experience developing programs and partnerships.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "100bc7f7-c2d9-5b62-93de-b36b82e12165",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/100bc7f7-c2d9-5b62-93de-b36b82e12165.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "wisconsin-regents-approve-eau-claires-assistive-systems-and-robotics-degree-2025-04-16",
+    "lang": "en",
+    "title": "Wisconsin Regents Approve Eau Claire’s Assistive Systems and Robotics Degree",
+    "description": "The University of Wisconsin-Eau Claire announced April 16, 2025 that the University of Wisconsin Board of Regents approved its new undergraduate degree in assistive systems and robotics engineering, with a planned autumn launch. The university describes the multidisciplinary program as a component of its workforce development plan. Enrollment estimates are forecasts rather than recorded outcomes.",
+    "original": "2025-04-16",
+    "published": "2025-04-16",
+    "source": "https://www.uwec.edu/stories/regents-approve-new-assistive-systems-and-robotics-engineering-major",
+    "paragraphs": [
+      "The University of Wisconsin-Eau Claire announced April 16, 2025 that the University of Wisconsin Board of Regents approved its new undergraduate degree in assistive systems and robotics engineering, with a planned autumn launch. The university describes the multidisciplinary program as a component of its workforce development plan. Enrollment estimates are forecasts rather than recorded outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "0faf56eb-3b43-547e-9965-efdf2f5defc0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0faf56eb-3b43-547e-9965-efdf2f5defc0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "colorado-school-of-mines-robotics-professor-receives-undergraduate-mentoring-award-2026-02-19",
+    "lang": "en",
+    "title": "Colorado School of Mines Robotics Professor Receives Undergraduate Mentoring Award",
+    "description": "Colorado School of Mines reported February 19, 2026 that Tom Williams, associate professor of computer science and director of its Interactive Robotics Research Lab, was one of two recipients of the Computing Research Association’s annual undergraduate research faculty mentoring award. The distinction recognizes work supporting students’ growth as researchers and advisers’ contribution to undergraduate education.",
+    "original": "2026-02-19",
+    "published": "2026-02-19",
+    "source": "https://www.mines.edu/news/all-news/2026/tom-williams-honored-with-cra-undergraduate-research-faculty-mentoring-award.html",
+    "paragraphs": [
+      "Colorado School of Mines reported February 19, 2026 that Tom Williams, associate professor of computer science and director of its Interactive Robotics Research Lab, was one of two recipients of the Computing Research Association’s annual undergraduate research faculty mentoring award. The distinction recognizes work supporting students’ growth as researchers and advisers’ contribution to undergraduate education.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "emory-and-georgia-tech-launch-a-joint-medical-and-robotics-degree-2026-09-22",
+    "lang": "en",
+    "title": "Emory and Georgia Tech Launch a Joint Medical and Robotics Degree",
+    "description": "Emory University and Georgia Tech announced September 22, 2026 a coordinated five-year program pairing Emory’s Doctor of Medicine with Georgia Tech’s Master of Science in Robotics. The joint academic pathway builds on Georgia Tech’s earlier robotics master’s degree and coordinates admissions between the two institutions. The announcement concerns university education, not the introduction or clearance of a medical product.",
+    "original": "2026-09-22",
+    "published": "2026-09-22",
+    "source": "https://news.emory.edu/stories/2026/09/emory-school-medicine-and-georgia-tech-launch-new-mdms-dual-degree-program-robotics",
+    "paragraphs": [
+      "Emory University and Georgia Tech announced September 22, 2026 a coordinated five-year program pairing Emory’s Doctor of Medicine with Georgia Tech’s Master of Science in Robotics. The joint academic pathway builds on Georgia Tech’s earlier robotics master’s degree and coordinates admissions between the two institutions. The announcement concerns university education, not the introduction or clearance of a medical product.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a7e42e60-8a9e-576e-8d97-18a605b66413",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a7e42e60-8a9e-576e-8d97-18a605b66413.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "carnegie-mellon-celebrates-its-first-bachelor-of-science-in-robotics-graduate-2026-05-05",

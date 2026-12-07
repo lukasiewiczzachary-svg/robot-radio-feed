@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "JIMCO Announces Participation in Maven Robotics’ $100 Million Series A",
+    "description": "JIMCO announced November 30, 2026 that its Technology Fund is participating in Maven Robotics’ $100 million Series A financing. The investor identifies RoboStrategy as the round’s leader, alongside LocalGlobe, Vine Ventures, XTX Ventures and Shorooq. The announcement provides the aggregate round size, not the amount committed by individual investors.",
+    "date": "2026-12-07T22:30:24.173Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/63ca524e-5911-5db2-9bed-23716f8037a2.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 290,
+    "guid": "63ca524e-5911-5db2-9bed-23716f8037a2"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Virginia Tech Names Robotics Scholar Warren Dixon Engineering Dean",
+    "description": "Virginia Tech announced April 20, 2026 that Warren Dixon, an academic leader with a background in robotics, would become dean of its College of Engineering on July 10. He was serving as interim engineering dean at the University of Florida. The announcement describes an academic leadership transition and Dixon’s experience developing programs and partnerships.",
+    "date": "2026-12-07T22:30:24.173Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/100bc7f7-c2d9-5b62-93de-b36b82e12165.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 284,
+    "guid": "100bc7f7-c2d9-5b62-93de-b36b82e12165"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Wisconsin Regents Approve Eau Claire’s Assistive Systems and Robotics Degree",
+    "description": "The University of Wisconsin-Eau Claire announced April 16, 2025 that the University of Wisconsin Board of Regents approved its new undergraduate degree in assistive systems and robotics engineering, with a planned autumn launch. The university describes the multidisciplinary program as a component of its workforce development plan. Enrollment estimates are forecasts rather than recorded outcomes.",
+    "date": "2026-12-07T22:30:24.173Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0faf56eb-3b43-547e-9965-efdf2f5defc0.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 299,
+    "guid": "0faf56eb-3b43-547e-9965-efdf2f5defc0"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Colorado School of Mines Robotics Professor Receives Undergraduate Mentoring Award",
+    "description": "Colorado School of Mines reported February 19, 2026 that Tom Williams, associate professor of computer science and director of its Interactive Robotics Research Lab, was one of two recipients of the Computing Research Association’s annual undergraduate research faculty mentoring award. The distinction recognizes work supporting students’ growth as researchers and advisers’ contribution to undergraduate education.",
+    "date": "2026-12-07T22:30:24.173Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 300,
+    "guid": "dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Emory and Georgia Tech Launch a Joint Medical and Robotics Degree",
+    "description": "Emory University and Georgia Tech announced September 22, 2026 a coordinated five-year program pairing Emory’s Doctor of Medicine with Georgia Tech’s Master of Science in Robotics. The joint academic pathway builds on Georgia Tech’s earlier robotics master’s degree and coordinates admissions between the two institutions. The announcement concerns university education, not the introduction or clearance of a medical product.",
+    "date": "2026-12-07T22:30:24.173Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a7e42e60-8a9e-576e-8d97-18a605b66413.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 299,
+    "guid": "a7e42e60-8a9e-576e-8d97-18a605b66413"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Carnegie Mellon Celebrates Its First Bachelor of Science in Robotics Graduate",
