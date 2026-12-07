@@ -6435,6 +6435,30 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/5d3e2c75-47c6-564d-a06b-ad8cae5596c0.mp3",
+          "audio_bytes": 2444059,
+          "audio_sha256": "b4078cb6b4971062d6fcafc712a9a751fd61081aaea013fa539d68bb83955827",
+          "event_id": "the-human-shift-michigan-dearborn-reports-omrons-1-million-robotics-education-gift-and-scholarship-2022-11-30",
+          "guid": "5d3e2c75-47c6-564d-a06b-ad8cae5596c0",
+          "locale": "en-us",
+          "source_ids": [
+            "9a540ec473539d71780feefb409cb53cdf09d5f9f5592e40902ca14d9acf2e74"
+          ],
+          "source_url": "https://umdearborn.edu/news/um-dearborn-officially-cuts-ribbon-omron-robotics-and-human-factors-lab"
+        },
+        {
+          "audio": "audio/f8de4036-e30a-5730-8ac5-ef2893931123.mp3",
+          "audio_bytes": 2379484,
+          "audio_sha256": "ba6fc91d71b30be95b8ce17498c89d63300d623c55eaea9f217ed703209b5f95",
+          "event_id": "the-human-shift-berkeley-announces-five-siebel-scholars-including-robotics-focused-students-2026-09-18",
+          "guid": "f8de4036-e30a-5730-8ac5-ef2893931123",
+          "locale": "en-us",
+          "source_ids": [
+            "38ecb5178ef21b3b56d0c3cde02164adacc44502230d085fba15e3d3235d6261"
+          ],
+          "source_url": "https://engineering.berkeley.edu/news/2026/09/five-students-honored-as-siebel-scholars-2/"
+        },
+        {
           "audio": "audio/2b1ce0bf-2c59-568d-a673-6272e959533b.mp3",
           "audio_bytes": 2441342,
           "audio_sha256": "e32c2336b10187a8c3d94ed5b1965ed7388b73ceafa7912e64efb75507695338",

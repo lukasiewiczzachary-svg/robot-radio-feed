@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-dearborn-reports-omrons-1-million-robotics-education-gift-and-scholarship-2022-11-30",
+    "lang": "en",
+    "title": "Michigan-Dearborn Reports Omron’s $1 Million Robotics Education Gift and Scholarship",
+    "description": "The University of Michigan-Dearborn reported November 30, 2022 that it had formally recognized a $1 million Omron Foundation gift to support robotics education. The university also describes a separate $250,000 endowed undergraduate scholarship gift eligible for a 50% institutional match. These gifts support educational resources and student financial assistance.",
+    "original": "2022-11-30",
+    "published": "2022-11-30",
+    "source": "https://umdearborn.edu/news/um-dearborn-officially-cuts-ribbon-omron-robotics-and-human-factors-lab",
+    "paragraphs": [
+      "The University of Michigan-Dearborn reported November 30, 2022 that it had formally recognized a $1 million Omron Foundation gift to support robotics education. The university also describes a separate $250,000 endowed undergraduate scholarship gift eligible for a 50% institutional match. These gifts support educational resources and student financial assistance.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "5d3e2c75-47c6-564d-a06b-ad8cae5596c0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d3e2c75-47c6-564d-a06b-ad8cae5596c0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "berkeley-announces-five-siebel-scholars-including-robotics-focused-students-2026-09-18",
+    "lang": "en",
+    "title": "Berkeley Announces Five Siebel Scholars Including Robotics-Focused Students",
+    "description": "UC Berkeley Engineering reported September 18, 2026 that five computer science graduate students were named to the Siebel Scholars Foundation’s class of 2027, including robotics-focused students Alexander Proshkin and Hiya Shah. The foundation’s program provides $35,000 grants to selected scholars and recognizes academic achievement and leadership.",
+    "original": "2026-09-18",
+    "published": "2026-09-18",
+    "source": "https://engineering.berkeley.edu/news/2026/09/five-students-honored-as-siebel-scholars-2/",
+    "paragraphs": [
+      "UC Berkeley Engineering reported September 18, 2026 that five computer science graduate students were named to the Siebel Scholars Foundation’s class of 2027, including robotics-focused students Alexander Proshkin and Hiya Shah. The foundation’s program provides $35,000 grants to selected scholars and recognizes academic achievement and leadership.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "f8de4036-e30a-5730-8ac5-ef2893931123",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8de4036-e30a-5730-8ac5-ef2893931123.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "stereotaxis-announces-convertible-note-financing-of-up-to-24-million-2026-11-10",
