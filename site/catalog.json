@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "carnegie-mellon-celebrates-its-first-bachelor-of-science-in-robotics-graduate-2026-05-05",
+    "lang": "en",
+    "title": "Carnegie Mellon Celebrates Its First Bachelor of Science in Robotics Graduate",
+    "description": "Carnegie Mellon's Robotics Institute marked its inaugural Bachelor of Science in Robotics graduate, Beverly Da Costa, on May 5, 2026. Announced in 2023, the program was the fifth undergraduate degree in the School of Computer Science. The report places this new stage of undergraduate education within the history of Carnegie Mellon's Robotics Institute, established in 1979.",
+    "original": "2026-05-05",
+    "published": "2026-05-05",
+    "source": "https://www.ri.cmu.edu/work-hard-and-dream-harder/",
+    "paragraphs": [
+      "Carnegie Mellon's Robotics Institute marked its inaugural Bachelor of Science in Robotics graduate, Beverly Da Costa, on May 5, 2026. Announced in 2023, the program was the fifth undergraduate degree in the School of Computer Science. The report places this new stage of undergraduate education within the history of Carnegie Mellon's Robotics Institute, established in 1979.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "rice-university-names-lydia-kavraki-to-its-highest-faculty-rank-2025-05-20",
     "lang": "en",
     "title": "Rice University Names Lydia Kavraki to Its Highest Faculty Rank",

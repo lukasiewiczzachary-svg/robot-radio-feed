@@ -6279,6 +6279,18 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8.mp3",
+          "audio_bytes": 2276248,
+          "audio_sha256": "42aede32e4d7cf2bd3347813c7255c88dd16dd99be8b7044d16a9db681b504b6",
+          "event_id": "the-human-shift-carnegie-mellon-celebrates-its-first-bachelor-of-science-in-robotics-graduate-2026-05-05",
+          "guid": "3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8",
+          "locale": "en-us",
+          "source_ids": [
+            "83c74812023928ded2321399f172137b8534a5cfb9e2c574f56543ed0db3b3a2"
+          ],
+          "source_url": "https://www.ri.cmu.edu/work-hard-and-dream-harder/"
+        },
+        {
           "audio": "audio/415a8ae2-0792-53c7-8e60-0e56bb5bddce.mp3",
           "audio_bytes": 2417727,
           "audio_sha256": "a3a65ec5714184f8b0b2570c68fce207666471f8405ba71128e4e7472057da8f",
