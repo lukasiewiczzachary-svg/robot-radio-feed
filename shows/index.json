@@ -6063,6 +6063,66 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/c5eb5470-e491-5af2-83e0-6bb6b89a56c8.mp3",
+          "audio_bytes": 2555445,
+          "audio_sha256": "c497b33e74c83aa2cee0092ac9cab9e071eec3a5a1d2e678917b03ac3d2bb5b6",
+          "event_id": "the-human-shift-minnesota-state-mankato-announces-robotics-engineering-bachelors-degree-2025-06-17",
+          "guid": "c5eb5470-e491-5af2-83e0-6bb6b89a56c8",
+          "locale": "en-us",
+          "source_ids": [
+            "e26626b4548cd85062a008a4b6099ceb1d85b1514a5e18e412b148c99de99df0"
+          ],
+          "source_url": "https://mankato.mnsu.edu/about-the-university/news-and-events/minnesota-state-mankato-launches-bachelors-degree-in-robotics-engineering-masters-in-artificial-intelligence/"
+        },
+        {
+          "audio": "audio/96c23a62-ba10-5ddb-b1a7-0f06df7f3caf.mp3",
+          "audio_bytes": 2591807,
+          "audio_sha256": "b0a40b025f6c645c9896832b138c044a82a91f51742ad79cba4b3d7b5d609afa",
+          "event_id": "the-human-shift-warwick-manufacturing-group-introduces-robotics-engineering-with-artificial-intelligence-degree-2025-10-28",
+          "guid": "96c23a62-ba10-5ddb-b1a7-0f06df7f3caf",
+          "locale": "en-us",
+          "source_ids": [
+            "0b99a9ada8ea85316f4794bf705fcdf3227692f533e1203d4e1b55dcc8d5fcce"
+          ],
+          "source_url": "https://warwick.ac.uk/fac/sci/wmg/news-and-events/news/new-wmg-robotics-degree/"
+        },
+        {
+          "audio": "audio/9c26012c-ca27-542b-85c2-179b045f81a3.mp3",
+          "audio_bytes": 2577806,
+          "audio_sha256": "5500c8a56952eb5df876d4fbc8181b1cc0c5bbc54292aa94192a3c58816ed47e",
+          "event_id": "the-human-shift-carnegie-mellon-announces-online-graduate-certificate-in-foundations-of-robotic-interaction-2026-10-21",
+          "guid": "9c26012c-ca27-542b-85c2-179b045f81a3",
+          "locale": "en-us",
+          "source_ids": [
+            "8c786ab4d320a1e364c4bfd31c149dd22ffeeab8ac3a5ac8b1e1ce506b42d969"
+          ],
+          "source_url": "https://www.cmu.edu/news/stories/archives/2026/october/cmu-introduces-4-new-online-graduate-certificates-for-professionals"
+        },
+        {
+          "audio": "audio/c8b6d971-2e50-5026-9f5b-a5f06e34e353.mp3",
+          "audio_bytes": 2637783,
+          "audio_sha256": "1c7f547ebdcd60bc4f2198bef2525a89ebc8dfd550fa5cb20db6b7f3dffe4f05",
+          "event_id": "the-human-shift-university-of-hong-kong-announces-planned-four-year-robotics-engineering-degree-2026-10-21",
+          "guid": "c8b6d971-2e50-5026-9f5b-a5f06e34e353",
+          "locale": "en-us",
+          "source_ids": [
+            "948c60afd8ba08b8ef1caa75c52507119519c1d23129af0f061276c74025277c"
+          ],
+          "source_url": "https://lead.hku.hk/en/news/2026/10/iday-preview-2026/"
+        },
+        {
+          "audio": "audio/476ff4bc-779d-5c50-bb25-2eee47709a0c.mp3",
+          "audio_bytes": 2525561,
+          "audio_sha256": "8121898eb9ae68e6fcb348f80dcf38688fa6634939898b3b217cb02dd421632e",
+          "event_id": "the-human-shift-nc-state-announces-first-robotics-minor-in-the-university-of-north-carolina-system-2026-11-12",
+          "guid": "476ff4bc-779d-5c50-bb25-2eee47709a0c",
+          "locale": "en-us",
+          "source_ids": [
+            "3596ecb33ade7fe877008ce186ae39847f640e181e3d383d4ace18e201b4bd54"
+          ],
+          "source_url": "https://engr.ncsu.edu/news/2026/11/12/nc-state-college-of-engineering-launches-first-robotics-minor-in-unc-system/"
+        },
+        {
           "audio": "audio/4188ecaf-adf8-5da5-8889-e1fa01c78ee1.mp3",
           "audio_bytes": 2557953,
           "audio_sha256": "b90d84b91d2717ec928b569bcf79ce7f233691955576c1910fefe962ead9bbf6",
