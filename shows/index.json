@@ -3321,6 +3321,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/37ac0d98-6471-584b-8b0a-2beefea6141c.mp3",
+          "audio_bytes": 2484601,
+          "audio_sha256": "91e5f187a70dbd146ab45195a29351e3879ffef67d7666d8c86233de20101ba4",
+          "event_id": "robotics-capital-elbow-beach-leads-2-2-million-equity-round-for-fieldwork-robotics-2026-04-08",
+          "guid": "37ac0d98-6471-584b-8b0a-2beefea6141c",
+          "locale": "en-us",
+          "source_ids": [
+            "ccb68cf6f8d1595cecd3a52ea399e6961d65c96197aa71226a9fb2311ad3a6f9"
+          ],
+          "source_url": "https://www.elbowbeach.com/blog/ps1-45-million-follow-on-funding-in-fieldwork-robotics"
+        },
+        {
+          "audio": "audio/dc6f3215-4618-5a06-a7fa-46ceeec8428a.mp3",
+          "audio_bytes": 2542488,
+          "audio_sha256": "3f7379fc2c413ddf27f2c03d9dffbcd4cc40d03127399fc8117a0b552b659b25",
+          "event_id": "robotics-capital-dogtooth-technologies-reports-more-than-14-million-in-growth-funding-2026-07-08",
+          "guid": "dc6f3215-4618-5a06-a7fa-46ceeec8428a",
+          "locale": "en-us",
+          "source_ids": [
+            "d783af8070131981403976a170a18a7599b3037851bf703158fcee140f191d4a"
+          ],
+          "source_url": "https://dogtooth.tech/2026/07/08/embodied-ai-pioneer-dogtooth-attracts-14m-funding-to-scale-dexterous-robotic-harvesting-business/amp/"
+        },
+        {
+          "audio": "audio/2a7cf3f0-672d-5023-9fff-ee6bfccc6840.mp3",
+          "audio_bytes": 2476869,
+          "audio_sha256": "ea7c0192c591ed8cb63b05ee2aea894254ea4c591a26a99563faa25ab85f6910",
+          "event_id": "robotics-capital-hippo-harvest-closes-30-million-series-c-led-by-cox-farms-2026-07-09",
+          "guid": "2a7cf3f0-672d-5023-9fff-ee6bfccc6840",
+          "locale": "en-us",
+          "source_ids": [
+            "41b0da7e3dba2f86d79dfad6c63c4926378a032be3d8a1924a21e81c9d848813"
+          ],
+          "source_url": "https://www.coxenterprises.com/press-releases/hippo-harvest-closes-30-million-series-c-led-by-cox-farms-scaling-robotic-indoor-growing-technology-and-expanding-to-new-markets"
+        },
+        {
           "audio": "audio/04b79c20-012a-5f7b-ab2f-9e6c26cd95a4.mp3",
           "audio_bytes": 2619184,
           "audio_sha256": "a14a33a0651bf8ddefc907415c5ff1192105c424d429714d0d1e5d6c5bd07c4a",
@@ -6158,6 +6194,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/a9b2b87d-2277-5b72-8874-4bcc66ff4a48.mp3",
+          "audio_bytes": 2520127,
+          "audio_sha256": "49c8ed885872c3f8873d8de21473d93d21fee821772061d5a1949c421a551ba7",
+          "event_id": "the-human-shift-illinois-reports-holly-golecki-receives-nsf-career-award-for-robotics-education-2025-10-08",
+          "guid": "a9b2b87d-2277-5b72-8874-4bcc66ff4a48",
+          "locale": "en-us",
+          "source_ids": [
+            "def37acaa3d2b959e2ac58584e071f76f20c53d5dcb743cead59a30769bb7dd6"
+          ],
+          "source_url": "https://bioengineering.illinois.edu/news/golecki-nsf-career-award"
+        },
+        {
+          "audio": "audio/457976f9-443e-593c-82fa-a7d6d3d7944c.mp3",
+          "audio_bytes": 2546250,
+          "audio_sha256": "a76888fa16916f289a16c017e9b091c08a242ffe2669255c876a7d3c2e1d8428",
+          "event_id": "the-human-shift-tu-delfts-robotics-education-team-receives-1-2-million-dutch-education-award-2026-06-25",
+          "guid": "457976f9-443e-593c-82fa-a7d6d3d7944c",
+          "locale": "en-us",
+          "source_ids": [
+            "8791626927c3063fdeea7550f2e182fd43fa837d6b844e88c260e28402745fc9"
+          ],
+          "source_url": "https://www.tudelft.nl/en/2026/me/news/tu-delft-team-wins-dutch-education-award-with-mirte-robots"
+        },
         {
           "audio": "audio/24596f2a-c914-594e-9c28-4ca6f0bf3344.mp3",
           "audio_bytes": 2563386,
