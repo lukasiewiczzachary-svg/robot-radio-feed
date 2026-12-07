@@ -3321,6 +3321,66 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/258cddd9-635c-596d-90d5-53d5cbfc800e.mp3",
+          "audio_bytes": 2460986,
+          "audio_sha256": "207164d53cb232d5b05348d1dc5b3c8c940f40e88d39fa6d107d9404b694f4e7",
+          "event_id": "robotics-capital-dyna-robotics-announces-23-5-million-seed-financing-2025-03-25",
+          "guid": "258cddd9-635c-596d-90d5-53d5cbfc800e",
+          "locale": "en-us",
+          "source_ids": [
+            "0eae92bcf236cbb482d475b29677078f1c62344f63f13a655b18e71ab09c42ca"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/dyna-robotics-raises-23-5-million-to-commercialize-embodied-ai-with-low-cost-robots-302410263.html"
+        },
+        {
+          "audio": "audio/f891244f-c94d-56ba-9cd6-9cc4621f6e0f.mp3",
+          "audio_bytes": 2409159,
+          "audio_sha256": "d81ef4de4ae8aa7e84038170e4743e7a5c6dc78756f678cc08dbf67fb55b41dc",
+          "event_id": "robotics-capital-armstrong-robotics-reports-12-million-in-funding-to-date-2025-10-16",
+          "guid": "f891244f-c94d-56ba-9cd6-9cc4621f6e0f",
+          "locale": "en-us",
+          "source_ids": [
+            "3099038f046a99096a6d2cf1123110f36599c8d6e3c7a7f9f7bcc5da29ee6d0c"
+          ],
+          "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/armstrong-raises-12m-to-bring-general-purpose-robots-to-kitchens-1087559"
+        },
+        {
+          "audio": "audio/af95c789-c2bf-5a58-84a9-11adaf2962a0.mp3",
+          "audio_bytes": 2419817,
+          "audio_sha256": "e51ed8f98ed1c70ab209867e57f83aa3849deea83f3ac3731b99b0450c7dff93",
+          "event_id": "robotics-capital-matic-announces-60-million-in-new-home-robotics-funding-2026-01-29",
+          "guid": "af95c789-c2bf-5a58-84a9-11adaf2962a0",
+          "locale": "en-us",
+          "source_ids": [
+            "808ec3e09a24de1430e64c2b7009f0c9b61bf944ac4b9be359f18ac36adc7c6c"
+          ],
+          "source_url": "https://maticrobots.com/en-ca/blog/the-usd60-million-bet-that-what-comes-after-roomba-is-matic"
+        },
+        {
+          "audio": "audio/6f14228e-9171-54e1-99bf-c6e072f47e2c.mp3",
+          "audio_bytes": 2587837,
+          "audio_sha256": "4e228c19f85f61e37eb313909f5d10cae790ceebc5c2ec68d557964f9bc28e57",
+          "event_id": "robotics-capital-wonder-reports-650-million-series-d-at-9-billion-pre-money-valuation-2026-07-16",
+          "guid": "6f14228e-9171-54e1-99bf-c6e072f47e2c",
+          "locale": "en-us",
+          "source_ids": [
+            "7247c98c66ed50c2116b7dc7fea330eeba119a024bf61b7da3443719f779a6df"
+          ],
+          "source_url": "https://about.wonder.com/news/details/2026/Wonder-Announces-650-Million-Series-D-Round-at-a-9-Billion-Pre-Money-Valuation/default.aspx"
+        },
+        {
+          "audio": "audio/b7a27579-3ede-5c72-85d9-ced6b6415953.mp3",
+          "audio_bytes": 2597659,
+          "audio_sha256": "015fa6d0f3c3681f15639ad124332bbc3567faf0ee0896d4f41f6b30663094d8",
+          "event_id": "robotics-capital-muse-announces-1-75-billion-yen-in-retail-robotics-financing-2026-11-05",
+          "guid": "b7a27579-3ede-5c72-85d9-ced6b6415953",
+          "locale": "en-us",
+          "source_ids": [
+            "f8bba352d635760002a017aef3fe7270ce82640360e8812b2fc866ac0a436f83"
+          ],
+          "source_url": "https://www.muse-gr.com/en/post/pressrelease_20261105-1"
+        },
+        {
           "audio": "audio/28f6c24f-3f0a-558c-b335-a21a289bb437.mp3",
           "audio_bytes": 2529532,
           "audio_sha256": "46391776d88858c5bbc423d9f1af8b58b82eb118f12b57c4925c27d4c4b55ca4",
