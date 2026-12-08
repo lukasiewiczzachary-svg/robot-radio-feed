@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Capstan Medical Announces $110 Million Series C Financing",
+    "description": "Capstan Medical announced the closing of a $110 million Series C financing led by Eclipse. The issuer names existing investors Yu Galaxy and Intuitive Ventures and new investor Gideon Strategic Partners among the participants.",
+    "date": "2026-12-08T01:15:45.294Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/46cb95cf-40e1-5a67-9ffe-f5974ffd6c81.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 326,
+    "guid": "46cb95cf-40e1-5a67-9ffe-f5974ffd6c81"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Noah Medical Raises $150 Million in Series B Financing",
+    "description": "Medical robotics company Noah Medical announced $150 million in Series B funding. Its issuer release identifies SoftBank Vision Fund and Prosperity7 Ventures in leading roles, together with new and existing investment participants. The company describes the financing as oversubscribed.",
+    "date": "2026-12-08T01:15:45.294Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2a7b327a-80d9-5e60-b00d-97b91713c067.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 328,
+    "guid": "2a7b327a-80d9-5e60-b00d-97b91713c067"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Michigan Robotics Honors Elliott Rouse for Faculty Contributions",
+    "description": "Michigan Robotics recognized Elliott Rouse with its Department Faculty Award. The university highlights his contribution to establishing the department, serving on its executive committee, creating an undergraduate course and supporting public outreach.",
+    "date": "2026-12-08T01:15:45.294Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 334,
+    "guid": "a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "Oakland University Reports Launch of Mechatronics and Robotics Engineering Degree",

@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "capstan-medical-announces-110-million-series-c-financing-2024-12-11",
+    "lang": "en",
+    "title": "Capstan Medical Announces $110 Million Series C Financing",
+    "description": "Capstan Medical announced the closing of a $110 million Series C financing led by Eclipse. The issuer names existing investors Yu Galaxy and Intuitive Ventures and new investor Gideon Strategic Partners among the participants.",
+    "original": "2024-12-11",
+    "published": "2024-12-11",
+    "source": "https://capstanmedical.com/news/capstan-medical-secures-110m-to-bring-first-of-its-kind-robotics-technology-to-heart-disease-patients/",
+    "paragraphs": [
+      "Capstan Medical announced the closing of a $110 million Series C financing led by Eclipse. The issuer names existing investors Yu Galaxy and Intuitive Ventures and new investor Gideon Strategic Partners among the participants.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "46cb95cf-40e1-5a67-9ffe-f5974ffd6c81",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/46cb95cf-40e1-5a67-9ffe-f5974ffd6c81.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "noah-medical-raises-150-million-in-series-b-financing-2023-04-19",
+    "lang": "en",
+    "title": "Noah Medical Raises $150 Million in Series B Financing",
+    "description": "Medical robotics company Noah Medical announced $150 million in Series B funding. Its issuer release identifies SoftBank Vision Fund and Prosperity7 Ventures in leading roles, together with new and existing investment participants. The company describes the financing as oversubscribed.",
+    "original": "2023-04-19",
+    "published": "2023-04-19",
+    "source": "https://www.noahmed.com/press-releases/noah-medical-raises-150m-series-b-to-scale-endoluminal-robotics-solutions",
+    "paragraphs": [
+      "Medical robotics company Noah Medical announced $150 million in Series B funding. Its issuer release identifies SoftBank Vision Fund and Prosperity7 Ventures in leading roles, together with new and existing investment participants. The company describes the financing as oversubscribed.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "2a7b327a-80d9-5e60-b00d-97b91713c067",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2a7b327a-80d9-5e60-b00d-97b91713c067.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-robotics-honors-elliott-rouse-for-faculty-contributions-2023-06-19",
+    "lang": "en",
+    "title": "Michigan Robotics Honors Elliott Rouse for Faculty Contributions",
+    "description": "Michigan Robotics recognized Elliott Rouse with its Department Faculty Award. The university highlights his contribution to establishing the department, serving on its executive committee, creating an undergraduate course and supporting public outreach.",
+    "original": "2023-06-19",
+    "published": "2023-06-19",
+    "source": "https://www.robotics.umich.edu/news/2023/elliott-rouse-earns-robotics-department-faculty-award/",
+    "paragraphs": [
+      "Michigan Robotics recognized Elliott Rouse with its Department Faculty Award. The university highlights his contribution to establishing the department, serving on its executive committee, creating an undergraduate course and supporting public outreach.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "oakland-university-reports-launch-of-mechatronics-and-robotics-engineering-degree-2024-12-10",

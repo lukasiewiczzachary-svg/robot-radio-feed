@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/46cb95cf-40e1-5a67-9ffe-f5974ffd6c81.mp3",
+          "audio_bytes": 2608735,
+          "audio_sha256": "2e92b36a02b24dc60689d00ce5bbb4bb71718a1253f3b5e488a665b3cc5c33e1",
+          "event_id": "robotics-capital-capstan-medical-announces-110-million-series-c-financing-2024-12-11",
+          "guid": "46cb95cf-40e1-5a67-9ffe-f5974ffd6c81",
+          "locale": "en-us",
+          "source_ids": [
+            "dc6c9871f4ce22e3f735584c96d20e1224c1ca45b2a08922e80c0b3d1c2e1db3"
+          ],
+          "source_url": "https://capstanmedical.com/news/capstan-medical-secures-110m-to-bring-first-of-its-kind-robotics-technology-to-heart-disease-patients/"
+        },
+        {
+          "audio": "audio/2a7b327a-80d9-5e60-b00d-97b91713c067.mp3",
+          "audio_bytes": 2626707,
+          "audio_sha256": "babece54511a14aa2bddf0ac05ddb13036b54f017fa1adfdc0e899733fa9a3f2",
+          "event_id": "robotics-capital-noah-medical-raises-150-million-in-series-b-financing-2023-04-19",
+          "guid": "2a7b327a-80d9-5e60-b00d-97b91713c067",
+          "locale": "en-us",
+          "source_ids": [
+            "1390a62190a612e799073daeb66144e6293372012c4e7f17a126210523259aae"
+          ],
+          "source_url": "https://www.noahmed.com/press-releases/noah-medical-raises-150m-series-b-to-scale-endoluminal-robotics-solutions"
+        },
+        {
           "audio": "audio/3744438d-cd2d-59ae-9f20-99b2ca3f5732.mp3",
           "audio_bytes": 2493587,
           "audio_sha256": "04e50e9f8b5cffd9bb4257fa36aa1ed8f95fe759af09fe96dfbcba3e359cd0be",
@@ -6650,6 +6674,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d.mp3",
+          "audio_bytes": 2670593,
+          "audio_sha256": "1585a969df95d48e6a496440ae51e6d63a88d4f3ca2220374954182a366f183b",
+          "event_id": "the-human-shift-michigan-robotics-honors-elliott-rouse-for-faculty-contributions-2023-06-19",
+          "guid": "a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d",
+          "locale": "en-us",
+          "source_ids": [
+            "a8e129f7cb98600c3d3a2c0019bd598ed63434d01d4f082e5ebb5d29fa925a80"
+          ],
+          "source_url": "https://www.robotics.umich.edu/news/2023/elliott-rouse-earns-robotics-department-faculty-award/"
+        },
         {
           "audio": "audio/9cbca323-6ab9-576f-aad6-edb2ba621781.mp3",
           "audio_bytes": 2609780,
