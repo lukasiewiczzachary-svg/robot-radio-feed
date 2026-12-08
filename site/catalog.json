@@ -3,6 +3,111 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "princeton-recognizes-jaime-fern-ndez-fisac-with-junior-faculty-award-2025-05-16",
+    "lang": "en",
+    "title": "Princeton Recognizes Jaime Fernández Fisac With Junior Faculty Award",
+    "description": "Princeton University announced junior faculty recognition for robotics researcher Jaime Fernández Fisac. He is one of six assistant professors honored by the School of Engineering and Applied Science for teaching and research, with $50,000 in support for each recipient.",
+    "original": "2025-05-16",
+    "published": "2025-05-16",
+    "source": "https://ece.princeton.edu/news/jaime-fern%C3%A1ndez-fisac-receives-junior-faculty-award-outstanding-teaching-and-research",
+    "paragraphs": [
+      "Princeton University announced junior faculty recognition for robotics researcher Jaime Fernández Fisac. He is one of six assistant professors honored by the School of Engineering and Applied Science for teaching and research, with $50,000 in support for each recipient.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "e2e0bd06-e42d-5e40-ac06-8e143410a8b1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e2e0bd06-e42d-5e40-ac06-8e143410a8b1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "august-robotics-announces-us-30-million-series-b-equity-round-2026-05-21",
+    "lang": "en",
+    "title": "August Robotics Announces US$30 Million Series B Equity Round",
+    "description": "August Robotics announced a US$30 million Series B equity financing led by Big Pi Ventures. Existing investors Blackbird, Skip Capital, Tanarra and Future Family Office participated alongside incoming investor GS Futures. The issuer did not provide a valuation.",
+    "original": "2026-05-21",
+    "published": "2026-05-21",
+    "source": "https://www.augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+    "paragraphs": [
+      "August Robotics announced a US$30 million Series B equity financing led by Big Pi Ventures. Existing investors Blackbird, Skip Capital, Tanarra and Future Family Office participated alongside incoming investor GS Futures. The issuer did not provide a valuation.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "db354218-1afd-5c2d-9b6d-58a77d0cd74d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db354218-1afd-5c2d-9b6d-58a77d0cd74d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "foxconn-technology-investment-in-robotemi-begins-with-us-10-million-2025-08-20",
+    "lang": "en",
+    "title": "Foxconn Technology Investment in RoboTemi Begins With US$10 Million",
+    "description": "Robocore announced a strategic investment by Foxconn Technology through its subsidiary Q-Run Holdings. The initial investment is US$10 million for 6.6% of RoboTemi Global in preferred shares, with two potential further tranches of US$10 million each. The later amounts are not completed investments.",
+    "original": "2025-08-20",
+    "published": "2025-08-20",
+    "source": "https://www.hkstp.org/-/media/corpsite/assets/park-life/news-and-events/news/2025/20250820robocore/en_-robocore-funding_final.pdf?hash=198F76C7D8555A7538956CA99AC2E43F&rev=bd30c0161cae4eb48035860334f6823b#page=1",
+    "paragraphs": [
+      "Robocore announced a strategic investment by Foxconn Technology through its subsidiary Q-Run Holdings. The initial investment is US$10 million for 6.6% of RoboTemi Global in preferred shares, with two potential further tranches of US$10 million each. The later amounts are not completed investments.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "73cf9609-7022-5e27-80a9-d3e00c284915",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73cf9609-7022-5e27-80a9-d3e00c284915.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "aisprid-announces-10-million-series-a-financing-2025-01-21",
+    "lang": "en",
+    "title": "AISPRID Announces €10 Million Series A Financing",
+    "description": "Agricultural robotics company AISPRID announced a €10 million Series A fundraising round, including €6.2 million described as dilutive financing. Innovacom led the round alongside public and private investment participants, according to the company.",
+    "original": "2025-01-21",
+    "published": "2025-01-21",
+    "source": "https://aisprid.com/wp-content/uploads/2025/02/cp-levee-de-fond-2025-gb.pdf#page=1",
+    "paragraphs": [
+      "Agricultural robotics company AISPRID announced a €10 million Series A fundraising round, including €6.2 million described as dilutive financing. Innovacom led the round alongside public and private investment participants, according to the company.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "882222c8-7e22-54b6-8934-c41c38f23998",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/882222c8-7e22-54b6-8934-c41c38f23998.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "chef-robotics-reports-43-1-million-in-mixed-series-a-financing-2025-03-31",
+    "lang": "en",
+    "title": "Chef Robotics Reports $43.1 Million in Mixed Series A Financing",
+    "description": "Food robotics company Chef Robotics announced $43.1 million in Series A financing, combining equity capital and debt. Avataar Venture Partners led the equity component and Silicon Valley Bank provided the debt financing, according to the issuer.",
+    "original": "2025-03-31",
+    "published": "2025-03-31",
+    "source": "https://www.chefrobotics.ai/post/weve-raised-43-1m-to-accelerate-our-ai-enabled-robot-deployments",
+    "paragraphs": [
+      "Food robotics company Chef Robotics announced $43.1 million in Series A financing, combining equity capital and debt. Avataar Venture Partners led the equity component and Silicon Valley Bank provided the debt financing, according to the issuer.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "fa78f726-a97f-5ba3-8118-8c1af2371fe6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fa78f726-a97f-5ba3-8118-8c1af2371fe6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "toronto-engineering-students-take-robotics-studies-abroad-with-new-award-2026-10-01",
     "lang": "en",
     "title": "Toronto Engineering Students Take Robotics Studies Abroad With New Award",

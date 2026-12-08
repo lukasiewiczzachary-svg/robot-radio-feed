@@ -3321,6 +3321,54 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/db354218-1afd-5c2d-9b6d-58a77d0cd74d.mp3",
+          "audio_bytes": 2483138,
+          "audio_sha256": "54c7fe17d6fd0a6b39fb34c081a25f37a87ad42708054084a2c4e8286319410f",
+          "event_id": "robotics-capital-august-robotics-announces-us-30-million-series-b-equity-round-2026-05-21",
+          "guid": "db354218-1afd-5c2d-9b6d-58a77d0cd74d",
+          "locale": "en-us",
+          "source_ids": [
+            "78fe4e616d2dcb201b56a08c1ea450d6f41eb7e4ddad214741e4bd239a78bd99"
+          ],
+          "source_url": "https://www.augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics"
+        },
+        {
+          "audio": "audio/73cf9609-7022-5e27-80a9-d3e00c284915.mp3",
+          "audio_bytes": 2467674,
+          "audio_sha256": "783d7ffa0cf88eabcb7b6ed9e0a59f49e1d70d5e60a7e2b8c883a0b01b04d955",
+          "event_id": "robotics-capital-foxconn-technology-investment-in-robotemi-begins-with-us-10-million-2025-08-20",
+          "guid": "73cf9609-7022-5e27-80a9-d3e00c284915",
+          "locale": "en-us",
+          "source_ids": [
+            "495996d8e7ba9bb9a2c6b60cc37ad4b508e5bad054af0579324a0c3a8cb8fc02"
+          ],
+          "source_url": "https://www.hkstp.org/-/media/corpsite/assets/park-life/news-and-events/news/2025/20250820robocore/en_-robocore-funding_final.pdf?hash=198F76C7D8555A7538956CA99AC2E43F&rev=bd30c0161cae4eb48035860334f6823b#page=1"
+        },
+        {
+          "audio": "audio/882222c8-7e22-54b6-8934-c41c38f23998.mp3",
+          "audio_bytes": 2545414,
+          "audio_sha256": "29fad1825cd4418e6bf546565ff4182c6f3aba9fa4ca9739a6d9735f78006bdb",
+          "event_id": "robotics-capital-aisprid-announces-10-million-series-a-financing-2025-01-21",
+          "guid": "882222c8-7e22-54b6-8934-c41c38f23998",
+          "locale": "en-us",
+          "source_ids": [
+            "eca983a277832a63589af0209733e239bdab839d9bb7910a07371a9ed48f4498"
+          ],
+          "source_url": "https://aisprid.com/wp-content/uploads/2025/02/cp-levee-de-fond-2025-gb.pdf#page=1"
+        },
+        {
+          "audio": "audio/fa78f726-a97f-5ba3-8118-8c1af2371fe6.mp3",
+          "audio_bytes": 2483556,
+          "audio_sha256": "50d6ef3b08c47898103ae68d37044d6d1bfe9d933816941eb9ee292509526622",
+          "event_id": "robotics-capital-chef-robotics-reports-43-1-million-in-mixed-series-a-financing-2025-03-31",
+          "guid": "fa78f726-a97f-5ba3-8118-8c1af2371fe6",
+          "locale": "en-us",
+          "source_ids": [
+            "5dc7811b1301d498a4f3c52d95c63b80abb637dba64119b6ec64284bf42b654d"
+          ],
+          "source_url": "https://www.chefrobotics.ai/post/weve-raised-43-1m-to-accelerate-our-ai-enabled-robot-deployments"
+        },
+        {
           "audio": "audio/070b309c-1106-5e21-b41c-f821b87c39d3.mp3",
           "audio_bytes": 2438207,
           "audio_sha256": "0157e16619da6f55e6b1c84657888faa979efaeaef28b2390d7f1f66bd66ab94",
@@ -6518,6 +6566,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/e2e0bd06-e42d-5e40-ac06-8e143410a8b1.mp3",
+          "audio_bytes": 2552937,
+          "audio_sha256": "fffd747b51f477da09bfd805d35a57ad08ac065a66c60dae2fd5a2b2af60f6de",
+          "event_id": "the-human-shift-princeton-recognizes-jaime-fern-ndez-fisac-with-junior-faculty-award-2025-05-16",
+          "guid": "e2e0bd06-e42d-5e40-ac06-8e143410a8b1",
+          "locale": "en-us",
+          "source_ids": [
+            "d0cb37a39f8d9ce3a2b37105b66c4512f60c5c63f90c7a29ed9abf4af863e167"
+          ],
+          "source_url": "https://ece.princeton.edu/news/jaime-fern%C3%A1ndez-fisac-receives-junior-faculty-award-outstanding-teaching-and-research"
+        },
         {
           "audio": "audio/1b490545-81b2-53e4-b148-0aca2d678f96.mp3",
           "audio_bytes": 2532039,
