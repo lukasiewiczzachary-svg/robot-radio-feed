@@ -3321,6 +3321,54 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/c28c781c-0deb-5950-914e-353fa0937fb5.mp3",
+          "audio_bytes": 2622945,
+          "audio_sha256": "d1b97160ebae141a9f7a08ead3f9b4681df118d87bbfb4ae7de606e937d2bdd1",
+          "event_id": "robotics-capital-4ag-robotics-announces-c-40-million-series-b-financing-2025-07-29",
+          "guid": "c28c781c-0deb-5950-914e-353fa0937fb5",
+          "locale": "en-us",
+          "source_ids": [
+            "ba4835fc143254e7bd8228b725eee42d5347721e518385cb43a0b1d66acc0016"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/4ag-robotics-raises-40-million-series-b-to-accelerate-global-adoption-of-autonomous-mushroom-harvesting-302515608.html"
+        },
+        {
+          "audio": "audio/40a97325-c337-5555-a369-fd2e8e4f09c9.mp3",
+          "audio_bytes": 2531203,
+          "audio_sha256": "9c8cce5d01522e917fde7a060bed819e343422ef2432cd470e54fdc41eab27a8",
+          "event_id": "robotics-capital-mendaera-closes-73-million-series-b-financing-2024-09-26",
+          "guid": "40a97325-c337-5555-a369-fd2e8e4f09c9",
+          "locale": "en-us",
+          "source_ids": [
+            "1f6c667b0845a4db2cb772678ef96d51494e9aa119fe414e7f6cf0f3a686469b"
+          ],
+          "source_url": "https://www.mendaera.com/press-releases/mendaera-closes-73m-series-b-financing-to-scale-robotics-and-ai-across-mainstream-medical-procedures"
+        },
+        {
+          "audio": "audio/d777fd00-113f-5fe0-95e4-b985fb180ddc.mp3",
+          "audio_bytes": 2468927,
+          "audio_sha256": "c0d6419cfc54148402a02fde7bf49215de00d6bfbe2e06689437f727e44a4bf1",
+          "event_id": "robotics-capital-upside-robotics-raises-us-7-5-million-in-seed-funding-2026-02-12",
+          "guid": "d777fd00-113f-5fe0-95e4-b985fb180ddc",
+          "locale": "en-us",
+          "source_ids": [
+            "3a5f76ebe1ba466b7df4b334fac59643200128b1b28f9012f727cc42cf9febec"
+          ],
+          "source_url": "https://uwaterloo.ca/engineering/news/alums-startup-raises-75m-automate-crop-care"
+        },
+        {
+          "audio": "audio/78ba9b4d-326e-5bf2-ae51-845b80042f67.mp3",
+          "audio_bytes": 2493378,
+          "audio_sha256": "4921c070c72f347712bc2d50e32fc14a573292e3de563bef8732ce14993e7b1b",
+          "event_id": "robotics-capital-nature-robots-announces-4-million-seed-financing-2026-03-30",
+          "guid": "78ba9b4d-326e-5bf2-ae51-845b80042f67",
+          "locale": "en-us",
+          "source_ids": [
+            "a3ff4cbc856f1aa77c4c3b81d0d46bd65d73b7e28da3fa292f1331c36b019762"
+          ],
+          "source_url": "https://naturerobots.com/en/news/seed-invest/"
+        },
+        {
           "audio": "audio/db354218-1afd-5c2d-9b6d-58a77d0cd74d.mp3",
           "audio_bytes": 2483138,
           "audio_sha256": "54c7fe17d6fd0a6b39fb34c081a25f37a87ad42708054084a2c4e8286319410f",
@@ -6566,6 +6614,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/92333802-fa64-5497-bbc3-2a4e0766a3b1.mp3",
+          "audio_bytes": 2548340,
+          "audio_sha256": "34ca4477b1a60ddcbb3a62c896cfee8b72ba540f5d16243c966ee057dc17edfc",
+          "event_id": "the-human-shift-wpi-honors-robotics-educator-greg-lewin-for-outstanding-teaching-2024-05-06",
+          "guid": "92333802-fa64-5497-bbc3-2a4e0766a3b1",
+          "locale": "en-us",
+          "source_ids": [
+            "b60ef499f31850eea0c330207ff22ba4a8fda2573df6fe99e7f9f2add84f3086"
+          ],
+          "source_url": "https://www.wpi.edu/news/2024-annual-awards-honor-faculty-and-teaching-assistants"
+        },
         {
           "audio": "audio/e2e0bd06-e42d-5e40-ac06-8e143410a8b1.mp3",
           "audio_bytes": 2552937,
