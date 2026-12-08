@@ -1,6 +1,42 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "UChicago Announces NSF CAREER Award for Sarah Sebo",
+    "description": "University of Chicago Computer Science announced that assistant professor Sarah Sebo received a National Science Foundation CAREER grant. The university highlights her education-focused robotics work, planned teacher resources and summer robotics instruction for high school students.",
+    "date": "2026-12-08T01:09:43.228Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35290a44-0c76-52e0-ba09-ae81c06d4ee6.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 328,
+    "guid": "35290a44-0c76-52e0-ba09-ae81c06d4ee6"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Michigan Robotics Presents Its First Departmental Faculty Award to Talia Moore",
+    "description": "Michigan Robotics awarded its first Departmental Faculty Award to assistant professor Talia Moore. Its January 25 announcement highlights her interdisciplinary seminar series, teaching and contributions to the academic robotics community.",
+    "date": "2026-12-08T01:09:43.228Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d5ecf05b-3de8-5388-acf3-a5d18fce679d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 328,
+    "guid": "d5ecf05b-3de8-5388-acf3-a5d18fce679d"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Kilter Reports NOK 95 Million in Series A Financing",
+    "description": "Norwegian agricultural robotics company Kilter announced a 95 million Norwegian kroner Series A financing, co-led by Pymwymic and Nufarm. Existing shareholder SBG Invest participated alongside new investors Natural Ventures and ProAgInvest.",
+    "date": "2026-12-08T01:09:43.228Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3744438d-cd2d-59ae-9f20-99b2ca3f5732.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 312,
+    "guid": "3744438d-cd2d-59ae-9f20-99b2ca3f5732"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Saga Robotics Reports US$11.2 Million in Two Equity Closings",

@@ -3321,6 +3321,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/3744438d-cd2d-59ae-9f20-99b2ca3f5732.mp3",
+          "audio_bytes": 2493587,
+          "audio_sha256": "04e50e9f8b5cffd9bb4257fa36aa1ed8f95fe759af09fe96dfbcba3e359cd0be",
+          "event_id": "robotics-capital-kilter-reports-nok-95-million-in-series-a-financing-2024-11-22",
+          "guid": "3744438d-cd2d-59ae-9f20-99b2ca3f5732",
+          "locale": "en-us",
+          "source_ids": [
+            "b077c28350a4a0a0a612c9b95d43895799b165f51678a8d6602195cafd7454f9"
+          ],
+          "source_url": "https://www.kiltersystems.com/kilter-secures-nok-95-million-for-global-expansion-1"
+        },
+        {
           "audio": "audio/708b25b4-38aa-57e5-8254-b5cedda6c2b3.mp3",
           "audio_bytes": 2533084,
           "audio_sha256": "b988e843fffed7870c290f3d0496b861ef79535c45ec896f73fb3a758a88b4ba",
@@ -6638,6 +6650,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/35290a44-0c76-52e0-ba09-ae81c06d4ee6.mp3",
+          "audio_bytes": 2624199,
+          "audio_sha256": "06b2cb4d4d8efb20c02b76c32740b6e533549857f84a5564c3725ffd3c3e5083",
+          "event_id": "the-human-shift-uchicago-announces-nsf-career-award-for-sarah-sebo-2024-07-29",
+          "guid": "35290a44-0c76-52e0-ba09-ae81c06d4ee6",
+          "locale": "en-us",
+          "source_ids": [
+            "5f130a0927bf0873ab7b448739022407d795bd7657e9ef7e01f51a33c9b2e03b"
+          ],
+          "source_url": "https://www.computerscience.uchicago.edu/news/sarah-sebo-awarded-prestigious-career-grant-for-research-on-robot-social-skills-in-collaborative-learning/"
+        },
+        {
+          "audio": "audio/d5ecf05b-3de8-5388-acf3-a5d18fce679d.mp3",
+          "audio_bytes": 2624826,
+          "audio_sha256": "43e9dfca025b5d6924dd5476982b26ac8e40067dd1101d89225f027699e2a865",
+          "event_id": "the-human-shift-michigan-robotics-presents-its-first-departmental-faculty-award-to-talia-moore-2022-01-25",
+          "guid": "d5ecf05b-3de8-5388-acf3-a5d18fce679d",
+          "locale": "en-us",
+          "source_ids": [
+            "400bfe933661580a931b9cb141e91418ab7904f4cdb5a406916d282bfe2ca1b8"
+          ],
+          "source_url": "https://www.robotics.umich.edu/news/2022/talia-moore-earns-robotics-faculty-award/"
+        },
         {
           "audio": "audio/92333802-fa64-5497-bbc3-2a4e0766a3b1.mp3",
           "audio_bytes": 2548340,

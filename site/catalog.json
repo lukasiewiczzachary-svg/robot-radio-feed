@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "uchicago-announces-nsf-career-award-for-sarah-sebo-2024-07-29",
+    "lang": "en",
+    "title": "UChicago Announces NSF CAREER Award for Sarah Sebo",
+    "description": "University of Chicago Computer Science announced that assistant professor Sarah Sebo received a National Science Foundation CAREER grant. The university highlights her education-focused robotics work, planned teacher resources and summer robotics instruction for high school students.",
+    "original": "2024-07-29",
+    "published": "2024-07-29",
+    "source": "https://www.computerscience.uchicago.edu/news/sarah-sebo-awarded-prestigious-career-grant-for-research-on-robot-social-skills-in-collaborative-learning/",
+    "paragraphs": [
+      "University of Chicago Computer Science announced that assistant professor Sarah Sebo received a National Science Foundation CAREER grant. The university highlights her education-focused robotics work, planned teacher resources and summer robotics instruction for high school students.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "35290a44-0c76-52e0-ba09-ae81c06d4ee6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35290a44-0c76-52e0-ba09-ae81c06d4ee6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "michigan-robotics-presents-its-first-departmental-faculty-award-to-talia-moore-2022-01-25",
+    "lang": "en",
+    "title": "Michigan Robotics Presents Its First Departmental Faculty Award to Talia Moore",
+    "description": "Michigan Robotics awarded its first Departmental Faculty Award to assistant professor Talia Moore. Its January 25 announcement highlights her interdisciplinary seminar series, teaching and contributions to the academic robotics community.",
+    "original": "2022-01-25",
+    "published": "2022-01-25",
+    "source": "https://www.robotics.umich.edu/news/2022/talia-moore-earns-robotics-faculty-award/",
+    "paragraphs": [
+      "Michigan Robotics awarded its first Departmental Faculty Award to assistant professor Talia Moore. Its January 25 announcement highlights her interdisciplinary seminar series, teaching and contributions to the academic robotics community.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "d5ecf05b-3de8-5388-acf3-a5d18fce679d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d5ecf05b-3de8-5388-acf3-a5d18fce679d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "kilter-reports-nok-95-million-in-series-a-financing-2024-11-22",
+    "lang": "en",
+    "title": "Kilter Reports NOK 95 Million in Series A Financing",
+    "description": "Norwegian agricultural robotics company Kilter announced a 95 million Norwegian kroner Series A financing, co-led by Pymwymic and Nufarm. Existing shareholder SBG Invest participated alongside new investors Natural Ventures and ProAgInvest.",
+    "original": "2024-11-22",
+    "published": "2024-11-22",
+    "source": "https://www.kiltersystems.com/kilter-secures-nok-95-million-for-global-expansion-1",
+    "paragraphs": [
+      "Norwegian agricultural robotics company Kilter announced a 95 million Norwegian kroner Series A financing, co-led by Pymwymic and Nufarm. Existing shareholder SBG Invest participated alongside new investors Natural Ventures and ProAgInvest.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "3744438d-cd2d-59ae-9f20-99b2ca3f5732",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3744438d-cd2d-59ae-9f20-99b2ca3f5732.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "saga-robotics-reports-us-11-2-million-in-two-equity-closings-2025-08-14",
