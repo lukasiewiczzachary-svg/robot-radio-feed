@@ -6651,6 +6651,30 @@
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
         {
+          "audio": "audio/9cbca323-6ab9-576f-aad6-edb2ba621781.mp3",
+          "audio_bytes": 2609780,
+          "audio_sha256": "0752acca86cde55fe875660dfc23952030eb660750997ca13d16dc23104f789b",
+          "event_id": "the-human-shift-oakland-university-reports-launch-of-mechatronics-and-robotics-engineering-degree-2024-12-10",
+          "guid": "9cbca323-6ab9-576f-aad6-edb2ba621781",
+          "locale": "en-us",
+          "source_ids": [
+            "ce8e6ea203188a4d01d88d09582aa719117d03a5a4c1dbd4730aeff4db49bba5"
+          ],
+          "source_url": "https://www.oakland.edu/thisisou/secs/2024/oakland-university-launches-new-bachelors-degree-in-mechatronics-and-robotics-engineering/"
+        },
+        {
+          "audio": "audio/5e1abe1f-d0e5-5fe8-b985-b74d3e885284.mp3",
+          "audio_bytes": 2594524,
+          "audio_sha256": "b117350b1567c5437cab9ff9d206d655ce88f9c07792fb63ab1127040ad6fa13",
+          "event_id": "the-human-shift-carnegie-mellon-launches-undergraduate-robotics-degree-2023-09-12",
+          "guid": "5e1abe1f-d0e5-5fe8-b985-b74d3e885284",
+          "locale": "en-us",
+          "source_ids": [
+            "e7a2568326276f8e1a8f1f97b4b7c610e5bf151e374d5882ab1c1794dee2fc5b"
+          ],
+          "source_url": "https://www.cmu.edu/news/stories/archives/2023/september/carnegie-mellon-university-launches-bachelor-of-science-in-robotics"
+        },
+        {
           "audio": "audio/35290a44-0c76-52e0-ba09-ae81c06d4ee6.mp3",
           "audio_bytes": 2624199,
           "audio_sha256": "06b2cb4d4d8efb20c02b76c32740b6e533549857f84a5564c3725ffd3c3e5083",
