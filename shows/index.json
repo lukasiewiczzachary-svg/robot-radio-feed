@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/708b25b4-38aa-57e5-8254-b5cedda6c2b3.mp3",
+          "audio_bytes": 2533084,
+          "audio_sha256": "b988e843fffed7870c290f3d0496b861ef79535c45ec896f73fb3a758a88b4ba",
+          "event_id": "robotics-capital-saga-robotics-reports-us-11-2-million-in-two-equity-closings-2025-08-14",
+          "guid": "708b25b4-38aa-57e5-8254-b5cedda6c2b3",
+          "locale": "en-us",
+          "source_ids": [
+            "cea8a80d4959b9ad37758d8f89b7bd63faf9c19516e5c6a8378d8bd574c73b15"
+          ],
+          "source_url": "https://www.sagarobotics.com/post/saga-robotics-secures-usd-11-2-million-as-thorvald-enters-commercial-breakout-phase"
+        },
+        {
+          "audio": "audio/c375ebc0-bd45-53e2-8085-c922a4e4fa23.mp3",
+          "audio_bytes": 2448029,
+          "audio_sha256": "df30acbdfec5663da541d7a084fd939df3c4ee9fa95dfc6bb62947be605208fd",
+          "event_id": "robotics-capital-plusai-announces-commercial-licensing-agreement-with-t2-2026-12-02",
+          "guid": "c375ebc0-bd45-53e2-8085-c922a4e4fa23",
+          "locale": "en-us",
+          "source_ids": [
+            "7618ca21003c72afc14f5002cd74b85cd5fa3d8e293e3c9203ec8d8f3eb9f8ff"
+          ],
+          "source_url": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan"
+        },
+        {
           "audio": "audio/c28c781c-0deb-5950-914e-353fa0937fb5.mp3",
           "audio_bytes": 2622945,
           "audio_sha256": "d1b97160ebae141a9f7a08ead3f9b4681df118d87bbfb4ae7de606e937d2bdd1",

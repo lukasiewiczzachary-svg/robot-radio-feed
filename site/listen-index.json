@@ -1,6 +1,30 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Saga Robotics Reports US$11.2 Million in Two Equity Closings",
+    "description": "Saga Robotics announced US$11.2 million in equity financing across two closed tranches. Its August 14 announcement states that the first closing occurred June 23 and the second July 8. The issuer also identified new and returning investment participants and board changes.",
+    "date": "2026-12-08T01:07:29.653Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/708b25b4-38aa-57e5-8254-b5cedda6c2b3.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 317,
+    "guid": "708b25b4-38aa-57e5-8254-b5cedda6c2b3"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "PlusAI Announces Commercial Licensing Agreement With T2",
+    "description": "PlusAI announced a commercial licensing agreement with Japanese trucking technology company T2. The issuer describes the agreement as an expansion of the existing business relationship. Financial terms were not disclosed. Original announcement December 2, recovered through a December 7 news alert.",
+    "date": "2026-12-08T01:07:29.653Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c375ebc0-bd45-53e2-8085-c922a4e4fa23.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 306,
+    "guid": "c375ebc0-bd45-53e2-8085-c922a4e4fa23"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "WPI Honors Robotics Educator Greg Lewin for Outstanding Teaching",

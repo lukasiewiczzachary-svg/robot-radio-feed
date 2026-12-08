@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "saga-robotics-reports-us-11-2-million-in-two-equity-closings-2025-08-14",
+    "lang": "en",
+    "title": "Saga Robotics Reports US$11.2 Million in Two Equity Closings",
+    "description": "Saga Robotics announced US$11.2 million in equity financing across two closed tranches. Its August 14 announcement states that the first closing occurred June 23 and the second July 8. The issuer also identified new and returning investment participants and board changes.",
+    "original": "2025-08-14",
+    "published": "2025-08-14",
+    "source": "https://www.sagarobotics.com/post/saga-robotics-secures-usd-11-2-million-as-thorvald-enters-commercial-breakout-phase",
+    "paragraphs": [
+      "Saga Robotics announced US$11.2 million in equity financing across two closed tranches. Its August 14 announcement states that the first closing occurred June 23 and the second July 8. The issuer also identified new and returning investment participants and board changes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "708b25b4-38aa-57e5-8254-b5cedda6c2b3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/708b25b4-38aa-57e5-8254-b5cedda6c2b3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "plusai-announces-commercial-licensing-agreement-with-t2-2026-12-02",
+    "lang": "en",
+    "title": "PlusAI Announces Commercial Licensing Agreement With T2",
+    "description": "PlusAI announced a commercial licensing agreement with Japanese trucking technology company T2. The issuer describes the agreement as an expansion of the existing business relationship. Financial terms were not disclosed. Original announcement December 2, recovered through a December 7 news alert.",
+    "original": "2026-12-02",
+    "published": "2026-12-02",
+    "source": "https://www.plus.ai/news-and-insights/2026-12-02-plusai-t2-level-4-autonomous-trucks-japan",
+    "paragraphs": [
+      "PlusAI announced a commercial licensing agreement with Japanese trucking technology company T2. The issuer describes the agreement as an expansion of the existing business relationship. Financial terms were not disclosed. Original announcement December 2, recovered through a December 7 news alert.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "c375ebc0-bd45-53e2-8085-c922a4e4fa23",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c375ebc0-bd45-53e2-8085-c922a4e4fa23.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "wpi-honors-robotics-educator-greg-lewin-for-outstanding-teaching-2024-05-06",
