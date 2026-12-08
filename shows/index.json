@@ -3321,6 +3321,30 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/070b309c-1106-5e21-b41c-f821b87c39d3.mp3",
+          "audio_bytes": 2438207,
+          "audio_sha256": "0157e16619da6f55e6b1c84657888faa979efaeaef28b2390d7f1f66bd66ab94",
+          "event_id": "robotics-capital-appetronix-reports-6-million-in-new-seed-plus-financing-2025-11-06",
+          "guid": "070b309c-1106-5e21-b41c-f821b87c39d3",
+          "locale": "en-us",
+          "source_ids": [
+            "381219817e72237d93f54511ca5ccc8b1f4d1e30d4124a3c22ef441adafa085d"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/appetronix-closes-10m-in-total-seed-funding-to-scale-robotic-kitchens-across-non-commercial-foodservice-markets-led-by-alleycorp-and-the-grote-family-fueling-fast-expansion-of-automated-food-concepts-302606925.html"
+        },
+        {
+          "audio": "audio/2a23808b-4644-50b7-8bc9-22a6f53a7d6e.mp3",
+          "audio_bytes": 2462658,
+          "audio_sha256": "93c896c92937788744581632b24c1f742ad3cf5ffb70d48b425d40028d3bbca0",
+          "event_id": "robotics-capital-rolo-robotics-raises-us-3-45-million-in-seed-financing-2025-10-31",
+          "guid": "2a23808b-4644-50b7-8bc9-22a6f53a7d6e",
+          "locale": "en-us",
+          "source_ids": [
+            "639d139bed7180ecd84aaa400e2284f24f0580381a2daeffd884d71dc6895350"
+          ],
+          "source_url": "https://www.prnewswire.com/apac/news-releases/rolo-robotics-raises-us3-45-million-in-oversubscribed-seed-round-to-scale-autonomous-micro-kitchens-302599686.html"
+        },
+        {
           "audio": "audio/a772af68-719e-5d65-9275-6a2dc66eb774.mp3",
           "audio_bytes": 2306968,
           "audio_sha256": "da34caca4777c58a30518a1e65b999f6781c06ab334ec56c438ccea36f4d4152",
@@ -6494,6 +6518,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/1b490545-81b2-53e4-b148-0aca2d678f96.mp3",
+          "audio_bytes": 2532039,
+          "audio_sha256": "bd6d11158a6286b058c97dc0f5e725e7ee68406b44f8eda1cac2ee8597b99269",
+          "event_id": "the-human-shift-toronto-engineering-students-take-robotics-studies-abroad-with-new-award-2026-10-01",
+          "guid": "1b490545-81b2-53e4-b148-0aca2d678f96",
+          "locale": "en-us",
+          "source_ids": [
+            "7f1c1898e4df85e49e8361ae0adbfa26985503cfca6f336b228b0bd38fba40e1"
+          ],
+          "source_url": "https://news.engineering.utoronto.ca/its-a-life-changing-experience-u-of-t-engineering-students-conduct-robotics-research-abroad-with-support-from-new-award/"
+        },
+        {
+          "audio": "audio/b02a4abf-80c5-5c30-8c52-dc80d465de76.mp3",
+          "audio_bytes": 2577806,
+          "audio_sha256": "73fdee30dae2ba8432612363b06e3445b0b2de7bb5b4988104c275258974299f",
+          "event_id": "the-human-shift-roberto-calandra-receives-ieee-early-academic-career-award-2024-05-17",
+          "guid": "b02a4abf-80c5-5c30-8c52-dc80d465de76",
+          "locale": "en-us",
+          "source_ids": [
+            "0147dedf132ee3a4686223486f13335d19c19e2aa9e8a12cbcdd28f71d1b9666"
+          ],
+          "source_url": "https://tu-dresden.de/tu-dresden/newsportal/news/tud-forscher-prof-roberto-calandra-in-yokohama-mit-dem-ieee-early-academic-career-award-in-robotik-und-automation-ausgezeichnet?set_language=en"
+        },
+        {
+          "audio": "audio/405cd427-8968-5fc7-8a3e-5c7a2010031c.mp3",
+          "audio_bytes": 2487318,
+          "audio_sha256": "945e694b67bdbd833e6626499138718e1f1e4d1f259ad92be77edef6b31d53b1",
+          "event_id": "the-human-shift-jos-del-r-mill-n-appointed-director-of-texas-robotics-2026-01-14",
+          "guid": "405cd427-8968-5fc7-8a3e-5c7a2010031c",
+          "locale": "en-us",
+          "source_ids": [
+            "89e8596c556a21b8c077c554e768ce78a8d153aa08b39fee139956914e4cb0fb"
+          ],
+          "source_url": "https://sites.utexas.edu/jdrmillan/2026/01/14/prof-jose-del-r-millan-appointed-as-the-new-director-of-texas-robotics/"
+        },
         {
           "audio": "audio/276e632e-7725-5841-99ec-4964f478040b.mp3",
           "audio_bytes": 2413548,
