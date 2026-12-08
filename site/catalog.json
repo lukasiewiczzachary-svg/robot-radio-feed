@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "university-of-utah-announces-new-robotics-degrees-and-certificates-2024-08-21",
+    "lang": "en",
+    "title": "University of Utah Announces New Robotics Degrees and Certificates",
+    "description": "The University of Utah announced new robotics academic offerings for fall 2024, including master’s and doctoral degrees, a graduate certificate, and undergraduate minor and certificate options. The university describes the new programs as interdisciplinary.",
+    "original": "2024-08-21",
+    "published": "2024-08-21",
+    "source": "https://www.mech.utah.edu/the-first-robotics-degree-program-in-the-intermountain-west/",
+    "paragraphs": [
+      "The University of Utah announced new robotics academic offerings for fall 2024, including master’s and doctoral degrees, a graduate certificate, and undergraduate minor and certificate options. The university describes the new programs as interdisciplinary.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "074d711d-56d0-56ef-b024-18920ac5cb68",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/074d711d-56d0-56ef-b024-18920ac5cb68.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "medical-microinstruments-announces-110-million-series-c-financing-2024-02-21",
+    "lang": "en",
+    "title": "Medical Microinstruments Announces $110 Million Series C Financing",
+    "description": "Medical Microinstruments announced a $110 million Series C financing led by Fidelity Management & Research Company. The issuer reports that its existing investors also participated and cumulative funding exceeds $200 million.",
+    "original": "2024-02-21",
+    "published": "2024-02-21",
+    "source": "https://www.mmimicro.com/blog/2024/02/21/mmi-raises-110-million-series-c/",
+    "paragraphs": [
+      "Medical Microinstruments announced a $110 million Series C financing led by Fidelity Management & Research Company. The issuer reports that its existing investors also participated and cumulative funding exceeds $200 million.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a200aa04-107a-5f31-826b-d22cfa491608",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a200aa04-107a-5f31-826b-d22cfa491608.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "neocis-reports-20-million-in-additional-funding-2024-01-10",
+    "lang": "en",
+    "title": "Neocis Reports $20 Million in Additional Funding",
+    "description": "Dental robotics company Neocis announced $20 million in additional funding, which its January 10 release says was secured in 2023. The participants include Mirae Asset-affiliated investment firms and NVIDIA’s venture capital arm, NVentures.",
+    "original": "2024-01-10",
+    "published": "2024-01-10",
+    "source": "https://www.neocis.com/news/dental-robotics-leader-neocis-secures-20m-in-funding/",
+    "paragraphs": [
+      "Dental robotics company Neocis announced $20 million in additional funding, which its January 10 release says was secured in 2023. The participants include Mirae Asset-affiliated investment firms and NVIDIA’s venture capital arm, NVentures.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "85bb4e39-8886-5d88-9e90-b27839cba144",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/85bb4e39-8886-5d88-9e90-b27839cba144.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "simbe-robotics-announces-28-million-series-b-equity-financing-2023-07-13",
+    "lang": "en",
+    "title": "Simbe Robotics Announces $28 Million Series B Equity Financing",
+    "description": "Simbe Robotics announced a $28 million Series B equity financing led by Eclipse. The retail robotics company reports that the round brings cumulative funding to $54 million, following an earlier Series A in 2019.",
+    "original": "2023-07-13",
+    "published": "2023-07-13",
+    "source": "https://www.simberobotics.com/about/newsroom/simbe-raises-usd28m-series-b-led-by-eclipse-to-continue-transforming-retail-operations-through-ai-and-automation",
+    "paragraphs": [
+      "Simbe Robotics announced a $28 million Series B equity financing led by Eclipse. The retail robotics company reports that the round brings cumulative funding to $54 million, following an earlier Series A in 2019.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a1b87e22-fac2-5afa-bad5-1964a40aac7d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1b87e22-fac2-5afa-bad5-1964a40aac7d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "capstan-medical-announces-110-million-series-c-financing-2024-12-11",

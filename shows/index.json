@@ -3321,6 +3321,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/a200aa04-107a-5f31-826b-d22cfa491608.mp3",
+          "audio_bytes": 2544578,
+          "audio_sha256": "2c4bd7fb8a7414bdd89f631f23d3385c541026ec90152972115ae600ca4f06ed",
+          "event_id": "robotics-capital-medical-microinstruments-announces-110-million-series-c-financing-2024-02-21",
+          "guid": "a200aa04-107a-5f31-826b-d22cfa491608",
+          "locale": "en-us",
+          "source_ids": [
+            "5ed44babf38b0a65336f06c512c448ab43486337516dc522f2cf371eae3d1f90"
+          ],
+          "source_url": "https://www.mmimicro.com/blog/2024/02/21/mmi-raises-110-million-series-c/"
+        },
+        {
+          "audio": "audio/85bb4e39-8886-5d88-9e90-b27839cba144.mp3",
+          "audio_bytes": 2513022,
+          "audio_sha256": "1edad3af269fd8e1f7733148e804b712b9cedd78086b0150ec713031898b95ca",
+          "event_id": "robotics-capital-neocis-reports-20-million-in-additional-funding-2024-01-10",
+          "guid": "85bb4e39-8886-5d88-9e90-b27839cba144",
+          "locale": "en-us",
+          "source_ids": [
+            "dbf89a3c5c251f5d140b189ce6cc9885070a825052f82a7c05cd2c62a5c0df9e"
+          ],
+          "source_url": "https://www.neocis.com/news/dental-robotics-leader-neocis-secures-20m-in-funding/"
+        },
+        {
+          "audio": "audio/a1b87e22-fac2-5afa-bad5-1964a40aac7d.mp3",
+          "audio_bytes": 2492751,
+          "audio_sha256": "20240247d87a5caa360eb4c02e6a1d294ae7f03d008c6a4209da660ec11b9c89",
+          "event_id": "robotics-capital-simbe-robotics-announces-28-million-series-b-equity-financing-2023-07-13",
+          "guid": "a1b87e22-fac2-5afa-bad5-1964a40aac7d",
+          "locale": "en-us",
+          "source_ids": [
+            "6a49e4400039496b975524830aba4176dd54162f232ffcbbace298070e26eedc"
+          ],
+          "source_url": "https://www.simberobotics.com/about/newsroom/simbe-raises-usd28m-series-b-led-by-eclipse-to-continue-transforming-retail-operations-through-ai-and-automation"
+        },
+        {
           "audio": "audio/46cb95cf-40e1-5a67-9ffe-f5974ffd6c81.mp3",
           "audio_bytes": 2608735,
           "audio_sha256": "2e92b36a02b24dc60689d00ce5bbb4bb71718a1253f3b5e488a665b3cc5c33e1",
@@ -6674,6 +6710,18 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/074d711d-56d0-56ef-b024-18920ac5cb68.mp3",
+          "audio_bytes": 2683340,
+          "audio_sha256": "708c5a8e513b392041ca415af2b49ff121b3d6fb7c379eb4bc7f8f1d9044f39f",
+          "event_id": "the-human-shift-university-of-utah-announces-new-robotics-degrees-and-certificates-2024-08-21",
+          "guid": "074d711d-56d0-56ef-b024-18920ac5cb68",
+          "locale": "en-us",
+          "source_ids": [
+            "e7b731c159ed7714fea84c490d9a90cb01123e27c59d1b9d445714cc3f905dbd"
+          ],
+          "source_url": "https://www.mech.utah.edu/the-first-robotics-degree-program-in-the-intermountain-west/"
+        },
         {
           "audio": "audio/a298f90d-3e0d-5e14-a80d-c16f6bb7ea8d.mp3",
           "audio_bytes": 2670593,

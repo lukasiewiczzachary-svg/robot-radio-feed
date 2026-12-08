@@ -1,6 +1,54 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "University of Utah Announces New Robotics Degrees and Certificates",
+    "description": "The University of Utah announced new robotics academic offerings for fall 2024, including master’s and doctoral degrees, a graduate certificate, and undergraduate minor and certificate options. The university describes the new programs as interdisciplinary.",
+    "date": "2026-12-08T01:40:34.855Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/074d711d-56d0-56ef-b024-18920ac5cb68.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 335,
+    "guid": "074d711d-56d0-56ef-b024-18920ac5cb68"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Medical Microinstruments Announces $110 Million Series C Financing",
+    "description": "Medical Microinstruments announced a $110 million Series C financing led by Fidelity Management & Research Company. The issuer reports that its existing investors also participated and cumulative funding exceeds $200 million.",
+    "date": "2026-12-08T01:40:34.855Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a200aa04-107a-5f31-826b-d22cfa491608.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 318,
+    "guid": "a200aa04-107a-5f31-826b-d22cfa491608"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Neocis Reports $20 Million in Additional Funding",
+    "description": "Dental robotics company Neocis announced $20 million in additional funding, which its January 10 release says was secured in 2023. The participants include Mirae Asset-affiliated investment firms and NVIDIA’s venture capital arm, NVentures.",
+    "date": "2026-12-08T01:40:34.855Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/85bb4e39-8886-5d88-9e90-b27839cba144.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 314,
+    "guid": "85bb4e39-8886-5d88-9e90-b27839cba144"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Simbe Robotics Announces $28 Million Series B Equity Financing",
+    "description": "Simbe Robotics announced a $28 million Series B equity financing led by Eclipse. The retail robotics company reports that the round brings cumulative funding to $54 million, following an earlier Series A in 2019.",
+    "date": "2026-12-08T01:40:34.855Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1b87e22-fac2-5afa-bad5-1964a40aac7d.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 312,
+    "guid": "a1b87e22-fac2-5afa-bad5-1964a40aac7d"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Capstan Medical Announces $110 Million Series C Financing",
