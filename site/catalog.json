@@ -3,6 +3,116 @@
     "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
+    "key": "nyu-opens-center-for-robotics-and-embodied-intelligence-2025-12-11",
+    "lang": "en",
+    "title": "NYU Opens Center for Robotics and Embodied Intelligence",
+    "description": "NYU Tandon announced its Center for Robotics and Embodied Intelligence, bringing together more than 70 faculty members, graduate students and researchers.",
+    "original": "2025-12-11",
+    "published": "2025-12-11",
+    "source": "https://engineering.nyu.edu/news/brooklyn-now-home-major-hub-robotics-and-embodied-intelligence",
+    "paragraphs": [
+      "NYU Tandon announced its Center for Robotics and Embodied Intelligence, bringing together more than 70 faculty members, graduate students and researchers.",
+      "The university placed the center within a wider engineering investment initiative and identified more than $30 million in prior research funding for associated faculty. The proposed academic programs and future research outcomes remain prospective.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "0bce5e7a-f76e-5164-8f7d-e3e99fbd813a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0bce5e7a-f76e-5164-8f7d-e3e99fbd813a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "ss-innovations-completes-re-audit-of-historical-financial-statements-2024-12-11",
+    "lang": "en",
+    "title": "SS Innovations Completes Re-audit of Historical Financial Statements",
+    "description": "SS Innovations announced the completion of a re-audit of its 2022 and 2023 financial statements and a December 6 amended annual filing.",
+    "original": "2024-12-11",
+    "published": "2024-12-11",
+    "source": "https://www.globenewswire.com/news-release/2024/12/11/2995695/0/en/ss-innovations-announces-completion-of-bdo-audit-process-and-issues-update-on-plans-for-nasdaq-uplisting.html",
+    "paragraphs": [
+      "SS Innovations announced the completion of a re-audit of its 2022 and 2023 financial statements and a December 6 amended annual filing.",
+      "The company reported restated historical figures and the intention to pursue an exchange listing without an earlier contemplated offering. The announcement was not a completed listing or a new financing.",
+      "Related shows:\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)"
+    ],
+    "audio": {
+      "id": "b70aecfd-3b85-5591-ac3e-c37297adf986",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b70aecfd-3b85-5591-ac3e-c37297adf986.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "nyu-announces-two-faculty-ieee-fellowships-2018-12-11",
+    "lang": "en",
+    "title": "NYU Announces Two Faculty IEEE Fellowships",
+    "description": "NYU Tandon announced that professors Maurizio Porfiri and Guido Gerig were elevated to IEEE Fellow status.",
+    "original": "2018-12-11",
+    "published": "2018-12-11",
+    "source": "https://engineering.nyu.edu/news/ieee-elects-two-nyu-tandon-professors-fellows",
+    "paragraphs": [
+      "NYU Tandon announced that professors Maurizio Porfiri and Guido Gerig were elevated to IEEE Fellow status.",
+      "The university describes their career contributions across engineering disciplines. This is professional recognition of their scholarship, rather than a newly announced technical finding.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "a52597de-de5e-5441-b4db-7f445126138d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a52597de-de5e-5441-b4db-7f445126138d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "rensselaer-announces-first-lego-league-qualifier-2018-12-11",
+    "lang": "en",
+    "title": "Rensselaer Announces FIRST LEGO League Qualifier",
+    "description": "Rensselaer Polytechnic Institute announced plans for a regional qualifier expected to bring together twelve school robotics teams, supported by sixty volunteers.",
+    "original": "2018-12-11",
+    "published": "2018-12-11",
+    "source": "https://news.rpi.edu/content/2018/12/11/rensselaer-and-hudson-valley-fll-host-first-lego-league-robotics-tournament",
+    "paragraphs": [
+      "Rensselaer Polytechnic Institute announced plans for a regional qualifier expected to bring together twelve school robotics teams, supported by sixty volunteers.",
+      "The educational event brings students, teachers and university volunteers together. As of the announcement the competition had not taken place and no results were reported.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "ef8e6fe7-deb1-5c8e-88ff-46fe0fc12d41",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ef8e6fe7-deb1-5c8e-88ff-46fe0fc12d41.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "cmu-robotics-academy-marks-fourteen-years-of-teacher-training-2017-12-11",
+    "lang": "en",
+    "title": "CMU Robotics Academy Marks Fourteen Years of Teacher Training",
+    "description": "Carnegie Mellon’s Robotics Academy reported that more than 120 teachers attended its in-person summer sessions, with another 100 taking part online.",
+    "original": "2017-12-11",
+    "published": "2017-12-11",
+    "source": "https://www.cmu.edu/roboticsacademy/news/CMRA%20News%202017/cmra-2017-summer-training.html",
+    "paragraphs": [
+      "Carnegie Mellon’s Robotics Academy reported that more than 120 teachers attended its in-person summer sessions, with another 100 taking part online.",
+      "The report documents educator professional development and classroom feedback. It does not establish measured effects on student achievement.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "4098b1e4-2781-5cda-a36b-60f8a3780949",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4098b1e4-2781-5cda-a36b-60f8a3780949.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
     "key": "two-penfield-robotics-teams-advance-to-regionals-2025-12-11",
     "lang": "en",
     "title": "Two Penfield Robotics Teams Advance to Regionals",

@@ -3359,6 +3359,18 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/b70aecfd-3b85-5591-ac3e-c37297adf986.mp3",
+          "audio_bytes": 2716569,
+          "audio_sha256": "3cdfc2809ca7cd120b6518685c6dc76577397814647b0cf52b842d52b173b7e3",
+          "event_id": "robotics-capital-ss-innovations-completes-re-audit-of-historical-financial-statements-2024-12-11",
+          "guid": "b70aecfd-3b85-5591-ac3e-c37297adf986",
+          "locale": "en-us",
+          "source_ids": [
+            "e742b119fd229cce5e3a35713729e00faf7ad083b363316fe171478676ed3e43"
+          ],
+          "source_url": "https://www.globenewswire.com/news-release/2024/12/11/2995695/0/en/ss-innovations-announces-completion-of-bdo-audit-process-and-issues-update-on-plans-for-nasdaq-uplisting.html"
+        },
+        {
           "audio": "audio/0878ad9b-863b-51f9-acd9-3d4aa5a88a7f.mp3",
           "audio_bytes": 2677699,
           "audio_sha256": "88b24225d3afece1cb04ad8659116c0e0645eceec58d5262dc34791974c1d230",
@@ -6785,6 +6797,54 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/4098b1e4-2781-5cda-a36b-60f8a3780949.mp3",
+          "audio_bytes": 2661190,
+          "audio_sha256": "3dfd0b8f0c19f3e684a9cee570e4e9f5bf69e3a06a03df7c23d8f1e6921ff5bb",
+          "event_id": "the-human-shift-cmu-robotics-academy-marks-fourteen-years-of-teacher-training-2017-12-11",
+          "guid": "4098b1e4-2781-5cda-a36b-60f8a3780949",
+          "locale": "en-us",
+          "source_ids": [
+            "5e42c3adcc6246c59408d816f556099de41cba8d9d5d6d4e475d318b8513ec98"
+          ],
+          "source_url": "https://www.cmu.edu/roboticsacademy/news/CMRA%20News%202017/cmra-2017-summer-training.html"
+        },
+        {
+          "audio": "audio/ef8e6fe7-deb1-5c8e-88ff-46fe0fc12d41.mp3",
+          "audio_bytes": 2552102,
+          "audio_sha256": "c1720b7c4b5bdddeb0dd2e5d7fce813846701ac794a78d1092b5b70be794bbd6",
+          "event_id": "the-human-shift-rensselaer-announces-first-lego-league-qualifier-2018-12-11",
+          "guid": "ef8e6fe7-deb1-5c8e-88ff-46fe0fc12d41",
+          "locale": "en-us",
+          "source_ids": [
+            "ee2f83330c30319f53d8034d1a9a9fd789a98b3437ba38d2e392656de67708fe"
+          ],
+          "source_url": "https://news.rpi.edu/content/2018/12/11/rensselaer-and-hudson-valley-fll-host-first-lego-league-robotics-tournament"
+        },
+        {
+          "audio": "audio/a52597de-de5e-5441-b4db-7f445126138d.mp3",
+          "audio_bytes": 2679580,
+          "audio_sha256": "30bb50bff6ea9f88899d578fd5ab56547b409ad8fdaad7f9f4fd574ad528255f",
+          "event_id": "the-human-shift-nyu-announces-two-faculty-ieee-fellowships-2018-12-11",
+          "guid": "a52597de-de5e-5441-b4db-7f445126138d",
+          "locale": "en-us",
+          "source_ids": [
+            "91fd6ea64f52ca575a8ae760b66f95833da7ff84a21419fa1678dd9750f02e72"
+          ],
+          "source_url": "https://engineering.nyu.edu/news/ieee-elects-two-nyu-tandon-professors-fellows"
+        },
+        {
+          "audio": "audio/0bce5e7a-f76e-5164-8f7d-e3e99fbd813a.mp3",
+          "audio_bytes": 2886261,
+          "audio_sha256": "0a189449e147b7f8f93156d7bfb5b83e15fa5d08eba44ebca2306cb9a8710161",
+          "event_id": "the-human-shift-nyu-opens-center-for-robotics-and-embodied-intelligence-2025-12-11",
+          "guid": "0bce5e7a-f76e-5164-8f7d-e3e99fbd813a",
+          "locale": "en-us",
+          "source_ids": [
+            "51d9f0fac2814508e29b7df0a85013874db5fa24705db5329852051da82fdafd"
+          ],
+          "source_url": "https://engineering.nyu.edu/news/brooklyn-now-home-major-hub-robotics-and-embodied-intelligence"
+        },
         {
           "audio": "audio/fc87cfa3-0c14-5305-a841-ceb0174863db.mp3",
           "audio_bytes": 2572791,
