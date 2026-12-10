@@ -21,7 +21,7 @@
 <link>https://par.nsf.gov/servlets/purl/10481612</link>
 <guid isPermaLink="false">95d18246-2292-cd80-8450-020284dd3657</guid>
 <pubDate>Wed, 02 Dec 2026 17:13:33 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/95d18246-2292-cd80-8450-020284dd3657-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/95d18246-2292-cd80-8450-020284dd3657-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95d18246-2292-cd80-8450-020284dd3657.mp3" length="2790547" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Published online December 3, 2021, an ASCE paper by Ci-Jyun Liang and colleagues compared ways to teach a virtual robot an overhead ceiling tile task. Robot Imitation Learning separates the familiar-location trials from changed start and target locations, explains why the tile’s orientation mattered, and distinguishes proposed human refinement from any real-world worker or construction trial.</p><p>Original sources:</p><ul><li><a href="https://par.nsf.gov/servlets/purl/10481612">ASCE original via the NSF Public Access Repository (online December 3, 2021): Trajectory-Based Skill Learning for Overhead Construction Robots Using Generalized Cylinders with Orientation</a></li></ul>]]></content:encoded></item>
 <item>
@@ -33,7 +33,7 @@
 <link>https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/</link>
 <guid isPermaLink="false">292f1b28-867e-8e3d-9b99-5214adb0f5ef</guid>
 <pubDate>Tue, 01 Dec 2026 10:08:41 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/292f1b28-867e-8e3d-9b99-5214adb0f5ef-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/292f1b28-867e-8e3d-9b99-5214adb0f5ef-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3" length="2624199" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Amazon Web Services reported a way to record human-led robot demonstrations in virtual reality and render new views of the same movements. Robot Imitation Learning explains why changing the lighting, background or viewpoint can add visual variety without giving a robot more behaviors to learn.</p><p>Original sources:</p><ul><li><a href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/">Amazon Web Services · Mona Fathollahi, From VR Teleoperation to Scalable Physical-AI Data Generation · November 30, 2026</a></li></ul>]]></content:encoded></item>
 <item>
@@ -56,7 +56,7 @@
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/five-pick-and-place-sequences-one-video-each-2025-12-05/</link>
 <guid isPermaLink="false">93b18f66-1d71-56db-b7b3-a2e753179326</guid>
 <pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/93b18f66-1d71-56db-b7b3-a2e753179326-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/93b18f66-1d71-56db-b7b3-a2e753179326-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93b18f66-1d71-56db-b7b3-a2e753179326.mp3" length="2042400" type="audio/mpeg"/>
 </item>
 <item>
@@ -68,7 +68,7 @@
 <link>https://www.mdpi.com/2075-1702/12/12/872</link>
 <guid isPermaLink="false">5e0f82b7-6343-c158-33fa-390c37611bfa</guid>
 <pubDate>Sun, 01 Dec 2024 00:00:00 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/5e0f82b7-6343-c158-33fa-390c37611bfa-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/5e0f82b7-6343-c158-33fa-390c37611bfa-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5e0f82b7-6343-c158-33fa-390c37611bfa.mp3" length="2846345" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>In a December 1, 2024 study, researchers from Waterloo and Tokyo taught a robot to pour in two ways: from a full demonstration, or from three separate pieces. Both worked on the bench. Robot Imitation Learning looks at why the pieces yielded closer average motions on held-out examples and how much extra work went into deciding where to cut.</p><p>Original sources:</p><ul><li><a href="https://www.mdpi.com/2075-1702/12/12/872">Hanks, Venture and Hu, Machines: Comparing Skill Transfer Between Full Demonstrations and Segmented Sub-Tasks for Neural Dynamic Motion Primitives, December 1, 2024</a></li></ul>]]></content:encoded></item>
 <item>
@@ -80,7 +80,7 @@
 <link>https://www.rijha.org/wp-content/uploads/voiceandherald/1967/1970-7-17.pdf</link>
 <guid isPermaLink="false">8c19bbbe-85fa-1a90-509a-d6e63ae0ad57</guid>
 <pubDate>Fri, 17 Jul 1970 00:00:00 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8c19bbbe-85fa-1a90-509a-d6e63ae0ad57.mp3" length="2123066" type="audio/mpeg"/>
 </item>
 <item>
@@ -92,7 +92,7 @@
 <link>https://news.mit.edu/2022/teach-pick-robots-new-task-0425</link>
 <guid isPermaLink="false">74aa44de-ff84-38d1-a3f7-a5b18e15c43b</guid>
 <pubDate>Mon, 25 Apr 2022 00:00:00 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/74aa44de-ff84-38d1-a3f7-a5b18e15c43b-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/74aa44de-ff84-38d1-a3f7-a5b18e15c43b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74aa44de-ff84-38d1-a3f7-a5b18e15c43b.mp3" length="2085241" type="audio/mpeg"/>
 </item>
 <item>
@@ -118,7 +118,7 @@ Related on Robot Radio:
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-wheelchair-robot-arm-learns-two-water-handling-tasks-2017-12-06/</link>
 <guid isPermaLink="false">24e89697-f26c-5233-a93a-71e659a24c0b</guid>
 <pubDate>Sat, 05 Dec 2026 08:45:24 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/24e89697-f26c-5233-a93a-71e659a24c0b-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/24e89697-f26c-5233-a93a-71e659a24c0b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/24e89697-f26c-5233-a93a-71e659a24c0b.mp3" length="2576970" type="audio/mpeg"/>
 </item>
 <item>
@@ -142,7 +142,7 @@ Related on Robot Radio:
 <link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-imitation-learning/en/a-study-tests-learning-a-robot-arms-compliance-from-demonstrations-2024-12-05/</link>
 <guid isPermaLink="false">aa3b8a25-9225-560f-8af3-76535334cef7</guid>
 <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/aa3b8a25-9225-560f-8af3-76535334cef7-cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-imitation-learning/aa3b8a25-9225-560f-8af3-76535334cef7-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa3b8a25-9225-560f-8af3-76535334cef7.mp3" length="2255977" type="audio/mpeg"/>
 </item>
 </channel>

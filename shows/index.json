@@ -3372,6 +3372,67 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/5ce8f360-118f-58a7-813c-57788aa6f368.mp3",
+          "audio_bytes": 2450956,
+          "audio_sha256": "6ea058af6ef46ca25933631ed9911c9c345a96e04f81322d4b036cd735e7e5dd",
+          "event_id": "robotics-capital-innok-reports-more-than-two-and-a-half-million-euros-in-companisto-financing-2024-12-10",
+          "guid": "5ce8f360-118f-58a7-813c-57788aa6f368",
+          "locale": "en-us",
+          "source_ids": [
+            "9f67ac84cfce30e69869abcf8a00df5485984b7b03e909fc0240c8d05ced81a7"
+          ],
+          "source_url": "https://www.innok-robotics.de/en/news/dez2024_update"
+        },
+        {
+          "audio": "audio/0c060ceb-ab4b-4465-9c6c-d517ece9b183.mp3",
+          "audio_bytes": 2484184,
+          "audio_sha256": "84c403b79465fd3553456d8c84dbece4d05b8e49996d09aa60d49dd2dcd7ebe0",
+          "event_id": "robotics-capital-delaval-completes-acquisition-of-hetwin-2026-12-03",
+          "guid": "0c060ceb-ab4b-4465-9c6c-d517ece9b183",
+          "locale": "en-us",
+          "source_ids": [
+            "8508e9466b24927c885c25d0147c3d9ee627f4c559b32966ca73bef5c8d0c128"
+          ],
+          "source_url": "https://www.delaval.com/en-gb/knowledge-hub/news-events/news/delaval-acquires-hetwin/"
+        },
+        {
+          "audio": "audio/9af04571-a214-4677-90e7-2d868979c2a1.mp3",
+          "audio_bytes": 2723466,
+          "audio_sha256": "19e155734434269bf99abc06d0c750c12781287d166e5eefeb49dc0b5802f61f",
+          "event_id": "robotics-capital-latentworlds-raises-31-million-in-seed-financing-2026-12-09",
+          "guid": "9af04571-a214-4677-90e7-2d868979c2a1",
+          "locale": "en-us",
+          "source_ids": [
+            "9ad3749213520cb283c5ddc36988807f291bece48692f0975aae385ca5eef20a",
+            "7e8f94ea0b44ce48b9ce683d1a1b9cc5c7973dd049ab905ff6f9a13afcaac287"
+          ],
+          "source_url": "https://www.graduate.nl/insights/new-seed-investment-latentworlds"
+        },
+        {
+          "audio": "audio/0dc92b2e-b1a5-47d4-9123-75ce102e7756.mp3",
+          "audio_bytes": 2667041,
+          "audio_sha256": "b20f85acba970d603f9a41ca432e2e43eee522a7c16e0c71ace153d7b9072257",
+          "event_id": "robotics-capital-reflection-robotics-discloses-12-million-seed-financing-2026-12-09",
+          "guid": "0dc92b2e-b1a5-47d4-9123-75ce102e7756",
+          "locale": "en-us",
+          "source_ids": [
+            "9e4b98c740e6de834f86c8e153678e2c164742e2e9f158c05b18bd89ce96f372"
+          ],
+          "source_url": "https://www.webwire.com/ViewPressRel.asp?SESSIONID=&aId=365298"
+        },
+        {
+          "audio": "audio/5b7ad842-9c61-45d5-8730-af822c9050d9.mp3",
+          "audio_bytes": 2446986,
+          "audio_sha256": "220c21da4f856167de99d89d0094962abe4c37ec24ec617cd05b1c0de917fc86",
+          "event_id": "robotics-capital-black-forest-labs-acquires-mimic-robotics-2026-12-10",
+          "guid": "5b7ad842-9c61-45d5-8730-af822c9050d9",
+          "locale": "en-us",
+          "source_ids": [
+            "0c02d523558ff77693eff9bf644b3ebf10efb6a46142e0e386e8c8bf2c300fe6"
+          ],
+          "source_url": "https://www.globenewswire.com/fr/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+        },
+        {
           "audio": "audio/b70aecfd-3b85-5591-ac3e-c37297adf986.mp3",
           "audio_bytes": 2716569,
           "audio_sha256": "3cdfc2809ca7cd120b6518685c6dc76577397814647b0cf52b842d52b173b7e3",
