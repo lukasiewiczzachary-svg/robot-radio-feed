@@ -3359,6 +3359,31 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/0878ad9b-863b-51f9-acd9-3d4aa5a88a7f.mp3",
+          "audio_bytes": 2677699,
+          "audio_sha256": "88b24225d3afece1cb04ad8659116c0e0645eceec58d5262dc34791974c1d230",
+          "event_id": "robotics-capital-cubicfarms-announces-hydrogreen-acquisition-agreement-2019-12-11",
+          "guid": "0878ad9b-863b-51f9-acd9-3d4aa5a88a7f",
+          "locale": "en-us",
+          "source_ids": [
+            "298e242ecf3d4d76322adb46c34d106b39abdd379fb3d104b6e98e9794983c94"
+          ],
+          "source_url": "https://www.accessnewswire.com/newsroom/en/agriculture/cubicfarm-systems-corp.-announces-strategic-acquisition-of-hydrogreen-inc.-569971"
+        },
+        {
+          "audio": "audio/a631887b-1653-5dfe-ab2d-6a825d0914b5.mp3",
+          "audio_bytes": 2697134,
+          "audio_sha256": "7d274b0cb8788aed44fce22c3d7bb18fa12bd5b237764b246151e9318d8d6eb4",
+          "event_id": "robotics-capital-hyundai-agrees-to-acquire-control-of-boston-dynamics-2020-12-11",
+          "guid": "a631887b-1653-5dfe-ab2d-6a825d0914b5",
+          "locale": "en-us",
+          "source_ids": [
+            "180d3b59b3361bd154f8ad704750b79f014ba22df0343e317c2e9161dad53dbb",
+            "5f70a74b54d4cf2ede3a56fef4f189c47fe6ae9f79b173af4feb416dc06ef3a4"
+          ],
+          "source_url": "https://group.softbank/en/news/press/20201211_0"
+        },
+        {
           "audio": "audio/19193360-c651-4920-974a-854cbb6fe954.mp3",
           "audio_bytes": 2498395,
           "audio_sha256": "f6b51a98dd2f994eea09c37cf30f117ee9bf99bfde8e8106d4f29d5c6e54c836",
@@ -6760,6 +6785,42 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/fc87cfa3-0c14-5305-a841-ceb0174863db.mp3",
+          "audio_bytes": 2572791,
+          "audio_sha256": "b6321dd723af334a669d0a90aa1fa97b5cddc41881072df3ff7f57ed83cb5b35",
+          "event_id": "the-human-shift-recf-announces-first-cycle-online-challenge-winners-2025-12-11",
+          "guid": "fc87cfa3-0c14-5305-a841-ceb0174863db",
+          "locale": "en-us",
+          "source_ids": [
+            "5e56ccf09515f89d576e34abfda7661a7001e30a10a2752e5a6fa427c853645b"
+          ],
+          "source_url": "https://recf.org/news/2025-2026-online-challenges-cycle-1-winners-announced"
+        },
+        {
+          "audio": "audio/09e9ab47-f80b-53d2-92b3-470f1617fc34.mp3",
+          "audio_bytes": 2468719,
+          "audio_sha256": "5e6c3569d21d09f12ba943b3ebb3f7f21cbee3cb6b07809e2c818349e53d726a",
+          "event_id": "the-human-shift-stuttgart-researcher-receives-erc-consolidator-grant-2025-12-09",
+          "guid": "09e9ab47-f80b-53d2-92b3-470f1617fc34",
+          "locale": "en-us",
+          "source_ids": [
+            "c1d415dc5a86e289fc5b1b61e53e009507a6174fb4b3f07df8b72273de8ab280"
+          ],
+          "source_url": "https://www.f07.uni-stuttgart.de/en/institute/news/news/ERC-Consolidator-Grant-for-soft-robotics-researcher/"
+        },
+        {
+          "audio": "audio/2057a4bb-da79-5bb3-b277-80760754cc4b.mp3",
+          "audio_bytes": 2499230,
+          "audio_sha256": "c72741d4d5e8816b527ee77350e9b62b71c5490a3b3a7d1a0963e6b65afa4a8b",
+          "event_id": "the-human-shift-two-penfield-robotics-teams-advance-to-regionals-2025-12-11",
+          "guid": "2057a4bb-da79-5bb3-b277-80760754cc4b",
+          "locale": "en-us",
+          "source_ids": [
+            "7618913ce9a6fb904300d395061b6b303f579d5a70e24d20f49283e45f272e59"
+          ],
+          "source_url": "https://www.penfield.edu/53517_2?articleID=44704"
+        },
         {
           "audio": "audio/074d711d-56d0-56ef-b024-18920ac5cb68.mp3",
           "audio_bytes": 2683340,

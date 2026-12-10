@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "two-penfield-robotics-teams-advance-to-regionals-2025-12-11",
+    "lang": "en",
+    "title": "Two Penfield Robotics Teams Advance to Regionals",
+    "description": "Penfield Central School District reported that two of its nine robotics teams qualified for regionals after a competition involving sixteen teams overall.",
+    "original": "2025-12-11",
+    "published": "2025-12-11",
+    "source": "https://www.penfield.edu/53517_2?articleID=44704",
+    "paragraphs": [
+      "Penfield Central School District reported that two of its nine robotics teams qualified for regionals after a competition involving sixteen teams overall.",
+      "The district recognized several teams for different awards, including championship, design, core values and breakthrough recognition. The invitations are not results from the next competition.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "2057a4bb-da79-5bb3-b277-80760754cc4b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2057a4bb-da79-5bb3-b277-80760754cc4b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "stuttgart-researcher-receives-erc-consolidator-grant-2025-12-09",
+    "lang": "en",
+    "title": "Stuttgart Researcher Receives ERC Consolidator Grant",
+    "description": "The University of Stuttgart announced that Philipp Rothemund had received an ERC Consolidator Grant worth up to two million euros for a five-year academic research program.",
+    "original": "2025-12-09",
+    "published": "2025-12-09",
+    "source": "https://www.f07.uni-stuttgart.de/en/institute/news/news/ERC-Consolidator-Grant-for-soft-robotics-researcher/",
+    "paragraphs": [
+      "The University of Stuttgart announced that Philipp Rothemund had received an ERC Consolidator Grant worth up to two million euros for a five-year academic research program.",
+      "The award is a commitment to support academic work, not a completed research result. The university describes Rothemund’s academic career and the wider European funding program.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "09e9ab47-f80b-53d2-92b3-470f1617fc34",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/09e9ab47-f80b-53d2-92b3-470f1617fc34.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "hyundai-agrees-to-acquire-control-of-boston-dynamics-2020-12-11",
+    "lang": "en",
+    "title": "Hyundai Agrees to Acquire Control of Boston Dynamics",
+    "description": "Hyundai Motor Group and SoftBank announced a proposed transaction valuing Boston Dynamics at $1.1 billion, with Hyundai Motor Group and its chairman expected to collectively hold approximately 80% after closing.",
+    "original": "2020-12-11",
+    "published": "2020-12-11",
+    "source": "https://group.softbank/en/news/press/20201211_0",
+    "paragraphs": [
+      "Hyundai Motor Group and SoftBank announced a proposed transaction valuing Boston Dynamics at $1.1 billion, with Hyundai Motor Group and its chairman expected to collectively hold approximately 80% after closing.",
+      "SoftBank would retain approximately 20%. The valuation is not the same as the cash paid to the seller or capital received by the company. The transaction remained subject to regulatory approval and other conditions as of the announcement.",
+      "Related shows:\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)\n- [Robotics M&A](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-m-a)"
+    ],
+    "audio": {
+      "id": "a631887b-1653-5dfe-ab2d-6a825d0914b5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a631887b-1653-5dfe-ab2d-6a825d0914b5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "recf-announces-first-cycle-online-challenge-winners-2025-12-11",
+    "lang": "en",
+    "title": "RECF Announces First-Cycle Online Challenge Winners",
+    "description": "The Robotics Education and Competition Foundation announced first-cycle online challenge results, with 33 placements across 11 groups spanning school and university teams.",
+    "original": "2025-12-11",
+    "published": "2025-12-11",
+    "source": "https://recf.org/news/2025-2026-online-challenges-cycle-1-winners-announced",
+    "paragraphs": [
+      "The Robotics Education and Competition Foundation announced first-cycle online challenge results, with 33 placements across 11 groups spanning school and university teams.",
+      "The poster, team meme and creative award categories recognize communication and team identity alongside participation in robotics education. The placements do not necessarily represent 33 unique teams or establish educational outcomes.",
+      "Related shows:\n- [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "fc87cfa3-0c14-5305-a841-ceb0174863db",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fc87cfa3-0c14-5305-a841-ceb0174863db.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "cubicfarms-announces-hydrogreen-acquisition-agreement-2019-12-11",
+    "lang": "en",
+    "title": "CubicFarms Announces HydroGreen Acquisition Agreement",
+    "description": "CubicFarm Systems announced a proposed acquisition of HydroGreen, with an aggregate of 11 million CubicFarms shares subject to adjustment and closing conditions.",
+    "original": "2019-12-11",
+    "published": "2019-12-11",
+    "source": "https://www.accessnewswire.com/newsroom/en/agriculture/cubicfarm-systems-corp.-announces-strategic-acquisition-of-hydrogreen-inc.-569971",
+    "paragraphs": [
+      "CubicFarm Systems announced a proposed acquisition of HydroGreen, with an aggregate of 11 million CubicFarms shares subject to adjustment and closing conditions.",
+      "At the stated C$1.50 per share, implied consideration was C$16.5 million before adjustments. The company identified unaudited historical target financial figures, separate from the transaction value. It did not announce completion.",
+      "Related shows:\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)\n- [Agricultural Robotics](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics)"
+    ],
+    "audio": {
+      "id": "0878ad9b-863b-51f9-acd9-3d4aa5a88a7f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0878ad9b-863b-51f9-acd9-3d4aa5a88a7f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "panasonic-invests-in-noble-machines-2026-12-09",

@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Two Penfield Robotics Teams Advance to Regionals",
+    "description": "Penfield Central School District reported that two of its nine robotics teams qualified for regionals after a competition involving sixteen teams overall.",
+    "date": "2026-12-10T19:52:15.304866Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2057a4bb-da79-5bb3-b277-80760754cc4b.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 312,
+    "guid": "2057a4bb-da79-5bb3-b277-80760754cc4b"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Stuttgart Researcher Receives ERC Consolidator Grant",
+    "description": "The University of Stuttgart announced that Philipp Rothemund had received an ERC Consolidator Grant worth up to two million euros for a five-year academic research program.",
+    "date": "2026-12-10T19:52:15.304866Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/09e9ab47-f80b-53d2-92b3-470f1617fc34.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 309,
+    "guid": "09e9ab47-f80b-53d2-92b3-470f1617fc34"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Hyundai Agrees to Acquire Control of Boston Dynamics",
+    "description": "Hyundai Motor Group and SoftBank announced a proposed transaction valuing Boston Dynamics at $1.1 billion, with Hyundai Motor Group and its chairman expected to collectively hold approximately 80% after closing.",
+    "date": "2026-12-10T19:52:15.304866Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a631887b-1653-5dfe-ab2d-6a825d0914b5.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 337,
+    "guid": "a631887b-1653-5dfe-ab2d-6a825d0914b5"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "RECF Announces First-Cycle Online Challenge Winners",
+    "description": "The Robotics Education and Competition Foundation announced first-cycle online challenge results, with 33 placements across 11 groups spanning school and university teams.",
+    "date": "2026-12-10T19:52:15.304866Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fc87cfa3-0c14-5305-a841-ceb0174863db.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 322,
+    "guid": "fc87cfa3-0c14-5305-a841-ceb0174863db"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "CubicFarms Announces HydroGreen Acquisition Agreement",
+    "description": "CubicFarm Systems announced a proposed acquisition of HydroGreen, with an aggregate of 11 million CubicFarms shares subject to adjustment and closing conditions.",
+    "date": "2026-12-10T19:52:15.304866Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0878ad9b-863b-51f9-acd9-3d4aa5a88a7f.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 335,
+    "guid": "0878ad9b-863b-51f9-acd9-3d4aa5a88a7f"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Panasonic Invests in Noble Machines Through Its Venture Fund",
