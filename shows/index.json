@@ -563,6 +563,19 @@
       "feed": "shows/care-at-home/feed.xml",
       "items": [
         {
+          "audio": "audio/2bd9385e-50a0-570d-8010-b3ed8265b6a1.mp3",
+          "audio_bytes": 2620857,
+          "audio_sha256": "794a91ecfcd773e40088e815d033dcdc5adb3ea2e4e2bc658c4732012ac43362",
+          "event_id": "care-at-home-labrador-previews-plans-for-home-assistance-robot-2019-12-10",
+          "guid": "2bd9385e-50a0-570d-8010-b3ed8265b6a1",
+          "locale": "en-us",
+          "source_ids": [
+            "6b38c454abea674859f5f4027d9760110090179904e6d21c8390d566bd9548c2",
+            "88a51c2936c83af05295911cf98ebaafabf6880683e59174eeebd3f5e4b025f2"
+          ],
+          "source_url": "https://labradorsystems.com/preview-of-our-demo-at-ces/"
+        },
+        {
           "audio": "audio/34c15d94-2d52-5a65-85f5-6a16665968ab.mp3",
           "audio_bytes": 2141456,
           "audio_sha256": "5128ef662bf195ecb049fb4961fed01788e6b28716b901ffb28040bb86aa3f93",
@@ -6797,6 +6810,55 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/35466a48-1ccc-55b1-a878-06ec0d76b43b.mp3",
+          "audio_bytes": 2453673,
+          "audio_sha256": "0f6a14d2dbb7c564103e6be52a29a92a07c0fd044dc5cfbc7ee3c456b81e8ca9",
+          "event_id": "the-human-shift-cmu-founding-robotics-institute-director-named-inventors-fellow-2013-12-10",
+          "guid": "35466a48-1ccc-55b1-a878-06ec0d76b43b",
+          "locale": "en-us",
+          "source_ids": [
+            "3ea9c926e546506eaa87a3e8aa3dd43895e4636eb53f832fa811f3fc064542be"
+          ],
+          "source_url": "https://www.cs.cmu.edu/news/2013/three-cmu-innovators-named-2013-national-academy-inventors-fellows"
+        },
+        {
+          "audio": "audio/7efd13d9-d556-5897-9e92-fe6c94d7668b.mp3",
+          "audio_bytes": 2627544,
+          "audio_sha256": "ed983a6209851a6bdcaaf699c6f3b6ef89eec38e24644d931dcd642ce1e8c228",
+          "event_id": "the-human-shift-robotics-society-of-japan-reports-international-high-school-forum-2013-12-10",
+          "guid": "7efd13d9-d556-5897-9e92-fe6c94d7668b",
+          "locale": "en-us",
+          "source_ids": [
+            "6db164b1b451608ae6db2a72f991ee70f167d40c463068b0f01b92cbd2034929"
+          ],
+          "source_url": "https://www.rsj.or.jp/en/event/irh/irh2013/report.html"
+        },
+        {
+          "audio": "audio/ce1f7ef1-2dd8-5a97-9045-08cc19f46c34.mp3",
+          "audio_bytes": 2443015,
+          "audio_sha256": "061c0fadce0c1f5c5682e23f3c3f0a0965dcee9d3d58f65d4106274a6d9b08d3",
+          "event_id": "the-human-shift-brown-university-wins-robotics-video-challenge-2015-12-10",
+          "guid": "ce1f7ef1-2dd8-5a97-9045-08cc19f46c34",
+          "locale": "en-us",
+          "source_ids": [
+            "903bf826c9642e29d7f21a1ff53f6f860042839e59edf0158ac4adf4c648a840",
+            "c56bf7dd624c937ed4b016999b0ee7c3a8d5a3f45d3a62523ae36b338c9e0eca"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/brown-university-wins-inaugural-rethink-robotics-video-challenge-300191251.html"
+        },
+        {
+          "audio": "audio/62bf2901-e268-5096-a153-c1c6b21bbcbf.mp3",
+          "audio_bytes": 2661190,
+          "audio_sha256": "bc5aac0d7205b7b60d52975b7964eeb7fb564521e81a820232ab023235867473",
+          "event_id": "the-human-shift-alabama-am-hosts-28-school-robotics-teams-2026-12-10",
+          "guid": "62bf2901-e268-5096-a153-c1c6b21bbcbf",
+          "locale": "en-us",
+          "source_ids": [
+            "2da0fce71269267a44a306ba548ab4853307b5510f6d1cab654605a8f2e88dea"
+          ],
+          "source_url": "https://www.aamu.edu/about/inside-aamu/news/regional-competition-brings-28-teams-to-campus-showcases-aamus-leadership-in-stem-education.html"
+        },
         {
           "audio": "audio/4098b1e4-2781-5cda-a36b-60f8a3780949.mp3",
           "audio_bytes": 2661190,
