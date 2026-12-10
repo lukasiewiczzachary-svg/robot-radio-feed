@@ -1,6 +1,94 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "panasonic-invests-in-noble-machines-2026-12-09",
+    "lang": "en",
+    "title": "Panasonic Invests in Noble Machines Through Its Venture Fund",
+    "description": "Panasonic Corporation announced an undisclosed investment in California robotics company Noble Machines through the Panasonic Kurashi Visionary Fund, jointly managed with SBI Investment.",
+    "original": "2026-12-09",
+    "published": "2026-12-09",
+    "source": "https://news.panasonic.com/global/press/en261209-2",
+    "paragraphs": [
+      "Panasonic Corporation announced an undisclosed investment in California robotics company Noble Machines through the Panasonic Kurashi Visionary Fund, jointly managed with SBI Investment.",
+      "Panasonic describes the relationship as an opportunity to learn about the market for humanoid robotics. The announcement includes no purchase commitment, valuation, investment amount or demonstrated commercial results. Noble Machines, established in May 2024, says the capital will support its future business plans.",
+      "Related shows:\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)\n- [Humanoid Dispatch](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=humanoid-dispatch)"
+    ],
+    "audio": {
+      "id": "19193360-c651-4920-974a-854cbb6fe954",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/19193360-c651-4920-974a-854cbb6fe954.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "rivian-and-uber-mark-second-partnership-milestone-2026-12-09",
+    "lang": "en",
+    "title": "Rivian and Uber Mark a Second Partnership Milestone",
+    "description": "Rivian presented its planned Uber rideshare vehicle and reported reaching a second partnership milestone, enabling further investment. The amount was not disclosed in the December 9 announcement.",
+    "original": "2026-12-09",
+    "published": "2026-12-09",
+    "source": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+    "paragraphs": [
+      "Rivian presented its planned Uber rideshare vehicle and reported reaching a second partnership milestone, enabling further investment. The amount was not disclosed in the December 9 announcement.",
+      "The companies previously outlined a conditional investment arrangement and future commercial plans. The announcement is progress toward a proposed service, rather than evidence of completed purchases, passenger revenue or a commercial launch.",
+      "Related shows:\n- [Robotaxi Report](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotaxi-report)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "0a4ca703-c569-4737-a14f-d9fe96c464c2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0a4ca703-c569-4737-a14f-d9fe96c464c2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "long-haul-autonomy",
+    "show_name": "Long Haul Autonomy",
+    "key": "lotte-global-logistics-and-mars-auto-announce-freight-initiative-2026-12-09",
+    "lang": "en",
+    "title": "Lotte Global Logistics and Mars Auto Announce a Freight Initiative",
+    "description": "Lotte Global Logistics announced a commercial freight initiative in South Korea with Mars Auto, following several years of collaboration.",
+    "original": "2026-12-09",
+    "published": "2026-12-09",
+    "source": "https://lottegl.com/mobile/company/pr/view?field=&no=PR2026120949015&page=1&query=&type=PR",
+    "paragraphs": [
+      "Lotte Global Logistics announced a commercial freight initiative in South Korea with Mars Auto, following several years of collaboration.",
+      "The two firms began working together in 2023, according to Lotte. The December 9 statement describes a move beyond earlier trials and outlines prospective expansion. It does not disclose financial terms or demonstrate profitable operation.",
+      "Related shows:\n- [Long Haul Autonomy](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=long-haul-autonomy)\n- [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)"
+    ],
+    "audio": {
+      "id": "cd7babb2-41ef-44ce-868d-a1bde6c89887",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd7babb2-41ef-44ce-868d-a1bde6c89887.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/long-haul-autonomy/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "waymo-expands-service-across-five-existing-metropolitan-markets-2026-12-08",
+    "lang": "en",
+    "title": "Waymo Expands Service Across Five Existing Metropolitan Markets",
+    "description": "Waymo reports that its service area has expanded across five existing metropolitan markets, adding more than 230 square miles of coverage.",
+    "original": "2026-12-08",
+    "published": "2026-12-08",
+    "source": "https://waymo.com/blog/shorts/holidays-expansion-26/",
+    "paragraphs": [
+      "Waymo reports that its service area has expanded across five existing metropolitan markets, adding more than 230 square miles of coverage.",
+      "The announcement concerns expanding the footprint where Waymo already operates, not five newly entered cities. Its earlier year-end review describes 15 available metropolitan areas and service at six airports. Neither figure measures incremental revenue or demand.",
+      "Related shows:\n- [Robotaxi Report](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotaxi-report)\n- [Long Haul Autonomy](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=long-haul-autonomy)"
+    ],
+    "audio": {
+      "id": "16ba48b4-e1fa-4763-83ec-a658daee73fc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/16ba48b4-e1fa-4763-83ec-a658daee73fc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "university-of-utah-announces-new-robotics-degrees-and-certificates-2024-08-21",

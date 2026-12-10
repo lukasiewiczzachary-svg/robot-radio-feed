@@ -1245,6 +1245,18 @@
       "feed": "shows/long-haul-autonomy/feed.xml",
       "items": [
         {
+          "audio": "audio/cd7babb2-41ef-44ce-868d-a1bde6c89887.mp3",
+          "audio_bytes": 2407488,
+          "audio_sha256": "1db1e50666f1b22ec60c0a8d1f10c46a66db64be2b0bb98f9a6b8fd7d6eeaf26",
+          "event_id": "long-haul-autonomy-lotte-global-logistics-and-mars-auto-announce-freight-initiative-2026-12-09",
+          "guid": "cd7babb2-41ef-44ce-868d-a1bde6c89887",
+          "locale": "en-us",
+          "source_ids": [
+            "011e0f0cb6ba238bfcea3c4730928bb91ed543d44b752b97debaa483e05232a0"
+          ],
+          "source_url": "https://lottegl.com/mobile/company/pr/view?field=&no=PR2026120949015&page=1&query=&type=PR"
+        },
+        {
           "audio": "audio/7920ca3b-74f9-11a8-6491-89e1377c4ebf.mp3",
           "audio_bytes": 2514694,
           "audio_sha256": "7920ca3b74f911a8649189e1377c4ebf7646246e4c5cb9cea91bf53dbc3b057d",
@@ -3255,6 +3267,32 @@
       "feed": "shows/robotaxi-report/feed.xml",
       "items": [
         {
+          "audio": "audio/16ba48b4-e1fa-4763-83ec-a658daee73fc.mp3",
+          "audio_bytes": 2471018,
+          "audio_sha256": "1162357908751ab66082d3329f33ebb8a1611c434021d6961c8a13e0c610243d",
+          "event_id": "robotaxi-report-waymo-expands-service-across-five-existing-metropolitan-markets-2026-12-08",
+          "guid": "16ba48b4-e1fa-4763-83ec-a658daee73fc",
+          "locale": "en-us",
+          "source_ids": [
+            "adb9436ffd6247fc0cb08617fc2e49101b78ecbb4930da3e2c4236eb8175bc37",
+            "167cc623da8d11cec304496a4d1160eb4a647dac377515686593741612d383cd"
+          ],
+          "source_url": "https://waymo.com/blog/shorts/holidays-expansion-26/"
+        },
+        {
+          "audio": "audio/0a4ca703-c569-4737-a14f-d9fe96c464c2.mp3",
+          "audio_bytes": 2891694,
+          "audio_sha256": "ed5b75ece8bfed4b35cd8939d11b2983787ed881388e5537bccc317ca44cfd72",
+          "event_id": "robotaxi-report-rivian-and-uber-mark-second-partnership-milestone-2026-12-09",
+          "guid": "0a4ca703-c569-4737-a14f-d9fe96c464c2",
+          "locale": "en-us",
+          "source_ids": [
+            "0f22736b990a05ab54af369ccaf79561db6f97cda331729b4f88d91a8f7be28a",
+            "8eaf2c0585806914cf7ae67a6e4dce1849283b3c7110f7ec60aed855bff1219f"
+          ],
+          "source_url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+        },
+        {
           "audio": "audio/a3706b49-438b-5ac7-bf8a-16005403c322.mp3",
           "audio_bytes": 2127455,
           "audio_sha256": "bcf78afebd3ac5ceb0387b5e8162b918790f9420a6b95960d9f382715a1ebe2d",
@@ -3320,6 +3358,18 @@
     "robotics-capital": {
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
+        {
+          "audio": "audio/19193360-c651-4920-974a-854cbb6fe954.mp3",
+          "audio_bytes": 2498395,
+          "audio_sha256": "f6b51a98dd2f994eea09c37cf30f117ee9bf99bfde8e8106d4f29d5c6e54c836",
+          "event_id": "robotics-capital-panasonic-invests-in-noble-machines-2026-12-09",
+          "guid": "19193360-c651-4920-974a-854cbb6fe954",
+          "locale": "en-us",
+          "source_ids": [
+            "acb368cee967f188c0703d7710ecaaca4e23c6792a7e461875476e6ba324c39f"
+          ],
+          "source_url": "https://news.panasonic.com/global/press/en261209-2"
+        },
         {
           "audio": "audio/a200aa04-107a-5f31-826b-d22cfa491608.mp3",
           "audio_bytes": 2544578,

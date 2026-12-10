@@ -1,6 +1,54 @@
 [
   {
     "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Panasonic Invests in Noble Machines Through Its Venture Fund",
+    "description": "Panasonic Corporation announced an undisclosed investment in California robotics company Noble Machines through the Panasonic Kurashi Visionary Fund, jointly managed with SBI Investment.",
+    "date": "2026-12-10T19:44:09.927221Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/19193360-c651-4920-974a-854cbb6fe954.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 312,
+    "guid": "19193360-c651-4920-974a-854cbb6fe954"
+  },
+  {
+    "lang": "en",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "title": "Rivian and Uber Mark a Second Partnership Milestone",
+    "description": "Rivian presented its planned Uber rideshare vehicle and reported reaching a second partnership milestone, enabling further investment. The amount was not disclosed in the December 9 announcement.",
+    "date": "2026-12-10T19:44:09.927221Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0a4ca703-c569-4737-a14f-d9fe96c464c2.mp3",
+    "feed": "/robot-radio-feed/shows/robotaxi-report/feed.xml",
+    "duration": 361,
+    "guid": "0a4ca703-c569-4737-a14f-d9fe96c464c2"
+  },
+  {
+    "lang": "en",
+    "show": "long-haul-autonomy",
+    "show_name": "Long Haul Autonomy",
+    "title": "Lotte Global Logistics and Mars Auto Announce a Freight Initiative",
+    "description": "Lotte Global Logistics announced a commercial freight initiative in South Korea with Mars Auto, following several years of collaboration.",
+    "date": "2026-12-10T19:44:09.927221Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd7babb2-41ef-44ce-868d-a1bde6c89887.mp3",
+    "feed": "/robot-radio-feed/shows/long-haul-autonomy/feed.xml",
+    "duration": 301,
+    "guid": "cd7babb2-41ef-44ce-868d-a1bde6c89887"
+  },
+  {
+    "lang": "en",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "title": "Waymo Expands Service Across Five Existing Metropolitan Markets",
+    "description": "Waymo reports that its service area has expanded across five existing metropolitan markets, adding more than 230 square miles of coverage.",
+    "date": "2026-12-10T19:44:09.927221Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/16ba48b4-e1fa-4763-83ec-a658daee73fc.mp3",
+    "feed": "/robot-radio-feed/shows/robotaxi-report/feed.xml",
+    "duration": 309,
+    "guid": "16ba48b4-e1fa-4763-83ec-a658daee73fc"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "University of Utah Announces New Robotics Degrees and Certificates",
