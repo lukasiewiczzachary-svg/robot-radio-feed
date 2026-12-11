@@ -3372,6 +3372,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/53a81f62-14bc-5d35-956e-d722d3baf965.mp3",
+          "audio_bytes": 2618975,
+          "audio_sha256": "f119a161ad57f826d580913f75f07ded1019ac7fa22965a0d613cf477780dcef",
+          "event_id": "robotics-capital-doosan-robotics-and-enerbility-cancel-proposed-demerger-merger-2024-12-10",
+          "guid": "53a81f62-14bc-5d35-956e-d722d3baf965",
+          "locale": "en-us",
+          "source_ids": [
+            "3be3fb3e61419780edf6317d6212e4078a43958fc942686e3a1a918ccb9eabfe"
+          ],
+          "source_url": "https://kind.krx.co.kr/external/2024/12/10/000341/20241210001130/11344.htm"
+        },
+        {
+          "audio": "audio/5fed1972-b22e-58ed-8cb2-5636ab2f40af.mp3",
+          "audio_bytes": 2528905,
+          "audio_sha256": "1f6fea0da4915c2d3ef204f758b9baf5ee3e1fd61512d6d20053790e51609420",
+          "event_id": "robotics-capital-zainar-raises-190-million-at-a-3-5-billion-valuation-2026-12-10",
+          "guid": "5fed1972-b22e-58ed-8cb2-5636ab2f40af",
+          "locale": "en-us",
+          "source_ids": [
+            "2d4366854762275ad1406a91248ffa46893f4024a6572bf6859d7d8e4b3b41b6"
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+        },
+        {
+          "audio": "audio/8c5db71b-d35b-594b-9ceb-330d94e2fd1b.mp3",
+          "audio_bytes": 2537891,
+          "audio_sha256": "30957f764067ad74a0446843c9d591f6b6876af53fb2c0e6ff5cecd3ef52dff9",
+          "event_id": "robotics-capital-slip-robotics-raises-60-million-in-series-c-2026-12-10",
+          "guid": "8c5db71b-d35b-594b-9ceb-330d94e2fd1b",
+          "locale": "en-us",
+          "source_ids": [
+            "8ac6da5147d1d331ef56022692a9713b97a9050911ce9060a626250d651f3979"
+          ],
+          "source_url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
+        },
+        {
           "audio": "audio/309e4403-a38f-5e65-a4d2-cf91bab968e3.mp3",
           "audio_bytes": 2563178,
           "audio_sha256": "33fb376f81bd2f7081effb0ad1d20d4a6c088bf01f8f7e4ba43dd4a1f1e9ebe7",
@@ -6907,6 +6943,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/b2876660-763e-5692-acee-651f7e7f8369.mp3",
+          "audio_bytes": 2670802,
+          "audio_sha256": "507a90e289026b78e614b05bbe083d74397c4e444858dad63953bd6281cc1f00",
+          "event_id": "the-human-shift-toronto-robotics-institute-honors-cristina-amon-and-james-drake-2020-12-10",
+          "guid": "b2876660-763e-5692-acee-651f7e7f8369",
+          "locale": "en-us",
+          "source_ids": [
+            "397c8bcb536f4cf28d2d8097e948d426598fa3f9b324b8c72430591c05fd033e"
+          ],
+          "source_url": "https://robotics.utoronto.ca/news/uoft-robotics-champions-named-to-order-of-canada-2/"
+        },
+        {
+          "audio": "audio/2e3acb39-dd08-5fa5-8950-277ab43caa05.mp3",
+          "audio_bytes": 2482512,
+          "audio_sha256": "c7d2d9bd24ca8a304493d2598ef922d309dae186fc40a4e2d6c8ebc66f7fbebb",
+          "event_id": "the-human-shift-kraneshares-says-its-new-york-robotics-showroom-is-open-2026-12-10",
+          "guid": "2e3acb39-dd08-5fa5-8950-277ab43caa05",
+          "locale": "en-us",
+          "source_ids": [
+            "765fd97071171f862579d53df74f334eb74969814a3e9806d94df2a1abe0c116"
+          ],
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419149/0/en/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots.html"
+        },
         {
           "audio": "audio/baa7408d-6cb9-59f4-b4e4-501a4287c0fc.mp3",
           "audio_bytes": 2685221,
