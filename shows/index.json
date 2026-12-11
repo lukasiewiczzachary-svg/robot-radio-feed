@@ -3372,6 +3372,42 @@
       "feed": "shows/robotics-capital/feed.xml",
       "items": [
         {
+          "audio": "audio/309e4403-a38f-5e65-a4d2-cf91bab968e3.mp3",
+          "audio_bytes": 2563178,
+          "audio_sha256": "33fb376f81bd2f7081effb0ad1d20d4a6c088bf01f8f7e4ba43dd4a1f1e9ebe7",
+          "event_id": "robotics-capital-osaro-closes-series-b-extension-total-funding-reaches-37-million-2020-12-10",
+          "guid": "309e4403-a38f-5e65-a4d2-cf91bab968e3",
+          "locale": "en-us",
+          "source_ids": [
+            "9afd38a3acffeea709a69ae3b3028967526116744434ab2c6da01f0cc620ee81"
+          ],
+          "source_url": "https://www.osaro.com/blog/osaro-closes-series-b-funding"
+        },
+        {
+          "audio": "audio/16cba08f-45bd-5304-abeb-e08538498e97.mp3",
+          "audio_bytes": 2716360,
+          "audio_sha256": "ffe8350c4c36ed5fc1842c14a8f84829f1f4f447ea3b48443a9e38344d1d1b27",
+          "event_id": "robotics-capital-generative-bionics-closes-70-million-funding-round-2025-12-09",
+          "guid": "16cba08f-45bd-5304-abeb-e08538498e97",
+          "locale": "en-us",
+          "source_ids": [
+            "64f885de97a881c56245b5ea605092d00dfd1ffa992fa9f1b2052781117b1215"
+          ],
+          "source_url": "https://news.gbionics.ai/?article=company-launch&lang=en"
+        },
+        {
+          "audio": "audio/943f8552-3eec-5fd1-9d00-d69799709536.mp3",
+          "audio_bytes": 2672265,
+          "audio_sha256": "e83f76dc8e60c75eb3176b0c4e688a29d0a9c4626db6e48c877b74b36b5879f5",
+          "event_id": "robotics-capital-vittaazio-plans-a-270-crore-rupee-manufacturing-investment-2026-12-08",
+          "guid": "943f8552-3eec-5fd1-9d00-d69799709536",
+          "locale": "en-us",
+          "source_ids": [
+            "7651201a9d3c0b6ce56b7cc803d0e7695bb9beebd3896c6196d086ca263229d5"
+          ],
+          "source_url": "https://vittaazio.com/Vittaazio-to-Establish-Indias-First-Fully-Automated-Furniture-Manufacturing-Facility-in-Ahmedabad.aspx"
+        },
+        {
           "audio": "audio/5ce8f360-118f-58a7-813c-57788aa6f368.mp3",
           "audio_bytes": 2450956,
           "audio_sha256": "6ea058af6ef46ca25933631ed9911c9c345a96e04f81322d4b036cd735e7e5dd",
@@ -6871,6 +6907,30 @@
     "the-human-shift": {
       "feed": "shows/the-human-shift/feed.xml",
       "items": [
+        {
+          "audio": "audio/baa7408d-6cb9-59f4-b4e4-501a4287c0fc.mp3",
+          "audio_bytes": 2685221,
+          "audio_sha256": "218899134eb91a9d5db5c12292ebbe1b9a8008ffde105107d0b60738d932bd15",
+          "event_id": "the-human-shift-oakland-university-recognizes-khalid-mirza-for-robotics-education-service-2020-12-10",
+          "guid": "baa7408d-6cb9-59f4-b4e4-501a4287c0fc",
+          "locale": "en-us",
+          "source_ids": [
+            "fcd4518c7046f444ecf377ff18c1a207afcdf963ccb8de5741e5c0296b5f3c90"
+          ],
+          "source_url": "https://www.oakland.edu/oaklandengineer/highlights/2020/engineering-awards/"
+        },
+        {
+          "audio": "audio/2ea5e601-3d2a-55f6-99fd-099ffa628445.mp3",
+          "audio_bytes": 2686267,
+          "audio_sha256": "5df558c5248288edcedf37daabd8adf5f442a0aaa5014da5dbca5cb98a4456a7",
+          "event_id": "the-human-shift-stem-hacks-brings-135-students-together-for-sixth-annual-challenge-2023-12-10",
+          "guid": "2ea5e601-3d2a-55f6-99fd-099ffa628445",
+          "locale": "en-us",
+          "source_ids": [
+            "8c943145757f7e75cd07085a64dd036672b0f40452f8391a5048e719c06fe438"
+          ],
+          "source_url": "https://mathstronauts.ca/stem-hacks-2023/"
+        },
         {
           "audio": "audio/35466a48-1ccc-55b1-a878-06ec0d76b43b.mp3",
           "audio_bytes": 2453673,
