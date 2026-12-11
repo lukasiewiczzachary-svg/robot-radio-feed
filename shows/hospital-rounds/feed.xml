@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Hospital Rounds</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=hospital-rounds</link>
 <description>Hospital Rounds follows robots moving supplies and specimens through clinical buildings. Episodes examine a Moxi delivery run and how nurses study the fit between robots and rounds. Reporting stays with the day-to-day work: who requests the delivery, which doors and corridors the robot must navigate, who takes over if the normal route fails, and what the handoff means for the person on shift. The show distinguishes a product announcement from evidence collected in a hospital, and it does not treat support for clinical logistics as a claim about patient outcomes.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg</url><title>Hospital Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg</url><title>Hospital Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=hospital-rounds</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Moxi 2.0 and the hospital delivery run</title>

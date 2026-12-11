@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Robot Radio</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-radio</link>
 <description>Robot Radio covers the work behind robotics, from the research bench to factories, hospitals, farms, warehouses, and the places where automated systems share space with people. Its editorial approach starts with the original record: what a team built or proposed, when it said so, and what remains unknown. A patent, a field trial, a purchase, and a product launch are treated as different kinds of evidence. Dedicated shows take those stories deeper for their own audiences. The focus throughout is what the machine does, who makes decisions, and what changes when the technology enters regular use.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/cover.jpg</url><title>Robot Radio</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/cover.jpg</url><title>Robot Radio</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-radio</link></image>
 <item>
 <title>When Chang’e-5 Landed on the Moon</title>
 <description>&lt;p&gt;China National Space Administration announced December 1, 2020 that Chang’e-5 had landed on the Moon and transmitted images. Its planned collection of lunar samples was still ahead at the time of the report; this historical episode distinguishes the achieved landing from later scientific results.&lt;/p&gt;&lt;p&gt;Related shows: - [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift) - [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-radio/en/when-change-5-landed-on-the-moon-2020-12-01/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.cnsa.gov.cn/n6758823/n6758838/c6810683/content.html&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital&quot;&gt;Robotics Capital&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Delivery by Air</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=delivery-by-air</link>
 <description>Delivery by Air follows commercial drone delivery from loading and dispatch to the point where a person receives the package. Episodes examine the route, the payload, and the handoffs that make a flight useful. The archive includes Vietnam Post adding a drone leg to a harvest route and the practical demands of delivering to a home. The reporting separates a completed demonstration from a regular service and explains where weather, local rules, and ground crews still shape the result. The aircraft may get the attention, but the show follows the entire delivery.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/cover.jpg?v=ba284a8a9f5d"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/cover.jpg?v=ba284a8a9f5d</url><title>Delivery by Air</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/cover.jpg?v=ba284a8a9f5d"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/delivery-by-air/cover.jpg?v=ba284a8a9f5d</url><title>Delivery by Air</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=delivery-by-air</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Vietnam Post Adds a Drone Leg to the Harvest</title>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Remote Hands</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=remote-hands</link>
 <description>Remote Hands follows the people operating robots at a distance and the tools that let them see, point, and act. The archive looks at teaching a robot through the operator’s movement, comparing views of a remote arm, and designing a hand controller for pointing. Episodes ask what the interface makes visible, what it leaves ambiguous, and how the equipment helps an operator recover from a wrong move. The show distinguishes direct teleoperation, recorded teaching, and systems that carry out part of a task without a live command. Seeing a move is not the same as feeling it.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg</url><title>Remote Hands</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/cover.jpg</url><title>Remote Hands</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=remote-hands</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Hand Gestures Change How Operators Direct Simulated Robots</title>

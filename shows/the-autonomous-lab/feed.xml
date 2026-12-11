@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>The Autonomous Lab</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-autonomous-lab</link>
 <description>The Autonomous Lab follows instruments and automated workflows that help people run experiments and process samples. The archive examines a method for comparing two wavelengths in one sample and a design for keeping track of where one liquid sample ends and the next begins. Episodes explain what the instrument measures, how it handles the sample, and what people still need to check. Reporting separates a repeatable procedure from the interpretation of its results, and a proposed machine from one used to support actual lab work. The sample path matters, too.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/cover.jpg</url><title>The Autonomous Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-autonomous-lab/cover.jpg</url><title>The Autonomous Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-autonomous-lab</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Comparing two wavelengths in one sample</title>

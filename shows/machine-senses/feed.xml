@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Machine Senses</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses</link>
 <description>Machine Senses follows the cameras, lidar, rangefinders and other instruments that give a robot a view of its surroundings. We look at what each device actually measures, how software turns those measurements into a decision, and which conditions can make that decision less reliable. Episodes move between current applications and the older work behind them, from spotting the shape of a bottle to reading the position of a load. A better laboratory result is not always a better field result. The show is for people who want to understand where a robot’s view comes from and where it breaks down.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/cover.jpg</url><title>Machine Senses</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>MicroVision and Vueron Plan Roadside Sensing Collaboration</title>

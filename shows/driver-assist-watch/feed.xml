@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Driver Assist Watch</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=driver-assist-watch</link>
 <description>Driver Assist Watch covers features that help people steer, control speed, or respond to the road without turning a car into a driverless vehicle. Episodes look at how two assistance lines share an engineering base and revisit the problem of keeping a sensible gap behind another vehicle. The show explains when a feature is intended to act, how drivers are expected to stay involved, and which claims the source actually supports. It distinguishes an idea, a test, and a feature drivers can use, without assuming the same behavior across models or roads.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/cover.jpg?v=6fbd64d054ca"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/cover.jpg?v=6fbd64d054ca</url><title>Driver Assist Watch</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/cover.jpg?v=6fbd64d054ca"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/cover.jpg?v=6fbd64d054ca</url><title>Driver Assist Watch</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=driver-assist-watch</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Two Driver Assistance Lines, One Shared Base</title>

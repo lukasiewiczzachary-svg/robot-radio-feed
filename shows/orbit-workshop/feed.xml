@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Orbit Workshop</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=orbit-workshop</link>
 <description>Orbit Workshop follows the work of building, repairing, and moving equipment beyond Earth. It covers experiments in orbital welding, plans for satellite servicing, and the logistics of buying a ride for hardware headed to the Moon. Episodes ask what happens when a familiar shop-floor task has to work in a spacecraft: how to hold a part, where the tools go, and how an operator can tell what actually happened. The archive distinguishes a proposed technique from an experiment cleared to fly or a service ordered, so listeners can follow each step without mistaking a plan for a result.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg?v=9a9927923652"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg?v=9a9927923652</url><title>Orbit Workshop</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg?v=9a9927923652"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/cover.jpg?v=9a9927923652</url><title>Orbit Workshop</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=orbit-workshop</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A Floating Camera Gets Another Check Inside Kibo</title>

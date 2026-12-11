@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Robot Reinforcement Learning</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-reinforcement-learning</link>
 <description>Robot Reinforcement Learning covers systems that improve through practice and feedback rather than being given every movement in advance. The archive includes a robot learning when to adjust its grasp, with attention to the information it receives as it tries again. Episodes ask what the system is rewarded for, what happened during training, and whether performance was measured on unfamiliar objects or situations. The show keeps progress in a controlled experiment distinct from reliable operation around people, equipment, or changing conditions.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/cover.jpg</url><title>Robot Reinforcement Learning</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/cover.jpg</url><title>Robot Reinforcement Learning</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-reinforcement-learning</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A robot learns when to adjust its grasp</title>

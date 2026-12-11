@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Driverless Transit</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=driverless-transit</link>
 <description>Driverless Transit follows automation in shuttles, buses and other shared passenger services. We look at how a vehicle enters a route, the role of an onboard or remote operator, and what happens when traffic, weather or passenger needs interrupt the plan. A demonstration on a closed course, a public trial and regular transit service are different things. Each episode asks what an operator actually put into service and what evidence is available about boarding, transfers, accessibility and reliability. Follow the show for the decisions that turn a vehicle into a service people can use.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/cover.jpg</url><title>Driverless Transit</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driverless-transit/cover.jpg</url><title>Driverless Transit</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=driverless-transit</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A Supplier for the Test Vehicle</title>

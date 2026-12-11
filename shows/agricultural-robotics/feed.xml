@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Agricultural Robotics</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics</link>
 <description>Agricultural Robotics covers machines built for fields, orchards and harvest jobs. We follow what makes a farm different from a factory: plants vary within a row, soil and weather change, and the right moment to act may be brief. Episodes look at how equipment identifies what it should pick, thin or move; how it handles what it must leave alone; and what a prototype or pilot can actually show. The show brings together archival designs and current trials. It is for growers, operators and engineers who want to know which part of a farm task a machine can take on, and under what conditions.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/cover.jpg?v=2c6062d1e6ec</url><title>Agricultural Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=agricultural-robotics</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Speria and Apelie Robotics Explore Poultry-Farm Automation</title>

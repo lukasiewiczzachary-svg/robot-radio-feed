@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Inspection Rounds</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=inspection-rounds</link>
 <description>Inspection Rounds follows robots and automated instruments that look for problems in plants, utilities, and infrastructure. Episodes explain what a weld image can reveal, what can remain hidden, and why an optical scanner might skip selected regions rather than treat every surface alike. The show follows the evidence from the sensor and its path through a facility to the person deciding whether to inspect again or keep equipment in service. It distinguishes a useful measurement or repeatable route from a claim that every relevant defect has been found.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg?v=d287bc18717d"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg?v=d287bc18717d</url><title>Inspection Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg?v=d287bc18717d"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/cover.jpg?v=d287bc18717d</url><title>Inspection Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=inspection-rounds</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When a Camera Looked for Missing Screws</title>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Permission to Operate</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=permission-to-operate</link>
 <description>Permission to Operate covers the public rules that determine where and how automated systems can be tested or used. Episodes follow delivery-device laws and highway restrictions and distinguish an introduced bill, an adopted rule, and an authorization that actually applies. The reporting asks who has authority, what activity the source addresses, and where responsibility or limits remain unclear. For older stories, the archive explains what a reader could have known when the original source appeared, rather than presenting later developments as if they were already settled.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg</url><title>Permission to Operate</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/cover.jpg</url><title>Permission to Operate</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=permission-to-operate</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Norbert Health Reports FDA Clearance for Its Sensing Device, Not Its Robot</title>

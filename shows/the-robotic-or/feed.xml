@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>The Robotic OR</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or</link>
 <description>The Robotic OR covers surgical platforms, documented uses, and the decisions public regulators make about specific systems. The archive includes a European conformity-mark announcement for a robotic catheter system and an FDA decision about a particular surgical device. Episodes distinguish what the record says about a named system from wider claims about robotic surgery or patient outcomes. The reporting asks who operates the equipment, what part of a procedure the source describes, and where the evidence stops. It does not give advice about individual care.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cover.jpg</url><title>The Robotic OR</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/cover.jpg</url><title>The Robotic OR</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Bristol Charity Launches £600,000 Appeal for Planned Pediatric Surgical Robot Purchase</title>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Aerial Survey Robotics</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=aerial-survey-robotics</link>
 <description>Aerial Survey Robotics covers drones and other uncrewed aircraft that map terrain, inspect structures, and collect environmental measurements. Episodes follow the work from flight plan to interpretation: what the aircraft carries, where it is allowed to fly, and how researchers tell a useful observation from noise or disturbance. The archive includes a study of how whales respond to an aircraft overhead and a test of atmospheric sampling. A flight is only part of the result; the show asks what the measurements can support and what still needs to be checked on the ground.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg</url><title>Aerial Survey Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/cover.jpg</url><title>Aerial Survey Robotics</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=aerial-survey-robotics</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>Reading a Forest Road From Above</title>

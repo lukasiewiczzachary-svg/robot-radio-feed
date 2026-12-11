@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>The Manipulation Lab</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab</link>
 <description>The Manipulation Lab covers research on getting robots to recognize, grasp, and manipulate parts and objects. The archive includes a machine that reads a drawing and searches for the parts, alongside a report on moving robot software between labs. Episodes explain what the robot is asked to do, what information or equipment the researchers provide, and whether results travel beyond the original setup. A working demonstration answers a specific question; the show makes clear which part of a handling task was tested and what remains open. Practice is not proof of transfer.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/cover.jpg</url><title>The Manipulation Lab</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When Changing an Arm’s Shape Changed Its Motion</title>

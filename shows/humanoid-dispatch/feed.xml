@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Humanoid Dispatch</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=humanoid-dispatch</link>
 <description>Humanoid Dispatch covers human-shaped robots and the work companies are trying to put them to. We look beyond the stage demo: who is testing the robot, what task it is meant to perform, how much support it needs, and what results are actually public. A deployment announcement, a pilot in a factory and a robot completing work across shifts are different milestones. The show follows those distinctions through manufacturing plans, customer trials, and changes to hardware and software. Start here if you want to understand where humanoids might fit in an operation and where the case is still open.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/cover.jpg</url><title>Humanoid Dispatch</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/cover.jpg</url><title>Humanoid Dispatch</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=humanoid-dispatch</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Naming Two Robots, One Bound for Space</title>

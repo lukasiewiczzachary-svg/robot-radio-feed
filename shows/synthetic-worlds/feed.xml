@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Synthetic Worlds</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds</link>
 <description>Synthetic Worlds looks at virtual environments and generated examples used to build or test robot behavior. The archive revisits a robot simulation that forced programmers to consider how they described behavior, then examines later research on closing the gap between simulated and physical results. Episodes ask what the model includes, what it leaves out, and whether an apparent improvement survives a test on hardware. The show distinguishes an environment useful for studying a question from evidence that a robot can handle the real job reliably.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When Robot Simulation Came to AWS G6e</title>

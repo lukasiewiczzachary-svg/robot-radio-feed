@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Robot Grippers</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers</link>
 <description>Robot Grippers looks at the parts of a robot that first touch the work: fingers, jaws, suction cups and the sensors that help them hold, move and release objects. We follow designs through their trade-offs. A grip that works on one rigid part may not handle a soft, wet or oddly shaped object, and a strong grip can still damage what it holds. Episodes compare prototype claims with the demonstrations behind them and look at what a design would need to work repeatedly. For people building or buying robot hands, the question is not just what it can pick up, but what it can put down intact.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg</url><title>Robot Grippers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg</url><title>Robot Grippers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When Similar Shapes Did Not Always Mean the Same Grasp</title>

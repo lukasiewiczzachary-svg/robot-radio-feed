@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Recovery Machines</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=recovery-machines</link>
 <description>Recovery Machines covers robots and assistive equipment used in rehabilitation, mobility, and physical therapy. The archive revisits a chair designed to switch from wheels to tracks, examines how a wheelchair fits into an entire trip, and follows a rehabilitation robot that measures arm movement. Episodes explain what a device can help a person or clinician do without treating a design, measurement, or early study as proof of a health outcome. The show follows the setting as closely as the machine, from the surfaces people cross to the goals they set.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/cover.jpg</url><title>Recovery Machines</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/recovery-machines/cover.jpg</url><title>Recovery Machines</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=recovery-machines</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>A 1970 Wheelchair Design Combines Wheels and Tracks</title>

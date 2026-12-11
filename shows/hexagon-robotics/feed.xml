@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Hexagon Robotics Report</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=hexagon-robotics</link>
 <description>Independent Robot Radio reporting on Hexagon Robotics' engineering, products and industrial programs; not affiliated with or endorsed by Hexagon, Volvo Cars or NVIDIA.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>

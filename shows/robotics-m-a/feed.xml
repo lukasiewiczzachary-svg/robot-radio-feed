@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Robotics M&amp;A</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-m-a</link>
 <description>Robotics M&amp;A follows what changes when a buyer takes control of a robotics company or two firms agree to work together. The archive pairs Amazon’s agreement to buy Kiva Systems with Hyundai Motor Group’s completed acquisition of a controlling interest in Boston Dynamics. Episodes separate a signed agreement from a completed deal, distinguish a purchase price from a stated valuation, and ask what the parties say they want from the transaction. The show covers control, products, distribution, and the integration work left after an announcement. Some plans never close.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/cover.jpg</url><title>Robotics M&amp;A</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/cover.jpg</url><title>Robotics M&amp;A</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-m-a</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Amazon agrees to buy warehouse robotics maker Kiva Systems</title>

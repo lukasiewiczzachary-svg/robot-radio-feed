@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Below the Surface</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=below-the-surface</link>
 <description>Below the Surface looks at robots working underwater, from tethered vehicles lowered into the deep ocean to machines designed to travel and hold position on their own. Episodes describe what the vehicle sees or measures, how it moves through currents, and what crews can command from a ship. The reporting follows what each design makes possible and uses the source record to distinguish a planned capability from one demonstrated during a dive. Decisions about power, communications, navigation, and the tether matter as much as the depth a vehicle can reach.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/cover.jpg?v=c4caa00f2691"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/cover.jpg?v=c4caa00f2691</url><title>Below the Surface</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/cover.jpg?v=c4caa00f2691"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/cover.jpg?v=c4caa00f2691</url><title>Below the Surface</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=below-the-surface</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When a Robot Was Designed to Help Protect Shipwrecks</title>

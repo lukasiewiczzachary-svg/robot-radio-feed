@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Defense Autonomy Brief</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=defense-autonomy-brief</link>
 <description>Defense Autonomy Brief covers public reporting on government procurement, research testing, and oversight of autonomous systems. An archive item concerns the acquisition of a cargo-aircraft prototype for ship-resupply research. The show asks what an agency bought, what evidence it sought, and which decisions the public record actually documents. A contract award, a research test, and acceptance into service are treated as separate events. The focus is accountability and the limits of public evidence, not instructions for operating or deploying defense equipment.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/cover.jpg</url><title>Defense Autonomy Brief</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/defense-autonomy-brief/cover.jpg</url><title>Defense Autonomy Brief</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=defense-autonomy-brief</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>A cargo aircraft prototype is acquired for ship resupply research</title>

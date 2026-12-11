@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Texas Robotics Report</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/texas-robotics/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=texas-robotics</link>
 <description>Independent coverage of robotics research, training and civilian industry across Texas, not any university's program. An independent Robot Radio show, not affiliated with or endorsed by Walmart or the University of Texas at Austin.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>

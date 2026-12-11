@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Autonomous Surface Vessels</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=autonomous-surface-vessels</link>
 <description>Autonomous Surface Vessels follows the systems that navigate ships and smaller craft while keeping people informed about what happens on the water. Episodes trace how a vessel holds position, what designers expect a ship to handle on its own, and where a crew or a shore team still has to intervene. The archive separates familiar marine control problems from newer autonomy claims and shows how wind, current, traffic, and the job at hand shape the comparison. Coverage makes clear whether the evidence is a proposed design, a trial, or a service actually operating.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/cover.jpg?v=053ba34083e4"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/cover.jpg?v=053ba34083e4</url><title>Autonomous Surface Vessels</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/cover.jpg?v=053ba34083e4"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/cover.jpg?v=053ba34083e4</url><title>Autonomous Surface Vessels</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=autonomous-surface-vessels</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>The Next Step for Autonomous Ships</title>

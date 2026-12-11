@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Ocean Instruments</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=ocean-instruments</link>
 <description>Ocean Instruments follows the devices that measure the ocean and bring samples back to the surface. We look at what an instrument senses or collects, how it reaches the right depth, how operators know the sample came from the intended place, and what can go wrong before the data gets home. Episodes bring together historical designs and current research tools for ocean scientists and engineers. A paper design, a test at sea and a system that can repeat a measurement at sea offer different kinds of evidence. This show is about telling those apart and understanding what the instruments reveal.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8</url><title>Ocean Instruments</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/cover.jpg?v=280082e292a8</url><title>Ocean Instruments</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=ocean-instruments</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Underwater Depth Maps Still Miss Fine Detail</title>

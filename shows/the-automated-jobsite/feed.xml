@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>The Automated Jobsite</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-automated-jobsite</link>
 <description>The Automated Jobsite covers automation in construction, from machines that move material to systems that revisit a changing worksite. The archive looks at what can change between inspection rounds and at a patent aimed at reducing the swing of a suspended crane load. Episodes follow the task itself, including what the machine has to sense or control and where people still have to intervene. They distinguish a proposed mechanism, a field demonstration, and equipment used in regular work, because each answers a different question about a site. Site conditions matter, too.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg</url><title>The Automated Jobsite</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/cover.jpg</url><title>The Automated Jobsite</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-automated-jobsite</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Tecnalia Plans a Robot Team for Timber Construction</title>

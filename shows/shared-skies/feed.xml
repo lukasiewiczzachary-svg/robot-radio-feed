@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Shared Skies</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=shared-skies</link>
 <description>Shared Skies examines how drones and other uncrewed aircraft fit into airspace already used by helicopters, planes and emergency crews. We cover traffic information, flight coordination, test programs and the rules that determine who can fly where. Episodes look at practical details: whether a dispatcher can see an active drone, how operators share information and what a new capability does or does not authorize. A demonstration is not an approval, and an approval is not proof of routine service. Follow the show for the operational questions behind safer shared airspace.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/cover.jpg</url><title>Shared Skies</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/shared-skies/cover.jpg</url><title>Shared Skies</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=shared-skies</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When a Rescue Drone Shows Up on the Display</title>

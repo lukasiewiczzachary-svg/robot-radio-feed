@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>The Safety Case</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case</link>
 <description>The Safety Case follows the evidence behind claims that automated equipment can be used within defined limits. The archive looks at what a robot safety demonstration can establish and at a control system designed to follow a sequence while operators retain authority. Episodes distinguish standards, safeguards, test results, and decisions to accept risk. The show asks what was assessed, which conditions were excluded, and whether the source supports the claim being made. It focuses on the record linking designers, testers, and the people who put equipment into service.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg</url><title>The Safety Case</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/cover.jpg</url><title>The Safety Case</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Review Finds Safety and Reliability Information Gaps in Visual Assistive Tools</title>

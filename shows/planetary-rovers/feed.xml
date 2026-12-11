@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Planetary Rovers</title>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml</link>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=planetary-rovers</link>
 <description>Planetary Rovers follows the machines that travel the surfaces of the Moon, Mars and other worlds. From wheels and steering to navigation and onboard decisions, we look at how engineers design for terrain a rover cannot fully see until it arrives. Episodes use mission records, test reports and design studies to separate what flew, what was tested on Earth and what stayed on paper. We pay attention to what an operator could see and change from a distance, and what the rover had to manage for itself. Listen to understand how a machine moves when getting it unstuck is not a simple service call.</description>
 <language>en-us</language>
 <itunes:author>Robot Radio</itunes:author>
@@ -10,7 +10,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml" rel="self" type="application/rss+xml"/>
-<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/cover.jpg</url><title>Planetary Rovers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml</link></image>
+<itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/cover.jpg</url><title>Planetary Rovers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=planetary-rovers</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>Perseverance Surpasses Opportunity’s Mars Distance Record</title>
