@@ -6,7 +6,8 @@
         "title": "Robot Imitation Learning",
         "links": {
           "spotify": "https://open.spotify.com/show/10MUa6BzKvCOZGu5Lyi23w",
-          "amazon": "https://music.amazon.com/podcasts/e48d00d6-db86-4f5e-b6bf-31218f36595b/robot-imitation-learning"
+          "amazon": "https://music.amazon.com/podcasts/e48d00d6-db86-4f5e-b6bf-31218f36595b/robot-imitation-learning",
+          "apple": "https://podcasts.apple.com/us/podcast/robot-imitation-learning/id6846185337"
         },
         "episodes": {
           "5e0f82b7-6343-c158-33fa-390c37611bfa": {
@@ -169,7 +170,8 @@
       "en-us": {
         "title": "The Safety Case",
         "links": {
-          "spotify": "https://open.spotify.com/show/6IPq1Brba83TAYCwQeITYY"
+          "spotify": "https://open.spotify.com/show/6IPq1Brba83TAYCwQeITYY",
+          "apple": "https://podcasts.apple.com/us/podcast/the-safety-case/id6846185508"
         },
         "episodes": {
           "08a8da07-e3e9-57a0-97a6-f420bf1eafb3": {
@@ -869,6 +871,24 @@
         "title": "Delivery by Air",
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/delivery-by-air/id6846187155"
+        },
+        "episodes": {}
+      }
+    },
+    "machine-senses": {
+      "en-us": {
+        "title": "Machine Senses",
+        "links": {
+          "apple": "https://podcasts.apple.com/us/podcast/machine-senses/id6846185775"
+        },
+        "episodes": {}
+      }
+    },
+    "the-automated-jobsite": {
+      "en-us": {
+        "title": "The Automated Jobsite",
+        "links": {
+          "apple": "https://podcasts.apple.com/us/podcast/the-automated-jobsite/id6846186821"
         },
         "episodes": {}
       }
