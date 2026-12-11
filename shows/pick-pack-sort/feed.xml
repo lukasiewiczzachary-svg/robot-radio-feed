@@ -12,30 +12,8 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg?v=20db0ef54774"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/cover.jpg?v=20db0ef54774</url><title>Pick, Pack, Sort</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
-<item>
-<title>When the Bag Carries Its Own Destination</title>
-<description>&lt;p&gt;U.S. Patent 3520406 was granted July 14, 1970 to John Charles Turner, assigned to Spott Electrical Company. It records an article-sorting invention and cites baggage handling as an intended application. The historical grant does not establish implementation, performance or contemporary system operation.&lt;/p&gt;&lt;p&gt;Related shows: - [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift) - [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/turner-baggage-routing-1970-07-14/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/0a/09/0c/4ea17c14ba5620/US3520406.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital&quot;&gt;Robotics Capital&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>288</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/turner-baggage-routing-1970-07-14/</link>
-<guid isPermaLink="false">d22fd066-27af-5386-a14b-ec8941116f54</guid>
-<pubDate>Sun, 06 Dec 2026 00:51:09 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/d22fd066-27af-5386-a14b-ec8941116f54-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d22fd066-27af-5386-a14b-ec8941116f54.mp3" length="2303207" type="audio/mpeg"/>
-</item>
-<item>
-<title>The Sorter That Can Wait</title>
-<description>&lt;p&gt;United States patent 3525432, granted August 25, 1970 to Rudolf F. Zurcher, describes a miniature-component sorting system. The patent addresses a coordination problem: a new component may be prepared while an earlier one is still being tested and classified, without advancing the next part before the first decision is complete.&lt;/p&gt;&lt;p&gt;The document is evidence of the proposed scheduling and sorting concept, not independently measured productivity gains or evidence of commercial adoption.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/miniature-chip-sorter-1970-08-25/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/ad/db/6f/936bb25213114c/US3525432.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>277</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/miniature-chip-sorter-1970-08-25/</link>
-<guid isPermaLink="false">33666711-1072-5edf-bf44-a9807553a4d2</guid>
-<pubDate>Sat, 05 Dec 2026 20:35:30 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/33666711-1072-5edf-bf44-a9807553a4d2-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/33666711-1072-5edf-bf44-a9807553a4d2.mp3" length="2215017" type="audio/mpeg"/>
-</item>
+
+
 <item>
 <title>Unbox Robotics and BUDDE Team Up on European Parcel Sorting</title>
 <description>Unbox Robotics says it has partnered with Germany’s BUDDE Group to bring modular robotic sortation to more European warehouses. The December 2 confirmation establishes a commercial relationship. It does not name a new joint installation or provide operating results for one.

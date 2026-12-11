@@ -12,18 +12,7 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/cover.jpg</url><title>Wearable Assistance</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
-<item>
-<title>One Arm, Two Kinds of Control</title>
-<description>&lt;p&gt;United States patent 3491378, issued January 27, 1970 to David Moiseevich Ioffe and fellow inventors, describes an upper-limb prosthesis combining mechanical and bioelectric control. The inventors identified the effort and limited positions associated with prior controls as obstacles to useful movement.&lt;/p&gt;&lt;p&gt;The design aimed to let the wearer direct certain hand movements through muscle activity while retaining other forms of control. The document is historical evidence of the proposed design and rationale; it is not an independent clinical trial, a medical recommendation, or proof of improved comfort and functional outcomes.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/ioffe-artificial-arm-1970-01-27/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/2f/64/f0/c7f019dcb16a1c/US3491378.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance&quot;&gt;Wearable Assistance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=care-at-home&quot;&gt;Care at Home&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>277</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/ioffe-artificial-arm-1970-01-27/</link>
-<guid isPermaLink="false">30de543f-1c81-5506-a168-b1bcd9b06ab0</guid>
-<pubDate>Sat, 05 Dec 2026 19:58:43 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/wearable-assistance/30de543f-1c81-5506-a168-b1bcd9b06ab0-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/30de543f-1c81-5506-a168-b1bcd9b06ab0.mp3" length="2218988" type="audio/mpeg"/>
-</item>
+
 <item>
 <title>When a Wrist Interface Was Tested on the Bench</title>
 <description>A December 2, 2021 study by Jaeyong Lee, Hyungjoo Kim and Woosung Yang examined how a prototype wrist interface moved, applied torque and responded to change. The bench results and simulation did not assess how a wearer would experience the device.</description>
