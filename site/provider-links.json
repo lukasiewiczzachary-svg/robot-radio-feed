@@ -207,13 +207,74 @@
       "en-us": {
         "title": "The Human Shift",
         "links": {
-          "spotify": "https://open.spotify.com/show/39Ddd1C5eSlTjZa1luBjci"
+          "spotify": "https://open.spotify.com/show/39Ddd1C5eSlTjZa1luBjci",
+          "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3"
         },
         "episodes": {
           "009be74b-63e4-da39-065a-201a10365c15": {
             "title": "One Game Board, Many Robots",
             "links": {
               "spotify": "https://open.spotify.com/episode/4S7qwnALcnTZhQ23bE5Exf"
+            }
+          },
+          "35466a48-1ccc-55b1-a878-06ec0d76b43b": {
+            "title": "CMU Founding Robotics Institute Director Named Inventors Fellow",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/cmu-founding-robotics-institute-director-named-inventors-fellow/15792f96-1e05-45cf-9f5e-4a6771cf0ef4"
+            }
+          },
+          "7efd13d9-d556-5897-9e92-fe6c94d7668b": {
+            "title": "Robotics Society of Japan Reports International High School Forum",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/robotics-society-of-japan-reports-international-high-school-forum/d254dd00-21fe-4e9c-9a30-2dfd2c6b7922"
+            }
+          },
+          "ce1f7ef1-2dd8-5a97-9045-08cc19f46c34": {
+            "title": "Brown University Wins Robotics Video Challenge",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/brown-university-wins-robotics-video-challenge/9bb80695-c53e-4afa-9133-28498af36053"
+            }
+          },
+          "62bf2901-e268-5096-a153-c1c6b21bbcbf": {
+            "title": "Alabama A&M Hosts 28 School Robotics Teams",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/alabama-am-hosts-28-school-robotics-teams/9c8723a6-b543-44fe-aaa3-2fdb7aa24623"
+            }
+          },
+          "4098b1e4-2781-5cda-a36b-60f8a3780949": {
+            "title": "CMU Robotics Academy Marks Fourteen Years of Teacher Training",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/cmu-robotics-academy-marks-fourteen-years-of-teacher-training/297caa1b-40b6-48ab-ae77-837dc80ae7d6"
+            }
+          },
+          "ef8e6fe7-deb1-5c8e-88ff-46fe0fc12d41": {
+            "title": "Rensselaer Announces FIRST LEGO League Qualifier",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/rensselaer-announces-first-lego-league-qualifier/99f0ca5a-900a-4adc-aad9-eec3c5b8299e"
+            }
+          },
+          "a52597de-de5e-5441-b4db-7f445126138d": {
+            "title": "NYU Announces Two Faculty IEEE Fellowships",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/nyu-announces-two-faculty-ieee-fellowships/a7117ec4-ef90-4464-a0e2-5964ab9be722"
+            }
+          },
+          "0bce5e7a-f76e-5164-8f7d-e3e99fbd813a": {
+            "title": "NYU Opens Center for Robotics and Embodied Intelligence",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/nyu-opens-center-for-robotics-and-embodied-intelligence/96dc2c19-3519-4e7d-82a1-1146a80b101d"
+            }
+          },
+          "fc87cfa3-0c14-5305-a841-ceb0174863db": {
+            "title": "RECF Announces First-Cycle Online Challenge Winners",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/recf-announces-first-cycle-online-challenge-winners/2f9d7b51-265f-4600-a229-88c7059c263e"
+            }
+          },
+          "09e9ab47-f80b-53d2-92b3-470f1617fc34": {
+            "title": "Stuttgart Researcher Receives ERC Consolidator Grant",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-human-shift/06292510-cecb-013f-5fec-0effd344c7f3/stuttgart-researcher-receives-erc-consolidator-grant/b2b2e8f1-b533-4f36-8ff1-18956ef4f375"
             }
           }
         }
@@ -254,6 +315,28 @@
             "title": "Innok Reports More Than Two and a Half Million Euros in Companisto Financing",
             "links": {
               "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/innok-reports-more-than-two-and-a-half-million-euros-in-companisto-financing/db6fb6ab-3bf9-49c8-ae45-3cd66eb270f5"
+            }
+          }
+        }
+      }
+    },
+    "robotaxi-report": {
+      "en-us": {
+        "title": "Robotaxi Report",
+        "links": {
+          "pocketcasts": "https://pocketcasts.com/podcast/robotaxi-report/3d52c250-cd4e-013f-5fec-0effd344c7f3"
+        },
+        "episodes": {
+          "16ba48b4-e1fa-4763-83ec-a658daee73fc": {
+            "title": "Waymo Expands Service Across Five Existing Metropolitan Markets",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotaxi-report/3d52c250-cd4e-013f-5fec-0effd344c7f3/waymo-expands-service-across-five-existing-metropolitan-markets/971578bd-7ad2-4c67-8f41-bd4eac61732c"
+            }
+          },
+          "0a4ca703-c569-4737-a14f-d9fe96c464c2": {
+            "title": "Rivian and Uber Mark a Second Partnership Milestone",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotaxi-report/3d52c250-cd4e-013f-5fec-0effd344c7f3/rivian-and-uber-mark-a-second-partnership-milestone/3e7bd303-21d7-4f58-a253-8eb047ccae51"
             }
           }
         }
