@@ -53,33 +53,6 @@ Original source: https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-training-data/1c12fcfe-4da7-772c-9056-424ac42f0b58-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1c12fcfe-4da7-772c-9056-424ac42f0b58.mp3" length="2252216" type="audio/mpeg"/>
 </item>
-<item>
-<title>More Corrections Didn’t Always Help a Simulated Robot Learn to Reach</title>
-<description>**Robot Training Data | First journal publication December 5, 2022**
 
-Daniel Harnack, Julie Pivin-Bachler and Nicolás Navarro-Guerrero tested how often an algorithmic teacher should intervene while simulated NAO and KUKA robot arms learn to reach a target. The teacher flagged moves that took the arm away from the goal. Evaluation took away those corrections, so the team could measure what the learner did on its own.
-
-The frequency that helped varied with the arm configuration and stage of training. In one two-joint KUKA condition, very frequent corrections hurt early performance, while interactions helped later. A schedule that changed during training beat fixed schedules on the authors’ aggregate measure in that condition. The study does not establish a universal feedback rate, compare real human teachers, or validate the result on physical robots. The journal version appeared after a preprint and before the paper’s 2023 issue.
-
-[Original journal article](https://doi.org/10.1007/s00521-022-07949-0)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-training-data/en/more-corrections-didnt-always-help-a-simulated-robot-learn-to-reach-2022-12-05/
-
-Original source: https://doi.org/10.1007/s00521-022-07949-0
-
-Related on Robot Radio:
-• Robot Training Data: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml
-• Robot Imitation Learning: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>249</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-training-data/en/more-corrections-didnt-always-help-a-simulated-robot-learn-to-reach-2022-12-05/</link>
-<guid isPermaLink="false">199425eb-ab27-50d6-beec-c4684e39e28f</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-training-data/199425eb-ab27-50d6-beec-c4684e39e28f-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/199425eb-ab27-50d6-beec-c4684e39e28f.mp3" length="1994544" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

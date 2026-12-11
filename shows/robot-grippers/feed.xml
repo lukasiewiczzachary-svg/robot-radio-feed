@@ -12,18 +12,7 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/cover.jpg</url><title>Robot Grippers</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
-<item>
-<title>When Similar Shapes Did Not Always Mean the Same Grasp</title>
-<description>&lt;p&gt;Qi Sun and Lili He reported an image-based comparison of object appearance and represented grasp positions using selected examples from the Cornell and Jacquard collections and a newly photographed object set. They observed a general positive relationship, not a universal rule across objects and conditions.&lt;/p&gt;&lt;p&gt;Image-based grasp representations and similarity measures are not direct evidence of successful physical lifting, deployment or reliable handling of arbitrary unfamiliar objects.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/sensors/sensors-24-07735/article_deploy/sensors-24-07735.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers&quot;&gt;Robot Grippers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab&quot;&gt;The Manipulation Lab&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>267</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/when-similar-shapes-did-not-always-mean-the-same-grasp-2024-12-03/</link>
-<guid isPermaLink="false">17afa2c5-7d9b-516d-b08c-8f5bc1e786b7</guid>
-<pubDate>Sat, 05 Dec 2026 20:50:39 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/17afa2c5-7d9b-516d-b08c-8f5bc1e786b7-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17afa2c5-7d9b-516d-b08c-8f5bc1e786b7.mp3" length="2133515" type="audio/mpeg"/>
-</item>
+
 <item>
 <title>A 1979 Patent Tackles the Problem of Aligning Shirt Cuffs</title>
 <description>&lt;p&gt;On December 4, 1979, US Patent 4176832 was granted for a method of handling, positioning and assembling fabric pieces. The garment-making proposal sought to position cuff material and lining before sewing, illustrating the particular demands of working with flexible fabric rather than rigid objects. The patent documents a design, not verified production results.&lt;/p&gt;&lt;p&gt;Related listening&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers&quot;&gt;Robot Grippers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/moving-both-layers-through-a-seam-1970-09-29/&quot;&gt;Moving Both Layers Through a Seam&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/how-a-machine-lined-up-a-shirt-cuff-1979-12-04/&quot;&gt;Read the Robot Radio article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/6c/2e/5d/932ceca20f0dc9/US4176832.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;</description>
@@ -141,145 +130,11 @@ Original source: https://ntrs.nasa.gov/citations/20150012208</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/3ec73c06-51a3-0141-c255-ecac265c251c-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3ec73c06-51a3-0141-c255-ecac265c251c.mp3" length="2036967" type="audio/mpeg"/>
 </item>
-<item>
-<title>IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid</title>
-<description>December 6, 1988 | Robot Grippers
 
-The United States Patent Office granted US4789295A, *Article Manipulator for Robot*, to inventors Raymond J. Boucher Jr. and Jack E. Inscoe, assigned to International Business Machines Corporation. Its subject is an industrial robot attachment for handling rectangular cartons, including those with removable covers.
 
-The inventors identify a practical limitation of top-gripping systems: a loose lid may not provide a reliable grip on the carton containing components. Their proposed attachment combines side vacuum contact with lifting members underneath the carton, with position sensing to inform its controller. The patent describes transferring goods between positions and proposes palletizing and depalletizing applications. It separates the act of engaging the carton from supporting it during transport.
 
-The grant documents the invention, not commercial use, installation counts, performance improvements, or universal handling capability. The application was filed September 16, 1986, following an earlier abandoned application filed February 26, 1985.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/
 
-Original source: https://patentimages.storage.googleapis.com/cd/5e/5f/e5a87ee9bd31cb/US4789295.pdf
 
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• How a Machine Lined Up a Shirt Cuff: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/how-a-machine-lined-up-a-shirt-cuff-1979-12-04/
-• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>294</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</link>
-<guid isPermaLink="false">5d106f9f-c0ea-50db-850d-a4f28d14a3fe</guid>
-<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/5d106f9f-c0ea-50db-850d-a4f28d14a3fe-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5d106f9f-c0ea-50db-850d-a4f28d14a3fe.mp3" length="2350645" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Modular Scoop Gives a Soft Gripper More Ways to Hold Objects</title>
-<description>On December 6, 2020, Gabriele Maria Achilli, Maria Cristina Valigi, Gionata Salvietti and Monica Malvezzi published work in Robotics describing an upgraded Soft ScoopGripper. The researchers at the universities of Perugia and Siena considered how a grasping device could make contact with objects that differ in shape and fragility.
-
-The earlier gripper combined flexible fingers with a rigid supporting surface. The new prototype replaced the fixed support with a more adaptable modular structure, and the design allowed different grasping configurations. The team developed prototypes, analyzed their behavior in static simulation and reported preliminary object-handling tests.
-
-The authors described the most promising prototype as versatile and reconfigurable, with grasping capacity comparable to their earlier device in their comparison. However, they identified comprehensive quantitative characterization and standards-based tests as future work. They were exploring agri-food and waste handling as potential uses, not reporting a commercial deployment.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06/
-
-Original source: https://doi.org/10.3390/robotics9040105
-
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• The Manipulation Lab: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-manipulation-lab
-• A Robot Hand Lifts Soft Objects Without Treating Them as Rigid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-hand-lifts-soft-objects-without-treating-them-as-rigid-2020-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>319</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-modular-scoop-gives-a-soft-gripper-more-ways-to-hold-objects-2020-12-06/</link>
-<guid isPermaLink="false">9329442e-b886-5e8c-a107-ce08b031a41e</guid>
-<pubDate>Sat, 05 Dec 2026 08:50:46 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/9329442e-b886-5e8c-a107-ce08b031a41e-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9329442e-b886-5e8c-a107-ce08b031a41e.mp3" length="2555236" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Tool Gripper Designed to Hold the Cutter Between Operations</title>
-<description>Alfred Geissler&#x27;s tool-gripper patent, assigned to Maho Aktiengesellschaft in Germany, was granted on December 7, 1993 (US patent 5267766). The invention addresses the transfer of tools between machine-tool spindles and magazines. It describes a simplified closing and locking approach intended to reduce the complexity of dedicated jaw drives.
-
-The patent describes the proposed design and its intended advantages, not field reliability data, a production release or a safety certification.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07/
-
-Original source: https://patents.google.com/patent/US5267766A/en
-
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>276</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-tool-gripper-designed-to-hold-the-cutter-between-operations-1993-12-07/</link>
-<guid isPermaLink="false">b40853b7-a6cc-58fc-a6db-daa7a1950bf2</guid>
-<pubDate>Sat, 05 Dec 2026 09:47:05 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/b40853b7-a6cc-58fc-a6db-daa7a1950bf2-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b40853b7-a6cc-58fc-a6db-daa7a1950bf2.mp3" length="2204986" type="audio/mpeg"/>
-</item>
-<item>
-<title>SMC Expands Distribution for Soft Robotics Grippers</title>
-<description>A dated December 8, 2020 SMC Corporation of America release announced a master distributor agreement with Soft Robotics Inc. for strategic global markets. The companies discussed expanding commercial access to soft gripping products in food processing, packaging, consumer goods and logistics, building on previous engineering collaboration.
-
-Yoshiki Takada, Jeff Beck and Mark Chiappetta described the relationship&#x27;s aims. The announcement concerns distribution, not a new robot launch, a revenue result or independent customer performance/safety evidence.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/smc-expands-distribution-for-soft-robotics-grippers-2020-12-08/
-
-Original source: https://cdn.thomasnet.com/ccp/00476533/303805.pdf
-
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>267</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/smc-expands-distribution-for-soft-robotics-grippers-2020-12-08/</link>
-<guid isPermaLink="false">7c4e7c79-c428-5436-a5a0-4c280018cef0</guid>
-<pubDate>Sat, 05 Dec 2026 10:18:37 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/7c4e7c79-c428-5436-a5a0-4c280018cef0-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7c4e7c79-c428-5436-a5a0-4c280018cef0.mp3" length="2134769" type="audio/mpeg"/>
-</item>
-<item>
-<title>A German Research Team Tests Gecko-Inspired Gripper Sensors</title>
-<description>On December 9, 2022, Fraunhofer IZFP announced a milestone in the GecKI project, a collaboration with INNOCISE and NEXT. robotics. The team had created a demonstrator for examining contact during gripping and developed early sensor prototypes for bio-inspired industrial grippers.
-
-The German Federal Ministry of Education and Research was funding the project with approximately €1.5 million over a September 2021–August 2024 term. The objective was more adaptable handling in variable manufacturing environments. Fraunhofer did not report a commercially proven general-purpose gripper or validated production-line performance.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09/
-
-Original source: https://www.izfp.fraunhofer.de/content/dam/izfp/en/documents/2022/PI_GecKI2022_EN_V4_final.pdf
-
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>298</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/a-german-research-team-tests-gecko-inspired-gripper-sensors-2022-12-09/</link>
-<guid isPermaLink="false">93ab939a-cf2a-5c5e-9bee-ef506e1ce090</guid>
-<pubDate>Sat, 05 Dec 2026 10:34:08 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/93ab939a-cf2a-5c5e-9bee-ef506e1ce090-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/93ab939a-cf2a-5c5e-9bee-ef506e1ce090.mp3" length="2380947" type="audio/mpeg"/>
-</item>
-<item>
-<title>MIT and Stanford Test Soft Gripping on Fragile Objects</title>
-<description>On December 10, 2025, MIT News reported work by MIT and Stanford researchers on a soft robotic gripper inspired by plants. Published in Science Advances, the study demonstrated handling of objects including a glass vase, watermelon, and metal rods.
-
-The researchers described possible future applications in agriculture, warehouses and assistive technology. The experiments are demonstrations of a research prototype, not evidence of a commercially validated gripper, clinical safety, or performance in an operating warehouse.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10/
-
-Original source: https://news.mit.edu/2025/vine-inspired-robotic-gripper-gently-lifts-heavy-and-fragile-objects-1210
-
-Related on Robot Radio:
-• Robot Grippers: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-grippers
-• IBM’s Robot Gripper Takes Hold of the Box, Not Its Lid: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/ibms-robot-gripper-takes-hold-of-the-box-not-its-lid-1988-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>298</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/mit-and-stanford-test-soft-gripping-on-fragile-objects-2025-12-10/</link>
-<guid isPermaLink="false">05f75b1e-642b-5b4f-bfb2-cdd303704f19</guid>
-<pubDate>Sat, 05 Dec 2026 10:49:19 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-grippers/05f75b1e-642b-5b4f-bfb2-cdd303704f19-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05f75b1e-642b-5b4f-bfb2-cdd303704f19.mp3" length="2384709" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

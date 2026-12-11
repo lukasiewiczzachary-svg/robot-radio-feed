@@ -383,125 +383,13 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/b8955dd0-d8f4-5294-ba7d-f61d094c717e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b8955dd0-d8f4-5294-ba7d-f61d094c717e.mp3" length="2238632" type="audio/mpeg"/>
 </item>
-<item>
-<title>GEODIS Logs Ten Million Robot-Assisted Picks at One Warehouse</title>
-<description>GEODIS and Locus Robotics said on December 5, 2024 that GEODIS’s distribution center in Carlisle, Pennsylvania, had surpassed 10 million items picked with help from Locus’s warehouse robots. The 575,000-square-foot building fills orders in the Midwest and eastern United States for an unnamed consumer electronics client.
 
-The pick tally counts units, not completed orders or the number of times a device lifted a product from a shelf. Locus makes autonomous mobile robots used to move goods during warehouse workflows. The companies did not report the number of robots at Carlisle, the dates covered by the count, a manual baseline, or injury rates. The announcement therefore doesn’t establish picking speed, staffing savings, or measured safety outcomes.
 
-The partners also reported more than 100 million units picked worldwide since the collaboration began in 2018. A separate agreement signed in 2022 covered deployment of 1,000 robots across GEODIS’s worldwide facilities. That figure is the scope of the agreement, not Carlisle’s fleet or a count of robots operating today.
 
-Original report: [Locus Robotics, December 5, 2024](https://locusrobotics.com/news/geodis-10-million-units-picked/). The [GEODIS announcement](https://geodis.com/us-en/newsroom/locus-robotics-and-geodis-achieve-major-milestone-10-million-units-picked-us-distribution) confirms the date, location and milestone.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05/
 
-Original source: https://locusrobotics.com/news/geodis-10-million-units-picked/
 
-Related on Robot Radio:
-• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml
-• Swisslog’s Warehouse Robot Picks Items. A Worker Finishes the Order.: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/swisslogs-warehouse-robot-picks-items-a-worker-finishes-the-order-2022-12-05/
-• What Locus Raised to Scale: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/what-locus-raised-to-scale-2022-11-29/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>272</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geodis-logs-ten-million-robot-assisted-picks-at-one-warehouse-2024-12-05/</link>
-<guid isPermaLink="false">49775719-257b-5021-901c-667200040c39</guid>
-<pubDate>Sat, 05 Dec 2026 07:21:05 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/49775719-257b-5021-901c-667200040c39-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49775719-257b-5021-901c-667200040c39.mp3" length="2173639" type="audio/mpeg"/>
-</item>
-<item>
-<title>Geekplus and Boreal Bring Mobile Picking Robots to Chilean Retailer SP Digital</title>
-<description>On December 8, 2021, Geekplus announced the deployment of mobile robots at Chilean computer hardware and gaming retailer SP Digital, in collaboration with Boreal Technologies.
 
-The company described the installation as a response to increases in e-commerce demand and a way to support picking during peak periods. It did not publish a site-level comparative throughput or accuracy dataset, the fleet size, or independent operational results.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geekplus-and-boreal-bring-mobile-picking-robots-to-chilean-retailer-sp-digital-2021-12-08/
-
-Original source: https://www.geekplus.com/resources/news/geek-and-boreal-upgrade-sp-digital
-
-Related on Robot Radio:
-• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort
-• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>288</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/geekplus-and-boreal-bring-mobile-picking-robots-to-chilean-retailer-sp-digital-2021-12-08/</link>
-<guid isPermaLink="false">36767b01-7710-5058-b3a9-8bd3678b8032</guid>
-<pubDate>Sat, 05 Dec 2026 10:49:19 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/36767b01-7710-5058-b3a9-8bd3678b8032-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/36767b01-7710-5058-b3a9-8bd3678b8032.mp3" length="2302162" type="audio/mpeg"/>
-</item>
-<item>
-<title>Exotec Reports One Million Warehouse Container Presentations Per Day</title>
-<description>On December 12, 2024, Exotec reported that its global Skypod fleet was completing more than one million container presentations daily, with 99% global uptime in its announcement headline. A presentation is a robot retrieving a container and bringing it to a workstation; it is not a single completed order.
-
-Exotec reported more than 135 customer sites and a workforce of 1,300. The figures are company-reported aggregate metrics, not independent audits or a guarantee of the same uptime and throughput at an individual warehouse.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/
-
-Original source: https://www.exotec.com/news/exotec-warehouse-robots-surpass-one-million-container-presentations-daily-maintaining-99-uptime-globally/
-
-Related on Robot Radio:
-• Pick, Pack, Sort: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort
-• Warehouse on Wheels: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>269</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/</link>
-<guid isPermaLink="false">4964c8cb-8fa5-5969-95c8-b0ade023fade</guid>
-<pubDate>Sat, 05 Dec 2026 11:14:04 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/4964c8cb-8fa5-5969-95c8-b0ade023fade-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4964c8cb-8fa5-5969-95c8-b0ade023fade.mp3" length="2150234" type="audio/mpeg"/>
-</item>
-<item>
-<title>Brightpick Reaches 100,000 Orders at Rohlik&#x27;s Prague Fulfillment Center</title>
-<description>&lt;p&gt;Brightpick reported that its warehouse automation system had fulfilled 100,000 orders at European online grocer Rohlik&amp;#x27;s Prague facility, where the supplier said its equipment had been in use since October 2022. The company described the installation as combining mobile robots and robotic picking arms to pick and consolidate grocery orders.&lt;/p&gt;&lt;p&gt;The original note says the installation made use of existing shelving and required few changes to the facility layout. It gives a cumulative order count, not a daily rate, and does not establish the proportion of all site orders handled by the equipment or independently measured savings.&lt;/p&gt;&lt;p&gt;The milestone is useful evidence of a supplier-reported operating history in a grocery fulfillment center, with the caveat that product variety, operating conditions and fulfillment processes differ from site to site.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/brightpick-reaches-100-000-orders-at-rohlik-s-prague-fulfillment-center-2023-01-23/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://brightpick.ai/resources/brightpick-fulfills-100000th-order-at-rohliks-prague-fulfillment-center/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>293</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/brightpick-reaches-100-000-orders-at-rohlik-s-prague-fulfillment-center-2023-01-23/</link>
-<guid isPermaLink="false">d7ce1672-89fb-5220-ad24-eeac46774a51</guid>
-<pubDate>Sat, 05 Dec 2026 11:32:14 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/d7ce1672-89fb-5220-ad24-eeac46774a51-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7ce1672-89fb-5220-ad24-eeac46774a51.mp3" length="2345003" type="audio/mpeg"/>
-</item>
-<item>
-<title>RightHand Robotics Wins a Readers’ Choice Award for Piece Picking</title>
-<description>&lt;p&gt;In its release dated December 11, 2023, RightHand Robotics announced that its RightPick 3 system had won the Readers&amp;#x27; Choice award for robotic piece picking from Material Handling Product News and MaterialHandling247.com. The company&amp;#x27;s website index lists the release on December 13; this story uses the original statement&amp;#x27;s dateline.&lt;/p&gt;&lt;p&gt;The company describes RightPick 3 as a system for selecting and transferring individual items in fulfillment operations, and says readers cast more than 5,500 votes across the awards.&lt;/p&gt;&lt;p&gt;The recognition reflects a reader-voted industry award rather than a comparative performance test. The release does not provide independent measurements of the system&amp;#x27;s reliability, picking rates or results across different warehouses.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/righthand-robotics-wins-a-readers-choice-award-for-piece-picking-2023-12-11/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://righthandrobotics.com/the-latest/rightpick-3-system-wins-2023-products-for-robotics-piece-picking&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>277</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/righthand-robotics-wins-a-readers-choice-award-for-piece-picking-2023-12-11/</link>
-<guid isPermaLink="false">8387f171-539b-5d0d-8c7b-7ccb74324b33</guid>
-<pubDate>Sat, 05 Dec 2026 11:50:55 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/8387f171-539b-5d0d-8c7b-7ccb74324b33-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8387f171-539b-5d0d-8c7b-7ccb74324b33.mp3" length="2218779" type="audio/mpeg"/>
-</item>
-<item>
-<title>Nowaste Chooses Swisslog for a 56,000-Pallet Warehouse in Sweden</title>
-<description>&lt;p&gt;Nowaste Logistics selected Swisslog to provide an automated pallet warehouse within a planned logistics center in Helsingborg, Sweden. Swisslog described a proposed 56,000 pallet locations and ten storage cranes in a wider development covering nearly 80,000 square meters.&lt;/p&gt;&lt;p&gt;The supplier said construction of its portion was planned to begin in January 2025 and finish in the fourth quarter. Around 300 jobs were expected for the larger center when complete. This is a project announcement, not evidence of finished construction, actual hiring or achieved energy performance.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/nowaste-chooses-swisslog-for-a-56-000-pallet-warehouse-in-sweden-2024-12-06/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.swisslog.com/en-gb/about-swisslog/newsroom/news-press-releases-blog-posts/2024/12/nowaste-logistics-automated-logistics-center&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>284</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/nowaste-chooses-swisslog-for-a-56-000-pallet-warehouse-in-sweden-2024-12-06/</link>
-<guid isPermaLink="false">73d4a396-f80d-5cca-a434-1c1e967fee35</guid>
-<pubDate>Sat, 05 Dec 2026 13:02:28 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/73d4a396-f80d-5cca-a434-1c1e967fee35-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73d4a396-f80d-5cca-a434-1c1e967fee35.mp3" length="2269561" type="audio/mpeg"/>
-</item>
-<item>
-<title>Varner Separates Online Orders From Store Supply With a Second AutoStore</title>
-<description>&lt;p&gt;Swisslog reported that Norwegian fashion retailer Varner was gradually bringing a second AutoStore system into operation at its central warehouse in Vänersborg, Sweden. The new installation is intended for e-commerce; the existing system will serve around 1,200 physical shops.&lt;/p&gt;&lt;p&gt;Swisslog said the new installation consists of 425 robots, 250,000 bins and 62 workstations, with full operation expected in March 2024. Varner reported that portions were already in use but testing and software work continued. Anticipated capacity of 7,500 order lines per hour was a projection, not independently verified operating performance.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/varner-separates-online-orders-from-store-supply-with-a-second-autostore-2023-12-06/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.swisslog.com/en-gb/about-swisslog/newsroom/news-press-releases-blog-posts/2023/12/varners-new-swisslog-autostore-soon-to-be-fully-operational&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>260</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/varner-separates-online-orders-from-store-supply-with-a-second-autostore-2023-12-06/</link>
-<guid isPermaLink="false">4189e06a-6899-55bf-a27f-4a2f5096bff6</guid>
-<pubDate>Sat, 05 Dec 2026 13:02:28 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/4189e06a-6899-55bf-a27f-4a2f5096bff6-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4189e06a-6899-55bf-a27f-4a2f5096bff6.mp3" length="2081479" type="audio/mpeg"/>
-</item>
 <item>
 <title>Kardex Reports a Live Robotic Picking Pilot at Bleckmann</title>
 <description>&lt;p&gt;Kardex reported on a pilot at Bleckmann&amp;#x27;s fulfillment operation in Bergen op Zoom, Netherlands, combining AutoStore CarouselAI robotic picking with automated order allocation. According to the supplier, the installation has been operating since July 1, 2026.&lt;/p&gt;&lt;p&gt;The order was placed in late 2025, with commissioning and final testing preceding the July go-live. The pilot is intended to run for three years. The December announcement describes an existing collaboration, not a new December launch or independently measured performance.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/kardex-reports-a-live-robotic-picking-pilot-at-bleckmann-2026-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
@@ -526,17 +414,6 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/1f2aeb64-0162-5b5e-9503-b74bc9ece44b-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f2aeb64-0162-5b5e-9503-b74bc9ece44b.mp3" length="2268098" type="audio/mpeg"/>
 </item>
-<item>
-<title>A 1988 Patent Tackles the Problem of Stacking Plastic Cups for Packaging</title>
-<description>&lt;p&gt;US Patent 4789290, granted to Gary A. Barnhart, David E. Carson and Gerald L. Criss, describes a proposed machine for arranging newly formed cups in a common orientation and stacking them for packaging.&lt;/p&gt;&lt;p&gt;The invention illustrates why packaging automation must often manage the condition and order of products received from earlier manufacturing processes. The patent is a design proposal, not an independently measured report of output or a particular installed system.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/a-1988-patent-tackles-the-problem-of-stacking-plastic-cups-for-packaging-1988-12-06/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/US4789290A/en&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/exotec-reports-one-million-warehouse-container-presentations-per-day-2024-12-12/&quot;&gt;Exotec Reports One Million Warehouse Container Presentations Per Day&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>267</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/pick-pack-sort/en/a-1988-patent-tackles-the-problem-of-stacking-plastic-cups-for-packaging-1988-12-06/</link>
-<guid isPermaLink="false">f8cadc7c-c9c9-59ad-af6d-d1730b9bb441</guid>
-<pubDate>Sat, 05 Dec 2026 14:55:59 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/pick-pack-sort/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8cadc7c-c9c9-59ad-af6d-d1730b9bb441.mp3" length="2139158" type="audio/mpeg"/>
-</item>
+
 </channel>
 </rss>

@@ -12,30 +12,8 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/cover.jpg</url><title>Synthetic Worlds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
-<item>
-<title>When Robot Simulation Came to AWS G6e</title>
-<description>&lt;p&gt;NVIDIA announced December 3, 2024 that its robotics simulation application Isaac Sim was available through an AWS G6e commercial cloud offering. This records the software availability statement, not independent evidence of improvements in physical robot outcomes.&lt;/p&gt;&lt;p&gt;Related shows: - [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift) - [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-robot-simulation-came-to-aws-g6e-2024-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://blogs.nvidia.com/blog/physical-ai-robotics-isaac-sim-aws/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital&quot;&gt;Robotics Capital&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>286</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-robot-simulation-came-to-aws-g6e-2024-12-03/</link>
-<guid isPermaLink="false">b939916a-5f44-57d8-8b02-56c3f917078a</guid>
-<pubDate>Sun, 06 Dec 2026 00:32:46 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/synthetic-worlds/b939916a-5f44-57d8-8b02-56c3f917078a-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b939916a-5f44-57d8-8b02-56c3f917078a.mp3" length="2285234" type="audio/mpeg"/>
-</item>
-<item>
-<title>When a Soft Robot’s Stiffness Was a Surprise</title>
-<description>&lt;p&gt;Malte Grube, Jan Christian Wieck and Robert Seifried compared three approaches to guiding a simulated soft robot, evaluating tracking and the consequences of discrepancies in modeled material assumptions. The researchers reported differences in accuracy, robustness and implementation or computational effort.&lt;/p&gt;&lt;p&gt;The study concerns a defined simulation, not a physical robot test, proof of real-world performance or a generalized recommendation about how to design a controller.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-a-soft-robots-stiffness-was-a-surprise-2022-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/sensors/sensors-22-09464/article_deploy/sensors-22-09464.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds&quot;&gt;Synthetic Worlds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real&quot;&gt;Sim to Real&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>280</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/when-a-soft-robots-stiffness-was-a-surprise-2022-12-03/</link>
-<guid isPermaLink="false">53341ad4-52ae-5326-a338-b6b2bf8711be</guid>
-<pubDate>Sat, 05 Dec 2026 20:50:39 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/synthetic-worlds/53341ad4-52ae-5326-a338-b6b2bf8711be-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53341ad4-52ae-5326-a338-b6b2bf8711be.mp3" length="2238214" type="audio/mpeg"/>
-</item>
+
+
 <item>
 <title>Fujitsu Develops a Tool to Build Digital Twins From Questions</title>
 <description><![CDATA[<p>Fujitsu announced Digital Twin Intelligence and a developer library on December 2. A hypothetical rise in demand shows why a factory might need to model staffing, equipment, materials and shipping together.</p>
@@ -164,53 +142,7 @@ Original source: https://research.google/blog/closing-the-simulation-to-reality-
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/synthetic-worlds/167b9faa-9056-fca2-af49-7aee23f9d97a-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/167b9faa-9056-fca2-af49-7aee23f9d97a.mp3" length="2365483" type="audio/mpeg"/>
 </item>
-<item>
-<title>ThreeDWorld Adds Sound and Physical Interaction to Robot Simulation</title>
-<description>MIT News reported on December 6, 2021 that researchers from MIT, the MIT-IBM Watson AI Lab, Harvard University and Stanford University developed ThreeDWorld, a simulation platform with visual and audio rendering and interactive physics. The system is intended for research into human and machine perception and learning, including simulated robotic agents.
 
-The researchers reported an image-classification comparison in which generated snapshots from the platform performed better than snapshots from other simulations and approached performance with real photographs. They also trained a material-classification model using simulated sounds of objects dropped onto surfaces.
 
-These results are tests of particular research tasks, not evidence of universal transfer to physical robots or real-world deployment. The platform offers a controlled way to investigate how actions, images and sounds relate to one another.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06/
-
-Original source: https://news.mit.edu/2021/generating-realistic-3d-world-1206
-
-Related on Robot Radio:
-• Synthetic Worlds: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/synthetic-worlds/feed.xml
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>301</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/threedworld-adds-sound-and-physical-interaction-to-robot-simulation-2021-12-06/</link>
-<guid isPermaLink="false">253f7f35-de9b-5d55-b349-81171bfcd740</guid>
-<pubDate>Sat, 05 Dec 2026 08:00:44 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/synthetic-worlds/253f7f35-de9b-5d55-b349-81171bfcd740-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/253f7f35-de9b-5d55-b349-81171bfcd740.mp3" length="2408114" type="audio/mpeg"/>
-</item>
-<item>
-<title>MIT and Autodesk Test Assembly Planning on Thousands of Digital Products</title>
-<description>On December 7, 2022, MIT News described research by MIT CSAIL, Autodesk Research and Texas A&amp;M University into automated assembly planning. The researchers tested a computational method for identifying possible assembly sequences and movements using physically realistic simulations of rigid parts.
-
-MIT reported a dataset of thousands of mechanically valid assemblies, and said the method could find plans for nearly all the tested examples, including assemblies involving rotational movements. It also reported that assemblies with up to 80 parts could be planned in several minutes.
-
-The research did not assemble thousands of physical products. A physical robot setup and work on deformable assemblies remained future objectives. The potential applications include more flexible manufacturing and eventually disassembly for recycling, but neither was demonstrated as an operational production system.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07/
-
-Original source: https://news.mit.edu/2022/automated-way-assemble-thousands-objects-1207
-
-Related on Robot Radio:
-• Synthetic Worlds: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=synthetic-worlds
-• MIT’s Evolution Gym Puts Robot Bodies to the Test: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mits-evolution-gym-puts-robot-bodies-to-the-test-2021-12-07/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>264</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/synthetic-worlds/en/mit-and-autodesk-test-assembly-planning-on-thousands-of-digital-products-2022-12-07/</link>
-<guid isPermaLink="false">12ecb6c3-2bfb-5602-a7f7-fabd046be0ef</guid>
-<pubDate>Sat, 05 Dec 2026 09:25:13 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/synthetic-worlds/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12ecb6c3-2bfb-5602-a7f7-fabd046be0ef.mp3" length="2108647" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

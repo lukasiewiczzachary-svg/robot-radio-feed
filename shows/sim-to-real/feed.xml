@@ -12,18 +12,7 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg?v=ebc160fc3665"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/cover.jpg?v=ebc160fc3665</url><title>Sim to Real</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
-<item>
-<title>When a Robot Could Not Trust Its Model</title>
-<description>&lt;p&gt;UC Berkeley EECS published Ellis Ratner’s technical report on unreliable models on December 1, 2023. It addresses the problem of the limits of representations in robotics; this episode considers the distinction between scholarly research and evidence about actual physical outcomes.&lt;/p&gt;&lt;p&gt;Related shows: - [The Human Shift](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift) - [Robotics Capital](https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital)&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/EECS-2023-243.html&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robotics-capital&quot;&gt;Robotics Capital&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>303</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</link>
-<guid isPermaLink="false">65bd20fa-2ba9-5814-a620-8213867c0dd3</guid>
-<pubDate>Sun, 06 Dec 2026 00:40:50 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/65bd20fa-2ba9-5814-a620-8213867c0dd3-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/65bd20fa-2ba9-5814-a620-8213867c0dd3.mp3" length="2421907" type="audio/mpeg"/>
-</item>
+
 <item>
 <title>When Simulated Fog Looked Too Easy</title>
 <description>A December 2025 benchmark compared car detectors on road recordings with detectors tested on simulated weather. In one daytime fog example the simulated camera score was nearly three times the road score. Other comparisons went the opposite way, showing why a result from one sensor or benchmark cannot substitute for testing an entire driving system.
@@ -156,162 +145,11 @@ Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/e618616a-9fa7-96de-c5da-5078e6e7d9c1-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e618616a-9fa7-96de-c5da-5078e6e7d9c1.mp3" length="3301084" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Robot’s Sensors Beat Its Model on Two Lab Routes</title>
-<description>Sebastian Dudzik of Częstochowa University of Technology used eight external infrared motion-capture cameras to track a small QBot 2e robot indoors. In an expanded study published in *Energies* on December 5, 2020, he compared the camera reference with two position estimates: a kinematic model driven by the path-following controller’s commands, and dead reckoning based on wheel-encoder and gyroscope measurements.
 
-The measurement-based approach more closely tracked the robot on both test routes. In one run of the second route, the largest position error based on sensor readings was no more than five centimeters, while the kinematic model’s error approached 70 centimeters and grew over time. Those figures describe one run on one platform, not the typical accuracy of mobile robots.
 
-The study separated the geometry of a route from how an estimate diverged over time. The calibrated camera setup was a laboratory reference for testing algorithms, not a proposed field navigation system.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05/
 
-Original source: https://www.mdpi.com/1996-1073/13/23/6437
 
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
-• When a Robot Path Looked Different on the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/
-• When a Robot Could Not Trust Its Model: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>264</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-robots-sensors-beat-its-model-on-two-lab-routes-2020-12-05/</link>
-<guid isPermaLink="false">67944784-c609-5a09-a7f5-7d0857c34650</guid>
-<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/67944784-c609-5a09-a7f5-7d0857c34650-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67944784-c609-5a09-a7f5-7d0857c34650.mp3" length="2111363" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Bench-Top Spine Bends, but the Motion Isn’t Perfect</title>
-<description>**Sim to Real | Original journal publication December 5, 2023**
 
-Thuanne Paixão, Ana Beatriz Alvarez, Ruben Florez and Facundo Palomino-Quispe report what changed when a simulated lower-spine controller met a physical prototype. Teams at the University of Acre in Brazil and Universidad Nacional de San Antonio Abad del Cusco in Peru built a five-vertebra model arranged in two groups. Four motors pulled nylon lines to move the model, and two sensors recorded its response. The group ran separate and sequential tests, including a forward bend in which moving the second group changed the total angle of the first.
-
-The prototype performed forward and backward bending, but the traces also showed vibrations and deviations around the commanded responses. The authors discuss possible improvements to sensing and control; the study does not verify those changes or establish that the model reproduces the full movement of a human spine. It covers a lab mechanism, not clinical use.
-
-[Original study in Sensors](https://doi.org/10.3390/s23249633)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05/
-
-Original source: https://doi.org/10.3390/s23249633
-
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
-• When a Balancing Robot Reached the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>251</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-bench-top-spine-bends-but-the-motion-isnt-perfect-2023-12-05/</link>
-<guid isPermaLink="false">806fcba4-857e-546b-a212-71f84e50c4b2</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/806fcba4-857e-546b-a212-71f84e50c4b2-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/806fcba4-857e-546b-a212-71f84e50c4b2.mp3" length="2010844" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Simulated Controller Used Less Effort but Took Longer to Settle</title>
-<description>**Sim to Real | Original source December 5, 2024**
-
-Yu Dou and Emmanuel Prempain at the University of Leicester examined how a controller could adjust repeated motion while accounting for both path error and control effort. Their *Sensors* paper compares the proposed Green Iterative Learning Control method with conventional variants in three numerical cases. In the random-reference case, the proposed method settled after about 30 iterations versus 20 for the comparison variants, but finished with a lower combined cost: 6.53 versus 8.35–8.46.
-
-The numbers are values in the study’s scoring function. They do not represent electricity measured on a robot or savings on a production line. The result depends on the selected weights and a known linear model; physical validation and performance in different systems remain open.
-
-[Original journal article](https://doi.org/10.3390/s24237787)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05/
-
-Original source: https://doi.org/10.3390/s24237787
-
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml
-• When a Balancing Robot Reached the Test Bench: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>249</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-simulated-controller-used-less-effort-but-took-longer-to-settle-2024-12-05/</link>
-<guid isPermaLink="false">cb5ed926-a729-54c7-8c85-04f8a4e91e1d</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/cb5ed926-a729-54c7-8c85-04f8a4e91e1d-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb5ed926-a729-54c7-8c85-04f8a4e91e1d.mp3" length="1996216" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Delta Robot Traces a Slide, Probes a Wafer and Aligns a Fiber</title>
-<description>**Sim to Real · Machines · December 6, 2023**
-
-University of Sussex researchers Xiaoyu Huang, Elizabeth Rendon-Morales and Rodrigo Aviles-Espinosa used three bench tasks to test the same linear delta robot. ROMI followed an irregular feature on a fixed microscope slide, positioned a fine probe over silicon wafer pads, and aligned an optical fiber with a focused beam.
-
-The team reported a 7.54-micrometer average path error around the feature. Its straight-section resolution, 2.91 micrometers, measured something different. The researchers also observed repeatable offsets in their open-loop system and reduced them with software compensation. These were laboratory demonstrations, not surgery on a patient, production wafer inspection or evidence of accuracy across every tool and fixture.
-
-[Read the original paper in Machines](https://doi.org/10.3390/machines11121072).
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06/
-
-Original source: https://doi.org/10.3390/machines11121072
-
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real
-• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>255</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-delta-robot-traces-a-slide-probes-a-wafer-and-aligns-a-fiber-2023-12-06/</link>
-<guid isPermaLink="false">7728a17e-f85e-54a8-a1f2-45d3f0ac22a6</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:46 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7728a17e-f85e-54a8-a1f2-45d3f0ac22a6.mp3" length="2043445" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Walking Robot Cleared an Obstacle Course. Its Follower Stayed in Simulation.</title>
-<description>**Sim to Real · December 5, 2024**
-
-Zongrui Ji and Yi Dong tested two separate ideas in *Autonomous Intelligent Systems*. A physical quadruped mapped and navigated a test area past objects including boxes and flowerpots. A separate simulation modeled a wheeled follower trying to keep its place behind a walking leader while moving obstacles changed the route. The lab demonstration supported single-robot navigation in that setting, not the claim that a mixed formation had run together on hardware.
-
-[Original research paper](https://link.springer.com/article/10.1007/s43684-024-00084-8)
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05/
-
-Original source: https://link.springer.com/article/10.1007/s43684-024-00084-8
-
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real
-• When a Robot Could Not Trust Its Model: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-could-not-trust-its-model-2023-12-01/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>246</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/a-walking-robot-cleared-an-obstacle-course-its-follower-stayed-in-simulation-2024-12-05/</link>
-<guid isPermaLink="false">e98de372-7a62-531a-9a5b-fae03bfcd102</guid>
-<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/e98de372-7a62-531a-9a5b-fae03bfcd102-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e98de372-7a62-531a-9a5b-fae03bfcd102.mp3" length="1965287" type="audio/mpeg"/>
-</item>
-<item>
-<title>Two Bakery Simulations, Two Different Gains From Robot Automation</title>
-<description>**Sim to Real · Processes · December 6, 2024**
-
-Seunghoon Baek, Seung Hyun Lee and Seung Eel Oh of Chungnam National University and the Korea Food Research Institute modeled robotic tray transport in bakery manufacturing. Both scenarios began at 221 trays over the modeled time. The automated versions reached 406 trays in the simpler process and 281 in the more complex process, corresponding to 83.7% and 27.1% improvements. The researchers explain the difference in the context of other tasks, including product alignment.
-
-The virtual trials compare throughput, utilization and modeled staffing, not results measured at an operating bakery. Repetitive bending and reaching are reasons to investigate automated handling, but the study does not establish actual reductions in injuries or real-world production gains.
-
-[Original study in Processes](https://doi.org/10.3390/pr12122791).
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/two-bakery-simulations-two-different-gains-from-robot-automation-2024-12-06/
-
-Original source: https://doi.org/10.3390/pr12122791
-
-Related on Robot Radio:
-• Sim to Real: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=sim-to-real
-• The Robot Cell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>350</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/two-bakery-simulations-two-different-gains-from-robot-automation-2024-12-06/</link>
-<guid isPermaLink="false">6727667f-89a1-5037-9919-67f4ca5bcd9c</guid>
-<pubDate>Sat, 05 Dec 2026 07:21:35 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/6727667f-89a1-5037-9919-67f4ca5bcd9c-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6727667f-89a1-5037-9919-67f4ca5bcd9c.mp3" length="2797234" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

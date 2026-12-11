@@ -181,89 +181,9 @@ Original source: https://ntrs.nasa.gov/citations/19940003975</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/49b30f7e-7968-0bdb-f599-581f89785943-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49b30f7e-7968-0bdb-f599-581f89785943.mp3" length="2172594" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Driverless-Car Map Has to Pass More Than a File Check</title>
-<description>**The Safety Case | Original journal publication December 5, 2022**
 
-Kai-Wei Chiang and colleagues at National Cheng Kung University and MSC Software Taiwan describe how high-definition maps for autonomous vehicle testing areas were checked. The process distinguishes raw survey data from the digital features drawn from it. A digitized lane marking can be compared with the survey point cloud, while the corners of a crossing can be checked against separate field measurements.
 
-The team also describes checking the map’s extended OpenDRIVE format, visualizing lane connections and road markings, and running a simulated vehicle through lane sections. Each step answers a different question about the map. The review does not establish that any particular vehicle is safe to deploy or report an on-road safety outcome.
 
-[Original Urban Informatics article](https://doi.org/10.1007/s44212-022-00014-0)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05/
-
-Original source: https://doi.org/10.1007/s44212-022-00014-0
-
-Related on Robot Radio:
-• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml
-• Permission to Operate: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/permission-to-operate/feed.xml</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>254</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-driverless-car-map-has-to-pass-more-than-a-file-check-2022-12-05/</link>
-<guid isPermaLink="false">7b12914f-6407-587e-9530-cdff26709930</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:38 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/7b12914f-6407-587e-9530-cdff26709930-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b12914f-6407-587e-9530-cdff26709930.mp3" length="2031533" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Robot Arm Slowed Near a Person and Stopped for a Reach</title>
-<description>**The Safety Case · December 5, 2025**
-
-A person carrying a glass approached a SCHUNK robot arm, then reached into its work area. An experiment reported by Jinzhu Peng and colleagues in the *Journal of Intelligent &amp; Robotic Systems* followed how those movements affected the space the arm needed. A depth camera tracked body points. The arm slowed as it moved toward the person, then stopped when the person’s hand came closer and slowing was no longer sufficient in the study setup.
-
-Across ten repetitions of each method in the reported handling-task comparison, the proposed approach averaged 51.88 seconds, compared with 56.74 and 59.86 seconds under the two comparison methods. These were task times in one experimental setup, not measurements of injury risk, proof of certification, or predictions for a production line.
-
-[Original research article](https://link.springer.com/article/10.1007/s10846-025-02268-7)
-
-Image: Robot Radio conceptual illustration of a shared laboratory work area, not a photograph of the experiment.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05/
-
-Original source: https://link.springer.com/article/10.1007/s10846-025-02268-7
-
-Related on Robot Radio:
-• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
-• Veo Proposes Showing Workers Why a Robot Slows Down: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/veo-proposes-showing-workers-why-a-robot-slows-down-2022-12-06/
-• A Lab Robot Tests How to Follow Without Crowding: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-lab-robot-tests-how-to-follow-without-crowding-2024-12-05/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>248</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/a-robot-arm-slowed-near-a-person-and-stopped-for-a-reach-2025-12-05/</link>
-<guid isPermaLink="false">f1346fa3-fa6e-53f6-a863-c79669d22175</guid>
-<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/f1346fa3-fa6e-53f6-a863-c79669d22175-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f1346fa3-fa6e-53f6-a863-c79669d22175.mp3" length="1988483" type="audio/mpeg"/>
-</item>
-<item>
-<title>High AI Performance Was Not Enough to Meet a Safety Requirement</title>
-<description>**The Safety Case · Electronics · December 6, 2023**
-
-Antonio V. Silva Neto, Henrique L. Silva, João B. Camargo Jr., Jorge R. Almeida Jr. and Paulo S. Cugnasca of the University of São Paulo examined safety assurance for AI-based systems using configurable electronic hardware. Their Safety ArtISt research included a laboratory vehicle-related case study. The researchers reported strong conventional performance measures, yet concluded that their research system did not meet its specified quantitative safety requirements.
-
-The paper highlights the distinction between model performance and evidence of safety for a particular system and intended use. It is a research finding, not a certification result, road deployment or universal judgment about AI.
-
-[Original research in Electronics](https://doi.org/10.3390/electronics12244903).
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/
-
-Original source: https://doi.org/10.3390/electronics12244903
-
-Related on Robot Radio:
-• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
-• Permission to Operate: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=permission-to-operate</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>345</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/</link>
-<guid isPermaLink="false">ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7</guid>
-<pubDate>Sat, 05 Dec 2026 07:21:27 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec2d65cc-93a8-5e14-b6cf-f084f0b9cbe7.mp3" length="2761081" type="audio/mpeg"/>
-</item>
 <item>
 <title>China Opens Consultation on Nine Proposed Humanoid Robot Standards</title>
 <description>China&#x27;s Ministry of Industry and Information Technology published a December 2, 2026 consultation notice on nine proposed mandatory national standards projects for humanoid robots. The draft plan lists electrical, mechanical and charger safety, electromagnetic compatibility, ethical design, cryptographic applications, sensitive personal information protection, data recording and whole-robot management.
@@ -286,54 +206,9 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/a312a5d6-dd38-5918-86dc-85ab50b4ae72-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a312a5d6-dd38-5918-86dc-85ab50b4ae72.mp3" length="2286488" type="audio/mpeg"/>
 </item>
-<item>
-<title>Hai Robotics Announces Separate Certifications for Robots and Workstations</title>
-<description>On December 8, 2021, Hai Robotics announced that SGS had certified its HaiPick A42 robot family and Intertek had certified the HaiPort-powered workstation. The company identified ANSI/UL 3100 for the robots and three machinery and electrical standards for the workstation.
 
-The announcement distinguishes two parts of a warehouse system: automated case-handling robots that move cases to a work area and a workstation that handles their transfer. Hai&#x27;s release lists several A42 variants.
 
-The announcement is evidence of the manufacturer&#x27;s reported product certifications, not a certification of every warehouse installation or evidence that any particular site&#x27;s residual risks have been accepted.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08/
-
-Original source: https://www.prnewswire.com/news-releases/hai-robotics-earns-key-certifications-for-high-growth-robot-system-301439872.html
-
-Related on Robot Radio:
-• The Safety Case: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case
-• High AI Performance Was Not Enough to Meet a Safety Requirement: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>285</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/hai-robotics-announces-separate-certifications-for-robots-and-workstations-2021-12-08/</link>
-<guid isPermaLink="false">edc333f3-46f0-5a0c-b236-6272f9a411d4</guid>
-<pubDate>Sat, 05 Dec 2026 10:34:08 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/edc333f3-46f0-5a0c-b236-6272f9a411d4-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/edc333f3-46f0-5a0c-b236-6272f9a411d4.mp3" length="2279174" type="audio/mpeg"/>
-</item>
-<item>
-<title>Locus Reports CE Certification for Its Vector Warehouse Robot</title>
-<description>&lt;p&gt;In a release dated December 12, 2024, Locus Robotics announced that its Locus Vector mobile warehouse robot had achieved what the company called CE certification. The issuer described Vector as complementing its existing Origin fleets for case handling, replenishment and returns.&lt;/p&gt;&lt;p&gt;Locus reported existing use at multiple customer sites. Its announcement does not supply the underlying declaration, certificate scope or independent evaluation results, nor does it establish conformance or safety of every integrated warehouse installation.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://locusrobotics.com/news/ce-certification-vector-robot/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case&quot;&gt;The Safety Case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/&quot;&gt;High AI Performance Was Not Enough to Meet a Safety Requirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>273</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12/</link>
-<guid isPermaLink="false">14463f2f-0a33-560a-88c5-32bdfa93421f</guid>
-<pubDate>Sat, 05 Dec 2026 11:24:53 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/14463f2f-0a33-560a-88c5-32bdfa93421f-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14463f2f-0a33-560a-88c5-32bdfa93421f.mp3" length="2186596" type="audio/mpeg"/>
-</item>
-<item>
-<title>MIT Tests the Limits of Open-Ended Robot Tasks in the Laboratory</title>
-<description>&lt;p&gt;MIT CSAIL reported research led by Nishanth Kumar and Aidan Curtis into whether broadly described tasks can be carried out within the limitations of robotic equipment. The study included simulated shapes and object-arrangement tasks and bounded demonstrations with a physical robotic arm.&lt;/p&gt;&lt;p&gt;The team presented the work at the Conference on Robot Learning in Munich. The laboratory results do not establish general home deployment readiness, certification or safe performance across unpredictable environments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://news.mit.edu/2024/teaching-robot-its-limits-complete-open-ended-tasks-safely-1212&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case&quot;&gt;The Safety Case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/high-ai-performance-was-not-enough-to-meet-a-safety-requirement-2023-12-06/&quot;&gt;High AI Performance Was Not Enough to Meet a Safety Requirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>280</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/mit-tests-the-limits-of-open-ended-robot-tasks-in-the-laboratory-2024-12-12/</link>
-<guid isPermaLink="false">35637843-bb92-5e13-90db-28b695eec3fb</guid>
-<pubDate>Sat, 05 Dec 2026 13:36:21 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-safety-case/35637843-bb92-5e13-90db-28b695eec3fb-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/35637843-bb92-5e13-90db-28b695eec3fb.mp3" length="2243647" type="audio/mpeg"/>
-</item>
 <item>
 <title>SafeWorld and NVIDIA Announce a Public Robot Safety Benchmark</title>
 <description>&lt;p&gt;SafeWorld announced a collaboration with NVIDIA and introduced a public robot safety benchmark intended to give developers a shared reference for discussing robot behavior around people. Cofounder and Carnegie Mellon robotics professor Ding Zhao framed the effort around the evidence needed when software changes.&lt;/p&gt;&lt;p&gt;The announcement describes a testing and assessment initiative and prospective expansion. It does not establish independent certification, a new regulatory standard, physical trial results or measured reductions in harm. The distinction between comparative evidence, its relevance to the intended application, and responsibility for decisions remains central to the safety discussion.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/safeworld-and-nvidia-announce-a-public-robot-safety-benchmark-2026-12-01/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.webwire.com/ViewPressRel.asp?aId=364886&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-safety-case&quot;&gt;The Safety Case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-safety-case/en/locus-reports-ce-certification-for-its-vector-warehouse-robot-2024-12-12/&quot;&gt;Locus Reports CE Certification for Its Vector Warehouse Robot&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>

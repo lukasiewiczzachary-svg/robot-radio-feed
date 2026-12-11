@@ -36,18 +36,7 @@
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/9f0bac6f-2f6e-5d8a-9390-468736d4d398-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9f0bac6f-2f6e-5d8a-9390-468736d4d398.mp3" length="2004157" type="audio/mpeg"/>
 </item>
-<item>
-<title>When a Robot Compared Conversation Cues</title>
-<description>&lt;p&gt;Prasertsak Tiawongsombat and colleagues compared a proposed robot interpretation of recorded social interactions with the judgments of ten human observers. The researchers used ten recorded sequences containing 7,567 frames and reported approximately 76% on their defined most-attentive-person selection measure and around 75% on their prioritization measure.&lt;/p&gt;&lt;p&gt;The human comparison was itself a judgment under the experiment&amp;#x27;s constraints, not direct verification of a person&amp;#x27;s thoughts or subjective attention. The paper reported mismatches and changes in interpretation; the findings do not establish reliable knowledge of human intentions outside the study.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-a-robot-compared-conversation-cues-2019-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://mdpi-res.com/d_attachment/sensors/sensors-19-05331/article_deploy/sensors-19-05331.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses&quot;&gt;Machine Senses&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>280</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-a-robot-compared-conversation-cues-2019-12-03/</link>
-<guid isPermaLink="false">fbf68a63-851f-5dce-a494-31211aa24d5f</guid>
-<pubDate>Sat, 05 Dec 2026 20:08:48 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/fbf68a63-851f-5dce-a494-31211aa24d5f-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbf68a63-851f-5dce-a494-31211aa24d5f.mp3" length="2241349" type="audio/mpeg"/>
-</item>
+
 <item>
 <title>A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment</title>
 <description><![CDATA[<p>Chanwoo Moon of Kookmin University studied whether vibration readings could distinguish rail and ball-screw misalignment on a one-axis semiconductor wafer robot. The proposed long short-term memory classifier averaged 95.6% diagnostic accuracy in the reported tests.</p>
@@ -414,62 +403,8 @@ Original source: https://patents.google.com/patent/US3613080A/en</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/07cd5bd2-17fa-c796-1794-1cf0a2f98a87-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/07cd5bd2-17fa-c796-1794-1cf0a2f98a87.mp3" length="2106348" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Soft Sensor Finds Four Cut Sites With Two Electrodes</title>
-<description>**Machine Senses | Original source published December 5, 2024**
 
-A soft robot could benefit from noticing where its skin has been damaged, but routing separate wires to every potential fault would complicate that skin. In a proof of concept published online in the *IEEE Sensors Journal*, Seyedreza Kashef Tabrizian, Julie Legrand and colleagues used two measuring electrodes to distinguish cuts at four designed locations. Each cut affected the combined resistance differently.
 
-One stand-alone sensor went through eight damage-and-healing trials. Comparing all readings to the original intact reference misidentified the last cut. Recalculating the expected readings from the sensor’s latest healed state matched all eight locations in that same trial set. The embedded skin prototypes were mixed: one found three out of four, while another found all four in its own tests. The lab used heat and rest for repair, and the researchers stressed the importance of realigning the damaged surfaces. They did not demonstrate a robot repairing itself in service or a sensor that maps arbitrary damage across a surface.
-
-[Original IEEE paper](https://doi.org/10.1109/JSEN.2024.3507737) · [Eindhoven University of Technology research record](https://research.tue.nl/en/publications/soft-self-healing-damage-localization-sensor-with-reduced-measuri/)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05/
-
-Original source: https://doi.org/10.1109/JSEN.2024.3507737
-
-Related on Robot Radio:
-• Machine Senses: how robots turn physical changes into measurements: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
-• When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>258</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-soft-sensor-finds-four-cut-sites-with-two-electrodes-2024-12-05/</link>
-<guid isPermaLink="false">262c6698-4add-5579-94cf-b9ad3785e133</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/262c6698-4add-5579-94cf-b9ad3785e133-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/262c6698-4add-5579-94cf-b9ad3785e133.mp3" length="2062880" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Microscope Camera Reads a Microrobot’s Tilt</title>
-<description>**Machine Senses | Original source published online December 5, 2024**
-
-A microscope image shows where an object appears, but a turn toward or away from the lens has to be inferred from changes in that flat image. In *Robotica*, Sunil Choudhary, Ferhat Sadak, Edison Gerena and Sinan Haliyo used an optical micromanipulation setup and a machine learning model to estimate three rotation angles of a microrobot. In a separate 4,757-frame test set collected on the same imaging system, mean angle errors were approximately 1.9°, 2.3°, and 2.8° on the three axes. They are means, not worst-case bounds.
-
-The work separates finding the robot in the image from estimating where it points. It gives a potential input to future feedback control, but does not demonstrate a complete autonomous manipulation task. The available rotations were limited to ±120° in-plane and ±40° out of plane. Results from the Sorbonne University, Bartin University and MovaLife team do not establish that the method transfers to other microscopes, robots, or angle ranges.
-
-[Original study in Robotica](https://doi.org/10.1017/S0263574724002091)
-
-**Related listening**
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-microscope-camera-reads-a-microrobots-tilt-2024-12-05/
-
-Original source: https://doi.org/10.1017/S0263574724002091
-
-Related on Robot Radio:
-• Machine Senses: measurement and perception in robotics: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
-• When Stereo Cameras Turned: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-stereo-cameras-turned-2024-12-04/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>245</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-microscope-camera-reads-a-microrobots-tilt-2024-12-05/</link>
-<guid isPermaLink="false">e8afb003-3763-5083-a500-e88f0dfb0e56</guid>
-<pubDate>Sat, 05 Dec 2026 07:19:25 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/e8afb003-3763-5083-a500-e88f0dfb0e56-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8afb003-3763-5083-a500-e88f0dfb0e56.mp3" length="1961107" type="audio/mpeg"/>
-</item>
 <item>
 <title>Pleora Moves Camera Reception Off the Main Processor</title>
 <description>**Machine Senses · December 1, 2026**
@@ -530,78 +465,8 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/eccc4653-b590-5edf-bd30-aae4ca5438c8-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/eccc4653-b590-5edf-bd30-aae4ca5438c8.mp3" length="1998514" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Robot Fingertip Sent Its Touch Readings Through Air</title>
-<description>**Machine Senses · December 5, 2017**
 
-A tactile sensor didn&#x27;t have to put its electronics at the point of contact. Sunjong Oh and colleagues at the Korea Institute of Machinery and Materials and the Daegu Gyeongbuk Institute of Science and Technology used a soft touch tip to send pressure changes down an air tube to a magnetic reader. In the study published in *Scientific Reports*, they tested small changes in pressure and surface texture, compared signals in air and water, and separately fitted the tip to an Allegro robot hand to register a pulse at a wrist. These were controlled demonstrations, not field durability or clinical validation.
 
-[Original research paper](https://www.nature.com/articles/s41598-017-17277-2)
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05/
-
-Original source: https://www.nature.com/articles/s41598-017-17277-2
-
-Related on Robot Radio:
-• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses
-• When a Robot Notices Its Guess Was Wrong: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/nasa-error-correction-1977-04-15/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>248</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-fingertip-sent-its-touch-readings-through-air-2017-12-05/</link>
-<guid isPermaLink="false">a5403159-c348-55d3-b6ec-c6a24bf315aa</guid>
-<pubDate>Sat, 05 Dec 2026 07:20:57 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/a5403159-c348-55d3-b6ec-c6a24bf315aa-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5403159-c348-55d3-b6ec-c6a24bf315aa.mp3" length="1987438" type="audio/mpeg"/>
-</item>
-<item>
-<title>Ten Optical Sensors Show Where a Robot Finger Presses</title>
-<description>Olivia Leslie, David Córdova Bulens and Stephen J. Redmond of University College Dublin reported a thumb-sized optical fingertip in *Sensors* on December 5, 2023. Ten individual sensing points estimated local forces and movements in three directions. By combining the measurements, the prototype could also estimate the overall force and twisting load on the fingertip.
-
-Each sensing point used infrared emitters, a reflector and a light-angle detector. Deforming the flexible material changed the light reaching that detector. The researchers fit the 12 mm package to a commercial OnRobot RG2 gripper without redesigning the gripper itself. In one demonstration, all ten points touched a rectangular box; fewer made full contact with a roll of paper towels held off-center. Tapping the box produced a visible disturbance in the readings, and one sensing channel was noisier than the others.
-
-The prototype logged these measurements in real time. The demonstration did not establish that a robot could use them to recover a slipping grasp or handle a wider range of objects without further tests.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/
-
-Original source: https://www.mdpi.com/1424-8220/23/24/9640
-
-Related on Robot Radio:
-• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml
-• When Contact Had Three Directions: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/when-contact-had-three-directions-2023-11-30/
-• A Wafer-Handling Robot’s Vibrations Help Reveal Misalignment: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-wafer-handling-robots-vibrations-help-reveal-misalignment-2024-12-06/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>246</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/</link>
-<guid isPermaLink="false">89ec9ae3-2876-5541-80c9-327162e2269c</guid>
-<pubDate>Sat, 05 Dec 2026 07:21:13 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/89ec9ae3-2876-5541-80c9-327162e2269c-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/89ec9ae3-2876-5541-80c9-327162e2269c.mp3" length="1967167" type="audio/mpeg"/>
-</item>
-<item>
-<title>A Robot Measures How Trampoline Stiffness Changes Across the Mat</title>
-<description>On December 6, 2023, Gunseok Park and colleagues at the Korea Institute of Industrial Technology and Kyungpook National University published a study in Sensors using a robotic test system to investigate trampolines. Foot-shaped test fixtures applied repeatable loads at different positions; sensors measured the resulting forces.
-
-The researchers compared models for estimating the relation between depression of the trampoline mat and the force it exerted. A model including both horizontal position dimensions and spacing between the fixtures produced modestly better fit statistics than a model using one position dimension and fixture spacing: mean absolute error decreased from 17.9702 to 15.7347, and R-squared increased from 0.9840 to 0.9854. These are experimental model-fit results, not the accuracy of a medical or safety assessment for an individual.
-
-The authors caution that the linear approximation is useful over a limited depression range and that the trampoline&#x27;s response may become nonlinear at larger loads. They recommend further work on nonlinear modeling. The experiment measures an exercise device; it did not involve human-subject testing or determine whether a jumping exercise prevents injury or improves clinical rehabilitation.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06/
-
-Original source: https://doi.org/10.3390/s23249645
-
-Related on Robot Radio:
-• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=machine-senses
-• Ten Optical Sensors Show Where a Robot Finger Presses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/ten-optical-sensors-show-where-a-robot-finger-presses-2023-12-05/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>316</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/machine-senses/en/a-robot-measures-how-trampoline-stiffness-changes-across-the-mat-2023-12-06/</link>
-<guid isPermaLink="false">718ee6dc-485f-5439-90fe-84d12f4e5abe</guid>
-<pubDate>Sat, 05 Dec 2026 08:45:24 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/machine-senses/718ee6dc-485f-5439-90fe-84d12f4e5abe-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/718ee6dc-485f-5439-90fe-84d12f4e5abe.mp3" length="2527860" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

@@ -266,99 +266,9 @@ Original source: https://patents.google.com/patent/US5952796A/en</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-shared-workcell/c398264c-62a1-d721-4928-57dc2c2443e8-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c398264c-62a1-d721-4928-57dc2c2443e8.mp3" length="2166116" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Robot Refines a Part’s Position Before a Worker Fastens It</title>
-<description>A NIST publication record dated December 6, 2018 describes work by Nithyananda Kumbla, Jeremy Marvel and Satyandra Gupta on fixtureless assembly in a human-robot collaborative workcell. The research was published in the proceedings of the IEEE International Conference on Automation Science and Engineering, held in Munich in August.
 
-The team used a preliminary estimate of a part&#x27;s position and contact measurements to reduce uncertainty before assembly. Their simulations considered six part shapes, and their illustrative physical case involved two robot arms and a worker attaching brackets to a cabinet door. The robot positioned the bracket and the worker performed the final fastening.
 
-The simulated percentages in the paper concern a first contact landing inside a selected contact patch, not full assembly success or certified human safety. The study demonstrates a method in defined research conditions, not verified production deployment.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06/
 
-Original source: https://www.nist.gov/publications/enabling-fixtureless-assemblies-human-robot-collaborative-workcells-reducing
-
-Related on Robot Radio:
-• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-shared-workcell/feed.xml
-• Machine Senses: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>284</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-robot-refines-a-parts-position-before-a-worker-fastens-it-2018-12-06/</link>
-<guid isPermaLink="false">758adb4a-06fa-5b87-bfa2-3797f850f2fc</guid>
-<pubDate>Sat, 05 Dec 2026 08:00:44 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-shared-workcell/758adb4a-06fa-5b87-bfa2-3797f850f2fc-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/758adb4a-06fa-5b87-bfa2-3797f850f2fc.mp3" length="2268516" type="audio/mpeg"/>
-</item>
-<item>
-<title>Assembly Dominated a Decade of Collaborative Robot Research</title>
-<description>A review published on December 6, 2019, by Eloise Matheson, Riccardo Minto, Emanuele Zampieri, Maurizio Faccio and Giulio Rosati examined human–robot collaboration in manufacturing. The authors analyzed selected studies from 2009–2018, including 35 papers with distinct industrial application case studies.
-
-Assembly was the most frequently studied task. The automobile industry accounted for about 23% of those industrial case studies, and electronics about 17%. Research addressed productivity, safety and human–robot interaction, with increasing attention to the latter as the decade progressed. The article emphasized the need for more work on complex tasks and the integration of collaborative systems into manufacturing.
-
-The review distinguishes the potential of collaborative robots from evidence about particular applications. It is not a systematic measurement of adoption across all factories, and does not establish that cobots are intrinsically safe or always more productive. Risk assessment and safeguards remain application-specific.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/assembly-dominated-a-decade-of-collaborative-robot-research-2019-12-06/
-
-Original source: https://doi.org/10.3390/robotics8040100
-
-Related on Robot Radio:
-• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
-• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>319</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/assembly-dominated-a-decade-of-collaborative-robot-research-2019-12-06/</link>
-<guid isPermaLink="false">9ae7f378-0d2b-54c2-8a33-2b4ba4068b64</guid>
-<pubDate>Sat, 05 Dec 2026 08:31:32 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-shared-workcell/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9ae7f378-0d2b-54c2-8a33-2b4ba4068b64.mp3" length="2549803" type="audio/mpeg"/>
-</item>
-<item>
-<title>Simulated Robot Failures Change Workers’ Trust in a Virtual Workcell</title>
-<description>Franziska Legler and colleagues at Chemnitz University of Technology published a study on December 8, 2023 investigating human responses to simulated collaboration with a heavy-load robot. Forty participants experienced virtual scenarios, and the researchers compared responses with a similar real-world experiment.
-
-Simulated failures significantly increased reported state anxiety and reduced trust. In failure-free scenarios the comparison found no statistically significant differences in measured responses, supporting further study of virtual methods, but not proving equivalence under all circumstances.
-
-The evidence concerns human responses, not robot safety certification or physical risk. Higher-intensity emotional experiences remain a subject for further research.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08/
-
-Original source: https://doi.org/10.3390/robotics12060168
-
-Related on Robot Radio:
-• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
-• A Dataset Compares Manual and Robot-Assisted Work: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-dataset-compares-manual-and-robot-assisted-work-2025-12-05/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>282</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/simulated-robot-failures-change-workers-trust-in-a-virtual-workcell-2023-12-08/</link>
-<guid isPermaLink="false">8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f</guid>
-<pubDate>Sat, 05 Dec 2026 10:06:58 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-shared-workcell/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8a86b8d3-fc8d-59f5-82e3-0b8bc1320b7f.mp3" length="2253260" type="audio/mpeg"/>
-</item>
-<item>
-<title>Lam Research Introduces a Collaborative Robot for Fab Maintenance</title>
-<description>On December 10, 2024, Lam Research announced Dextro, a mobile collaborative robot designed to help fab engineers carry out maintenance tasks on wafer fabrication equipment. The company said Dextro was already deployed in multiple advanced fabs worldwide.
-
-Lam described maintenance repeatability, equipment availability, and production consistency as intended benefits. Its announcement did not provide a complete independent comparison of maintenance results or establish that Dextro could replace engineers or all equipment servicing tasks.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10/
-
-Original source: https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization
-
-Related on Robot Radio:
-• The Shared Workcell: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-shared-workcell
-• A Dataset Compares Manual and Robot-Assisted Work: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/a-dataset-compares-manual-and-robot-assisted-work-2025-12-05/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>289</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-shared-workcell/en/lam-research-introduces-a-collaborative-robot-for-fab-maintenance-2024-12-10/</link>
-<guid isPermaLink="false">11c1c8f9-c1c7-5dc7-8fc8-462a626c17db</guid>
-<pubDate>Sat, 05 Dec 2026 10:38:39 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-shared-workcell/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/11c1c8f9-c1c7-5dc7-8fc8-462a626c17db.mp3" length="2312611" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>

@@ -66,57 +66,8 @@ Original source: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cf
 <pubDate>Thu, 14 Mar 2024 00:00:00 +0000</pubDate>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/506af68c-5d0e-c0fa-8262-29a994b25bf9-cover.jpg"/><enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/506af68c-5d0e-c0fa-8262-29a994b25bf9.mp3" length="2115334" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Robotic Surgery Study Found Shorter Operations, With Recovery Unclear</title>
-<description>Xiao-Lu Jiang and colleagues reported a retrospective comparison of 41 robot-assisted prostate operations in *BMC Urology* on December 5, 2023. All patients had previously undergone abdominal surgery, and one surgeon performed the procedures at a hospital in Yantai, China. Twenty-three operations used catheter traction to improve the view in a small surgical workspace; 18 used the study’s standard three-arm setup.
 
-In the catheter-traction group, mean operating time was about 110 minutes and mean estimated blood loss was about 178 milliliters, compared with about 143 minutes and 348 milliliters in the standard group. The authors did not find statistically significant differences in hospital stay, return of urinary continence or positive surgical margins. They recorded no complications during surgery in either group, though complications occurred afterward.
 
-This was a small, single-center review, not a randomized comparison. Its group differences cannot establish causation, comparative safety or equivalence in recovery. It did not compare robotic with nonrobotic care or test autonomous surgery.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05/
-
-Original source: https://link.springer.com/article/10.1186/s12894-023-01377-5
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml
-• When a Study Measured Posture at a Surgical Console: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-a-study-measured-posture-at-a-surgical-console-2024-12-03/
-• When Sysmex Announced Japan’s hinotori Rollout: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>252</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-robotic-surgery-study-found-shorter-operations-with-recovery-unclear-2023-12-05/</link>
-<guid isPermaLink="false">73ee1a2d-f492-5b0d-bbb4-4035971fac0e</guid>
-<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/73ee1a2d-f492-5b0d-bbb4-4035971fac0e-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73ee1a2d-f492-5b0d-bbb4-4035971fac0e.mp3" length="2014815" type="audio/mpeg"/>
-</item>
-<item>
-<title>Voice Control on a Robot’s Test Bench Comes With Trade-Offs</title>
-<description>**The Robotic OR · Sensors · December 6, 2022**
-
-Adam Rogowski of Warsaw University of Technology developed and tested a speech interface for a laboratory robot and an image-recognition system. The study compared voice input with conventional controls, separating the time taken to respond from the consistency of the resulting robot movement.
-
-In the reported tests, voice input brought greater delays and some reduction in repeatability for continuous motion, while comparisons for other actions showed smaller differences. The author recommended investigating speech alongside other input methods and identified recognition reliability as an open issue. These were laboratory experiments without patient outcomes or evidence of clinical deployment.
-
-[Read the original study in Sensors](https://doi.org/10.3390/s22239520).
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06/
-
-Original source: https://doi.org/10.3390/s22239520
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
-• The Human Shift: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>278</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/voice-control-on-a-robots-test-bench-comes-with-trade-offs-2022-12-06/</link>
-<guid isPermaLink="false">cdb76ddf-cdc9-5524-a6f3-806ff93c875c</guid>
-<pubDate>Sat, 05 Dec 2026 07:20:01 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/cdb76ddf-cdc9-5524-a6f3-806ff93c875c-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cdb76ddf-cdc9-5524-a6f3-806ff93c875c.mp3" length="2227138" type="audio/mpeg"/>
-</item>
 <item>
 <title>A Review Asks What Surgical Robots Must Prove Beyond Precision</title>
 <description>December 4, 2026 | The Robotic OR
@@ -144,100 +95,10 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/6e676b95-80bf-5482-a982-ab2d2577904a-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6e676b95-80bf-5482-a982-ab2d2577904a.mp3" length="2491915" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Remotely Steerable Catheter Idea Wins Recognition at an Inventors Competition</title>
-<description>UC San Diego reported on December 6, 2018 that doctoral student Gopesh Tilvawala won the People&#x27;s Choice Award and second place overall at the 2018 Collegiate Inventors Competition in November. His Neurotendo research project, developed with Professor James Friend, explored remote maneuverability of a catheter for a potential cerebral aneurysm application.
 
-Tilvawala collaborated with neurosurgery, radiology and vascular surgery researchers as well as engineering and entrepreneurship mentors. The university stated that a fully functional prototype was still under development.
 
-The competition recognition does not establish clinical efficacy, approval, safety improvements or commercial availability. The reported medical uses and potential benefits were research goals.
 
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-remotely-steerable-catheter-idea-wins-recognition-at-an-inventors-competition-2018-12-06/
 
-Original source: https://jacobsschool.ucsd.edu/news/release/2685?id=2685
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robotic-or/feed.xml
-• Remote Hands: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>279</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-remotely-steerable-catheter-idea-wins-recognition-at-an-inventors-competition-2018-12-06/</link>
-<guid isPermaLink="false">0439fbd2-e970-5b1c-919b-894bf4087fd3</guid>
-<pubDate>Sat, 05 Dec 2026 08:00:44 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/0439fbd2-e970-5b1c-919b-894bf4087fd3-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0439fbd2-e970-5b1c-919b-894bf4087fd3.mp3" length="2232154" type="audio/mpeg"/>
-</item>
-<item>
-<title>Japan’s hinotori Surgical Robot Compared With da Vinci Xi in 401 Cases</title>
-<description>On December 6, 2024, researchers at Kagoshima University Hospital published a retrospective comparison of two robot-assisted surgical systems used in gynecology: da Vinci Xi and Japan’s hinotori SRS. The study covered 401 cases performed between January 2017 and October 2024: 332 using da Vinci Xi and 69 using hinotori.
-
-The study found longer median cockpit or console time for hinotori, 173 minutes compared with 156 minutes for da Vinci Xi. Total operating time, blood loss, hospital stay and complication rates did not show statistically significant differences in this cohort. The overall postoperative complication rate was approximately 4%.
-
-These observations are limited by unequal group sizes, the relatively small hinotori cohort, differences in patient characteristics, and the retrospective single-center design. A statistically nonsignificant difference is not proof of equivalence. The authors recommend prospective research to evaluate the systems more fully. The paper is medical robotics research, not clinical advice or a basis for selecting surgery or equipment for an individual patient.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06/
-
-Original source: https://doi.org/10.3390/medicina60122014
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
-• When Sysmex Announced Japan’s hinotori Rollout: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>333</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/japans-hinotori-surgical-robot-compared-with-da-vinci-xi-in-401-cases-2024-12-06/</link>
-<guid isPermaLink="false">8e38079d-ffaf-58c9-b857-290fa9de46f2</guid>
-<pubDate>Sat, 05 Dec 2026 08:26:30 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/8e38079d-ffaf-58c9-b857-290fa9de46f2-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e38079d-ffaf-58c9-b857-290fa9de46f2.mp3" length="2662025" type="audio/mpeg"/>
-</item>
-<item>
-<title>An Anesthesia Robot Prototype Is Tested on a Medical Manikin</title>
-<description>On December 6, 2021, Xuesong Ma, Bo Pan, Tao Song, Yanwen Sun and Yili Fu published research in Sensors describing an early robotic prototype for anesthesia airway management. The research involves institutions in Harbin, China.
-
-The authors evaluated the behavior of mechanical components and used a medical manikin in simulated experiments at the Fourth Affiliated Hospital of Harbin Medical University. They reported encouraging results in that controlled setup. The paper presents prototype validation rather than a clinical trial.
-
-The researchers identified comfort, safety and the possible scope of clinical applications as issues for future investigation. They did not establish patient outcomes, effectiveness in clinical practice, or regulatory clearance. The study is a report on robotics research, not guidance on performing anesthesia or using an airway device.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06/
-
-Original source: https://doi.org/10.3390/s21238144
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
-• A Review Asks What Surgical Robots Must Prove Beyond Precision: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>301</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/an-anesthesia-robot-prototype-is-tested-on-a-medical-manikin-2021-12-06/</link>
-<guid isPermaLink="false">14e43764-c563-58b4-9ec1-7cce9c6fe343</guid>
-<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/14e43764-c563-58b4-9ec1-7cce9c6fe343-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/14e43764-c563-58b4-9ec1-7cce9c6fe343.mp3" length="2404771" type="audio/mpeg"/>
-</item>
-<item>
-<title>MIT Builds a Moving Heart-Chamber Model for Cardiac Device Research</title>
-<description>MIT reported a laboratory model of the heart&#x27;s right ventricle on December 8, 2023, based on research by Manisha Singh and colleagues including Ellen Roche, published in Nature Cardiovascular Research. The model combines preserved anatomical structures with soft robotics to reproduce aspects of pumping behavior and study changes under experimental conditions.
-
-The team compared selected model behaviors with observations of healthy animals and explored its use for cardiac-device research. This is a laboratory research platform, not a patient treatment, clinical outcome or implant approval. Longer operation and a future paired model of the left ventricle remain research goals.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08/
-
-Original source: https://news.mit.edu/2023/mit-engineers-design-robotic-replica-hearts-right-chamber-1208
-
-Related on Robot Radio:
-• The Robotic OR: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or
-• A Review Asks What Surgical Robots Must Prove Beyond Precision: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>293</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/mit-builds-a-moving-heart-chamber-model-for-cardiac-device-research-2023-12-08/</link>
-<guid isPermaLink="false">7a15e44d-2cab-53dc-829d-58b6f43b2c6a</guid>
-<pubDate>Sat, 05 Dec 2026 09:57:53 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/7a15e44d-2cab-53dc-829d-58b6f43b2c6a-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a15e44d-2cab-53dc-829d-58b6f43b2c6a.mp3" length="2342704" type="audio/mpeg"/>
-</item>
 <item>
 <title>Wisconsin Selects Vernon Health for a Grant That Includes Surgical Robotics</title>
 <description>On November 24, 2026, Wisconsin’s Department of Workforce Development selected Vernon Memorial Healthcare for up to $5,284,565 through the Workforce Innovation Grant: Healthcare Employment, Access, and Rural Transformation program, subject to annual funding availability.
@@ -262,18 +123,7 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/c8b55602-ce4a-5a93-9ff1-92f62fc17a1e-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8b55602-ce4a-5a93-9ff1-92f62fc17a1e.mp3" length="2318044" type="audio/mpeg"/>
 </item>
-<item>
-<title>FIU Names a Director of Robotic Cardiac Surgery</title>
-<description>&lt;p&gt;Florida International University and Baptist Health South Florida announced their first major joint recruitment: cardiac surgeon Makoto Hashimoto has been appointed professor and director of robotic cardiac surgery at FIU&amp;#x27;s Herbert Wertheim College of Medicine.&lt;/p&gt;&lt;p&gt;The university said Hashimoto would see patients at Baptist Health Miami Cardiac &amp;amp; Vascular Institute and perform surgery at Baptist Hospital and Baptist Health South Miami Hospital. His previous experience included leading minimally invasive and robotic cardiac surgery at Sapporo University in Japan.&lt;/p&gt;&lt;p&gt;The appointment is a milestone in the institutions&amp;#x27; collaboration, integrating academic and clinical work. The announcement does not report a new surgical trial, the outcome of a procedure in Florida, or comparative patient-level evidence.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/fiu-names-a-director-of-robotic-cardiac-surgery-2024-12-12/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://news.fiu.edu/2024/fiu-and-baptist-health-hire-world-renowned-robotic-cardiac-surgeon&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or&quot;&gt;The Robotic OR&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/&quot;&gt;A Review Asks What Surgical Robots Must Prove Beyond Precision&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>302</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/fiu-names-a-director-of-robotic-cardiac-surgery-2024-12-12/</link>
-<guid isPermaLink="false">26a144eb-4ce3-5c84-a813-364ff8077e6f</guid>
-<pubDate>Sat, 05 Dec 2026 11:32:14 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/26a144eb-4ce3-5c84-a813-364ff8077e6f-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/26a144eb-4ce3-5c84-a813-364ff8077e6f.mp3" length="2416056" type="audio/mpeg"/>
-</item>
+
 <item>
 <title>Johnson &amp; Johnson Announces U.S. Commercial Launch of MONARCH for Urology</title>
 <description>&lt;p&gt;Johnson &amp;amp; Johnson announced the US commercial launch of its MONARCH platform for urology and reported completion of initial commercial cases. The manufacturer says the product has received US regulatory clearance for specified uses. Its announcement distinguishes commercialization from future plans for expansion.&lt;/p&gt;&lt;p&gt;The release is the company&amp;#x27;s account of the launch, not an independent comparison of patient outcomes or an assessment of suitability for an individual patient. It does not disclose pricing, broad adoption figures, or the number of completed cases.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/johnson-johnson-announces-u-s-commercial-launch-of-monarch-for-urology-2026-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or&quot;&gt;The Robotic OR&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/&quot;&gt;A Review Asks What Surgical Robots Must Prove Beyond Precision&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
@@ -286,17 +136,6 @@ Related on Robot Radio:
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/589eaa52-de57-5f3b-8e34-9ae3e63dbb55-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/589eaa52-de57-5f3b-8e34-9ae3e63dbb55.mp3" length="2152950" type="audio/mpeg"/>
 </item>
-<item>
-<title>Sysmex Sets December 4 for Japan’s hinotori Surgical Robot Launch</title>
-<description>&lt;p&gt;Sysmex announced plans to begin commercial launch of Medicaroid&amp;#x27;s hinotori surgical robot and associated instruments to medical institutions in Japan on December 4. The company reports separate Japanese authorization, insurance coverage, and training milestones. Sysmex is the distributor and Medicaroid the manufacturer and marketing authorization holder.&lt;/p&gt;&lt;p&gt;The release documents plans, not patient results or a completed commercial rollout.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.sysmex.co.jp/en/news/2020/pdf/201203.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robotic-or&quot;&gt;The Robotic OR&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/a-review-asks-what-surgical-robots-must-prove-beyond-precision-2026-12-04/&quot;&gt;A Review Asks What Surgical Robots Must Prove Beyond Precision&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>285</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robotic-or/en/when-sysmex-announced-japans-hinotori-rollout-2020-12-03/</link>
-<guid isPermaLink="false">bb60f73f-ed1c-5430-bc8b-65085bc09b21</guid>
-<pubDate>Sat, 05 Dec 2026 19:32:25 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robotic-or/bb60f73f-ed1c-5430-bc8b-65085bc09b21-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb60f73f-ed1c-5430-bc8b-65085bc09b21.mp3" length="2280428" type="audio/mpeg"/>
-</item>
+
 </channel>
 </rss>

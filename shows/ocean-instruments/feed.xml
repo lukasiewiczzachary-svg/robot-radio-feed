@@ -117,30 +117,6 @@ Original source: https://patents.google.com/patent/US3506841A/en</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/ocean-instruments/48dcede7-dd90-5cbb-4a37-ff604f32434d-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48dcede7-dd90-5cbb-4a37-ff604f32434d.mp3" length="2033205" type="audio/mpeg"/>
 </item>
-<item>
-<title>A Sonar Map Stayed More Consistent in a Replay</title>
-<description>Xu Han and colleagues at Ocean University of China and the University of Portsmouth reported a sonar-mapping method in the *Journal of Marine Science and Engineering* on December 5, 2024. It uses the image around selected echoes to refine an initial estimate based on matching points between frames.
 
-The team’s own remotely operated vehicle collected sonar imagery at a yacht center in Qingdao. It did not collect velocity and orientation measurements on that outing, so those images were used to assess only part of the method. To compare the full mapping process, the team used a previously published dataset with sonar, velocity and orientation readings.
-
-The new comparison showed fewer visually inconsistent trajectory crossings in the replay. This was a qualitative result, with no independently surveyed map for measuring full-route error. The paper also limits the model to movement in a horizontal plane; it does not establish accuracy at arbitrary depths or orientations or document a new deployment.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/a-sonar-map-stayed-more-consistent-in-a-replay-2024-12-05/
-
-Original source: https://www.mdpi.com/2077-1312/12/12/2234
-
-Related on Robot Radio:
-• Ocean Instruments: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/ocean-instruments/feed.xml
-• Underwater Depth Maps Still Miss Fine Detail: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/underwater-depth-maps-still-miss-fine-detail-2024-12-05/
-• A Robot Arm Meets the Scale of a Fish Farm: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/a-robot-arm-meets-the-scale-of-a-fish-farm-2025-12-01/</description>
-<itunes:author>Robot Radio</itunes:author>
-<itunes:duration>265</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/ocean-instruments/en/a-sonar-map-stayed-more-consistent-in-a-replay-2024-12-05/</link>
-<guid isPermaLink="false">783bf690-1a65-5505-8007-e4beda51bcb8</guid>
-<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
-<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/ocean-instruments/783bf690-1a65-5505-8007-e4beda51bcb8-cover.jpg"/>
-<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/783bf690-1a65-5505-8007-e4beda51bcb8.mp3" length="2120976" type="audio/mpeg"/>
-</item>
 </channel>
 </rss>
