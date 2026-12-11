@@ -218,6 +218,46 @@
           }
         }
       }
+    },
+    "robotics-capital": {
+      "en-us": {
+        "title": "Robotics Capital",
+        "links": {
+          "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737"
+        },
+        "episodes": {
+          "0c060ceb-ab4b-4465-9c6c-d517ece9b183": {
+            "title": "DeLaval Completes Acquisition of HETWIN",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/delaval-completes-acquisition-of-hetwin/a784eb91-4276-4368-af04-a63487dd80bc"
+            }
+          },
+          "9af04571-a214-4677-90e7-2d868979c2a1": {
+            "title": "LatentWorlds Raises $31 Million in Seed Financing",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/latentworlds-raises-31-million-in-seed-financing/d12bf93e-280e-4859-bdff-8e08bb509e8f"
+            }
+          },
+          "0dc92b2e-b1a5-47d4-9123-75ce102e7756": {
+            "title": "Reflection Robotics Discloses $12 Million Seed Financing",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/reflection-robotics-discloses-12-million-seed-financing/22de42c2-3ac0-471b-b66d-79a8bf738cd6"
+            }
+          },
+          "5b7ad842-9c61-45d5-8730-af822c9050d9": {
+            "title": "Black Forest Labs Acquires mimic robotics",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/black-forest-labs-acquires-mimic-robotics/9b22b3d8-6b81-4357-a698-1b423d616417"
+            }
+          },
+          "5ce8f360-118f-58a7-813c-57788aa6f368": {
+            "title": "Innok Reports More Than Two and a Half Million Euros in Companisto Financing",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robotics-capital/3bd5dd00-cef5-013f-8429-0afff6cc8737/innok-reports-more-than-two-and-a-half-million-euros-in-companisto-financing/db6fb6ab-3bf9-49c8-ae45-3cd66eb270f5"
+            }
+          }
+        }
+      }
     }
   }
 }
