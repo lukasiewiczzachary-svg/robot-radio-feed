@@ -1048,7 +1048,26 @@
           "apple": "https://podcasts.apple.com/us/podcast/humanoid-dispatch/id6846185572",
           "spotify": "https://open.spotify.com/show/6HqA9bAY4IeSE4bd2RJ4pa"
         },
-        "episodes": {}
+        "episodes": {
+          "65ea27d0-546d-54e9-91c7-c74e038cfd38": {
+            "title": "LG Plans to Reveal a Bipedal CLOiD Humanoid at CES 2027",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7Lr6YENHisqZvzevBHXTpD"
+            }
+          },
+          "5eab57d6-ddd1-57a4-a5a6-dc11e65e1f2d": {
+            "title": "Macao’s AIE Expo Puts Humanoid Robot Football on Its Program",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5axTHBGnXMhLJYo0iX0mSC"
+            }
+          },
+          "b2271eae-9473-505c-bc32-f661b68fe841": {
+            "title": "FF EAI Robotics Reports Its First Public School District Delivery",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2NxfGnOqH6dZ2RTzTF7GGD"
+            }
+          }
+        }
       }
     },
     "care-at-home": {
