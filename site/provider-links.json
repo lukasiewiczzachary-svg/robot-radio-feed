@@ -839,6 +839,34 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-robot-cell/id6846186724"
         },
         "episodes": {}
+      },
+      "pt-br": {
+        "title": "A célula do robô",
+        "links": {
+          "spotify": "https://open.spotify.com/show/2yAh4Li9urGjjqLdiexJfh"
+        },
+        "episodes": {}
+      },
+      "de-de": {
+        "title": "Die Roboterzelle",
+        "links": {
+          "spotify": "https://open.spotify.com/show/45k5dMwjcxWdvZ1GmOxw5C"
+        },
+        "episodes": {}
+      },
+      "it-it": {
+        "title": "La cella robotica",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5FaSNkQMRuMuexvDvNCLvf"
+        },
+        "episodes": {}
+      },
+      "fr-ca": {
+        "title": "La cellule robotisée",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5RBH4dx9WDJOcMtpyihzvt"
+        },
+        "episodes": {}
       }
     },
     "wearable-assistance": {
