@@ -607,9 +607,17 @@
       "en-us": {
         "title": "Sidewalk Dispatch",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/sidewalk-dispatch/id6846185566"
+          "apple": "https://podcasts.apple.com/us/podcast/sidewalk-dispatch/id6846185566",
+          "spotify": "https://open.spotify.com/show/2BfK1NqMzeRow3DVdHikiu"
         },
-        "episodes": {}
+        "episodes": {
+          "6780bd05-755e-5d53-9315-ef30fe4bd465": {
+            "title": "Just Eat’s UK Poll Finds 46% Would Use a Delivery Robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/60mVrVJ118rxUyh5uhq8ik"
+            }
+          }
+        }
       }
     },
     "shared-skies": {
