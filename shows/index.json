@@ -576,18 +576,6 @@
           "source_url": "https://labradorsystems.com/preview-of-our-demo-at-ces/"
         },
         {
-          "audio": "audio/34c15d94-2d52-5a65-85f5-6a16665968ab.mp3",
-          "audio_bytes": 2141456,
-          "audio_sha256": "5128ef662bf195ecb049fb4961fed01788e6b28716b901ffb28040bb86aa3f93",
-          "event_id": "care-at-home-eskaton-and-uc-davis-begin-companion-robot-study-in-memory-care-2026-05-28",
-          "guid": "34c15d94-2d52-5a65-85f5-6a16665968ab",
-          "locale": "en-us",
-          "source_ids": [
-            "13687c003d4ef9d3b29b9ebf9bebc0c27e0e5d484e6dae68c5af0f73772c910e"
-          ],
-          "source_url": "https://discover.eskaton.org/blog/eskaton-introduces-companion-robot-pilot-at-eskaton-village-carmichael-in-partnership-with-uc-davis-school-of-nursing/"
-        },
-        {
           "audio": "audio/75d23a0d-94a5-535e-8525-a5a743098f8a.mp3",
           "audio_bytes": 2195164,
           "audio_sha256": "74e368a124a889b09e0080314a53dd0bf5c9ffa7e79ee211d32005b8f7f6c158",
@@ -598,18 +586,6 @@
             "40519319cfb6818d1ab3bea0a28f2f3c3bdeb89c92a5bf4ea1e57ddae9378b74"
           ],
           "source_url": "https://engineering.buffalo.edu/home/news/seas.host.html/content/shared/engineering/home/articles/news-articles/2026/pebble-companion-robot-helping-seniors-feel-safe.detail.html"
-        },
-        {
-          "audio": "audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3",
-          "audio_bytes": 2605600,
-          "audio_sha256": "f86b3166fd73e2e94443b85969637ff3d821622a53d5bf95d0ea62175d7dee42",
-          "event_id": "care-at-home-when-a-tabletop-robot-checked-its-own-movements-2020-12-03",
-          "guid": "f86b3166-fd73-e2e9-4443-b85969637ff3",
-          "locale": "en-us",
-          "source_ids": [
-            "8ddc82779fea353d55f89444c9c458368422608ffa5db53e8aee3de97b531d4e"
-          ],
-          "source_url": "https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf"
         },
         {
           "audio": "audio/5a331356-dacf-1e5d-3ccb-e4ef4105e9c7.mp3",
@@ -701,18 +677,6 @@
     "delivery-by-air": {
       "feed": "shows/delivery-by-air/feed.xml",
       "items": [
-        {
-          "audio": "audio/db494dc8-4608-00c6-40bd-aa8f70746ca9.mp3",
-          "audio_bytes": 2811654,
-          "audio_sha256": "db494dc8460800c640bdaa8f70746ca966500ad259f2d650c8fc15e0166c60cb",
-          "event_id": "delivery-by-air-vietnam-post-adds-a-drone-leg-to-the-harvest-2026-09-21",
-          "guid": "db494dc8-4608-00c6-40bd-aa8f70746ca9",
-          "locale": "en-us",
-          "source_ids": [
-            "6875ede14ef855dcb36d638196ec82998c59459556ba161b7539bc259b404c12"
-          ],
-          "source_url": "https://vnpost.vn/vi/hoat-dong-nganh/vietnam-post-dua-uav-vao-phuc-vu-nong-nghiep"
-        },
         {
           "audio": "audio/406ba772-e85b-fc76-5fcb-c2930d091091.mp3",
           "audio_bytes": 2122857,
@@ -980,18 +944,6 @@
     "hospital-rounds": {
       "feed": "shows/hospital-rounds/feed.xml",
       "items": [
-        {
-          "audio": "audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3",
-          "audio_bytes": 2048669,
-          "audio_sha256": "4a585cb2add7bd903eadba552075e1290130c50f3c3b1b2b443b49b399390a8b",
-          "event_id": "hospital-rounds-moxi-2-delivery-rollout-2026-08-17",
-          "guid": "4a585cb2-add7-bd90-3ead-ba552075e129",
-          "locale": "en-us",
-          "source_ids": [
-            "3755fbd458fbf90c5785e2a890ff3ef32edd0da99a291a2b53a0b2a14ba3aeef"
-          ],
-          "source_url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
-        },
         {
           "audio": "audio/3c6ee5e1-7512-df0f-0876-94042f4dece4.mp3",
           "audio_bytes": 2157966,
@@ -1280,18 +1232,6 @@
             "0f2dd6d2a19052ce78943f84606c2d41a248c29c6976f2cec65a1746ff574ce2"
           ],
           "source_url": "https://kodiak.ai/news/2026-safety-self-assessment"
-        },
-        {
-          "audio": "audio/c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383.mp3",
-          "audio_bytes": 2800369,
-          "audio_sha256": "c8fe37f5bfc3c4e3ef4a2fd55b4d53830cf2850435f745b6f8e5d67a24fe76aa",
-          "event_id": "long-haul-autonomy-t2-off-the-expressway-2026-10-21",
-          "guid": "c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383",
-          "locale": "en-us",
-          "source_ids": [
-            "266f9dd3a6c13659ac028090e4efb40516d1ff5ccf905831f95484d8deb452f5"
-          ],
-          "source_url": "https://t2.auto/news/2026/1021.pdf"
         },
         {
           "audio": "audio/2fb8990a-2fc6-0066-59b6-df248b7d8e7e.mp3",
@@ -2073,18 +2013,6 @@
           "source_url": "https://www.koreatimes.co.kr/business/companies/20261129/gwangju-to-launch-real-road-autonomous-car-trial"
         },
         {
-          "audio": "audio/a23b373a-5b6d-bdba-8c92-95b4570d10b7.mp3",
-          "audio_bytes": 2140620,
-          "audio_sha256": "a23b373a5b6dbdba8c9295b4570d10b74a6eb827041655329617ef19d2976ec3",
-          "event_id": "permission-to-operate-ohio-hb1034-introduced-2026-10-28",
-          "guid": "a23b373a-5b6d-bdba-8c92-95b4570d10b7",
-          "locale": "en-us",
-          "source_ids": [
-            "77feb61f37962629c2e23aed6a2227fa024b7f3d35dc08dbf985c37a5eff0566"
-          ],
-          "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/00_IN/pdf/"
-        },
-        {
           "audio": "audio/fdcd3f58-98a8-ba39-98fc-3f484b28b2e9.mp3",
           "audio_bytes": 2283772,
           "audio_sha256": "fdcd3f5898a8ba3998fc3f484b28b2e9583b9827abfac55cb6e94b292aeb644f",
@@ -2481,18 +2409,6 @@
       "feed": "shows/planetary-rovers/feed.xml",
       "items": [
         {
-          "audio": "audio/2af44fbc-5deb-522d-8f3e-736ab4689fde.mp3",
-          "audio_bytes": 2221705,
-          "audio_sha256": "f73872c1c3c68455a41a7ae2358c39e48fb885a53e98c75181c23ff418ebdb39",
-          "event_id": "planetary-rovers-perseverance-surpasses-opportunitys-mars-distance-record-2026-10-12",
-          "guid": "2af44fbc-5deb-522d-8f3e-736ab4689fde",
-          "locale": "en-us",
-          "source_ids": [
-            "ca4beb2b1fd4716d740f67eecfc406f7cea07924476ac90eef9325e460950da2"
-          ],
-          "source_url": "https://www.jpl.nasa.gov/news/nasas-perseverance-sets-off-world-record-for-total-distance-driven/"
-        },
-        {
           "audio": "audio/2ab720bd-edd2-5525-8a3e-3957832ca780.mp3",
           "audio_bytes": 2349809,
           "audio_sha256": "0a50bcacd69dc04ccd5003eebc90191e77496d043eb4f0f685852cd3bf7a66b0",
@@ -2563,18 +2479,6 @@
             "56027606245feb1f9a3df6458f71041a37adfbfc1c702424536d78227e63ccdf"
           ],
           "source_url": "https://www.jpl.nasa.gov/news/nasas-mars-insight-flexes-its-arm/"
-        },
-        {
-          "audio": "audio/dd4e5c3a-4c96-1c36-10ce-020c3801a6be.mp3",
-          "audio_bytes": 2677907,
-          "audio_sha256": "dd4e5c3a4c961c3610ce020c3801a6be8833b7ff08458670fb200dd7ead332ed",
-          "event_id": "planetary-rovers-when-curiosity-read-its-first-martian-soil-samples-2012-12-03",
-          "guid": "dd4e5c3a-4c96-1c36-10ce-020c3801a6be",
-          "locale": "en-us",
-          "source_ids": [
-            "16d8dbf9c32f2265531052b2f3c58171089305ca269a3ed2a99cefc753bd45d0"
-          ],
-          "source_url": "https://science.nasa.gov/resource/curiositys-rocknest-workplace/"
         },
         {
           "audio": "audio/b933639b-5a01-3f33-6bfb-9a9c8ba91630.mp3",
@@ -3110,18 +3014,6 @@
             "3b4e75f8600a35ca5c43e86a8a289952a7d304f08a7d969d68472bb49f94b2f6"
           ],
           "source_url": "https://doi.org/10.1177/1687814017737260"
-        },
-        {
-          "audio": "audio/95d18246-2292-cd80-8450-020284dd3657.mp3",
-          "audio_bytes": 2790547,
-          "audio_sha256": "95d182462292cd808450020284dd36577b9c507954d65ae7d6680a3106c5bdbf",
-          "event_id": "robot-imitation-learning-when-overhead-work-was-taught-by-demonstration-2021-12-03",
-          "guid": "95d18246-2292-cd80-8450-020284dd3657",
-          "locale": "en-us",
-          "source_ids": [
-            "e8106558bdfc7ca3afffab0c3a4be73998722822ba7ce2d8857bf4c64caef92f"
-          ],
-          "source_url": "https://par.nsf.gov/servlets/purl/10481612"
         },
         {
           "audio": "audio/292f1b28-867e-8e3d-9b99-5214adb0f5ef.mp3",
@@ -3674,42 +3566,6 @@
           "source_url": "https://www.mendaera.com/press-releases/mendaera-closes-73m-series-b-financing-to-scale-robotics-and-ai-across-mainstream-medical-procedures"
         },
         {
-          "audio": "audio/d777fd00-113f-5fe0-95e4-b985fb180ddc.mp3",
-          "audio_bytes": 2468927,
-          "audio_sha256": "c0d6419cfc54148402a02fde7bf49215de00d6bfbe2e06689437f727e44a4bf1",
-          "event_id": "robotics-capital-upside-robotics-raises-us-7-5-million-in-seed-funding-2026-02-12",
-          "guid": "d777fd00-113f-5fe0-95e4-b985fb180ddc",
-          "locale": "en-us",
-          "source_ids": [
-            "3a5f76ebe1ba466b7df4b334fac59643200128b1b28f9012f727cc42cf9febec"
-          ],
-          "source_url": "https://uwaterloo.ca/engineering/news/alums-startup-raises-75m-automate-crop-care"
-        },
-        {
-          "audio": "audio/78ba9b4d-326e-5bf2-ae51-845b80042f67.mp3",
-          "audio_bytes": 2493378,
-          "audio_sha256": "4921c070c72f347712bc2d50e32fc14a573292e3de563bef8732ce14993e7b1b",
-          "event_id": "robotics-capital-nature-robots-announces-4-million-seed-financing-2026-03-30",
-          "guid": "78ba9b4d-326e-5bf2-ae51-845b80042f67",
-          "locale": "en-us",
-          "source_ids": [
-            "a3ff4cbc856f1aa77c4c3b81d0d46bd65d73b7e28da3fa292f1331c36b019762"
-          ],
-          "source_url": "https://naturerobots.com/en/news/seed-invest/"
-        },
-        {
-          "audio": "audio/db354218-1afd-5c2d-9b6d-58a77d0cd74d.mp3",
-          "audio_bytes": 2483138,
-          "audio_sha256": "54c7fe17d6fd0a6b39fb34c081a25f37a87ad42708054084a2c4e8286319410f",
-          "event_id": "robotics-capital-august-robotics-announces-us-30-million-series-b-equity-round-2026-05-21",
-          "guid": "db354218-1afd-5c2d-9b6d-58a77d0cd74d",
-          "locale": "en-us",
-          "source_ids": [
-            "78fe4e616d2dcb201b56a08c1ea450d6f41eb7e4ddad214741e4bd239a78bd99"
-          ],
-          "source_url": "https://www.augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics"
-        },
-        {
           "audio": "audio/73cf9609-7022-5e27-80a9-d3e00c284915.mp3",
           "audio_bytes": 2467674,
           "audio_sha256": "783d7ffa0cf88eabcb7b6ed9e0a59f49e1d70d5e60a7e2b8c883a0b01b04d955",
@@ -3770,18 +3626,6 @@
           "source_url": "https://www.prnewswire.com/apac/news-releases/rolo-robotics-raises-us3-45-million-in-oversubscribed-seed-round-to-scale-autonomous-micro-kitchens-302599686.html"
         },
         {
-          "audio": "audio/a772af68-719e-5d65-9275-6a2dc66eb774.mp3",
-          "audio_bytes": 2306968,
-          "audio_sha256": "da34caca4777c58a30518a1e65b999f6781c06ab334ec56c438ccea36f4d4152",
-          "event_id": "robotics-capital-sagtec-announces-approximately-3-million-food-service-robotics-purchase-order-2026-08-18",
-          "guid": "a772af68-719e-5d65-9275-6a2dc66eb774",
-          "locale": "en-us",
-          "source_ids": [
-            "beb78e4284e72137f156e96058906879d508a8ebd1df467c3f510462b3c8aaf7"
-          ],
-          "source_url": "https://sagtecglobal.gcs-web.com/news-releases/news-release-details/sagtec-officially-launches-halo-ai-and-secures-us3-million"
-        },
-        {
           "audio": "audio/74f88170-8db1-5b35-82b8-12d49bcfbbe5.mp3",
           "audio_bytes": 2366318,
           "audio_sha256": "97e66418cedac83e442d7a34df9657cfb32815ced25c27381abfbe26b6d137a6",
@@ -3804,30 +3648,6 @@
             "7a912087d7438774080a417e8ec505b966d69bd4d80c84e6c2098752748f178c"
           ],
           "source_url": "https://www.aimmedicalrobotics.com/aim-medical-robotics-secures-8-1-million-series-a-financing-to-transform-neurosurgery-with-mri-compatible-surgical-robotics/"
-        },
-        {
-          "audio": "audio/b8c97599-f86f-516d-ac3c-1241ad668fb6.mp3",
-          "audio_bytes": 2188895,
-          "audio_sha256": "2e16901e25001d45366dd7e4ec5a762c4730203085c75d1523565dc931a2afdf",
-          "event_id": "robotics-capital-redefine-surgery-closes-pre-seed-round-and-reports-10-million-in-total-capital-2026-09-24",
-          "guid": "b8c97599-f86f-516d-ac3c-1241ad668fb6",
-          "locale": "en-us",
-          "source_ids": [
-            "96363207f42d733c3b4a3b4d7df8e71fe1aab417fa1273f7381166b4fd697692"
-          ],
-          "source_url": "https://www.redefinesurgery.com/spotlight/redefine-surgery-closes-oversubscribed-pre-seed-round-and-announces-catalyst-orthoscience-partnership"
-        },
-        {
-          "audio": "audio/d440c4f3-7afb-5601-9bd1-c03edc88722f.mp3",
-          "audio_bytes": 2226720,
-          "audio_sha256": "da7b568fc48507b28f14a78ff5e5d4445cafb7197a4fef0acba440b81d80adf7",
-          "event_id": "robotics-capital-nami-surgical-reports-3-4-million-funding-round-extension-2026-10-14",
-          "guid": "d440c4f3-7afb-5601-9bd1-c03edc88722f",
-          "locale": "en-us",
-          "source_ids": [
-            "8b71a74719fab9a1c6fad86d1da540d1702d956868542b74f229f6de40c6a685"
-          ],
-          "source_url": "https://namisurgical.com/2026/10/14/nami-surgical-secures-3-4m-to-advance-ultrasonic-technology-for-robotic-assisted-surgery/"
         },
         {
           "audio": "audio/8083d745-cb34-5f34-978c-b3c37860eb0c.mp3",
@@ -3878,54 +3698,6 @@
           "source_url": "https://www.distalmotion.com/en-US/news/distalmotion_raises_150_million_to_accelerate_dexter_expansion"
         },
         {
-          "audio": "audio/cac4e1f1-f276-55f2-8ea3-d49e2c8af074.mp3",
-          "audio_bytes": 2332464,
-          "audio_sha256": "ced0a849bf68a423062b0f2b1e5bcefcbb5a44dbb3295575dcc102f452cea3f0",
-          "event_id": "robotics-capital-clavystbio-announces-s-20-million-financing-for-biobot-surgical-2026-06-29",
-          "guid": "cac4e1f1-f276-55f2-8ea3-d49e2c8af074",
-          "locale": "en-us",
-          "source_ids": [
-            "c69fb760450e861763d0909f645bf97ed760154c1595e2ed7ac39e34b26d4304"
-          ],
-          "source_url": "https://www.clavystbio.com/press-releases/biobot-surgical-raises-20-million-led-by-clavystbio-and-supported-by-zig-ventures"
-        },
-        {
-          "audio": "audio/bb57f95d-5dd7-5cca-a25a-03cc9772af15.mp3",
-          "audio_bytes": 2339151,
-          "audio_sha256": "803d3f0bdfe98b0463e800fc02e374220ce0a360058ac5fe9ec80499212b9f9c",
-          "event_id": "robotics-capital-medtronic-announces-approximately-700-million-cornerstone-robotics-partnership-investment-2026-09-01",
-          "guid": "bb57f95d-5dd7-5cca-a25a-03cc9772af15",
-          "locale": "en-us",
-          "source_ids": [
-            "f823441c9c8629063d752c65c2d9fe4837295d5757a9769bf44b4f9e1a8da80a"
-          ],
-          "source_url": "https://news.medtronic.com/2026-09-01-Medtronic-Announces-Strategic-Partnership-with-Cornerstone-Robotics-to-Further-Expand-Global-Access-to-Robotic-Assisted-Surgery"
-        },
-        {
-          "audio": "audio/cc278d31-75d6-5e47-bc31-8da8511432f5.mp3",
-          "audio_bytes": 2232989,
-          "audio_sha256": "06abd624b72fca3f3e17cac63e4a1fe6be457cfd8bd050c1883abec201b44e5e",
-          "event_id": "robotics-capital-medical-microinstruments-announces-125-million-series-d-financing-2026-10-08",
-          "guid": "cc278d31-75d6-5e47-bc31-8da8511432f5",
-          "locale": "en-us",
-          "source_ids": [
-            "f588a383d4565e4648535cc2be43589bc4538dcb974d91ec6e368e536f22ba19"
-          ],
-          "source_url": "https://www.mmimicro.com/blog/2026/10/08/mmi-series-d-raises-125m/"
-        },
-        {
-          "audio": "audio/a4ab8271-2dcd-527e-af6e-ce3fcbf1199a.mp3",
-          "audio_bytes": 2256813,
-          "audio_sha256": "5f834992053354849d63b091b4a3575facabebbc7f6dc5ed6c9327674033936b",
-          "event_id": "robotics-capital-wirobotics-reports-completed-95-billion-won-series-b-financing-2026-05-15",
-          "guid": "a4ab8271-2dcd-527e-af6e-ce3fcbf1199a",
-          "locale": "en-us",
-          "source_ids": [
-            "e16c1193b3f8d8b5c6af76b86c7687523a8873f09694dc9669617077c52ddb1a"
-          ],
-          "source_url": "https://www.eqs-news.com/news/corporate/wirobotics-sichert-sich-rund-100-milliarden-krw-68-millionen-usd-in-einer-serie-b-finanzierungsrunde/9708ef70-842a-436d-9384-d22d2fef67e4"
-        },
-        {
           "audio": "audio/08a3e210-8286-5f61-9111-de5f46751dee.mp3",
           "audio_bytes": 2253469,
           "audio_sha256": "502e09eb4c6509e6c8d27da8964274eb99193aaec59c6e2625368a75506f424b",
@@ -3936,30 +3708,6 @@
             "6b26179e0b790f034b68251c3eb293be8560d56d1f306ed24f425b6ea3b84191"
           ],
           "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"
-        },
-        {
-          "audio": "audio/9260cf67-718c-50b4-a9a9-631b6f1471b1.mp3",
-          "audio_bytes": 2330165,
-          "audio_sha256": "b5698e8ca0550a65934d5d43b328ff12d1cad0ee60a5a0edceb61199da06a9b1",
-          "event_id": "robotics-capital-ge-vernova-announces-agreement-to-acquire-robotech-automation-2026-05-21",
-          "guid": "9260cf67-718c-50b4-a9a9-631b6f1471b1",
-          "locale": "en-us",
-          "source_ids": [
-            "b8db5c26634de41fbbe6504666e9373947014b403d0793673f3de5b06bca8947"
-          ],
-          "source_url": "https://www.gevernova.com/news/press-releases/ge-vernova-to-acquire-robotech-automation"
-        },
-        {
-          "audio": "audio/ff9e0850-0776-5d7b-b31b-7eea615084ce.mp3",
-          "audio_bytes": 2378857,
-          "audio_sha256": "93f0eda246fff71dcb43f09135d45d1815b93bbf92c2fb218bf35930cf0490bf",
-          "event_id": "robotics-capital-enovis-announces-binding-offer-for-ecential-robotics-at-155-million-enterprise-value-2026-09-01",
-          "guid": "ff9e0850-0776-5d7b-b31b-7eea615084ce",
-          "locale": "en-us",
-          "source_ids": [
-            "dd204cb8904b564ac5029c458c17ce8576ccaeccee4cab33c031f3f17c7164d3"
-          ],
-          "source_url": "https://ir.enovis.com/news-releases/news-release-details/enovis-invests-innovation-binding-offer-acquire-ecential"
         },
         {
           "audio": "audio/2e4a232d-4b41-5992-ac1d-18fe2d581fa8.mp3",
@@ -3986,30 +3734,6 @@
           "source_url": "https://jimco.com/en/news/jimco-participates-in-maven-robotics-us-100-million-series-a-funding-round/"
         },
         {
-          "audio": "audio/57c4acea-14be-507d-8c48-5fe8dfdd097b.mp3",
-          "audio_bytes": 2410622,
-          "audio_sha256": "aeb1d14a34129736f9922cc163eb1cc200a36c68013a11d8bead662131f63ea7",
-          "event_id": "robotics-capital-cedarobo-announces-financing-round-exceeding-100-million-yuan-2026-03-27",
-          "guid": "57c4acea-14be-507d-8c48-5fe8dfdd097b",
-          "locale": "en-us",
-          "source_ids": [
-            "445bf65ad8c07201fc5de6be3bc78686b01c4f5e229b4548e01a5ff52e49cb48"
-          ],
-          "source_url": "https://cedarobo.com/en/news/detail/2093161061503279106"
-        },
-        {
-          "audio": "audio/f179cc18-d769-5c16-a39b-a74610e7441d.mp3",
-          "audio_bytes": 2385754,
-          "audio_sha256": "7572978d2b5c72eea314bca808f01f0e4776d69110a45fa662a0aca5388dbcb4",
-          "event_id": "robotics-capital-sunday-announces-165-million-series-b-at-1-15-billion-valuation-2026-03-12",
-          "guid": "f179cc18-d769-5c16-a39b-a74610e7441d",
-          "locale": "en-us",
-          "source_ids": [
-            "9c025e3673189a8ede70587437941e678078eb185477636d40d65a4268054439"
-          ],
-          "source_url": "https://www.sunday.ai/blog/series-b"
-        },
-        {
           "audio": "audio/8b50fb98-3ec9-543e-908e-d20389314b2a.mp3",
           "audio_bytes": 2554609,
           "audio_sha256": "e97d7bcb83ebe04b7f9a9f48062906d36c4025d2d03384b8d70004c2ec5b3204",
@@ -4032,114 +3756,6 @@
             "b283386f92566ed2a207288a45602d49c89c183fb55874882609c354d67156cb"
           ],
           "source_url": "https://www.fluidra.com/press-room/press-release/fluidra-completes-an-initial-27-investment-in-aiper/"
-        },
-        {
-          "audio": "audio/e51d23b7-3b69-5282-ab89-55ad90ddf2c6.mp3",
-          "audio_bytes": 2524098,
-          "audio_sha256": "47350baec5ec1851f03b16fa32c3726cb2c29074fea8d90c5a158a4128664f80",
-          "event_id": "robotics-capital-irobot-completes-transaction-and-becomes-privately-held-by-picea-2026-01-23",
-          "guid": "e51d23b7-3b69-5282-ab89-55ad90ddf2c6",
-          "locale": "en-us",
-          "source_ids": [
-            "d3c7b4fef867654cdf1ead43f1b2b09ecdc7b6d213c3787938432dd77f66feec"
-          ],
-          "source_url": "https://media.irobot.com/2026-01-23-iRobot-Completes-Court-Supervised-Transaction-with-Picea,-Enabling-the-Next-Chapter-of-Growth"
-        },
-        {
-          "audio": "audio/b2d684ec-d8bd-548d-a9e3-1a653870f10a.mp3",
-          "audio_bytes": 2480003,
-          "audio_sha256": "f3de3b363f5dc388ff2b71d658186ca844230dcee350f6d1e9d92177cfc9007d",
-          "event_id": "robotics-capital-pudu-robotics-raises-nearly-150-million-at-valuation-above-1-5-billion-2026-04-23",
-          "guid": "b2d684ec-d8bd-548d-a9e3-1a653870f10a",
-          "locale": "en-us",
-          "source_ids": [
-            "9a94afe16cc411e7c0be5648b073eb32e487ec9accb0cba4955a80b64f9a0558"
-          ],
-          "source_url": "https://www.prnewswire.com/news-releases/pudu-robotics-raises-nearly-usd-150-million-exceeds-usd-1-5-billion-valuation-302751124.html"
-        },
-        {
-          "audio": "audio/a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e.mp3",
-          "audio_bytes": 2547713,
-          "audio_sha256": "12b98353207982123d7d9ec19f3787a5103531cc1613a409d2e2db2ddb2dff6c",
-          "event_id": "robotics-capital-sabo-announces-ldrobots-intention-to-acquire-the-company-2026-10-07",
-          "guid": "a1ed7fd4-3657-5612-9527-c7ed5d3e3f1e",
-          "locale": "en-us",
-          "source_ids": [
-            "05b4576bc4c8ad08e68ab23344a2959714e58f73b6653529b01b3a9f6ef6e4ec"
-          ],
-          "source_url": "https://sabo-online.com/en/ldrobot-intends-acquisition-of-sabo/"
-        },
-        {
-          "audio": "audio/37ac0d98-6471-584b-8b0a-2beefea6141c.mp3",
-          "audio_bytes": 2484601,
-          "audio_sha256": "91e5f187a70dbd146ab45195a29351e3879ffef67d7666d8c86233de20101ba4",
-          "event_id": "robotics-capital-elbow-beach-leads-2-2-million-equity-round-for-fieldwork-robotics-2026-04-08",
-          "guid": "37ac0d98-6471-584b-8b0a-2beefea6141c",
-          "locale": "en-us",
-          "source_ids": [
-            "ccb68cf6f8d1595cecd3a52ea399e6961d65c96197aa71226a9fb2311ad3a6f9"
-          ],
-          "source_url": "https://www.elbowbeach.com/blog/ps1-45-million-follow-on-funding-in-fieldwork-robotics"
-        },
-        {
-          "audio": "audio/dc6f3215-4618-5a06-a7fa-46ceeec8428a.mp3",
-          "audio_bytes": 2542488,
-          "audio_sha256": "3f7379fc2c413ddf27f2c03d9dffbcd4cc40d03127399fc8117a0b552b659b25",
-          "event_id": "robotics-capital-dogtooth-technologies-reports-more-than-14-million-in-growth-funding-2026-07-08",
-          "guid": "dc6f3215-4618-5a06-a7fa-46ceeec8428a",
-          "locale": "en-us",
-          "source_ids": [
-            "d783af8070131981403976a170a18a7599b3037851bf703158fcee140f191d4a"
-          ],
-          "source_url": "https://dogtooth.tech/2026/07/08/embodied-ai-pioneer-dogtooth-attracts-14m-funding-to-scale-dexterous-robotic-harvesting-business/amp/"
-        },
-        {
-          "audio": "audio/2a7cf3f0-672d-5023-9fff-ee6bfccc6840.mp3",
-          "audio_bytes": 2476869,
-          "audio_sha256": "ea7c0192c591ed8cb63b05ee2aea894254ea4c591a26a99563faa25ab85f6910",
-          "event_id": "robotics-capital-hippo-harvest-closes-30-million-series-c-led-by-cox-farms-2026-07-09",
-          "guid": "2a7cf3f0-672d-5023-9fff-ee6bfccc6840",
-          "locale": "en-us",
-          "source_ids": [
-            "41b0da7e3dba2f86d79dfad6c63c4926378a032be3d8a1924a21e81c9d848813"
-          ],
-          "source_url": "https://www.coxenterprises.com/press-releases/hippo-harvest-closes-30-million-series-c-led-by-cox-farms-scaling-robotic-indoor-growing-technology-and-expanding-to-new-markets"
-        },
-        {
-          "audio": "audio/04b79c20-012a-5f7b-ab2f-9e6c26cd95a4.mp3",
-          "audio_bytes": 2619184,
-          "audio_sha256": "a14a33a0651bf8ddefc907415c5ff1192105c424d429714d0d1e5d6c5bd07c4a",
-          "event_id": "robotics-capital-monumental-announces-32-million-series-b-led-by-khosla-ventures-2026-07-15",
-          "guid": "04b79c20-012a-5f7b-ab2f-9e6c26cd95a4",
-          "locale": "en-us",
-          "source_ids": [
-            "e486014ea81340d8f42f410d916f7c2092042450813127d767c553ca94885de4"
-          ],
-          "source_url": "https://www.monumental.co/press/announcing-our-32-million-fundraise/"
-        },
-        {
-          "audio": "audio/eef259ef-0ad1-5f06-87f4-fe046a891680.mp3",
-          "audio_bytes": 2418772,
-          "audio_sha256": "8bcc8befc6829754bcebb1d59a36a4f37e83a3242a86865ad77ab0a04338b5df",
-          "event_id": "robotics-capital-lomby-announces-387-million-yen-series-a-with-august-final-close-2026-09-28",
-          "guid": "eef259ef-0ad1-5f06-87f4-fe046a891680",
-          "locale": "en-us",
-          "source_ids": [
-            "d475dde99b12ea0a855758c40badc1208795e88734c123f9228ef926d2979fa9"
-          ],
-          "source_url": "https://prtimes.jp/main/html/rd/p/000000010.000103569.html"
-        },
-        {
-          "audio": "audio/5342d8a5-ffcd-5547-9301-6d6afbc56c12.mp3",
-          "audio_bytes": 2533293,
-          "audio_sha256": "d244ba2e20c486ef389bd2f3ecf11e4b844a4853985fb11812c6078950ed4536",
-          "event_id": "robotics-capital-syncere-announces-11-million-pre-seed-financing-for-home-robotics-2026-11-03",
-          "guid": "5342d8a5-ffcd-5547-9301-6d6afbc56c12",
-          "locale": "en-us",
-          "source_ids": [
-            "1ae1e119d2c71d32ca98aacb13a6ca2201f46e0d9258cc2deb9c8fa02a9167ba"
-          ],
-          "source_url": "https://finance.yahoo.com/technology/ai/articles/syncere-raises-11m-pre-seed-140000816.html"
         },
         {
           "audio": "audio/3ba5a491-62cd-5861-84dc-34394377f7f9.mp3",
@@ -4166,18 +3782,6 @@
           "source_url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-parent-company-faraday-future-ownership-approximately-41/"
         },
         {
-          "audio": "audio/0ffffff9-d7a1-5398-bc6b-b489c72a325a.mp3",
-          "audio_bytes": 2604973,
-          "audio_sha256": "fbe5a69485af17658558d36e041c68540ce0acfc761435ae36824c04fd144961",
-          "event_id": "robotics-capital-fanuc-reports-robot-division-sales-of-194-3-billion-yen-for-half-year-2026-10-23",
-          "guid": "0ffffff9-d7a1-5398-bc6b-b489c72a325a",
-          "locale": "en-us",
-          "source_ids": [
-            "f09d3cb0ed6801aa7ed081ea6409410a57e6c1818baf3a6f0db601c9d4ab8c3b"
-          ],
-          "source_url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202609_e.pdf"
-        },
-        {
           "audio": "audio/7ed83d87-c45f-531a-b462-d827b2cdeda6.mp3",
           "audio_bytes": 2469972,
           "audio_sha256": "765a3e337e5412869e5233f2bc3d023aeb7ec04fe518d26592d20b280a84510d",
@@ -4202,54 +3806,6 @@
           "source_url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-announces-429-robots-sold-in-november-setting-another-monthly-record-and-delivers-first-ff-master-mini-and-fx-aegis-classic-edu-robots-and-educational-materials-to-a-top-california-school-district-302958705.html"
         },
         {
-          "audio": "audio/1ad7ee05-716c-59c6-b64b-ded6a595e9fe.mp3",
-          "audio_bytes": 2577806,
-          "audio_sha256": "d9aafe2b24ca7def184d75dc9e95b3c236668a54dd0312793b961d4931f5fd1a",
-          "event_id": "robotics-capital-sabanto-and-leaps-by-bayer-announce-oversubscribed-series-b-financing-2026-07-14",
-          "guid": "1ad7ee05-716c-59c6-b64b-ded6a595e9fe",
-          "locale": "en-us",
-          "source_ids": [
-            "5e7494a433b8c442d70cb89e68742747228f8b013ba0730b1da314f125619608"
-          ],
-          "source_url": "https://www.bayer.com/media/en-us/sabanto-and-leaps-by-bayer-announce-oversubscribed-series-b-financing-to-scale-autonomous-technology-for-row-crop-farming/"
-        },
-        {
-          "audio": "audio/2bb9f592-5b24-5240-9d11-d14a645978e8.mp3",
-          "audio_bytes": 2516366,
-          "audio_sha256": "aa3dc0eade519e93e757739ab10773927318f3ada1f77d1eff532d5bd0a19216",
-          "event_id": "robotics-capital-university-of-essex-reports-more-than-1-million-in-versatile-robotx-funding-2026-08-13",
-          "guid": "2bb9f592-5b24-5240-9d11-d14a645978e8",
-          "locale": "en-us",
-          "source_ids": [
-            "e824071e022188f79a6d2d256131de8abf6c5b911cf22e7ec71a20c812b0feb5"
-          ],
-          "source_url": "https://www.essex.ac.uk/news/2026/08/13/essex-robotics-spin-out-secures-1-million-pound-funding"
-        },
-        {
-          "audio": "audio/b16ef485-d32b-5e4b-abc3-83db2996cc83.mp3",
-          "audio_bytes": 2437372,
-          "audio_sha256": "77978213f130583114a5046aa573c570f01a1244c2e0e4fcad638dfeca9d7f80",
-          "event_id": "robotics-capital-stord-announces-400-million-credit-facility-and-two-executive-appointments-2026-10-08",
-          "guid": "b16ef485-d32b-5e4b-abc3-83db2996cc83",
-          "locale": "en-us",
-          "source_ids": [
-            "b3d65bd9e2d2425b87dbc3b84a9871a4c752c63e5feb1a40329bc1a039fc18bd"
-          ],
-          "source_url": "https://www.stord.com/newsroom/stord-secures-400m-credit-facility-led-by-citi"
-        },
-        {
-          "audio": "audio/e54c14d2-370c-5c9c-9a06-b3c2609947ea.mp3",
-          "audio_bytes": 2672056,
-          "audio_sha256": "c5a75eda858396058aedbe631590ef02f1170c32096e75e0b4c2b59748c051e5",
-          "event_id": "robotics-capital-autostore-reports-192-1-million-third-quarter-revenue-2026-11-05",
-          "guid": "e54c14d2-370c-5c9c-9a06-b3c2609947ea",
-          "locale": "en-us",
-          "source_ids": [
-            "cc6f44dd6925f991de68cc5f630067b9b99994fc2f14b2e95696bc2e94fcee12"
-          ],
-          "source_url": "https://www.autostoresystem.com/investors/press-releases/autostore-q3-2026-financial-result-33b7a?hsLang=en"
-        },
-        {
           "audio": "audio/258cddd9-635c-596d-90d5-53d5cbfc800e.mp3",
           "audio_bytes": 2460986,
           "audio_sha256": "207164d53cb232d5b05348d1dc5b3c8c940f40e88d39fa6d107d9404b694f4e7",
@@ -4272,42 +3828,6 @@
             "3099038f046a99096a6d2cf1123110f36599c8d6e3c7a7f9f7bcc5da29ee6d0c"
           ],
           "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/armstrong-raises-12m-to-bring-general-purpose-robots-to-kitchens-1087559"
-        },
-        {
-          "audio": "audio/af95c789-c2bf-5a58-84a9-11adaf2962a0.mp3",
-          "audio_bytes": 2419817,
-          "audio_sha256": "e51ed8f98ed1c70ab209867e57f83aa3849deea83f3ac3731b99b0450c7dff93",
-          "event_id": "robotics-capital-matic-announces-60-million-in-new-home-robotics-funding-2026-01-29",
-          "guid": "af95c789-c2bf-5a58-84a9-11adaf2962a0",
-          "locale": "en-us",
-          "source_ids": [
-            "808ec3e09a24de1430e64c2b7009f0c9b61bf944ac4b9be359f18ac36adc7c6c"
-          ],
-          "source_url": "https://maticrobots.com/en-ca/blog/the-usd60-million-bet-that-what-comes-after-roomba-is-matic"
-        },
-        {
-          "audio": "audio/6f14228e-9171-54e1-99bf-c6e072f47e2c.mp3",
-          "audio_bytes": 2587837,
-          "audio_sha256": "4e228c19f85f61e37eb313909f5d10cae790ceebc5c2ec68d557964f9bc28e57",
-          "event_id": "robotics-capital-wonder-reports-650-million-series-d-at-9-billion-pre-money-valuation-2026-07-16",
-          "guid": "6f14228e-9171-54e1-99bf-c6e072f47e2c",
-          "locale": "en-us",
-          "source_ids": [
-            "7247c98c66ed50c2116b7dc7fea330eeba119a024bf61b7da3443719f779a6df"
-          ],
-          "source_url": "https://about.wonder.com/news/details/2026/Wonder-Announces-650-Million-Series-D-Round-at-a-9-Billion-Pre-Money-Valuation/default.aspx"
-        },
-        {
-          "audio": "audio/b7a27579-3ede-5c72-85d9-ced6b6415953.mp3",
-          "audio_bytes": 2597659,
-          "audio_sha256": "015fa6d0f3c3681f15639ad124332bbc3567faf0ee0896d4f41f6b30663094d8",
-          "event_id": "robotics-capital-muse-announces-1-75-billion-yen-in-retail-robotics-financing-2026-11-05",
-          "guid": "b7a27579-3ede-5c72-85d9-ced6b6415953",
-          "locale": "en-us",
-          "source_ids": [
-            "f8bba352d635760002a017aef3fe7270ce82640360e8812b2fc866ac0a436f83"
-          ],
-          "source_url": "https://www.muse-gr.com/en/post/pressrelease_20261105-1"
         },
         {
           "audio": "audio/28f6c24f-3f0a-558c-b335-a21a289bb437.mp3",
@@ -4358,18 +3878,6 @@
           "source_url": "https://symbotic.gcs-web.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
         },
         {
-          "audio": "audio/dbeebfb4-3601-5a81-b74b-8db8a4613c04.mp3",
-          "audio_bytes": 2504663,
-          "audio_sha256": "35dc19fa6e8632106cc0bb99bc4872c32af6909c0e0f422a5cc53784358ec0d8",
-          "event_id": "robotics-capital-procept-biorobotics-reports-third-quarter-revenue-of-98-3-million-2026-11-04",
-          "guid": "dbeebfb4-3601-5a81-b74b-8db8a4613c04",
-          "locale": "en-us",
-          "source_ids": [
-            "10e5a02046c90015d4eb0a32c9078268b795a3069bfc98cd7664a85b99cfb620"
-          ],
-          "source_url": "https://www.globenewswire.com/de/news-release/2026/11/04/3395829/0/en/procept-biorobotics-reports-third-quarter-2026-financial-results-and-reaffirms-2026-financial-guidance.html"
-        },
-        {
           "audio": "audio/12633991-66b6-5604-861c-9028b9f2c668.mp3",
           "audio_bytes": 2450119,
           "audio_sha256": "015407cb054f84af7d379982fb01587b369ff842dac3d8b01f5af5c404ae1165",
@@ -4404,30 +3912,6 @@
             "d327a821fe0cc55256105ec82d0c85887eb1ac892a95a16ab6d2ab928b374e07"
           ],
           "source_url": "https://english.kookmin.ac.kr/kookmin/newsplus/860"
-        },
-        {
-          "audio": "audio/d0b4c59a-2a7e-5e35-9112-c12e76542009.mp3",
-          "audio_bytes": 2506335,
-          "audio_sha256": "fedd6ffe7081271d3c6b183bf9c76fae539e5c35aad131a2d4d50aad1a9c02d9",
-          "event_id": "robotics-capital-bedrock-robotics-announces-600-million-series-c-at-4-1-billion-valuation-2026-10-26",
-          "guid": "d0b4c59a-2a7e-5e35-9112-c12e76542009",
-          "locale": "en-us",
-          "source_ids": [
-            "70f74691fa2a7d95e8682f5c7f88694965a441ee04b73d0a67cdbffa4445f215"
-          ],
-          "source_url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600-million-series-c-to-scale-autonomous-construction-equipment-across-u-s-sites.html"
-        },
-        {
-          "audio": "audio/1225a35c-bb3d-503b-bc07-953dc4e8057a.mp3",
-          "audio_bytes": 2437789,
-          "audio_sha256": "24672b0fa89f7a3a95dc0f967b4194c2abf7f19a082b8d2b78dca6f314fee0c4",
-          "event_id": "robotics-capital-vecna-robotics-announces-31-million-funding-round-2026-09-10",
-          "guid": "1225a35c-bb3d-503b-bc07-953dc4e8057a",
-          "locale": "en-us",
-          "source_ids": [
-            "323dcb09a5a7ea719514319d6346983738d2c5b0eb4577475df06d53848ac1c0"
-          ],
-          "source_url": "https://www.globenewswire.com/news-release/2026/09/10/3359343/0/en/vecna-robotics-raises-31-million-to-meet-demand-for-flexible-dock-to-dock-automation.html"
         },
         {
           "audio": "audio/9469ed26-0ca4-540e-9ba2-a90fd3e22aa1.mp3",
@@ -4466,18 +3950,6 @@
           "source_url": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe"
         },
         {
-          "audio": "audio/5b59a0da-3199-5a6b-8878-ff5495127cef.mp3",
-          "audio_bytes": 2466002,
-          "audio_sha256": "8832e93dd550c853e87ba5afba7abdaee46ad1b2e14530a833def6e1e70d7b76",
-          "event_id": "robotics-capital-ifr-reports-professional-service-robot-shipments-rose-24-percent-in-2025-2026-09-30",
-          "guid": "5b59a0da-3199-5a6b-8878-ff5495127cef",
-          "locale": "en-us",
-          "source_ids": [
-            "1e78f5fd4a5acdc84d3fd8156e9d5d11dd088e4468a54f1a9b65afba240401be"
-          ],
-          "source_url": "https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent"
-        },
-        {
           "audio": "audio/803a0734-86ea-50e2-a2f1-14925d813f46.mp3",
           "audio_bytes": 2461195,
           "audio_sha256": "f6b192dab3903632f1aa84123280c008261a733490b593ffd61410f8329c6e21",
@@ -4512,30 +3984,6 @@
             "a43281cbd39cea129468d4d4260da663e2942cb447d70e68b2a5d7ad4b8c0f2e"
           ],
           "source_url": "https://ifr.org/ifr-press-releases/news/staff-shortage-boosts-service-robots-sales-up-48"
-        },
-        {
-          "audio": "audio/0af9aa09-ff9a-58b4-ae3c-70b7be8024f4.mp3",
-          "audio_bytes": 2549803,
-          "audio_sha256": "2d2c45aaef50647de128463762f98a032a128de4577006358ee3208aa0776883",
-          "event_id": "robotics-capital-bmw-reports-one-million-automated-vehicle-movements-and-embotech-partnership-2026-10-30",
-          "guid": "0af9aa09-ff9a-58b4-ae3c-70b7be8024f4",
-          "locale": "en-us",
-          "source_ids": [
-            "a3ecf6885fb94fd758e48e0ae01e2b04acf24e342d5f920e1f072fbff3b7156d"
-          ],
-          "source_url": "https://newsroom.bmwgroup.com/global/one-million-vehicles-moved-without-drivers/"
-        },
-        {
-          "audio": "audio/fcd30b4a-b49c-564b-976f-eb4ac5eb1f79.mp3",
-          "audio_bytes": 2507589,
-          "audio_sha256": "685aa7dc89396ab7aa024540dfeb6eaeb5242f6057c664a23e5879076cfcbaae",
-          "event_id": "robotics-capital-ifr-reports-five-million-industrial-robots-operating-worldwide-in-2025-2026-09-24",
-          "guid": "fcd30b4a-b49c-564b-976f-eb4ac5eb1f79",
-          "locale": "en-us",
-          "source_ids": [
-            "bad3d5636979c1ec48bd4ccd9c5d32039661c08f7c607e328f4dd1f9c7718f2d"
-          ],
-          "source_url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
         },
         {
           "audio": "audio/bbb12f2e-b793-56af-bd3b-8b88bc424526.mp3",
@@ -4814,18 +4262,6 @@
           "source_url": "https://www.ripik.ai/press/ripik-ai-raises-14-million-series-b-led-by-gaja-capital/"
         },
         {
-          "audio": "audio/7b8f4fc2-784d-5a08-812c-8f833b7d65ab.mp3",
-          "audio_bytes": 2336434,
-          "audio_sha256": "645d5dd58c42bba04db3b4900300a4af52df52de99669611414348815f1a582b",
-          "event_id": "robotics-capital-softbank-reports-regulatory-obstacle-in-proposed-abb-robotics-acquisition-2026-11-06",
-          "guid": "7b8f4fc2-784d-5a08-812c-8f833b7d65ab",
-          "locale": "en-us",
-          "source_ids": [
-            "247409764292140df012a1c6063d84015b811075ccdb14f49b450dc81547731b"
-          ],
-          "source_url": "https://group.softbank/en/news/press/20261106"
-        },
-        {
           "audio": "audio/fe3b50ee-6d05-5945-8d6a-1e31b1b6dc41.mp3",
           "audio_bytes": 2317208,
           "audio_sha256": "6649d55efc017337157fe5200432e8e633807e65a9615ad350df35d9e5942759",
@@ -4872,18 +4308,6 @@
             "6be3001488467fc1b3e94f2e3bb37dfe45bff02c8373d74fb9bc1976dc16c861"
           ],
           "source_url": "https://www.sec.gov/Archives/edgar/data/1528557/000138713117000204/ex99-1.htm"
-        },
-        {
-          "audio": "audio/efe78ebd-7564-5de6-9743-fa2414f82a15.mp3",
-          "audio_bytes": 2373842,
-          "audio_sha256": "f52503196b87ab1b000c6fa55f8ada5b6875d5400729a9f18273308993c09934",
-          "event_id": "robotics-capital-ieee-robotics-society-reports-record-robotics-funding-in-2024-and-2025-2026-04-30",
-          "guid": "efe78ebd-7564-5de6-9743-fa2414f82a15",
-          "locale": "en-us",
-          "source_ids": [
-            "8ea7b05c7b4c9823b3701f6897734fe369c10b730de0c5a5a65628f3d1056f10"
-          ],
-          "source_url": "https://www.ieee-ras.org/global-robotics-industry-funding-report-2025/"
         },
         {
           "audio": "audio/83c1fc41-4af5-5d1f-aa70-e64d975ef07f.mp3",
@@ -4946,18 +4370,6 @@
           "source_url": "https://www.prnewswire.com/news-releases/invia-robotics-raises-20-million-series-b-funding-for-warehouse-automation-robots-300689862.html"
         },
         {
-          "audio": "audio/033eac35-afbc-58bb-8dc7-db57e2ef13c1.mp3",
-          "audio_bytes": 2296937,
-          "audio_sha256": "883217b93962cee78a05bd443993324d02ab61b9572c33c14b3b0d738481ea93",
-          "event_id": "robotics-capital-smart-robotics-reports-ten-million-euro-series-a-financing-2026-04-21",
-          "guid": "033eac35-afbc-58bb-8dc7-db57e2ef13c1",
-          "locale": "en-us",
-          "source_ids": [
-            "b6fc615e930e421af1796921478bedab332a0d2121f646fa06d830816a26158c"
-          ],
-          "source_url": "https://smart-robotics.io/news/funding-round/"
-        },
-        {
           "audio": "audio/e79a53d4-8496-59f5-b016-2f95b84ef92f.mp3",
           "audio_bytes": 2355869,
           "audio_sha256": "026a6a2fdaaa92475ae8ff61abbf508d739754664d63c4b581935830a656badb",
@@ -4992,18 +4404,6 @@
             "2197902a300acb802b42451f1dd73e9b7d2f07b8ebcc2dbcb891eaaf85eb3fc6"
           ],
           "source_url": "https://www.automate.org/news/association-for-advancing-automation-a3-wins-300-000-2023-market-development-cooperator-award-from-u-s-department-of-commerce"
-        },
-        {
-          "audio": "audio/27b8edb9-1f0a-5923-8883-ce3523464a6e.mp3",
-          "audio_bytes": 2113871,
-          "audio_sha256": "bd3ef4381a3447e02bb7fb06029818291037fc8758556434ce58c32dba7ea2fe",
-          "event_id": "robotics-capital-a3-appoints-aaron-prather-to-new-market-intelligence-role-2026-06-19",
-          "guid": "27b8edb9-1f0a-5923-8883-ce3523464a6e",
-          "locale": "en-us",
-          "source_ids": [
-            "cd7d0262fff572d25c1a979f32e888b3cec3cd6b9caab6cb92adfe43e547739d"
-          ],
-          "source_url": "https://www.automate.org/robotics/news/the-association-for-advancing-automation-hires-aaron-prather-as-director-of-market-intelligence"
         },
         {
           "audio": "audio/69562781-0bac-5d03-a974-1625cc23e330.mp3",
@@ -5210,54 +4610,6 @@
           "source_url": "https://ifr.org/ifr-press-releases/news/iera-award-2016"
         },
         {
-          "audio": "audio/e0a995bb-5f21-5c7a-91d6-0a4f842897c1.mp3",
-          "audio_bytes": 2427967,
-          "audio_sha256": "eb6b77eceb5a718ba99f4f05186a94fb18085134a97ff4ba06e2f60667135977",
-          "event_id": "robotics-capital-hivebotics-closes-us-6-million-series-a-led-by-vertex-ventures-2026-09-04",
-          "guid": "e0a995bb-5f21-5c7a-91d6-0a4f842897c1",
-          "locale": "en-us",
-          "source_ids": [
-            "9b694bd47c64e6a9035978e711aa3b012309f564ca393592677a13a529a60011"
-          ],
-          "source_url": "https://www.vertexventures.sg/news/hivebotics-raises-us-6-million-series-a-led-by-vertex-ventures-southeast-asia-india-to-automate-facilities-management-using-robots-starting-with-restroom-cleaning/"
-        },
-        {
-          "audio": "audio/20660f81-0495-587d-b67c-a43b43336e6a.mp3",
-          "audio_bytes": 2145427,
-          "audio_sha256": "2694acf65d53416756c6b2bd9c18008fc410c0dc22dd368cdec846b1ccf3fe32",
-          "event_id": "robotics-capital-peppermint-robotics-announces-100-crore-pre-series-b-2026-11-04",
-          "guid": "20660f81-0495-587d-b67c-a43b43336e6a",
-          "locale": "en-us",
-          "source_ids": [
-            "5566d3f38b03b3b79672e42c68c24383c2d7f0e9161dd72657f7b273d6683ef6"
-          ],
-          "source_url": "https://www.peppermintrobotics.com/europe/blog/pre-series-b"
-        },
-        {
-          "audio": "audio/01e4e239-5c9f-5f05-9378-1f25e23934f6.mp3",
-          "audio_bytes": 2406234,
-          "audio_sha256": "6524f1a2cd7f859fb69b86aef33eb2a01adc8b773768bafd72a3381c08f65b25",
-          "event_id": "robotics-capital-massrobotics-opens-sixth-healthcare-robotics-catalyst-applications-2026-10-15",
-          "guid": "01e4e239-5c9f-5f05-9378-1f25e23934f6",
-          "locale": "en-us",
-          "source_ids": [
-            "25340166274f373825cc253945e7dcd142f54d47cbf627d018c40b1aaa41f66f"
-          ],
-          "source_url": "https://www.massrobotics.org/massrobotics-opens-applications-for-healthcare-robotics-catalyst-program-cohort-6-presented-by-festo-mitsubishi-electric-us-novanta-and-intel/"
-        },
-        {
-          "audio": "audio/3159357a-d77f-5f1d-b5c0-cc2c20796362.mp3",
-          "audio_bytes": 2310730,
-          "audio_sha256": "10f5a0bc528a32a15bbdc1264b1b9b7e6b2b036e72c2f0c2061a217e9b7e1171",
-          "event_id": "robotics-capital-massrobotics-celebrates-colin-angles-commonwealth-award-2026-03-23",
-          "guid": "3159357a-d77f-5f1d-b5c0-cc2c20796362",
-          "locale": "en-us",
-          "source_ids": [
-            "1fef21a80bd2e833a417914a209cde2405eff44633892005e21df4c5372c1338"
-          ],
-          "source_url": "https://www.massrobotics.org/honoring-a-robotics-pioneer-colin-angle-receives-the-masstlc-commonwealth-award/"
-        },
-        {
           "audio": "audio/4e9cebb1-5165-5210-8e58-0869506010b6.mp3",
           "audio_bytes": 2262456,
           "audio_sha256": "2d716761106737b8b6eeabceaf2393f1a06a5a484e5618d210d9a750835d4934",
@@ -5304,18 +4656,6 @@
             "5a57178fe9af3cde01dd200ace6ed27bf1dd816317efd91c3274756bdbf2d5cc"
           ],
           "source_url": "https://blog.robotiq.com/hubfs/Robotiq%20Raises%20Can%2431%20Million%20in%20Funding%20from%20Battery%20Ventures.pdf"
-        },
-        {
-          "audio": "audio/1203955b-3e3d-550b-9a17-5d3562a51943.mp3",
-          "audio_bytes": 2189731,
-          "audio_sha256": "0d61792503dac10701622620607c1c7cef0212b9f0514147bce596deab74968e",
-          "event_id": "robotics-capital-agility-robotics-reports-completed-business-combination-and-465-million-in-gross-capital-2026-11-05",
-          "guid": "1203955b-3e3d-550b-9a17-5d3562a51943",
-          "locale": "en-us",
-          "source_ids": [
-            "c66507c0b8936ef644f44b196bc89d720ca13caab3a378e30c4b24d2ec87fb6f"
-          ],
-          "source_url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-becomes-first-us-publicly-listed-pure-play-humanoid"
         },
         {
           "audio": "audio/8b241e74-f7c9-5cc2-89b3-e1c7fd329c03.mp3",
@@ -5388,54 +4728,6 @@
             "b41e87f1e680791fb92caaee1ee74057a7eeb67753aaff2ccaa1c7fc65994ee3"
           ],
           "source_url": "https://webfiles.thecse.com/2025-12-05_NR_-_Marc_Theermann.pdf"
-        },
-        {
-          "audio": "audio/56271dbd-014f-5eae-8a10-75c08a0669e0.mp3",
-          "audio_bytes": 2271442,
-          "audio_sha256": "8e7dfd34c6d06545885c6fab44db5e71568d3e96c5f2bf3812655fe2657b886f",
-          "event_id": "robotics-capital-stryker-and-cmr-surgical-announce-400-million-strategic-investment-and-alliance-2026-10-12",
-          "guid": "56271dbd-014f-5eae-8a10-75c08a0669e0",
-          "locale": "en-us",
-          "source_ids": [
-            "545df68a1d1830d5c6393afce3171d07c789828135918e803317291ce6ce480d"
-          ],
-          "source_url": "https://investors.stryker.com/press-releases/news-details/2026/Stryker-and-CMR-Surgical-announce-strategic-alliance-to-advance-robotic-assisted-surgery/default.aspx"
-        },
-        {
-          "audio": "audio/a334e408-1961-5842-a882-2c5002a1163e.mp3",
-          "audio_bytes": 2128918,
-          "audio_sha256": "98a11306e1f1fedc2e266fafde180133dc635fd72dd7be0a1dec2af754e33e7f",
-          "event_id": "robotics-capital-fort-robotics-reports-20-million-in-new-funding-commitments-2026-10-22",
-          "guid": "a334e408-1961-5842-a882-2c5002a1163e",
-          "locale": "en-us",
-          "source_ids": [
-            "2c52f4e0ea63b8dec8208f9f51eb9e059a7051063064b442e2c44426d01551e2"
-          ],
-          "source_url": "https://www.fortrobotics.com/news/fort-robotics-secures-approximately-20-million-in-additional-funding-led-by-tiger-global-and-mark-cuban-companies"
-        },
-        {
-          "audio": "audio/30be1c40-819d-511b-8cf1-82c309922c08.mp3",
-          "audio_bytes": 2154622,
-          "audio_sha256": "e8d99e3597a423be6d737972020c81c0b87e3794b71ca8b2ab49ac4a7e0a7e0f",
-          "event_id": "robotics-capital-kidz-ai-reports-1-9-million-in-financing-for-educational-robotics-plans-2026-09-18",
-          "guid": "30be1c40-819d-511b-8cf1-82c309922c08",
-          "locale": "en-us",
-          "source_ids": [
-            "199bd64bbd906dd378ffdf060db8fe6bcfd55fe9f1bdc7eebb19e57f4808b4cb"
-          ],
-          "source_url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/kidz-ai-secures-new-financing-to-advance-kidzbot-physical-ai-robotics-e-1223532"
-        },
-        {
-          "audio": "audio/ba1795e5-4afd-5f9f-a238-22a93fa8388a.mp3",
-          "audio_bytes": 2058909,
-          "audio_sha256": "92df822bcc85faba039bb29ae6db14c4c19950041ab08f84d15c4a0f591ce89c",
-          "event_id": "robotics-capital-norbert-health-announces-14-million-series-a-for-healthcare-robotics-2026-09-01",
-          "guid": "ba1795e5-4afd-5f9f-a238-22a93fa8388a",
-          "locale": "en-us",
-          "source_ids": [
-            "68f297d83f625d20cddbc1aaa1ffcafc0b74774c1e8646fc548f3d1076035ff1"
-          ],
-          "source_url": "https://www.prnewswire.com/news-releases/norbert-health-raises-14-million-series-a-to-power-autonomous-robotic-nursing-assistants-302865486.html"
         },
         {
           "audio": "audio/9b0844b8-8c73-54c4-a9b4-f5e2da44965d.mp3",
@@ -5618,18 +4910,6 @@
           "source_url": "https://www.intel.com/pressroom/capital/pdfs/Aldebaran.pdf"
         },
         {
-          "audio": "audio/1c589ca6-3203-521a-89cf-b6787f5d938c.mp3",
-          "audio_bytes": 2198508,
-          "audio_sha256": "42e95a7c33d0930352fc7ff68c839f24ffa482182c393d50b4afc682c8332082",
-          "event_id": "robotics-capital-boston-dynamics-plans-a-100-million-waltham-expansion-2026-06-24",
-          "guid": "1c589ca6-3203-521a-89cf-b6787f5d938c",
-          "locale": "en-us",
-          "source_ids": [
-            "94c35cf5d92565fb011068f2bcdc68676cc772aced00762eacfea936dd2326fc"
-          ],
-          "source_url": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
-        },
-        {
           "audio": "audio/e1155932-e3a3-5844-831c-09d5280e8521.mp3",
           "audio_bytes": 2055775,
           "audio_sha256": "630a248c43410af1ff3f2c94baf8b9fcfc4aaac8d23f73ffafaeccf03e3524f0",
@@ -5664,18 +4944,6 @@
             "de56f093aa46ff1133d9fd6bca1c206a90d584293cf2f6cc2969aebc9d699a11"
           ],
           "source_url": "https://www.sec.gov/Archives/edgar/data/1435980/000143598017000001/xslFormDX01/primary_doc.xml"
-        },
-        {
-          "audio": "audio/9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012.mp3",
-          "audio_bytes": 2246155,
-          "audio_sha256": "b9017b48f6dd286e380bcc75d28dd63e302e0e9a915fc26e955bd9d63b1fa3ef",
-          "event_id": "robotics-capital-kuka-and-td-synnex-open-a-new-distribution-channel-for-industrial-robotics-2026-10-07",
-          "guid": "9ac3ccc5-b19a-5ead-ba04-6ceed6bcf012",
-          "locale": "en-us",
-          "source_ids": [
-            "bcbd171efb3de844f4147fbca8263d9c3d5c38098ff34e1d9fd1f6dc64b2c016"
-          ],
-          "source_url": "https://www.kuka.com/en-us/company/press/news/2026/10/kuka-group-and-td-synnex-partner-to-advance-physical-ai"
         },
         {
           "audio": "audio/9c16bcd5-d07d-5e35-b005-6f86aad0dea8.mp3",
@@ -5870,30 +5138,6 @@
           "source_url": "https://eurekarobotics.com/resources/eureka-robotics-raises-usd-10-5-million-series-a"
         },
         {
-          "audio": "audio/00446b24-b91e-56f6-8a6f-3366c1b710de.mp3",
-          "audio_bytes": 2298400,
-          "audio_sha256": "36b21cbd45b79fa2a106d466c46037e33523726473e1476c28c42f66daf463be",
-          "event_id": "robotics-capital-rhoda-ai-announces-450-million-in-series-a-financing-2026-03-10",
-          "guid": "00446b24-b91e-56f6-8a6f-3366c1b710de",
-          "locale": "en-us",
-          "source_ids": [
-            "eb11d74025ea79ccc486691fa7954fa521e510644c7b44b16303fd605c1c6188"
-          ],
-          "source_url": "https://www.rhoda.ai/news/press-release"
-        },
-        {
-          "audio": "audio/e80de92d-4211-5764-91aa-8ab2030e429b.mp3",
-          "audio_bytes": 2251380,
-          "audio_sha256": "6cce312b8ca3b914985f61332e4edf81090716906188357dccc7d2829a7f0b48",
-          "event_id": "robotics-capital-serve-robotics-raises-its-2026-revenue-forecast-to-12-million-2026-11-05",
-          "guid": "e80de92d-4211-5764-91aa-8ab2030e429b",
-          "locale": "en-us",
-          "source_ids": [
-            "3b4dae91a646669d3eec4e18e3efed870279b14ab0cdc47246c8d59173c2f544"
-          ],
-          "source_url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-third-quarter-2026-results"
-        },
-        {
           "audio": "audio/9f099350-895b-5808-99ce-18e6fc8c096d.mp3",
           "audio_bytes": 2269352,
           "audio_sha256": "6d64f11f7af967be6eeb0950aebec79ca3411b6e560c981477f39c8d813a5cf4",
@@ -5928,18 +5172,6 @@
             "160e0b93835c703d36510c5c60482736867060ab40e1c585ec1a40fa9b99150d"
           ],
           "source_url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-announces-acquisition-ohmnilabs"
-        },
-        {
-          "audio": "audio/b0f1222e-9b4a-5e65-a5c6-07d86f1447f7.mp3",
-          "audio_bytes": 2228810,
-          "audio_sha256": "1b13a1df5d8ea561bc303af983611a2cfc449de64b50f80fe6dab5de4c6c6994",
-          "event_id": "robotics-capital-gmex-closes-its-initial-30-investment-in-mediameta-2026-10-14",
-          "guid": "b0f1222e-9b4a-5e65-a5c6-07d86f1447f7",
-          "locale": "en-us",
-          "source_ids": [
-            "a3714509f83ee025077145b481872980e3349fcc25d71046415b89fe06d78ee2"
-          ],
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1928581/000149315226047148/ex99-1.htm"
         },
         {
           "audio": "audio/8daa15dc-1ae7-5c7d-bdf5-64449cee1353.mp3",
@@ -6516,30 +5748,6 @@
             "478f1c29c261f28c0ea35a173f37c07fe6ffd2a94a1c3d75258f1a5880dfd5fa"
           ],
           "source_url": "https://www.mdpi.com/1996-1073/13/23/6437"
-        },
-        {
-          "audio": "audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3",
-          "audio_bytes": 2672474,
-          "audio_sha256": "f932e8a1cb10ac11dc0864980b424273674520840c2da63e66d7c7e2543649eb",
-          "event_id": "sim-to-real-when-a-robot-path-looked-different-on-the-test-bench-2025-12-03",
-          "guid": "f932e8a1-cb10-ac11-dc08-64980b424273",
-          "locale": "en-us",
-          "source_ids": [
-            "47f96b43e3206ba2c6acfff15178f4f5b9a05398b380440226e467434c038057"
-          ],
-          "source_url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf"
-        },
-        {
-          "audio": "audio/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3.mp3",
-          "audio_bytes": 2859719,
-          "audio_sha256": "b0fa87caec4d00f528af873b4ebdc8d3a88f39b85d671094953424c976114e7c",
-          "event_id": "sim-to-real-when-a-balancing-robot-reached-the-test-bench-2025-12-03",
-          "guid": "b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3",
-          "locale": "en-us",
-          "source_ids": [
-            "11aac02876164e425d3e990c7a16e4009c77a0ce62a1e7be2aa636b4bcbde613"
-          ],
-          "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07353/article_deploy/sensors-25-07353.pdf"
         },
         {
           "audio": "audio/5d82c854-4389-50da-09f7-984b8709b1c6.mp3",
@@ -7221,18 +6429,6 @@
           "source_url": "https://ece.princeton.edu/news/jaime-fern%C3%A1ndez-fisac-receives-junior-faculty-award-outstanding-teaching-and-research"
         },
         {
-          "audio": "audio/1b490545-81b2-53e4-b148-0aca2d678f96.mp3",
-          "audio_bytes": 2532039,
-          "audio_sha256": "bd6d11158a6286b058c97dc0f5e725e7ee68406b44f8eda1cac2ee8597b99269",
-          "event_id": "the-human-shift-toronto-engineering-students-take-robotics-studies-abroad-with-new-award-2026-10-01",
-          "guid": "1b490545-81b2-53e4-b148-0aca2d678f96",
-          "locale": "en-us",
-          "source_ids": [
-            "7f1c1898e4df85e49e8361ae0adbfa26985503cfca6f336b228b0bd38fba40e1"
-          ],
-          "source_url": "https://news.engineering.utoronto.ca/its-a-life-changing-experience-u-of-t-engineering-students-conduct-robotics-research-abroad-with-support-from-new-award/"
-        },
-        {
           "audio": "audio/b02a4abf-80c5-5c30-8c52-dc80d465de76.mp3",
           "audio_bytes": 2577806,
           "audio_sha256": "73fdee30dae2ba8432612363b06e3445b0b2de7bb5b4988104c275258974299f",
@@ -7243,66 +6439,6 @@
             "0147dedf132ee3a4686223486f13335d19c19e2aa9e8a12cbcdd28f71d1b9666"
           ],
           "source_url": "https://tu-dresden.de/tu-dresden/newsportal/news/tud-forscher-prof-roberto-calandra-in-yokohama-mit-dem-ieee-early-academic-career-award-in-robotik-und-automation-ausgezeichnet?set_language=en"
-        },
-        {
-          "audio": "audio/405cd427-8968-5fc7-8a3e-5c7a2010031c.mp3",
-          "audio_bytes": 2487318,
-          "audio_sha256": "945e694b67bdbd833e6626499138718e1f1e4d1f259ad92be77edef6b31d53b1",
-          "event_id": "the-human-shift-jos-del-r-mill-n-appointed-director-of-texas-robotics-2026-01-14",
-          "guid": "405cd427-8968-5fc7-8a3e-5c7a2010031c",
-          "locale": "en-us",
-          "source_ids": [
-            "89e8596c556a21b8c077c554e768ce78a8d153aa08b39fee139956914e4cb0fb"
-          ],
-          "source_url": "https://sites.utexas.edu/jdrmillan/2026/01/14/prof-jose-del-r-millan-appointed-as-the-new-director-of-texas-robotics/"
-        },
-        {
-          "audio": "audio/276e632e-7725-5841-99ec-4964f478040b.mp3",
-          "audio_bytes": 2413548,
-          "audio_sha256": "5f65c8b047568181dfe9d0b7d1befd2f0b514b082e0351b77976c39cb8cb7d56",
-          "event_id": "the-human-shift-arizona-state-announces-nine-engineering-arcs-scholars-including-robotics-student-2026-08-20",
-          "guid": "276e632e-7725-5841-99ec-4964f478040b",
-          "locale": "en-us",
-          "source_ids": [
-            "320427f65f951ca9b152fa088e47418c70b37776d942c134ae7a7ce9b0532507"
-          ],
-          "source_url": "https://news.engineering.asu.edu/2026/08/nine-fulton-schools-students-named-arcs-scholars-for-2026-27/"
-        },
-        {
-          "audio": "audio/15ae8633-081a-5109-a7c4-2f971ad44220.mp3",
-          "audio_bytes": 2268516,
-          "audio_sha256": "35c8c86f5806f80ae12ab41529b7d80f834601bdf593489b52db1fe141cf2df3",
-          "event_id": "the-human-shift-princeton-announces-faculty-appointment-of-robotics-scholar-rebecca-kramer-bottiglio-2026-05-06",
-          "guid": "15ae8633-081a-5109-a7c4-2f971ad44220",
-          "locale": "en-us",
-          "source_ids": [
-            "bf67568f1500dc28edf3729e35a8c96e860b825fe766685cfe6b802732be045f"
-          ],
-          "source_url": "https://mae.princeton.edu/news/2026/rebecca-kramer-bottiglio-appointed-professor-mechanical-and-aerospace-engineering"
-        },
-        {
-          "audio": "audio/655d82a6-9129-58e0-aa87-e65e62ba3f5d.mp3",
-          "audio_bytes": 2362557,
-          "audio_sha256": "e4d3c1bbf5741caaf2f78dff17b25f68a1b0418e1787c5b6bb7f880d24087b74",
-          "event_id": "the-human-shift-penn-state-reports-jared-butler-receives-asme-freudenstein-young-investigator-award-2026-09-14",
-          "guid": "655d82a6-9129-58e0-aa87-e65e62ba3f5d",
-          "locale": "en-us",
-          "source_ids": [
-            "6b580b0046774697efb454bd1c90cd3ed04fb6267fc147f4a93794416e6eb729"
-          ],
-          "source_url": "https://news.engr.psu.edu/2026/butler-jared-fraudenstein-young-investigator.aspx"
-        },
-        {
-          "audio": "audio/fa346087-6067-5c9e-af83-6d519e78e5b0.mp3",
-          "audio_bytes": 2457434,
-          "audio_sha256": "db044f0eabe7b18a62e6702805473d0b5c6d6fe98358bb30aa6c9936d79db1fe",
-          "event_id": "the-human-shift-university-of-the-west-indies-reports-three-students-completed-robotics-education-visit-to-leeds-2026-10-27",
-          "guid": "fa346087-6067-5c9e-af83-6d519e78e5b0",
-          "locale": "en-us",
-          "source_ids": [
-            "d5ec1ec13cf0332112f9d6004594bd1623065fe375b201508879bb95981bcc24"
-          ],
-          "source_url": "https://global.uwi.edu/media/news/uwi-students-return-uk-robotics-research-experience-carisurg-prepares-2027-intake"
         },
         {
           "audio": "audio/74322a7a-b970-5d18-8323-ad27ffc98d16.mp3",
@@ -7327,30 +6463,6 @@
             "9a540ec473539d71780feefb409cb53cdf09d5f9f5592e40902ca14d9acf2e74"
           ],
           "source_url": "https://umdearborn.edu/news/um-dearborn-officially-cuts-ribbon-omron-robotics-and-human-factors-lab"
-        },
-        {
-          "audio": "audio/f8de4036-e30a-5730-8ac5-ef2893931123.mp3",
-          "audio_bytes": 2379484,
-          "audio_sha256": "ba6fc91d71b30be95b8ce17498c89d63300d623c55eaea9f217ed703209b5f95",
-          "event_id": "the-human-shift-berkeley-announces-five-siebel-scholars-including-robotics-focused-students-2026-09-18",
-          "guid": "f8de4036-e30a-5730-8ac5-ef2893931123",
-          "locale": "en-us",
-          "source_ids": [
-            "38ecb5178ef21b3b56d0c3cde02164adacc44502230d085fba15e3d3235d6261"
-          ],
-          "source_url": "https://engineering.berkeley.edu/news/2026/09/five-students-honored-as-siebel-scholars-2/"
-        },
-        {
-          "audio": "audio/2b1ce0bf-2c59-568d-a673-6272e959533b.mp3",
-          "audio_bytes": 2441342,
-          "audio_sha256": "e32c2336b10187a8c3d94ed5b1965ed7388b73ceafa7912e64efb75507695338",
-          "event_id": "the-human-shift-wpi-names-cagdas-onal-interim-head-of-robotics-engineering-2026-06-09",
-          "guid": "2b1ce0bf-2c59-568d-a673-6272e959533b",
-          "locale": "en-us",
-          "source_ids": [
-            "87893ba2615744d832d823b8af23da0d7b11bdf54a715660fba3c5b4c0b5b113"
-          ],
-          "source_url": "https://www.wpi.edu/news/announcements/cagdas-onal-named-interim-department-head-robotics-engineering"
         },
         {
           "audio": "audio/a3ece521-1bd8-5276-8f08-17aa4184c1d2.mp3",
@@ -7401,18 +6513,6 @@
           "source_url": "https://twin-cities.umn.edu/news-events/university-minnesota-scientist-receives-nations-highest-award-science-and-mathematics"
         },
         {
-          "audio": "audio/afbd5570-5e4f-5544-8115-b7439d4ac82c.mp3",
-          "audio_bytes": 2343122,
-          "audio_sha256": "e017bbeb267373bf1560bb2252ffa95cc863326f4c092746b8fd21d2c42660aa",
-          "event_id": "the-human-shift-michigan-honors-robotics-professor-leia-stirling-with-department-faculty-award-2026-02-04",
-          "guid": "afbd5570-5e4f-5544-8115-b7439d4ac82c",
-          "locale": "en-us",
-          "source_ids": [
-            "da3fa70a449e3f80c71742d3094f631f9330fe7c108a74d1e8dd2d12a9c7d7ff"
-          ],
-          "source_url": "https://ioe.engin.umich.edu/2026/02/04/leia-stirling-faculty-award/"
-        },
-        {
           "audio": "audio/4565fc03-7019-5e01-bbd7-82fe2bf1c77f.mp3",
           "audio_bytes": 2313865,
           "audio_sha256": "63f594388a1b0e22bd2302017fdb401f6531931d19f1480a561e3592daae7026",
@@ -7437,18 +6537,6 @@
           "source_url": "https://www.kent.edu/cae/news/building-confidence-through-curiosity"
         },
         {
-          "audio": "audio/7ca6838e-5146-54b5-bffa-4477286ca246.mp3",
-          "audio_bytes": 2327030,
-          "audio_sha256": "e7199a5eadb4ecb21e0f0ce9af02b8bce82783cd5fbf92c9fde011ff2b3a6a29",
-          "event_id": "the-human-shift-carnegie-mellon-robotics-professor-zackory-erickson-receives-nsf-career-award-2026-08-11",
-          "guid": "7ca6838e-5146-54b5-bffa-4477286ca246",
-          "locale": "en-us",
-          "source_ids": [
-            "33b88592c393cb1b29a4a2cd2e917913a80134951fc19f69d507345009d44726"
-          ],
-          "source_url": "https://www.ri.cmu.edu/erickson-earns-nsf-career-award/"
-        },
-        {
           "audio": "audio/d436bc5b-51c1-5133-beb0-15f67339ccd5.mp3",
           "audio_bytes": 2324314,
           "audio_sha256": "17573ffdc55993ef09d04dd208c2ba6f5fd12f4cf6a05a2f80f96a6e169bc0a6",
@@ -7459,30 +6547,6 @@
             "0fb2aabf3495dfe3ffe4f789d215a9f18e0b6201312407e612aa1aa39071b18d"
           ],
           "source_url": "https://www.engr.washington.edu/news/article/2025-07-15/karen-leung-appointed-uw-amazon-science-hub-director"
-        },
-        {
-          "audio": "audio/75dc58af-958d-502c-af0d-e3aad516bb84.mp3",
-          "audio_bytes": 2371125,
-          "audio_sha256": "30d511b8207193ce431ec1db48f5ecb74c8c5498393fbeecd540562ef16ad832",
-          "event_id": "the-human-shift-university-of-denver-gives-robotics-scholar-mohammad-mahoor-its-highest-faculty-honor-2026-10-15",
-          "guid": "75dc58af-958d-502c-af0d-e3aad516bb84",
-          "locale": "en-us",
-          "source_ids": [
-            "ecb7fc0b867f25ee9b2482f01ba5a43d626070192d9e9543dd74de66bfb78e92"
-          ],
-          "source_url": "https://ritchieschool.du.edu/news/university-denver-recognizes-outstanding-faculty-staff-2026-awards"
-        },
-        {
-          "audio": "audio/ae4d32a9-bb5a-5a8a-9d27-b34b62564c0c.mp3",
-          "audio_bytes": 2406860,
-          "audio_sha256": "5d223d7ff8dac8226de6b02569ad04ee6b63af93248b0f4dd18716a17ef8d898",
-          "event_id": "the-human-shift-northwestern-names-robotics-educator-matt-elwin-assistant-dean-2026-10-21",
-          "guid": "ae4d32a9-bb5a-5a8a-9d27-b34b62564c0c",
-          "locale": "en-us",
-          "source_ids": [
-            "52564360236444bc8500fe13c292054281f3bb7a22f39bf6129a339d234e76de"
-          ],
-          "source_url": "https://www.robotics.northwestern.edu/news-events/articles/2026/matt-elwin-asst-dean.html"
         },
         {
           "audio": "audio/fee6cbe5-ac78-5de6-91ad-821001afeedf.mp3",
@@ -7497,54 +6561,6 @@
           "source_url": "https://engineering.virginia.edu/news-events/news/more-honors-computer-scientist-wins-2025-wira-early-career-contribution-award"
         },
         {
-          "audio": "audio/6086baa5-cb73-5131-aafd-1fa5925cb67e.mp3",
-          "audio_bytes": 2452418,
-          "audio_sha256": "160b779e5858aace07382b437d3bee2a09a8d1ac3ddd07e8f465b4a466bd1634",
-          "event_id": "the-human-shift-virginia-honors-george-mason-robotics-scholar-xuesu-xiao-as-rising-star-2026-01-16",
-          "guid": "6086baa5-cb73-5131-aafd-1fa5925cb67e",
-          "locale": "en-us",
-          "source_ids": [
-            "d1ee6c4a5804aee7a3674e919ca172ff3a4f1cb8149d925784246fc49eff3368"
-          ],
-          "source_url": "https://marc.gmu.edu/news/2026-01/george-mason-researchers-honored-schev-outstanding-faculty-awards"
-        },
-        {
-          "audio": "audio/57bf937f-2509-5e0d-bb50-75060dd7f281.mp3",
-          "audio_bytes": 2355243,
-          "audio_sha256": "0f01a3fba61c1ef9066426eee164a2eebf8cb2266dbf93b96349d9b1a347bad3",
-          "event_id": "the-human-shift-stevens-names-robotics-professor-brendan-englot-interim-computing-dean-2026-07-29",
-          "guid": "57bf937f-2509-5e0d-bb50-75060dd7f281",
-          "locale": "en-us",
-          "source_ids": [
-            "8b87de87ff6e06404c0a8b6c50301b66d089c2e156c90ccd44aa15ae15b31102"
-          ],
-          "source_url": "https://www.stevens.edu/news/stevens-institute-of-technology-selects-brendan-englot-as-interim-dean-for-its-new-school-of-computing"
-        },
-        {
-          "audio": "audio/255fde58-8020-583c-8e55-5e550e4ad36e.mp3",
-          "audio_bytes": 2353153,
-          "audio_sha256": "d3fadbdfeb59b9d49e054e8e908680f0e17fcffe526bdbf65a91e92d99967a03",
-          "event_id": "the-human-shift-university-of-maryland-names-ryan-sochol-robotics-center-director-2026-08-25",
-          "guid": "255fde58-8020-583c-8e55-5e550e4ad36e",
-          "locale": "en-us",
-          "source_ids": [
-            "b5fc764623c45d6547aaaa78688575bad8449a087d1bf39aca27deb3007b3c33"
-          ],
-          "source_url": "https://robotics.umd.edu/news/story/sochol-named-maryland-robotics-center-director"
-        },
-        {
-          "audio": "audio/100bc7f7-c2d9-5b62-93de-b36b82e12165.mp3",
-          "audio_bytes": 2276457,
-          "audio_sha256": "08d3c52b7d5b4c6f44dd8c27594aab88912d0ae46bfbffb20ca483dea9bd942c",
-          "event_id": "the-human-shift-virginia-tech-names-robotics-scholar-warren-dixon-engineering-dean-2026-04-20",
-          "guid": "100bc7f7-c2d9-5b62-93de-b36b82e12165",
-          "locale": "en-us",
-          "source_ids": [
-            "ec46c2b7dd2530010eb186ddc768a02c5ae0cefb5c7fc81a38b0bdd4e4543c51"
-          ],
-          "source_url": "https://news.vt.edu/articles/2026/04/eng-coe-warren-dixon-named-dean-of-the-college-of-engineering.html"
-        },
-        {
           "audio": "audio/0faf56eb-3b43-547e-9965-efdf2f5defc0.mp3",
           "audio_bytes": 2388679,
           "audio_sha256": "7753e77b63aef6184669ac1d85044a6d830a3c094d04939a374992b9889962e2",
@@ -7555,42 +6571,6 @@
             "6303a676a1eaedf6ed8eb7e72eb324ba08b6185cd5dba5d40e9f055654745acc"
           ],
           "source_url": "https://www.uwec.edu/stories/regents-approve-new-assistive-systems-and-robotics-engineering-major"
-        },
-        {
-          "audio": "audio/dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2.mp3",
-          "audio_bytes": 2400173,
-          "audio_sha256": "65b86fe016b32582e98626fe8e486495e885b254f516e834b5cdfe512bef4471",
-          "event_id": "the-human-shift-colorado-school-of-mines-robotics-professor-receives-undergraduate-mentoring-award-2026-02-19",
-          "guid": "dbf5cc4d-58d8-5cbe-af9a-6ef9e46b52a2",
-          "locale": "en-us",
-          "source_ids": [
-            "8c93faefa58c150b6ba66eed55c892a76cd315b868872d2006738573da951ce3"
-          ],
-          "source_url": "https://www.mines.edu/news/all-news/2026/tom-williams-honored-with-cra-undergraduate-research-faculty-mentoring-award.html"
-        },
-        {
-          "audio": "audio/a7e42e60-8a9e-576e-8d97-18a605b66413.mp3",
-          "audio_bytes": 2390560,
-          "audio_sha256": "2ab7d79ac1e10e18770b107d5bc4829fc4ccd31f945836f38b676e8defabb60a",
-          "event_id": "the-human-shift-emory-and-georgia-tech-launch-a-joint-medical-and-robotics-degree-2026-09-22",
-          "guid": "a7e42e60-8a9e-576e-8d97-18a605b66413",
-          "locale": "en-us",
-          "source_ids": [
-            "01fda6c0def0c6561d7a5d01aa66e9fe1ed3f57b27c760a6951eabb38b290207"
-          ],
-          "source_url": "https://news.emory.edu/stories/2026/09/emory-school-medicine-and-georgia-tech-launch-new-mdms-dual-degree-program-robotics"
-        },
-        {
-          "audio": "audio/3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8.mp3",
-          "audio_bytes": 2276248,
-          "audio_sha256": "42aede32e4d7cf2bd3347813c7255c88dd16dd99be8b7044d16a9db681b504b6",
-          "event_id": "the-human-shift-carnegie-mellon-celebrates-its-first-bachelor-of-science-in-robotics-graduate-2026-05-05",
-          "guid": "3bc59364-2dcb-5c50-ac0e-783c5c2c2ed8",
-          "locale": "en-us",
-          "source_ids": [
-            "83c74812023928ded2321399f172137b8534a5cfb9e2c574f56543ed0db3b3a2"
-          ],
-          "source_url": "https://www.ri.cmu.edu/work-hard-and-dream-harder/"
         },
         {
           "audio": "audio/415a8ae2-0792-53c7-8e60-0e56bb5bddce.mp3",
@@ -7605,42 +6585,6 @@
           "source_url": "https://news.rice.edu/news/2025/lydia-kavraki-named-university-professor-highest-faculty-distinction-rice"
         },
         {
-          "audio": "audio/b6cf6df7-1f42-5d1f-b900-183cb2cbbbb8.mp3",
-          "audio_bytes": 2447612,
-          "audio_sha256": "71049d5c1a16a3763ffdef9dc2dcb091b67748debec7b722031db42e45feffc2",
-          "event_id": "the-human-shift-rutgers-reports-jingang-yi-named-ieee-fellow-2026-01-09",
-          "guid": "b6cf6df7-1f42-5d1f-b900-183cb2cbbbb8",
-          "locale": "en-us",
-          "source_ids": [
-            "3b398412ee9f5b52456d12a06b7de1326873fb80b1312158c3d63dd3414849f1"
-          ],
-          "source_url": "https://soe.rutgers.edu/news/mae-professor-jingang-yi-named-ieee-fellow"
-        },
-        {
-          "audio": "audio/e09e7519-fe33-524c-9301-e498e51a5e2c.mp3",
-          "audio_bytes": 2307386,
-          "audio_sha256": "dd41de3069d55a28851f9ed7073b6fb6206152f637a1a170159f1c1de275d36e",
-          "event_id": "the-human-shift-nyu-tandon-names-ludovic-righetti-to-glenn-y-louie-professorship-2026-04-13",
-          "guid": "e09e7519-fe33-524c-9301-e498e51a5e2c",
-          "locale": "en-us",
-          "source_ids": [
-            "ee0dfadc00120d8c5daa7893f6eb5abeb12af4aa445238bcad29d739fa15bc5a"
-          ],
-          "source_url": "https://engineering.nyu.edu/news/ludovic-righetti-named-glenn-y-louie-professor-nyu-tandon"
-        },
-        {
-          "audio": "audio/5bcd76bb-e7c5-56d0-beb0-7c8503ee04da.mp3",
-          "audio_bytes": 2273532,
-          "audio_sha256": "07e17ee56c7c85833a0458d85ecaa53d27854a78c8b1dba127bdccc90f98b21f",
-          "event_id": "the-human-shift-virginia-commonwealth-university-announces-new-undergraduate-robotics-degree-2026-05-19",
-          "guid": "5bcd76bb-e7c5-56d0-beb0-7c8503ee04da",
-          "locale": "en-us",
-          "source_ids": [
-            "a2e7e173a0136cfb8a27d0cdee35cc7792d57258b95d31922cd0ce5a4fcea470"
-          ],
-          "source_url": "https://blogs.vcu.edu/engineering/2026/05/19/new-bachelor-of-science-in-robotics-and-autonomous-systems-engineering-launches-at-vcu-college-of-engineering-in-fall-of-2026/"
-        },
-        {
           "audio": "audio/120df1fd-538b-51e5-8cce-4c67b47b700f.mp3",
           "audio_bytes": 2505708,
           "audio_sha256": "067ee8898257cc8bf8fe0cd05659b8a23f2cf8cff420f2b1271e8a8f99ff8aff",
@@ -7651,30 +6595,6 @@
             "ef6964e7c145e354e96e81cb6021aac85fa4edc3217e40a5876073f6d92344a3"
           ],
           "source_url": "https://engineering.vanderbilt.edu/2024/11/15/humanoid-robotics-pioneer-kazuhiko-kawamura-receives-ieee-roman-lifetime-achievement-award/"
-        },
-        {
-          "audio": "audio/435db8bd-ce3e-5271-b80d-c8a55daa1126.mp3",
-          "audio_bytes": 2485437,
-          "audio_sha256": "9187e2d472da053521c725f4c37d3ea0a14d8a742549278aa1778343ff59490a",
-          "event_id": "the-human-shift-kit-reports-tamim-asfours-induction-into-the-2026-ieee-fellow-class-2026-02-17",
-          "guid": "435db8bd-ce3e-5271-b80d-c8a55daa1126",
-          "locale": "en-us",
-          "source_ids": [
-            "588e091edaf9fe1a419785260c8d7c74444732d124d2f2693c68d285a9ed4841"
-          ],
-          "source_url": "https://www.informatik.kit.edu/english/11147_15043.php"
-        },
-        {
-          "audio": "audio/5b6c26c9-0abf-5e54-b663-9c9af5f2559b.mp3",
-          "audio_bytes": 2457643,
-          "audio_sha256": "56e61dced143ef4d0816ca12d9a2d34c57ceae158ecd144a8513e279def31dfa",
-          "event_id": "the-human-shift-mk-u-reports-gxo-enrolled-two-employees-in-robotics-engineering-apprenticeship-2026-09-09",
-          "guid": "5b6c26c9-0abf-5e54-b663-9c9af5f2559b",
-          "locale": "en-us",
-          "source_ids": [
-            "86cd5782dc5fe16b115a125efd7bbcc2735e74b02e2989cddba22e8afec1f967"
-          ],
-          "source_url": "https://www.mku.ac.uk/gxo-developing-robotics-talent/"
         },
         {
           "audio": "audio/5aaaf0c3-a7dd-5591-ae3b-a42d6577fe80.mp3",
@@ -7713,30 +6633,6 @@
           "source_url": "https://www.qut.edu.au/news?id=126136"
         },
         {
-          "audio": "audio/d468e2b8-ba03-59c9-8d25-20c3c9028bd9.mp3",
-          "audio_bytes": 2437372,
-          "audio_sha256": "76c8b97f98aaf881b5282d705d4d70b36bed4b1aec8291b6702433a56be721f6",
-          "event_id": "the-human-shift-red-dot-names-epson-design-its-2026-design-team-of-the-year-2026-05-18",
-          "guid": "d468e2b8-ba03-59c9-8d25-20c3c9028bd9",
-          "locale": "en-us",
-          "source_ids": [
-            "0a14bd0e830e05556517f6728debc5600e87aedcecdf638092da83ff9837db73"
-          ],
-          "source_url": "https://www.mynewsdesk.com/red-dot-design-award/pressreleases/harmony-through-precision-epson-design-is-red-dot-design-team-of-the-year-2026-3447781"
-        },
-        {
-          "audio": "audio/1432939e-1f43-5140-9682-b04a91fad59b.mp3",
-          "audio_bytes": 2510723,
-          "audio_sha256": "e724c79d08b1e4c721291de86b46a479500151c03b2002b4198e97b8f97d1975",
-          "event_id": "the-human-shift-yarbo-announces-limited-edition-pac-man-cultural-collaboration-2026-10-21",
-          "guid": "1432939e-1f43-5140-9682-b04a91fad59b",
-          "locale": "en-us",
-          "source_ids": [
-            "024a7d238a5056d8ab7ab3d2cb95dfc1a846f9027818b2aa5e2294bd29b5bcc3"
-          ],
-          "source_url": "https://www.prnewswire.com/news-releases/yarbo-and-pac-man-bring-arcade-nostalgia-to-winter-yard-care-302915238.html"
-        },
-        {
           "audio": "audio/a9b2b87d-2277-5b72-8874-4bcc66ff4a48.mp3",
           "audio_bytes": 2520127,
           "audio_sha256": "49c8ed885872c3f8873d8de21473d93d21fee821772061d5a1949c421a551ba7",
@@ -7747,114 +6643,6 @@
             "def37acaa3d2b959e2ac58584e071f76f20c53d5dcb743cead59a30769bb7dd6"
           ],
           "source_url": "https://bioengineering.illinois.edu/news/golecki-nsf-career-award"
-        },
-        {
-          "audio": "audio/457976f9-443e-593c-82fa-a7d6d3d7944c.mp3",
-          "audio_bytes": 2546250,
-          "audio_sha256": "a76888fa16916f289a16c017e9b091c08a242ffe2669255c876a7d3c2e1d8428",
-          "event_id": "the-human-shift-tu-delfts-robotics-education-team-receives-1-2-million-dutch-education-award-2026-06-25",
-          "guid": "457976f9-443e-593c-82fa-a7d6d3d7944c",
-          "locale": "en-us",
-          "source_ids": [
-            "8791626927c3063fdeea7550f2e182fd43fa837d6b844e88c260e28402745fc9"
-          ],
-          "source_url": "https://www.tudelft.nl/en/2026/me/news/tu-delft-team-wins-dutch-education-award-with-mirte-robots"
-        },
-        {
-          "audio": "audio/24596f2a-c914-594e-9c28-4ca6f0bf3344.mp3",
-          "audio_bytes": 2563386,
-          "audio_sha256": "024708fd6bf90c3543016cc0d9f8e76ffd039d786600bc4aa7b0f63d2f2f7e08",
-          "event_id": "the-human-shift-abb-announces-robot-donation-for-marbles-museums-futuropolis-exhibit-2026-04-16",
-          "guid": "24596f2a-c914-594e-9c28-4ca6f0bf3344",
-          "locale": "en-us",
-          "source_ids": [
-            "3129db064f15b56d66bba5c500cfc812188437b18d2a4f5ee40cea7d504d81e4"
-          ],
-          "source_url": "https://new.abb.com/news/detail/135002/abb-donates-gofa-robot-to-new-futuropolis-exhibit-at-marbles-kids-museum-inspiring-future-workforce"
-        },
-        {
-          "audio": "audio/db03ecc1-b184-5b6c-b7ad-5c2c31799140.mp3",
-          "audio_bytes": 2580105,
-          "audio_sha256": "11adf1676caa64e7a1effe05c66bb52f5a5786f3b640ff532b94e0e85f3d32dd",
-          "event_id": "the-human-shift-eth-zurich-reports-two-robotics-professors-received-ieee-awards-2026-06-04",
-          "guid": "db03ecc1-b184-5b6c-b7ad-5c2c31799140",
-          "locale": "en-us",
-          "source_ids": [
-            "a6726d0818c06141caab00302fea2e9e27b2eacb82fdff8da6b73fa7770758df"
-          ],
-          "source_url": "https://ethz.ch/staffnet/en/news-and-events/internal-news/archive/2026/06/two-robotics-professors-receive-ieee-awards.html"
-        },
-        {
-          "audio": "audio/675b5b64-7b4d-597b-a5a6-2c8db087d178.mp3",
-          "audio_bytes": 2679161,
-          "audio_sha256": "a19cb33e74655d4bd96b114ea8ee39f53a10dff71fbb8a1728bc0d0900222121",
-          "event_id": "the-human-shift-symbotic-joins-stanford-robotics-center-as-member-sponsor-2026-08-25",
-          "guid": "675b5b64-7b4d-597b-a5a6-2c8db087d178",
-          "locale": "en-us",
-          "source_ids": [
-            "eaa70d6784e1b27c6335ac08f5c739a4b9feaea18708957947074dc9dfa645b3"
-          ],
-          "source_url": "https://ir.symbotic.com/node/11316/pdf"
-        },
-        {
-          "audio": "audio/42930173-2043-56e4-8177-69117019116d.mp3",
-          "audio_bytes": 2716359,
-          "audio_sha256": "f66ccb6444cbf86a455a805845f95de8985b8129a4eec5e529cb201ee4582150",
-          "event_id": "the-human-shift-chiang-mai-engineering-faculty-signs-three-year-robotics-education-agreement-2026-09-09",
-          "guid": "42930173-2043-56e4-8177-69117019116d",
-          "locale": "en-us",
-          "source_ids": [
-            "14aa77b3c63b4aa83edea487dc214f1d1974601d09dce729ffd707bf27c547a1"
-          ],
-          "source_url": "https://english.eng.cmu.ac.th/?p=5272"
-        },
-        {
-          "audio": "audio/57f9c49e-a868-5017-8d91-0e1a438b9fb1.mp3",
-          "audio_bytes": 2640500,
-          "audio_sha256": "cfcf651f0e4606880ab245de7244b9b05c75e4a36a961639c1520900c2c90faf",
-          "event_id": "the-human-shift-queen-mary-and-kmutt-launch-partnership-including-robotics-degree-2026-10-28",
-          "guid": "57f9c49e-a868-5017-8d91-0e1a438b9fb1",
-          "locale": "en-us",
-          "source_ids": [
-            "fdd8bf2054ee3e543b5ccf9030e2e2fde91779a75d6809673b8d64b4032df540"
-          ],
-          "source_url": "https://www.qmul.ac.uk/news/latest-news/2026/queen-mary-news/pr/queen-mary-launches-pioneering-engineering-education-partnership-in-thailand.html"
-        },
-        {
-          "audio": "audio/773738df-9042-5d81-bc89-80070696c54e.mp3",
-          "audio_bytes": 2568402,
-          "audio_sha256": "cddc455cf94fe2ab103086a5dc565f80114992398fe504843d041f8d367f0877",
-          "event_id": "the-human-shift-scad-announces-bachelor-of-design-in-robotics-for-2026-27-2026-07-16",
-          "guid": "773738df-9042-5d81-bc89-80070696c54e",
-          "locale": "en-us",
-          "source_ids": [
-            "0c6e35c86b8f1ff91a076ddcd853bddfb22d8c552ac49bdcdbf0626c1a6dca14"
-          ],
-          "source_url": "https://www.scad.edu/about/news-press-and-recognition/scad-accelerates-robotics-industry-new-degree-program"
-        },
-        {
-          "audio": "audio/2e430d01-34db-5197-a18e-abbaaa9db1a6.mp3",
-          "audio_bytes": 2489198,
-          "audio_sha256": "66ca54a3739126d19e37d647a42f12932a266715fa2852d2bd399ba211eb4b20",
-          "event_id": "the-human-shift-fanuc-announces-robot-soccer-exhibit-at-tokyo-science-museum-2026-08-27",
-          "guid": "2e430d01-34db-5197-a18e-abbaaa9db1a6",
-          "locale": "en-us",
-          "source_ids": [
-            "882e65afab3a1184e17cbf5f658b980b015cd5f6eabd5dd207bb82bd3ef54f55"
-          ],
-          "source_url": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260827.html"
-        },
-        {
-          "audio": "audio/4918b4f7-ac61-5233-8a08-d5958176769c.mp3",
-          "audio_bytes": 2673309,
-          "audio_sha256": "fe80eea7fc82ff0b3b419f03050ffa85e0d88d4528accff4c4422d0f308e3699",
-          "event_id": "the-human-shift-ucl-recognizes-robotics-teaching-and-engagement-with-two-staff-awards-2026-10-28",
-          "guid": "4918b4f7-ac61-5233-8a08-d5958176769c",
-          "locale": "en-us",
-          "source_ids": [
-            "899339fd0fce106d4f3c4e53b417a0850ac6c5d6f5401c84bbf4f632b57d48c2"
-          ],
-          "source_url": "https://www.ucl.ac.uk/engineering/news/2026/oct/ucl-computer-science-celebrates-staff-and-doctoral-research-award-winners"
         },
         {
           "audio": "audio/aac3d62d-5886-5087-89b5-e6c6255c4c07.mp3",
@@ -7881,30 +6669,6 @@
           "source_url": "https://news.iu.edu/luddy/live/news/48003-transformative-robotics-degree-will-give-students"
         },
         {
-          "audio": "audio/967921c3-361b-5b9f-a1c0-643e2487c731.mp3",
-          "audio_bytes": 2552728,
-          "audio_sha256": "2ba0e2a25c36ee19faae4e7fe8e6dbd5ded757034ed4fbe783ddd85b254a2cd7",
-          "event_id": "the-human-shift-stuttgart-names-robotics-professor-philipp-rothemund-a-founding-director-of-connaix-2026-10-09",
-          "guid": "967921c3-361b-5b9f-a1c0-643e2487c731",
-          "locale": "en-us",
-          "source_ids": [
-            "d6ecdc622b5ee0cfa14797be2fb1882bc47304ae34758ecf6a41d5c7f2bee6cc"
-          ],
-          "source_url": "https://www.uni-stuttgart.de/en/university/news/all/Philipp-Rothemund-is-Founding-Director-of-the-new-AI-research-center-connAIx/"
-        },
-        {
-          "audio": "audio/d0fa3439-2db5-5799-ad6f-d0b1497aad83.mp3",
-          "audio_bytes": 2616467,
-          "audio_sha256": "e2f6bad23e55b82a1722d492e0e2c927fc0df9c3a12dce3542e72d31a76fa6b6",
-          "event_id": "the-human-shift-education-university-of-hong-kong-reports-robotics-and-education-symposium-2026-11-04",
-          "guid": "d0fa3439-2db5-5799-ad6f-d0b1497aad83",
-          "locale": "en-us",
-          "source_ids": [
-            "e63f11ccd4fd867b4a04dbde48b9c9d670d4149ec6e9cb85504591918145b9b2"
-          ],
-          "source_url": "https://p-blog.eduhk.hk/en/campus-news/eduhk-hosts-symposium-on-embodied-ai-and-humanoid-robots-in-future-education"
-        },
-        {
           "audio": "audio/c5eb5470-e491-5af2-83e0-6bb6b89a56c8.mp3",
           "audio_bytes": 2555445,
           "audio_sha256": "c497b33e74c83aa2cee0092ac9cab9e071eec3a5a1d2e678917b03ac3d2bb5b6",
@@ -7929,30 +6693,6 @@
           "source_url": "https://warwick.ac.uk/fac/sci/wmg/news-and-events/news/new-wmg-robotics-degree/"
         },
         {
-          "audio": "audio/9c26012c-ca27-542b-85c2-179b045f81a3.mp3",
-          "audio_bytes": 2577806,
-          "audio_sha256": "5500c8a56952eb5df876d4fbc8181b1cc0c5bbc54292aa94192a3c58816ed47e",
-          "event_id": "the-human-shift-carnegie-mellon-announces-online-graduate-certificate-in-foundations-of-robotic-interaction-2026-10-21",
-          "guid": "9c26012c-ca27-542b-85c2-179b045f81a3",
-          "locale": "en-us",
-          "source_ids": [
-            "8c786ab4d320a1e364c4bfd31c149dd22ffeeab8ac3a5ac8b1e1ce506b42d969"
-          ],
-          "source_url": "https://www.cmu.edu/news/stories/archives/2026/october/cmu-introduces-4-new-online-graduate-certificates-for-professionals"
-        },
-        {
-          "audio": "audio/c8b6d971-2e50-5026-9f5b-a5f06e34e353.mp3",
-          "audio_bytes": 2637783,
-          "audio_sha256": "1c7f547ebdcd60bc4f2198bef2525a89ebc8dfd550fa5cb20db6b7f3dffe4f05",
-          "event_id": "the-human-shift-university-of-hong-kong-announces-planned-four-year-robotics-engineering-degree-2026-10-21",
-          "guid": "c8b6d971-2e50-5026-9f5b-a5f06e34e353",
-          "locale": "en-us",
-          "source_ids": [
-            "948c60afd8ba08b8ef1caa75c52507119519c1d23129af0f061276c74025277c"
-          ],
-          "source_url": "https://lead.hku.hk/en/news/2026/10/iday-preview-2026/"
-        },
-        {
           "audio": "audio/476ff4bc-779d-5c50-bb25-2eee47709a0c.mp3",
           "audio_bytes": 2525561,
           "audio_sha256": "8121898eb9ae68e6fcb348f80dcf38688fa6634939898b3b217cb02dd421632e",
@@ -7963,54 +6703,6 @@
             "3596ecb33ade7fe877008ce186ae39847f640e181e3d383d4ace18e201b4bd54"
           ],
           "source_url": "https://engr.ncsu.edu/news/2026/11/12/nc-state-college-of-engineering-launches-first-robotics-minor-in-unc-system/"
-        },
-        {
-          "audio": "audio/4188ecaf-adf8-5da5-8889-e1fa01c78ee1.mp3",
-          "audio_bytes": 2557953,
-          "audio_sha256": "b90d84b91d2717ec928b569bcf79ce7f233691955576c1910fefe962ead9bbf6",
-          "event_id": "the-human-shift-university-of-washington-announces-robotics-masters-degree-and-graduate-certificate-2026-08-28",
-          "guid": "4188ecaf-adf8-5da5-8889-e1fa01c78ee1",
-          "locale": "en-us",
-          "source_ids": [
-            "4caa781aa70df279cae742e30d2fa0785eef8642c74532437d405e28bf6049e9"
-          ],
-          "source_url": "https://www.engr.washington.edu/news/article/2026-08-27/uw-engineering-launches-robotics-programs"
-        },
-        {
-          "audio": "audio/636f12e1-e605-5b26-bde4-2cbb9ef45f48.mp3",
-          "audio_bytes": 2570283,
-          "audio_sha256": "b52f44255eea43ef54bacbdc5f4cb1091e18a20b9bab0e36bd74618fe9b7aab6",
-          "event_id": "the-human-shift-north-dakota-state-welcomes-first-robotics-and-automation-cohort-and-andy-paulson-2026-09-15",
-          "guid": "636f12e1-e605-5b26-bde4-2cbb9ef45f48",
-          "locale": "en-us",
-          "source_ids": [
-            "c5096f46ae5c7f2af9e59c9993bc37758589d9ad2f88bbca64bd721a7814619d"
-          ],
-          "source_url": "https://www.ndsu.edu/industrial-manufacturing-systems-engineering/news/2026-09-15-imse-welcomes-andy-paulson-robotics"
-        },
-        {
-          "audio": "audio/f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b.mp3",
-          "audio_bytes": 2575089,
-          "audio_sha256": "b4bab085b1531a877f95701df9898958a5a59f617adcac64b96fd8abc7e37c64",
-          "event_id": "the-human-shift-metropolia-reports-launch-of-english-language-robotics-engineering-degree-2026-09-22",
-          "guid": "f9c5b4d9-f47b-5934-9e6c-f0af5c8d764b",
-          "locale": "en-us",
-          "source_ids": [
-            "dcd0ea6357c8e8b75b25a261b5afc07e1a3db78de810d39a030a9e35e61b1872"
-          ],
-          "source_url": "https://www.metropolia.fi/en/about-us/news/future-engineers-enrol-in-metropolias-new-degree-programme-in-robotics-some-lectures-delivered-by-a-humanoid-robot"
-        },
-        {
-          "audio": "audio/4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18.mp3",
-          "audio_bytes": 2649277,
-          "audio_sha256": "aa75f20d249d722ff42a9c9b405af5d399fac91653e4a054e33120a884ba9735",
-          "event_id": "the-human-shift-cuhk-announces-planned-bachelor-of-engineering-in-robotics-for-2027-admissions-2026-09-23",
-          "guid": "4f17d1a4-1ca9-5a6d-8c7b-8e3e2eb7bf18",
-          "locale": "en-us",
-          "source_ids": [
-            "70503c6d7831830f44a4cbb89a4793fc1749c1ff4da5b20545d1420d18981cf4"
-          ],
-          "source_url": "https://www.jupas.edu.hk/en/news/introduction-of-new-cuhk-programme-js4472/"
         },
         {
           "audio": "audio/1c161d77-2eb5-5bea-ad58-a5b8ee291cdc.mp3",
@@ -8049,42 +6741,6 @@
           "source_url": "https://www.skku.edu/skku/campus/skk_comm/popup_news_en.do?article.offset=0&articleLimit=10&articleNo=114999&mode=view"
         },
         {
-          "audio": "audio/f0feb10b-3151-5d72-bbb5-55861ff2b90c.mp3",
-          "audio_bytes": 2626916,
-          "audio_sha256": "2a602667150a67f3a954bea755464edc417b19a9b1b2ce1157ece4bfffd1a058",
-          "event_id": "the-human-shift-uccs-reports-private-philanthropic-gift-supporting-robotics-education-2026-07-08",
-          "guid": "f0feb10b-3151-5d72-bbb5-55861ff2b90c",
-          "locale": "en-us",
-          "source_ids": [
-            "333f10fe5e3ce9df4c14b4008a2204b5bae98a051eb4c6becc3f91c91c319a21"
-          ],
-          "source_url": "https://news.uccs.edu/2026/07/08/private-gift-brings-two-ami-humanoid-robots-to-uccs-expanding-access-to-robotics-and-physical-ai/"
-        },
-        {
-          "audio": "audio/cd7f3899-104d-51ec-971b-c82ada479120.mp3",
-          "audio_bytes": 2665786,
-          "audio_sha256": "2d47aaf93245b8dec4027b5344c34b46b6639c8343829d461d1ab75e9aa564a9",
-          "event_id": "the-human-shift-university-of-florida-announces-1-million-autodesk-gift-supporting-construction-robotics-education-2026-08-04",
-          "guid": "cd7f3899-104d-51ec-971b-c82ada479120",
-          "locale": "en-us",
-          "source_ids": [
-            "4b6f126efa6e445017ca86df18248530bc1fe548a91e08694562647574689796"
-          ],
-          "source_url": "https://dcp.ufl.edu/news/autodesk-and-uf-open-the-most-advanced-robotics-industrialized-construction-lab-in-the-us/"
-        },
-        {
-          "audio": "audio/afd71651-74fd-543b-9210-15d94b52d150.mp3",
-          "audio_bytes": 2567566,
-          "audio_sha256": "7b2c01a098fbbc8fe5abeb80f9bb0032e0dd41a8036089d5964a93fdd7a88019",
-          "event_id": "the-human-shift-carnegie-mellon-announces-500-million-gift-to-its-school-of-computer-science-2026-09-30",
-          "guid": "afd71651-74fd-543b-9210-15d94b52d150",
-          "locale": "en-us",
-          "source_ids": [
-            "3513aa13144128b3f3b7c7c27dd1a4d393435d0bf8caf30ef74deddcea59cfd0"
-          ],
-          "source_url": "https://www.cmu.edu/news/stories/archives/2026/september/500m-gift-will-fuel-next-era-of-computer-science-at-carnegie-mellon"
-        },
-        {
           "audio": "audio/2fa858d7-1d5e-5441-b158-678c81c5cacf.mp3",
           "audio_bytes": 2619602,
           "audio_sha256": "4cf302a77e298d43f5e23ddd7bab40c68055582090b31214cdb04463bb5d4260",
@@ -8095,42 +6751,6 @@
             "55f5d54b1ca3bb5eac1fedfb08b3aae98dc56a2340e00eed30ca40b1f7666653"
           ],
           "source_url": "https://www.kaist.ac.kr/site/newsen/html/news/?GotoPage=1&mng_no=69450&mode=V&sval=100"
-        },
-        {
-          "audio": "audio/2d2715d3-842c-5b71-82d8-991025a24a11.mp3",
-          "audio_bytes": 2730570,
-          "audio_sha256": "e8b66a28325675fcdaa98259d6db646795387c637d8e4f643be4887911ccbed6",
-          "event_id": "the-human-shift-virginia-tech-names-robotics-educator-dylan-losey-john-r-jones-iii-faculty-fellow-2026-05-11",
-          "guid": "2d2715d3-842c-5b71-82d8-991025a24a11",
-          "locale": "en-us",
-          "source_ids": [
-            "152ea912607a7bd7ef2eff91078c8068b322439469a93459e00fd1a9ea2ffd61"
-          ],
-          "source_url": "https://news.vt.edu/articles/2026/04/eng-me-dylan-losey-john-jones-fellow.html"
-        },
-        {
-          "audio": "audio/74b99a57-a4db-536c-9b87-f9aedfc7e0b4.mp3",
-          "audio_bytes": 2593897,
-          "audio_sha256": "e1291f05389ff2f06bf6ae8e8139d3a744490ae39b0d5aad68fd064c665b1621",
-          "event_id": "the-human-shift-purdue-reports-robotics-scholar-ahmed-qureshi-receives-nsf-career-award-2026-07-29",
-          "guid": "74b99a57-a4db-536c-9b87-f9aedfc7e0b4",
-          "locale": "en-us",
-          "source_ids": [
-            "d934633139069faba4dc22bbe51d70a825cb50dfb25b33bb2d285616736e7aeb"
-          ],
-          "source_url": "https://cs.purdue.edu/news/articles/2026/qureshi-earns-nsf-career-award.html"
-        },
-        {
-          "audio": "audio/52c7f38f-9ece-5b5f-8461-656305a52426.mp3",
-          "audio_bytes": 2561087,
-          "audio_sha256": "731da61a57726be9422254f7b288a1923d969f672e6f66f3288dc3f6b4bc7d40",
-          "event_id": "the-human-shift-uc-irvine-reports-roy-fox-receives-655-580-nsf-career-award-2026-09-16",
-          "guid": "52c7f38f-9ece-5b5f-8461-656305a52426",
-          "locale": "en-us",
-          "source_ids": [
-            "7dd70dbd12cd2b341d80d32d871af62dfa10e72a8ce62076a84a21fed3ec1190"
-          ],
-          "source_url": "https://ics.uci.edu/2026/09/16/roy-fox-receives-nsf-career-award/"
         },
         {
           "audio": "audio/7176c44a-13da-5e19-8b6d-b613a3f0af23.mp3",
@@ -8155,30 +6775,6 @@
             "6f663f1ba9480c3b46999ddbeafa255d810218b1df7b76ac0a6453051677c82b"
           ],
           "source_url": "https://www.informatik.tu-darmstadt.de/fb20/ueber_uns_details_322816.en.jsp"
-        },
-        {
-          "audio": "audio/fba0e23a-f716-51fd-971b-8300302cb018.mp3",
-          "audio_bytes": 2622736,
-          "audio_sha256": "135594335272448d70a2181111ff16e07947945e96b296a3c4bd8b2eaf8874b5",
-          "event_id": "the-human-shift-wyoming-robotics-faculty-member-chao-jiang-receives-562-580-nsf-career-award-2026-07-27",
-          "guid": "fba0e23a-f716-51fd-971b-8300302cb018",
-          "locale": "en-us",
-          "source_ids": [
-            "75e4059d6fde0713beec742088ee49fadf3ca4daeeb98736c2077d6767fa1fb2"
-          ],
-          "source_url": "https://www.uwyo.edu/news/2026/07/uw-researcher-receives-nsf-career-award-to-advance-robotic-systems.html"
-        },
-        {
-          "audio": "audio/828c6991-4368-5f42-9f7b-2b051f22aed0.mp3",
-          "audio_bytes": 2637574,
-          "audio_sha256": "bea8efd3d4982df53381f87bce7cd16ff9fa956050da5423509450e041e1e137",
-          "event_id": "the-human-shift-tamkang-reports-ching-chang-wong-receives-y-z-hsu-outstanding-professor-award-2026-09-24",
-          "guid": "828c6991-4368-5f42-9f7b-2b051f22aed0",
-          "locale": "en-us",
-          "source_ids": [
-            "09745e24b7c52339884d5c7b777ba4c858d8b090961c6543535c0071e7124370"
-          ],
-          "source_url": "https://events.tku.edu.tw/eFocusDetail.cshtml?sn=3309"
         },
         {
           "audio": "audio/c9899b74-f680-58f6-8456-0c98c49ddee2.mp3",
@@ -8217,66 +6813,6 @@
           "source_url": "https://www.uc.edu/news/articles/2025/06/engineering-professor-honored-distinguished-teaching-award.html"
         },
         {
-          "audio": "audio/cc1ec411-ace5-5569-a306-13a13327faae.mp3",
-          "audio_bytes": 2480212,
-          "audio_sha256": "803ed63fdf2e4dd39e825b16964e203f9816c27c6d73dfd28d9b1482b1f194c0",
-          "event_id": "the-human-shift-gonzaga-reports-john-tadrous-receives-2026-teaching-excellence-award-2026-06-08",
-          "guid": "cc1ec411-ace5-5569-a306-13a13327faae",
-          "locale": "en-us",
-          "source_ids": [
-            "7096fd3273bc22ee3eddd3947a4d185f6c5138889b9baeb5d6c0c47c7265d66b"
-          ],
-          "source_url": "https://www.gonzaga.edu/news-events/stories/engineering-faculty-earn-awards-2026"
-        },
-        {
-          "audio": "audio/37fe589a-295a-55e4-9a91-9b76495c6fba.mp3",
-          "audio_bytes": 2546459,
-          "audio_sha256": "b7a2ea660dcb8ede06adae08579cd31dfa83da0d4c5d8ff29ab78e2005f2cd55",
-          "event_id": "the-human-shift-university-of-rochester-reports-thomas-howard-receives-goergen-undergraduate-teaching-award-2026-10-20",
-          "guid": "37fe589a-295a-55e4-9a91-9b76495c6fba",
-          "locale": "en-us",
-          "source_ids": [
-            "69f1f211dead940c2d46933c1dddb11da501259766aca9c4d400759d5385403d"
-          ],
-          "source_url": "https://www.rochester.edu/newscenter/thomas-howard-find-big-problems-keep-you-challenged-723592/"
-        },
-        {
-          "audio": "audio/96b535a4-e1db-5afd-88c9-85fc0473ee61.mp3",
-          "audio_bytes": 2553982,
-          "audio_sha256": "3d52b5ee46a9e87de8a1e5931bb6c71ca8cec71fcad00ce77bdd9c464419e5a2",
-          "event_id": "the-human-shift-university-of-sheffield-reports-james-marshall-among-three-new-royal-academy-of-engineering-fellows-2026-09-24",
-          "guid": "96b535a4-e1db-5afd-88c9-85fc0473ee61",
-          "locale": "en-us",
-          "source_ids": [
-            "ef7f70feb70e9808fc97f24c33eaa8db153e1f0992e10ac0036188dea92edb5e"
-          ],
-          "source_url": "https://sheffield.ac.uk/engineering/news/three-academics-faculty-engineering-have-been-elected-royal-academy-engineering-fellows"
-        },
-        {
-          "audio": "audio/bcc8eebe-3252-501e-9055-c4a868a79e67.mp3",
-          "audio_bytes": 2565476,
-          "audio_sha256": "9574e3ee729aee80504e87521241623e97717724fa10e0afd4a6690ffd6ffbe0",
-          "event_id": "the-human-shift-university-of-edinburgh-reports-liang-zhao-awarded-engineering-research-fellowship-2026-09-09",
-          "guid": "bcc8eebe-3252-501e-9055-c4a868a79e67",
-          "locale": "en-us",
-          "source_ids": [
-            "dfd90872ee8daf15a4eaf502848ed5995577f0f1e91d9b691f82d38da2fc452f"
-          ],
-          "source_url": "https://informatics.ed.ac.uk/news/latest-news/informatics-researcher-awarded-royal-academy-of-engineering-fellowship-to-advance"
-        },
-        {
-          "audio": "audio/0ee90e0f-9443-5191-9c97-9e35948903f2.mp3",
-          "audio_bytes": 2642798,
-          "audio_sha256": "762fb3bb00fa87887fe5381fd751a64bdbe09a2a672ab5a65ec3a6073b17fc6f",
-          "event_id": "the-human-shift-cal-poly-pomona-reports-shokoufeh-mirzaei-receives-2026-ieom-distinguished-educator-award-2026-10-29",
-          "guid": "0ee90e0f-9443-5191-9c97-9e35948903f2",
-          "locale": "en-us",
-          "source_ids": [
-            "4efe5b48a5b46fb1fe3fc99a3f4696cd9aea2cf2ca67db4c183512be9cccfcda"
-          ],
-          "source_url": "https://www.cpp.edu/news/content/2026/10/cpp-engineering-professor-receives-ieom-distinguished-educator-award/index.shtml"
-        },
-        {
           "audio": "audio/49d186c0-3204-5d87-986e-1efb598f36fd.mp3",
           "audio_bytes": 2538727,
           "audio_sha256": "da1fe4e64b985b8c7340b93c4f17862036e8f3e9ea7c4f682b592c55f4756720",
@@ -8287,54 +6823,6 @@
             "21c52df3eb09768f88defb191dc611276d62c82efa78389c6bd67cba41204280"
           ],
           "source_url": "https://my.ilga.gov/Legislation/BillStatus?DocNum=1117&DocTypeID=HR&GAID=18&LegId=169271&SessionID=114"
-        },
-        {
-          "audio": "audio/69ec8d27-8165-5fab-aa67-758716c34bfa.mp3",
-          "audio_bytes": 2649277,
-          "audio_sha256": "09038a5469cb11ad8dc1feab093371936637c450c5edbb191923d09acf6b3914",
-          "event_id": "the-human-shift-ohio-state-reports-haijun-su-receives-three-2026-asme-awards-2026-09-03",
-          "guid": "69ec8d27-8165-5fab-aa67-758716c34bfa",
-          "locale": "en-us",
-          "source_ids": [
-            "6d6f42620dd12e221da86ea692459458525c6fbaf5d1f0a5841f60e38cbd7b19"
-          ],
-          "source_url": "https://mae.osu.edu/news/2026/09/mae-professor-honored-three-awards-asme-international-design-engineering-technical-conference"
-        },
-        {
-          "audio": "audio/db1bfacb-3f51-5217-adfd-e75cb6e7e113.mp3",
-          "audio_bytes": 2584911,
-          "audio_sha256": "6ea105064abf0216a3874faac68ff284bb4db1502022e24ac12f82717b1dd7c5",
-          "event_id": "the-human-shift-usc-reports-maja-matari-named-to-2026-forbes-50-over-50-innovation-list-2026-10-01",
-          "guid": "db1bfacb-3f51-5217-adfd-e75cb6e7e113",
-          "locale": "en-us",
-          "source_ids": [
-            "dc72ea3b24b46550ce05d4de772ebd48c32d8d0b41155e4e0b05016a9c553725"
-          ],
-          "source_url": "https://viterbischool.usc.edu/news/2026/10/usc-robotics-leader-maja-mataric-named-to-forbes-50-over-50-innovation-list/"
-        },
-        {
-          "audio": "audio/d07c8b91-1cab-53e9-8624-4e77e8fa119d.mp3",
-          "audio_bytes": 2606436,
-          "audio_sha256": "2bf425cf02a8f61b13726f63605b7a8928d26b3dee309c799ef247e23de39899",
-          "event_id": "the-human-shift-ut-austin-reports-roberto-mart-n-mart-n-receives-2026-toshio-fukuda-young-professional-award-2026-10-07",
-          "guid": "d07c8b91-1cab-53e9-8624-4e77e8fa119d",
-          "locale": "en-us",
-          "source_ids": [
-            "d00f2493c40ee210f97526aed0c9a5c0e42c7b8b2decd78cad0394d384e8ebf6"
-          ],
-          "source_url": "https://www.cs.utexas.edu/news/2026/roberto-martin-martin-earns-2026-iros-toshio-fukuda-young-professional-award"
-        },
-        {
-          "audio": "audio/3bc817a9-eac5-5dea-8b37-647fae1709ff.mp3",
-          "audio_bytes": 2614586,
-          "audio_sha256": "5af6d060f0433cc1b5a07f7f667b43fa2ef54f86f72dabf3b7e3630acbc19b2d",
-          "event_id": "the-human-shift-kings-college-london-reports-oya-celiktutan-awarded-senior-research-fellowship-2026-09-25",
-          "guid": "3bc817a9-eac5-5dea-8b37-647fae1709ff",
-          "locale": "en-us",
-          "source_ids": [
-            "7d488f59d02215a7529bc13953e8069e114a64651df4edab40a515ab8b7ee553"
-          ],
-          "source_url": "https://www.kcl.ac.uk/news/kings-engineer-awarded-prestigious-senior-research-fellowship"
         },
         {
           "audio": "audio/cd4645e8-079e-58ee-a341-9045aa8d35f1.mp3",
@@ -8359,30 +6847,6 @@
             "be1276ae7126faff736eb2d018da7f22c22eabef2b16b7c5caddfde714eb2316"
           ],
           "source_url": "https://www.cst.cam.ac.uk/news/ieee-fellowship-prof-hatice-gunes"
-        },
-        {
-          "audio": "audio/2cd7ae98-1ac5-52f9-9710-b44760e63826.mp3",
-          "audio_bytes": 2571327,
-          "audio_sha256": "3a5cf2af0b72d24dbd20027e1b90011283f607e10228b70c142aef4559382df5",
-          "event_id": "the-human-shift-michigan-robotics-names-jason-corso-toyota-professor-of-artificial-intelligence-2026-01-30",
-          "guid": "2cd7ae98-1ac5-52f9-9710-b44760e63826",
-          "locale": "en-us",
-          "source_ids": [
-            "d779af370107c6686b44b9016ca6edb49c91f08ca426a3b1d9ac17c3a1bda4f2"
-          ],
-          "source_url": "https://www.robotics.umich.edu/news/2026/jason-corso-named-toyota-professor-of-artificial-intelligence/"
-        },
-        {
-          "audio": "audio/adad708e-029f-5091-8f50-d8635e6a079c.mp3",
-          "audio_bytes": 2636320,
-          "audio_sha256": "495e8da7f81dbe962b1c6afa8fd5f363a2a4814e81d30b73dc251eb9d9414dd2",
-          "event_id": "the-human-shift-michigan-robotics-reports-chad-jenkins-named-2025-acm-fellow-2026-03-11",
-          "guid": "adad708e-029f-5091-8f50-d8635e6a079c",
-          "locale": "en-us",
-          "source_ids": [
-            "bc8ca3fab14443569097ca6c1f7f21114846f2d0eace67392e2ae4368b1f89d3"
-          ],
-          "source_url": "https://robotics.umich.edu/news/2026/chad-jenkins-named-acm-fellow/"
         },
         {
           "audio": "audio/32b9b3fc-69a3-5bdb-88d1-c33d682cba52.mp3",
@@ -8457,30 +6921,6 @@
           "source_url": "https://www.ri.cmu.edu/changliu-liu-earns-ifac-robotics-outstanding-young-researcher-award/"
         },
         {
-          "audio": "audio/ea59f149-92c5-5e5c-a5a5-d4fb48d96b7c.mp3",
-          "audio_bytes": 2488572,
-          "audio_sha256": "87bcba2b2d78345425aa5a359aca32217745749818527473533441c47f22f392",
-          "event_id": "the-human-shift-carnegie-mellon-reports-andrea-bajcsy-receives-2026-packard-fellowship-2026-10-15",
-          "guid": "ea59f149-92c5-5e5c-a5a5-d4fb48d96b7c",
-          "locale": "en-us",
-          "source_ids": [
-            "fc5d6513d47d10fddd6beb34f022e08d80ffafae15c0627aceac7f372896178a"
-          ],
-          "source_url": "https://www.cs.cmu.edu/news/2026/bajcsy-packard-fellowship"
-        },
-        {
-          "audio": "audio/f3e6c57c-de65-59ad-9f18-ec4bf0c115e3.mp3",
-          "audio_bytes": 2439252,
-          "audio_sha256": "220b7be35f45f5e5d2b35212f56dcdf1ac83f54a06c79321758d0c0861009b75",
-          "event_id": "the-human-shift-carnegie-mellon-reports-deepak-pathak-receives-2026-pami-young-researcher-award-2026-06-10",
-          "guid": "f3e6c57c-de65-59ad-9f18-ec4bf0c115e3",
-          "locale": "en-us",
-          "source_ids": [
-            "49775d15f9397917bcbffc2f35fdcae623a281a40a3a2f60f7b33bcd365f1445"
-          ],
-          "source_url": "https://www.ri.cmu.edu/pathak-receives-2026-pami-young-researcher-award/"
-        },
-        {
           "audio": "audio/27558642-e6d8-5328-a946-dfa87fc5f829.mp3",
           "audio_bytes": 2589091,
           "audio_sha256": "861e007daca160f1c0e765402fd852f7a4eacff3bf6d2326753882191c2ea07f",
@@ -8491,30 +6931,6 @@
             "19a95c92f6c5cc374c7899e8777375ac5cf0b88a84df4a600afc853d6f756ddc"
           ],
           "source_url": "https://www.ri.cmu.edu/howie-choset-elected-aaas-fellow/"
-        },
-        {
-          "audio": "audio/de9d4319-6fc3-50f8-99e6-767ef0fdd76c.mp3",
-          "audio_bytes": 2410622,
-          "audio_sha256": "b1beb1cbc32a0f8ec3fa146b9c02f38a54c37f68ecf72d68ce5eba878d847254",
-          "event_id": "the-human-shift-carnegie-mellon-team-receives-inaugural-human-robot-interaction-test-of-time-award-2026-04-01",
-          "guid": "de9d4319-6fc3-50f8-99e6-767ef0fdd76c",
-          "locale": "en-us",
-          "source_ids": [
-            "f814f5625f7f328faec1eae7bfb9856624d14362d1cdfc35dd8df244482b4d2b"
-          ],
-          "source_url": "https://www.ri.cmu.edu/steinfeld-receives-2026-test-of-time-award/"
-        },
-        {
-          "audio": "audio/20efd047-39f7-5a39-8d51-41a75f3110c1.mp3",
-          "audio_bytes": 2511350,
-          "audio_sha256": "e91e6e2c175b69366a242eca9175ee3cf17d6f77e2e766e3d087ba9c787918d2",
-          "event_id": "the-human-shift-johns-hopkins-reports-russell-taylor-selected-for-2027-ieee-robotics-and-automation-award-2026-09-24",
-          "guid": "20efd047-39f7-5a39-8d51-41a75f3110c1",
-          "locale": "en-us",
-          "source_ids": [
-            "6cad20678dcddfa6acbe7ba8324f69855f05b8450e2db83a4d29c9eab2cb1fe0"
-          ],
-          "source_url": "https://www.cs.jhu.edu/news/russell-taylor-to-receive-2027-ieee-robotics-and-automation-award/"
         },
         {
           "audio": "audio/c820e497-0919-52c4-80f7-8615b9c8a3f3.mp3",
@@ -8649,18 +7065,6 @@
           "source_url": "https://www.automate.org/robotics/news/ria-to-present-2019-engelberger-robotics-awards-to-catherine-morris-and-dr-howie-choset"
         },
         {
-          "audio": "audio/b0072888-04b6-598e-9bd2-a14564a80f82.mp3",
-          "audio_bytes": 2371334,
-          "audio_sha256": "c9963cf9103e81c9f50f287e08ef127776b6ccbadd2b241b95911906731f9a49",
-          "event_id": "the-human-shift-mit-reports-daniela-rus-receives-bavarian-high-tech-prize-2026-07-30",
-          "guid": "b0072888-04b6-598e-9bd2-a14564a80f82",
-          "locale": "en-us",
-          "source_ids": [
-            "3fb8ff13848b4b5ae7f9ef583f442b2c4e04beca3f60c5c9f46303d6e592cda5"
-          ],
-          "source_url": "https://news.mit.edu/2026/daniela-rus-receives-bavarian-minister-presidents-high-tech-prize-0730"
-        },
-        {
           "audio": "audio/8d95079c-c7da-587c-bf6c-449cd89fcab4.mp3",
           "audio_bytes": 2450119,
           "audio_sha256": "c17ce6cd2b54755c7c1acf453e7b98c728411ed14dfbbb2569cddd1e6b8b7d56",
@@ -8769,30 +7173,6 @@
           "source_url": "https://cehd.gmu.edu/news/stories/school-of-education%E2%80%99s-erdogan-kaya-is-awarded-nsf-grant-in-support-of-project-focused-on-introducing-linguistically-diverse-elementary-students-to-ai-and-machine-learning"
         },
         {
-          "audio": "audio/d0340f55-2e4a-5ee2-b33b-7073b50204e8.mp3",
-          "audio_bytes": 2421489,
-          "audio_sha256": "cd351c16eb6f4beab08639bd49cbc6e15454d00b66b6fd8b40b93c91bad0cb1a",
-          "event_id": "the-human-shift-kettering-robotics-center-receives-20-000-community-impact-grant-2026-01-08",
-          "guid": "d0340f55-2e4a-5ee2-b33b-7073b50204e8",
-          "locale": "en-us",
-          "source_ids": [
-            "ffa55c7ab0500d8bcd0af816c6240184bd712849b5e318f403d8889e70c56a14"
-          ],
-          "source_url": "https://www.kettering.edu/kettering-university-robotics-center-awarded-20000-gm-community-impact-grant"
-        },
-        {
-          "audio": "audio/2844a3bd-b297-507f-ad70-c838e90a906c.mp3",
-          "audio_bytes": 2354616,
-          "audio_sha256": "a06af24407dd5c56d50f3c7151e71a9ec9d1e231849d475f89f8736ea4922d39",
-          "event_id": "the-human-shift-tulsa-announces-graves-gift-for-robotics-institute-2026-04-22",
-          "guid": "2844a3bd-b297-507f-ad70-c838e90a906c",
-          "locale": "en-us",
-          "source_ids": [
-            "8b89a26081d6a0d0975a0aad87762f3f56678d504419ee2fdb95a11b22c847b0"
-          ],
-          "source_url": "https://utulsa.edu/news/gift-from-sarah-and-john-graves-to-support-advanced-robotics-research/"
-        },
-        {
           "audio": "audio/ca96ba9f-50e9-5cdb-a7fc-6234562a5a88.mp3",
           "audio_bytes": 2431102,
           "audio_sha256": "b778d11fd9d8fd18d377814f5615039a4b00fb5051040f76ca387e668122ebcd",
@@ -8815,42 +7195,6 @@
             "234d7ac0b043864fb9f3990b0d47e0a7d3ff8e0bbae25fc7b241a67070ab9aaf"
           ],
           "source_url": "https://news.vt.edu/articles/2025/08/eng-philanthropy-supports-vex-team-in-global-robotics-competition.html"
-        },
-        {
-          "audio": "audio/a13f7113-ddc5-5e59-9261-f629fb4bd501.mp3",
-          "audio_bytes": 2467256,
-          "audio_sha256": "8e9c60ff7b03c279ec492c1f3ee731b8b08ea9c67812a3c9a10005cc34ba6cbd",
-          "event_id": "the-human-shift-worcester-polytechnic-institute-reports-two-million-dollar-stem-scholarship-award-2026-09-16",
-          "guid": "a13f7113-ddc5-5e59-9261-f629fb4bd501",
-          "locale": "en-us",
-          "source_ids": [
-            "1fdb68b7f2aa83df547d6b52219bbc9c822a2d57a0a83f66f82a1b865dc63ed7"
-          ],
-          "source_url": "https://www.wpi.edu/news/nsf-awards-2-million-wpi-student-scholarships-and-stem-programs"
-        },
-        {
-          "audio": "audio/de373fcb-5932-5fb1-a04a-a876c9df81c1.mp3",
-          "audio_bytes": 2400382,
-          "audio_sha256": "40c26a4edbf77fe89c5333301f9f2a064d164e35dd5acbd9323c23cb0f0cccda",
-          "event_id": "the-human-shift-harrisburg-university-reports-fifth-gene-haas-foundation-grant-for-robotics-and-manufacturing-education-2026-10-21",
-          "guid": "de373fcb-5932-5fb1-a04a-a876c9df81c1",
-          "locale": "en-us",
-          "source_ids": [
-            "553cb7019253c0aaefc3c063c854e124305cffe98611abaa3f7c922a50447823"
-          ],
-          "source_url": "https://www.harrisburgu.edu/news/2026-10-21-adma-haas-grant/"
-        },
-        {
-          "audio": "audio/2442c162-d3ef-526a-bff6-32e5ac592e08.mp3",
-          "audio_bytes": 2385963,
-          "audio_sha256": "4fa52d0e375eaae14e9b3b884f28421012cbb97d9459c33ede8471736b47471e",
-          "event_id": "the-human-shift-kansas-state-announces-trailblazer-scholarships-including-robotics-degree-students-2026-10-19",
-          "guid": "2442c162-d3ef-526a-bff6-32e5ac592e08",
-          "locale": "en-us",
-          "source_ids": [
-            "2a0ae25f3bef2f252a93310ac14aabd742c4fd33a4e2c27c72c377e282bc2870"
-          ],
-          "source_url": "https://www.k-state.edu/news/articles/2026/10/salina-trailblazer-scholarship.html"
         },
         {
           "audio": "audio/90db6634-25a8-5662-9412-830163321d32.mp3",
@@ -8901,18 +7245,6 @@
           "source_url": "https://www.si.edu/newsdesk/releases/smithsonian-launches-pilot-program-pepper-robots"
         },
         {
-          "audio": "audio/dde71ac4-5c72-56ed-aef3-3c1fec067e23.mp3",
-          "audio_bytes": 2287951,
-          "audio_sha256": "eae664f653ba827ec951b0f45d75ee7ee914bded822a5e9103fcb61e00dcdfbb",
-          "event_id": "the-human-shift-danish-institutions-announce-robot-exhibition-inspired-by-hans-christian-andersen-2026-09-11",
-          "guid": "dde71ac4-5c72-56ed-aef3-3c1fec067e23",
-          "locale": "en-us",
-          "source_ids": [
-            "bc0774bbc33981fcfd37e7e7f7be25bbb8ac5e58de8ba3288eeddca260213cb8"
-          ],
-          "source_url": "https://www.dti.dk/services/fairy-tale-robots/48339"
-        },
-        {
           "audio": "audio/8f80836b-13dd-5abb-a9fa-a13270ea8c85.mp3",
           "audio_bytes": 2343540,
           "audio_sha256": "93c58be64087096bfdeffbf261d5cf9bd13e5d3a395eddeef753376373761ec4",
@@ -8937,18 +7269,6 @@
           "source_url": "https://www.ces.tech/press-releases/agility-ceo-peggy-johnson-to-keynote-ces-2027-leaders-in-technology-dinner"
         },
         {
-          "audio": "audio/f7669718-c0a2-55fc-97dd-85bfdbafca34.mp3",
-          "audio_bytes": 2385545,
-          "audio_sha256": "75651725e6b5f0f7b97cffc6ef31cff81b91cffdb9b901758f58cbda7ecf0df4",
-          "event_id": "the-human-shift-university-of-cebu-reports-multiple-robotics-and-engineering-competition-awards-2026-10-28",
-          "guid": "f7669718-c0a2-55fc-97dd-85bfdbafca34",
-          "locale": "en-us",
-          "source_ids": [
-            "39ac222c21b3e3e2b22066e454081a6779d149705885443ee251d7e6a4f60124"
-          ],
-          "source_url": "https://uc.edu.ph/news/uclm-robotics-engineering-teams-bag-multiple-awards-at-robolution-visayas/"
-        },
-        {
           "audio": "audio/e90cb2c6-4d06-5d12-a528-5e669e8cad2e.mp3",
           "audio_bytes": 2377603,
           "audio_sha256": "3c87620f5df6df3cbd93c708d4385659b57b7ea6206827626c7e6a91a97a83d3",
@@ -8959,30 +7279,6 @@
             "eebbda645e524758a04fe66b1370b8bb9ca76783b927c552d953fb81ecb443db"
           ],
           "source_url": "https://eng.pw.edu.pl/News/Who-Has-Received-the-Christmas-Grant-Meet-the-Winners"
-        },
-        {
-          "audio": "audio/6f5a17ef-0a6d-5510-83bc-0eed359ab6b1.mp3",
-          "audio_bytes": 2339987,
-          "audio_sha256": "61f9804ad43a57b782b50c6a316d5b0ffdb6dc85928416ae9c2d243b3c2925f3",
-          "event_id": "the-human-shift-fairmont-state-reports-four-thousand-dollar-robotics-club-scholarship-grant-2026-09-09",
-          "guid": "6f5a17ef-0a6d-5510-83bc-0eed359ab6b1",
-          "locale": "en-us",
-          "source_ids": [
-            "b6b2a7ef58737e6cf4022a12f998bfd38f33ffd3809a0664eb05f55d2e3be366"
-          ],
-          "source_url": "https://www.fairmontstate.edu/news/2026/09/fairmont-state-university-receives-grant-for-robotics-scholarship.aspx"
-        },
-        {
-          "audio": "audio/ba94a089-00b1-56b4-b226-fce8ee26170d.mp3",
-          "audio_bytes": 2390142,
-          "audio_sha256": "54527fdb4ad4f6b62a6b54f6c7c836e1521c8ca1d8e0351660410d08f2b7f75c",
-          "event_id": "the-human-shift-epfl-announces-exhibition-on-robots-and-the-human-experience-of-building-2026-07-07",
-          "guid": "ba94a089-00b1-56b4-b226-fce8ee26170d",
-          "locale": "en-us",
-          "source_ids": [
-            "876e9515e1cb4056a447e6e6004f44d2292bfa6b6e6ae39415da7a0eba84101b"
-          ],
-          "source_url": "https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/do-robots-dream-of-construction-sites-2/"
         },
         {
           "audio": "audio/8ea0157a-9d0b-5cc8-907e-09685cad145b.mp3",
@@ -9009,18 +7305,6 @@
           "source_url": "https://www.cmu.edu/news/stories/archives/2023/may/robotics-project-releases-toolkit-digital-robotics-archive"
         },
         {
-          "audio": "audio/17342fa2-a5af-586c-b241-fe8b9b5ad64f.mp3",
-          "audio_bytes": 2292549,
-          "audio_sha256": "55d50f35eea4b07a18458110dbdcf6faea693ce7aa28ba6ebd627e3f4cfec8c6",
-          "event_id": "the-human-shift-catalonia-science-museum-opens-exhibition-on-the-history-of-robots-2026-09-21",
-          "guid": "17342fa2-a5af-586c-b241-fe8b9b5ad64f",
-          "locale": "en-us",
-          "source_ids": [
-            "243ec5d0397d8581db2bc7f340ab5c026c2aef1161970828392ef2f9a38aee6d"
-          ],
-          "source_url": "https://www.mnactec.cat/en/the-museum/press-detail/opening-of-the-exhibition-robots"
-        },
-        {
           "audio": "audio/dfc62b54-bdd7-5ad2-bca3-6405aebb7327.mp3",
           "audio_bytes": 2408532,
           "audio_sha256": "96ce77a200fbe7822c1fe3d280935ed059b55d3d6226aa7c502e3701abd3257e",
@@ -9043,18 +7327,6 @@
             "003a4e1bd388ccba26322e44a16e4b4f1d07996aa805710f67caf9c5e389dcbc"
           ],
           "source_url": "https://wro-association.org/constructor-university-new-academic-partner/"
-        },
-        {
-          "audio": "audio/62e59198-64e7-5211-915c-5d93bd478f7e.mp3",
-          "audio_bytes": 2250126,
-          "audio_sha256": "9f6249dd27675e2515a104b6cccb6a338a01a35fe41342b1c437f25f196c11dd",
-          "event_id": "the-human-shift-a3-selects-jim-devaprasad-for-its-2026-educator-of-the-year-award-2026-05-19",
-          "guid": "62e59198-64e7-5211-915c-5d93bd478f7e",
-          "locale": "en-us",
-          "source_ids": [
-            "64fa965985293f77453bac7d63e1f9329489b5f063b3a6e2066cebf523726766"
-          ],
-          "source_url": "https://www.automate.org/robotics/news/lake-superior-state-universitys-jim-devaprasad-named-2026-a3-educator-of-the-year"
         },
         {
           "audio": "audio/ba17c71a-a00e-5d69-8eae-14eabb185f04.mp3",
@@ -9127,18 +7399,6 @@
             "0c8c01f1d70c3a3adbf24d6e9fae1deeb703739432784e3da938965ce6237f6f"
           ],
           "source_url": "https://www.automate.org/robotics/news/joseph-f-engelberger-foundation-donates-20-000-to-the-joanne-pransky-scholarship-funded-by-women-in-robotics/aph"
-        },
-        {
-          "audio": "audio/483aa342-b34c-519c-b766-da6d8c750eba.mp3",
-          "audio_bytes": 2274785,
-          "audio_sha256": "85e90ab00dbcfa27bf46fe3d1d1b9d076e2dea62c95b676850c688a3c14061d8",
-          "event_id": "the-human-shift-a3-and-ohio-education-partner-announce-499-000-workforce-grant-2026-08-19",
-          "guid": "483aa342-b34c-519c-b766-da6d8c750eba",
-          "locale": "en-us",
-          "source_ids": [
-            "ee886e7b2f69b7722e6811f62055d3369094b42b1ae82af24bd68361680399f9"
-          ],
-          "source_url": "https://www.automate.org/robotics/news/a3-and-mahoning-county-career-and-technical-center-expand-access-to-no-cost-robotics-training-in-ohio/aph"
         },
         {
           "audio": "audio/a9d52cf2-bd27-5055-9893-4ac3c06e4ca4.mp3",
@@ -9237,30 +7497,6 @@
           "source_url": "https://www.design.upenn.edu/architecture/graduate/post/relief-wall-thats-window-architectures-future"
         },
         {
-          "audio": "audio/3ea70ab5-2c4d-5f6f-86eb-4b984eb531f6.mp3",
-          "audio_bytes": 2531621,
-          "audio_sha256": "4930ea17ba8ef2a8f8020609149be9bf9abe49e656189c43d2cf5c12a7767da4",
-          "event_id": "the-human-shift-carnegie-mellon-reports-continuing-community-partnerships-in-robotics-2026-03-17",
-          "guid": "3ea70ab5-2c4d-5f6f-86eb-4b984eb531f6",
-          "locale": "en-us",
-          "source_ids": [
-            "8d655a37742e7cc44ef630341124c0dd0fa22e287c98d69def7830e803b81308"
-          ],
-          "source_url": "https://www.cmu.edu/news/stories/archives/2026/march/with-robotics-innovation-center-cmu-and-hazelwood-partners-sustain-community-collaborations"
-        },
-        {
-          "audio": "audio/e80d0b80-6125-5866-8927-50d993014253.mp3",
-          "audio_bytes": 2432983,
-          "audio_sha256": "60d3d26423a51f409c0fe3d3081d410f9564146664c73cfbccedad244cceab24",
-          "event_id": "the-human-shift-carnegie-mellon-opens-free-pilot-of-online-robotics-teacher-training-2026-11-06",
-          "guid": "e80d0b80-6125-5866-8927-50d993014253",
-          "locale": "en-us",
-          "source_ids": [
-            "e3ddbe08aa6a9c829cf6753745a5006386b6128f6cc9cdcefe9b328a584a9566"
-          ],
-          "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/legocsai-onlinetraining-blog.html"
-        },
-        {
           "audio": "audio/1b3ba098-7511-5655-ae29-d22607f76f88.mp3",
           "audio_bytes": 2388470,
           "audio_sha256": "679f7270e79add51567f1146f9c712c343c83c5ada875274a2be50541e20b973",
@@ -9285,18 +7521,6 @@
           "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/gobilda.html"
         },
         {
-          "audio": "audio/1a05260b-6d32-5f51-8c7b-a7f688e8b7d1.mp3",
-          "audio_bytes": 2448238,
-          "audio_sha256": "fc60b549e666663c91b373e963272f37f3ce570fefd1f821a2f32a3dae072bcd",
-          "event_id": "the-human-shift-carnegie-mellon-robotics-academy-pledges-continued-support-for-lego-spike-classrooms-2026-03-23",
-          "guid": "1a05260b-6d32-5f51-8c7b-a7f688e8b7d1",
-          "locale": "en-us",
-          "source_ids": [
-            "0f8f1f76077bfef986aede24b8e2050881230834bfbc798ccfbfb14edf825ba5"
-          ],
-          "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/lego_spike_support.html"
-        },
-        {
           "audio": "audio/094d49df-e165-5f18-beb6-fcb8d139cbd1.mp3",
           "audio_bytes": 2339987,
           "audio_sha256": "7389fdd0ff010957f34e62fb4fa4dcf51b8f7935adfa67bc4dcb38cbb935511e",
@@ -9307,30 +7531,6 @@
             "2e97a06076feb5b2716a900a388b02fbf847b19b4711d07ff76b5f851d1b7bea"
           ],
           "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2023/bbb-cmra-wccc-program.html"
-        },
-        {
-          "audio": "audio/33b1dd05-ce73-58e4-aec6-c3714d98e8b3.mp3",
-          "audio_bytes": 2395158,
-          "audio_sha256": "a0e78f404a793d205318bcfadf9203b8cb74eaa4aeeae76ec5aa7b3890e7eb1e",
-          "event_id": "the-human-shift-carnegie-mellon-robotics-academy-welcomes-regional-education-leaders-2026-03-23",
-          "guid": "33b1dd05-ce73-58e4-aec6-c3714d98e8b3",
-          "locale": "en-us",
-          "source_ids": [
-            "225ff73c7bf8416755bd2bc0ed79a924d73127dc5aa4f814742c2c03c88d5741"
-          ],
-          "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/iu9-tour-nrec.html"
-        },
-        {
-          "audio": "audio/389509d7-8615-5245-9547-a405b31016dc.mp3",
-          "audio_bytes": 2303207,
-          "audio_sha256": "e5abf8bc3087b77b48b3dc901f8ca4e9b8071ba0e9607944f785e61e2bf4fb35",
-          "event_id": "the-human-shift-carnegie-mellon-reports-31-educators-attended-its-inaugural-teacher-summer-camp-2026-07-07",
-          "guid": "389509d7-8615-5245-9547-a405b31016dc",
-          "locale": "en-us",
-          "source_ids": [
-            "004c2aec6ffc697b2593e5fb700817d6c83f03629f8633ebadf6094eec5e3cd1"
-          ],
-          "source_url": "https://www.cmu.edu/news/stories/archives/2026/july/k-12-teachers-explore-experiential-learning-through-cmu-summer-camp"
         },
         {
           "audio": "audio/14df9c81-0677-566d-b1f4-68e2a5e96b78.mp3",
@@ -9345,18 +7545,6 @@
           "source_url": "https://orylab.com/information/2026/12/04/orysnack-kyoto-grand-opening/"
         },
         {
-          "audio": "audio/4399008a-e901-5636-8dad-9c3c8efb8e1d.mp3",
-          "audio_bytes": 2274576,
-          "audio_sha256": "7bfcfada153bcaba7a5d69d089a875c1e851a1b88655dabb98198a3d092d5c28",
-          "event_id": "the-human-shift-michigan-robotics-recognizes-fifteen-outreach-ambassadors-in-2026-2026-04-29",
-          "guid": "4399008a-e901-5636-8dad-9c3c8efb8e1d",
-          "locale": "en-us",
-          "source_ids": [
-            "4d451ed0e1d525149e88413482def08b59544e5892b8f560d4aae4d5ebe870b2"
-          ],
-          "source_url": "https://www.robotics.umich.edu/news/2026/robotics-outreach-ambassadors-of-2026/"
-        },
-        {
           "audio": "audio/211b82ed-7b18-5ae4-9257-2c831e9681cc.mp3",
           "audio_bytes": 2266008,
           "audio_sha256": "aa07e403a737f299925f7c8f765121f0c7437ba0091c38f77eb02ab1b558be43",
@@ -9369,18 +7557,6 @@
           "source_url": "https://ars.electronica.art/mediaservice/en/2026/11/30/roboarena/"
         },
         {
-          "audio": "audio/32919899-7bc0-5f47-b28c-431937aee6eb.mp3",
-          "audio_bytes": 2390978,
-          "audio_sha256": "0a17629e9ba79482fdf6d258f8c5909006653e1605ae51379035deb3506a52d0",
-          "event_id": "the-human-shift-world-robot-olympiad-announces-return-of-the-mathworks-modeling-award-2026-03-18",
-          "guid": "32919899-7bc0-5f47-b28c-431937aee6eb",
-          "locale": "en-us",
-          "source_ids": [
-            "764361e84481e89bf849e386c89f6c6ad731b1456ba8e6ed87f3f8e95550b473"
-          ],
-          "source_url": "https://wro-association.org/mathworks-modeling-award-returns-to-wro-2026/"
-        },
-        {
           "audio": "audio/578a700b-6dab-5cdb-a13f-642b3ee83ee5.mp3",
           "audio_bytes": 2375723,
           "audio_sha256": "a976cab992b97a1611f5905994ec026f7166187a5839209913b444f50008af6d",
@@ -9391,30 +7567,6 @@
             "6df6fb3924e5b2c5eed0ce4afa29120aa0f8941ab4681312e8818c68208173db"
           ],
           "source_url": "https://wro-association.org/world-robot-olympiad-unveils-fischertechnik-as-gold-sponsor-for-2024-and-2025-seasons/"
-        },
-        {
-          "audio": "audio/22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0.mp3",
-          "audio_bytes": 2331628,
-          "audio_sha256": "f637b4c2f13e18a7b424ce6e6b50afe2cf28815ec2f9d25c1d216313d3e98e4b",
-          "event_id": "the-human-shift-ifr-best-paper-award-recognizes-research-on-how-automation-changes-jobs-2026-11-04",
-          "guid": "22c8ac6f-505b-5e7a-b4ed-3b1e4f441ff0",
-          "locale": "en-us",
-          "source_ids": [
-            "7639cbbf2fc3b4a96da8456c55a683a3e928fc3fcbbc7827babaaa71c247e421"
-          ],
-          "source_url": "https://ifr.org/post/how-automation-changes-jobs"
-        },
-        {
-          "audio": "audio/b285380c-cad6-5cd2-a6f6-0a632555ad81.mp3",
-          "audio_bytes": 2374887,
-          "audio_sha256": "ed8b7f11cb355ef6862c5f7f3a0ace24ff2502eddae4f7ac1fe4c264fa6cc0d7",
-          "event_id": "the-human-shift-jane-heffner-elected-president-of-the-international-federation-of-robotics-2026-07-02",
-          "guid": "b285380c-cad6-5cd2-a6f6-0a632555ad81",
-          "locale": "en-us",
-          "source_ids": [
-            "49e011ef9b97d747ca51d36f983fe41bf5bf54199c331650292c15739dabb56b"
-          ],
-          "source_url": "https://ifr.org/ifr-press-releases/news/jane-heffner-is-new-president-of-ifr"
         },
         {
           "audio": "audio/f1c781b9-044b-59d5-a9ae-0175b0299d18.mp3",
@@ -9573,90 +7725,6 @@
           "source_url": "https://www.microsoft.com/en-us/research/blog/first-adds-kinect-technology-to-robotics-competition-tool-kit/"
         },
         {
-          "audio": "audio/d319b54e-fe2e-5028-a776-d4d3af8f2fee.mp3",
-          "audio_bytes": 2284816,
-          "audio_sha256": "818b5413fd04b4478bd75cf6094bb57096260f7b98899fe0ce94edfc9d6bd001",
-          "event_id": "the-human-shift-michigan-robotics-recognizes-faculty-and-staff-with-two-awards-2026-06-29",
-          "guid": "d319b54e-fe2e-5028-a776-d4d3af8f2fee",
-          "locale": "en-us",
-          "source_ids": [
-            "c04ccf5ec2b84cf93eaa80ab7bdba35bebb7d276691302b225b98ae6a441bb0a"
-          ],
-          "source_url": "https://www.robotics.umich.edu/news/2026/robotics-celebrates-standout-staff-and-faculty-excellence-in-2026/"
-        },
-        {
-          "audio": "audio/bb1df3cd-0d8b-5877-82d3-af433776d141.mp3",
-          "audio_bytes": 2258276,
-          "audio_sha256": "2310fc66cecffcbec4bf0262aba4e479a4bb69470efe433f77264862c95a7246",
-          "event_id": "the-human-shift-carnegie-mellon-robotics-academy-and-biba-magnate-school-announce-education-partnership-2026-04-10",
-          "guid": "bb1df3cd-0d8b-5877-82d3-af433776d141",
-          "locale": "en-us",
-          "source_ids": [
-            "79e7cd831ef7a9f2c8001258d53ca771784489899bfd785d49547095e2e2da7e"
-          ],
-          "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_biba_2026.html"
-        },
-        {
-          "audio": "audio/438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9.mp3",
-          "audio_bytes": 2158802,
-          "audio_sha256": "9e2825964062772d77e36653e1d45e3767b6fff6fee74541ce15c0d2be3a4336",
-          "event_id": "the-human-shift-michigan-researchers-explore-artists-experiences-of-painting-with-robots-2026-06-23",
-          "guid": "438c2f79-8ac8-5ae3-8f7a-03ad413fc1b9",
-          "locale": "en-us",
-          "source_ids": [
-            "8e11637d3b979a20147e6be25b141eb416958dff70dd1b8b0000d0721e784f7d"
-          ],
-          "source_url": "https://robotics.umich.edu/news/2026/artists-paint-with-robots-to-study-creative-expression/"
-        },
-        {
-          "audio": "audio/7a0ba464-e290-5821-8cdb-acffb4284afb.mp3",
-          "audio_bytes": 2302580,
-          "audio_sha256": "e43a149903540eb5e5a109d5c4d0eb3d8d00447c281130d766cf9a940728201e",
-          "event_id": "the-human-shift-carnegie-mellon-robotics-academy-and-magnanibots-announce-bilingual-education-partnership-2026-04-20",
-          "guid": "7a0ba464-e290-5821-8cdb-acffb4284afb",
-          "locale": "en-us",
-          "source_ids": [
-            "7d243518c0704f51102765039e3276ce27a4c50e099a7f5f9ce68b393f7c9913"
-          ],
-          "source_url": "https://www.cmu.edu/roboticsacademy/news/cmra-news-2026/cmra_magnanibots_2026.html"
-        },
-        {
-          "audio": "audio/f9b2173d-7fb0-504e-9597-f591bc8eeff2.mp3",
-          "audio_bytes": 2364647,
-          "audio_sha256": "eaea3af971fdddb83ad00f5c6004898db5316bbd4a8c4c09c8f36176be144e26",
-          "event_id": "the-human-shift-massrobotics-names-allison-okamura-and-ayoung-kim-as-2026-medal-recipients-2026-06-09",
-          "guid": "f9b2173d-7fb0-504e-9597-f591bc8eeff2",
-          "locale": "en-us",
-          "source_ids": [
-            "abd413871046769fab9ed1ffdc0d9ca556bb1947c6b148e65e643d440d5032e1"
-          ],
-          "source_url": "https://www.massrobotics.org/massrobotics-announces-recipients-of-2026-robotics-medal-recognizing-accomplishments-of-women-in-robotics/"
-        },
-        {
-          "audio": "audio/6d111050-0d30-5fc8-bb57-eedcda135d33.mp3",
-          "audio_bytes": 2269352,
-          "audio_sha256": "7357fe1e7040ea9f1affa8c249e447e1fe73974a93cde42e0bc11487c3888916",
-          "event_id": "the-human-shift-binghamton-professor-receives-663-724-nsf-award-to-center-nurses-in-robotics-research-2026-08-18",
-          "guid": "6d111050-0d30-5fc8-bb57-eedcda135d33",
-          "locale": "en-us",
-          "source_ids": [
-            "7c1b49a57b3b7091a29a9e1e99f65692aacb097df10770d6371997b3f97db826"
-          ],
-          "source_url": "https://www.binghamton.edu/news/story/6412/nsf-career-award-to-use-cognitive-modeling-to-help-robots-assist-nurses"
-        },
-        {
-          "audio": "audio/afaaabe5-17f3-54cd-9c96-cc2765ab9fe4.mp3",
-          "audio_bytes": 2351899,
-          "audio_sha256": "322a36f5995f60593806402bc1e4c895dcdfa50574286dbf74ad424388736e49",
-          "event_id": "the-human-shift-kennesaw-state-receives-399-953-nsf-grant-for-undergraduate-robotics-education-2026-10-08",
-          "guid": "afaaabe5-17f3-54cd-9c96-cc2765ab9fe4",
-          "locale": "en-us",
-          "source_ids": [
-            "31db98be9eade24b5f4630a8431cbd2b82deec32de88b401bd0d8b1ed7f36918"
-          ],
-          "source_url": "https://www.kennesaw.edu/news/stories/2026/ksu-researchers-receive-nsf-grant-soft-robotics.php"
-        },
-        {
           "audio": "audio/65244c05-4e76-52d9-9562-0da7ef2d5db4.mp3",
           "audio_bytes": 2270188,
           "audio_sha256": "43b29ab62e392369fe4f6c510a0c7cdf7a92b3b2f20d91655df7347b321f3cb9",
@@ -9679,18 +7747,6 @@
             "2f1c8ea26fbb63c4e4eef1653da0809214cb11bca0ec5e0a33b4e16976482977"
           ],
           "source_url": "https://robotics.umich.edu/news/2025/robotics-outreach-ambassadors-of-2025/"
-        },
-        {
-          "audio": "audio/a26ee0a7-ea4a-5936-b5a4-43e48140b3e2.mp3",
-          "audio_bytes": 2188059,
-          "audio_sha256": "6fd489630c4211fe8ec714d5eff219c00a0ad3491baa72c02307f26e47634096",
-          "event_id": "the-human-shift-virginia-tech-reports-90-students-explored-engineering-and-robotics-at-techtrek-2026-09-17",
-          "guid": "a26ee0a7-ea4a-5936-b5a4-43e48140b3e2",
-          "locale": "en-us",
-          "source_ids": [
-            "946fbe8b03cc01d19164be6ff4dd7c08b4890b9e3da2ee608f6aecef8407aed5"
-          ],
-          "source_url": "https://news.vt.edu/articles/2026/09/UPWARDSTechTrek2026.html"
         },
         {
           "audio": "audio/02c99a92-f0e3-5b97-bc1c-68ecda5c357f.mp3",
@@ -9739,30 +7795,6 @@
             "90b71435ca476b06590f367f5aa474da01a6db883b00351cda0b58152bb49e44"
           ],
           "source_url": "https://hueuni.edu.vn/portal/vi/index.php/News/dai-hoc-hue-dang-cai-dien-dan-sinh-vien-nghien-cuu-khoa-hoc-cac-truong-dai-hoc-ky-thuat-nam-2026.html"
-        },
-        {
-          "audio": "audio/f9fc4bd0-f911-5f35-9983-7923be4494a6.mp3",
-          "audio_bytes": 2117842,
-          "audio_sha256": "2f38e78e4fcb29243b86e8a0f17f987dfa90368bc98ba2c19cf999d098359aab",
-          "event_id": "the-human-shift-florida-atlantic-university-receives-500-000-for-robotics-workforce-training-2026-10-22",
-          "guid": "f9fc4bd0-f911-5f35-9983-7923be4494a6",
-          "locale": "en-us",
-          "source_ids": [
-            "d327394f88c11343a36f0a7e2a1fb9f88141550b3726b7fa1c1f0494d8392c2a"
-          ],
-          "source_url": "https://www.fau.edu/news/2026/nsf-ai-robotics-workforce-grant/index.php"
-        },
-        {
-          "audio": "audio/cb7e8e93-9021-50ef-8c62-5446bd7e4697.mp3",
-          "audio_bytes": 2128918,
-          "audio_sha256": "cd5e92bb38c767005886a1e19eca0418657650cfd0b7af2b854d00d385e6457a",
-          "event_id": "the-human-shift-scranton-students-take-two-first-places-at-regional-engineering-conference-2026-04-15",
-          "guid": "cb7e8e93-9021-50ef-8c62-5446bd7e4697",
-          "locale": "en-us",
-          "source_ids": [
-            "d24697d5ccca45067ab87fe41e7b77c0e6cf84667f6add1d94565454a1142382"
-          ],
-          "source_url": "https://news.scranton.edu/articles/2026/04/news-ieee-rice-champs.shtml"
         },
         {
           "audio": "audio/0be2e5bd-28e5-524d-a59a-a2a7458c0ef4.mp3",
@@ -9943,18 +7975,6 @@
             "cba14aad6ed1c371523900312e3b19c3499082185e8f0d7d19dac80bfdba6508"
           ],
           "source_url": "https://robotics.nasa.gov/robotics-championship-results/"
-        },
-        {
-          "audio": "audio/f33d3302-3660-5232-9cd6-369c4099d842.mp3",
-          "audio_bytes": 2416683,
-          "audio_sha256": "d4e3c837a03010056ab3114b2f1411a98151e687cc8a9b7fc51c8519406c5f82",
-          "event_id": "the-human-shift-noaa-brings-ocean-robotics-into-a-professional-development-workshop-for-teachers-2026-08-21",
-          "guid": "f33d3302-3660-5232-9cd6-369c4099d842",
-          "locale": "en-us",
-          "source_ids": [
-            "ed3b3a5ed5608500546ea7c225361fb1e83ebdfade57bdb5855f506f38682df1"
-          ],
-          "source_url": "https://oceanexplorer.noaa.gov/news/blue-technology-education-workshop/"
         },
         {
           "audio": "audio/6234ea8e-ace4-51df-b65a-e359671ac86b.mp3",
@@ -10529,30 +8549,6 @@
           "source_url": "https://www.sciencedirect.com/science/article/pii/S092523121931642X"
         },
         {
-          "audio": "audio/79c2296a-5259-f38f-a0e6-86a2c3bfc229.mp3",
-          "audio_bytes": 2570492,
-          "audio_sha256": "79c2296a5259f38fa0e686a2c3bfc22951dab8c96e4af06f8a64d151cbdf19d9",
-          "event_id": "the-manipulation-lab-when-a-soft-swimming-robot-carried-a-load-2015-12-03",
-          "guid": "79c2296a-5259-f38f-a0e6-86a2c3bfc229",
-          "locale": "en-us",
-          "source_ids": [
-            "c753e09c0d393e1f773fcdcdc1d757fc20e08886a7fb7e9472a0e58f0beae9bc"
-          ],
-          "source_url": "https://www.nature.com/articles/srep17414.pdf"
-        },
-        {
-          "audio": "audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3",
-          "audio_bytes": 2439043,
-          "audio_sha256": "7afe30350cc43657b289ca01535f0df225b9b79f9e6f2e1963c7e2abae4aee0d",
-          "event_id": "the-manipulation-lab-when-two-robot-arms-had-to-fit-2025-12-03",
-          "guid": "7afe3035-0cc4-3657-b289-ca01535f0df2",
-          "locale": "en-us",
-          "source_ids": [
-            "4bc38ac8ab8da854715313108efb43112c41a2fb049e9f6b5bc15eb9e71276ca"
-          ],
-          "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf"
-        },
-        {
           "audio": "audio/df5269e2-4c25-a481-a17f-07e4bec84d96.mp3",
           "audio_bytes": 2675608,
           "audio_sha256": "df5269e24c25a481a17f07e4bec84d962967dcac1159da5c7b0d7315e82fa7d4",
@@ -10797,18 +8793,6 @@
             "8b850e3604e9df35c144e1bfea2495e5071c2cadd732ad40a0eadd54e8676565"
           ],
           "source_url": "https://www.mdpi.com/1424-8220/23/24/9634"
-        },
-        {
-          "audio": "audio/bc8d7fe9-b498-5001-2f52-5cc038777970.mp3",
-          "audio_bytes": 3600134,
-          "audio_sha256": "bc8d7fe9b49850012f525cc0387779709d0185640bcf0226942974a5e77335b0",
-          "event_id": "the-robot-cell-when-abb-opened-its-robot-factory-in-shanghai-2022-12-02",
-          "guid": "bc8d7fe9-b498-5001-2f52-5cc038777970",
-          "locale": "en-us",
-          "source_ids": [
-            "e10e2412678eb3612db7a74d9e3db11ebceed073ff3d5c3b1ab3b89c4ffe1b8d"
-          ],
-          "source_url": "https://resources.news.e.abb.com/attachments/published/97670/en-US/19F16D94C15A/20221202_ABB_opens_state-of-the-art_robotics_mega_factory_in_Shanghai_EN.pdf"
         },
         {
           "audio": "audio/1f441d15-8e9e-1c0a-af9d-413112c7588a.mp3",
@@ -11349,18 +9333,6 @@
           "source_url": "https://link.springer.com/article/10.1186/s12894-023-01377-5"
         },
         {
-          "audio": "audio/e8a9c696-3f63-a383-fb78-db76dd8c72da.mp3",
-          "audio_bytes": 3616852,
-          "audio_sha256": "e8a9c6963f63a383fb78db76dd8c72da01a6da491611da3ce4f0d58f91b927d7",
-          "event_id": "the-robotic-or-when-a-study-measured-posture-at-a-surgical-console-2024-12-03",
-          "guid": "e8a9c696-3f63-a383-fb78-db76dd8c72da",
-          "locale": "en-us",
-          "source_ids": [
-            "8dee95246afe3db446faeb3895b27b45cac89dc2eed0b80c11eaa3473cd75e1d"
-          ],
-          "source_url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-07721/article_deploy/sensors-24-07721.pdf"
-        },
-        {
           "audio": "audio/67c354cd-9a96-99c9-dc6b-297af93ced8e.mp3",
           "audio_bytes": 2095481,
           "audio_sha256": "67c354cd9a9699c9dc6b297af93ced8e3ba4a4ef9511e32cd5483599a6c8ccd5",
@@ -11894,18 +9866,6 @@
           "source_url": "https://www.dexory.com/insights/odw-logistics-and-raymond-storage-concepts-enhances-warehouse-performance-with-dexorys-real-time-data-and-automation"
         },
         {
-          "audio": "audio/873358db-9fd4-50b9-8966-77339830a911.mp3",
-          "audio_bytes": 2329120,
-          "audio_sha256": "cb4bceb4b375c81a7c81bd051a1bb4684b1269ded78b52aff44a2bdefd7dc20c",
-          "event_id": "warehouse-on-wheels-maersk-puma-network-2026-09-24",
-          "guid": "873358db-9fd4-50b9-8966-77339830a911",
-          "locale": "en-us",
-          "source_ids": [
-            "d5938dbb061881717d5d91c2ce2a5c72966b8fbbf63afb627501e72dd9c23f76"
-          ],
-          "source_url": "https://www.maersk.com.cn/news/articles/2026/09/24/maersk-puma-expand-partnership-us-distribution-network"
-        },
-        {
           "audio": "audio/89bd040c-7293-5f50-bc90-eac13abf01f3.mp3",
           "audio_bytes": 2359631,
           "audio_sha256": "b1ce6323cbf8a1e16e5bfc22927c6df3c2009c80503144695b2a1e30a4010d50",
@@ -12309,18 +10269,6 @@
       "feed": "shows/mit-robotics-desk/feed.xml",
       "title": "MIT Robotics Desk",
       "items": [
-        {
-          "audio": "audio/a75d9e7b-42eb-5675-bb96-c433f74ae10f.mp3",
-          "audio_bytes": 2330374,
-          "audio_sha256": "41a71c6b7f33353e20520568e7a2fba8f043ac6d9bee915eed35c67062e93036",
-          "event_id": "mit-robotics-desk-mit-first-alumni-club-connects-robotics-experience-with-stem-outreach-2026-06-02",
-          "guid": "a75d9e7b-42eb-5675-bb96-c433f74ae10f",
-          "locale": "en-us",
-          "source_ids": [
-            "9098da6ed7d6d3e3866e7c8a79dadba66db4795f2f60ed7e279d4c28c214f087"
-          ],
-          "source_url": "https://news.mit.edu/2026/ambassadors-stem-0602"
-        },
         {
           "audio": "audio/a6ef8947-a6df-5726-9a99-69926ae89d4f.mp3",
           "audio_bytes": 2314492,
