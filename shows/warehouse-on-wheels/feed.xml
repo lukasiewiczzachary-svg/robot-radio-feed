@@ -14,6 +14,7 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 
 
+
 <item>
 <title>Boston Dynamics Says Stretch Has Unloaded More Than 50 Million Boxes</title>
 <description><![CDATA[<p>Boston Dynamics says its Stretch robots have unloaded more than 50 million boxes across commercial customer sites. The December 2 announcement also puts the fleet’s current workload at about 800,000 cases a week. Both figures come from the company and describe aggregate activity, not the productivity of an individual robot.
@@ -40,6 +41,18 @@ Original source: https://bostondynamics.com/news/boston-dynamics-stretch-robots-
 <pubDate>Sun, 29 Nov 2026 14:41:02 +0000</pubDate>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/warehouse-on-wheels/689d5deb-344c-72c2-398e-0a884375b3f6-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/689d5deb-344c-72c2-398e-0a884375b3f6.mp3" length="3314668" type="audio/mpeg"/>
+</item>
+<item>
+<title>Who Runs PUMA’s Automated Warehouses Now?</title>
+<description>&lt;p&gt;Maersk has announced an expansion of its logistics relationship with PUMA, taking over operating management of three existing automated U.S. distribution centres. The development concerns the business arrangement and use of existing automation, rather than three newly constructed facilities or a new robot product.&lt;/p&gt;&lt;p&gt;The companies say they intend to obtain more value from existing infrastructure and improve the service provided to retail, wholesale and online customers. Maersk also describes plans for future multi-client services in part of the network. The announcement does not quantify realized productivity gains or deferred financial outcomes.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/maersk-puma-network-2026-09-24/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.maersk.com.cn/news/articles/2026/09/24/maersk-puma-expand-partnership-us-distribution-network&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels&quot;&gt;Warehouse on Wheels&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=pick-pack-sort&quot;&gt;Pick, Pack, Sort&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>291</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/maersk-puma-network-2026-09-24/</link>
+<guid isPermaLink="false">873358db-9fd4-50b9-8966-77339830a911</guid>
+<pubDate>Thu, 24 Sep 2026 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/warehouse-on-wheels/873358db-9fd4-50b9-8966-77339830a911-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/873358db-9fd4-50b9-8966-77339830a911.mp3" length="2329120" type="audio/mpeg"/>
 </item>
 <item>
 <title>MIT Profiles Pickle Robot’s Work on Truck Unloading</title>

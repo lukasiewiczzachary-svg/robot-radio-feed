@@ -14,6 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 
 <item>
+<title>When Two Robot Arms Had to Fit</title>
+<description>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>305</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf</link>
+<guid isPermaLink="false">7afe3035-0cc4-3657-b289-ca01535f0df2</guid>
+<pubDate>Wed, 03 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-manipulation-lab/7afe3035-0cc4-3657-b289-ca01535f0df2-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7afe3035-0cc4-3657-b289-ca01535f0df2.mp3" length="2439043" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Sensors paper used a computer model to explore a compact pair of robot arms. Jiahe Chen, Bojun Jiang, Shu Zhu and Jun Wang compared folded space, modeled reach and selected movements by the pair. The study identifies trade-offs and limits, not results from a built or deployed robot.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-07356/article_deploy/sensors-25-07356.pdf">Sensors: A Mechanical Structure Design and Simulation-Based Validation of a Novel Compact and Low-Cost 3-DOF Robotic Arm (December 3, 2025)</a></li></ul>]]></content:encoded></item>
+<item>
 <title>How a Cable Bent a Soft Robot Arm</title>
 <description>Henan Polytechnic University researchers used simulations and a controlled bending test to study how a cable changes the shape of a soft robot arm. Their December 4, 2024 paper in Actuators separates what the model predicts about the arm from what a physical test of a single section actually measured.
 
@@ -28,6 +40,8 @@ Original source: https://www.mdpi.com/2076-0825/13/12/497</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-manipulation-lab/172c2d60-7895-5db1-a99b-9a17ed5b5a33-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/172c2d60-7895-5db1-a99b-9a17ed5b5a33.mp3" length="2881244" type="audio/mpeg"/>
 </item>
+
+
 <item>
 <title>A Robot Fits an Aircraft Wall Panel by Seeing and Feeling</title>
 <description><![CDATA[<p>Paolo Franceschi, Nicola Castaman, Stefano Ghidoni and Nicola Pedrocchi tested a robot fitting a bulky aircraft sidewall panel in a confined space. The camera provided a starting estimate; feedback from contact helped the robot correct smaller misalignments during fitting.</p>
@@ -48,6 +62,18 @@ Original source: https://www.mdpi.com/2076-0825/13/12/497</description>
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-manipulation-lab/ae0fb4e7-4438-5502-8010-fd9f4ce1bee7-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ae0fb4e7-4438-5502-8010-fd9f4ce1bee7.mp3" length="2017740" type="audio/mpeg"/>
 </item>
+<item>
+<title>When a Soft Swimming Robot Carried a Load</title>
+<description>In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>321</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.nature.com/articles/srep17414.pdf</link>
+<guid isPermaLink="false">79c2296a-5259-f38f-a0e6-86a2c3bfc229</guid>
+<pubDate>Thu, 03 Dec 2015 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-manipulation-lab/79c2296a-5259-f38f-a0e6-86a2c3bfc229-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/79c2296a-5259-f38f-a0e6-86a2c3bfc229.mp3" length="2570492" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.</p><p>Original sources:</p><ul><li><a href="https://www.nature.com/articles/srep17414.pdf">Scientific Reports original (December 3, 2015): light-driven swimming, grasping and carrying in a laboratory tube</a></li></ul>]]></content:encoded></item>
 <item>
 <title>The Little Robot That Folded Itself</title>
 <description>On November 30, 2012, MIT News reported that Neil Gershenfeld, Ara Knaian, and Kenneth Cheung at MIT’s Center for Bits and Atoms had developed the milli-motein, a centimeter-scale self-folding robot chain. Electropermanent motors let its linked joints hold their position without continuous power. This episode separates what the four-link prototype tested from what remained a theoretical possibility.</description>

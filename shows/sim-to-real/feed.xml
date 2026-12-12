@@ -29,6 +29,30 @@ Original source: https://www.nature.com/articles/s41597-025-06255-3</description
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8252e0ea-619a-5c33-8bb1-ba1b4c61758a.mp3" length="3574012" type="audio/mpeg"/>
 </item>
 <item>
+<title>When a Balancing Robot Reached the Test Bench</title>
+<description>A December 3, 2025 Sensors study compared a two-wheeled robot’s modeled balance with its measured response on a test bench. Maciej Salwa and Izabela Krzysztofik reported more consistent timing, lower accumulated error after a series of changes, and a faster recovery in one controlled comparison. The findings apply to the tested lab robot, not to field use or safety certification.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>357</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/sensors/sensors-25-07353/article_deploy/sensors-25-07353.pdf</link>
+<guid isPermaLink="false">b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3</guid>
+<pubDate>Wed, 03 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3.mp3" length="2859719" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Sensors study compared a two-wheeled robot’s modeled balance with its measured response on a test bench. Maciej Salwa and Izabela Krzysztofik reported more consistent timing, lower accumulated error after a series of changes, and a faster recovery in one controlled comparison. The findings apply to the tested lab robot, not to field use or safety certification.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-07353/article_deploy/sensors-25-07353.pdf">Sensors: Influence of Control System Architecture on Mobile Robot Stability and Performance (December 3, 2025)</a></li></ul>]]></content:encoded></item>
+<item>
+<title>When a Robot Path Looked Different on the Test Bench</title>
+<description>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>334</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf</link>
+<guid isPermaLink="false">f932e8a1-cb10-ac11-dc08-64980b424273</guid>
+<pubDate>Wed, 03 Dec 2025 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/f932e8a1-cb10-ac11-dc08-64980b424273-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f932e8a1-cb10-ac11-dc08-64980b424273.mp3" length="2672474" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2025 Electronics paper compared simulated paths with optical measurements of a physical parallel robot. Sim to Real separates wave-shaped and circular tracking results, average versus maximum errors, and the different question of how well a model predicts errors. The reported improvements apply to selected movements on the lab platform, not factory performance.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-04752/article_deploy/electronics-14-04752.pdf">Electronics original (December 3, 2025): simulated paths and laboratory measurements on a parallel robot</a></li></ul>]]></content:encoded></item>
+<item>
 <title>How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning</title>
 <description><![CDATA[<p>Maintainers of ROS 2 Humble Hawksbill synchronized 580 package updates and 34 additions in December 2024.</p>
 <p>The package list includes Axis and time-of-flight camera tools, Clearpath motor messages and interfaces, and several MoveIt packages that moved from version 2.5.5 to 2.5.6. We explain how those layers connect sensing, movement and planning as teams move robots from simulation to hardware. The counts include debugging and supporting packages; they describe a maintenance release, not hundreds of new capabilities or a guarantee that every setup works.</p>
@@ -81,6 +105,8 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/f8afede9-ccb2-5ad8-b8cf-383dc770e901-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8afede9-ccb2-5ad8-b8cf-383dc770e901.mp3" length="2846972" type="audio/mpeg"/>
 </item>
+
+
 <item>
 <title>When a Road Image Looked Real</title>
 <description>Balaji Ganesh Rajagopal and colleagues tested whether a labeled street map could become a realistic-looking image without losing the road’s structure. Sim to Real compares those experiments with the original CycleGAN paper and separate work on synthetic training, and explains why plausible images, correct road labels, and successful driving are three different claims.</description>

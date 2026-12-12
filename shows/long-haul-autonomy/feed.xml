@@ -25,6 +25,34 @@
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/long-haul-autonomy/7920ca3b-74f9-11a8-6491-89e1377c4ebf-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7920ca3b-74f9-11a8-6491-89e1377c4ebf.mp3" length="2514694" type="audio/mpeg"/>
 <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>Kodiak AI’s December 1, 2026 voluntary safety report explains how the company evaluates its plans for driverless highway trucking. This episode distinguishes its internal readiness measure and earlier industrial service from an actual highway launch or an independent safety finding.</p><p>Original sources:</p><ul><li><a href="https://kodiak.ai/news/2026-safety-self-assessment">Kodiak AI · Publication announcement · December 1, 2026</a></li><li><a href="https://kodiak.cdn.prismic.io/kodiak/z6KD6aYdBeM9BMGD_Kodiak-Safety-Report-December-2026.pdf">Kodiak AI · 2026 Voluntary Safety Self-Assessment (full report, PDF)</a></li></ul><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/long-haul-autonomy/en/when-kodiak-published-its-trucking-safety-report-2026-12-01/">Read the Robot Radio article</a></p><p>Related on Robot Radio:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=long-haul-autonomy">Long Haul Autonomy</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/long-haul-autonomy/en/lotte-global-logistics-and-mars-auto-announce-freight-initiative-2026-12-09/">Lotte Global Logistics and Mars Auto Announce a Freight Initiative</a></li></ul>]]></content:encoded></item>
+
+<item>
+<title>Where the Expressway Ends</title>
+<description>Japanese trucking developer T2 said on October 21, 2026 that it had tested automatic departure at TransGate Ayase and automatic arrival at TransGate Nishinomiya-Kita. These were separate assisted-driving demonstrations, not one continuous driverless run.
+
+A truck can travel hundreds of kilometers on an expressway, yet the trip still begins before it gets to the tollgate and ends after it leaves one. Those connections are the point of a trial announced today by T2, a developer of automated trucks. Japan is the setting for both demonstrations. It reports getting a truck out of one switching site and onto an expressway, and getting a truck off an expressway and into another site. The two movements happened in separate trials. Both were at level two, with a driver monitoring. This is not an announcement of a driverless trip between the two sites.
+
+What is a switching site for? The company sets out a plan in which the handoff between driving with a person and driving without one does not take place on the expressway itself. It takes place at a facility near an interchange. The driver would be able to get out at one of these sites and a driver could get in at the other end. The company calls the facilities switching sites because that change is their job. The sites sit outside the expressway. A truck leaving one must still use a local road, pass a tollgate and join the main road. The reverse connection is needed at the other end.
+
+The most recent experiment reports both kinds of connection. In the departure demonstration, the truck started at the switching site near the interchange, drove along the local approach, passed the tollgate and joined the expressway. In the arrival demonstration, the truck left an expressway through a different tollgate and finished at another switching site after driving along a local road. One exercise starts at a facility and ends on the main road. The other starts on the main road and ends at a facility. They establish different pieces of the proposal. The release reports the pieces separately, not a single completed journey without supervision.
+
+The approach road changes what the designers must account for. The company points to two examples. A long truck has to fit through the site entrance. And a truck on a local road may encounter a person walking or riding a bicycle. It cannot treat the access road as just another stretch of the expressway. For the site entrance, the release describes preparing a trajectory in advance with the turning behavior of a long truck in mind. The rear of the truck does not follow exactly the same path as the front. A route that lines up the front still has to allow for the rest of the vehicle.
+
+On the local roads, the developers describe using sensors already carried on the truck to recognize objects in front. The release describes the ability to follow or stop after detecting something ahead and explains why maintaining distance matters for people walking or cycling. That is a description of the intended response and the evidence offered for developing it. It is not a claim that the trials covered every encounter possible on a public road. The driver remained responsible for monitoring in these trials.
+
+The departure demonstration also has a second piece that does not look like truck driving at all. A worker can issue a departure instruction through a web application on a phone. The announcement says that the company demonstrated the instruction and used the exercise to check the worker's steps leading up to dispatch. That does not mean a worker drove the truck remotely. The phone is the means of sending an instruction to depart. In the planned driverless operation, it is how the worker at the site would tell a truck to start out after the driver had left it.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/long-haul-autonomy/en/t2-off-the-expressway-2026-10-21/
+Original source: https://t2.auto/news/2026/1021.pdf</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>350</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://t2.auto/news/2026/1021.pdf</link>
+<guid isPermaLink="false">c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383</guid>
+<pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/long-haul-autonomy/c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8fe37f5-bfc3-c4e3-ef4a-2fd55b4d5383.mp3" length="2800369" type="audio/mpeg"/>
+</item>
 <item>
 <title>A self-driving truck takes on a real freight load in a supervised pilot</title>
 <description>On March 9, 2018, Waymo announced that a pilot in Atlanta would begin the following week, carrying freight bound for Google data centers. The truck program drew on work with self-driving passenger cars, but Waymo highlighted that a loaded truck and trailer behave differently when braking or turning and have different blind spots.

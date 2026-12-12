@@ -13,6 +13,8 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/cover.jpg?v=10e446f37dda"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/cover.jpg?v=10e446f37dda</url><title>Care at Home</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=care-at-home</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 
+
+
 <item>
 <title>A Wheelchair Route to the Gate</title>
 <description>Zurich Airport announced a three-year trial of four self-driving wheelchairs on November 16, 2026. Initially the chairs are to connect the airside waiting area for passengers with reduced mobility with the gates in Dock A. Passengers can still choose personal assistance.
@@ -41,6 +43,18 @@ Original source: https://newsroom.flughafen-zuerich.ch/en/zurich-airport-ltd-tes
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5a331356-dacf-1e5d-3ccb-e4ef4105e9c7.mp3" length="2709672" type="audio/mpeg"/>
 </item>
 <item>
+<title>Eskaton and UC Davis Begin Companion Robot Study in Memory Care</title>
+<description>&lt;p&gt;Eskaton and UC Davis announced a companion robot pilot alongside a longer-term observational nursing study. The project concerns Abi, a social companion robot developed by Andromeda Robotics, and the ways people experience companion technology in care.&lt;/p&gt;&lt;p&gt;The announcements describe the start of research, not proof of therapeutic effectiveness, clinical outcomes, or a replacement for care professionals.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/eskaton-and-uc-davis-begin-companion-robot-study-in-memory-care-2026-05-28/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://discover.eskaton.org/blog/eskaton-introduces-companion-robot-pilot-at-eskaton-village-carmichael-in-partnership-with-uc-davis-school-of-nursing/&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=care-at-home&quot;&gt;Care at Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-human-shift&quot;&gt;The Human Shift&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/eskaton-and-uc-davis-begin-companion-robot-study-in-memory-care-2026-05-28/</link>
+<guid isPermaLink="false">34c15d94-2d52-5a65-85f5-6a16665968ab</guid>
+<pubDate>Thu, 28 May 2026 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/care-at-home/34c15d94-2d52-5a65-85f5-6a16665968ab-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/34c15d94-2d52-5a65-85f5-6a16665968ab.mp3" length="2141456" type="audio/mpeg"/>
+</item>
+<item>
 <title>Strutt Opens Early Access for Its Sensor-Assisted Mobility Device</title>
 <description><![CDATA[<p>Strutt opened early access for the ev¹ on December 5, 2025. The Singapore robotics company described benefits for early supporters and planned obstacle detection and navigation demonstrations at the January Consumer Electronics Show.</p>
 <p>Care at Home examines where a sensor-assisted device can help a person travel independently and what it cannot infer about their intended route. A design award and an early access announcement do not establish deliveries, performance across homes, safety certification, or clinical benefit.</p>
@@ -60,6 +74,18 @@ Original source: https://newsroom.flughafen-zuerich.ch/en/zurich-airport-ltd-tes
 <itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/care-at-home/d9ade3bd-9aa4-5fb4-b75a-81cb7c840210-cover.jpg"/>
 <enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d9ade3bd-9aa4-5fb4-b75a-81cb7c840210.mp3" length="2016487" type="audio/mpeg"/>
 </item>
+<item>
+<title>When a Tabletop Robot Checked Its Own Movements</title>
+<description>A December 3, 2020 Robotics paper by Jawad Yamine and colleagues described PLANarm2, a tabletop prototype intended for possible home upper-limb rehabilitation. Care at Home separates the prototype’s engineering responses from a position comparison with external motion capture cameras. The paper reports no home trial or patient outcomes.</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>326</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf</link>
+<guid isPermaLink="false">f86b3166-fd73-e2e9-4443-b85969637ff3</guid>
+<pubDate>Thu, 03 Dec 2020 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/care-at-home/f86b3166-fd73-e2e9-4443-b85969637ff3-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f86b3166-fd73-e2e9-4443-b85969637ff3.mp3" length="2605600" type="audio/mpeg"/>
+<content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[<p>A December 3, 2020 Robotics paper by Jawad Yamine and colleagues described PLANarm2, a tabletop prototype intended for possible home upper-limb rehabilitation. Care at Home separates the prototype’s engineering responses from a position comparison with external motion capture cameras. The paper reports no home trial or patient outcomes.</p><p>Original sources:</p><ul><li><a href="https://mdpi-res.com/d_attachment/robotics/robotics-09-00104/article_deploy/robotics-09-00104.pdf">Robotics original (December 3, 2020): engineering tests and external motion capture of a tabletop prototype</a></li></ul>]]></content:encoded></item>
 <item>
 <title>A Refreshable Braille Display Uses a Rotating Pin Drum</title>
 <description>&lt;p&gt;US Patent 3510967, issued May 12, 1970, names William H. King, Keith L. Wallace and Robert A. Bruce of Marion, Iowa as inventors of an apparatus for reading Braille. The proposed device translates stored patterns into a reusable tactile surface using a rotating pin drum. It addresses access to recorded information by presenting raised dots rather than a conventional printed page. The patent describes an assistive concept, not a clinical evaluation, an accessibility guarantee or evidence of commercial release.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/when-a-drum-makes-dots-1970-05-12/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/8e/42/a4/bdae12e84b1839/US3510967.pdf&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=care-at-home&quot;&gt;Care at Home&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/care-at-home/en/a-wheelchair-route-to-the-gate-2026-11-16/&quot;&gt;A Wheelchair Route to the Gate&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>

@@ -12,6 +12,26 @@
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/cover.jpg</url><title>Hospital Rounds</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=hospital-rounds</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
+
+<item>
+<title>Moxi 2.0 and the hospital delivery run</title>
+<description>A delivery robot in a hospital has to share hallways with people who are already doing time-sensitive work. On August 17, 2026, Diligent Robotics said it had started rolling out the second generation of its Moxi hospital delivery robot. The company identified three health systems among its rollout sites.
+
+The changes include new cameras and sensors, faster onboard processing, and redesigned storage drawers. Diligent says it can use experience from its installed fleet to improve later versions of the navigation software. That is different from having a hospital robot learn new behavior in the middle of a delivery. The company says the system that controls movement runs on the robot itself.
+
+The announcement describes a rollout, not a controlled comparison of hospitals or shifts. A useful test for a hospital would be whether deliveries arrive when staff need them, how often someone has to step in, and how easily people can work around a robot in a busy hallway.
+
+Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/hospital-rounds/en/moxi-2-delivery-rollout-2026-08-17/
+Original source: https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>256</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20</link>
+<guid isPermaLink="false">4a585cb2-add7-bd90-3ead-ba552075e129</guid>
+<pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/hospital-rounds/4a585cb2-add7-bd90-3ead-ba552075e129-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4a585cb2-add7-bd90-3ead-ba552075e129.mp3" length="2048669" type="audio/mpeg"/>
+</item>
 <item>
 <title>Four nurses study how robots fit into hospital rounds</title>
 <description>ChristianaCare announced on May 12, 2025 that four clinical nurses had completed its robotics and innovation research fellowship. The first graduation had been held April 30. Over eight months the participants received research training and worked on projects within a broader study of collaborative robots and nursing practice.
