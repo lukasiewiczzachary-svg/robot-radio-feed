@@ -845,28 +845,56 @@
         "links": {
           "spotify": "https://open.spotify.com/show/2yAh4Li9urGjjqLdiexJfh"
         },
-        "episodes": {}
+        "episodes": {
+          "b810d1bc-a2f1-526b-b116-3dcf398bf8db": {
+            "title": "Guiando um carro por apenas um pneu",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/42bv1sgUqKyKtxm2X8d1TB"
+            }
+          }
+        }
       },
       "de-de": {
         "title": "Die Roboterzelle",
         "links": {
           "spotify": "https://open.spotify.com/show/45k5dMwjcxWdvZ1GmOxw5C"
         },
-        "episodes": {}
+        "episodes": {
+          "b52c7e9f-eff2-511a-90ac-6e946fd2914d": {
+            "title": "Ein Auto an einem einzigen Reifen führen",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2b0RvY8CWgBPbDd798hCpA"
+            }
+          }
+        }
       },
       "it-it": {
         "title": "La cella robotica",
         "links": {
           "spotify": "https://open.spotify.com/show/5FaSNkQMRuMuexvDvNCLvf"
         },
-        "episodes": {}
+        "episodes": {
+          "55ebc249-85a1-52d8-b911-20d2b90c2fcd": {
+            "title": "Guidare un’auto con un solo pneumatico",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1BSs8cepqhZVm89XAGnot6"
+            }
+          }
+        }
       },
       "fr-ca": {
         "title": "La cellule robotisée",
         "links": {
           "spotify": "https://open.spotify.com/show/5RBH4dx9WDJOcMtpyihzvt"
         },
-        "episodes": {}
+        "episodes": {
+          "4ed4888d-99ca-5520-8d41-59d1daeafd75": {
+            "title": "Guider une voiture par un seul pneu",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1PKRC4476CQ49kzEkhs8U9"
+            }
+          }
+        }
       }
     },
     "wearable-assistance": {
