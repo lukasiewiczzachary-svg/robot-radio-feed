@@ -651,6 +651,12 @@
             "links": {
               "spotify": "https://open.spotify.com/episode/3ceBzIV09TpxqmyjzklHC3"
             }
+          },
+          "98789156-86cb-61e4-084a-87e1c5d37262": {
+            "title": "Taking the test driver out of the driving seat",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6jYKjEigZxnRJMkgSNtHLF"
+            }
           }
         }
       }
@@ -886,7 +892,62 @@
           "apple": "https://podcasts.apple.com/us/podcast/sim-to-real/id6846185799",
           "spotify": "https://open.spotify.com/show/5KZZVsNfZxKlY9MD9UOUIE"
         },
-        "episodes": {}
+        "episodes": {
+          "8252e0ea-619a-5c33-8bb1-ba1b4c61758a": {
+            "title": "When Simulated Fog Looked Too Easy",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5hxi8LWbCMfUojnlnMIOex"
+            }
+          },
+          "b0fa87ca-ec4d-00f5-28af-873b4ebdc8d3": {
+            "title": "When a Balancing Robot Reached the Test Bench",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5DCcCytDORQz4S5uqs1qUL"
+            }
+          },
+          "f932e8a1-cb10-ac11-dc08-64980b424273": {
+            "title": "When a Robot Path Looked Different on the Test Bench",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4NdHdxWoBjAKKn8vk4wHzG"
+            }
+          },
+          "ebe25c9c-a352-5e61-bc8d-d0e64de99c30": {
+            "title": "How One ROS 2 Update Bundled Cameras, Drivers and Motion Planning",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5CfjkCiDBX2tVP7ofDnaD6"
+            }
+          },
+          "1fa9ed4a-c6cb-5950-82d6-24cd27d0842f": {
+            "title": "Elastic Ankles Help a Two-Legged Robot Shift Its Weight",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3yNiUswu6xKe90Uf9J0nwI"
+            }
+          },
+          "f8afede9-ccb2-5ad8-b8cf-383dc770e901": {
+            "title": "When ABB Made Robot Motion Easier to Replay",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/56WdcEEtsKeQndJ3beT8uu"
+            }
+          },
+          "5d82c854-4389-50da-09f7-984b8709b1c6": {
+            "title": "When a Road Image Looked Real",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3nKw3hxDvEWrWxYnP8xh7B"
+            }
+          },
+          "32b617b0-6bbd-ecc8-2ee6-ae4344147fc5": {
+            "title": "Grasp Stability From Touch",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6kkDOMNE60JogZTHWNcdqL"
+            }
+          },
+          "e618616a-9fa7-96de-c5da-5078e6e7d9c1": {
+            "title": "Why a robot practices in a copy of the room it will work in",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2TMW7pkv22zwUju16ha5M6"
+            }
+          }
+        }
       }
     },
     "secure-by-design": {
@@ -944,7 +1005,44 @@
           "apple": "https://podcasts.apple.com/us/podcast/robot-grippers/id6846185846",
           "spotify": "https://open.spotify.com/show/63KtKvQtgN9nPOOgDGeMuv"
         },
-        "episodes": {}
+        "episodes": {
+          "521de867-de3a-5d51-b3e6-13f4ac55e269": {
+            "title": "A 1979 Patent Tackles the Problem of Aligning Shirt Cuffs",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1KOeCZj5yfJQTeabJNI933"
+            }
+          },
+          "c2d8db59-0e91-13df-a634-c00b7862bf09": {
+            "title": "Where the Pull Reaches the Grip",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3M0BnlAniuYrE8lCTleGei"
+            }
+          },
+          "c61def82-9540-5814-4476-e7a37c2aa8c8": {
+            "title": "Why a Heavier Arm Changes What It Can Hold",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2WZP9cghWClg4njqBmvYS4"
+            }
+          },
+          "e6858b8b-af2b-95d6-59f7-0f979d3beab5": {
+            "title": "What a Tendon Does in a Robot Hand",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0yBVIXOUdcJxeYjGPn7eM3"
+            }
+          },
+          "ccb88541-ae94-a52f-7e51-1b9d295b136e": {
+            "title": "A patent describes predicting where a robot finger will meet an object",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4ajA1IRSNT7wezEFmDPghw"
+            }
+          },
+          "3ec73c06-51a3-0141-c255-ecac265c251c": {
+            "title": "A mechanical hand that changes its grip when it touches an object",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1HH61UjphinpLPlHpgl7ng"
+            }
+          }
+        }
       }
     },
     "orbital-traffic": {
@@ -964,7 +1062,74 @@
           "apple": "https://podcasts.apple.com/us/podcast/permission-to-operate/id6846185843",
           "spotify": "https://open.spotify.com/show/4DdHSZ5ifVdjN9x4ZRLSIb"
         },
-        "episodes": {}
+        "episodes": {
+          "0151185c-c0bb-5825-b51d-8821f44757da": {
+            "title": "Norbert Health Reports FDA Clearance for Its Sensing Device, Not Its Robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7hoKTRJcRL2zBPmz8Is2kk"
+            }
+          },
+          "0bc90cb6-fb7a-5dc3-8016-67398afcb3de": {
+            "title": "Embraer Announces Brazilian Certification for Automatic Takeoff",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1snPC9i2yMuJ4ijcTsWU1t"
+            }
+          },
+          "0157ceca-0506-52cb-bb41-13c88f97bd27": {
+            "title": "Singapore Publishes Its First Autonomous Vehicle Safety and Deployment Report",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0nEuSPLZI4vXn50o9cJl9b"
+            }
+          },
+          "56514a15-c665-03c1-8719-6dee9b15cea6": {
+            "title": "Where North Carolina Places Delivery Devices",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7eSrtbfhzMMHeFSwqMQz6z"
+            }
+          },
+          "225cf733-4eab-2683-6ab9-f8f30803f3c2": {
+            "title": "What a Freeway Restriction Can Do",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2uyz8xpjkd1PT3JfsqapHN"
+            }
+          },
+          "beaa1ac9-29b3-9e41-9184-621dd4139116": {
+            "title": "A City Road Trial Starts With One Car",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6f37SDCoik18BmVmApjeXM"
+            }
+          },
+          "a23b373a-5b6d-bdba-8c92-95b4570d10b7": {
+            "title": "Ohio Introduces a Bill to Authorize Autonomous Vehicles on Public Roads",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3acOFrmcxDxWmlEXV48VgX"
+            }
+          },
+          "fdcd3f58-98a8-ba39-98fc-3f484b28b2e9": {
+            "title": "California separates road testing from wider autonomous vehicle operation",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1gZJJmfqAiXO48r6ad5y4p"
+            }
+          },
+          "5ea5bd2c-b57f-204d-311d-29c51ab58e87": {
+            "title": "A regulator gives a drone delivery company an air carrier certificate",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6kWGhfcNEov9j0lnFm52R2"
+            }
+          },
+          "4300d028-53ea-5a8a-b98a-ec27d9613503": {
+            "title": "European Commission Receives Industrial AI Recommendations That Include Robotics",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3lGTtJW5mXtvKJ3AnmN5Su"
+            }
+          },
+          "0559f795-9810-5cf1-a2fb-e59228e79f2b": {
+            "title": "Canyon County Responds to Community Concerns About Drone Delivery",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6fF58xJK2IeodNECv2h1yT"
+            }
+          }
+        }
       }
     },
     "the-robot-cell": {
