@@ -529,7 +529,8 @@
       "en-us": {
         "title": "The Manipulation Lab",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/the-manipulation-lab/id6846185901"
+          "apple": "https://podcasts.apple.com/us/podcast/the-manipulation-lab/id6846185901",
+          "spotify": "https://open.spotify.com/show/5d6eT0nqBwSQ4tWCzO96NV"
         },
         "episodes": {}
       }
@@ -538,7 +539,8 @@
       "en-us": {
         "title": "Robot Reinforcement Learning",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robot-reinforcement-learning/id6846187359"
+          "apple": "https://podcasts.apple.com/us/podcast/robot-reinforcement-learning/id6846187359",
+          "spotify": "https://open.spotify.com/show/6uA0VGhqIpbf4dirc2OMS5"
         },
         "episodes": {}
       }
@@ -566,7 +568,8 @@
       "en-us": {
         "title": "Robots at Home",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robots-at-home/id6846187212"
+          "apple": "https://podcasts.apple.com/us/podcast/robots-at-home/id6846187212",
+          "spotify": "https://open.spotify.com/show/7j05iTqMpVL4F9hsUuTkor"
         },
         "episodes": {}
       }
@@ -736,7 +739,8 @@
       "en-us": {
         "title": "The Robotic OR",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/the-robotic-or/id6846186820"
+          "apple": "https://podcasts.apple.com/us/podcast/the-robotic-or/id6846186820",
+          "spotify": "https://open.spotify.com/show/6zaTtCgvnWz2rp3wdHJj2R"
         },
         "episodes": {}
       }
@@ -830,7 +834,8 @@
       "en-us": {
         "title": "Robot Training Data",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robot-training-data/id6846187116"
+          "apple": "https://podcasts.apple.com/us/podcast/robot-training-data/id6846187116",
+          "spotify": "https://open.spotify.com/show/5lcZ9pEzr39KQINpDLGS5S"
         },
         "episodes": {}
       }
@@ -859,7 +864,8 @@
       "en-us": {
         "title": "Robot Foundation Models",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robot-foundation-models/id6846186823"
+          "apple": "https://podcasts.apple.com/us/podcast/robot-foundation-models/id6846186823",
+          "spotify": "https://open.spotify.com/show/4X5BLdjrxm75TlwYSueFbg"
         },
         "episodes": {}
       }
@@ -943,7 +949,8 @@
       "en-us": {
         "title": "The Automated Pharmacy",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/the-automated-pharmacy/id6846187232"
+          "apple": "https://podcasts.apple.com/us/podcast/the-automated-pharmacy/id6846187232",
+          "spotify": "https://open.spotify.com/show/4UjYtKqlA2uPpO40kxsaUU"
         },
         "episodes": {}
       }
@@ -999,6 +1006,15 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/the-automated-jobsite/id6846186821",
           "spotify": "https://open.spotify.com/show/6dmL2BRpgpsamFp4w3M7Dh"
+        },
+        "episodes": {}
+      }
+    },
+    "the-autonomous-lab": {
+      "en-us": {
+        "title": "The Autonomous Lab",
+        "links": {
+          "spotify": "https://open.spotify.com/show/4g57b1gcJpfvu7SStnGL2F"
         },
         "episodes": {}
       }
