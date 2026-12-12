@@ -665,7 +665,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/hospital-rounds/id6846186923",
           "spotify": "https://open.spotify.com/show/2WQlwd376pTQwBjjOeGkwZ"
         },
-        "episodes": {}
+        "episodes": {
+          "4f67e7e1-3ffc-5cfe-a7fd-dbfdffb62d5f": {
+            "title": "Singapore’s NUHS Tests a Robot Helper for Hospital Wards",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1EBG8dL1BLKdAWyIiHbXGU"
+            }
+          }
+        }
       },
       "es": {
         "title": "Rondas del hospital",
@@ -741,7 +748,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/shared-skies/id6846187370",
           "spotify": "https://open.spotify.com/show/2MZzBvtJB9Y0fkZJC5OXH9"
         },
-        "episodes": {}
+        "episodes": {
+          "9ddd3f53-f12d-59b9-8ae7-9dfb40498856": {
+            "title": "Tulsa Announces FAA Acceptance of a Shared Drone Airspace System",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7h3XYYJpaV1vh70v4D7Wgm"
+            }
+          }
+        }
       }
     },
     "sim-to-real": {
