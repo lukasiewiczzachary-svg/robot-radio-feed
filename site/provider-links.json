@@ -24,6 +24,13 @@
             }
           }
         }
+      },
+      "es": {
+        "title": "Robots que aprenden por imitación",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5hupO7ddzcGDvTN6fcoZnA"
+        },
+        "episodes": {}
       }
     },
     "synthetic-worlds": {
@@ -187,7 +194,8 @@
       "es": {
         "title": "Taller orbital",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/taller-orbital/id6846187246"
+          "apple": "https://podcasts.apple.com/us/podcast/taller-orbital/id6846187246",
+          "spotify": "https://open.spotify.com/show/5SxtZNm92GFGs02szh2iDC"
         },
         "episodes": {}
       }
@@ -658,13 +666,21 @@
           "spotify": "https://open.spotify.com/show/2WQlwd376pTQwBjjOeGkwZ"
         },
         "episodes": {}
+      },
+      "es": {
+        "title": "Rondas del hospital",
+        "links": {
+          "spotify": "https://open.spotify.com/show/64hoFmKoLKv0HA4K0M4vcj"
+        },
+        "episodes": {}
       }
     },
     "robotics-m-a": {
       "en-us": {
         "title": "Robotics M&A",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robotics-m-a/id6846187151"
+          "apple": "https://podcasts.apple.com/us/podcast/robotics-m-a/id6846187151",
+          "spotify": "https://open.spotify.com/show/5tevV8UUJJA5NVU8wN6Nhu"
         },
         "episodes": {}
       }
@@ -684,6 +700,13 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/inspection-rounds/id6846186780",
           "spotify": "https://open.spotify.com/show/3xnDy30GkPJM0wns0UNZif"
+        },
+        "episodes": {}
+      },
+      "es": {
+        "title": "Rondas de inspección",
+        "links": {
+          "spotify": "https://open.spotify.com/show/0hOhO9ZD28KyOlVEHGenjb"
         },
         "episodes": {}
       }
@@ -855,6 +878,13 @@
           "spotify": "https://open.spotify.com/show/65Ar8IKd4U6yNjrZWFz8hg"
         },
         "episodes": {}
+      },
+      "es": {
+        "title": "Robótica agrícola",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5ayupOiYHVA4AoQRZUH05z"
+        },
+        "episodes": {}
       }
     },
     "fleet-control": {
@@ -865,6 +895,13 @@
           "spotify": "https://open.spotify.com/show/4xxHCGLGxyDauI7LgXBDLa"
         },
         "episodes": {}
+      },
+      "es": {
+        "title": "Control de flotas",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5wqMzY7XMCDgkkXpf45PFC"
+        },
+        "episodes": {}
       }
     },
     "robot-foundation-models": {
@@ -873,6 +910,13 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/robot-foundation-models/id6846186823",
           "spotify": "https://open.spotify.com/show/4X5BLdjrxm75TlwYSueFbg"
+        },
+        "episodes": {}
+      },
+      "es": {
+        "title": "Modelos base para robots",
+        "links": {
+          "spotify": "https://open.spotify.com/show/4yOalDZjuA4wEvHmgUi8fs"
         },
         "episodes": {}
       }
@@ -932,6 +976,13 @@
           "spotify": "https://open.spotify.com/show/7MuMjnSRZJlEm9rkQwgfQk"
         },
         "episodes": {}
+      },
+      "es": {
+        "title": "Manipulación móvil",
+        "links": {
+          "spotify": "https://open.spotify.com/show/0JueFXBhrd2bsQURT56cAI"
+        },
+        "episodes": {}
       }
     },
     "humanoid-dispatch": {
@@ -950,6 +1001,13 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/care-at-home/id6846185712",
           "spotify": "https://open.spotify.com/show/2ad7kSKAGtuvD0EalwyjWf"
+        },
+        "episodes": {}
+      },
+      "es": {
+        "title": "Cuidados en casa",
+        "links": {
+          "spotify": "https://open.spotify.com/show/0wAbKvxNcUwRzb36x3wQyo"
         },
         "episodes": {}
       }
@@ -1010,6 +1068,13 @@
           "apple": "https://podcasts.apple.com/us/podcast/machine-senses/id6846185775"
         },
         "episodes": {}
+      },
+      "es": {
+        "title": "Los sentidos de las máquinas",
+        "links": {
+          "spotify": "https://open.spotify.com/show/3htbBYnkf2s0PbQoWoZtSA"
+        },
+        "episodes": {}
       }
     },
     "the-automated-jobsite": {
@@ -1018,6 +1083,13 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/the-automated-jobsite/id6846186821",
           "spotify": "https://open.spotify.com/show/6dmL2BRpgpsamFp4w3M7Dh"
+        },
+        "episodes": {}
+      },
+      "es": {
+        "title": "La obra automatizada",
+        "links": {
+          "spotify": "https://open.spotify.com/show/5edPGtbO3FMqgd7mFgZZQE"
         },
         "episodes": {}
       }
