@@ -22,6 +22,30 @@
             "links": {
               "spotify": "https://open.spotify.com/episode/1ykzjnPbkIYEvW6FxHkOd7"
             }
+          },
+          "292f1b28-867e-8e3d-9b99-5214adb0f5ef": {
+            "title": "How Remote Demonstrations Became Robot Training Data",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0W2GsyUMRNmZXWm5CHsCMe"
+            }
+          },
+          "93b18f66-1d71-56db-b7b3-a2e753179326": {
+            "title": "Five Pick-and-Place Sequences, One Video Each",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6NFls6VhAR3uhoBQph4hsp"
+            }
+          },
+          "8c19bbbe-85fa-1a90-509a-d6e63ae0ad57": {
+            "title": "A robot arm learns by watching a human operator",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0m0ATFcFsdtIxGceL8zeqW"
+            }
+          },
+          "74aa44de-ff84-38d1-a3f7-a5b18e15c43b": {
+            "title": "What a few demonstrations teach a robot about picking up objects",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/60Vva3dyu0SPF91NmkOfFM"
+            }
           }
         }
       },
@@ -759,7 +783,74 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-manipulation-lab/id6846185901",
           "spotify": "https://open.spotify.com/show/5d6eT0nqBwSQ4tWCzO96NV"
         },
-        "episodes": {}
+        "episodes": {
+          "7afe3035-0cc4-3657-b289-ca01535f0df2": {
+            "title": "When Two Robot Arms Had to Fit",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2JjMOPEMYtYsQhx6nS2HtB"
+            }
+          },
+          "172c2d60-7895-5db1-a99b-9a17ed5b5a33": {
+            "title": "How a Cable Bent a Soft Robot Arm",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5cbLBJ90Ar3q9omrrUQiKB"
+            }
+          },
+          "ae0fb4e7-4438-5502-8010-fd9f4ce1bee7": {
+            "title": "A Robot Fits an Aircraft Wall Panel by Seeing and Feeling",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7pBkpNP1RjvrvbNNfP1NUH"
+            }
+          },
+          "79c2296a-5259-f38f-a0e6-86a2c3bfc229": {
+            "title": "When a Soft Swimming Robot Carried a Load",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3vSBqjwZlzoR3EEcubd1Ib"
+            }
+          },
+          "df5269e2-4c25-a481-a17f-07e4bec84d96": {
+            "title": "The Little Robot That Folded Itself",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1MuDHwrnndJOXXfqZUGEk1"
+            }
+          },
+          "efa23243-b788-78ff-c09e-1aa641020ea5": {
+            "title": "A research robot reads the drawing and looks for the parts",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2EwDZsTelz9eubKTUx9uVO"
+            }
+          },
+          "8751f942-243c-647f-2649-063ec8ee4bc7": {
+            "title": "A report asks how to move robot software between labs",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3AqLyGbFwAheqtX6J0SuVO"
+            }
+          },
+          "ae01a3ee-7e29-7d98-6b5e-44711c73d66a": {
+            "title": "A flexible robot arm inspired by an elephant trunk",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2ti6VMrellnqNHpCoyQUCc"
+            }
+          },
+          "af1d1e4c-441c-8e2d-6d24-06c30c170542": {
+            "title": "A mechanical gripper for removing metal castings",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1PZkeeCI9KrxKaLdKEqZbA"
+            }
+          },
+          "71e873a0-5256-90e9-7d24-0573b8730bcb": {
+            "title": "Keeping a robot tool pointed as its arm moves",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7GIyZe8dA4HK3GRmeT1WUC"
+            }
+          },
+          "52e1458a-c457-58db-314b-1d8fc1bf12d1": {
+            "title": "Teaching a computer-controlled hand to work by contact",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1qE9oEZkT3wf2aQQ8PifTO"
+            }
+          }
+        }
       }
     },
     "robot-reinforcement-learning": {
@@ -913,6 +1004,18 @@
             "title": "Singapore’s NUHS Tests a Robot Helper for Hospital Wards",
             "links": {
               "spotify": "https://open.spotify.com/episode/1EBG8dL1BLKdAWyIiHbXGU"
+            }
+          },
+          "4a585cb2-add7-bd90-3ead-ba552075e129": {
+            "title": "Moxi 2.0 and the hospital delivery run",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2nWWzh8EBt8E0s0Wc8u3Qw"
+            }
+          },
+          "3c6ee5e1-7512-df0f-0876-94042f4dece4": {
+            "title": "Four nurses study how robots fit into hospital rounds",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1KtlxUZbq4PiEZKVGv24IT"
             }
           }
         }
@@ -1083,7 +1186,50 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-robotic-or/id6846186820",
           "spotify": "https://open.spotify.com/show/6zaTtCgvnWz2rp3wdHJj2R"
         },
-        "episodes": {}
+        "episodes": {
+          "f0001b27-cd0e-5beb-8b99-0efa9043b44e": {
+            "title": "Bristol Charity Launches £600,000 Appeal for Planned Pediatric Surgical Robot Purchase",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0dRGlHt3Arqg3eQt9MV3qn"
+            }
+          },
+          "e8a9c696-3f63-a383-fb78-db76dd8c72da": {
+            "title": "Researchers Study the Ergonomics of Robotic Surgical Consoles",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1OM3Zk1nBToIt1NNRvAcWo"
+            }
+          },
+          "67c354cd-9a96-99c9-dc6b-297af93ced8e": {
+            "title": "A European conformity mark for a robotic catheter system",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1oeofEsK2h43Oun2j82lZj"
+            }
+          },
+          "506af68c-5d0e-c0fa-8262-29a994b25bf9": {
+            "title": "The FDA clears a specific robotic surgical system",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5Mez8rqtHZkvpqWDu41fCb"
+            }
+          },
+          "6e676b95-80bf-5482-a982-ab2d2577904a": {
+            "title": "A Review Asks What Surgical Robots Must Prove Beyond Precision",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5TErXkrsfdJ8SLDH3A56ne"
+            }
+          },
+          "c8b55602-ce4a-5a93-9ff1-92f62fc17a1e": {
+            "title": "Wisconsin Selects Vernon Health for a Grant That Includes Surgical Robotics",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1Srfkv1ibasBPIjycFWv5Q"
+            }
+          },
+          "589eaa52-de57-5f3b-8e34-9ae3e63dbb55": {
+            "title": "Johnson & Johnson Announces U.S. Commercial Launch of MONARCH for Urology",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0kvdu4JlUM6OkmIxK9MFwv"
+            }
+          }
+        }
       }
     },
     "texas-robotics": {
@@ -1456,7 +1602,32 @@
           "apple": "https://podcasts.apple.com/us/podcast/robot-foundation-models/id6846186823",
           "spotify": "https://open.spotify.com/show/4X5BLdjrxm75TlwYSueFbg"
         },
-        "episodes": {}
+        "episodes": {
+          "cfbc9f9a-f428-a7df-3587-eecc49cb6687": {
+            "title": "What X Square Robot’s Shenzhen Hackathon Showed",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3aayK6CRz0hTfNy0f7Yqi3"
+            }
+          },
+          "ae3455b9-059c-f805-3db8-932591ab6196": {
+            "title": "Two Models for Humanoid Robot Developers",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6V8X7jaSPWEfA4ScJ0UC3v"
+            }
+          },
+          "eda50e51-bac2-6db5-4813-95d4b35b0501": {
+            "title": "A robot map that can correct its own memory",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2YgMBX7X9poVl1xyYXjctN"
+            }
+          },
+          "0cb2760d-3e2b-0e2a-1a5b-366be7806167": {
+            "title": "A model connects camera images and words to robot actions",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3md7hK37VikWPpHwClT84B"
+            }
+          }
+        }
       },
       "es": {
         "title": "Modelos base para robots",
@@ -1500,7 +1671,26 @@
           "apple": "https://podcasts.apple.com/us/podcast/autonomous-delivery-vans/id6846185731",
           "spotify": "https://open.spotify.com/show/571ZqQu7bq3E4on1mIEXmN"
         },
-        "episodes": {}
+        "episodes": {
+          "aaa1b887-df12-57a1-b1f4-58821b4202f5": {
+            "title": "Brussels Began Testing Autonomous Delivery Vans",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/19NzWtZIflFdjLAlJdiK9J"
+            }
+          },
+          "3990acb0-daa8-fbaf-69d4-abdf39a4d1ca": {
+            "title": "An electric delivery vehicle is designed to carry goods, not people",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2FImkhyqzr0mvkIxuMJloU"
+            }
+          },
+          "c82618f5-e5bc-5d11-bcfc-b82646cadfb8": {
+            "title": "Minimal Unveils a Delivery Vehicle Built for Roads, Not Sidewalks",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0BXFn0SBZoX4uwU4R5U4TC"
+            }
+          }
+        }
       }
     },
     "autonomous-surface-vessels": {
@@ -1648,7 +1838,50 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-automated-jobsite/id6846186821",
           "spotify": "https://open.spotify.com/show/6dmL2BRpgpsamFp4w3M7Dh"
         },
-        "episodes": {}
+        "episodes": {
+          "737ab318-e77d-554c-b475-587b647d74a6": {
+            "title": "Tecnalia Plans a Robot Team for Timber Construction",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5qJ6k5xKm6kPoR3EU1Xlfo"
+            }
+          },
+          "a0d61678-95be-f912-0124-0c8df6096db8": {
+            "title": "When a Dozer Operator Could Leave the Cab",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2NSKoaCt0Lg0g4COm36hdD"
+            }
+          },
+          "a3d2e625-2620-f575-6dd4-a5cb82c52bce": {
+            "title": "When a Construction Site Changes Between Rounds",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0ERUkDMFvdzUZKySZkzzwd"
+            }
+          },
+          "0f1202fc-f825-832b-0be7-3ec4b091a766": {
+            "title": "How a Crane Reduces Swing",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2LJ3WfIegV20HoumljlE18"
+            }
+          },
+          "bcb75651-26ac-81a1-910f-c0f8767f4297": {
+            "title": "A Machine Against the Building Face",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4lZgHFjQFZgy1LZAwUA0HV"
+            }
+          },
+          "9f0fc671-5cf2-7c9e-df05-f825e8ce02b9": {
+            "title": "A metal printing team proposes a pedestrian bridge",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3ONVL5rC6zd5yzofaSnKWD"
+            }
+          },
+          "dc3a2d0b-966b-2e66-45ae-0b5fb6ed702a": {
+            "title": "A mobile robot prints the form for a dome",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5VjLQtPCyzsiHWW2ao014w"
+            }
+          }
+        }
       },
       "es": {
         "title": "La obra automatizada",
