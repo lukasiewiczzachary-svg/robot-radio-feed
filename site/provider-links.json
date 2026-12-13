@@ -1308,9 +1308,17 @@
       "en-us": {
         "title": "Cornell Robotics Desk",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/cornell-robotics-desk/id6846187082"
+          "apple": "https://podcasts.apple.com/us/podcast/cornell-robotics-desk/id6846187082",
+          "pocketcasts": "https://pocketcasts.com/podcast/cornell-robotics-desk/5c2acfe0-d945-013f-067c-02ffe0ac0703"
         },
-        "episodes": {}
+        "episodes": {
+          "bb786119-5512-5b09-ad56-0c3cd7213f15": {
+            "title": "Cornell Launches Center for Agricultural Robotics and Intelligence",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/cornell-robotics-desk/5c2acfe0-d945-013f-067c-02ffe0ac0703/cornell-launches-center-for-agricultural-robotics-and-intelligence/42c80ea6-3110-4fea-a728-681ee6db61ed"
+            }
+          }
+        }
       }
     },
     "control-barrier-functions": {
@@ -1358,9 +1366,17 @@
       "en-us": {
         "title": "MIT Robotics Desk",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/mit-robotics-desk/id6846186948"
+          "apple": "https://podcasts.apple.com/us/podcast/mit-robotics-desk/id6846186948",
+          "pocketcasts": "https://pocketcasts.com/podcast/mit-robotics-desk/69b3e1b0-d945-013f-067c-02ffe0ac0703"
         },
-        "episodes": {}
+        "episodes": {
+          "a75d9e7b-42eb-5675-bb96-c433f74ae10f": {
+            "title": "MIT FIRST Alumni Club Connects Robotics Experience With STEM Outreach",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/mit-robotics-desk/69b3e1b0-d945-013f-067c-02ffe0ac0703/mit-first-alumni-club-connects-robotics-experience-with-stem-outreach/2d383cdd-59ff-462b-bde7-e03f8a42be1b"
+            }
+          }
+        }
       }
     },
     "hexagon-robotics": {
@@ -2616,9 +2632,17 @@
       "en-us": {
         "title": "Houston Robotics",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/houston-robotics/id6846187496"
+          "apple": "https://podcasts.apple.com/us/podcast/houston-robotics/id6846187496",
+          "pocketcasts": "https://pocketcasts.com/podcast/houston-robotics/7b681b50-ced2-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "4c1f2f9f-efa7-a169-5210-7cdbac475085": {
+            "title": "Houston and the Robot Not Yet in Orbit",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/houston-robotics/7b681b50-ced2-013f-5fec-0effd344c7f3/houston-and-the-robot-not-yet-in-orbit/ba737433-1e31-40a5-8625-dc6470489ec7"
+            }
+          }
+        }
       }
     },
     "delivery-by-air": {
