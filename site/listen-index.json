@@ -1,6 +1,66 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Truman College and Coco Robotics Put Chicago Students in a Delivery-Robot Relay",
+    "description": "Truman College and Coco Robotics hosted Chicago high school students for a hands-on delivery-robot relay.",
+    "date": "2026-12-13T22:02:51.849615Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/139a98aa-b551-5433-a83b-10c7300f495d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 288,
+    "guid": "139a98aa-b551-5433-a83b-10c7300f495d"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Lab of Future Opens an Andheri Center With Hands-On Robotics Education",
+    "description": "Lab of Future says it inaugurated an education center in Andheri, with robotics among its hands-on subjects.",
+    "date": "2026-12-13T22:02:51.849615Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53fc430f-42da-5adf-a779-c64c20c3fe91.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 288,
+    "guid": "53fc430f-42da-5adf-a779-c64c20c3fe91"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "IIT Tirupati and TTD Sign a Training Agreement That Includes Robotics",
+    "description": "IIT Tirupati and Tirumala Tirupati Devasthanams signed two education agreements, one covering technical training that includes robotics.",
+    "date": "2026-12-13T22:02:51.849615Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/67e236a1-b960-5db2-b42a-55c5f4526fb7.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 304,
+    "guid": "67e236a1-b960-5db2-b42a-55c5f4526fb7"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Quad Cities students bring LEGO robots to a Moline qualifier",
+    "description": "Quad Cities student teams brought LEGO robots to a FIRST LEGO League Challenge qualifier in Moline, Illinois.",
+    "date": "2026-12-13T22:02:51.849615Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa4a026d-9bcf-503f-9561-3dbd8d25202d.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 281,
+    "guid": "aa4a026d-9bcf-503f-9561-3dbd8d25202d"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "TianGong Robot Joins IShowSpeed for a Public Demonstration",
+    "description": "IShowSpeed posted a video of a public demonstration with the TianGong humanoid robot in China.",
+    "date": "2026-12-13T22:02:51.849615Z",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec3ba174-cf9f-5e92-beb4-3f5646b2f151.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 247,
+    "guid": "ec3ba174-cf9f-5e92-beb4-3f5646b2f151"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Slip Robotics Raises $60 Million in Series C",
