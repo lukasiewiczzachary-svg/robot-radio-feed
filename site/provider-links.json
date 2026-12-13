@@ -1735,9 +1735,17 @@
       "en-us": {
         "title": "Texas Robotics Report",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/texas-robotics-report/id6846187497"
+          "apple": "https://podcasts.apple.com/us/podcast/texas-robotics-report/id6846187497",
+          "pocketcasts": "https://pocketcasts.com/podcast/texas-robotics-report/071c8480-cee4-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "d6f25b83-7f26-d176-dad5-f6021992cfa6": {
+            "title": "Two Ways to Automate a Texas Warehouse",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/texas-robotics-report/071c8480-cee4-013f-5fec-0effd344c7f3/two-ways-to-automate-a-texas-warehouse/587d2ca9-d636-40d6-b56d-35eb777a2502"
+            }
+          }
+        }
       }
     },
     "tu-wien-robotics": {
