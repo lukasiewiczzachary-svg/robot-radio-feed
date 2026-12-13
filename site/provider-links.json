@@ -1425,9 +1425,17 @@
       "en-us": {
         "title": "Hexagon Robotics Report",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/hexagon-robotics-report/id6846187135"
+          "apple": "https://podcasts.apple.com/us/podcast/hexagon-robotics-report/id6846187135",
+          "pocketcasts": "https://pocketcasts.com/podcast/hexagon-robotics-report/0a01ae30-cee4-013f-067c-02ffe0ac0703"
         },
-        "episodes": {}
+        "episodes": {
+          "e12e43c0-9107-57d8-4162-d658938581b7": {
+            "title": "How AEON Moves Sensor Data",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/hexagon-robotics-report/0a01ae30-cee4-013f-067c-02ffe0ac0703/how-aeon-moves-sensor-data/9f8f9c91-547c-4699-8cf5-eae384122d02"
+            }
+          }
+        }
       }
     },
     "hospital-rounds": {
@@ -1810,9 +1818,17 @@
       "en-us": {
         "title": "TU Wien Robotics Report",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/tu-wien-robotics-report/id6846187411"
+          "apple": "https://podcasts.apple.com/us/podcast/tu-wien-robotics-report/id6846187411",
+          "pocketcasts": "https://pocketcasts.com/podcast/tu-wien-robotics-report/8388a390-ceeb-013f-8429-0afff6cc8737"
         },
-        "episodes": {}
+        "episodes": {
+          "61869d70-84ff-3333-0f66-df0e6804dcae": {
+            "title": "Why TU Wien Wants a Robot to Measure Materials",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/tu-wien-robotics-report/8388a390-ceeb-013f-8429-0afff6cc8737/why-tu-wien-wants-a-robot-to-measure-materials/946d1082-1d9a-46d0-a4c6-1c254945702a"
+            }
+          }
+        }
       }
     },
     "below-the-surface": {
@@ -2354,9 +2370,17 @@
       "en-us": {
         "title": "Vienna Robotics",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/vienna-robotics/id6846187343"
+          "apple": "https://podcasts.apple.com/us/podcast/vienna-robotics/id6846187343",
+          "pocketcasts": "https://pocketcasts.com/podcast/vienna-robotics/d1ca5e10-ceda-013f-8429-0afff6cc8737"
         },
-        "episodes": {}
+        "episodes": {
+          "3f03d61e-bf4d-48d8-d243-bb34e1ec9860": {
+            "title": "What a Washbasin Taught a Vienna Robot",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/vienna-robotics/d1ca5e10-ceda-013f-8429-0afff6cc8737/what-a-washbasin-taught-a-vienna-robot/592a4544-47dc-4d78-8c96-fa8a0da63712"
+            }
+          }
+        }
       }
     },
     "food-service-robotics": {
@@ -2714,9 +2738,17 @@
       "en-us": {
         "title": "Machine Senses",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/machine-senses/id6846185775"
+          "apple": "https://podcasts.apple.com/us/podcast/machine-senses/id6846185775",
+          "pocketcasts": "https://pocketcasts.com/podcast/machine-senses/37666cb0-cd4e-013f-8429-0afff6cc8737"
         },
-        "episodes": {}
+        "episodes": {
+          "a23e5ecb-4880-5b1d-b172-9bfb4ccad67e": {
+            "title": "MicroVision and Vueron Plan Roadside Sensing Collaboration",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/machine-senses/37666cb0-cd4e-013f-8429-0afff6cc8737/microvision-and-vueron-plan-roadside-sensing-collaboration/199b2ffc-6c66-41cc-a852-b01f52244842"
+            }
+          }
+        }
       },
       "es": {
         "title": "Los sentidos de las máquinas",
