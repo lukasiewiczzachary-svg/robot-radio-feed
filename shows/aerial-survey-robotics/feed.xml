@@ -14,7 +14,7 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>lukasiewicz.zachary@gmail.com</itunes:email></itunes:owner>
 <item>
 <title>Reading a Forest Road From Above</title>
-<description>On November 30, 2023, Joon-Kyu Park and Keun-Wang Lee reported how a drone laser survey became a set of cross sections and a three-dimensional view of a South Korean forest project. Aerial Survey Robotics compares their measurements with earlier field checks in California and network mapping in Spain, where a map could be mostly right about the roads it showed and still miss many of the roads on the ground.</description>
+<description><![CDATA[<p>On November 30, 2023, Joon-Kyu Park and Keun-Wang Lee reported how a drone laser survey became a set of cross sections and a three-dimensional view of a South Korean forest project. Aerial Survey Robotics compares their measurements with earlier field checks in California and network mapping in Spain, where a map could be mostly right about the roads it showed and still miss many of the roads on the ground.</p><p>Related listening</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=aerial-survey-robotics">Aerial Survey Robotics</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/aerial-survey-robotics/en/embry-riddle-students-help-confirm-an-arizona-tornado-from-aerial-evidence-2026-12-04/">Embry-Riddle Students Help Confirm an Arizona Tornado From Aerial Evidence</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>1161</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -47,11 +47,7 @@ Original source: https://repository.library.noaa.gov/view/noaa/69031/noaa_69031_
 </item>
 <item>
 <title>An uncrewed aircraft test for atmospheric sampling</title>
-<description>On April 7, 2010, NOAA reported the first science flight in its joint Global Hawk Pacific mission with NASA. The uncrewed aircraft carried instruments for taking atmospheric chemistry and weather measurements over the Pacific. Scientists received readings on the ground while the flight was still under way.
-
-This episode is about what an aircraft adds to the measurement program. Readings arriving during the mission could inform what the researchers wanted to sample next. The account describes the first science flight in a planned series. It is evidence that the instruments gathered observations on that flight, not a full report of what the entire campaign would find about the atmosphere.
-
-Original source: https://csl.noaa.gov/news/2010/78_0407.html</description>
+<description><![CDATA[<p>On April 7, 2010, NOAA reported the first science flight in its joint Global Hawk Pacific mission with NASA. The uncrewed aircraft carried instruments for taking atmospheric chemistry and weather measurements over the Pacific. Scientists received readings on the ground while the flight was still under way.</p><p>This episode is about what an aircraft adds to the measurement program. Readings arriving during the mission could inform what the researchers wanted to sample next. The account describes the first science flight in a planned series. It is evidence that the instruments gathered observations on that flight, not a full report of what the entire campaign would find about the atmosphere.</p><p>Original source: https://csl.noaa.gov/news/2010/78_0407.html</p><p>Related listening</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=aerial-survey-robotics">Aerial Survey Robotics</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/aerial-survey-robotics/en/orca-research-drones-2024-10-12/">What Whales Do When a Research Drone Flies Over</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>269</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -63,11 +59,7 @@ Original source: https://csl.noaa.gov/news/2010/78_0407.html</description>
 </item>
 <item>
 <title>Two drones build one map beneath the trees</title>
-<description>MIT’s November 1, 2018 report describes a research system for drones mapping terrain beneath a dense tree canopy. Each vehicle used laser ranging to locate itself and plan its movements where GPS could be unreliable. It built its own three-dimensional map and identified areas it had already searched.
-
-A ground station combined observations into a common map for people to monitor. The episode follows that handoff: cooperating aircraft made it easier to see where they had been, but the prototype did not identify a missing person. The research illustrates one tool a rescue team might use, not a demonstration that drones could perform the rescue on their own.
-
-Original source: https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102</description>
+<description><![CDATA[<p>MIT’s November 1, 2018 report describes a research system for drones mapping terrain beneath a dense tree canopy. Each vehicle used laser ranging to locate itself and plan its movements where GPS could be unreliable. It built its own three-dimensional map and identified areas it had already searched.</p><p>A ground station combined observations into a common map for people to monitor. The episode follows that handoff: cooperating aircraft made it easier to see where they had been, but the prototype did not identify a missing person. The research illustrates one tool a rescue team might use, not a demonstration that drones could perform the rescue on their own.</p><p>Original source: https://news.mit.edu/2018/fleets-drones-help-searches-lost-hikers-1102</p><p>Related listening</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=aerial-survey-robotics">Aerial Survey Robotics</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/aerial-survey-robotics/en/reading-a-forest-road-from-above-2023-11-30/">Reading a Forest Road From Above</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>258</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
