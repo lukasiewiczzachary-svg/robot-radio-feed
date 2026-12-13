@@ -76,6 +76,42 @@
             "links": {
               "spotify": "https://open.spotify.com/episode/2dSI4D595puBtjrT3Kv4l4"
             }
+          },
+          "3bbd6c2c-56f7-5c90-b673-36dee0335800": {
+            "title": "NVIDIA Adds New Camera Views to Robot Video",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5qsjWJL48y4vmBqeDZK4wW"
+            }
+          },
+          "ac1ed69a-80a4-a215-2342-3323407cb08e": {
+            "title": "When a Lander Rehearsed on Earth",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7vVbgiafp2xAnzITdBI7Oo"
+            }
+          },
+          "e9561433-ce57-582c-97be-f25d3ca72b68": {
+            "title": "MIT’s Evolution Gym Puts Robot Bodies to the Test",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2pK00i1jy24pFNLUIE5WoR"
+            }
+          },
+          "71f67a89-f26b-342f-43d2-9c1109fea20b": {
+            "title": "The Terrain That Shaped a Robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1HGhKh2UeTeE3AbXc6lZR1"
+            }
+          },
+          "091104c3-6d21-e2d1-5e93-4eacacac019c": {
+            "title": "A robot simulation makes its programmers question how to describe behavior",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7pQtH2oMgzt8T81kOo8VxA"
+            }
+          },
+          "167b9faa-9056-fca2-af49-7aee23f9d97a": {
+            "title": "What a robot learns in a simulated world",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6LeZeMIkDl7TWFseGXbAl1"
+            }
           }
         }
       }
@@ -860,7 +896,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/robot-reinforcement-learning/id6846187359",
           "spotify": "https://open.spotify.com/show/6uA0VGhqIpbf4dirc2OMS5"
         },
-        "episodes": {}
+        "episodes": {
+          "463b9d3e-716e-e194-c44c-d1a68b62349e": {
+            "title": "A robot learns when to adjust its grasp",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7cEjhpKq0pQU4zVCpAjDy1"
+            }
+          }
+        }
       }
     },
     "planetary-rovers": {
@@ -914,7 +957,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/robots-at-home/id6846187212",
           "spotify": "https://open.spotify.com/show/7j05iTqMpVL4F9hsUuTkor"
         },
-        "episodes": {}
+        "episodes": {
+          "f1a2e666-3d8e-0520-4e89-c0908fc87022": {
+            "title": "A household robot vision study makes the case for a second look",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6QwNSPWWVXOKsaFRC57gqi"
+            }
+          },
+          "5cc97202-8ebd-e17f-fb12-1e98654cde64": {
+            "title": "Teaching a household robot to reject a bad plan early",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/56nhuDfiwBfUxs7fo0GPOZ"
+            }
+          }
+        }
       }
     },
     "first-response-robotics": {
@@ -924,7 +980,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/first-response-robotics/id6846187404",
           "spotify": "https://open.spotify.com/show/4sklstYmQfMjnrxJjBs2fg"
         },
-        "episodes": {}
+        "episodes": {
+          "e82ab5c8-86f4-2005-01e1-591d258d0b8e": {
+            "title": "When the Rescue Robot Warned Its Driver",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4VCD2q2yy6e3Ze7TOMM4bU"
+            }
+          },
+          "7ccd285f-dbf5-0356-96e5-fd6fc83fb8d5": {
+            "title": "Keeping track of aircraft in a simulated wildfire response",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4Zl0KfiCfOznX5F4UiNEhk"
+            }
+          }
+        }
       }
     },
     "recovery-machines": {
@@ -934,7 +1003,26 @@
           "apple": "https://podcasts.apple.com/us/podcast/recovery-machines/id6846187010",
           "spotify": "https://open.spotify.com/show/0LG3BHpllbYft7YWeJU1YA"
         },
-        "episodes": {}
+        "episodes": {
+          "ace481e7-2f0b-6e9f-8794-09251ceb99cc": {
+            "title": "A 1970 Wheelchair Design Combines Wheels and Tracks",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6m32zokh0ll8S6LEnP9v3e"
+            }
+          },
+          "041e15d7-e9a0-4ee2-84d3-edc93aeeddbe": {
+            "title": "Designing a Wheelchair Around the Whole Trip",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2WOjsFatiOVB23M1XVoxrp"
+            }
+          },
+          "30fbdd3c-e984-5b29-01c8-76e02550df83": {
+            "title": "A rehabilitation robot measures how an arm moves",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/67PkbGAOOii8yAIFj7UBQR"
+            }
+          }
+        }
       }
     },
     "cornell-robotics-desk": {
@@ -962,7 +1050,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-automated-port/id6846187930",
           "spotify": "https://open.spotify.com/show/53EYBhIT6KCPHzfR04iF1N"
         },
-        "episodes": {}
+        "episodes": {
+          "9b32bcfb-b550-4aea-5bea-944141e42347": {
+            "title": "A Container Terminal Divides the Work Between Separate Cranes",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6aD5g6jV79jWOw2RPRDUyC"
+            }
+          },
+          "d15a95f7-c0f3-5e3f-be8f-6e522782e5ae": {
+            "title": "A new port opens with automation and people working together",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7iRKawRSb8TmGzpbapop2m"
+            }
+          }
+        }
       }
     },
     "vertical-flight": {
@@ -1035,7 +1136,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/robotics-m-a/id6846187151",
           "spotify": "https://open.spotify.com/show/5tevV8UUJJA5NVU8wN6Nhu"
         },
-        "episodes": {}
+        "episodes": {
+          "13e9a33e-bc81-2680-5cb3-6130c0b2dadc": {
+            "title": "Amazon agrees to buy warehouse robotics maker Kiva Systems",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0xtbEzjnnDYqg4lcWmY4kx"
+            }
+          },
+          "ba6082f5-c8d4-c12a-2bee-243e17f32f27": {
+            "title": "A car maker closes a deal for control of a mobile robot company",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0X9bEb6cRTHp1Zk049DuNF"
+            }
+          }
+        }
       }
     },
     "robot-radio": {
@@ -1054,7 +1168,32 @@
           "apple": "https://podcasts.apple.com/us/podcast/inspection-rounds/id6846186780",
           "spotify": "https://open.spotify.com/show/3xnDy30GkPJM0wns0UNZif"
         },
-        "episodes": {}
+        "episodes": {
+          "eb0fc4f5-2cc3-b46c-00f2-4a4694e0123a": {
+            "title": "When Synthetic Images Trained a Weld Inspector",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/27owvN2fbx2SappqgjFM9z"
+            }
+          },
+          "df806084-293d-52cb-78d1-3f2ac881613a": {
+            "title": "What a weld image can and cannot show",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3WezfF5j0nDNkRhBPTKVSB"
+            }
+          },
+          "4b8175f5-820b-61c0-e64d-788c768f77bc": {
+            "title": "An optical inspection patent gives the scanner a way to skip selected regions",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7EdizHbnKRvjIT8MzmxQVA"
+            }
+          },
+          "73dc2094-8f27-6d09-453b-9a55d328656e": {
+            "title": "A passive robot listens for signs of a water pipe leak",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/58JTf2rYhK2bKBPXMgSM9s"
+            }
+          }
+        }
       },
       "es": {
         "title": "Rondas de inspección",
@@ -1176,7 +1315,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/secure-by-design/id6846187844",
           "spotify": "https://open.spotify.com/show/2e6YFwiyQfvuhmSlHtJs6X"
         },
-        "episodes": {}
+        "episodes": {
+          "363c3115-3564-3f25-554a-fe3f72363473": {
+            "title": "CISA asks industrial buyers to weigh security during procurement",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2T0LwMcHmuOBQvYZU2VKpA"
+            }
+          }
+        }
       }
     },
     "the-robotic-or": {
@@ -1257,7 +1403,32 @@
           "apple": "https://podcasts.apple.com/us/podcast/below-the-surface/id6846186947",
           "spotify": "https://open.spotify.com/show/4KJXJ5jEy35oztdHmw32l2"
         },
-        "episodes": {}
+        "episodes": {
+          "f47f3779-6402-e78a-b4af-a1d9f3d8bd7f": {
+            "title": "When a Robot Was Designed to Help Protect Shipwrecks",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5qf1qUvnLDdjk1N6y8SzZS"
+            }
+          },
+          "a63b8f5e-75ac-6bdf-08d9-30f0518ca0af": {
+            "title": "The Student Robot That Reached Lake Ontario’s Bottom",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2Dz8UPBcZjjn9fO7ef5dVr"
+            }
+          },
+          "650a3183-5bac-d27e-ff67-5a80e7c77531": {
+            "title": "A tethered robot dive to the deepest part of the ocean",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1sQ1ikrnsHMMYFVDO1QIED"
+            }
+          },
+          "585c30aa-f834-093c-849a-a42ea3540bed": {
+            "title": "An underwater machine that can travel and hold still",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7wvQMTdL8ix8B7Vssq93XA"
+            }
+          }
+        }
       }
     },
     "robot-grippers": {
@@ -1314,7 +1485,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/orbital-traffic/id6846187328",
           "spotify": "https://open.spotify.com/show/2ntm2EOP4z5DesncCnZr1z"
         },
-        "episodes": {}
+        "episodes": {
+          "532420fc-8d76-d03a-7aba-fd558a0b38a1": {
+            "title": "What a count of objects cannot tell you about orbital debris risk",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/07nytAlI3MQsJlgmMy6P6s"
+            }
+          }
+        }
       }
     },
     "permission-to-operate": {
@@ -1466,7 +1644,50 @@
           "apple": "https://podcasts.apple.com/us/podcast/wearable-assistance/id6846185922",
           "spotify": "https://open.spotify.com/show/2dhHhaQAEc6h9XmImQi32B"
         },
-        "episodes": {}
+        "episodes": {
+          "b36ba6a5-6cea-819e-d113-56a9b3343f8d": {
+            "title": "When a Wrist Interface Was Tested on the Bench",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1YDHl6jLoTIzHTLdlv5sYR"
+            }
+          },
+          "e232d9aa-4891-223b-7a20-7ab9e84e8c09": {
+            "title": "An Industrial Wearable Earns an Award",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0ITvxgKGmL5jYYyqKGiJkM"
+            }
+          },
+          "68cca458-2c15-335e-8aa6-c678db11e891": {
+            "title": "Why a Steep Slope Changes the Job of a Wearable Robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7cvYM4ixlWftwpZGlVlVna"
+            }
+          },
+          "f0c09dbd-fa5e-28ee-f557-2116c0af8f6f": {
+            "title": "The Joint Above the Elbow",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2uG2IHlloeL78dPTvtRCH9"
+            }
+          },
+          "3319e100-4436-a88b-d078-9f6effa0906e": {
+            "title": "An Artificial Leg That Changes With the Step",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3GnIKxfhKIRZ1Nh9HgW1W1"
+            }
+          },
+          "2b906d0b-4a28-936e-5f27-265a07fad69f": {
+            "title": "A wearable prototype explores how to create exercise resistance in space",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4164D7dq0yzAOncFO6AM94"
+            }
+          },
+          "2f5a4f0a-28d0-592d-42fa-76bf23128326": {
+            "title": "A powered artificial arm needs both a command and a power source",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0wxMn3F6iKGaNWwVtHkSVZ"
+            }
+          }
+        }
       }
     },
     "pittsburgh-robotics": {
@@ -1485,7 +1706,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/robot-training-data/id6846187116",
           "spotify": "https://open.spotify.com/show/5lcZ9pEzr39KQINpDLGS5S"
         },
-        "episodes": {}
+        "episodes": {
+          "2c475539-6d6b-969f-d0e4-735ddbf29b5a": {
+            "title": "When Human Motion Becomes Training Data",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/55VIdJ9sv3tIdg8iau8qOP"
+            }
+          },
+          "1c12fcfe-4da7-772c-9056-424ac42f0b58": {
+            "title": "A virtual room is only useful to a robot if it behaves like a real one",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2gPNJefhYhUjmNn7kEilaw"
+            }
+          }
+        }
       }
     },
     "agricultural-robotics": {
@@ -1585,7 +1819,44 @@
           "apple": "https://podcasts.apple.com/us/podcast/fleet-control/id6846185858",
           "spotify": "https://open.spotify.com/show/4xxHCGLGxyDauI7LgXBDLa"
         },
-        "episodes": {}
+        "episodes": {
+          "d22b4249-0055-5b41-b6c4-5bbd60d04f30": {
+            "title": "Beam Global and HEVO Pitch Plug-Free Charging to Robot Fleets",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5vILGaM6HhjQfD6VfOrjM3"
+            }
+          },
+          "20b765b2-9033-5be7-908b-41c62553a781": {
+            "title": "Tracked Robots Hold Formation Across a Turn",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2yH1JKnqRm9puthCMGh6P5"
+            }
+          },
+          "8cb31b5f-b5c6-7489-5f50-f215433db530": {
+            "title": "When Private Freight Became a Subscription",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6wWJ8B98jAy78gomby0CaO"
+            }
+          },
+          "14f633d0-d492-6333-93d3-78344cf1dc4c": {
+            "title": "Three campus robots report a thousand kilometers indoors",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0TZyIjNFharahCgqfcDs9Z"
+            }
+          },
+          "1f1713b3-362b-6e22-a449-1c6ef13111b2": {
+            "title": "A virtual warehouse puts fleet changes to the test",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2Ej4InLzX7BjNtWlCJlpTt"
+            }
+          },
+          "65a576ab-4833-5f4d-8f29-e1418055050d": {
+            "title": "Samsara Expands Its Fleet Management Offering to Mixed Fleets",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3wI3OknOzZF9syoqEZlcVw"
+            }
+          }
+        }
       },
       "es": {
         "title": "Control de flotas",
@@ -1700,7 +1971,32 @@
           "apple": "https://podcasts.apple.com/us/podcast/autonomous-surface-vessels/id6846187505",
           "spotify": "https://open.spotify.com/show/0LHmK9L07343SZF2ESCWSv"
         },
-        "episodes": {}
+        "episodes": {
+          "0b929da5-db4c-b736-5d65-f9eab17ec2fc": {
+            "title": "The Next Step for Autonomous Ships",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6372uIXxghrTadiqo4Aklv"
+            }
+          },
+          "30042fea-19d2-02a7-b52e-be509196a6bc": {
+            "title": "How a Ship Holds Position",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1iwoFFgTtf0PyajNmWqFCU"
+            }
+          },
+          "5d617b27-1d14-d157-4654-fe1b91141247": {
+            "title": "A tanker navigation experiment leaves the final maneuver to the crew",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5IT8uy2lQKScNbgZDlL76M"
+            }
+          },
+          "e77b4a92-5e40-73e1-d709-7f7ff7cbeabc": {
+            "title": "An uncrewed sailboat crosses an ocean after a repair",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6yWnNTGzoomMwmqRjq1vGO"
+            }
+          }
+        }
       }
     },
     "mobile-manipulation": {
@@ -1710,7 +2006,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/mobile-manipulation/id6846187220",
           "spotify": "https://open.spotify.com/show/7MuMjnSRZJlEm9rkQwgfQk"
         },
-        "episodes": {}
+        "episodes": {
+          "fccc28f4-8583-a8f8-220f-0d0e1ee14490": {
+            "title": "A mobile robot collects new examples as it works",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/73vhiWh2CVvTu2TcDqlmZD"
+            }
+          }
+        }
       },
       "es": {
         "title": "Manipulación móvil",
@@ -1756,7 +2059,56 @@
           "apple": "https://podcasts.apple.com/us/podcast/care-at-home/id6846185712",
           "spotify": "https://open.spotify.com/show/2ad7kSKAGtuvD0EalwyjWf"
         },
-        "episodes": {}
+        "episodes": {
+          "5a331356-dacf-1e5d-3ccb-e4ef4105e9c7": {
+            "title": "A Wheelchair Route to the Gate",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2vA14we2PeS0PX5WWWxt6I"
+            }
+          },
+          "34c15d94-2d52-5a65-85f5-6a16665968ab": {
+            "title": "Eskaton and UC Davis Begin Companion Robot Study in Memory Care",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6ZS5EjLmVqnRNP1oKLA3Vo"
+            }
+          },
+          "d9ade3bd-9aa4-5fb4-b75a-81cb7c840210": {
+            "title": "Strutt Opens Early Access for Its Sensor-Assisted Mobility Device",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1ifZN82fo4zSWiLLMqShcE"
+            }
+          },
+          "f86b3166-fd73-e2e9-4443-b85969637ff3": {
+            "title": "When a Tabletop Robot Checked Its Own Movements",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4CcCPD6dd2iuAnBx9HuXbY"
+            }
+          },
+          "31b8f595-d441-eada-6457-34344968f488": {
+            "title": "A Refreshable Braille Display Uses a Rotating Pin Drum",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1zq4dZfWAuyoUP5e99vZpD"
+            }
+          },
+          "be5e04e6-ff27-7642-79c8-a21878d11bde": {
+            "title": "A robot arm for everyday assistance",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/4kT86LC9WZLZqL26THGgVj"
+            }
+          },
+          "3808feea-525f-03be-8703-2e4c01bf6ac4": {
+            "title": "A mobile prototype supports movement at home",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5rDUd7detUxTJq2RwJKG3J"
+            }
+          },
+          "75d23a0d-94a5-535e-8525-a5a743098f8a": {
+            "title": "Buffalo Graduate Students Prepare a Pilot for a Senior Companion Robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1OHk0CuOrNZBffoOhoGSbC"
+            }
+          }
+        }
       },
       "es": {
         "title": "Cuidados en casa",
@@ -1773,7 +2125,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/the-automated-pharmacy/id6846187232",
           "spotify": "https://open.spotify.com/show/4UjYtKqlA2uPpO40kxsaUU"
         },
-        "episodes": {}
+        "episodes": {
+          "c468f569-a75c-172b-6020-45f19ae767b1": {
+            "title": "A pharmacy robot packages medicines and pharmacists check the result",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/49NgUDTnIO77yOochBmmz3"
+            }
+          }
+        }
       }
     },
     "driver-assist-watch": {
@@ -1783,7 +2142,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/driver-assist-watch/id6846186835",
           "spotify": "https://open.spotify.com/show/7gAuIFnuT71SppvPFJL0pL"
         },
-        "episodes": {}
+        "episodes": {
+          "5b92ff29-a9d5-2981-b836-450ec02fd46f": {
+            "title": "Two Driver Assistance Lines, One Shared Base",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2Vtru9YQat7ZW8pnIL45Jd"
+            }
+          },
+          "a2a68d4e-4ff0-fb7d-5df2-ed764f6167af": {
+            "title": "What happens when speed control has to keep a gap?",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5bfu3yQ8nPVRiKvRGLtBC9"
+            }
+          }
+        }
       }
     },
     "incident-desk": {
@@ -1793,7 +2165,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/incident-desk/id6846187841",
           "spotify": "https://open.spotify.com/show/5aEauitk07RBZdJZKlVMK5"
         },
-        "episodes": {}
+        "episodes": {
+          "f34d17ee-2764-992e-7fd8-37434227b4c3": {
+            "title": "FDA posts a surgical robot console software recall",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/12RRwLlXoLVpW83FPiokdV"
+            }
+          }
+        }
       }
     },
     "houston-robotics": {
@@ -1812,7 +2191,20 @@
           "apple": "https://podcasts.apple.com/us/podcast/delivery-by-air/id6846187155",
           "spotify": "https://open.spotify.com/show/5sMkQPFjMK1adiDJ5du5DH"
         },
-        "episodes": {}
+        "episodes": {
+          "db494dc8-4608-00c6-40bd-aa8f70746ca9": {
+            "title": "Vietnam Post Adds a Drone Leg to the Harvest",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6i0WAb2rglcFXgKnQ0BXZR"
+            }
+          },
+          "406ba772-e85b-fc76-5fcb-c2930d091091": {
+            "title": "What it takes for a drone to deliver a package to a home",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2nbP8zY5JOvBNvSkUKTIiT"
+            }
+          }
+        }
       }
     },
     "machine-senses": {
@@ -1906,7 +2298,20 @@
         "links": {
           "spotify": "https://open.spotify.com/show/6jO4WJa28smhME8sWkySMM"
         },
-        "episodes": {}
+        "episodes": {
+          "5190c6e4-7578-3906-40bb-f4c2e7e113a2": {
+            "title": "When are legs better than wheels?",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5FWZksBDNcKiwIaeM9m9uq"
+            }
+          },
+          "6c071f97-039c-3121-faec-564b61f29dd1": {
+            "title": "A walking machine that moves its feet from back to front",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3F6LPxU8KFIVkTFrz7hhPP"
+            }
+          }
+        }
       }
     }
   }
