@@ -1508,9 +1508,17 @@
       "en-us": {
         "title": "Robot Radio",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/robot-radio/id6846187849"
+          "apple": "https://podcasts.apple.com/us/podcast/robot-radio/id6846187849",
+          "pocketcasts": "https://pocketcasts.com/podcast/robot-radio/8154b410-d95e-013f-067c-02ffe0ac0703"
         },
-        "episodes": {}
+        "episodes": {
+          "e3614cf0-5906-52b0-92b9-839b55dedfcf": {
+            "title": "FIRST Sets a December 3 Order Date for the 4 GB Systemcore",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/robot-radio/8154b410-d95e-013f-067c-02ffe0ac0703/first-sets-a-december-3-order-date-for-the-4-gb-systemcore/54ee5244-a665-4d80-b7bb-3a66a6bc71fc"
+            }
+          }
+        }
       }
     },
     "inspection-rounds": {
@@ -2011,9 +2019,17 @@
       "en-us": {
         "title": "The Robot Cell",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/the-robot-cell/id6846186724"
+          "apple": "https://podcasts.apple.com/us/podcast/the-robot-cell/id6846186724",
+          "pocketcasts": "https://pocketcasts.com/podcast/the-robot-cell/fc5f7290-cd4d-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "47d214e6-00dc-5c51-a347-e0d8225b9641": {
+            "title": "Sandvik Splits Its Innovation Prize Between Mine Automation and Toolpath Software",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/the-robot-cell/fc5f7290-cd4d-013f-5fec-0effd344c7f3/sandvik-splits-its-innovation-prize-between-mine-automation-and-toolpath-software/3249db9e-dc20-463d-9cd5-12a53669ee8a"
+            }
+          }
+        }
       },
       "pt-br": {
         "title": "A célula do robô",
