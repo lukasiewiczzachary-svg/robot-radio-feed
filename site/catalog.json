@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "tesla-makes-cybercab-available-in-miami-2026-12-10",
+    "lang": "en",
+    "title": "Tesla Makes Cybercab Available in Miami",
+    "description": "Tesla said Cybercab was available through its Robotaxi app in Miami. The December announcement adds a vehicle to an existing ride service; it does not launch Robotaxi in the city for the first time.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://x.com/robotaxi/status/2131056484650037700",
+    "paragraphs": [
+      "Tesla’s Robotaxi account announced availability on December 10. Its earlier quarterly update said it launched unsupervised rides in Miami, Orlando and Tampa in July. The vehicle announcement is a new milestone inside that older service.",
+      "Cybercab is designed around the ride service. Tesla previously reported that Cybercab rides began in Austin in September. The availability announcement marks another market for the vehicle; it does not say what share of Miami trips it will carry.",
+      "Using the app does not guarantee a rider a particular vehicle or coverage in every neighborhood. The announcement also does not compare crash rates or establish safety performance against the Model Y. Its strongest supported point is that Tesla made Cybercab available through Robotaxi in Miami."
+    ],
+    "audio": {
+      "id": "c6eb0528-04a7-524f-872b-1fbf007dbb1d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c6eb0528-04a7-524f-872b-1fbf007dbb1d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "deepx-plans-dx-newton-demo-at-ces-2026-12-10",
+    "lang": "en",
+    "title": "DEEPX Plans DX Newton Demo at CES",
+    "description": "DEEPX says it will publicly show DX-Newton at CES 2027. The proposed tools would move AI inference from software developed in NVIDIA’s Isaac and CUDA environments onto DEEPX processors.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://newsroom.deepx.ai/news/deepx-ces-2027-physical-ai-showcase",
+    "paragraphs": [
+      "DEEPX describes DX-Newton as a way to keep as much existing robot software as possible while moving the part that runs trained AI models to its own chips. That running step is inference, distinct from training the model or replacing the rest of a robot’s control system.",
+      "A working demonstration would show how the migration performs in the setup chosen for CES. It would not necessarily establish how much code a different robot maker can keep, how long a migration takes, or how the approach performs across field deployments.",
+      "The December announcement is about a planned first public showing. DEEPX also describes other items for the show, including a different chip recognized as an Innovation Award honoree. That recognition is not a new award for DX-Newton, and the release does not give the platform a verified availability date."
+    ],
+    "audio": {
+      "id": "80f4771d-11d9-5c41-bf73-8e4573ccf85b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/80f4771d-11d9-5c41-bf73-8e4573ccf85b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "may-mobility-surveys-u-s-adults-about-autonomous-vehicles-2026-12-10",
+    "lang": "en",
+    "title": "May Mobility Surveys U.S. Adults About Autonomous Vehicles",
+    "description": "In a company-commissioned survey, 65 percent of respondents said autonomous vehicles were as safe as or safer than human drivers at avoiding crashes. The survey measured beliefs, not on-road safety.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://maymobility.com/en/news/new-may-mobility-study-finds-65-of-u-s-consumers-believe-autonomous-vehicles-are-as-safe-as-or-safer-than-human-drivers",
+    "paragraphs": [
+      "Sapio Research conducted the online survey in August 2026 for May Mobility. The sample contained 3,000 U.S. adults and was described as representative by age and gender. May Mobility published the findings on December 10.",
+      "Among respondents who said they had ridden in an autonomous vehicle, 89 percent judged the vehicles at least as safe as human drivers at avoiding crashes. For those who said they had not ridden in one, the figure was 57 percent. The survey does not show that taking a ride caused the difference between those groups.",
+      "The findings can help a ride service understand what potential customers say they trust. They do not reveal how people book a trip when price and wait time change, and they cannot show which vehicles avoid more crashes in ordinary traffic."
+    ],
+    "audio": {
+      "id": "5262de20-3942-5bec-8c25-a3064e3c70f6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5262de20-3942-5bec-8c25-a3064e3c70f6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "autonomous-delivery-vans",
+    "show_name": "Autonomous Delivery Vans",
+    "key": "dhl-tests-oversized-bag-transport-at-heathrow-2026-12-10",
+    "lang": "en",
+    "title": "DHL Tests Oversized-Bag Transport at Heathrow",
+    "description": "DHL Supply Chain, Oxa and Applied EV announced a new phase of autonomous baggage-vehicle testing at Heathrow, focused on oversized and nonstandard bags.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://oxa.tech/news-and-insights/dhl-oxa-and-applied-ev-advance-autonomous-airside-logistics-deployment-programme-at-heathrow/",
+    "paragraphs": [
+      "Applied EV manufactures the electric Blanc Robot vehicle, Oxa supplies the self-driving system, and DHL Supply Chain manages the relevant airport logistics. The companies describe this phase as specific to baggage that doesn’t fit the standard process.",
+      "DHL announced an earlier trial with Oxa in December 2024. The new work is a distinct next phase, not a new announcement of the original trial and not a report that Heathrow has switched to autonomous baggage handling.",
+      "An oversized bag still has to be collected and delivered in the existing airport process. The release gives a job and names the partners; it does not report a capacity gain, a completed deployment or a proven safety improvement for the new phase."
+    ],
+    "audio": {
+      "id": "05d2ae6d-972a-5f20-8445-9c43c7ee1dce",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05d2ae6d-972a-5f20-8445-9c43c7ee1dce.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-delivery-vans/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "autostore-reports-400-north-american-sites-sold-2026-12-08",
+    "lang": "en",
+    "title": "AutoStore Reports 400 North American Sites Sold",
+    "description": "AutoStore says it reached 400 North American sites sold. Stellantis helped mark the milestone, and Swisslog is serving as integration partner. Sales are not counted as operating facilities.",
+    "original": "2026-12-08",
+    "published": "2026-12-13",
+    "source": "https://www.businesswire.com/news/home/20261208893555/en/",
+    "paragraphs": [
+      "The supplier says it reached 300 North American sites sold in May 2025. The December announcement describes the next 100 as sales, not commissioning milestones. It does not give the operating status of all the sold sites.",
+      "The new projects are for Mopar, the Stellantis parts and service business. Parts fulfillment is not assembly-line automation. The installation has to accommodate a varied parts inventory and help the network retrieve the right items when they are needed. AutoStore names Swisslog as integration partner.",
+      "AutoStore cites parts-network responsiveness as an aim, not as a measured effect of the new projects. The dated issuer release supports the number of sales and the named participants, not an independently measured capacity improvement."
+    ],
+    "audio": {
+      "id": "f4e96898-b9fc-544d-9f03-80176191afb0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4e96898-b9fc-544d-9f03-80176191afb0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "truman-college-and-coco-robotics-put-chicago-students-in-a-delivery-robot-relay-2026-12-11",
