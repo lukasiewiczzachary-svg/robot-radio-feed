@@ -54,7 +54,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/5hupO7ddzcGDvTN6fcoZnA"
         },
-        "episodes": {}
+        "episodes": {
+          "2fe0b656-c499-05ee-d118-15cad9639b10": {
+            "title": "Cómo enseñarle a un robot a agarrar un objeto aunque cambie de posición",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/32y63e2dn6em5IwGbrwvcC"
+            }
+          }
+        }
       }
     },
     "synthetic-worlds": {
@@ -174,7 +181,8 @@
           "543350a5-9cfe-5558-89a6-40d96da9becf": {
             "title": "An upgrade helps a research robot work on the seafloor",
             "links": {
-              "pocketcasts": "https://pocketcasts.com/podcast/subsea-infrastructure-robotics/20e23740-cd55-013f-5fec-0effd344c7f3/an-upgrade-helps-a-research-robot-work-on-the-seafloor/4d295ff0-eaa3-4372-873e-9f3e606b7f06"
+              "pocketcasts": "https://pocketcasts.com/podcast/subsea-infrastructure-robotics/20e23740-cd55-013f-5fec-0effd344c7f3/an-upgrade-helps-a-research-robot-work-on-the-seafloor/4d295ff0-eaa3-4372-873e-9f3e606b7f06",
+              "spotify": "https://open.spotify.com/episode/6G8qOuPJTvpZjAQKv4GYHC"
             }
           }
         }
@@ -342,7 +350,14 @@
           "apple": "https://podcasts.apple.com/us/podcast/taller-orbital/id6846187246",
           "spotify": "https://open.spotify.com/show/5SxtZNm92GFGs02szh2iDC"
         },
-        "episodes": {}
+        "episodes": {
+          "edcef703-d3f9-6b7e-6626-3c121ba69d91": {
+            "title": "Mantener orientada una nave sin accionar un propulsor en cada corrección",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0VyUS20Bcofu0MIinbNvK0"
+            }
+          }
+        }
       }
     },
     "the-safety-case": {
@@ -1324,7 +1339,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/64hoFmKoLKv0HA4K0M4vcj"
         },
-        "episodes": {}
+        "episodes": {
+          "7147350a-5a40-1160-9c04-ade7e577a6af": {
+            "title": "Cuatro profesionales de enfermería estudian el papel de los robots en el hospital",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6aIezXiW2Rg0JCrjgenjJj"
+            }
+          }
+        }
       }
     },
     "robotics-m-a": {
@@ -1398,7 +1420,20 @@
         "links": {
           "spotify": "https://open.spotify.com/show/0hOhO9ZD28KyOlVEHGenjb"
         },
-        "episodes": {}
+        "episodes": {
+          "bad247ea-d2b8-4ffd-b25d-4f2d8d772140": {
+            "title": "Un robot pasivo busca señales de fugas en tuberías de agua",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/66ABeBlI2rVzdRRlRvkpIq"
+            }
+          },
+          "89b3802c-ae20-6d35-a37d-cb4f818ae2e": {
+            "title": "Una patente de inspección óptica permite omitir zonas seleccionadas",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0uv07espNOfRdEWDnbmA0l"
+            }
+          }
+        }
       }
     },
     "sidewalk-dispatch": {
@@ -2007,7 +2042,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/5ayupOiYHVA4AoQRZUH05z"
         },
-        "episodes": {}
+        "episodes": {
+          "32bcdc5c-834e-5e8f-df28-84d01afda4e5": {
+            "title": "Una patente usa un haz de luz para dejar espacio entre las plantas",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/0SdfUOvOIcALXZFOuGTJ0Y"
+            }
+          }
+        }
       }
     },
     "fleet-control": {
@@ -2061,7 +2103,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/5wqMzY7XMCDgkkXpf45PFC"
         },
-        "episodes": {}
+        "episodes": {
+          "357ae9a1-79a2-b9f1-a56b-4c3e67d8bab": {
+            "title": "Un almacén virtual pone a prueba los cambios en una flota",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1Icg5OXHsr1m8jneyVEyFm"
+            }
+          }
+        }
       }
     },
     "robot-foundation-models": {
@@ -2103,7 +2152,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/4yOalDZjuA4wEvHmgUi8fs"
         },
-        "episodes": {}
+        "episodes": {
+          "6b89c893-77b8-dd17-390c-9f3d97c02526": {
+            "title": "De una imagen al siguiente movimiento de un robot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/6FJxmlKggyGiZxzQo74vOW"
+            }
+          }
+        }
       }
     },
     "vienna-robotics": {
@@ -2218,7 +2274,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/0JueFXBhrd2bsQURT56cAI"
         },
-        "episodes": {}
+        "episodes": {
+          "5d5e90da-7cd8-e991-5262-a7ba31caff09": {
+            "title": "Un robot móvil recoge nuevos ejemplos mientras trabaja",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/2Zote5wtU0JEqJk4fOXwat"
+            }
+          }
+        }
       }
     },
     "humanoid-dispatch": {
@@ -2313,7 +2376,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/0wAbKvxNcUwRzb36x3wQyo"
         },
-        "episodes": {}
+        "episodes": {
+          "b0ed5aa8-dbf8-eb41-ecd5-eec5324783af": {
+            "title": "Un robot de laboratorio explora cómo apoyar a una persona al moverse",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/16sV5SIIcGZichXanaTINA"
+            }
+          }
+        }
       }
     },
     "the-automated-pharmacy": {
@@ -2418,7 +2488,26 @@
         "links": {
           "spotify": "https://open.spotify.com/show/3htbBYnkf2s0PbQoWoZtSA"
         },
-        "episodes": {}
+        "episodes": {
+          "0692a742-ae78-d56c-6f7c-8885265f4d39": {
+            "title": "Lo que unos robots diminutos podían contarles a sus vecinos",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1C9vrulrxCdSiAqxuIrBwB"
+            }
+          },
+          "c8ac57c3-745f-8e46-51ab-224537099bab": {
+            "title": "Un aparato óptico sigue una curva sin mover sus piezas internas",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1jEisTUr1WujkJBqQ6MH8D"
+            }
+          },
+          "ec2740bf-8400-8c2c-4f75-80140c7c7032": {
+            "title": "Cómo medir una pequeña diferencia de presión en el aire",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/49ilyx6wy6BR8VMkCCAoU9"
+            }
+          }
+        }
       }
     },
     "the-automated-jobsite": {
@@ -2478,7 +2567,14 @@
         "links": {
           "spotify": "https://open.spotify.com/show/5edPGtbO3FMqgd7mFgZZQE"
         },
-        "episodes": {}
+        "episodes": {
+          "c19f94a9-abb1-54c1-000a-adcccdcc0b3a": {
+            "title": "Un robot móvil imprime el molde de una cúpula",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/1EZ2Q2OsUjHUMofXEyxSom"
+            }
+          }
+        }
       }
     },
     "the-autonomous-lab": {
@@ -2487,7 +2583,26 @@
         "links": {
           "spotify": "https://open.spotify.com/show/4g57b1gcJpfvu7SStnGL2F"
         },
-        "episodes": {}
+        "episodes": {
+          "bb6f9784-0dc4-19d3-861c-09df25a0857e": {
+            "title": "Comparing two wavelengths in one sample",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7qyoog7PrAqWKTCBnfJIGA"
+            }
+          },
+          "eb9508bd-2160-755f-aea1-3320ee47e3ff": {
+            "title": "An early lab machine tries to give each liquid sample a clear ending",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5GGUrsQzDaGJ6tHTY0Naoo"
+            }
+          },
+          "36e7816b-cb06-91d0-2b0a-19110e874015": {
+            "title": "A robotic lab checks its work after moving the mirrors",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/7ymbWjnEIK0zN3SgAo0Cbg"
+            }
+          }
+        }
       }
     },
     "legged-field-robots": {
