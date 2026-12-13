@@ -2304,9 +2304,17 @@
       "en-us": {
         "title": "Aerial Survey Robotics",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/aerial-survey-robotics/id6846185983"
+          "apple": "https://podcasts.apple.com/us/podcast/aerial-survey-robotics/id6846185983",
+          "pocketcasts": "https://pocketcasts.com/podcast/aerial-survey-robotics/1762f040-cd51-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "6e7f0c5d-e884-5cd1-98f9-f300c3cf864a": {
+            "title": "Embry-Riddle Students Help Confirm an Arizona Tornado From Aerial Evidence",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/aerial-survey-robotics/1762f040-cd51-013f-5fec-0effd344c7f3/embry-riddle-students-help-confirm-an-arizona-tornado-from-aerial-evidence/13da994e-ac7e-40b1-9eaa-48b94c9ab839"
+            }
+          }
+        }
       }
     },
     "autonomous-delivery-vans": {
