@@ -1351,9 +1351,17 @@
       "en-us": {
         "title": "Control Barrier Functions",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/control-barrier-functions/id6846187459"
+          "apple": "https://podcasts.apple.com/us/podcast/control-barrier-functions/id6846187459",
+          "pocketcasts": "https://pocketcasts.com/podcast/control-barrier-functions/f1ee0070-ceca-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "c71dbd29-36ab-faae-5fc9-e5f02f5c8e52": {
+            "title": "When Two Robots Need the Same Space",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/control-barrier-functions/f1ee0070-ceca-013f-5fec-0effd344c7f3/when-two-robots-need-the-same-space/da98cbe9-7d08-4baa-80a1-54c70713ef1f"
+            }
+          }
+        }
       }
     },
     "the-automated-port": {
@@ -1383,9 +1391,17 @@
       "en-us": {
         "title": "Vertical Flight",
         "links": {
-          "apple": "https://podcasts.apple.com/us/podcast/vertical-flight/id6846187333"
+          "apple": "https://podcasts.apple.com/us/podcast/vertical-flight/id6846187333",
+          "pocketcasts": "https://pocketcasts.com/podcast/vertical-flight/0e379160-cd4f-013f-5fec-0effd344c7f3"
         },
-        "episodes": {}
+        "episodes": {
+          "9ec36bd3-6540-5706-881c-34dc18b2fb72": {
+            "title": "MIT’s Tiny Flying Robot Completes Ten Flips in Eleven Seconds",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/vertical-flight/0e379160-cd4f-013f-5fec-0effd344c7f3/mits-tiny-flying-robot-completes-ten-flips-in-eleven-seconds/a369aaa2-85db-4cc0-ae29-373c8cb5784c"
+            }
+          }
+        }
       }
     },
     "mit-robotics-desk": {
