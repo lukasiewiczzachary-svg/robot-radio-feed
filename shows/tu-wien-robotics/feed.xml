@@ -11,6 +11,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/tu-wien-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>Why TU Wien Wants a Robot to Measure Materials</title>
 <description>On September 3, 2026, TU Wien announced that Jiří Pavelec at its Institute of Applied Physics received a European Research Council Starting Grant for RoboCat. TU Wien Robotics Report examines why a proposed laboratory robot would collect experimental measurements for computer-assisted catalyst research, why those measurements need to remain comparable, and what the university had not yet demonstrated.</description>

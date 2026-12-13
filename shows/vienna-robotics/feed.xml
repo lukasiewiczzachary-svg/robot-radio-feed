@@ -11,6 +11,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vienna-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>What a Washbasin Taught a Vienna Robot</title>
 <description>In the IEEE IROS proceedings dated December 25, 2024, Christoph Unger, Christian Hartl-Nesic, Minh Nhat Vu and Andreas Kugi describe ProSIP, a study from TU Wien's Automation and Control Institute and the AIT Austrian Institute of Technology. Vienna Robotics looks at the instrumented sponge, what the robot carried over to differently curved sink edges, and what the lab tests didn't establish.</description>

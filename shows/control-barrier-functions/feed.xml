@@ -11,6 +11,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/control-barrier-functions/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>When Two Robots Need the Same Space</title>
 <description>On January 31, 2025, MIT News reported on GCBF+, a graph control barrier function method developed by Songyuan Zhang, Oswin So, Kunal Garg, and Chuchu Fan. The study used small Crazyflie drones and moving TurtleBots in controlled tests, and larger groups in simulation. A warehouse aisle illustrates why a robot’s destination and the clearance it needs are separate questions.</description>

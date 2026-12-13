@@ -11,6 +11,7 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <atom:link href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hexagon-robotics/feed.xml" rel="self" type="application/rss+xml"/>
+<itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
 <title>How AEON Moves Sensor Data</title>
 <description>Hexagon Robotics says it changed how AEON brings camera, depth and motion data from its head to its main computer. Its October 21, 2026 engineering article describes synchronized capture, an optical link and early processor measurements. Hexagon Robotics Report explains what changed and why those measurements do not establish how well the humanoid performs at work.</description>
