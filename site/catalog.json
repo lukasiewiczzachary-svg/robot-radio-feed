@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-factory-robot-built-from-detachable-sections-2004-12-14",
+    "lang": "en",
+    "title": "A Factory Robot Built From Detachable Sections",
+    "description": "From the archive, in a United States patent granted December 14, 2004, José Raúl González describes an industrial robot built from detachable modules. A factory robot’s physical arrangement determines where its tool can go and which angles it can approach from. Building the machine from sections gives its designer another way to change that arrangement.",
+    "original": "2004-12-14",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/bc/13/57/48e469cac9b022/US6831436.pdf",
+    "paragraphs": [
+      "In a United States patent granted December 14, 2004, José Raúl González describes an industrial robot built from detachable modules. A factory robot’s physical arrangement determines where its tool can go and which angles it can approach from. Building the machine from sections gives its designer another way to change that arrangement.",
+      "The document describes joining modules at their interfaces. The sections in its examples can contribute different kinds of movement, and the configuration depends on which modules are fitted together. What changes is the physical chain between the base and whatever tool the robot carries. It is not just a new program running on the same fixed arm.",
+      "The proposal is about configuring the machine for a job. It does not say that an operator can swap modules during a running operation or that a rearranged robot is automatically ready for production. It describes how the parts can be assembled, not a measured improvement in the time or cost of changing a line."
+    ],
+    "audio": {
+      "id": "41ae29c7-15ac-5816-a816-483d2cf39770",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/41ae29c7-15ac-5816-a816-483d2cf39770.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "south-korea-puts-lunar-landing-on-india-meeting-agenda-2026-12-14",

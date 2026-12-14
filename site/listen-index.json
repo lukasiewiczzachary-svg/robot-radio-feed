@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Factory Robot Built From Detachable Sections",
+    "description": "From the archive, in a United States patent granted December 14, 2004, José Raúl González describes an industrial robot built from detachable modules. A factory robot’s physical arrangement determines where its tool can go and which angles it can approach from. Building the machine from sections gives its designer another way to change that arrangement.",
+    "date": "2026-12-14T18:19:08Z",
+    "original": "2004-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/41ae29c7-15ac-5816-a816-483d2cf39770.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 244,
+    "guid": "41ae29c7-15ac-5816-a816-483d2cf39770"
+  },
+  {
+    "lang": "en",
     "show": "agricultural-robotics",
     "show_name": "Agricultural Robotics",
     "title": "Planning Turns When a Farm Robot Changes Shape",
