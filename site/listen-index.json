@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "title": "Planning Turns When a Farm Robot Changes Shape",
+    "description": "A Frontiers study tests navigation that accounts for a changing robot footprint. The paper reports simulations and one indoor maneuver, not a farm deployment.",
+    "date": "2026-12-14T17:06:44Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69acf852-e288-558f-a086-f989769c3cbf.mp3",
+    "feed": "/robot-radio-feed/shows/agricultural-robotics/feed.xml",
+    "duration": 253,
+    "guid": "69acf852-e288-558f-a086-f989769c3cbf"
+  },
+  {
+    "lang": "en",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "title": "DNP and Atom Sign Agreement to Develop Humanoid Robots",
+    "description": "Dai Nippon Printing and Tokyo startup Atom signed a memorandum on developing and manufacturing humanoids. The announcement does not report a trial, order or deployment.",
+    "date": "2026-12-14T17:06:44Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cb085831-876d-5fde-9929-952cfd108c55.mp3",
+    "feed": "/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
+    "duration": 260,
+    "guid": "cb085831-876d-5fde-9929-952cfd108c55"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "South Korea Puts Lunar Landing on India Meeting Agenda",
