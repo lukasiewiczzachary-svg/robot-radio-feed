@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "Watching a Machine Tool’s Path Before the First Cut",
+    "description": "From the archive, a machine tool takes a set of instructions and makes them physical. That is the problem Gilbert P. Hyatt addressed in a United States patent granted December 14, 1982. His proposed system used a stored program computer to interpret instructions and operator inputs and send commands to the drives that move the machine. It also gave the person running the machine another way to see what the program was asking it to do.",
+    "date": "2026-12-14T18:27:22Z",
+    "original": "1982-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f089b49c-c96c-5964-9ef1-5c2ff16a4635.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 259,
+    "guid": "f089b49c-c96c-5964-9ef1-5c2ff16a4635"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Candy Conveyor Put Pieces in Rows",
+    "description": "From the archive, a United States patent granted on December 14, 1948 describes a conveyor for arranging pieces of candy before a later operation. William P. Spain’s design receives loose candy centers or bars at the inclined end of a frame, where spaced guides form parallel lanes.",
+    "date": "2026-12-14T18:27:22Z",
+    "original": "1948-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a7855469-6073-568d-a663-dfd5f9525d6a.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 258,
+    "guid": "a7855469-6073-568d-a663-dfd5f9525d6a"
+  },
+  {
+    "lang": "en",
     "show": "the-manipulation-lab",
     "show_name": "The Manipulation Lab",
     "title": "The Manipulator That Sends the Feel of Contact Back",

@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "watching-a-machine-tools-path-before-the-first-cut-1982-12-14",
+    "lang": "en",
+    "title": "Watching a Machine Tool’s Path Before the First Cut",
+    "description": "From the archive, a machine tool takes a set of instructions and makes them physical. That is the problem Gilbert P. Hyatt addressed in a United States patent granted December 14, 1982. His proposed system used a stored program computer to interpret instructions and operator inputs and send commands to the drives that move the machine. It also gave the person running the machine another way to see what the program was asking it to do.",
+    "original": "1982-12-14",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/80/e2/2f/e73febe710a888/US4364110.pdf",
+    "paragraphs": [
+      "A machine tool takes a set of instructions and makes them physical. That is the problem Gilbert P. Hyatt addressed in a United States patent granted December 14, 1982. His proposed system used a stored program computer to interpret instructions and operator inputs and send commands to the drives that move the machine. It also gave the person running the machine another way to see what the program was asking it to do.",
+      "Hyatt described a display with two different jobs. It could trace an operation while the machine was moving, giving an operator a view of the process as the cut happened. Or it could trace the programmed path without setting the machine in motion. The second mode was a way to check the instructions before moving a tool through real material.",
+      "A trace of a program is not a measurement of whether stock has shifted or how a cutter will behave under load. The distinction is the point of the design: inspect the intended path before cutting, then follow the live operation as it moves. The grant describes those modes; it does not tell us whether a particular machine adopted them or how much time they saved."
+    ],
+    "audio": {
+      "id": "f089b49c-c96c-5964-9ef1-5c2ff16a4635",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f089b49c-c96c-5964-9ef1-5c2ff16a4635.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-candy-conveyor-put-pieces-in-rows-1948-12-14",
+    "lang": "en",
+    "title": "A Candy Conveyor Put Pieces in Rows",
+    "description": "From the archive, a United States patent granted on December 14, 1948 describes a conveyor for arranging pieces of candy before a later operation. William P. Spain’s design receives loose candy centers or bars at the inclined end of a frame, where spaced guides form parallel lanes.",
+    "original": "1948-12-14",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/da/95/74/c7909e40854225/US2456031.pdf",
+    "paragraphs": [
+      "A United States patent granted on December 14, 1948 describes a conveyor for arranging pieces of candy before a later operation. William P. Spain’s design receives loose candy centers or bars at the inclined end of a frame, where spaced guides form parallel lanes.",
+      "The receiving end moves sideways and delivers a forward push. The sideways motion helps pieces find a lane between the guides; the forward push advances them toward the discharge end. The moving frame and the guides do the arranging together.",
+      "The design illustrates a distinction that matters on a packaging line: carrying pieces forward and arranging them for the next operation are separate jobs. The patent describes a particular mechanical way to do the arranging. It does not establish the number of pieces a factory could handle per minute or how widely the equipment was adopted."
+    ],
+    "audio": {
+      "id": "a7855469-6073-568d-a663-dfd5f9525d6a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a7855469-6073-568d-a663-dfd5f9525d6a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-manipulation-lab",
     "show_name": "The Manipulation Lab",
     "key": "the-manipulator-that-sends-the-feel-of-contact-back-1999-12-14",
