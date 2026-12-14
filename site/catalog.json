@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "path-robotics-plans-150-million-columbus-area-expansion-2026-12-14",
+    "lang": "en",
+    "title": "Path Robotics Plans $150 Million Columbus-Area Expansion",
+    "description": "Path Robotics plans to invest $150 million and create 750 jobs in the Columbus region by the end of 2031, JobsOhio and One Columbus announced December 14. The Columbus-based maker of robotic welding systems plans to expand its physical footprint, research and development, and manufacturing operations in Ohio. The figures describe the proposed expansion, not money already spent or positions already filled.",
+    "original": "2026-12-14",
+    "published": "2026-12-14",
+    "source": "https://www.globenewswire.com/news-release/2026/12/14/3421047/0/en/path-robotics-to-invest-150-million-create-750-jobs-in-the-columbus-region.html",
+    "paragraphs": [
+      "Path Robotics plans to invest $150 million and create 750 jobs in the Columbus region by the end of 2031, JobsOhio and One Columbus announced December 14. The Columbus-based maker of robotic welding systems plans to expand its physical footprint, research and development, and manufacturing operations in Ohio. The figures describe the proposed expansion, not money already spent or positions already filled.",
+      "The plan would build on Path’s existing operation in West Columbus. The economic development groups say the company currently operates a 200,000-square-foot manufacturing facility there. Path was founded in 2018 and moved to Columbus in 2019. By 2021, it was expanding its headquarters and production operations in the city. The 200,000-square-foot figure describes the existing facility, not the size of the proposed expansion.",
+      "Path builds equipment for manufacturers, so the announcement concerns the company’s capacity to develop and make robotic systems, not a customer’s deployment of them. The release does not break down spending between research and manufacturing, give a year-by-year hiring schedule, or say how many additional systems the expansion would enable Path to build. The end of 2031 is the announced deadline for the targets."
+    ],
+    "audio": {
+      "id": "c451b446-ca01-4be4-8dae-3fc02b520856",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c451b446-ca01-4be4-8dae-3fc02b520856.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "mariner-twos-forty-two-minutes-to-scan-venus-1962-12-14",
