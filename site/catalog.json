@@ -1,6 +1,29 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "flexqube-receives-component-orders-for-an-autonomous-tugger-expansion-2026-12-12",
+    "lang": "en",
+    "title": "FlexQube Receives Component Orders for an Autonomous Tugger Expansion",
+    "description": "FlexQube disclosed about $4 million in orders for long-lead components for its Navigator-based autonomous tugger systems. Those orders are included in the roughly $30 million potential project total; the remaining scope is still under negotiation.",
+    "original": "2026-12-12",
+    "published": "2026-12-13",
+    "source": "https://view.news.eu.nasdaq.com/view?id=b2c1d0487950bbd8476be9e57e93b0883&lang=en&src=listed",
+    "paragraphs": [
+      "FlexQube disclosed at 14:00 CET on December 12 that it had received approximately $4 million in orders from an unnamed U.S.-headquartered e-commerce and logistics company. The orders cover components for autonomous tugger trains based on FlexQube’s Navigator mobile robot.",
+      "The orders allow FlexQube to begin buying components that take time to obtain. The announcement does not say that equipment covered by these orders has been delivered or put into operation.",
+      "FlexQube said the project’s first phase was completed at two existing facilities in 2026. The proposed next phase would expand both sites and begin work at a new facility.",
+      "The potential $30 million total includes the $4 million already ordered. FlexQube said the remaining full-scope orders could be confirmed in the first quarter of 2027, subject to commercial negotiations."
+    ],
+    "audio": {
+      "id": "49a99f46-e02d-5541-9c72-727f866e937e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/49a99f46-e02d-5541-9c72-727f866e937e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "lg-says-ul-solutions-certified-its-industrial-robot-ai-software-2026-12-14",
