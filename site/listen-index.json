@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "title": "LG Says UL Solutions Certified Its Industrial Robot AI Software",
+    "description": "LG says UL Solutions certified its vision-language-action software under UL 3115. The company cites a Tennessee proof of concept as evidence for the evaluation. The certification does not cover the robot hardware or the factory installation.",
+    "date": "2026-12-14T03:56:56Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/181028de-4346-5cef-ba37-f8e09b1731e0.mp3",
+    "feed": "/robot-radio-feed/shows/the-safety-case/feed.xml",
+    "duration": 264,
+    "guid": "181028de-4346-5cef-ba37-f8e09b1731e0"
+  },
+  {
+    "lang": "en",
     "show": "pittsburgh-robotics",
     "show_name": "Pittsburgh Robotics",
     "title": "Pittsburgh’s Instinct Brings Robotic Grinding to Foundries",

@@ -1,6 +1,30 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "lg-says-ul-solutions-certified-its-industrial-robot-ai-software-2026-12-14",
+    "lang": "en",
+    "title": "LG Says UL Solutions Certified Its Industrial Robot AI Software",
+    "description": "LG says UL Solutions certified its vision-language-action software under UL 3115. The company cites a Tennessee proof of concept as evidence for the evaluation. The certification does not cover the robot hardware or the factory installation.",
+    "original": "2026-12-14",
+    "published": "2026-12-13",
+    "source": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-earns-world-s-first-ul-3115-certification-for-rob/",
+    "paragraphs": [
+      "LG Electronics announced in Seoul on December 14 that UL Solutions certified its industrial robot AI software under UL 3115. LG describes it as the first certification under that framework for AI software intended for industrial robots.",
+      "The vision-language-action model turns visual information and instructions into actions for a robot. LG says it works alongside the company’s perception, motion-planning and navigation systems rather than controlling the complete machine on its own.",
+      "The evaluation also looked at the company’s development and operating practices, including data handling, model training and governance. LG says the review covered issues such as robustness, privacy and accountability. UL 3115 is an Outline of Investigation intended to work alongside applicable product safety standards.",
+      "LG says it ran an initial proof of concept with its CLOiD robot on a production line at its Tennessee factory. Data and verification results from that work helped inform the evaluation. The company did not announce a commercial rollout or report safety outcomes across factories.",
+      "The certification addresses a defined piece of software and the practices around it. It is not a certification of an entire robot or evidence that a particular installation is safe. Those questions depend on the machine, the task and the conditions in which it operates."
+    ],
+    "audio": {
+      "id": "181028de-4346-5cef-ba37-f8e09b1731e0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/181028de-4346-5cef-ba37-f8e09b1731e0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pittsburgh-robotics",
     "show_name": "Pittsburgh Robotics",
     "key": "pittsburgh-s-instinct-brings-robotic-grinding-to-foundries-2026-12-10",
