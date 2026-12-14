@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "title": "HumanoidDojo Adds a Shared Test Setup for Six Humanoid Robot Policies",
+    "description": "HumanoidDojo’s December 10 update gives researchers a common way to vary starting conditions and evaluate six humanoid robot policies. The evaluation update adds no new claim about what works in a factory or on a physical robot.",
+    "date": "2026-12-14T04:56:14Z",
+    "original": "2026-12-10",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/62f4077d-ad26-5534-aad0-05b0c20514c3.mp3",
+    "feed": "/robot-radio-feed/shows/sim-to-real/feed.xml",
+    "duration": 252,
+    "guid": "62f4077d-ad26-5534-aad0-05b0c20514c3"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "FlexQube Receives Component Orders for an Autonomous Tugger Expansion",

@@ -1,6 +1,29 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "humanoiddojo-adds-a-shared-test-setup-for-six-humanoid-robot-policies-2026-12-10",
+    "lang": "en",
+    "title": "HumanoidDojo Adds a Shared Test Setup for Six Humanoid Robot Policies",
+    "description": "HumanoidDojo’s December 10 update gives researchers a common way to vary starting conditions and evaluate six humanoid robot policies. The evaluation update adds no new claim about what works in a factory or on a physical robot.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://github.com/HumanoidDojo/HumanoidDojo-Benchmark",
+    "paragraphs": [
+      "The HumanoidDojo team’s December 10 repository update added a shared randomized evaluation with six model adapters. It separately published software configurations for training. The benchmark repository and its technical preprint preceded those updates.",
+      "The evaluator varies starting conditions and lets a policy act on new observations as the simulated robot moves. That makes it possible to test whether a policy can still complete the task when the scene doesn’t start exactly as it did in a demonstration.",
+      "An adapter brings a policy’s input and action formats into the shared interface. That helps researchers compare policies under common test conditions; it does not mean the policies were trained in the same way.",
+      "The original paper describes 40 tasks across four simulated environments in its main suite. It also describes distinct dexterity and touch tests and four tasks on a physical humanoid. The benchmark can report progress along the way, not just final success. Those results don’t establish whether a robot can do a whole job in a workplace."
+    ],
+    "audio": {
+      "id": "62f4077d-ad26-5534-aad0-05b0c20514c3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/62f4077d-ad26-5534-aad0-05b0c20514c3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "flexqube-receives-component-orders-for-an-autonomous-tugger-expansion-2026-12-12",
