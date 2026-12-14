@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "faraday-future-opens-bids-for-its-automotive-business-2026-12-13",
+    "lang": "en",
+    "title": "Faraday Future Opens Bids for Its Automotive Business",
+    "description": "Faraday Future says it engaged an investment bank and invited bids for its automotive business. It is an announced sale process, not a completed deal or new financing for robotics.",
+    "original": "2026-12-13",
+    "published": "2026-12-13",
+    "source": "https://www.businesswire.com/news/home/20261213608791/en/",
+    "paragraphs": [
+      "Faraday Future Intelligent Electric says it engaged a U.S. investment bank to run a competitive sale process for its automotive business and related assets. The company has invited bids but did not name a buyer or announce a signed sale.",
+      "The bidding process is distinct from the October acquisition of Faraday Future’s robotics business by the separately listed FF EAI Robotics Ecosystem. Faraday Future says it intends to focus on robotics-related AI and cabin applications outside the scope of that company.",
+      "The issuer’s press release was distributed at 4:58 p.m. Pacific on December 13. No purchase price or sale proceeds were disclosed, and the company cautioned that a sale might not close."
+    ],
+    "audio": {
+      "id": "e5d48980-b72d-568d-85ef-e4d0980dacc9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e5d48980-b72d-568d-85ef-e4d0980dacc9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotaxi-report",
     "show_name": "Robotaxi Report",
     "key": "hyundai-and-kia-detail-the-app-for-seoul-s-sangam-robotaxi-pilot-2026-12-13",
