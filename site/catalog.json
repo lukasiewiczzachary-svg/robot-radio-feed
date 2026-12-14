@@ -3,6 +3,28 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "the-packing-machine-that-counts-what-actually-arrives-1976-12-14",
+    "lang": "en",
+    "title": "The Packing Machine That Counts What Actually Arrives",
+    "description": "From the archive, joseph Greenwell’s U.S. patent, granted December 14, 1976 and assigned to R. A. Jones, describes a packing machine that counts incoming articles and uses those counts to decide when to move them. The proposed system organizes individual pieces into rows and layers before transferring groups toward a container.",
+    "original": "1976-12-14",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/7e/31/59/0e2d4cf8a7e2a7/US3996723.pdf",
+    "paragraphs": [
+      "Joseph Greenwell’s U.S. patent, granted December 14, 1976 and assigned to R. A. Jones, describes a packing machine that counts incoming articles and uses those counts to decide when to move them. The proposed system organizes individual pieces into rows and layers before transferring groups toward a container.",
+      "A photocell detects articles as they arrive. The apparatus moves a conveyor among receiving positions so it can build a partial group and give the next stage a group in the arrangement it needs. The patent describes trap-door transfers between stages and separate counters for organizing layers and filling containers. That gives the machine more information than a clock alone would provide about the items actually delivered to it.",
+      "The grant includes a worked packing example to illustrate how the counters can be set. The example is not a measurement of production speed or a promise that the machine never loses count. It shows the design decision at the center of the patent: coordinate the physical movement of articles with a running count of what has arrived."
+    ],
+    "audio": {
+      "id": "15e992b2-6861-55d7-ad55-560d3cba4ec1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/15e992b2-6861-55d7-ad55-560d3cba4ec1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "one-conveyor-drives-the-next-1954-12-14",
     "lang": "en",
     "title": "One Conveyor Drives the Next",
