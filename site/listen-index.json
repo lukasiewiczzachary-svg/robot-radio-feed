@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "South Korea Puts Lunar Landing on India Meeting Agenda",
+    "description": "South Korea’s space agency said its first joint working-group meeting with India would discuss civilian lunar landing and exploration cooperation. The announcement sets an agenda, not a new agreement.",
+    "date": "2026-12-14T07:05:16Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3fa169ba-cc9e-5920-89ff-64a4024dda08.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 305,
+    "guid": "3fa169ba-cc9e-5920-89ff-64a4024dda08"
+  },
+  {
+    "lang": "en",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "title": "A Tool Rack Held the Tool Until the Robot Wrist Latched",

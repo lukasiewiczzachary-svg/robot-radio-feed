@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "south-korea-puts-lunar-landing-on-india-meeting-agenda-2026-12-14",
+    "lang": "en",
+    "title": "South Korea Puts Lunar Landing on India Meeting Agenda",
+    "description": "South Korea’s space agency said its first joint working-group meeting with India would discuss civilian lunar landing and exploration cooperation. The announcement sets an agenda, not a new agreement.",
+    "original": "2026-12-14",
+    "published": "2026-12-14",
+    "source": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=587",
+    "paragraphs": [
+      "The Korea AeroSpace Administration posted the program at noon Korean time on December 14 (03:00 UTC). It scheduled the first joint space working-group meeting with India for December 15 in Bengaluru, with separate senior-level talks during the visit.",
+      "Lunar landing and exploration were on the announced agenda. South Korea targets a launch in 2032 for its own lunar lander and said it would discuss lessons from India’s Chandrayaan-3 mission. It did not announce a joint lander or a selected hardware partner.",
+      "The new working group follows a 2025 memorandum and the April summit. KASA separately identified satellite navigation and possible use of deep-space communications facilities for discussion. Those are distinct from the robotic lander project, and the December 14 release did not report a completed meeting."
+    ],
+    "audio": {
+      "id": "3fa169ba-cc9e-5920-89ff-64a4024dda08",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3fa169ba-cc9e-5920-89ff-64a4024dda08.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-tool-rack-held-the-tool-until-the-robot-wrist-latched-1994-12-13",
