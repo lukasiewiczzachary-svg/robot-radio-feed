@@ -1,6 +1,94 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-tool-rack-held-the-tool-until-the-robot-wrist-latched-1994-12-13",
+    "lang": "en",
+    "title": "A Tool Rack Held the Tool Until the Robot Wrist Latched",
+    "description": "From the archive: A December 13, 1994 patent by Whittington and Austin describes a tool rack that holds a tool holder while a robot wrist makes the connection.",
+    "original": "1994-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US5372567A/en",
+    "paragraphs": [
+      "A December 13, 1994 patent by Whittington and Austin describes a tool rack that holds a tool holder while a robot wrist makes the connection.",
+      "The rack exposes the holder for docking and only releases it after the wrist latches. The patent separates the mechanical handoff from deciding which tool to use.",
+      "The grant describes a proposed design, not an unattended changeover test or a cycle-time result."
+    ],
+    "audio": {
+      "id": "0fef8c72-cdd1-585a-ad7c-0f9297a746a5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0fef8c72-cdd1-585a-ad7c-0f9297a746a5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "vickers-added-a-passive-arm-to-track-a-tool-mount-1988-12-13",
+    "lang": "en",
+    "title": "Vickers Added a Passive Arm to Track a Tool Mount",
+    "description": "From the archive: A December 13, 1988 Vickers patent describes one version of a three-arm manipulator with an additional passive arm.",
+    "original": "1988-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US4790718A/en",
+    "paragraphs": [
+      "A December 13, 1988 Vickers patent describes one version of a three-arm manipulator with an additional passive arm.",
+      "The extra arm helps constrain the tool mount’s orientation and provides position feedback. It is not another powered arm responsible for driving the tool through space.",
+      "The printed report is a design description; it does not establish accuracy in an installation."
+    ],
+    "audio": {
+      "id": "91c10940-74c9-5f25-9952-842b6ce7ca93",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/91c10940-74c9-5f25-9952-842b6ce7ca93.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-wafer-scrubber-returned-each-wafer-to-its-original-slot-1977-12-13",
+    "lang": "en",
+    "title": "A Wafer Scrubber Returned Each Wafer to Its Original Slot",
+    "description": "From the archive: A December 13, 1977 patent by Hillman and Devico describes an automated silicon wafer scrubber that returns a wafer to the original cassette slot.",
+    "original": "1977-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US4062463A/en",
+    "paragraphs": [
+      "A December 13, 1977 patent by Hillman and Devico describes an automated silicon wafer scrubber that returns a wafer to the original cassette slot.",
+      "The return leaves the wafer slightly offset, so it does not obstruct sensing for the next pickup. The arm’s sensing function is separate from the vacuum used to hold the wafer at the scrubber.",
+      "This is the arrangement described in the grant, not a measured cleanliness or throughput result."
+    ],
+    "audio": {
+      "id": "72de3e41-52ad-5dd4-b183-57d9340daafe",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/72de3e41-52ad-5dd4-b183-57d9340daafe.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-renault-assembly-table-shared-several-working-heads-1966-12-13",
+    "lang": "en",
+    "title": "A Renault Assembly Table Shared Several Working Heads",
+    "description": "From the archive: A December 13, 1966 patent assigned to Renault describes an indexed assembly table that carries parts past several fixed working heads.",
+    "original": "1966-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US3290766A/en",
+    "paragraphs": [
+      "A December 13, 1966 patent assigned to Renault describes an indexed assembly table that carries parts past several fixed working heads.",
+      "One illustrated head places a spring using a magnet and a pushrod. A timed drive advances the table and holds it stationary while each head works.",
+      "The grant concerns coordinated stations and changeable tooling, not reported factory deployment or autonomous task selection."
+    ],
+    "audio": {
+      "id": "a1ecbeb4-6672-5a05-ae1a-8ae07a967846",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1ecbeb4-6672-5a05-ae1a-8ae07a967846.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-paper-gripper-reverses-when-it-touches-the-sheet-1955-12-13",

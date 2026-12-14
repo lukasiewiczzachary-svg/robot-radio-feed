@@ -1,6 +1,58 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Tool Rack Held the Tool Until the Robot Wrist Latched",
+    "description": "From the archive: A December 13, 1994 patent by Whittington and Austin describes a tool rack that holds a tool holder while a robot wrist makes the connection.",
+    "date": "2026-12-14T06:58:51Z",
+    "original": "1994-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0fef8c72-cdd1-585a-ad7c-0f9297a746a5.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 259,
+    "guid": "0fef8c72-cdd1-585a-ad7c-0f9297a746a5"
+  },
+  {
+    "lang": "en",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "title": "Vickers Added a Passive Arm to Track a Tool Mount",
+    "description": "From the archive: A December 13, 1988 Vickers patent describes one version of a three-arm manipulator with an additional passive arm.",
+    "date": "2026-12-14T06:58:51Z",
+    "original": "1988-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/91c10940-74c9-5f25-9952-842b6ce7ca93.mp3",
+    "feed": "/robot-radio-feed/shows/the-manipulation-lab/feed.xml",
+    "duration": 263,
+    "guid": "91c10940-74c9-5f25-9952-842b6ce7ca93"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Wafer Scrubber Returned Each Wafer to Its Original Slot",
+    "description": "From the archive: A December 13, 1977 patent by Hillman and Devico describes an automated silicon wafer scrubber that returns a wafer to the original cassette slot.",
+    "date": "2026-12-14T06:58:51Z",
+    "original": "1977-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/72de3e41-52ad-5dd4-b183-57d9340daafe.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 265,
+    "guid": "72de3e41-52ad-5dd4-b183-57d9340daafe"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Renault Assembly Table Shared Several Working Heads",
+    "description": "From the archive: A December 13, 1966 patent assigned to Renault describes an indexed assembly table that carries parts past several fixed working heads.",
+    "date": "2026-12-14T06:58:51Z",
+    "original": "1966-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a1ecbeb4-6672-5a05-ae1a-8ae07a967846.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 260,
+    "guid": "a1ecbeb4-6672-5a05-ae1a-8ae07a967846"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "A Paper Gripper Reverses When It Touches the Sheet",
