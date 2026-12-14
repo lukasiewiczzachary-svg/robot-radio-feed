@@ -1,6 +1,58 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "The Conveyor That Opens a Bigger Gap for Bigger Produce",
+    "description": "From the archive, on December 15, 1959, John F. Flodin received a U.S. patent for a conveyor that sorted farm produce by changing the space between its rollers. The same surface that carried the pieces forward decided where they dropped out. A piece that fit through an opening fell through. Anything too large kept moving. In one configuration, the gaps widened along the conveyor’s route, so smaller pieces dropped out before larger ones.",
+    "date": "2026-12-14T19:56:33Z",
+    "original": "1959-12-15",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7ac261c-1d40-50ac-abc9-0732a09f1850.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 260,
+    "guid": "d7ac261c-1d40-50ac-abc9-0732a09f1850"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "The Air Pulse That Turns Welding Studs the Right Way",
+    "description": "From the archive, a U.S. patent granted December 15, 1964, describes a way to feed welding studs into a machine with the same end facing forward. Donald Lanz’s design, assigned to Omark Industries, accepts one stud at a time. It uses a brief pulse of air to send the stud toward one of two outlets, depending on how the part is facing when it enters.",
+    "date": "2026-12-14T19:56:33Z",
+    "original": "1964-12-15",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f7b8cca6-17ae-568c-87e5-733ae710e5a5.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 284,
+    "guid": "f7b8cca6-17ae-568c-87e5-733ae710e5a5"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "Teaching a Robot Where to Grip a Part That Has Moved",
+    "description": "From the archive, a U.S. patent granted December 15, 1987, describes how an industrial robot could find a grip that had already been taught, even after a part moved or turned. Hiro Nakamura and four co-inventors filed the method assigned to Hitachi. Their design stores the desired grip relative to the part rather than to a fixed spot on the worktable.",
+    "date": "2026-12-14T19:56:33Z",
+    "original": "1987-12-15",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/32b28367-f7cc-522e-9861-9e28789f3883.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 258,
+    "guid": "32b28367-f7cc-522e-9861-9e28789f3883"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "Omron’s Compact Robot Makes the Mount Part of the Decision",
+    "description": "From the archive, on December 15, 2020, Omron announced that sales were starting for its i4L SCARA industrial robot. It offered reaches of 350, 450, and 550 millimeters and listed a maximum payload of five kilograms. But one of the most useful details in the announcement had nothing to do with reach or payload: Omron designed the arm to mount on either a tabletop or a wall without an extra adapter.",
+    "date": "2026-12-14T19:56:33Z",
+    "original": "2020-12-15",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/10d8b492-f614-5d43-a29d-6f608c91a3e2.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 273,
+    "guid": "10d8b492-f614-5d43-a29d-6f608c91a3e2"
+  },
+  {
+    "lang": "en",
     "show": "subsea-infrastructure-robotics",
     "show_name": "Subsea Infrastructure Robotics",
     "title": "A Cleaner Hull Is One Thing. Proving Fuel Savings Is Another.",
