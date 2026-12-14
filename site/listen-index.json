@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pittsburgh-robotics",
+    "show_name": "Pittsburgh Robotics",
+    "title": "Pittsburgh’s Instinct Brings Robotic Grinding to Foundries",
+    "description": "CoFound Partners says Pittsburgh’s Instinct Robotics emerged from stealth with $8 million in funding. The startup is adapting Carnegie Mellon research to grinding uneven castings at foundries.",
+    "date": "2026-12-14T03:02:17Z",
+    "original": "2026-12-10",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2a8c2a4b-40ce-5dbb-80db-9b1c6699c7a0.mp3",
+    "feed": "/robot-radio-feed/shows/pittsburgh-robotics/feed.xml",
+    "duration": 257,
+    "guid": "2a8c2a4b-40ce-5dbb-80db-9b1c6699c7a0"
+  },
+  {
+    "lang": "en",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "title": "HYPRLABS Reports a Paid Café Delivery With Roobot",
+    "description": "HYPRLABS says its Roobot made a paid delivery at the SHACK15 café in San Francisco. The announcement sets out a proposed restaurant fee and a future pilot, not a citywide launch.",
+    "date": "2026-12-14T03:02:17Z",
+    "original": "2026-12-10",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/43bd78eb-c5d1-5eeb-ab53-f18c8240f957.mp3",
+    "feed": "/robot-radio-feed/shows/food-service-robotics/feed.xml",
+    "duration": 258,
+    "guid": "43bd78eb-c5d1-5eeb-ab53-f18c8240f957"
+  },
+  {
+    "lang": "en",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "title": "Faraday Future Opens Bids for Its Automotive Business",

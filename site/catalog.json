@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pittsburgh-robotics",
+    "show_name": "Pittsburgh Robotics",
+    "key": "pittsburgh-s-instinct-brings-robotic-grinding-to-foundries-2026-12-10",
+    "lang": "en",
+    "title": "Pittsburgh’s Instinct Brings Robotic Grinding to Foundries",
+    "description": "CoFound Partners says Pittsburgh’s Instinct Robotics emerged from stealth with $8 million in funding. The startup is adapting Carnegie Mellon research to grinding uneven castings at foundries.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://cofoundpartners.com/blog/our-investment-in-instinct-robotics",
+    "paragraphs": [
+      "CoFound Partners says Pittsburgh’s Instinct Robotics grew out of Carnegie Mellon research funded by the ARM Institute. The team works from Mill 19 and is targeting repetitive foundry grinding that still has to account for differences between castings.",
+      "Instinct says the system scans a workpiece in three dimensions and generates a route for the grinding tool. The operator confirms the areas to work on. A scan-based route is not a claim that a machine can decide the finishing requirements without human involvement.",
+      "The investor reports that the first cell reached Harmony Castings in the summer and was working on production parts within a week. That is a dated account of one installation, not a measured rate for other factories."
+    ],
+    "audio": {
+      "id": "2a8c2a4b-40ce-5dbb-80db-9b1c6699c7a0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2a8c2a4b-40ce-5dbb-80db-9b1c6699c7a0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pittsburgh-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "hyprlabs-reports-a-paid-caf-delivery-with-roobot-2026-12-10",
+    "lang": "en",
+    "title": "HYPRLABS Reports a Paid Café Delivery With Roobot",
+    "description": "HYPRLABS says its Roobot made a paid delivery at the SHACK15 café in San Francisco. The announcement sets out a proposed restaurant fee and a future pilot, not a citywide launch.",
+    "original": "2026-12-10",
+    "published": "2026-12-13",
+    "source": "https://hypr.co/blog/meet-roobot-the-worlds-first-robo-courier",
+    "paragraphs": [
+      "HYPRLABS says the first paid delivery for its Roobot took place at a café at SHACK15 during the December 10 unveiling in San Francisco. The company describes the first paid work as café deliveries for patrons there.",
+      "The company designed the robot for streets, sidewalks and indoor restaurant pickup. From a restaurant’s point of view, the important distinction is where the handoff happens and which steps still take staff time. The launch did not measure that work across locations.",
+      "HYPRLABS describes a flat 10 percent platform fee for restaurants and no delivery fee for customers as its proposed terms. It says it intends to announce its first pilot city in 2027; it has not announced a public service start date."
+    ],
+    "audio": {
+      "id": "43bd78eb-c5d1-5eeb-ab53-f18c8240f957",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/43bd78eb-c5d1-5eeb-ab53-f18c8240f957.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "faraday-future-opens-bids-for-its-automotive-business-2026-12-13",
