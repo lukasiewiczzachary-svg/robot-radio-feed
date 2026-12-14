@@ -1,6 +1,72 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-paper-gripper-reverses-when-it-touches-the-sheet-1955-12-13",
+    "lang": "en",
+    "title": "A Paper Gripper Reverses When It Touches the Sheet",
+    "description": "From the archive: Headley Townsend Backhouse’s December 13, 1955 patent addresses a sheet whose curled edge can miss the alignment stop on a printing machine.",
+    "original": "1955-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US2726865A/en",
+    "paragraphs": [
+      "Headley Townsend Backhouse’s December 13, 1955 patent addresses a sheet whose curled edge can miss the alignment stop on a printing machine.",
+      "When the paper seals the opening on a suction gripper, the air pressure changes. The piston reverses and pulls the sheet toward the stops, using paper contact rather than a separate electronic sensor.",
+      "The patent describes how alignment should work; it gives no measured reliability gain."
+    ],
+    "audio": {
+      "id": "d649d519-3088-5b4a-8404-0f981325581b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d649d519-3088-5b4a-8404-0f981325581b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-truck-conveyor-that-extends-into-the-load-1949-12-13",
+    "lang": "en",
+    "title": "A Truck Conveyor That Extends Into the Load",
+    "description": "From the archive: Hilding Edwards’s December 13, 1949 patent describes a wheeled conveyor that can reach farther into a truck as goods are loaded. Workers still place the goods on the conveyor by hand.",
+    "original": "1949-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US2491255A/en",
+    "paragraphs": [
+      "Hilding Edwards’s December 13, 1949 patent describes a wheeled conveyor that can reach farther into a truck as goods are loaded. Workers still place the goods on the conveyor by hand.",
+      "The design changes the carrier chain’s path on the two sides by equal amounts when the frame slides. A separate drive chain and a neutral lock let the operator control the extension.",
+      "The printed patent documents the mechanism; it does not report operating speeds or adoption."
+    ],
+    "audio": {
+      "id": "61c66b96-3c49-549e-aab7-53c869ae9303",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/61c66b96-3c49-549e-aab7-53c869ae9303.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "hawai-i-s-first-tech-challenge-state-championship-concludes-2026-12-13",
+    "lang": "en",
+    "title": "Hawaiʻi’s FIRST Tech Challenge State Championship Concludes",
+    "description": "FIRST’s official record marks Hawaiʻi’s state championship complete in Kailua, with 24 match participants and seven advancement places allocated. The published results did not yet identify which teams earned those places.",
+    "original": "2026-12-13",
+    "published": "2026-12-13",
+    "source": "https://ftc-events.firstinspires.org/2026/USHICMP",
+    "paragraphs": [
+      "FIRST’s national event record marked the Hawaiʻi championship complete on December 13 at Le Jardin Academy in Kailua. It lists 24 match participants. The local organizer had announced a two-day event on December 12 and 13.",
+      "The official listing allocated seven places across the FIRST Championship and Premier Events, with three of those seven reserved for the FIRST Championship. Those are places available to the event, not a list of invitations already earned. The official rankings, playoffs and awards pages did not show results when checked.",
+      "The 2026–27 game manual describes teams of students building and programming robots that collect and place game pieces. The confirmed event record establishes participation, not individual match outcomes or award winners."
+    ],
+    "audio": {
+      "id": "d7735765-c904-5382-a273-5386c2b670bb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7735765-c904-5382-a273-5386c2b670bb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "curiosity-began-collecting-radiation-data-before-reaching-mars-2011-12-13",

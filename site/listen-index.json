@@ -1,6 +1,45 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Paper Gripper Reverses When It Touches the Sheet",
+    "description": "From the archive: Headley Townsend Backhouse’s December 13, 1955 patent addresses a sheet whose curled edge can miss the alignment stop on a printing machine.",
+    "date": "2026-12-14T06:20:41Z",
+    "original": "1955-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d649d519-3088-5b4a-8404-0f981325581b.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 257,
+    "guid": "d649d519-3088-5b4a-8404-0f981325581b"
+  },
+  {
+    "lang": "en",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "title": "A Truck Conveyor That Extends Into the Load",
+    "description": "From the archive: Hilding Edwards’s December 13, 1949 patent describes a wheeled conveyor that can reach farther into a truck as goods are loaded. Workers still place the goods on the conveyor by hand.",
+    "date": "2026-12-14T06:20:41Z",
+    "original": "1949-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/61c66b96-3c49-549e-aab7-53c869ae9303.mp3",
+    "feed": "/robot-radio-feed/shows/warehouse-on-wheels/feed.xml",
+    "duration": 255,
+    "guid": "61c66b96-3c49-549e-aab7-53c869ae9303"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Hawaiʻi’s FIRST Tech Challenge State Championship Concludes",
+    "description": "FIRST’s official record marks Hawaiʻi’s state championship complete in Kailua, with 24 match participants and seven advancement places allocated. The published results did not yet identify which teams earned those places.",
+    "date": "2026-12-14T06:20:40Z",
+    "original": "2026-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7735765-c904-5382-a273-5386c2b670bb.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 243,
+    "guid": "d7735765-c904-5382-a273-5386c2b670bb"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "Curiosity Began Collecting Radiation Data Before Reaching Mars",
