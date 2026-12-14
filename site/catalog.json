@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "subsea-infrastructure-robotics",
+    "show_name": "Subsea Infrastructure Robotics",
+    "key": "a-cleaner-hull-is-one-thing-proving-fuel-savings-is-another-2026-12-14",
+    "lang": "en",
+    "title": "A Cleaner Hull Is One Thing. Proving Fuel Savings Is Another.",
+    "description": "Neptune Robotics and DNV announced a memorandum of understanding on December 14, 2026, to assess Neptune’s robotic ship-hull inspection and cleaning. The work falls under the Maritime and Port Authority of Singapore’s In-Water Hull Inspection & Cleaning Innovation Programme. The organizations plan to review Neptune’s procedures, evidence, and data quality against regulatory and industry practices and develop principles for assessing biofouling, the buildup of organisms on submerged surfaces.",
+    "original": "2026-12-14",
+    "published": "2026-12-14",
+    "source": "https://www.prnewswire.com/apac/news-releases/neptune-robotics-and-dnv-sign-mou-on-robotic-hull-cleaning-and-inspection-standards-under-mpa-innovation-programme-302966438.html",
+    "paragraphs": [
+      "Neptune Robotics and DNV announced a memorandum of understanding on December 14, 2026, to assess Neptune’s robotic ship-hull inspection and cleaning. The work falls under the Maritime and Port Authority of Singapore’s In-Water Hull Inspection & Cleaning Innovation Programme. The organizations plan to review Neptune’s procedures, evidence, and data quality against regulatory and industry practices and develop principles for assessing biofouling, the buildup of organisms on submerged surfaces.",
+      "A robot can show that growth was removed from a patch of hull. That record alone cannot tell a shipowner how much less fuel the vessel used because of the cleaning. A ship might sail more slowly, carry a lighter load, or encounter different seas on its next voyage. The partners plan to develop an independent way to quantify fuel savings that can be attributed to cleaning, rather than relying on a simple before-and-after comparison.",
+      "The agreement starts that work; it does not deliver the assessment. The announcement gives no independently verified fuel-saving figure, awards no certification, and does not announce a new standard. The next thing to look for is a published method that lets another reviewer understand how a savings estimate was reached."
+    ],
+    "audio": {
+      "id": "86338a6e-1faf-43db-a5ce-49b091e02e62",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/86338a6e-1faf-43db-a5ce-49b091e02e62.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/subsea-infrastructure-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "path-robotics-plans-150-million-columbus-area-expansion-2026-12-14",
