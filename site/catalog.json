@@ -3,6 +3,72 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "the-dispenser-that-waits-for-a-can-1942-12-15",
+    "lang": "en",
+    "title": "The Dispenser That Waits for a Can",
+    "description": "From the archive, a U.S. patent granted December 15, 1942, describes a way to drop one tablet into each can on a packaging line. The patent, assigned to Morton Salt Company, uses a clutch to connect a continuously turning drive to the dispenser. The drive can keep moving when there is no can beneath the machine, while the dispensing mechanism waits for the next container.",
+    "original": "1942-12-15",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/96/1c/17/c7d11aa00c47db/US2304952.pdf",
+    "paragraphs": [
+      "A U.S. patent granted December 15, 1942, describes a way to drop one tablet into each can on a packaging line. The patent, assigned to Morton Salt Company, uses a clutch to connect a continuously turning drive to the dispenser. The drive can keep moving when there is no can beneath the machine, while the dispensing mechanism waits for the next container.",
+      "A passing can moves a switch arm, starting an electrical sequence that engages the clutch. A rotating feed disc positions tablets for discharge, and a plunger pushes a waiting tablet into the can. A second solenoid cuts power to the first so the trip mechanism can return promptly. The machine’s own motion governs the end of the cycle instead of relying on how long the can holds the switch arm.",
+      "The design separates the signal that starts the work from the power that carries it out. A gap in the stream of cans can therefore leave the dispenser waiting without stopping the running drive. The patent explains the proposed control but does not report a factory installation, an operating rate, or a jam rate."
+    ],
+    "audio": {
+      "id": "293a19db-cbdf-5809-afff-cca5284508fb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/293a19db-cbdf-5809-afff-cca5284508fb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "one-transfer-robot-for-several-welding-stations-1998-12-15",
+    "lang": "en",
+    "title": "One Transfer Robot for Several Welding Stations",
+    "description": "From the archive, on December 15, 1998, the U.S. Patent and Trademark Office granted Yasuhiro Nishi a patent assigned to Honda for a welding line that separates moving a frame from welding it. The patent illustrates the idea with a four-wheeled buggy frame. Preliminary jigs hold parts while they are joined into assemblies and then into a frame that still needs final welds. The transfer robot takes over after that preparation, not while the frame is still a collection of loose pieces.",
+    "original": "1998-12-15",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/92/fd/0b/12854d1ee20d3b/US5848747.pdf",
+    "paragraphs": [
+      "On December 15, 1998, the U.S. Patent and Trademark Office granted Yasuhiro Nishi a patent assigned to Honda for a welding line that separates moving a frame from welding it. The patent illustrates the idea with a four-wheeled buggy frame. Preliminary jigs hold parts while they are joined into assemblies and then into a frame that still needs final welds. The transfer robot takes over after that preparation, not while the frame is still a collection of loose pieces.",
+      "The main station puts several welding fixtures within the reach of one handling robot. That robot picks up a frame from the incoming line and hands it to a fixture, which holds the frame while dedicated welding robots work. The handler is then free for another transfer. In one arrangement the workstations spread out from the handler like spokes, and the same robot takes finished frames to the outgoing line.",
+      "A shared handler is still a single machine. If two stations finish at once, their transfers have to happen in sequence. The grant describes how a factory could split the jobs of welding and handling; it does not report measured cycle times, an installation, or how many robots a real line saved."
+    ],
+    "audio": {
+      "id": "2aefbf11-b245-5227-9b55-4f005adc55bf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2aefbf11-b245-5227-9b55-4f005adc55bf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-robot-arm-that-carries-a-wafer-past-its-neighbors-2009-12-15",
+    "lang": "en",
+    "title": "The Robot Arm That Carries a Wafer Past Its Neighbors",
+    "description": "From the archive, on December 15, 2009, the U.S. Patent and Trademark Office granted Seiko Instruments inventor Makoto Aso a patent on a machine for moving thin wafers. Getting a wafer out of its carrier is a close-clearance operation: the arm has to slip between levels, take the wafer's weight, and clear neighboring supports without striking them. Aso's design gives the arm two supports that taper at their tips to help it enter that space.",
+    "original": "2009-12-15",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/42/24/9a/e73552acf4261c/US7631911.pdf",
+    "paragraphs": [
+      "On December 15, 2009, the U.S. Patent and Trademark Office granted Seiko Instruments inventor Makoto Aso a patent on a machine for moving thin wafers. Getting a wafer out of its carrier is a close-clearance operation: the arm has to slip between levels, take the wafer's weight, and clear neighboring supports without striking them. Aso's design gives the arm two supports that taper at their tips to help it enter that space.",
+      "Once the arm is in place, it uses suction to keep the wafer steady. The patent describes evenly spaced holes across a fan-shaped region centered on the wafer to distribute stress. It also discusses static electricity, which can make a thin wafer vibrate when there is little room for its edge to move. The patent calls for applying suction after insertion and describes lifting the wafer clear of its supports before drawing it out.",
+      "The grant uses delivery to an inspection station as an example. The robot does not inspect the wafer; its job is to get it there. The patent documents the handling design, not a factory installation, an increase in throughput, or a measured drop in breakage."
+    ],
+    "audio": {
+      "id": "54cd2800-ce9b-5f05-a3f7-fd58bf37f5e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/54cd2800-ce9b-5f05-a3f7-fd58bf37f5e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "the-conveyor-that-opens-a-bigger-gap-for-bigger-produce-1959-12-15",
     "lang": "en",
     "title": "The Conveyor That Opens a Bigger Gap for Bigger Produce",
