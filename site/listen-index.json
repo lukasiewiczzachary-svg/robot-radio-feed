@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "title": "Mariner Two’s Forty-Two Minutes to Scan Venus",
+    "description": "From the archive, on December 14, 1962, the Jet Propulsion Laboratory expected Mariner Two to pass about twenty-one thousand miles from Venus. Its briefing described what the spacecraft was supposed to do during the encounter, not what it had already found. The main task was to examine the planet and its atmosphere without relying on a photograph of the surface through the clouds.",
+    "date": "2026-12-14T18:38:40Z",
+    "original": "1962-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/40c90006-9a52-5ec6-84f5-31c8906d2003.mp3",
+    "feed": "/robot-radio-feed/shows/orbit-workshop/feed.xml",
+    "duration": 280,
+    "guid": "40c90006-9a52-5ec6-84f5-31c8906d2003"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "The Packing Machine That Counts What Actually Arrives",
