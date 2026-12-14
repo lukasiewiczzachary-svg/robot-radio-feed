@@ -3,6 +3,50 @@
     "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
+    "key": "lento-tests-five-commands-on-robot-arms-2026-12-14",
+    "lang": "en",
+    "title": "Lento Tests Five Commands on Robot Arms",
+    "description": "An arXiv preprint listed December 14 tests a five-operation interface that lets a robot-use model act and check the result. The authors trained in simulation and report trials on three physical robots.",
+    "original": "2026-12-14",
+    "published": "2026-12-13",
+    "source": "https://arxiv.org/abs/2612.18627",
+    "paragraphs": [
+      "The authors submitted Lento 1.0 on December 11; arXiv included it in its December 14 robotics listings. The work is a preprint, not a workplace deployment.",
+      "The model works through five basic operations: locate an object, move to a pose, move relative to the current pose, control the gripper and finish. It uses observations after actions to decide what to do next.",
+      "The authors report about 6,600 simulated training trajectories. They separate four scored tabletop suites on one Franka arm from demonstrations on two different bimanual robots."
+    ],
+    "audio": {
+      "id": "2a60791c-b5f9-5e09-9e7a-858a54d88d6f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2a60791c-b5f9-5e09-9e7a-858a54d88d6f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "hanjin-and-gs-e-c-try-the-elevator-leg-of-apartment-delivery-2026-12-14",
+    "lang": "en",
+    "title": "Hanjin and GS E&C Try the Elevator Leg of Apartment Delivery",
+    "description": "Hanjin and GS E&C demonstrated a hybrid humanoid robot carrying a parcel through part of an apartment-delivery route at a test center. A pilot in occupied apartments is planned for March 2027.",
+    "original": "2026-12-14",
+    "published": "2026-12-13",
+    "source": "https://www.hanjin.com/kor/CMS/Board/Board.do?board_seq=1546&mCode=MN050&mgr_seq=2&mode=view",
+    "paragraphs": [
+      "Hanjin’s December 14 announcement says the companies signed a cooperation agreement and staged the December 11 demonstration at GS E&C’s proof-of-concept center in Yongin, South Korea.",
+      "The robot grasped and loaded an item, traveled autonomously outdoors on the site, entered a shared doorway, and took the elevator to the target floor. That was a test-center demonstration, not a delivery to a resident at an occupied apartment.",
+      "Hanjin plans to oversee delivery operations; GS E&C plans to provide trial infrastructure and connect the findings to residential design. A three-month joint pilot in occupied complexes is planned for the first half of 2027, starting in March."
+    ],
+    "audio": {
+      "id": "69a400cd-56c6-55bb-93f4-26306d63d681",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69a400cd-56c6-55bb-93f4-26306d63d681.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
     "key": "humanoiddojo-adds-a-shared-test-setup-for-six-humanoid-robot-policies-2026-12-10",
     "lang": "en",
     "title": "HumanoidDojo Adds a Shared Test Setup for Six Humanoid Robot Policies",
