@@ -3,6 +3,28 @@
     "date_policy": "editorial-date-v1",
     "show": "robotaxi-report",
     "show_name": "Robotaxi Report",
+    "key": "hyundai-and-kia-detail-the-app-for-seoul-s-sangam-robotaxi-pilot-2026-12-13",
+    "lang": "en",
+    "title": "Hyundai and Kia Detail the App for Seoul’s Sangam Robotaxi Pilot",
+    "description": "Hyundai and Kia say their Shucle platform will handle rider requests, dispatch and trip management for a planned robotaxi pilot in Seoul’s Sangam district. The city says free public rides are scheduled to begin December 15 in Digital Media City.",
+    "original": "2026-12-13",
+    "published": "2026-12-13",
+    "source": "https://www.hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform",
+    "paragraphs": [
+      "Hyundai and Kia say Seoul’s Sangam robotaxi pilot will use the Shucle app to connect riders with the cars. Their December 13 announcement describes how a request moves from the rider’s phone through dispatch and trip management, and how the operating system tracks the fleet. It does not say that public trips have begun.",
+      "Seoul says the pilot is scheduled to begin at 2 p.m. local time on Tuesday, December 15. The service is planned for Digital Media City in Sangam, in Mapo, with free weekday rides between 10 a.m. and 5 p.m. The city had already announced the launch date. The new detail is how Hyundai and Kia’s platform connects the passenger app and the service.",
+      "The platform’s role is not the same as the software that drives the car. RideFlux has said that the driver’s seat will be empty but a safety manager will occupy the front passenger seat. That makes this different from a service with nobody on board to supervise the vehicle."
+    ],
+    "audio": {
+      "id": "f8ca53f1-17a7-542b-8079-12539dc5667b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8ca53f1-17a7-542b-8079-12539dc5667b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
     "key": "tesla-makes-cybercab-available-in-miami-2026-12-10",
     "lang": "en",
     "title": "Tesla Makes Cybercab Available in Miami",
