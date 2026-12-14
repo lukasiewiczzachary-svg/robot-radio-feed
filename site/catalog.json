@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiosity-began-collecting-radiation-data-before-reaching-mars-2011-12-13",
+    "lang": "en",
+    "title": "Curiosity Began Collecting Radiation Data Before Reaching Mars",
+    "description": "From the archive: NASA and the Southwest Research Institute reported on December 13, 2011 that the Radiation Assessment Detector aboard NASA’s Mars Science Laboratory had started collecting data during its trip to Mars.",
+    "original": "2011-12-13",
+    "published": "2026-12-13",
+    "source": "https://science.nasa.gov/resource/mars-mission-begins-collecting-data-while-still-near-earth/",
+    "paragraphs": [
+      "NASA and the Southwest Research Institute reported on December 13, 2011 that the Radiation Assessment Detector aboard NASA’s Mars Science Laboratory had started collecting data during its trip to Mars.",
+      "SwRI dates the start of data collection to December 6. Measuring inside the spacecraft let the team study the radiation environment of the cruise, including interactions with shielding, while the trip was still in progress.",
+      "Landing at Gale Crater and measurement on the Martian surface were still future plans in that update."
+    ],
+    "audio": {
+      "id": "53eb4ce5-14b8-56c1-b313-1fb9d5a0ac84",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53eb4ce5-14b8-56c1-b313-1fb9d5a0ac84.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "abb-used-a-fourth-carriage-to-turn-a-robot-platform-2005-12-13",
+    "lang": "en",
+    "title": "ABB Used a Fourth Carriage to Turn a Robot Platform",
+    "description": "From the archive: ABB’s December 13, 2005 U.S. patent describes a robot platform moved by carriages on fixed parallel rails.",
+    "original": "2005-12-13",
+    "published": "2026-12-13",
+    "source": "https://patents.google.com/patent/US6974297B2/en",
+    "paragraphs": [
+      "ABB’s December 13, 2005 U.S. patent describes a robot platform moved by carriages on fixed parallel rails.",
+      "In the version that turns the platform around its axis, a powered fourth carriage acts through a link and lever. Other links determine how it moves and constrain its tilt.",
+      "The patent distinguishes this design from a position-only version; it does not give a factory performance measurement."
+    ],
+    "audio": {
+      "id": "e1fc1da3-5db6-5c9c-88cd-706cf38463d5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e1fc1da3-5db6-5c9c-88cd-706cf38463d5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "lento-tests-five-commands-on-robot-arms-2026-12-14",

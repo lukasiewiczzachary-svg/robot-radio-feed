@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "Curiosity Began Collecting Radiation Data Before Reaching Mars",
+    "description": "From the archive: NASA and the Southwest Research Institute reported on December 13, 2011 that the Radiation Assessment Detector aboard NASA’s Mars Science Laboratory had started collecting data during its trip to Mars.",
+    "date": "2026-12-14T06:14:26Z",
+    "original": "2011-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/53eb4ce5-14b8-56c1-b313-1fb9d5a0ac84.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 243,
+    "guid": "53eb4ce5-14b8-56c1-b313-1fb9d5a0ac84"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "ABB Used a Fourth Carriage to Turn a Robot Platform",
+    "description": "From the archive: ABB’s December 13, 2005 U.S. patent describes a robot platform moved by carriages on fixed parallel rails.",
+    "date": "2026-12-14T06:14:26Z",
+    "original": "2005-12-13",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e1fc1da3-5db6-5c9c-88cd-706cf38463d5.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 247,
+    "guid": "e1fc1da3-5db6-5c9c-88cd-706cf38463d5"
+  },
+  {
+    "lang": "en",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "title": "Lento Tests Five Commands on Robot Arms",
