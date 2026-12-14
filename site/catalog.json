@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "one-conveyor-drives-the-next-1954-12-14",
+    "lang": "en",
+    "title": "One Conveyor Drives the Next",
+    "description": "From the archive, theron E. Finstead’s U.S. patent, granted December 14, 1954, describes a way to transfer articles between conveyors without giving the receiving belt a separate motor. The design changes the shape of the existing belt’s path at the junction and uses that belt’s motion to help carry articles onto the next surface.",
+    "original": "1954-12-14",
+    "published": "2026-12-14",
+    "source": "https://patentimages.storage.googleapis.com/1b/6f/73/2d91119b3a61ae/US2696900.pdf",
+    "paragraphs": [
+      "Theron E. Finstead’s U.S. patent, granted December 14, 1954, describes a way to transfer articles between conveyors without giving the receiving belt a separate motor. The design changes the shape of the existing belt’s path at the junction and uses that belt’s motion to help carry articles onto the next surface.",
+      "A frame holds rollers that guide part of the original belt upward. An article climbs the short incline, crosses a transfer roller and reaches the auxiliary conveyor. Beneath the junction, the moving main belt turns a drive roller. Contact with that roller moves the auxiliary belt and the transfer roller. One moving belt brings the article to the junction and supplies motion at the crossing.",
+      "The patent also shows an adjustable support at the far end of the auxiliary conveyor. The design addresses two things that can cause a bad handoff: a change in surface height and a receiving surface that does not move with the article. The grant describes the proposed arrangement, not measured capacity or proof that it avoided jams."
+    ],
+    "audio": {
+      "id": "507cfc7e-da91-5451-893a-c12ac5d7bcf9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/507cfc7e-da91-5451-893a-c12ac5d7bcf9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "watching-a-machine-tools-path-before-the-first-cut-1982-12-14",
