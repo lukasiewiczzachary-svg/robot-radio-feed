@@ -1070,6 +1070,12 @@
             "links": {
               "spotify": "https://open.spotify.com/episode/3B7rm9mkQnaZ4YpXMK0aiK"
             }
+          },
+          "e5d48980-b72d-568d-85ef-e4d0980dacc9": {
+            "title": "Faraday Future Opens Bids for Its Automotive Business",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/3EPXwbp8bPBuidaSwitqAI"
+            }
           }
         }
       }
@@ -1138,6 +1144,12 @@
             "title": "Tesla Makes Cybercab Available in Miami",
             "links": {
               "spotify": "https://open.spotify.com/episode/1UpjIL6AAcr6v9P1fVV64R"
+            }
+          },
+          "f8ca53f1-17a7-542b-8079-12539dc5667b": {
+            "title": "Hyundai and Kia Detail the App for Seoul’s Sangam Robotaxi Pilot",
+            "links": {
+              "spotify": "https://open.spotify.com/episode/5thnqDhIgcVK6jgxLIoCOq"
             }
           }
         }
@@ -2199,7 +2211,14 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/pittsburgh-robotics/id6846187358"
         },
-        "episodes": {}
+        "episodes": {
+          "2a8c2a4b-40ce-5dbb-80db-9b1c6699c7a0": {
+            "title": "Pittsburgh’s Instinct Brings Robotic Grinding to Foundries",
+            "links": {
+              "apple": "https://podcasts.apple.com/us/podcast/pittsburghs-instinct-brings-robotic-grinding-to-foundries/id6846187358?i=1000807353020"
+            }
+          }
+        }
       }
     },
     "robot-training-data": {
@@ -2457,7 +2476,14 @@
         "links": {
           "apple": "https://podcasts.apple.com/us/podcast/food-service-robotics/id6846187026"
         },
-        "episodes": {}
+        "episodes": {
+          "43bd78eb-c5d1-5eeb-ab53-f18c8240f957": {
+            "title": "HYPRLABS Reports a Paid Café Delivery With Roobot",
+            "links": {
+              "apple": "https://podcasts.apple.com/us/podcast/hyprlabs-reports-a-paid-caf%C3%A9-delivery-with-roobot/id6846187026?i=1000807353401"
+            }
+          }
+        }
       }
     },
     "aerial-survey-robotics": {
