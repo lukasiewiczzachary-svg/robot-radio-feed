@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "key": "robots-face-mud-and-changing-light-at-hong-kong-finals-2026-12-14",
+    "lang": "en",
+    "title": "Robots Face Mud and Changing Light at Hong Kong Finals",
+    "description": "The organizers of the ATEC robotics competition said on December 14, 2026, that the two-day finals had ended the previous day near Hong Kong’s MacLehose Trail. A team that included researchers from Tsinghua University and the University of Hong Kong won the $150,000 top prize. The winning team described slick ground, fog, and shifting light during the event.",
+    "original": "2026-12-14",
+    "published": "2026-12-14",
+    "source": "https://www.sttinfo.fi/tiedote/72587940/atec2026-concludes-in-hong-kong-as-autonomous-robots-tackle-extreme-maclehose-trail-final?lang=en&publisherId=58763726",
+    "paragraphs": [
+      "The organizers of the ATEC robotics competition said on December 14, 2026, that the two-day finals had ended the previous day near Hong Kong’s MacLehose Trail. A team that included researchers from Tsinghua University and the University of Hong Kong won the $150,000 top prize. The winning team described slick ground, fog, and shifting light during the event.",
+      "Teams had five minutes to prepare and up to an hour to complete a sequence without human intervention. The tasks included off-road navigation, identifying and sorting waste, and crossing obstacles. Organizers reported that some robots left the course and others missed grasps or put items in the wrong bins. The results show how teams performed under competition rules, not how the robots would perform in routine service.",
+      "Organizers said they intend to release sensor and operating data from all runs. The announcement did not make the dataset available. If published, it could help researchers examine where runs broke down as well as what worked."
+    ],
+    "audio": {
+      "id": "c64df44d-bd72-4e51-a211-233d81895e2e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c64df44d-bd72-4e51-a211-233d81895e2e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-radio/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-dispenser-that-waits-for-a-can-1942-12-15",

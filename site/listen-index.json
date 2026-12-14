@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "robot-radio",
+    "show_name": "Robot Radio",
+    "title": "Robots Face Mud and Changing Light at Hong Kong Finals",
+    "description": "The organizers of the ATEC robotics competition said on December 14, 2026, that the two-day finals had ended the previous day near Hong Kong’s MacLehose Trail. A team that included researchers from Tsinghua University and the University of Hong Kong won the $150,000 top prize. The winning team described slick ground, fog, and shifting light during the event.",
+    "date": "2026-12-14T20:06:49Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c64df44d-bd72-4e51-a211-233d81895e2e.mp3",
+    "feed": "/robot-radio-feed/shows/robot-radio/feed.xml",
+    "duration": 262,
+    "guid": "c64df44d-bd72-4e51-a211-233d81895e2e"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "The Dispenser That Waits for a Can",
