@@ -153,10 +153,7 @@
 </item>
 <item>
 <title>When a Spoken Request Became a Robotic Assembly</title>
-<description>A design program can draw a stool with a seat and legs. That doesn&#x27;t tell a robot whether the parts on its bench can make those legs, or whether it can still reach the last connection after placing the seat. In a December 5 report, MIT&#x27;s Morningside Academy for Design describes a research prototype that takes a spoken request, revises the generated shape around those physical limits, and has a robot assemble it.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-spoken-request-became-a-robotic-assembly-2025-12-05/
-Original source: https://news.mit.edu/2025/mit-researchers-speak-objects-existence-using-ai-robotics-1205</description>
+<description>&lt;p&gt;MIT reported on December 5, 2025 that a research system could take a spoken request for an object and have a robot assemble a version of it. A virtual stool may look finished, but the system still has to choose pieces that exist on the bench and leave the arm a way to reach each connection. The episode follows the gap between generating a shape and planning a build. MIT showed a research prototype working with modular parts, not a machine that can fabricate any object someone can describe.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-spoken-request-became-a-robotic-assembly-2025-12-05/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://news.mit.edu/2025/mit-researchers-speak-objects-existence-using-ai-robotics-1205&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell&quot;&gt;The Robot Cell&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/&quot;&gt;How ROS-Industrial reached industrial robot arms&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>244</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -216,10 +213,7 @@ Original source: https://news.mit.edu/2025/mit-researchers-speak-objects-existen
 </item>
 <item>
 <title>When ROS Moved Into the Factory</title>
-<description>In his December 4, 2012 assessment of the Robot Operating System, Brian Gerkey cited ROS-Industrial as an example of open robotics software reaching beyond the lab. The Robot Cell traces how Southwest Research Institute, Motoman Robotics and Willow Garage demonstrated a preliminary arm interface, and how a proposed consortium would turn that work into shared tools, testing and support.
-
-Read the article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/
-Original source: https://www.osrfoundation.org/ros-five-years/index.html</description>
+<description>&lt;p&gt;On December 4, 2012, Brian Gerkey looked back at five years of the Robot Operating System and singled out ROS-Industrial as evidence that the tools were leaving the research lab. Southwest Research Institute, Motoman Robotics and Willow Garage had already demonstrated a preliminary interface to an industrial arm. The episode traces what an open interface could let developers share, and what still needed testing and support on production equipment. A prototype link to one robot did not mean factories had adopted the software broadly.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-ros-moved-into-the-factory-2012-12-04/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.osrfoundation.org/ros-five-years/index.html&quot;&gt;Original source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell&quot;&gt;The Robot Cell&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/when-a-spoken-request-became-a-robotic-assembly-2025-12-05/&quot;&gt;MIT tests a robot that assembles objects from spoken requests&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>451</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
