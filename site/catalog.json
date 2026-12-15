@@ -1,6 +1,49 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-1958-conveyor-stood-cartons-upright-1958-12-16",
+    "lang": "en",
+    "title": "How a 1958 Conveyor Stood Cartons Upright",
+    "description": "A U.S. patent granted December 16, 1958, shows how a continuous conveyor could take a flat carton from a stack, open it and stand it upright in its carrier.",
+    "original": "1958-12-16",
+    "published": "2026-12-15",
+    "source": "https://patents.google.com/patent/US2864288A/en",
+    "paragraphs": [
+      "Harry E. Engleson and Elmer D. Sramek’s patent, assigned to the F. B. Redington Company, describes a machine that feeds collapsed cartons from a magazine into carriers. Each carton has to open and turn upright before it can continue down the line.",
+      "The design coordinates the motion of the carton and the carrier so the carton arrives upright without a separate stop for the whole conveyor. The patent explains a proposed mechanism; it does not establish that a factory installed it or measure how quickly it worked."
+    ],
+    "audio": {
+      "id": "4ef6614c-ec12-454d-9606-2b7fe9c7b756",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4ef6614c-ec12-454d-9606-2b7fe9c7b756.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "sunrise-robotics-announces-40-million-to-expand-factory-robot-deployments-2026-12-01",
+    "lang": "en",
+    "title": "Sunrise Robotics Announces $40 Million to Expand Factory Robot Deployments",
+    "description": "Slovenia’s Sunrise Robotics announced $40 million in equity and debt led by Atomico. The company plans to put more robotic workstations into factories and move beyond its initial electronics work.",
+    "original": "2026-12-01",
+    "published": "2026-12-15",
+    "source": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe",
+    "paragraphs": [
+      "Sunrise Robotics announced $40 million in Series A financing from Ljubljana on December 1. Participating investor Heliad confirmed Atomico led the round. The total combines equity and debt; the split was not disclosed.",
+      "The company says its standard workstation uses two robot arms and is trained in a virtual model of the station before installation. It says one electronics cell handles more than a thousand units a day. That is a claim about one cell, not a measured average for a fleet.",
+      "The financing is intended to support more deployments at existing customers, expansion beyond electronics and additional hiring. Those are plans, not completed installations or reported financial results."
+    ],
+    "audio": {
+      "id": "991f4750-649f-4d3c-8f43-eacf4860caac",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/991f4750-649f-4d3c-8f43-eacf4860caac.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "key": "robots-face-mud-and-changing-light-at-hong-kong-finals-2026-12-14",

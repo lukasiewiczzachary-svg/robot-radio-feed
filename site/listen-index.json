@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "How a 1958 Conveyor Stood Cartons Upright",
+    "description": "A U.S. patent granted December 16, 1958, shows how a continuous conveyor could take a flat carton from a stack, open it and stand it upright in its carrier.",
+    "date": "2026-12-15T10:58:05Z",
+    "original": "1958-12-16",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4ef6614c-ec12-454d-9606-2b7fe9c7b756.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 244,
+    "guid": "4ef6614c-ec12-454d-9606-2b7fe9c7b756"
+  },
+  {
+    "lang": "en",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "title": "Sunrise Robotics Announces $40 Million to Expand Factory Robot Deployments",
+    "description": "Slovenia’s Sunrise Robotics announced $40 million in equity and debt led by Atomico. The company plans to put more robotic workstations into factories and move beyond its initial electronics work.",
+    "date": "2026-12-15T10:58:05Z",
+    "original": "2026-12-01",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/991f4750-649f-4d3c-8f43-eacf4860caac.mp3",
+    "feed": "/robot-radio-feed/shows/robotics-capital/feed.xml",
+    "duration": 264,
+    "guid": "991f4750-649f-4d3c-8f43-eacf4860caac"
+  },
+  {
+    "lang": "en",
     "show": "robot-radio",
     "show_name": "Robot Radio",
     "title": "Robots Face Mud and Changing Light at Hong Kong Finals",
