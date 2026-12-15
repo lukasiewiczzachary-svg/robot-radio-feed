@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "title": "Urban Infrastructure Group Starts Developing a Concrete-Finishing Robot",
+    "description": "In a December 14 announcement, Ontario contractor Urban Infrastructure Group said it had begun developing a battery-electric system intended to help crews level and trowel concrete basement slabs under operator supervision. The company outlined six development phases through April 2028, but said funding to complete the program was not secured. This is an early-stage project, not a product launch or a report of measured field performance.",
+    "date": "2026-12-15T11:01:40Z",
+    "original": "2026-12-14",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ab25491b-150a-40e6-a526-06998b7425c2.mp3",
+    "feed": "/robot-radio-feed/shows/the-automated-jobsite/feed.xml",
+    "duration": 279,
+    "guid": "ab25491b-150a-40e6-a526-06998b7425c2"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "How a 1958 Conveyor Stood Cartons Upright",

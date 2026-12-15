@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "urban-infrastructure-group-starts-developing-a-concrete-finishing-robot-2026-12-14",
+    "lang": "en",
+    "title": "Urban Infrastructure Group Starts Developing a Concrete-Finishing Robot",
+    "description": "In a December 14 announcement, Ontario contractor Urban Infrastructure Group said it had begun developing a battery-electric system intended to help crews level and trowel concrete basement slabs under operator supervision. The company outlined six development phases through April 2028, but said funding to complete the program was not secured. This is an early-stage project, not a product launch or a report of measured field performance.",
+    "original": "2026-12-14",
+    "published": "2026-12-15",
+    "source": "https://www.newsfilecorp.com/release/328569",
+    "paragraphs": [
+      "The company said planning began early in 2026 and that site testing and concrete-sensing work began in October. It updated its development plan in November to cover six phases through April 2028. Those phases include work on the finishing mechanism, movement and navigation, and later operator testing. They are plans, not completed milestones.",
+      "UIG says the electric design is intended to reduce reliance on gasoline-powered trowels in enclosed basements. The announcement gives no measured exhaust reduction or finishing results. The company says it expects to conduct trials on its own sites with an operator present throughout, and it has not secured all the money needed to complete the program."
+    ],
+    "audio": {
+      "id": "ab25491b-150a-40e6-a526-06998b7425c2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ab25491b-150a-40e6-a526-06998b7425c2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "how-a-1958-conveyor-stood-cartons-upright-1958-12-16",
