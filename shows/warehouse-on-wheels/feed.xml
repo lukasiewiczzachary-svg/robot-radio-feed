@@ -113,14 +113,7 @@ Original source: https://bostondynamics.com/news/boston-dynamics-stretch-robots-
 </item>
 <item>
 <title>A Crane That Reads a Punched Card</title>
-<description>A March 31, 1970 patent describes a warehouse crane that can store one load and retrieve another on the same trip. An operator issues orders from a fixed station with punched cards. One reader accepts the storage order; another accepts the retrieval order.
-
-The crane has to translate each order into several motions. A bridge travels along the warehouse, a trolley moves across it and a hoist brings the fork to the appropriate level. The patent describes coded position markers and readers that tell the controller where those parts are. Comparing actual and desired position gives the controller information about direction and remaining distance.
-
-A card can name the intended bin, but it does not confirm that a fork is aligned or that an article is ready to be transferred. The patent separates destination, position and the conditions that allow the next movement. It presents a design for doing both jobs on one trip, not evidence of installation at a named warehouse or a measured improvement in throughput.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/cotton-crane-punched-card-1970-03-31/
-Original source: https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf</description>
+<description><![CDATA[<p>A U.S. patent granted March 31, 1970 describes a warehouse crane that could store one load and retrieve another during the same trip. An operator issued orders from a fixed station using punched cards, with separate readers for storage and retrieval.</p><p>The cards told the crane where to go. Position markers helped it track the bridge, trolley and hoist as it moved. The patent describes how that design would work, not a measured throughput gain or an installation at a named warehouse.</p><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/warehouse-on-wheels/en/cotton-crane-punched-card-1970-03-31/">Read the Robot Radio article</a> · <a href="https://patentimages.storage.googleapis.com/63/7b/b5/5587feb0eb0b1e/US3504245.pdf">Original U.S. patent</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=warehouse-on-wheels">Warehouse on Wheels</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>242</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
