@@ -64,24 +64,7 @@ Original source: https://www.prnewswire.com/news-releases/sarcos-robotics-named-
 </item>
 <item>
 <title>Why a Steep Slope Changes the Job of a Wearable Robot</title>
-<description>On November 29, 2017, Panasonic reported the first exhibition of ATOUN’s TABITO-03 forestry prototype in Tokyo. The same powered suit was designed to assist a step uphill and resist knee movement on the way downhill.
-
-At a robotics exhibition in Tokyo this week, a public research booth gave visitors their first look at a wearable power assist suit built with forestry work in mind. It was not sitting on a sales floor. It was sitting in a research corner, presented as a prototype still being shaped by an ongoing development effort rather than something ready to walk out the door with a buyer.
-
-The pitch behind the device is simple to state and harder to deliver. Forest workers spend long hours moving across uneven, sloped ground, often carrying tools or materials, and the physical toll of that terrain adds up across a shift. A wearable structure built around the hips and knees aims to take some of that toll off the body by adding power exactly where walking demands it.
-
-What stood out in the showcase was the attention paid to the difference between walking uphill and walking downhill. Those are not mirror images of the same motion. Climbing asks the legs to generate lift, pushing the body upward against gravity with each step. Descending asks the legs to do something closer to the opposite, absorbing and controlling the body's downward momentum so a step does not turn into a stumble.
-
-Because those two demands are so different, the exhibitor described assistance that is not a single constant push. Going uphill, the design is meant to help carry the leg through the lifting part of a step. Going downhill, the intent is to apply resistance at the knee, giving a measure of checked movement rather than added lift. The underlying idea is that a wearable assist has to change its behavior depending on which way the ground is sloping, not simply add strength in one direction.
-
-To do that kind of switching, the suit relies on sensors placed underfoot to read pressure and sensors at the joints to read angle. Together those readings are meant to let onboard systems infer posture, broadly where the body is in a step and which direction the slope is pulling it, and time the motor assistance to match. Four motors, one at each hip side and one at each knee, were described as the units doing the physical work once that timing decision is made.
-
-The numbers released alongside the showcase describe battery life of roughly three hours and a reduction in muscular load reported at up to seventeen percent. Those are figures the exhibitor is putting forward about its own prototype. A reported load reduction is a measured quantity, not a safety claim, and the distance between the two matters. A suit that measurably eases muscular effort in testing is not the same thing as a suit proven to make a given task safer in the varied, unpredictable conditions of actual forest terrain.
-
-That gap is also why development status deserves its own mention, separate from the technology itself. The announcement tied to this showcase is around a consortium effort, and the stated target for commercial viability sits years out, not a release date on a shelf. A booth appearance at a trade exhibition is a milestone in a longer development arc. It is evidence of progress, not evidence of a product that workers are currently wearing on the job.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29/
-Original source: https://news.panasonic.com/global/topics/5160</description>
+<description><![CDATA[<p>At the November 2017 International Robot Exhibition in Tokyo, Panasonic reported the first public showing of ATOUN’s TABITO-03 forestry prototype. Pressure sensors underfoot and angle sensors at the joints informed the motor assistance: the suit was designed to help lift the leg uphill and resist knee motion downhill.</p><p>Panasonic reported a muscular-load reduction of up to 17 percent. That figure was the exhibitor’s claim about a prototype, not proof of safer forestry work or commercial availability.</p><p><a href="https://news.panasonic.com/global/topics/5160">Original Panasonic report, November 29, 2017</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance">Wearable Assistance</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/mit-studies-how-people-adapt-their-walking-without-losing-stability-2024-12-18/">MIT Studies How People Adapt Their Walking Without Losing Stability</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>338</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -143,11 +126,7 @@ Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPd
 </item>
 <item>
 <title>A wearable prototype explores how to create exercise resistance in space</title>
-<description>A NASA archive record dated January 13, 2015 describes a research testbed called the Hopper for creating exercise resistance with a wearable robot. The study looked at how to apply load to a person through a compact system for use in a setting where ordinary weight-bearing exercise is difficult.
-
-The episode distinguishes the experimental device from a demonstrated treatment. NASA’s record places the work alongside other studies of wearable systems for measuring strength and exercising particular muscles. A device being able to apply resistance is one result; showing that it can preserve bone or muscle over a spaceflight would require different evidence. The source is a proof-of-concept report.
-
-Original source: https://ntrs.nasa.gov/citations/20150001646</description>
+<description><![CDATA[<p>In a January 13, 2015 workshop abstract, NASA and IHMC researchers described the Hopper: a wearable testbed designed to create exercise resistance without relying on the wearer’s weight. Motors at the knees apply a controlled load between the torso and the feet, so the design can reproduce part of the resistance of a squat even in microgravity.</p><p>The abstract also discusses earlier tests on a different device, the X1. Those results are not evidence that the Hopper prevented bone or muscle loss on a spaceflight. The Hopper was a proof of concept for applying load, not a demonstrated treatment.</p><p><a href="https://ntrs.nasa.gov/citations/20150001646">Original NASA workshop abstract</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance">Wearable Assistance</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29/">Why a Steep Slope Changes the Job of a Wearable Robot</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>274</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
