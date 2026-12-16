@@ -27,7 +27,7 @@
 </item>
 <item>
 <title>When a Wrist Interface Was Tested on the Bench</title>
-<description>A December 2, 2021 study by Jaeyong Lee, Hyungjoo Kim and Woosung Yang examined how a prototype wrist interface moved, applied torque and responded to change. The bench results and simulation did not assess how a wearer would experience the device.</description>
+<description><![CDATA[<p>In a December 2, 2021 paper, Jaeyong Lee, Hyungjoo Kim and Woosung Yang described a robotic wrist interface whose motors sit on a fixed base rather than on its moving links. The parallel mechanism lets the motors work together to rotate the interface and apply torque.</p><p>The team examined the mechanism in simulation and on a bench prototype. The paper did not test how the device felt to a wearer or show a rehabilitation benefit.</p><p><a href="https://www.mdpi.com/1424-8220/21/23/8073">Original Sensors paper</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance">Wearable Assistance</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29/">Why a Steep Slope Changes the Job of a Wearable Robot</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>329</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -138,11 +138,7 @@ Original source: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPd
 </item>
 <item>
 <title>A powered artificial arm needs both a command and a power source</title>
-<description>An October 30, 1970 review looks at externally powered artificial arms and related devices. It distinguishes the energy source that moves a mechanism from the signal that tells it what to do. The author reviews myoelectric control based on muscle activity and compares different ways to supply power, while noting practical limits involving electrodes, size and weight.
-
-The episode follows that separation between control and movement. A motor can supply force, but it still needs a usable command and a way to respond to the person. The review describes work and limitations known at the time, not a recommendation for any particular prosthesis or person.
-
-Original source: https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/ja/</description>
+<description><![CDATA[<p>In an October 30, 1970 review, Shuichi Kakurai separated two problems in powered artificial arms: finding a usable signal to control movement and supplying the energy that makes movement possible. He describes control signals drawn from muscle activity alongside electric, pneumatic and hydraulic power sources.</p><p>The review reports limits including electrode placement, size and weight. It summarizes devices known at the time, rather than comparing outcomes or recommending a prosthesis for an individual.</p><p><a href="https://www.jstage.jst.go.jp/article/jsmbe1963/8/5/8_5_337/_article/-char/en">Original 1970 review</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=wearable-assistance">Wearable Assistance</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/wearable-assistance/en/why-a-steep-slope-changes-the-job-of-a-wearable-robot-2017-11-29/">Why a Steep Slope Changes the Job of a Wearable Robot</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>291</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
