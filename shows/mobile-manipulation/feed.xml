@@ -18,7 +18,10 @@
 
 CAMo sends collected data for later model adjustment rather than treating each encounter as a self-contained problem. The report also describes human intervention data used to help improve navigation. The episode draws a line between collecting new examples without constant supervision and being able to do every task without help. They are different tests of independence.
 
-Original source: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html</description>
+Original source: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-73.html
+
+Related listening:
+• Robot Reinforcement Learning, on how feedback changes a grasp: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>286</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
