@@ -84,7 +84,7 @@ Original source: https://www.hayabusa2.jaxa.jp/en/topics/20201204_ts3/&lt;p&gt;R
 
 <item>
 <title>Learning to Drive a Robot on Delay</title>
-<description>How do you guide a robot when its picture arrives late? Orbit Workshop starts with a Johns Hopkins laboratory paper published December 1, 2021, then compares two earlier NASA and European Space Agency experiments that put the operator in orbit and the rover on Earth. The three studies separate what people could see, how hard they had to work, and what the robots actually completed.</description>
+<description><![CDATA[<p>How do you guide a robot when its picture arrives late? Orbit Workshop starts with a Johns Hopkins laboratory paper published December 1, 2021, then compares two earlier NASA and European Space Agency experiments that put the operator in orbit and the rover on Earth. The three studies separate what people could see, how hard they had to work, and what the robots actually completed.</p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/orbit-workshop/en/nasa-crew-logistics-testbed-2024-12-10/">Where Robots Can Rehearse Work Inside a Habitat</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/planetary-rovers/en/a-moon-rehearsal-in-a-rock-yard-2017-12-04/">A Moon Rehearsal in a Rock Yard</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>476</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -239,14 +239,7 @@ Original source: https://ntrs.nasa.gov/api/citations/19950005894/downloads/19950
 </item>
 <item>
 <title>Where Robots Can Rehearse Work Inside a Habitat</title>
-<description>A NASA facility report dated December 10, 2024 describes a testbed where teams can try out robotic work intended for the inside of a habitat, rover cabin, or station module. The facility offers physical mockups, including hatches, stowage fixtures and cargo bags, as well as robots and simulations.
-
-Teams can work from a separate operator station. The lab can vary the quality of the connection and expose a test to delays or interruptions. A local demonstration may show that a machine can move an object cleanly; a remote test asks whether the operator can still supervise the same task when information reaches them late or not at all.
-
-The report describes a ground test facility, not an announcement that a robot completed a job in space. It distinguishes simulations already available from work planned to make simulated behavior closer to what hardware does.
-
-Read the whole article: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/orbit-workshop/en/nasa-crew-logistics-testbed-2024-12-10/
-Original source: https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf</description>
+<description><![CDATA[<p>A NASA facility report dated December 10, 2024 describes a testbed where teams can try out robotic work intended for the inside of a habitat, rover cabin, or station module. The facility offers physical mockups, including hatches, stowage fixtures and cargo bags, as well as robots and simulations.</p><p>Teams can work from a separate operator station. The lab can vary the quality of the connection and expose a test to delays or interruptions. A local demonstration may show that a machine can move an object cleanly; a remote test asks whether the operator can still supervise the same task when information reaches them late or not at all.</p><p>The report describes a ground test facility, not an announcement that a robot completed a job in space. It distinguishes simulations already available from work planned to make simulated behavior closer to what hardware does.</p><p><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/orbit-workshop/en/nasa-crew-logistics-testbed-2024-12-10/">Read the full Robot Radio article</a> · <a href="https://ntrs.nasa.gov/api/citations/20240013956/downloads/iMETRO%20Year%202%20Poster.pdf">Original NASA source</a></p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/orbit-workshop/en/learning-to-drive-a-robot-on-delay-2021-12-01/">Learning to Drive a Robot on Delay</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/orbit-workshop/en/a-floating-camera-gets-another-check-inside-kibo-2023-12-05/">A Floating Camera Gets Another Check Inside Kibo</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>267</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
