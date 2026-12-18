@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "the-arm-that-set-a-seismometer-on-mars-2018-12-19",
+    "lang": "en",
+    "title": "The Arm That Set a Seismometer on Mars",
+    "description": "From the archive. On December 19, 2018, NASA’s InSight lander used its robotic arm to set the SEIS seismometer on the surface of Mars. The deployment image shows the instrument on the ground before the team finished preparing it for measurements.",
+    "original": "2018-12-19",
+    "published": "2026-12-18",
+    "source": "https://www.jpl.nasa.gov/images/pia22956-seis-deployed-on-mars/",
+    "paragraphs": [
+      "InSight could not drive to another spot after landing. Engineers used its cameras to evaluate the ground in reach of the arm. NASA reported that the instrument ended up about 1.6 meters from the lander, near the arm’s reach limit in that direction.",
+      "The arm set down the seismometer while a tether still connected it to the lander. NASA called the move the first robotic placement of a seismometer on the surface of another planet.",
+      "The placement photograph shows an instrument in position, not a measurement. The team still needed to check the tether, prepare the sensor for measurements, and deploy the separate wind and thermal shield."
+    ],
+    "audio": {
+      "id": "f4d6c1c9-3bb4-4f0d-aadf-63431a09d6a0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4d6c1c9-3bb4-4f0d-aadf-63431a09d6a0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "urban-infrastructure-group-starts-developing-a-concrete-finishing-robot-2026-12-14",

@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "title": "The Arm That Set a Seismometer on Mars",
+    "description": "From the archive. On December 19, 2018, NASA’s InSight lander used its robotic arm to set the SEIS seismometer on the surface of Mars. The deployment image shows the instrument on the ground before the team finished preparing it for measurements.",
+    "date": "2026-12-18T18:01:02Z",
+    "original": "2018-12-19",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4d6c1c9-3bb4-4f0d-aadf-63431a09d6a0.mp3",
+    "feed": "/robot-radio-feed/shows/orbit-workshop/feed.xml",
+    "duration": 250,
+    "guid": "f4d6c1c9-3bb4-4f0d-aadf-63431a09d6a0"
+  },
+  {
+    "lang": "en",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "title": "Urban Infrastructure Group Starts Developing a Concrete-Finishing Robot",
