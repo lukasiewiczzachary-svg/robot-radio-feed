@@ -1,6 +1,50 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "fujitsu-fanucs-robot-hand-leaves-room-for-the-workpiece-1984-12-18",
+    "lang": "en",
+    "title": "Fujitsu Fanuc’s Robot Hand Leaves Room for the Workpiece",
+    "description": "From the archive. On December 18, 1984, a U.S. patent issued to three inventors at Fujitsu Fanuc described a robot double hand with aligned openings in the plates between its two grips. The openings let the hand move along a workpiece to choose a new grip.",
+    "original": "1984-12-18",
+    "published": "2026-12-18",
+    "source": "https://patents.google.com/patent/US4488746A/en",
+    "paragraphs": [
+      "The patent uses a lathe as its example. A part that needs machining at both ends has to be taken back to the chuck with the machined end held so the other end can be worked. The older procedure described in the patent set the piece down and inverted the double hand before taking another grip.",
+      "The proposed design gave the workpiece clearance through the plates. With the part upright on a table, the hand could move lengthwise relative to it and take a grip at a different point. The hand did not do the machining or remove the need for the table.",
+      "The grant names Hajimu Inaba, Shinsuke Sakakibara and Ryo Nihei. The patent describes their mechanism; it does not establish installation, production time saved or factory results."
+    ],
+    "audio": {
+      "id": "f5b65bdb-496d-588c-a779-20348718161e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f5b65bdb-496d-588c-a779-20348718161e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-hangers-position-sent-it-to-the-right-store-1956-12-18",
+    "lang": "en",
+    "title": "A Hanger’s Position Sent It to the Right Store",
+    "description": "From the archive. In a U.S. patent granted December 18, 1956, William J. Keuper showed how a conveyor could route hanging garments to one of several collecting rails, based on where an operator first loaded the hanger.",
+    "original": "1956-12-18",
+    "published": "2026-12-18",
+    "source": "https://patents.google.com/patent/US2774458A/en",
+    "paragraphs": [
+      "Keuper’s example was a central dry-cleaning plant that served several stores. An operator read the garment’s marking and chose a slot across the moving carrier. The slot encoded which collecting rail would receive the hanger.",
+      "The collecting rails met the moving hangers at staggered positions. As a hanger passed its matching rail, the rail took it off the carrier and directed it onward. Loading was still a human decision; the conveyor handled the repeated transfer.",
+      "The document records a patented design, not a measured sorting rate or evidence that a particular plant installed it. Keuper filed the application November 24, 1953; the patent was granted December 18, 1956."
+    ],
+    "audio": {
+      "id": "99b50e45-63c1-5f9a-a74a-f584ddef6aa0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/99b50e45-63c1-5f9a-a74a-f584ddef6aa0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "the-arm-that-set-a-seismometer-on-mars-2018-12-19",

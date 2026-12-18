@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "Fujitsu Fanuc’s Robot Hand Leaves Room for the Workpiece",
+    "description": "From the archive. On December 18, 1984, a U.S. patent issued to three inventors at Fujitsu Fanuc described a robot double hand with aligned openings in the plates between its two grips. The openings let the hand move along a workpiece to choose a new grip.",
+    "date": "2026-12-18T18:10:36Z",
+    "original": "1984-12-18",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f5b65bdb-496d-588c-a779-20348718161e.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 253,
+    "guid": "f5b65bdb-496d-588c-a779-20348718161e"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Hanger’s Position Sent It to the Right Store",
+    "description": "From the archive. In a U.S. patent granted December 18, 1956, William J. Keuper showed how a conveyor could route hanging garments to one of several collecting rails, based on where an operator first loaded the hanger.",
+    "date": "2026-12-18T18:10:36Z",
+    "original": "1956-12-18",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/99b50e45-63c1-5f9a-a74a-f584ddef6aa0.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 260,
+    "guid": "99b50e45-63c1-5f9a-a74a-f584ddef6aa0"
+  },
+  {
+    "lang": "en",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "title": "The Arm That Set a Seismometer on Mars",
