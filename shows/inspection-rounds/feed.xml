@@ -59,11 +59,7 @@ Original source: https://patents.google.com/patent/US3645626A/en&lt;p&gt;Related
 </item>
 <item>
 <title>A passive robot listens for signs of a water pipe leak</title>
-<description>A July 17, 2017 report from MIT describes a small robot that moved with the flow inside a water pipe, logged its position, and registered pressure changes at the edge of a flexible skirt. The proposed workflow was to insert it at one hydrant and recover it from another rather than dig down to the pipe.
-
-What makes the signal useful is not simply that it changes. Bends and differences in a pipe’s shape or surface can also change what a sensor reads. The researchers reported distinguishing an artificial leak from other pressure variations in their tests. The episode separates that result from a claim that the device will detect every leak in a working network.
-
-Original source: https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718</description>
+<description><![CDATA[<p>A July 17, 2017 report from MIT describes a small robot that moved with the flow inside a water pipe, logged its position, and registered pressure changes at the edge of a flexible skirt. The proposed workflow was to insert it at one hydrant and recover it from another rather than dig down to the pipe.</p><p>What makes the signal useful is not simply that it changes. Bends and differences in a pipe’s shape or surface can also change what a sensor reads. The researchers reported distinguishing an artificial leak from other pressure variations in their tests. The episode separates that result from a claim that the device will detect every leak in a working network.</p><p>Original source: <a href="https://news.mit.edu/2017/robot-finds-leaks-water-pipes-0718">MIT News, July 17, 2017</a>.</p><p>Related listening</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robotics-capital/en/when-trelleborg-completed-a-pipe-repair-robotics-deal-2022-12-01/">Trelleborg’s pipe-repair robotics acquisition</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/inspection-rounds/en/when-a-camera-looked-for-missing-screws-2021-12-03/">When a Camera Looked for Missing Screws</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=inspection-rounds">Inspection Rounds</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>279</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
