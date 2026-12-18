@@ -77,7 +77,7 @@ Original source: https://www.mdpi.com/2076-0825/13/12/497</description>
 </item>
 <item>
 <title>When a Soft Swimming Robot Carried a Load</title>
-<description>In a December 3, 2015 Scientific Reports paper, researchers in China and the United States showed a small, soft robot grasping and carrying an object in a liquid-filled glass tube. The Manipulation Lab follows the evidence for movement, grasping and carrying, and explains how external light supplied energy and control without making the swimmer autonomous.</description>
+<description><![CDATA[<p>On December 3, 2015, Chaolei Huang, Jiu-an Lv and colleagues reported a soft robot that swam through a liquid-filled glass tube, gripped a load and carried it. Light from outside the tube powered the motion and controlled the gripper, so the robot did not need to carry a battery or electronics.</p><p>The team used light to move a flexible tail and to open and close the gripper at the front. The trial demonstrated movement and handling under controlled conditions, not autonomous navigation. <a href="https://www.nature.com/articles/srep17414.pdf">Original Scientific Reports paper</a>.</p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/how-a-cable-bent-a-soft-robot-arm-2024-12-04/">How a Cable Bent a Soft Robot Arm</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-grippers/en/where-the-pull-reaches-the-grip-2025-12-01/">Where the Pull Reaches the Grip</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>321</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -133,11 +133,7 @@ Original source: https://ntrs.nasa.gov/citations/19720025542</description>
 </item>
 <item>
 <title>A flexible robot arm inspired by an elephant trunk</title>
-<description>Fraunhofer reported on December 2, 2010 that its researchers and Festo colleagues had received the German Future Prize for a flexible handling assistant inspired by an elephant’s trunk. The arm used connected flexible sections moved by compressed air, together with a gripper shaped to yield around what it held.
-
-The episode looks at how flexibility changes an arm’s job. Instead of getting every motion from a few stiff joints, it can reach and bend through a continuous shape. The reported demonstration with a fragile object illustrates what the designers were trying to achieve. The award and the demonstration are not proof that the arm can replace a production robot at every task.
-
-Original source: https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html</description>
+<description><![CDATA[<p>On December 2, 2010, Fraunhofer reported that Peter Post and Markus Fischer of Festo and Andrzej Grzesiak of Fraunhofer IPA shared the German Future Prize for a flexible handling assistant. The award was presented the previous day. Inspired by an elephant’s trunk, the arm used flexible, pneumatically driven sections, and its three-finger gripper could yield around an object instead of squeezing it rigidly.</p><p>Fraunhofer described a demonstration in which the arm passed a raw egg between two developers. That illustrated the design’s gentle handling, not its performance across every production task. <a href="https://www.fraunhofer.de/en/press/research-news/2010/12/Deutscher-Zukunftspreis-2010.html">Original Fraunhofer announcement</a>.</p><p>Related listening:</p><ul><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/how-a-cable-bent-a-soft-robot-arm-2024-12-04/">How a Cable Bent a Soft Robot Arm</a></li><li><a href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-manipulation-lab/en/when-a-soft-swimming-robot-carried-a-load-2015-12-03/">When a Soft Swimming Robot Carried a Load</a></li></ul>]]></description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>265</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
