@@ -57,7 +57,10 @@
 </item>
 <item>
 <title>When Private Freight Became a Subscription</title>
-<description>On November 30, 2022, eve autonomy introduced a subscription for moving freight inside factories, warehouses and private yards in Japan. Fleet Control looks at what Yamaha Motor and TIER IV brought to the service, why it included maintenance and map support, and what the supplier’s nine-site figure does and does not tell us.</description>
+<description>On November 30, 2022, eve autonomy introduced a subscription for moving freight inside factories, warehouses and private yards in Japan. Fleet Control looks at what Yamaha Motor and TIER IV brought to the service, why it included maintenance and map support, and what the supplier’s nine-site figure does and does not tell us.
+
+Related listening:
+- Samsara Expands Its Fleet Management Offering to Mixed Fleets: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/samsara-expands-its-fleet-management-offering-to-mixed-fleets-2026-12-03/ A separate example of managing a fleet after vehicles are in use.</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>318</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -73,7 +76,11 @@
 
 The episode treats the milestone as a fleet observation, not a speed figure or a per-robot record. The total shows how far the robots travelled collectively across repeated work in a changing environment. It does not tell us on its own how often each robot needed help, how long a typical task took, or how the same system would behave in another building. Those are separate questions for operating a fleet.
 
-Original source: https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html</description>
+Original source: https://www.cmu.edu/news/stories/archives/2014/november/november25_cobotsreach1000kms.html
+
+Related listening:
+- Tracked Robots Hold Formation Across a Turn: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tracked-robots-hold-formation-across-a-turn-2024-12-05/ A different coordination problem: keeping robots in formation through a turn.
+- The Last Few Centimeters: Testing Visual Docking for Factory Mobile Robots: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/the-last-few-centimeters-testing-visual-docking-for-factory-mobile-robots-2023-12-07/ A separate look at the final approach to a station.</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>274</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -89,7 +96,11 @@ Original source: https://www.cmu.edu/news/stories/archives/2014/november/novembe
 
 The episode considers a fleet-level problem: a route that looks fine for one machine may compete with other traffic when the site is busy. A virtual trial makes such conflicts easier to study. The announcement described tools for testing, not evidence that a particular warehouse had solved those conflicts or that simulation can replace checking a deployment.
 
-Original source: https://blogs.nvidia.com/blog/mega-omniverse-blueprint/</description>
+Original source: https://blogs.nvidia.com/blog/mega-omniverse-blueprint/
+
+Related listening:
+- Tecsys Taps SVT to Connect Warehouse Software With Robots: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tecsys-taps-svt-to-connect-warehouse-software-with-robots-2022-12-06/ The software handoff between a warehouse system and its robots.
+- Tracked Robots Hold Formation Across a Turn: https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/fleet-control/en/tracked-robots-hold-formation-across-a-turn-2024-12-05/ A concrete example of testing coordination among moving robots.</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>270</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
