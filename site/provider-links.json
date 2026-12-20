@@ -3227,6 +3227,22 @@
           }
         }
       }
+    },
+    "defense-autonomy-brief": {
+      "en-us": {
+        "title": "Defense Autonomy Brief",
+        "links": {
+          "pocketcasts": "https://pocketcasts.com/podcast/defense-autonomy-brief/a5c5e690-de8a-013f-06e2-02ffe0ac0703"
+        },
+        "episodes": {
+          "bbd76068-13b9-dd17-ce0b-20a63fe628cf": {
+            "title": "A cargo aircraft prototype is acquired for ship resupply research",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/defense-autonomy-brief/a5c5e690-de8a-013f-06e2-02ffe0ac0703/a-cargo-aircraft-prototype-is-acquired-for-ship-resupply-research/9a473abb-718a-490f-b7a9-ea64eed0315f"
+            }
+          }
+        }
+      }
     }
   }
 }
