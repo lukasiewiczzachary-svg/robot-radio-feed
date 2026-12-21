@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "deep-space-one-starts-its-own-ion-engine-1998-12-18",
+    "lang": "en",
+    "title": "Deep Space One Starts Its Own Ion Engine",
+    "description": "From the archive. On December 18, 1998, Deep Space One’s navigation software restarted the spacecraft’s ion engine while the ground team watched. AutoNav chose how much power was available for thrust and sent the commands to begin.",
+    "original": "1998-12-18",
+    "published": "2026-12-21",
+    "source": "https://www.jpl.nasa.gov/nmp/ds1/arch/mrlog24.html",
+    "paragraphs": [
+      "The engine had already been thrusting before the operations team shut it down for the test. AutoNav then told the propulsion system to prepare the xenon supply and instructed the attitude control system to turn the spacecraft for the burn.",
+      "The spacecraft’s solar arrays produced less power as it moved farther from the Sun. Using an estimate of available power and the rest of the spacecraft’s consumption, AutoNav chose throttle level 78. That was a numbered setting, not a report of 78 percent power.",
+      "Mission chief engineer Marc Rayman wrote that the team watched the spacecraft start thrusting and send another set of commands about two hours later. Further updates through the weekend were planned, not yet observed in that report."
+    ],
+    "audio": {
+      "id": "60d1e460-1fd1-55cd-80a9-567c9cc3e8cc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/60d1e460-1fd1-55cd-80a9-567c9cc3e8cc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "fujitsu-fanucs-robot-hand-leaves-room-for-the-workpiece-1984-12-18",
