@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "hyundai-signs-separate-agreements-for-a-data-center-and-solar-in-saemangeum-2026-12-18",
+    "lang": "en",
+    "title": "Hyundai Signs Separate Agreements for a Data Center and Solar in Saemangeum",
+    "description": "Hyundai Motor Group announced separate construction, GPU-services and initial solar arrangements for Saemangeum on December 18.",
+    "original": "2026-12-18",
+    "published": "2026-12-21",
+    "source": "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-group-saemangeum-ai-data-center-solar-investment-agreement",
+    "paragraphs": [
+      "The updated project figures and schedules are plans, not completed construction or operational computing capacity.",
+      "Hyundai describes possible research uses including robotics. The announcement does not measure training outcomes or prove deployment."
+    ],
+    "audio": {
+      "id": "848853ab-c627-40b6-81c9-cc189facf076",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/848853ab-c627-40b6-81c9-cc189facf076.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "robosense-sets-terms-for-possible-orders-with-shenzhen-xiyuan-2026-12-17",
+    "lang": "en",
+    "title": "RoboSense Sets Terms for Possible Orders With Shenzhen Xiyuan",
+    "description": "A December 17 exchange disclosure describes a framework agreement between RoboSense and Shenzhen Xiyuan for possible purchases and related services.",
+    "original": "2026-12-17",
+    "published": "2026-12-21",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701289.pdf",
+    "paragraphs": [
+      "The framework does not itself put a specific order into effect. Terms such as price, quantity and specifications need separate written confirmation.",
+      "It is an agreement about how future transactions would be handled, not evidence of orders, shipments or demand."
+    ],
+    "audio": {
+      "id": "583d219d-4140-4eef-90db-ab0c0a6b4d71",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/583d219d-4140-4eef-90db-ab0c0a6b4d71.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "how-a-robot-can-tell-which-object-you-mean-2026-12-17",
