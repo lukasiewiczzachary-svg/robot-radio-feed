@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "owens-illinois-patent-packs-a-case-of-containers-with-one-half-turn-1969-12-30",
+    "lang": "en",
+    "title": "Owens-Illinois Patent Packs a Case of Containers With One Half Turn",
+    "description": "A 1969 Owens-Illinois patent described a machine to gather containers, then swing them through a half turn into a shipping case. The route from a running conveyor to a carton was a set of distinct moves, each triggered by what the machine held and where it was.",
+    "original": "1969-12-30",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3486292A/en",
+    "paragraphs": [
+      "Stops and guides marshaled the incoming containers into rows. Mechanical switches verified that the group was in position before the lifting mechanism took over.",
+      "Separate controls managed the clamp and the swing. The design moved the gripped containers to the case with their necks partly inserted before letting them drop the final distance together. The patent describes a design, not verified throughput or installed lines."
+    ],
+    "audio": {
+      "id": "011aef1c-1a96-5adf-9d08-3dd691b15ebc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/011aef1c-1a96-5adf-9d08-3dd691b15ebc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "henningsen-patent-rearranges-eggs-on-the-way-to-a-conveyor-1975-12-30",
+    "lang": "en",
+    "title": "Henningsen Patent Rearranges Eggs on the Way to a Conveyor",
+    "description": "A 1975 patent assigned to Henningsen described a machine that changed the spacing of eggs between a tray and a conveyor. The machine was designed to move groups without requiring the tray and conveyor to use the same pattern.",
+    "original": "1975-12-30",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3929234A/en",
+    "paragraphs": [
+      "In the illustrated arrangement, four plates could lift sixty eggs from two trays. Vacuum cups held the eggs; as the plates traveled, the spacing changed in two directions.",
+      "The receiving pockets handled the remaining sideways differences. Their curved surfaces guided outer eggs inward on release. The patent describes how the parts were meant to work, not a breakage rate or a commercial deployment."
+    ],
+    "audio": {
+      "id": "fde3a099-5d3a-5fa0-892b-b3956cb7356a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fde3a099-5d3a-5fa0-892b-b3956cb7356a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "deere-brings-autonomous-driving-to-its-large-farm-tractor-2025-01-06",
+    "lang": "en",
+    "title": "Deere Brings Autonomous Driving to Its Large-Farm Tractor",
+    "description": "John Deere showed new autonomous machines at CES on January 6, 2025. Its two farm machines illustrated the different sensing demands of wide fields and orchards.",
+    "original": "2025-01-06",
+    "published": "2026-12-21",
+    "source": "https://www.prnewswire.com/news-releases/john-deere-reveals-new-autonomous-machines--technology-at-ces-2025-302342436.html",
+    "paragraphs": [
+      "Deere described a sixteen-camera arrangement for its large 9RX tractor and additional lidar on an orchard tractor designed for air-blast spraying. These were manufacturer descriptions, not independent field results.",
+      "The company described an operator placing machines in position and then using a mobile app to start and monitor them. Deere also described retrofit availability for certain, not all, existing machines. The announcement did not establish deliveries."
+    ],
+    "audio": {
+      "id": "a019ef7e-5928-57d0-82e8-f74ba7c5efaa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a019ef7e-5928-57d0-82e8-f74ba7c5efaa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "opportunity-reaches-the-top-of-cape-tribulation-2015-01-06",
