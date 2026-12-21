@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "hyde-uses-a-spring-s-own-weight-to-turn-it-on-a-conveyor-1947-01-07",
+    "lang": "en",
+    "title": "Hyde Uses a Spring’s Own Weight to Turn It on a Conveyor",
+    "description": "A patent granted January 7, 1947 shows a conveyor transfer that turns a heavy spring before dropping it onto a lower conveyor. The weight of the arriving spring drives that transfer stage.",
+    "original": "1947-01-07",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/ff/cf/28/5894927fc28d6c/US2413767.pdf",
+    "paragraphs": [
+      "As one tray tips and the assembly turns, a linked tray moves back into the receiving position. Proper spacing and timing at the inlet are an important part of the proposed sequence.",
+      "The patent does not say that the spring’s weight powers the entire line, or report measured throughput or adoption."
+    ],
+    "audio": {
+      "id": "77d043a6-e1fc-57d2-863e-b2a3978699cd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/77d043a6-e1fc-57d2-863e-b2a3978699cd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "dusenbury-s-machine-lays-checks-like-shingles-1958-01-07",
+    "lang": "en",
+    "title": "Dusenbury’s Machine Lays Checks Like Shingles",
+    "description": "A Burroughs patent granted January 7, 1958 describes a way to arrange paper checks on a table with staggered, overlapping edges. A moving bar uses suction cups to lift individual sheets.",
+    "original": "1958-01-07",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/f4/1a/5a/26c6aef0ffa92c/US2819067.pdf",
+    "paragraphs": [
+      "A brief pulse of air releases a sheet. An indexed chain and pins move the accumulating strip a step at a time across the supporting table, producing the overlap.",
+      "The inventor proposed lighter moving parts to aid speed. The grant describes the paper handling design, not a measured production or payment outcome."
+    ],
+    "audio": {
+      "id": "c0ba746f-b50b-53c3-ad78-b284c79f43c7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c0ba746f-b50b-53c3-ad78-b284c79f43c7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "markel-s-bricklaying-robot-shifts-its-base-along-the-wall-1999-01-07",
