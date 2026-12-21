@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "osiris-apex-turns-a-solar-array-into-shade-2024-01-02",
+    "lang": "en",
+    "title": "OSIRIS-APEX Turns a Solar Array Into Shade",
+    "description": "During its January 2, 2024 close pass of the Sun, NASA’s OSIRIS-APEX held an orientation that let one solar array shade sensitive spacecraft components.",
+    "original": "2024-01-02",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/blogs/osiris-apex/2024/02/20/nasas-osiris-apex-completes-1st-perihelion/",
+    "paragraphs": [
+      "NASA reported preliminary telemetry in February and later described instrument checks and two StowCam views recorded six months apart. The images are not photographs of the pass itself.",
+      "The spacecraft was still on its way to Apophis. The solar pass was not arrival at the asteroid."
+    ],
+    "audio": {
+      "id": "bc8a93db-e5b1-5907-95bf-bb2aa07a9eb2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bc8a93db-e5b1-5907-95bf-bb2aa07a9eb2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "curiosity-puts-its-close-up-together-on-mars-2018-01-02",
+    "lang": "en",
+    "title": "Curiosity Puts Its Close-Up Together on Mars",
+    "description": "NASA’s image archive identifies a Curiosity close-up merged onboard Mars on January 2, 2018. The recorded timestamp refers to the merge, not the capture time of each input image.",
+    "original": "2018-01-02",
+    "published": "2026-12-21",
+    "source": "https://mars.nasa.gov/raw_images/471712/",
+    "paragraphs": [
+      "The rover can combine views taken at different focus settings and produce both a color close-up and a black-and-white focus-position estimate.",
+      "Doing the merge onboard can mean fewer files need to be returned. The product record does not document exact bandwidth savings or the number of input frames."
+    ],
+    "audio": {
+      "id": "922eaa25-ecd8-5078-a2f6-8f4661d638db",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/922eaa25-ecd8-5078-a2f6-8f4661d638db.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "neer-gives-a-labeler-time-for-a-fresh-stack-1940-01-02",
+    "lang": "en",
+    "title": "Neer Gives a Labeler Time for a Fresh Stack",
+    "description": "A patent granted January 2, 1940 describes a labeler that can temporarily advance the remaining labels on auxiliary fingers while a person replenishes the main table.",
+    "original": "1940-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2185947A/en",
+    "paragraphs": [
+      "The patent describes a bell that can warn of depletion and linkage that can interrupt label advance. Replenishment is still done by an operator.",
+      "The grant describes the mechanism and its control sequence, not a measured production rate or downtime reduction."
+    ],
+    "audio": {
+      "id": "a485b7e2-460f-5268-b27e-d779b008a3f9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a485b7e2-460f-5268-b27e-d779b008a3f9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "seldin-s-conveyor-pushes-the-hanger-not-the-clothes-1951-01-02",
+    "lang": "en",
+    "title": "Seldin’s Conveyor Pushes the Hanger, Not the Clothes",
+    "description": "Seymour Seldin’s patent, granted January 2, 1951, shows a stationary rail carrying ordinary garment hangers while belt-mounted fingers advance them through aligned slots.",
+    "original": "1951-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2536575A/en",
+    "paragraphs": [
+      "The patent describes inserting hangers along the rail and illustrates an optional lowered end to release them. It proposes a way to move garments, not to sort them automatically.",
+      "The original grant does not document a built installation or a verified production rate."
+    ],
+    "audio": {
+      "id": "fef0ccbe-0e04-5511-a256-eb2250c4b8e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fef0ccbe-0e04-5511-a256-eb2250c4b8e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "seiko-epson-shapes-the-claws-around-the-part-2014-01-07",
