@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "ford-s-gripper-holds-a-v-engine-block-from-inside-its-bores-1996-12-31",
+    "lang": "en",
+    "title": "Ford’s Gripper Holds a V-Engine Block From Inside Its Bores",
+    "description": "A Ford patent granted December 31, 1996 shows a robot tool that locates a V-engine block against stabilizers and grabs it from inside its bores.",
+    "original": "1996-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US5588794A/en",
+    "paragraphs": [
+      "The patent describes an over-center linkage intended to keep the grip in place if power is lost. A separate catch handles the transfer tray.",
+      "The grant explains a factory handling design. It is not a safety certificate or a report of measured throughput or deployment."
+    ],
+    "audio": {
+      "id": "79f916c6-5d1c-5ec7-be0d-de0f7bb9e734",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/79f916c6-5d1c-5ec7-be0d-de0f7bb9e734.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "x-development-chooses-a-grasp-with-the-drop-off-in-mind-2019-12-31",
+    "lang": "en",
+    "title": "X Development Chooses a Grasp With the Drop-Off in Mind",
+    "description": "A U.S. patent granted December 31, 2019 describes using depth data to look for possible grasps, then considering the route to the drop-off before choosing among them.",
+    "original": "2019-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US10518410B2/en",
+    "paragraphs": [
+      "The patent also describes reconsidering a path if the geometry of the task changes. It followed an earlier published application.",
+      "The grant discloses a process, not guaranteed obstacle avoidance, a measured success rate, or deployment."
+    ],
+    "audio": {
+      "id": "a54cd063-b238-545d-a167-f72507e5594d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a54cd063-b238-545d-a167-f72507e5594d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "raney-keeps-the-next-strand-clear-of-a-baler-s-knot-1946-12-31",
+    "lang": "en",
+    "title": "Raney Keeps the Next Strand Clear of a Baler’s Knot",
+    "description": "A patent granted December 31, 1946 describes an improvement to a hay or straw baler’s automatic tying mechanism, not a new baler.",
+    "original": "1946-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2413378A/en",
+    "paragraphs": [
+      "Russell R. Raney showed a raised holder and a guide finger intended to keep the returning strand away from the previous knot as the bale moved on.",
+      "The grant describes the design and its place in the sequence. It does not establish adoption or measurable gains."
+    ],
+    "audio": {
+      "id": "bb89396a-f474-53c7-950d-7f59de180e80",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bb89396a-f474-53c7-950d-7f59de180e80.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "browning-and-lee-build-a-valve-flap-into-a-paper-bag-blank-1957-12-31",
+    "lang": "en",
+    "title": "Browning and Lee Build a Valve Flap Into a Paper Bag Blank",
+    "description": "A St. Regis Paper patent granted December 31, 1957 describes making a multi-ply paper bag blank with a valve flap formed from one of the layers.",
+    "original": "1957-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2818003A/en",
+    "paragraphs": [
+      "The machine aligns patterns on the layers and deliberately offsets one perforation. When the tube separates, that layer extends farther at the valve corner.",
+      "The patent describes preparing the blank, not filling the finished bag, installing machinery, or achieving a measured rate."
+    ],
+    "audio": {
+      "id": "b233764f-8941-5ae1-bd21-087d4920c6d1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b233764f-8941-5ae1-bd21-087d4920c6d1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-placement-robot-lifts-and-swings-on-one-shaft-1974-12-31",
