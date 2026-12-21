@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "how-simone-s-robot-could-stop-in-the-middle-1986-12-30",
+    "lang": "en",
+    "title": "How Simone’s Robot Could Stop in the Middle",
+    "description": "Raymond J. Simone’s 1986 patent describes how a programmable industrial robot could swing to an intermediate station as well as either end of its range.",
+    "original": "1986-12-30",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4632632A/en",
+    "paragraphs": [
+      "The program could put a resilient physical stop in the mechanism’s path or retract it to let the arm travel through. The design cushions approaches from both directions.",
+      "The grant describes the design, not its achieved factory accuracy or service life."
+    ],
+    "audio": {
+      "id": "8fd6cac7-1759-5c2a-b3be-376e3ea96338",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8fd6cac7-1759-5c2a-b3be-376e3ea96338.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "near-draws-a-new-route-to-eros-1998-12-30",
+    "lang": "en",
+    "title": "NEAR Draws a New Route to Eros",
+    "description": "On December 30, 1998, NASA and Johns Hopkins APL announced a new January maneuver and a revised February 2000 target for entering orbit around Eros.",
+    "original": "1998-12-30",
+    "published": "2026-12-21",
+    "source": "https://www3.nasa.gov/home/hqnews/1998/98-228.txt",
+    "paragraphs": [
+      "NEAR had lost contact after a maneuver aborted earlier in December. After the team restored contact, it still gathered asteroid observations during a December 23 flyby.",
+      "The announcement outlined the proposed recovery plan. It did not report a successful maneuver that had yet to take place."
+    ],
+    "audio": {
+      "id": "aa00bcfa-522a-58ed-8cf4-073f1a7f1f5a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa00bcfa-522a-58ed-8cf4-073f1a7f1f5a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-maps-the-pictures-it-hopes-to-take-of-iapetus-2004-12-30",
+    "lang": "en",
+    "title": "Cassini Maps the Pictures It Hopes to Take of Iapetus",
+    "description": "NASA’s December 30, 2004 map of Iapetus marked the imaging team’s planned observations for the upcoming New Year’s Eve encounter.",
+    "original": "2004-12-30",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/resource/iapetus-new-years-flyby/",
+    "paragraphs": [
+      "The underlying map came from Voyager imagery. The colored boundaries represented different planned camera observations, not newly photographed terrain.",
+      "NASA released flyby images later. This story covers the plan that existed before the spacecraft encountered the moon."
+    ],
+    "audio": {
+      "id": "00861a79-8c0f-528f-a1ff-37465d78f4c6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/00861a79-8c0f-528f-a1ff-37465d78f4c6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "carew-gets-one-paper-cup-ready-for-the-next-drop-1947-12-30",
+    "lang": "en",
+    "title": "Carew Gets One Paper Cup Ready for the Next Drop",
+    "description": "Herman Carew’s 1947 patent, assigned to Dixie Cup Company, explains how a machine could separate one nested cup and hold it ready for the next request.",
+    "original": "1947-12-30",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2433736A/en",
+    "paragraphs": [
+      "Rotating spiral pieces separated the bottom cup while supporting the stack. The mechanism could then drop the cup it had previously prepared and get another one into position.",
+      "The patent also shows how the machine could feed a replacement stack. It describes a mechanism, not the results of a field trial."
+    ],
+    "audio": {
+      "id": "d0dc6ae4-df37-5623-a684-99079de01c21",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0dc6ae4-df37-5623-a684-99079de01c21.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "thaxton-folds-a-flat-insert-before-it-reaches-the-box-1952-12-30",
+    "lang": "en",
+    "title": "Thaxton Folds a Flat Insert Before It Reaches the Box",
+    "description": "James B. Thaxton’s 1952 patent describes how a packing machine could pick up a scored paper blank, shape it and place it inside a waiting box.",
+    "original": "1952-12-30",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2623442A/en",
+    "paragraphs": [
+      "One head took the blank to its forming station. A second shaped head transferred the folded insert to the box, applying adhesive on the way.",
+      "The patent describes packaging equipment rather than operating results. The example insert’s recesses could hold small articles such as vials in position."
+    ],
+    "audio": {
+      "id": "3efb91fb-d233-528c-962b-ff6e04853f08",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3efb91fb-d233-528c-962b-ff6e04853f08.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "corby-gives-a-welding-torch-a-stripe-of-light-to-read-1985-01-01",
