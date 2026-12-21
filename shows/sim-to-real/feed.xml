@@ -117,7 +117,9 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 
 <item>
 <title>When a Road Image Looked Real</title>
-<description>Balaji Ganesh Rajagopal and colleagues tested whether a labeled street map could become a realistic-looking image without losing the road’s structure. Sim to Real compares those experiments with the original CycleGAN paper and separate work on synthetic training, and explains why plausible images, correct road labels, and successful driving are three different claims.</description>
+<description>Balaji Ganesh Rajagopal and colleagues tested whether a labeled street map could become a realistic-looking image without losing the road’s structure. Sim to Real compares those experiments with the original CycleGAN paper and separate work on synthetic training, and explains why plausible images, correct road labels, and successful driving are three different claims.
+
+&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-simulated-fog-looked-too-easy-2025-12-04/&quot;&gt;When Simulated Fog Looked Too Easy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>455</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -145,7 +147,9 @@ Original source: https://library.e.abb.com/public/3220cce47fd64ec4b5aedf1d09ea1c
 
 The team looked at tasks such as opening a drawer and placing a mug on a shelf, then varied object positions or introduced distractions and physical disturbances. The episode separates adaptation to one particular setting from generalising to every room. MIT reported advantages in its tests, but also described lengthy training and difficulty simulating some materials. A digital copy is therefore part of the method, not proof that a robot will work in an unfamiliar home.
 
-Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731</description>
+Original source: https://news.mit.edu/2024/precision-home-robotics-real-sim-real-0731
+
+&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/&quot;&gt;When a Robot Path Looked Different on the Test Bench&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
 <itunes:duration>413</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
