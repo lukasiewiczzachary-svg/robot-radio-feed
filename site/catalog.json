@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "why-the-robot-lined-up-the-pins-before-gripping-the-connector-1987-01-06",
+    "lang": "en",
+    "title": "Why the Robot Lined Up the Pins Before Gripping the Connector",
+    "description": "A Molex patent granted January 6, 1987 describes aligning the electrical pins before gripping the connector body. The separate steps address the problem that the body and pins do not always line up perfectly.",
+    "original": "1987-01-06",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4633584A/en",
+    "paragraphs": [
+      "The fixture establishes the pin position against a reference. One described arrangement uses a gauge plate with funnel-entry holes, while a separate arrangement uses an alignment bar and track.",
+      "The pickup head can move slightly to hold the body after the pins have been aligned. The patent describes a design, not its measured factory performance."
+    ],
+    "audio": {
+      "id": "c9f714ef-ae3d-50d4-b8d7-b9ac014e74ff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c9f714ef-ae3d-50d4-b8d7-b9ac014e74ff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "tensor-uses-motor-motion-to-estimate-opposing-force-1990-01-02",
+    "lang": "en",
+    "title": "Tensor Uses Motor Motion to Estimate Opposing Force",
+    "description": "A U.S. patent issued January 2, 1990 shows a way to estimate an opposing force using a motor’s motion, current and measured shaft position.",
+    "original": "1990-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4891764A/en",
+    "paragraphs": [
+      "The proposal uses an optical encoder and a speed-specific estimate of bearing resistance. It also describes an optional second encoder nearer the load to account for compliance and backlash.",
+      "This is an indirect estimate in the proposed design, not a sensorless system or a claim of demonstrated safety performance."
+    ],
+    "audio": {
+      "id": "3c309211-1a1e-5725-8e91-58f8220cec67",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c309211-1a1e-5725-8e91-58f8220cec67.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "hitachi-builds-a-robot-out-of-robot-cells-1985-01-02",
+    "lang": "en",
+    "title": "Hitachi Builds a Robot Out of Robot Cells",
+    "description": "A Hitachi European patent application published January 2, 1985 describes a robot formed from smaller cells that can communicate and coordinate locally.",
+    "original": "1985-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/EP0129853A1/en",
+    "paragraphs": [
+      "In one illustrated three-by-seven arrangement, local servo feedback and information passed between cells help the assembly adjust its posture. Its fixed ends and constraints are part of that example.",
+      "The application proposes techniques for cooperating modules. It does not establish a commercial product or universal tolerance of faults."
+    ],
+    "audio": {
+      "id": "58f0a91e-2f22-51ac-95c4-8bc603642f13",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/58f0a91e-2f22-51ac-95c4-8bc603642f13.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-machine-carries-can-ends-through-a-sealant-station-1962-01-02",
+    "lang": "en",
+    "title": "A Machine Carries Can Ends Through a Sealant Station",
+    "description": "A January 2, 1962 patent describes how a machine separates can ends, guides them through a sealant station and stacks them afterward.",
+    "original": "1962-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3015303A/en",
+    "paragraphs": [
+      "Traveling grippers time the handoff. At the station, the work rotates under a nozzle, and separate cams actuate a chuck and the lower receiving pad.",
+      "The machine handles and lines the ends before other operations. The patent does not claim that it fills cans or demonstrate production throughput."
+    ],
+    "audio": {
+      "id": "6241eda1-0ec7-5d76-a1f9-63bae9f88b94",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6241eda1-0ec7-5d76-a1f9-63bae9f88b94.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "how-lunar-prospector-looked-for-ice-without-landing-1998-01-06",
