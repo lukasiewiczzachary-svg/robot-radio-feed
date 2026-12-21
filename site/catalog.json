@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "how-a-robot-can-tell-which-object-you-mean-2026-12-17",
+    "lang": "en",
+    "title": "How a Robot Can Tell Which Object You Mean",
+    "description": "A December 17 Scientific Reports paper introduces ODE-3D, a dataset for looking at how gaze and pointing can help a machine tell which object a person means.",
+    "original": "2026-12-17",
+    "published": "2026-12-21",
+    "source": "https://www.nature.com/articles/s41598-026-84225-4",
+    "paragraphs": [
+      "The researchers used a controlled setting and reported a real-time proof of concept. That is different from demonstrating dependable performance in a different room or workplace.",
+      "The work studies how to interpret a person’s cues. It does not establish a deployment or robot safety result."
+    ],
+    "audio": {
+      "id": "7a92e105-e95c-41cd-98e1-7ca27160ed86",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a92e105-e95c-41cd-98e1-7ca27160ed86.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "google-expands-antigravity-s-robotics-tools-with-gemini-helium-2026-12-18",
+    "lang": "en",
+    "title": "Google Expands Antigravity’s Robotics Tools With Gemini Helium",
+    "description": "Google announced new robot-development tools in Antigravity alongside Gemini Helium on December 18.",
+    "original": "2026-12-18",
+    "published": "2026-12-21",
+    "source": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "paragraphs": [
+      "Its account shows examples of using the tools to work with robot software and hardware. The small walking dinosaur was a company demonstration, not a shipped product.",
+      "The published examples are not independent evaluations or evidence that the same outcomes generalize to other robots."
+    ],
+    "audio": {
+      "id": "82c62798-6bab-48a7-b24e-14cf409b2907",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/82c62798-6bab-48a7-b24e-14cf409b2907.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "vertical-flight",
+    "show_name": "Vertical Flight",
+    "key": "amazon-signs-with-zipline-for-drone-delivery-from-smaller-sites-2026-12-18",
+    "lang": "en",
+    "title": "Amazon Signs With Zipline for Drone Delivery From Smaller Sites",
+    "description": "On December 18, Amazon and Zipline said they signed an agreement for Zipline to deliver eligible Amazon orders in the United States starting in 2027.",
+    "original": "2026-12-18",
+    "published": "2026-12-21",
+    "source": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+    "paragraphs": [
+      "No first locations were announced. The companies described plans to use smaller sites; they did not announce that the new service had begun.",
+      "Operator certification is separate from the authorizations and operating conditions for a particular site."
+    ],
+    "audio": {
+      "id": "f3626e14-d5a5-40e2-9fc6-9312b7a23590",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f3626e14-d5a5-40e2-9fc6-9312b7a23590.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/vertical-flight/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "ford-s-gripper-holds-a-v-engine-block-from-inside-its-bores-1996-12-31",
