@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "webb-spreads-its-sunshield-with-two-mid-booms-2021-12-31",
+    "lang": "en",
+    "title": "Webb Spreads Its Sunshield With Two Mid-Booms",
+    "description": "On December 31, 2021, operators extended the two beams that pulled the James Webb Space Telescope’s sunshield outward. The change brought it to full width, but the five layers still needed tensioning.",
+    "original": "2021-12-31",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/blogs/webb/2021/12/31/with-webbs-mid-booms-extended-sunshield-takes-shape/",
+    "paragraphs": [
+      "The team checked that covers were clear before commanding the port boom, then extended the starboard side. The telescoping arms worked in sequence under instructions from Earth.",
+      "NASA later reported that all 107 release devices associated with the sunshield had released by this milestone. The membranes were not fully tensioned until January 4."
+    ],
+    "audio": {
+      "id": "95be4b26-6967-58aa-8d7f-10c0fb3d093d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95be4b26-6967-58aa-8d7f-10c0fb3d093d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "arvidson-pairs-two-crackers-without-lifting-the-top-one-1946-01-01",
+    "lang": "en",
+    "title": "Arvidson Pairs Two Crackers Without Lifting the Top One",
+    "description": "A 1946 patent by Bengt A. Arvidson described how two crackers could meet on a production line with filling between them. The top cracker was supported and released at the right point rather than picked up individually.",
+    "original": "1946-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/57/c4/70/653a453b759711/US2391937.pdf",
+    "paragraphs": [
+      "Two sets of traveling holders kept the pieces aligned. The trap and the takeaway mechanism put them together, with rolls acting downstream of the joining point.",
+      "The patent covers a proposed mechanism and describes manual feeds. The document does not establish installed capacity or the number of sandwiches an operating line could make."
+    ],
+    "audio": {
+      "id": "1d155f5f-4aea-566d-a1c5-93c4e170b517",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1d155f5f-4aea-566d-a1c5-93c4e170b517.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "levkoff-locks-a-paperboard-tray-without-glue-1952-01-01",
+    "lang": "en",
+    "title": "Levkoff Locks a Paperboard Tray Without Glue",
+    "description": "David Levkoff’s 1952 patent shows how a machine could raise the walls of a flat paperboard tray and lock them without glue. The design used tabs and slots that had to meet after the blank took shape.",
+    "original": "1952-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/8f/59/36/5ce7421b147167/US2581115.pdf",
+    "paragraphs": [
+      "His machine separated the final movement into linked actions. One portion stopped while the linkage continued, directing the fingers to insert tabs after the walls had risen.",
+      "The patent sets out the sequence and how the folded tray could leave the machine. It does not give a measured rate or prove adoption by a packaging line."
+    ],
+    "audio": {
+      "id": "7ddf1b6e-807e-5c02-8fb2-3e211211a1b1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7ddf1b6e-807e-5c02-8fb2-3e211211a1b1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-machine-tool-line-gives-cutters-their-own-route-1974-01-01",
+    "lang": "en",
+    "title": "A Machine-Tool Line Gives Cutters Their Own Route",
+    "description": "A 1974 U.S. patent by Horst Hölzl, Max Rosskopf and Laszlo Csikor routed cutting tools separately from the workpieces they served. Both had to arrive at the right station for machining to proceed.",
+    "original": "1974-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/06/9c/fe/76f137dfcba571/US3781974.pdf",
+    "paragraphs": [
+      "The patent described shared conveyance loops and transfer points for the tools, alongside a path that moved the work through the line. That made the tooling a separate logistics problem rather than something attached to every part.",
+      "The inventors explain why they wanted this arrangement. The grant does not document performance or identify a plant where the line ran."
+    ],
+    "audio": {
+      "id": "8b487bef-b027-501f-b48c-d970bd01f869",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b487bef-b027-501f-b48c-d970bd01f869.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "where-does-the-carton-go-1963-01-01",
