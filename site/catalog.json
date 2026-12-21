@@ -1,6 +1,28 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "opportunity-reaches-the-top-of-cape-tribulation-2015-01-06",
+    "lang": "en",
+    "title": "Opportunity Reaches the Top of Cape Tribulation",
+    "description": "From the archive. On January 6, 2015, NASA’s Opportunity rover reached the top of Cape Tribulation on the western rim of Endeavour Crater. Its navigation camera looked out from the summit a Martian day after photographing the rise from below.",
+    "original": "2015-01-06",
+    "published": "2026-12-21",
+    "source": "https://www.jpl.nasa.gov/images/pia19098-opportunitys-view-from-atop-cape-tribulation/",
+    "paragraphs": [
+      "The summit stood about 440 feet, or 135 meters, above the local plain. The January 8 image record documented the rover’s arrival. A wider panorama, assembled from separate images taken the following week, shows the crater and the rover’s own approach tracks.",
+      "Opportunity had landed nearly eleven years before the climb. It left Cape Tribulation on January 17 and continued toward Marathon Valley, where NASA’s Mars Reconnaissance Orbiter had detected multiple types of clay minerals.",
+      "JPL reported in February that Opportunity was within about 200 meters of driving a marathon on Mars. That measurement was still ahead at the summit. The stop offers a separate record of where the rover went and what its cameras let researchers see."
+    ],
+    "audio": {
+      "id": "575b81a3-fcfe-5a03-95d7-812bbb505f0f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/575b81a3-fcfe-5a03-95d7-812bbb505f0f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "deep-space-one-starts-its-own-ion-engine-1998-12-18",
