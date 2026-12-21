@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "western-electric-patent-shows-how-to-line-up-a-gear-before-assembly-1964-12-29",
+    "lang": "en",
+    "title": "Western Electric Patent Shows How to Line Up a Gear Before Assembly",
+    "description": "John W. Rieck’s 1964 patent describes an assembly line that orients a gear before driving a pin into it. A rectangular opening gets the gear close, but leaves two possible directions.",
+    "original": "1964-12-29",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3163281A/en",
+    "paragraphs": [
+      "A separate station checks whether an off-center opening lines up and can turn the gear half a revolution if needed. Another station inserts the pin.",
+      "The grant illustrates the handling and checking sequence. It does not say what production speed or field reliability the system achieved."
+    ],
+    "audio": {
+      "id": "0258884f-a5bd-5c85-b19b-7b24b2383481",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0258884f-a5bd-5c85-b19b-7b24b2383481.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "schuler-gives-a-press-tool-its-own-transfer-unit-1973-01-02",
+    "lang": "en",
+    "title": "Schuler Gives a Press Tool Its Own Transfer Unit",
+    "description": "A 1973 patent shows a press whose detachable tooling includes its own workpiece transfer hardware. That lets the transfer mechanism move away with the tooling when the tool is exchanged.",
+    "original": "1973-01-02",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3707908A/en",
+    "paragraphs": [
+      "In the illustrated arrangement, the press drive works through aligned parts that can be brought to a clearance position. The mechanism links the transfer to the press cycle without making it permanently part of the slide-out table.",
+      "The patent describes the design and sequence, not measured changeover time or factory throughput."
+    ],
+    "audio": {
+      "id": "0540e961-f30e-5430-857f-00d18dbbc000",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0540e961-f30e-5430-857f-00d18dbbc000.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "stardust-catches-dust-near-comet-wild-2-2004-01-02",
+    "lang": "en",
+    "title": "Stardust Catches Dust Near Comet Wild 2",
+    "description": "On January 2, 2004, NASA’s Stardust passed roughly 230 kilometers from Comet Wild 2 and collected particles for return to Earth. A special collector was meant to slow and trap some of the grains.",
+    "original": "2004-01-02",
+    "published": "2026-12-21",
+    "source": "https://www.jpl.nasa.gov/news/nasa-spacecraft-makes-great-catchheads-for-touchdown/",
+    "paragraphs": [
+      "The spacecraft turned to protect itself as it flew close to the comet. Lightweight protective panels were designed to break up particles before those particles reached more vulnerable hardware.",
+      "The January 2 account reported collection during the encounter. Return and laboratory analysis were planned for later and had not happened yet."
+    ],
+    "audio": {
+      "id": "756a43b3-178a-50d3-9766-af2726e91395",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/756a43b3-178a-50d3-9766-af2726e91395.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "sony-s-robot-cover-can-tell-the-robot-what-changed-2003-01-07",
+    "lang": "en",
+    "title": "Sony’s Robot Cover Can Tell the Robot What Changed",
+    "description": "A Sony patent granted in January 2003 describes a pet-like robot that can identify a removable external cover and change settings to account for it.",
+    "original": "2003-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US6505098B1/en",
+    "paragraphs": [
+      "A cover can affect what a sensor sees or how the robot’s mass is distributed. The patent explores storing information about the cover and using that information, or a reference observation, to account for changes.",
+      "The patent describes proposed designs and correction methods. It does not establish which, if any, shipped in a retail robot."
+    ],
+    "audio": {
+      "id": "b38ea368-9847-5b9a-9081-4f7b0035830f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b38ea368-9847-5b9a-9081-4f7b0035830f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-robot-hand-makes-room-for-its-own-fingers-2001-12-18",
