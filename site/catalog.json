@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "what-an-astronaut-could-feel-through-haptics-1-2014-12-30",
+    "lang": "en",
+    "title": "What an Astronaut Could Feel Through Haptics-1",
+    "description": "NASA’s December 30 station log recorded that astronaut Butch Wilmore performed five Haptics-1 protocols and transferred the data for downlink. The experiment explored how feedback felt to an operator in microgravity.",
+    "original": "2014-12-30",
+    "published": "2026-12-21",
+    "source": "https://www.nasa.gov/blogs/stationreport/2014/12/30/iss-daily-summary-report-12-30-14/",
+    "paragraphs": [
+      "The apparatus could apply resistance to the operator’s hand, giving researchers a way to compare sensations rather than just ask whether the control moved.",
+      "ESA’s later account dates a first full run to New Year’s Eve. These records describe early in-station experiments, not a proven Earth-to-orbit control system."
+    ],
+    "audio": {
+      "id": "f21f1205-71a3-5266-af74-f4b9b5bbe0ba",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f21f1205-71a3-5266-af74-f4b9b5bbe0ba.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "webb-rolls-back-the-covers-on-its-sunshield-2021-12-30",
+    "lang": "en",
+    "title": "Webb Rolls Back the Covers on Its Sunshield",
+    "description": "NASA reported that Webb’s sunshield covers were rolled back on December 30, 2021. This uncovered the folded membranes and cleared the way for subsequent deployment steps.",
+    "original": "2021-12-30",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/blogs/webb/2021/12/30/webb-team-releases-sunshield-covers/",
+    "paragraphs": [
+      "The covers had protected the membranes while stowed. Making the folded layers accessible was a separate operation from extending the mid-booms or applying final tension.",
+      "NASA’s Dec 30 report is not the announcement that the entire sunshield was deployed. Those later operations followed separately."
+    ],
+    "audio": {
+      "id": "208d63a4-3b57-5c19-b5be-3e4e87ab4fbc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/208d63a4-3b57-5c19-b5be-3e4e87ab4fbc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "tianwen-one-shows-mars-behind-its-own-orbiter-2022-01-01",
+    "lang": "en",
+    "title": "Tianwen One Shows Mars Behind Its Own Orbiter",
+    "description": "On January 1, 2022, the China National Space Administration published four images from Tianwen One. One view showed the orbiter against Mars and was taken by a camera released from the spacecraft.",
+    "original": "2022-01-01",
+    "published": "2026-12-21",
+    "source": "https://www.cnsa.gov.cn/n6758823/n6758838/c6813038/content.html",
+    "paragraphs": [
+      "The release also showed a polar view and a three-image surface mosaic from Zhurong. The mosaic came from the rover’s navigation and terrain camera, not the orbiter’s released camera.",
+      "January 1 is the publication date. The original release does not establish the exact capture date for every image."
+    ],
+    "audio": {
+      "id": "9c7d6e44-d907-534c-bf1f-192dcca2acc4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9c7d6e44-d907-534c-bf1f-192dcca2acc4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-m-a",
+    "show_name": "Robotics M&A",
+    "key": "spx-technologies-acquires-aries-industries-2026-12-17",
+    "lang": "en",
+    "title": "SPX Technologies Acquires Aries Industries",
+    "description": "On December 17, SPX Technologies said it had acquired Aries Industries for about sixty-one million dollars in cash, subject to customary adjustments. Aries supplies equipment for inspecting and rehabilitating pipelines.",
+    "original": "2026-12-17",
+    "published": "2026-12-21",
+    "source": "https://spx.gcs-web.com/news-releases/news-release-details/spx-technologies-announces-acquisition-aries-industries",
+    "paragraphs": [
+      "SPX already operated CUES in the inspection market. The buyer described what the addition might mean for its portfolio; the announcement does not show that products, services or customers have already been integrated.",
+      "The issuer’s revenue figure was an expectation for the year, not reported actual revenue. December 17 is the announcement date; SPX did not separately give a closing timestamp in that release."
+    ],
+    "audio": {
+      "id": "06b06fa7-9eb2-588a-988e-eeecdfd4319e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/06b06fa7-9eb2-588a-988e-eeecdfd4319e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "how-simone-s-robot-could-stop-in-the-middle-1986-12-30",
