@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-hand-makes-room-for-its-own-fingers-2001-12-18",
+    "lang": "en",
+    "title": "A Robot Hand Makes Room for Its Own Fingers",
+    "description": "On December 18, 2001, Japan published a Honda patent application describing how the fingers of a robot hand could make room for one another as they moved.",
+    "original": "2001-12-18",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/JP2001347482A/ja",
+    "paragraphs": [
+      "The design illustrates four movable digits, including a thumb. The inventors describe mounting geometry and joint axes intended to let the fingertips approach usefully without requiring each digit to follow an identical path.",
+      "The document describes the proposed geometry, not collision detection, product use, or measured grasp performance. A later Japanese grant belongs to the same case."
+    ],
+    "audio": {
+      "id": "cd5350e9-13ca-5d28-af5f-0a5696a36209",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd5350e9-13ca-5d28-af5f-0a5696a36209.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "what-an-astronaut-could-feel-through-haptics-1-2014-12-30",
