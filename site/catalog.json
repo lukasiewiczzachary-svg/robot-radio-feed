@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "how-lunar-prospector-looked-for-ice-without-landing-1998-01-06",
+    "lang": "en",
+    "title": "How Lunar Prospector Looked for Ice Without Landing",
+    "description": "Lunar Prospector left Cape Canaveral on January 6, 1998, Florida time. The launch occurred on January 7 in universal time. The probe would look for evidence of lunar polar ice from orbit.",
+    "original": "1998-01-06",
+    "published": "2026-12-21",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/lunarprosp.html",
+    "paragraphs": [
+      "Its instruments measured signatures that could indicate hydrogen rather than drilling for ice directly. NASA later reported evidence consistent with water ice near the poles, with limits on what the orbital measurements could prove.",
+      "The spacecraft ended its mission in 1999 with an impact near the lunar south pole. The observing campaign did not detect the hoped-for vapor signature."
+    ],
+    "audio": {
+      "id": "44faeaea-9b0a-577f-ae18-06a633fec4ca",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/44faeaea-9b0a-577f-ae18-06a633fec4ca.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-gets-ready-to-listen-to-huygens-2005-01-06",
+    "lang": "en",
+    "title": "Cassini Gets Ready to Listen to Huygens",
+    "description": "Cassini’s team configured onboard systems on January 6, 2005 to support the upcoming radio relay from Huygens during its descent to Titan. NASA described that work in its January 12 mission log.",
+    "original": "2005-01-06",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/missions/cassini/cassini-significant-events-010605-011205/",
+    "paragraphs": [
+      "Cassini would receive and store the probe’s data for later transmission to Earth. Direct detection of a signal from Earth was a separate observation, not equivalent to receiving the science payload.",
+      "The January 6 work was preparation, not the landing. The descent and the actual relay took place later, on January 14."
+    ],
+    "audio": {
+      "id": "73fc9772-db12-5bff-bc11-1d1a342719e0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73fc9772-db12-5bff-bc11-1d1a342719e0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "ford-patent-changes-a-robot-s-wrist-motion-without-moving-its-tool-off-course-1987-12-29",
+    "lang": "en",
+    "title": "Ford Patent Changes a Robot’s Wrist Motion Without Moving Its Tool Off Course",
+    "description": "A Ford patent issued December 29, 1987 describes an industrial robot wrist approaching an orientation where two rotational axes line up and some tool rotations become difficult.",
+    "original": "1987-12-29",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4716350A/en",
+    "paragraphs": [
+      "The proposed controller changes nearby tool orientations to keep wrist motion manageable while preserving the translation of the tool’s center along its planned path.",
+      "The patent describes the method and its geometric rationale, not factory performance or confirmed deployment."
+    ],
+    "audio": {
+      "id": "1e24a9cc-1cb4-5cc1-9b24-24a1cf11d872",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1e24a9cc-1cb4-5cc1-9b24-24a1cf11d872.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "hyundai-outlines-a-supplier-support-plan-that-includes-robotics-2026-12-11",
+    "lang": "en",
+    "title": "Hyundai Outlines a Supplier Support Plan That Includes Robotics",
+    "description": "South Korean ministries and Hyundai Motor Group announced a supplier-support plan on December 11, 2026. Its announced five-year total was ₩8.5 trillion across multiple kinds of support.",
+    "original": "2026-12-11",
+    "published": "2026-12-21",
+    "source": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073259&cbIdx=86",
+    "paragraphs": [
+      "The broader program covers areas such as financing, digital factory improvements and help for suppliers moving into fields that include physical AI and robotics. The government announcement treats them as plans rather than completed projects.",
+      "The total is not a robotics earmark. The announcement did not verify robot orders or production outcomes."
+    ],
+    "audio": {
+      "id": "90b5aa92-7d40-53e5-bb52-e4fd27777ed8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/90b5aa92-7d40-53e5-bb52-e4fd27777ed8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "asher-s-ironer-gives-sticking-fabric-two-ways-out-1948-01-06",
