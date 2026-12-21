@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "lg-and-seoul-national-university-plan-a-lab-for-robots-in-household-spaces-2026-12-18",
+    "lang": "en",
+    "title": "LG and Seoul National University Plan a Lab for Robots in Household Spaces",
+    "description": "Seoul National University said on December 18 that its Robotics Institute and LG Robotics Business Center planned a joint physical AI lab.",
+    "original": "2026-12-18",
+    "published": "2026-12-21",
+    "source": "https://eng.snu.ac.kr/communication/promotion/news?bbsidx=8624&md=v",
+    "paragraphs": [
+      "The university says the two sides signed their memorandum on December 10 in Seoul. The later date is the public announcement, not the start of laboratory operations.",
+      "The plan does not establish a household robot release or a tested safety outcome."
+    ],
+    "audio": {
+      "id": "2834277b-0105-4632-8b9f-616cf790abf8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2834277b-0105-4632-8b9f-616cf790abf8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "material-bank-japan-announces-a-25-robot-warehouse-trial-2023-01-11",
+    "lang": "en",
+    "title": "Material Bank Japan Announces a 25-Robot Warehouse Trial",
+    "description": "DesignFuture Japan and Locus Robotics announced a trial for a building-material sample warehouse on January 11, 2023.",
+    "original": "2023-01-11",
+    "published": "2026-12-21",
+    "source": "https://prtimes.jp/main/html/rd/p/000000003.000107872.html",
+    "paragraphs": [
+      "The Japanese operator described a plan to use 25 robots to bring order boxes to the people picking samples at a facility in Ichikawa.",
+      "The announcement explains the planned setup. It does not report how the trial ended or establish a measured throughput improvement."
+    ],
+    "audio": {
+      "id": "db1ff09c-8bdc-53cc-b12b-413cc03e98f8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db1ff09c-8bdc-53cc-b12b-413cc03e98f8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "what-a-type-approval-says-about-one-ship-navigation-system-2026-12-17",
