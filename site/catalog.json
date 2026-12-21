@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "markel-s-bricklaying-robot-shifts-its-base-along-the-wall-1999-01-07",
+    "lang": "en",
+    "title": "Markel’s Bricklaying Robot Shifts Its Base Along the Wall",
+    "description": "A European patent grant published January 7, 1999 describes an automatic device for laying bricks. The machine’s base can reposition as sections of the wall are built.",
+    "original": "1999-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/EP0836664B1/en",
+    "paragraphs": [
+      "A feeder presents bricks at a fixed pickup point, and the described stops coordinate that approach with the mortar and placement operations. The patent does not specify how the feeder itself must be refilled.",
+      "The grant describes proposed support changes and vertical movement, not demonstrated wall strength, construction speed or a deployed jobsite."
+    ],
+    "audio": {
+      "id": "cdeba4f4-6043-5af0-90cb-c24eb7bd7848",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cdeba4f4-6043-5af0-90cb-c24eb7bd7848.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "lumotive-and-onsemi-pair-programmable-light-with-a-robot-depth-sensor-2026-12-21",
+    "lang": "en",
+    "title": "Lumotive and onsemi Pair Programmable Light With a Robot Depth Sensor",
+    "description": "Lumotive announced an evaluation kit on December 21, 2026 that combines its TX10 programmable illumination with onsemi’s AF0130 indirect time-of-flight depth sensor.",
+    "original": "2026-12-21",
+    "published": "2026-12-21",
+    "source": "https://www.businesswire.com/news/home/20261221336594/en/",
+    "paragraphs": [
+      "The kit is available by request. Lumotive says programmable optics can change where the sensor puts more light, allowing developers to compare sensing configurations for different robot tasks.",
+      "The announcement does not report a deployed robot or independent performance results. Lumotive planned to demonstrate the evaluation kit at CES in January."
+    ],
+    "audio": {
+      "id": "c4803ec0-876e-5feb-92be-9e6696246ca6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c4803ec0-876e-5feb-92be-9e6696246ca6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "gammeter-hands-a-printing-master-off-at-cylinder-speed-1969-01-07",
+    "lang": "en",
+    "title": "Gammeter Hands a Printing Master Off at Cylinder Speed",
+    "description": "A January 7, 1969 patent by Harry F. Gammeter describes fitting a prepared printing master onto a cylinder while the cylinder moves. Timing the transfer lets the two mechanisms briefly share control of the leading edge.",
+    "original": "1969-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3420169A/en",
+    "paragraphs": [
+      "The loading mechanism brings the master toward the speed of the cylinder. A cam makes it release the sheet as the cylinder’s fingers start to take over, and the loader waits as the master finishes seating.",
+      "The grant describes the mechanism and timing. It does not establish press output or measured installation results."
+    ],
+    "audio": {
+      "id": "c8178d34-0642-560c-b43d-c19febbd7caf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8178d34-0642-560c-b43d-c19febbd7caf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "zrostlik-helps-a-boom-grip-and-turn-a-giant-tire-1975-01-07",
+    "lang": "en",
+    "title": "Zrostlik Helps a Boom Grip and Turn a Giant Tire",
+    "description": "A patent granted January 7, 1975 describes a boom attachment that grips a large tire around its outside and turns it to a useful angle. The grip width is adjustable.",
+    "original": "1975-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3858735A/en",
+    "paragraphs": [
+      "Several pivot motions let a human operator move the tire while it stays clamped. The design puts bearings and gears inside a housing and uses a separate driven ring for one of the rotations.",
+      "The grant describes a person-operated handling design. It reports neither an autonomous deployment nor measured throughput."
+    ],
+    "audio": {
+      "id": "88008b11-e03f-515a-a1ef-a1dfe54e5f98",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/88008b11-e03f-515a-a1ef-a1dfe54e5f98.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "gretag-separates-a-conveyor-part-s-shape-location-and-angle-1986-01-07",
+    "lang": "en",
+    "title": "Gretag Separates a Conveyor Part’s Shape, Location and Angle",
+    "description": "A January 7, 1986 patent by René Dandliker describes a machine-vision arrangement that separately estimates what a conveyor part is, where it is and how it is turned in the image.",
+    "original": "1986-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4563091A/en",
+    "paragraphs": [
+      "A ring detector samples brightness around a silhouette. The design shifts observed samples around the ring for comparison with stored references and uses a different sensing arrangement for position.",
+      "The method estimates orientation in a two-dimensional view. It is not a full three-dimensional pose claim or evidence of factory results."
+    ],
+    "audio": {
+      "id": "03d1ed9d-a45c-5fe0-a33d-2b35eaaec95c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/03d1ed9d-a45c-5fe0-a33d-2b35eaaec95c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "why-the-robot-lined-up-the-pins-before-gripping-the-connector-1987-01-06",
