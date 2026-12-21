@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
+    "key": "the-sun-made-dawn-harder-to-reach-on-its-way-to-mars-2008-12-31",
+    "lang": "en",
+    "title": "The Sun Made Dawn Harder to Reach on Its Way to Mars",
+    "description": "NASA’s December 31, 2008 mission update reported that Dawn had coasted through a period of restricted communications as the Sun appeared close to the spacecraft from Earth.",
+    "original": "2008-12-31",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/mission/dawn/mission-status/",
+    "paragraphs": [
+      "The restriction ran earlier in December. The year-end update reported work on navigation and continued plans for a Mars gravity assist, not a flyby that day.",
+      "The mission log also separates a November trajectory burn from a November solar-array calibration. Both were earlier events."
+    ],
+    "audio": {
+      "id": "a5ef4215-5d06-5bd4-870a-77e69fa3e351",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a5ef4215-5d06-5bd4-870a-77e69fa3e351.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "a-powered-prosthetic-hand-uses-muscle-signals-and-force-feedback-1968-12-31",
+    "lang": "en",
+    "title": "A Powered Prosthetic Hand Uses Muscle Signals and Force Feedback",
+    "description": "A patent granted December 31, 1968 describes a powered artificial hand that interprets signals measured from opposing forearm muscles.",
+    "original": "1968-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3418662A/en",
+    "paragraphs": [
+      "The design conditions and compares the signals to drive a motor. Strain gauges inside the mechanism provide an internal force signal as the fingers grip.",
+      "The patent describes the proposed control mechanism. It does not establish restored touch, a clinical result, or measured battery life."
+    ],
+    "audio": {
+      "id": "ce135c56-731e-50d0-b1dd-6619e2d2c123",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ce135c56-731e-50d0-b1dd-6619e2d2c123.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
     "key": "osiris-apex-turns-a-solar-array-into-shade-2024-01-02",
     "lang": "en",
     "title": "OSIRIS-APEX Turns a Solar Array Into Shade",
