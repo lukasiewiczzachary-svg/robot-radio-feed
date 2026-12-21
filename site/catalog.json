@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "seiko-epson-shapes-the-claws-around-the-part-2014-01-07",
+    "lang": "en",
+    "title": "Seiko Epson Shapes the Claws Around the Part",
+    "description": "A Seiko Epson patent granted January 7, 2014 describes opposed rocking claws with shaped recesses. The geometry is meant to help contain and align a workpiece as the claws close.",
+    "original": "2014-01-07",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/91/d5/f2/1e59e01f4759de/US8622452.pdf",
+    "paragraphs": [
+      "Contact changes as the claws rock; the patent distinguishes containing the part, positioning it and gripping it firmly. The drawings and claims describe particular shapes and size ranges.",
+      "The grant explains a design. It does not establish how well the gripper performed in a factory."
+    ],
+    "audio": {
+      "id": "25439191-e461-5aa5-b82f-1f15188284ed",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/25439191-e461-5aa5-b82f-1f15188284ed.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "gm-s-robot-keeps-its-grip-as-the-workpiece-changes-shape-2025-01-07",
+    "lang": "en",
+    "title": "GM’s Robot Keeps Its Grip as the Workpiece Changes Shape",
+    "description": "A GM patent granted January 7, 2025 describes a robot that keeps holding a workpiece while feeding it through a free-forming machine.",
+    "original": "2025-01-07",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US12186921B2/en",
+    "paragraphs": [
+      "The patent describes using images and force information to guide adjustments. One configuration uses robots that grip opposite ends of the workpiece.",
+      "The grant follows an earlier application publication and does not report a production deployment or a measured improvement."
+    ],
+    "audio": {
+      "id": "c70e9077-ffb5-5df1-b273-855af1517195",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c70e9077-ffb5-5df1-b273-855af1517195.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "hyde-uses-a-spring-s-own-weight-to-turn-it-on-a-conveyor-1947-01-07",
