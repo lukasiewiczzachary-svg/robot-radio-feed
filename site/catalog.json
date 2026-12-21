@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "what-a-type-approval-says-about-one-ship-navigation-system-2026-12-17",
+    "lang": "en",
+    "title": "What a Type Approval Says About One Ship Navigation System",
+    "description": "The China Classification Society reported on December 17 that its Zhejiang branch had issued type approval for a ship navigation system.",
+    "original": "2026-12-17",
+    "published": "2026-12-21",
+    "source": "https://www.ccs.org.cn/ccswz/articleDetail?id=202612170262327039",
+    "paragraphs": [
+      "The issuer describes different functions, from route advice and hazard warnings to autonomous navigation in open waters. Those are not the same as ship-wide permission to operate without crew.",
+      "The notice does not identify a vessel-specific deployment or establish approval for all settings."
+    ],
+    "audio": {
+      "id": "4410ba0e-ef7e-4c80-b47e-19fee8dc50df",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4410ba0e-ef7e-4c80-b47e-19fee8dc50df.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "china-publishes-its-humanoid-robot-standards-roadmap-2026-12-18",
+    "lang": "en",
+    "title": "China Publishes Its Humanoid Robot Standards Roadmap",
+    "description": "China’s Ministry of Industry and Information Technology published a December 18 notice on building a national humanoid robotics standards system, joined by eight other authorities.",
+    "original": "2026-12-18",
+    "published": "2026-12-21",
+    "source": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_776d86618fbe4ee7a7965e5df7793a4c.html",
+    "paragraphs": [
+      "The roadmap covers terminology and other shared basics, models, components, complete robots, applications, and safety and ethics.",
+      "The guidelines organize standards work. They do not certify any robot or verify a deployment."
+    ],
+    "audio": {
+      "id": "e59b6a44-4afe-4bfb-a1c7-94816a3cfe32",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e59b6a44-4afe-4bfb-a1c7-94816a3cfe32.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotaxi-report",
+    "show_name": "Robotaxi Report",
+    "key": "itb-tries-its-driverless-shuttle-at-kertajati-airport-2026-12-17",
+    "lang": "en",
+    "title": "ITB Tries Its Driverless Shuttle at Kertajati Airport",
+    "description": "Institut Teknologi Bandung reported a demonstration and test of its small electric AVA vehicle at Kertajati International Airport.",
+    "original": "2026-12-17",
+    "published": "2026-12-21",
+    "source": "https://itb.ac.id/berita/itb-uji-coba-ava-di-bandara-kertajati-perkuat-kemandirian-teknologi-transportasi-nasional/64074",
+    "paragraphs": [
+      "An airport site provides a specific setting for a trial. The announcement did not introduce fares, a scheduled route or public commercial service.",
+      "The December 17 report establishes the test, not its eventual commercial or safety outcomes."
+    ],
+    "audio": {
+      "id": "7f0119de-ba77-4968-89f9-4375a6de1b1b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7f0119de-ba77-4968-89f9-4375a6de1b1b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotaxi-report/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-foundation-models",
     "show_name": "Robot Foundation Models",
     "key": "hyundai-signs-separate-agreements-for-a-data-center-and-solar-in-saemangeum-2026-12-18",
