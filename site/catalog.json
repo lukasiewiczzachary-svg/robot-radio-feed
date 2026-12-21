@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "corby-gives-a-welding-torch-a-stripe-of-light-to-read-1985-01-01",
+    "lang": "en",
+    "title": "Corby Gives a Welding Torch a Stripe of Light to Read",
+    "description": "A 1985 patent to Nelson R. Corby Jr. proposed a structured-light sensor to help monitor a welding operation. The system put a line of light on the weld area so a separate optical path could observe its shape.",
+    "original": "1985-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/90/24/a5/741e8e95d3f7b7/US4491719.pdf",
+    "paragraphs": [
+      "The patent places the programmable projector away from the welding head and uses optical fibers to carry the projection and image along separate paths. Their geometry makes the stripe a way to describe the surface, not simply illuminate it.",
+      "The grant explains the proposed design. It does not describe a qualified production installation, weld quality result or measured savings."
+    ],
+    "audio": {
+      "id": "27d173bf-920a-51ce-ba3d-b39c798e8e56",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/27d173bf-920a-51ce-ba3d-b39c798e8e56.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "varian-gives-two-disks-separate-tracks-through-a-vacuum-line-1991-01-01",
+    "lang": "en",
+    "title": "Varian Gives Two Disks Separate Tracks Through a Vacuum Line",
+    "description": "A patent issued on January 1, 1991, shows how Varian’s inventors intended to move more than one disk at a time through a processing system. Illustrated stations carry disks on parallel tracks inside the line.",
+    "original": "1991-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/97/34/7b/13c95bfda744de/US4981408.pdf",
+    "paragraphs": [
+      "Lift blades and slots transfer the disks among paired stations. Doors and a lock separate portions of the equipment so material can move without treating all chambers as one space.",
+      "The drawings show a design with a paired arrangement; the claims are not limited to two. The grant does not establish a measured rate or show that a specific line was installed."
+    ],
+    "audio": {
+      "id": "1f8a11f4-aaf3-509e-bd9d-edda79504e6a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f8a11f4-aaf3-509e-bd9d-edda79504e6a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-frames-io-against-jupiter-on-new-year-s-day-2001-01-01",
+    "lang": "en",
+    "title": "Cassini Frames Io Against Jupiter on New Year’s Day",
+    "description": "Cassini photographed Io against the clouds of Jupiter at 10:00 UTC spacecraft time on January 1, 2001. The picture came two days after the spacecraft’s closest approach to Jupiter.",
+    "original": "2001-01-01",
+    "published": "2026-12-21",
+    "source": "https://science.nasa.gov/photojournal/a-new-year-for-jupiter-and-io/",
+    "paragraphs": [
+      "Io was about 350,000 kilometers from the spacecraft. Jupiter was farther away in the same line of sight, so the image places the moon and the planet together without making them neighbors.",
+      "This record is distinct from other Cassini images from the same days that show Io’s volcanic plumes. The capture date and release date are different."
+    ],
+    "audio": {
+      "id": "40481fbe-38b0-5384-bcc7-63dfa4d43461",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/40481fbe-38b0-5384-bcc7-63dfa4d43461.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "new-horizons-reports-in-after-its-arrokoth-flyby-2019-01-01",
+    "lang": "en",
+    "title": "New Horizons Reports In After Its Arrokoth Flyby",
+    "description": "New Horizons flew past the Kuiper Belt object now called Arrokoth on January 1, 2019. A confirmation received on Earth later that morning told the team that the craft was healthy and had collected data.",
+    "original": "2019-01-01",
+    "published": "2026-12-21",
+    "source": "https://www.jhuapl.edu/news/news-releases/190101-new-horizons-successfully-explores-ultima-thule",
+    "paragraphs": [
+      "The New Horizons camera took approach frames as the spacecraft closed in. The approach views end before closest approach; the health report was a separate transmission, not proof that the images had already arrived with it.",
+      "Images and measurements from the faraway spacecraft were returned in stages. The anniversary marks the encounter and the mission team’s confirmation, not the release dates of every frame."
+    ],
+    "audio": {
+      "id": "058162f8-2711-5db2-9f0a-6ca7b744d484",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/058162f8-2711-5db2-9f0a-6ca7b744d484.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "webb-spreads-its-sunshield-with-two-mid-booms-2021-12-31",
