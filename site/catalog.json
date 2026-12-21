@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "asher-s-ironer-gives-sticking-fabric-two-ways-out-1948-01-06",
+    "lang": "en",
+    "title": "Asher’s Ironer Gives Sticking Fabric Two Ways Out",
+    "description": "A patent issued January 6, 1948 describes an industrial ironer that could free fabric whether it clung to the ironing cylinder or to the apron that carried it.",
+    "original": "1948-01-06",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2433975A/en",
+    "paragraphs": [
+      "Stripping blades separated fabric that stayed with the cylinder. Fabric carried by the apron could instead be released by tapping and moved to the delivery platform.",
+      "The patent documents two intended release paths, not measured productivity or proof of operation at a particular laundry."
+    ],
+    "audio": {
+      "id": "b86926a0-c663-50d6-97d0-0b9942e7dbc1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b86926a0-c663-50d6-97d0-0b9942e7dbc1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "western-electric-sorts-reed-parts-with-three-beams-of-light-1959-01-06",
+    "lang": "en",
+    "title": "Western Electric Sorts Reed Parts With Three Beams of Light",
+    "description": "A Western Electric patent issued January 6, 1959 describes a way to use light to inspect pieces moving through a sorter. In one embodiment, multiple light beams help the equipment distinguish a piece by how it blocks them.",
+    "original": "1959-01-06",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US2867312A/en",
+    "paragraphs": [
+      "An adjustable circuit delay keeps the air flowing long enough for a correctly oriented part to clear the gap. This gives the mechanism time to act without implying it can recognize arbitrary objects.",
+      "The patent describes the arrangement and the timing mechanism, not an independently measured rejection rate."
+    ],
+    "audio": {
+      "id": "b4a61171-ed9c-57a8-a24b-48fd155a6ae6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b4a61171-ed9c-57a8-a24b-48fd155a6ae6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "nomo-gives-two-lathe-tools-one-mechanical-schedule-1965-01-06",
+    "lang": "en",
+    "title": "NOMO Gives Two Lathe Tools One Mechanical Schedule",
+    "description": "British patent publications dated January 6, 1965 described a lathe with tools arriving from two directions on a shared schedule. One holder moves along the spindle axes, while other tools approach the side of the work.",
+    "original": "1965-01-06",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/GB979423A/en",
+    "paragraphs": [
+      "Separate cams set motions for the different tooling, with mechanical gearing and timed indexing coordinating the sequence. The documents distinguish rapid withdrawal from the controlled cutting feed.",
+      "An earlier U.S. grant was issued in January 1964. This archive date marks the British publication, not the first worldwide disclosure."
+    ],
+    "audio": {
+      "id": "f31b6505-4514-5671-92b5-c7179fd9c134",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f31b6505-4514-5671-92b5-c7179fd9c134.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "western-electric-patent-shows-how-to-line-up-a-gear-before-assembly-1964-12-29",
     "lang": "en",
     "title": "Western Electric Patent Shows How to Line Up a Gear Before Assembly",
