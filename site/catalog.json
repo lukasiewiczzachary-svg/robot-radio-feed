@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-placement-robot-lifts-and-swings-on-one-shaft-1974-12-31",
+    "lang": "en",
+    "title": "A Placement Robot Lifts and Swings on One Shaft",
+    "description": "A U.S. patent granted December 31, 1974 shows a parts-placement arm that can lift and swing using one output shaft.",
+    "original": "1974-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US3857496A/en",
+    "paragraphs": [
+      "Separate drives transmit the motions through racks and a yoke. The patent illustrates cams timing the two motions and mechanical detents defining end stations.",
+      "The device is a patented design. The grant does not establish production rate, adoption or factory deployment."
+    ],
+    "audio": {
+      "id": "cd4a3ad3-932f-51ce-9631-818a38742a0a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd4a3ad3-932f-51ce-9631-818a38742a0a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-lines-up-an-electrode-before-machining-1985-12-31",
+    "lang": "en",
+    "title": "A Robot Lines Up an Electrode Before Machining",
+    "description": "Kiyoshi Inoue’s December 31, 1985 patent proposes using a robot to orient an electrode over a conventional electrical discharge machining setup.",
+    "original": "1985-12-31",
+    "published": "2026-12-21",
+    "source": "https://patents.google.com/patent/US4562391A/en",
+    "paragraphs": [
+      "The design uses a gyroscope as a reference and describes an optional mechanical check between plates at the electrode holder and the workpiece fixture. Axial feed is a separate step.",
+      "The patent illustrates an industrial machine-tool concept. It does not report measured accuracy, an installation, or commercial adoption."
+    ],
+    "audio": {
+      "id": "4ea50ae7-e000-5a0e-9ae7-4facafaa7a97",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4ea50ae7-e000-5a0e-9ae7-4facafaa7a97.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "what-anthropic-s-robodojo-sim-runs-do-and-don-t-show-2026-12-21",
+    "lang": "en",
+    "title": "What Anthropic’s RoboDojo Sim Runs Do and Don’t Show",
+    "description": "Anthropic’s December 21 model release included RoboDojo Sim results from its own evaluation runs. The company directs readers to its system card for differences in testing setup.",
+    "original": "2026-12-21",
+    "published": "2026-12-21",
+    "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "paragraphs": [
+      "RoboDojo’s authors distinguish a simulation benchmark from separate trials on physical equipment. The launch table names the simulated benchmark.",
+      "The cited results do not establish physical manipulation performance, safety validation or independent replication."
+    ],
+    "audio": {
+      "id": "5dafcbb5-6cbc-4477-bfd2-bce4ad5bc48d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5dafcbb5-6cbc-4477-bfd2-bce4ad5bc48d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "the-sun-made-dawn-harder-to-reach-on-its-way-to-mars-2008-12-31",
