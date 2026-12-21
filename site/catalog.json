@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "where-does-the-carton-go-1963-01-01",
+    "lang": "en",
+    "title": "Where Does the Carton Go?",
+    "description": "A 1963 U.S. patent to Lester Bosch and Alvin Fanthorp describes routing cartons from several production lines to storage without putting an address on every package. The routing information goes on punched paper tape instead.",
+    "original": "1963-01-01",
+    "published": "2026-12-21",
+    "source": "https://patentimages.storage.googleapis.com/23/bd/e0/3865a1c4ac75b1/US3071262.pdf",
+    "paragraphs": [
+      "The patent lets the tape advance independently at the punch and the reader. The punch records the product code when the package enters the common conveyor; the reader later gives a crane with a belt the information it needs to choose a storage channel.",
+      "The proposed control system could choose a backup channel when one filled. Certain missing or invalid routing conditions stopped the belt and triggered an alarm. The patent describes an intended sequence, not a measured result at an operating warehouse."
+    ],
+    "audio": {
+      "id": "48ebff4e-e368-48a3-9f0f-0a66baa4722a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48ebff4e-e368-48a3-9f0f-0a66baa4722a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "owens-illinois-patent-packs-a-case-of-containers-with-one-half-turn-1969-12-30",
