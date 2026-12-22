@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-drive-hands-the-pull-from-one-finger-to-the-next-1943-01-26",
+    "lang": "en",
+    "title": "A Conveyor Drive Hands the Pull From One Finger to the Next",
+    "description": "Paul M. Hassler’s U.S. patent issued January 26, 1943, describes a way to drive an overhead chain conveyor from shorter parallel drive loops.",
+    "original": "1943-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2309587A/en",
+    "paragraphs": [
+      "Pivoting fingers transfer the load in succession. Their spacing, the guide surface and the drive contact near the conveyor chain’s line of tension determine how the leading finger yields to the next.",
+      "The document describes a mechanical arrangement. It does not establish commercial adoption or measured changes in sway, wear, or downtime."
+    ],
+    "audio": {
+      "id": "72ddf18a-2a47-58d6-bd7a-95fc38a965e8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/72ddf18a-2a47-58d6-bd7a-95fc38a965e8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-glass-container-carries-its-inspection-result-to-the-reject-station-1972-01-25",
     "lang": "en",
     "title": "A Glass Container Carries Its Inspection Result to the Reject Station",
