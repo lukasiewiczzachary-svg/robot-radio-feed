@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "open-cosmos-tests-screening-satellite-images-before-downlink-2026-12-21",
+    "lang": "en",
+    "title": "Open Cosmos Tests Screening Satellite Images Before Downlink",
+    "description": "Open Cosmos reported that its Earth-observation satellites ran Zaitra’s SKAISEN app to screen optical imagery before transmission.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.open-cosmos.com/news/intelligent-satellites-onboard-ai-open-cosmos-zaitra",
+    "paragraphs": [
+      "The demonstration separated capture from selection in orbit. The company described filtering cloud-obscured or irrelevant imagery before sending selected images down.",
+      "The company reported delivery within minutes in the demonstration, not a guarantee across applications. It did not publish an independently measured error rate or an operational emergency response."
+    ],
+    "audio": {
+      "id": "332480ec-12f5-5e51-a7a2-87310302573a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/332480ec-12f5-5e51-a7a2-87310302573a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-robots-parts-tray-carries-a-physical-status-record-1998-01-20",
