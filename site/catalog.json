@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "minebeamitsumi-details-its-22-joint-robot-hand-ahead-of-ces-2026-12-22",
+    "lang": "en",
+    "title": "MinebeaMitsumi Details Its 22-Joint Robot Hand Ahead of CES",
+    "description": "On December 22, MinebeaMitsumi detailed the 22-joint hand it plans to show at CES in January 2027.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://www.minebeamitsumi.com/english/news/press/2026/1211137_20895.html",
+    "paragraphs": [
+      "The company describes a wire-and-link drive, retained wire force sensors and a new three-axis fingertip sensor.",
+      "The press release describes the design and a planned demonstration, not measured performance, commercial availability or deployment."
+    ],
+    "audio": {
+      "id": "48c6ff5d-4a8e-5cd6-bf7b-844e1fd86107",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48c6ff5d-4a8e-5cd6-bf7b-844e1fd86107.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "care-at-home",
     "show_name": "Care at Home",
     "key": "care-professionals-consider-robots-but-set-limits-on-hands-on-help-2026-12-22",
