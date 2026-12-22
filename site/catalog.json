@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-gripper-that-can-pinch-or-curl-2015-01-20",
+    "lang": "en",
+    "title": "A Robot Gripper That Can Pinch or Curl",
+    "description": "Telefactor Robotics’ patent shows a gripper with hinged fingers that can pinch a small object or curl around a larger, irregular one.",
+    "original": "2015-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/79/33/2b/df52711ca73417/US8936289.pdf",
+    "paragraphs": [
+      "The inventors describe linkage and cable-driven versions, as well as different ways to give the fingers mechanical yield at contact.",
+      "The January 20, 2015 grant describes design alternatives, not measured performance or factory adoption."
+    ],
+    "audio": {
+      "id": "8f023ef6-470d-58ec-a11a-7bc7fcc2f40e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8f023ef6-470d-58ec-a11a-7bc7fcc2f40e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "open-cosmos-tests-screening-satellite-images-before-downlink-2026-12-21",
