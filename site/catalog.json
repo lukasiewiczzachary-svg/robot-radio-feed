@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "kamms-assembly-machine-lets-the-work-station-set-the-final-position-1976-12-21",
+    "lang": "en",
+    "title": "Kamm’s Assembly Machine Lets the Work Station Set the Final Position",
+    "description": "Lawrence J. Kamm’s December 21, 1976 patent describes an automatic manufacturing machine.",
+    "original": "1976-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/bd/fc/5d/8daeeada7b050b/US3998316.pdf",
+    "paragraphs": [
+      "A work station raises the carrier and sets its position independently of the conveyor that brought it to the station.",
+      "The patent proposes a design rather than reporting a production installation or yield improvement."
+    ],
+    "audio": {
+      "id": "51a91cc4-2142-5486-a3ce-e9c8464e6095",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/51a91cc4-2142-5486-a3ce-e9c8464e6095.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassinis-camera-brings-out-ripples-in-saturns-b-ring-2004-12-21",
+    "lang": "en",
+    "title": "Cassini’s Camera Brings Out Ripples in Saturn’s B Ring",
+    "description": "On December 21, 2004, JPL released a narrow-angle camera view of Saturn’s B ring.",
+    "original": "2004-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/images/pia06543-rippled-rings/",
+    "paragraphs": [
+      "The picture shows subtle variations in brightness in the rings. The date of the NASA release is distinct from the date when Cassini acquired the image.",
+      "The original release notes describe what the instrument recorded; they are not a claim that every ripple’s cause was known."
+    ],
+    "audio": {
+      "id": "28c987f2-062e-5303-9ae3-2afc94634cbb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/28c987f2-062e-5303-9ae3-2afc94634cbb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "a-candy-feeder-sends-crooked-pieces-around-for-another-try-1965-12-21",
+    "lang": "en",
+    "title": "A Candy Feeder Sends Crooked Pieces Around for Another Try",
+    "description": "A patent issued December 21, 1965 describes handling loose candy pieces before subsequent processing.",
+    "original": "1965-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0e/56/0b/bc1f5044a8f143/US3224554.pdf",
+    "paragraphs": [
+      "The feeder allows pieces aligned for transfer to leave the bowl and directs other pieces back for another attempt.",
+      "The grant describes the feeding arrangement, not a verified rate of candy production."
+    ],
+    "audio": {
+      "id": "75c281bd-d230-5b8a-9131-acc992937e77",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75c281bd-d230-5b8a-9131-acc992937e77.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "maedas-mechanical-hand-slows-its-grip-without-slowing-the-motor-1982-12-21",
+    "lang": "en",
+    "title": "Maeda’s Mechanical Hand Slows Its Grip Without Slowing the Motor",
+    "description": "Yuji Maeda’s December 21, 1982 patent describes a gripper mechanism with a motor operating at constant speed.",
+    "original": "1982-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/17/d1/1d/08e970fdbdb099/US4364593.pdf",
+    "paragraphs": [
+      "The arrangement varies the speed of the fingers through the mechanism connecting the hand to the motor.",
+      "The patent describes rapid approach and slower closing, not measured performance at a customer site."
+    ],
+    "audio": {
+      "id": "daff5f0e-78ad-5615-a74d-317cbb877879",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/daff5f0e-78ad-5615-a74d-317cbb877879.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "two-sensors-help-a-robot-axis-recover-its-position-reference-1993-12-21",
+    "lang": "en",
+    "title": "Two Sensors Help a Robot Axis Recover Its Position Reference",
+    "description": "A U.S. patent issued December 21, 1993 describes how an industrial robot may recover its position reference after startup.",
+    "original": "1993-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/21/6b/b0/dee95558f6fb3f/US5272648.pdf",
+    "paragraphs": [
+      "Two sensors with different responses to movement supply information about axis position to the controller, rather than relying on a journey to a separate reference detector.",
+      "The grant describes an arrangement for determining position rather than a verified improvement in operating uptime."
+    ],
+    "audio": {
+      "id": "19d0c7c8-0efc-50a6-9bb2-a4eaa7469ed0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/19d0c7c8-0efc-50a6-9bb2-a4eaa7469ed0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-weighing-belt-that-controls-its-own-supply-1944-12-26",
