@@ -3,6 +3,111 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "how-one-station-pressed-three-labels-onto-a-bottle-1954-01-05",
+    "lang": "en",
+    "title": "How One Station Pressed Three Labels onto a Bottle",
+    "description": "A 1954 patent describes a bottle wiping station that presses already-placed labels against the body, neck and shoulder.",
+    "original": "1954-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2665025A/en",
+    "paragraphs": [
+      "As the body pad meets the glass, additional slide travel pivots the shoulder pad into position.",
+      "The source documents the mechanism, not a production test."
+    ],
+    "audio": {
+      "id": "6cb029b4-28bd-49e4-80f2-5021cd7296fd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6cb029b4-28bd-49e4-80f2-5021cd7296fd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "western-electric-counts-drive-motion-to-position-a-part-1965-01-05",
+    "lang": "en",
+    "title": "Western Electric Counts Drive Motion to Position a Part",
+    "description": "A 1965 Western Electric patent uses tape to direct a motor-driven positioning screw.",
+    "original": "1965-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3164028A/en",
+    "paragraphs": [
+      "A detector and counter track rotary movement. A clutch and brake act when the counter reaches the programmed value.",
+      "The patent describes the drive, not evidence of measured positioning gains."
+    ],
+    "audio": {
+      "id": "a0fa51e3-95c2-576c-8de3-033d15c4c806",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0fa51e3-95c2-576c-8de3-033d15c4c806.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "dixons-feeder-turned-a-pile-of-pins-upright-1971-01-05",
+    "lang": "en",
+    "title": "Dixon’s Feeder Turned a Pile of Pins Upright",
+    "description": "A 1971 patent assigned to Dixon describes moving loose pins from a drum onto an orienting tray.",
+    "original": "1971-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3552539A/en",
+    "paragraphs": [
+      "Scoops carry pins upward. Slots in the tray guide them into a common orientation.",
+      "The grant describes the intended feed mechanism without reporting a production trial."
+    ],
+    "audio": {
+      "id": "c4a734fb-8b4c-5d09-9044-27ee31745c0d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c4a734fb-8b4c-5d09-9044-27ee31745c0d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "fanuc-gives-a-robot-wrist-two-ways-to-turn-1983-01-05",
+    "lang": "en",
+    "title": "Fanuc Gives a Robot Wrist Two Ways to Turn",
+    "description": "Fanuc’s European application, published in 1983, distinguishes a wrist angle within a range from a counted amount of rotation.",
+    "original": "1983-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/EP0068768A2/en",
+    "paragraphs": [
+      "Both modes use the same motor and pulse feedback, with selectable scaling for the rotation count.",
+      "The application describes a proposed controller; it does not document a factory installation."
+    ],
+    "audio": {
+      "id": "407e96df-3154-5466-b762-c8486a76977e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/407e96df-3154-5466-b762-c8486a76977e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "matsushitas-robot-gripper-follows-a-wire-to-its-loose-end-1993-01-05",
+    "lang": "en",
+    "title": "Matsushita’s robot gripper follows a wire to its loose end",
+    "description": "A 1993 Matsushita patent describes following a flexible wire from its known fixed end.",
+    "original": "1993-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5176492A/en",
+    "paragraphs": [
+      "Jaws slide along the wire until an optical signal changes, then tighten to take hold.",
+      "The grant describes a proposed assembly method and does not provide measured line performance."
+    ],
+    "audio": {
+      "id": "b993fac4-c592-5f83-b767-612711e52197",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b993fac4-c592-5f83-b767-612711e52197.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-spinning-roller-gives-falling-oranges-another-chance-1944-01-04",
     "lang": "en",
     "title": "A spinning roller gives falling oranges another chance",

@@ -13,6 +13,30 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/cover.jpg</url><title>The Robot Cell</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=the-robot-cell</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Fanuc Gives a Robot Wrist Two Ways to Turn</title>
+<description>&lt;p&gt;Fanuc’s European application, published in 1983, distinguishes a wrist angle within a range from a counted amount of rotation.&lt;/p&gt;&lt;p&gt;Both modes use the same motor and pulse feedback, with selectable scaling for the rotation count.&lt;/p&gt;&lt;p&gt;The application describes a proposed controller; it does not document a factory installation.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/fanuc-gives-a-robot-wrist-two-ways-to-turn-1983-01-05/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/EP0068768A2/en&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-fanuc-patent-gives-the-robots-cables-a-detachable-arm-1994-12-27/&quot;&gt;A FANUC Patent Gives the Robot’s Cables a Detachable Arm&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/fanuc-corrects-a-robots-path-while-it-moves-1994-01-04/&quot;&gt;Fanuc Corrects a Robot’s Path While It Moves&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>273</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/fanuc-gives-a-robot-wrist-two-ways-to-turn-1983-01-05/</link>
+<guid isPermaLink="false">407e96df-3154-5466-b762-c8486a76977e</guid>
+<pubDate>Tue, 22 Dec 2026 08:52:47 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robot-cell/407e96df-3154-5466-b762-c8486a76977e-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/407e96df-3154-5466-b762-c8486a76977e.mp3" length="4376108" type="audio/mpeg"/>
+</item>
+<item>
+<title>Western Electric Counts Drive Motion to Position a Part</title>
+<description>&lt;p&gt;A 1965 Western Electric patent uses tape to direct a motor-driven positioning screw.&lt;/p&gt;&lt;p&gt;A detector and counter track rotary movement. A clutch and brake act when the counter reaches the programmed value.&lt;/p&gt;&lt;p&gt;The patent describes the drive, not evidence of measured positioning gains.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/western-electric-counts-drive-motion-to-position-a-part-1965-01-05/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/US3164028A/en&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-1965-transfer-arm-takes-its-instructions-from-a-shaped-track-1965-12-28/&quot;&gt;A 1965 Transfer Arm Takes Its Instructions From a Shaped Track&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/fanuc-corrects-a-robots-path-while-it-moves-1994-01-04/&quot;&gt;Fanuc Corrects a Robot’s Path While It Moves&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>274</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/western-electric-counts-drive-motion-to-position-a-part-1965-01-05/</link>
+<guid isPermaLink="false">a0fa51e3-95c2-576c-8de3-033d15c4c806</guid>
+<pubDate>Tue, 22 Dec 2026 08:52:47 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/the-robot-cell/a0fa51e3-95c2-576c-8de3-033d15c4c806-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0fa51e3-95c2-576c-8de3-033d15c4c806.mp3" length="4379180" type="audio/mpeg"/>
+</item>
+<item>
 <title>How Nordson’s Robot Helped a Painter Teach It a Path</title>
 <description>&lt;p&gt;Nordson’s January 4, 1983 continuation grant describes power assistance for heavy arm links while a person guides the robot.&lt;/p&gt;&lt;p&gt;The system distinguishes force used during teaching from the positions saved for playback. The lighter wrist is not powered during teaching in the illustrated arrangement.&lt;/p&gt;&lt;p&gt;The grant supplies no measured paint-quality improvement or evidence of a deployment.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/how-nordsons-robot-helped-a-painter-teach-it-a-path-1983-01-04/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/US4367532A/en&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/a-fanuc-patent-gives-the-robots-cables-a-detachable-arm-1994-12-27/&quot;&gt;A FANUC Patent Gives the Robot’s Cables a Detachable Arm&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/the-robot-cell/en/fanuc-corrects-a-robots-path-while-it-moves-1994-01-04/&quot;&gt;Fanuc Corrects a Robot’s Path While It Moves&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
