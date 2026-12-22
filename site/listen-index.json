@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "NASA Tests Spring Tires on a Mars Yard in England",
+    "description": "NASA’s January 21, 2025 report describes an Earth-based rover test with shape memory alloy spring tires at the Airbus Mars Yard in Stevenage.",
+    "date": "2026-12-22T16:28:04Z",
+    "original": "2025-01-21",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/06a68c6e-c96c-5f43-adf2-d9355dfeb7fa.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 293,
+    "guid": "06a68c6e-c96c-5f43-adf2-d9355dfeb7fa"
+  },
+  {
+    "lang": "en",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "title": "Fraunhofer’s Rotary Joint Has Two Very Different Power Ratings",
