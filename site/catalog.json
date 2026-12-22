@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirit-reached-the-surface-of-mars-2004-01-03",
+    "lang": "en",
+    "title": "Spirit Reached the Surface of Mars",
+    "description": "Spirit reached Gusev Crater on January 3, 2004 Pacific Standard Time, which was January 4 UTC.",
+    "original": "2004-01-03",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/mars-exploration-rover-spirit-mission-status-2/",
+    "paragraphs": [
+      "NASA’s initial JPL status report described communication and first images; driving off the lander and starting the surface survey were still ahead."
+    ],
+    "audio": {
+      "id": "a6afee93-5633-55c5-a940-c7093d4a06db",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a6afee93-5633-55c5-a940-c7093d4a06db.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "the-mars-polar-lander-launches-with-a-robotic-arm-1999-01-03",
+    "lang": "en",
+    "title": "The Mars Polar Lander Launches With a Robotic Arm",
+    "description": "NASA launched Mars Polar Lander on January 3, 1999. Its planned work included using a robotic arm to investigate material near the Martian south polar cap.",
+    "original": "1999-01-03",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/mission/mars-polar-lander-deep-space-2/",
+    "paragraphs": [
+      "The planned surface investigation is not a reported finding. Contact was lost at the December arrival."
+    ],
+    "audio": {
+      "id": "628836d2-86ba-5aaa-b73c-448055129cc6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/628836d2-86ba-5aaa-b73c-448055129cc6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "honeywell-s-straight-line-feeder-loaded-a-stack-from-below-1978-01-17",
