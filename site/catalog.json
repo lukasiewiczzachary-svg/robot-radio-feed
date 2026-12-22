@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-sheet-metal-cell-gives-the-part-its-own-gripper-1999-01-12",
+    "lang": "en",
+    "title": "A Sheet-Metal Cell Gives the Part Its Own Gripper",
+    "description": "A U.S. patent describes a sheet-metal cell in which a piece can remain attached to its own detachable gripper.",
+    "original": "1999-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/97/fb/dc/3776107b072884/US5857377.pdf",
+    "paragraphs": [
+      "The gripper’s hold on the sheet is separate from its coupling to the arm. The patent also distinguishes positioning the sheet from changing or measuring the punch and die.",
+      "The grant was published in 1999; it records earlier international publication and does not establish adoption."
+    ],
+    "audio": {
+      "id": "0b863280-a065-5799-a117-e6dd161ab0dc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0b863280-a065-5799-a117-e6dd161ab0dc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "deep-impact-leaves-earth-with-two-spacecraft-and-one-comet-to-study-2005-01-12",
+    "lang": "en",
+    "title": "Deep Impact Leaves Earth With Two Spacecraft and One Comet to Study",
+    "description": "Deep Impact launched for comet Tempel 1 in January 2005. JPL reported that its solar panels had deployed and the spacecraft was awaiting commands in safe mode.",
+    "original": "2005-01-12",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/deep-impact-launched-and-flying-toward-date-with-a-comet/",
+    "paragraphs": [
+      "The larger craft would observe while a smaller impactor would separate and meet the comet. Other telescopes were part of the July observation plan.",
+      "The launch-day account did not establish why safe mode engaged or when ordinary operations resumed."
+    ],
+    "audio": {
+      "id": "c567a2dc-91f3-4a11-af9f-ed12266a517b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c567a2dc-91f3-4a11-af9f-ed12266a517b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "sidney-carter-used-a-groove-to-turn-bottles-before-labeling-1943-01-12",
