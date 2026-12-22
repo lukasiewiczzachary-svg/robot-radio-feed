@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-glass-container-carries-its-inspection-result-to-the-reject-station-1972-01-25",
+    "lang": "en",
+    "title": "A Glass Container Carries Its Inspection Result to the Reject Station",
+    "description": "A January 25, 1972 U.S. patent assigned to Owens-Illinois describes a glass-container inspection system in which the rejection decision follows the container to a separate release point.",
+    "original": "1972-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3637074A/en",
+    "paragraphs": [
+      "Banyas and Wallington describe carrying the inspection output forward in a shift register before selecting the appropriate latch on a rotating wheel. Switching a pressure valve releases the corresponding container at the intended station; a separate path can transfer a part into an assembly pocket.",
+      "The original grant describes an arrangement for keeping the inspection result aligned with the moving work. It makes no showing of commercial installation, actual throughput or achieved rejection accuracy."
+    ],
+    "audio": {
+      "id": "d9993581-2459-5674-82a7-52562c5b6f6a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d9993581-2459-5674-82a7-52562c5b6f6a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-looks-down-on-saturns-south-pole-2007-01-25",
+    "lang": "en",
+    "title": "Cassini Looks Down on Saturn’s South Pole",
+    "description": "NASA released a Cassini wide-angle image of Saturn’s south pole on January 25, 2007. Its perspective from a high-inclination orbit includes the rings beyond the pole and the eye of a storm investigated in 2006.",
+    "original": "2007-01-25",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/resource/down-below/",
+    "paragraphs": [
+      "Cassini acquired the observation on December 13, 2006, from approximately 790,000 kilometers away with a 728-nanometer filter. NASA gives its image scale as 44 kilometers per pixel.",
+      "The release date is separate from the observation date. The recorded band and scale describe the original observation; the image is not a heat map or an estimate of the storm’s physical size."
+    ],
+    "audio": {
+      "id": "d0f311b8-78c3-5470-b963-503a95b3679d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0f311b8-78c3-5470-b963-503a95b3679d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "tompkins-shows-a-sorter-with-no-common-track-2018-01-25",
     "lang": "en",
     "title": "Tompkins Shows a Sorter With No Common Track",
