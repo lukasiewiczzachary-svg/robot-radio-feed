@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-pneumatic-gripper-turns-a-straight-push-into-a-straight-grip-1987-01-21",
+    "lang": "en",
+    "title": "A Pneumatic Gripper Turns a Straight Push Into a Straight Grip",
+    "description": "A European application published January 21, 1987 described a Bosch pneumatic gripper whose piston and jaws moved in different directions.",
+    "original": "1987-01-21",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/EP0208827A1/en",
+    "paragraphs": [
+      "Pivoting levers redirected motion from the axial actuator into transverse motion. Separate straight guides constrained the jaws, and the document illustrated two ways to link the piston to the guided jaw feet.",
+      "An illustrated variant integrated adjustable stops for the piston stroke. The application described a compact design, not demonstrated factory throughput, payload, or measured repeatability."
+    ],
+    "audio": {
+      "id": "fdb94898-4291-502f-93f1-9dca7a8fd759",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fdb94898-4291-502f-93f1-9dca7a8fd759.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-gripper-slows-to-take-a-folded-sheet-from-a-stack-1958-01-21",
