@@ -1,6 +1,45 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "Tompkins Shows a Sorter With No Common Track",
+    "description": "Tompkins International released an explanatory video for Tompkins Robotics’ t-Sort system on January 25, 2018, according to an issuer announcement distributed via PRWeb.",
+    "date": "2026-12-22T19:23:35Z",
+    "original": "2018-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d5fa7e3f-5b97-5a0f-bbe2-60fe827156bb.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 282,
+    "guid": "d5fa7e3f-5b97-5a0f-bbe2-60fe827156bb"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Wafer Robot Turns the Wafer Between Chambers",
+    "description": "A January 25, 1994 U.S. continuation grant assigned to Applied Materials and naming Dan Maydan and colleagues describes a robotic wafer transfer across chamber boundaries.",
+    "date": "2026-12-22T19:23:35Z",
+    "original": "1994-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cc44856a-c538-557f-911d-b3e49917de16.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 282,
+    "guid": "cc44856a-c538-557f-911d-b3e49917de16"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Workstation Reaches Along, Across and Above the Conveyor",
+    "description": "Walter Sticht’s United States patent issued January 25, 1983, describes a workstation that can move a workpiece beyond a conveyor’s immediate reach.",
+    "date": "2026-12-22T19:23:35Z",
+    "original": "1983-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/252043b2-e6bf-54fb-b2ce-8f7c05ceb447.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 276,
+    "guid": "252043b2-e6bf-54fb-b2ce-8f7c05ceb447"
+  },
+  {
+    "lang": "en",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "title": "Two Routes Through a Gate Leave a Press Blank Facing the Same Way",

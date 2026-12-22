@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "tompkins-shows-a-sorter-with-no-common-track-2018-01-25",
+    "lang": "en",
+    "title": "Tompkins Shows a Sorter With No Common Track",
+    "description": "Tompkins International released an explanatory video for Tompkins Robotics’ t-Sort system on January 25, 2018, according to an issuer announcement distributed via PRWeb.",
+    "original": "2018-01-25",
+    "published": "2026-12-22",
+    "source": "https://www.prweb.com/releases/tompkins_robotics_t_sort_revolutionizing_unit_and_parcel_sortation/prweb15130754.htm",
+    "paragraphs": [
+      "The company described independent carriers moving between induction and destination stations instead of a common track. The announcement named Lab Z as a partner and described a modular arrangement of robots, chutes and stations.",
+      "The dated release documents a video and describes a design. Proposed implementations were not evidence of a first rollout or measured throughput."
+    ],
+    "audio": {
+      "id": "d5fa7e3f-5b97-5a0f-bbe2-60fe827156bb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d5fa7e3f-5b97-5a0f-bbe2-60fe827156bb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-wafer-robot-turns-the-wafer-between-chambers-1994-01-25",
+    "lang": "en",
+    "title": "A Wafer Robot Turns the Wafer Between Chambers",
+    "description": "A January 25, 1994 U.S. continuation grant assigned to Applied Materials and naming Dan Maydan and colleagues describes a robotic wafer transfer across chamber boundaries.",
+    "original": "1994-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5280983A/en",
+    "paragraphs": [
+      "The apparatus moves wafers between horizontal support in a loading chamber and vertical support in a processing chamber. The described transfer can reverse direction for removal.",
+      "The grant belongs to an earlier patent family; it does not establish first invention, use in a particular facility or measured yield."
+    ],
+    "audio": {
+      "id": "cc44856a-c538-557f-911d-b3e49917de16",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cc44856a-c538-557f-911d-b3e49917de16.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-workstation-reaches-along-across-and-above-the-conveyor-1983-01-25",
+    "lang": "en",
+    "title": "A Workstation Reaches Along, Across and Above the Conveyor",
+    "description": "Walter Sticht’s United States patent issued January 25, 1983, describes a workstation that can move a workpiece beyond a conveyor’s immediate reach.",
+    "original": "1983-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4369872A/en",
+    "paragraphs": [
+      "The invention separates a pallet’s passage along the conveyor from a gripper’s movement along, across and above the line at the station. The illustrated handling tools include suction or tongs.",
+      "The grant describes an arrangement; it does not prove installed production, placement accuracy or cycle-time gains."
+    ],
+    "audio": {
+      "id": "252043b2-e6bf-54fb-b2ce-8f7c05ceb447",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/252043b2-e6bf-54fb-b2ce-8f7c05ceb447.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "two-routes-through-a-gate-leave-a-press-blank-facing-the-same-way-1955-01-25",
