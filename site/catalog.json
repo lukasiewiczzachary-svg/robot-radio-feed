@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "twin-dagger-turns-robot-corrections-into-training-data-2026-12-21",
+    "lang": "en",
+    "title": "Twin-DAgger Turns Robot Corrections Into Training Data",
+    "description": "Jiahang Li and colleagues submitted Twin-DAgger to arXiv on December 21. Their method uses the place and timing of physical robot corrections to guide synthetic data generation.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2612.33920v1",
+    "paragraphs": [
+      "In a physical pick-and-place comparison at 100 synthetic examples, Table 1 reports 55% versus 33% completion for ACT and 85% versus 55% for Pi Zero. Twin-DAgger also used six selected real corrections.",
+      "Those are task-specific research comparisons, not a general improvement claim or a measurement of all human supervision."
+    ],
+    "audio": {
+      "id": "aa7a6cf0-1012-5a32-9424-c94b6ee5a877",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa7a6cf0-1012-5a32-9424-c94b6ee5a877.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "how-robots-use-sound-to-locate-hidden-contact-2026-12-17",
+    "lang": "en",
+    "title": "How Robots Use Sound to Locate Hidden Contact",
+    "description": "Daehwa Kim and colleagues’ December 17 arXiv preprint tests whether spatial audio adds useful contact clues to ordinary robot cameras.",
+    "original": "2026-12-17",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2612.28126v1",
+    "paragraphs": [
+      "Researchers evaluated two sound-map methods and two baselines in five lab tasks. In the handle-cleaning task, the history-based method succeeded in 16 of 20 trials, compared with 5 of 20 for each baseline.",
+      "Audio complemented the cameras in these experiments; the reported results do not establish broad field performance or remove the need to see."
+    ],
+    "audio": {
+      "id": "ab9489b6-8289-5494-98d1-efa987c8dde7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ab9489b6-8289-5494-98d1-efa987c8dde7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "an-orange-feeder-runs-its-belt-uphill-1946-01-22",

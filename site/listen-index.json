@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "title": "How Robots Use Sound to Locate Hidden Contact",
+    "description": "Daehwa Kim and colleagues’ December 17 arXiv preprint tests whether spatial audio adds useful contact clues to ordinary robot cameras.",
+    "date": "2026-12-22T16:43:03Z",
+    "original": "2026-12-17",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ab9489b6-8289-5494-98d1-efa987c8dde7.mp3",
+    "feed": "/robot-radio-feed/shows/machine-senses/feed.xml",
+    "duration": 307,
+    "guid": "ab9489b6-8289-5494-98d1-efa987c8dde7"
+  },
+  {
+    "lang": "en",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "title": "Twin-DAgger Turns Robot Corrections Into Training Data",
+    "description": "Jiahang Li and colleagues submitted Twin-DAgger to arXiv on December 21. Their method uses the place and timing of physical robot corrections to guide synthetic data generation.",
+    "date": "2026-12-22T16:43:03Z",
+    "original": "2026-12-21",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aa7a6cf0-1012-5a32-9424-c94b6ee5a877.mp3",
+    "feed": "/robot-radio-feed/shows/robot-training-data/feed.xml",
+    "duration": 316,
+    "guid": "aa7a6cf0-1012-5a32-9424-c94b6ee5a877"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "An Orange Feeder Runs Its Belt Uphill",
