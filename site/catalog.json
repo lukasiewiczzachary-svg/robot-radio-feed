@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "glen-johnson-turned-bearing-rollers-while-grinding-their-ends-1948-01-13",
+    "lang": "en",
+    "title": "Glen Johnson Turned Bearing Rollers While Grinding Their Ends",
+    "description": "The U.S. Patent Office granted Glen F. Johnson a patent about grinding the ends of bearing rollers on January 13, 1948.",
+    "original": "1948-01-13",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/34/6c/09/0959bba018946f/US2434245.pdf",
+    "paragraphs": [
+      "The design shows a machine that turns rollers as their ends are ground. It is an example of production automation, not a modern robot."
+    ],
+    "audio": {
+      "id": "39134d69-7fb7-519b-b17f-c6ca48c1e25b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/39134d69-7fb7-519b-b17f-c6ca48c1e25b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "robert-gorman-designed-a-robot-arm-around-reusable-drives-1987-01-13",
+    "lang": "en",
+    "title": "Robert Gorman Designed a Robot Arm Around Reusable Drives",
+    "description": "On January 13, 1987, the U.S. Patent and Trademark Office granted Robert H. Gorman an industrial robot patent, assigned to American Robot Corporation.",
+    "original": "1987-01-13",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/1d/b9/7a/ff2ce5f0799ca8/US4636138.pdf",
+    "paragraphs": [
+      "The disclosure describes a six-axis robot arm built around reusable drive assemblies. The patent does not tell us how widely the design was adopted."
+    ],
+    "audio": {
+      "id": "8f48bb01-28cc-5474-b9c3-10fafc4f2b94",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8f48bb01-28cc-5474-b9c3-10fafc4f2b94.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "walter-saxe-used-light-to-stop-a-dispenser-at-the-right-weight-1953-01-13",
+    "lang": "en",
+    "title": "Walter Saxe Used Light to Stop a Dispenser at the Right Weight",
+    "description": "On January 13, 1953, the U.S. Patent Office granted Walter E. Saxe a patent for an automatic dispensing machine using light.",
+    "original": "1953-01-13",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/d8/dd/cd/70e7f6f5c7a396/US2625300.pdf",
+    "paragraphs": [
+      "The disclosure describes dispensing ingredients from several bins in sequence and using the scale indication to stop at the set weight."
+    ],
+    "audio": {
+      "id": "117a3026-35eb-5dbe-b477-e2cf03f5ae1b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/117a3026-35eb-5dbe-b477-e2cf03f5ae1b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "key": "lg-and-seoul-national-university-plan-a-lab-for-robots-in-household-spaces-2026-12-18",
