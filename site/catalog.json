@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "applied-materials-application-describes-a-gripper-that-holds-wafers-through-turns-2000-12-26",
+    "lang": "en",
+    "title": "Applied Materials Application Describes a Gripper That Holds Wafers Through Turns",
+    "description": "A Korean patent application published December 26, 2000 describes a mechanical wafer gripper for semiconductor equipment.",
+    "original": "2000-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/21/d2/6b/1860a217977d3e/KR20000076907A.pdf",
+    "paragraphs": [
+      "Satish Sundar’s proposed blade adds two clamp fingers and a retaining feature so a supported wafer is less likely to shift during robot movement.",
+      "This is a publication of an application, not a report of product adoption or measured wafer damage."
+    ],
+    "audio": {
+      "id": "0531bf28-ec73-5c45-b8b0-a941b360bd3f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0531bf28-ec73-5c45-b8b0-a941b360bd3f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "megamation-patent-builds-robot-devices-to-fit-the-job-1989-12-26",
+    "lang": "en",
+    "title": "Megamation Patent Builds Robot Devices to Fit the Job",
+    "description": "An American patent issued December 26, 1989 proposes putting together robotic equipment according to the work order.",
+    "original": "1989-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/7c/e7/44/0ea40deab564c5/US4890241.pdf",
+    "paragraphs": [
+      "The Megamation design has moving units that share a flat surface and connect to manipulators selected for different jobs.",
+      "The patent describes reconfigurable equipment, not a commissioned factory or a productivity result."
+    ],
+    "audio": {
+      "id": "259f735b-de35-5b4a-86e9-7f72480bcde2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/259f735b-de35-5b4a-86e9-7f72480bcde2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "fanuc-patent-moves-a-taught-robot-position-along-a-line-1995-12-26",
+    "lang": "en",
+    "title": "FANUC Patent Moves a Taught Robot Position Along a Line",
+    "description": "A FANUC patent issued December 26, 1995 describes changing an already taught robot position.",
+    "original": "1995-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0a/ad/0d/63138e49b0c781/US5479078.pdf",
+    "paragraphs": [
+      "The operator can shift a point in a direction defined by two existing points in the robot program, without entering each replacement coordinate separately.",
+      "The grant describes a programming method, not a measured reduction in setup time."
+    ],
+    "audio": {
+      "id": "2869d97c-d533-5efe-b2fe-e111ce21f061",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2869d97c-d533-5efe-b2fe-e111ce21f061.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-1978-patent-puts-a-magnetic-sewing-guide-on-the-shoe-1978-12-26",
+    "lang": "en",
+    "title": "A 1978 Patent Puts a Magnetic Sewing Guide on the Shoe",
+    "description": "A patent issued December 26, 1978 describes using a recorded magnetic pattern to guide a sewing machine.",
+    "original": "1978-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0d/48/0b/174b14b9ebb505/US4131918.pdf",
+    "paragraphs": [
+      "The path can be transferred to a piece of material, such as a component for a shoe upper. A detector reads the pattern and guides stitching along the proposed route.",
+      "The patent describes the guide method; it does not report production adoption or a tested sewing speed."
+    ],
+    "audio": {
+      "id": "86604572-1cc6-5ede-ac9b-bc34fb1804f4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/86604572-1cc6-5ede-ac9b-bc34fb1804f4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-1967-bakery-conveyor-uses-the-weight-of-its-pans-1967-12-26",
+    "lang": "en",
+    "title": "A 1967 Bakery Conveyor Uses the Weight of Its Pans",
+    "description": "Willem de Ridder’s December 26, 1967 patent describes moving rows of baking pans between conveyors.",
+    "original": "1967-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/11/eb/0d/6244ba4bb4b584/US3360101.pdf",
+    "paragraphs": [
+      "The pans bear on ribs along a freely turning transfer roller. Their weight turns the roller and lets the row slide onto the lower, crosswise conveyor.",
+      "The grant describes the operation rather than a tested throughput or a confirmed bakery installation."
+    ],
+    "audio": {
+      "id": "f69675a1-333c-526d-b9c7-c6705498bdf2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f69675a1-333c-526d-b9c7-c6705498bdf2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-cap-liner-that-waits-for-a-cap-1945-12-25",
