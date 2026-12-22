@@ -13,6 +13,18 @@
 <itunes:image href="https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg"/><image><url>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/cover.jpg</url><title>Robot Training Data</title><link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=robot-training-data</link></image>
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 <item>
+<title>Xsens Adds Its Motion-Capture Data to NVIDIA Isaac Capture</title>
+<description>&lt;p&gt;Xsens announced on December 8 that it integrated its wearable motion-capture data with NVIDIA Isaac Capture.&lt;/p&gt;&lt;p&gt;Xsens says its integration supports exporting recorded motion and streaming it for teleoperation.&lt;/p&gt;&lt;p&gt;The announcement is about connecting development tools, not a measured training outcome or a robot deployment.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-training-data/en/xsens-adds-its-motion-capture-data-to-nvidia-isaac-capture-2026-12-08/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://www.xsens.com/resources/xsens-integrates-with-nvidia-isaac-capture?hs_amp=true&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://en.prnasia.com/releases/global/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-558455.shtml&quot;&gt;When Human Motion Becomes Training Data&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://news.mit.edu/2026/ai-agents-create-virtual-playgrounds-to-help-robots-get-crucial-training-data-0713&quot;&gt;A virtual room is only useful to a robot if it behaves like a real one&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>267</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/robot-training-data/en/xsens-adds-its-motion-capture-data-to-nvidia-isaac-capture-2026-12-08/</link>
+<guid isPermaLink="false">17375a6e-3d77-4daa-8243-eded6a276cc5</guid>
+<pubDate>Tue, 22 Dec 2026 00:26:52 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/robot-training-data/17375a6e-3d77-4daa-8243-eded6a276cc5-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17375a6e-3d77-4daa-8243-eded6a276cc5.mp3" length="4274732" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Human Motion Becomes Training Data</title>
 <description>On November 29, 2026, PR Newswire APAC posted a release from j-mex, datelined November 27. The company says that AgileMaster is supported in NVIDIA Isaac Capture, adding another way to collect motion demonstrations. That is an integration announcement, not a reported deployment result.
 

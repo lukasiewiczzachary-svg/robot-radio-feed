@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "chef-robotics-will-test-gemini-on-two-handed-food-prep-2026-12-21",
+    "lang": "en",
+    "title": "Chef Robotics Will Test Gemini on Two-Handed Food Prep",
+    "description": "In its December 21 release, Chef Robotics said Google DeepMind selected it as a trusted tester for Gemini Robotics in food manipulation.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.chefrobotics.ai/post/using-google-deepminds-gemini-robotics-models-for-dexterous-food-manipulation",
+    "paragraphs": [
+      "The company plans to explore two-arm food manipulation for more complex kitchen tasks. Its previous production meal-assembly count is not a result from this test.",
+      "The announcement does not report a completed trial, measured performance or a new customer deployment."
+    ],
+    "audio": {
+      "id": "5f51d2e0-063b-4d12-8597-9d9ff1a1bea5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5f51d2e0-063b-4d12-8597-9d9ff1a1bea5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "xsens-adds-its-motion-capture-data-to-nvidia-isaac-capture-2026-12-08",
+    "lang": "en",
+    "title": "Xsens Adds Its Motion-Capture Data to NVIDIA Isaac Capture",
+    "description": "Xsens announced on December 8 that it integrated its wearable motion-capture data with NVIDIA Isaac Capture.",
+    "original": "2026-12-08",
+    "published": "2026-12-22",
+    "source": "https://www.xsens.com/resources/xsens-integrates-with-nvidia-isaac-capture?hs_amp=true",
+    "paragraphs": [
+      "Xsens says its integration supports exporting recorded motion and streaming it for teleoperation.",
+      "The announcement is about connecting development tools, not a measured training outcome or a robot deployment."
+    ],
+    "audio": {
+      "id": "17375a6e-3d77-4daa-8243-eded6a276cc5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17375a6e-3d77-4daa-8243-eded6a276cc5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "how-a-robot-chooses-which-part-to-pick-first-2025-01-14",
