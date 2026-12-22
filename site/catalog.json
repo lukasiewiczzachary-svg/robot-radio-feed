@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "smc-put-two-pistons-in-one-cylinder-to-drive-a-robot-gripper-1990-01-09",
+    "lang": "en",
+    "title": "SMC Put Two Pistons in One Cylinder to Drive a Robot Gripper",
+    "description": "A 1990 SMC grant describes two nested pistons that move in opposite directions inside one cylinder.",
+    "original": "1990-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4892344A/en",
+    "paragraphs": [
+      "Levers transfer their motion to straight jaws sliding in parallel guides.",
+      "The grant describes a design, not measured field performance."
+    ],
+    "audio": {
+      "id": "a0bb7883-8616-5f6c-a0d0-a647c3176bf5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0bb7883-8616-5f6c-a0d0-a647c3176bf5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "one-piston-moves-several-gripper-fingers-2001-01-09",
+    "lang": "en",
+    "title": "One piston moves several gripper fingers",
+    "description": "A 2001 grant puts a single piston behind a set of pivoting fingers.",
+    "original": "2001-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US6170895B1/en",
+    "paragraphs": [
+      "Cams on the moving assembly translate forward motion into closure; springs help return the fingers when that motion reverses.",
+      "The U.S. publication followed an earlier international publication and does not prove commercial adoption."
+    ],
+    "audio": {
+      "id": "5be23532-cf0d-51f5-bfe9-a5f78c7fd58c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5be23532-cf0d-51f5-bfe9-a5f78c7fd58c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiositys-tracks-as-seen-from-orbit-2014-01-09",
+    "lang": "en",
+    "title": "Curiosity’s Tracks as Seen From Orbit",
+    "description": "NASA’s January 9 release shows Curiosity and its tracks in a December 11, 2013 orbital observation.",
+    "original": "2014-01-09",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/resource/curiosity-trekking-viewed-from-orbit-in-december-2013/",
+    "paragraphs": [
+      "The instrument team used two crops of the same observation; the rover itself is not in the enhanced-color crop.",
+      "The images document traces of the drive, not live orbital monitoring or vehicle-control experiments."
+    ],
+    "audio": {
+      "id": "d8225aff-3d42-54c3-9b50-50712e362795",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d8225aff-3d42-54c3-9b50-50712e362795.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-printing-press-that-lifted-its-rollers-over-a-stencil-1945-01-09",
