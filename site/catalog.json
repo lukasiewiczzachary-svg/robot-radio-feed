@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-wafer-robot-checks-where-its-coordinates-really-lead-2003-01-21",
+    "lang": "en",
+    "title": "A Wafer Robot Checks Where Its Coordinates Really Lead",
+    "description": "On January 21, 2003, a U.S. patent assigned to Tokyo Electron described how to correct provisional positions for a semiconductor wafer carrier.",
+    "original": "2003-01-21",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US6510365B1/en",
+    "paragraphs": [
+      "The method first corrected the orienter position using a wafer placed precisely on the robot arm. In a separate check, a wafer precisely placed in the cassette was picked up and taken to the orienter to measure displacement.",
+      "The patent describes a coordinate-teaching method and examples, not an installed yield benefit, measured positioning result, or record of adoption."
+    ],
+    "audio": {
+      "id": "052f46e3-d972-5df9-8fb7-cc864c85426c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/052f46e3-d972-5df9-8fb7-cc864c85426c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "opportunitys-before-and-after-photos-show-a-rock-in-a-new-spot-2014-01-21",
