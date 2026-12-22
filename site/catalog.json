@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-gripper-adds-a-flexible-surface-between-its-fingers-2016-12-29",
+    "lang": "en",
+    "title": "A Robot Gripper Adds a Flexible Surface Between Its Fingers",
+    "description": "A patent application published December 29, 2016 describes a robot gripper with a flexible web between rigid fingers.",
+    "original": "2016-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US20160375589A1/en",
+    "paragraphs": [
+      "The web gives objects an additional contact surface; a replaceable version lets the designer change that surface.",
+      "The continuation publication describes options rather than measured grasping results."
+    ],
+    "audio": {
+      "id": "8315d647-690d-5e0a-8a9c-253322c7386d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8315d647-690d-5e0a-8a9c-253322c7386d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-gripper-closes-by-expanding-2020-12-29",
+    "lang": "en",
+    "title": "A Robot Gripper Closes by Expanding",
+    "description": "A patent granted December 29, 2020 describes using flexible fluid chambers to move a robot gripper’s fingers.",
+    "original": "2020-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US10875195B2/en",
+    "paragraphs": [
+      "Expanding a chamber moves the nearby end of each finger, sending its tip the other way about the pivot.",
+      "Alternative layouts and tips are proposals, not documented performance or deployment."
+    ],
+    "audio": {
+      "id": "27525ad7-3777-5ca9-a20b-f7f2508be162",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/27525ad7-3777-5ca9-a20b-f7f2508be162.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-glass-line-weighs-a-jar-to-correct-the-next-charge-1942-12-29",
