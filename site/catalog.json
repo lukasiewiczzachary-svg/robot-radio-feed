@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "an-automatic-packer-builds-stacks-before-the-tray-arrives-1994-01-18",
+    "lang": "en",
+    "title": "An Automatic Packer Builds Stacks Before the Tray Arrives",
+    "description": "A patent granted January 18, 1994 describes creating stacks of flat cookies for packaging.",
+    "original": "1994-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/fd/c0/6c/ff4faf3c78e08e/US5279096.pdf",
+    "paragraphs": [
+      "Vacuum heads pick up aligned pieces and transfer them to a collator before the trays arrive for loading.",
+      "The patent describes the mechanism rather than reporting measured factory throughput."
+    ],
+    "audio": {
+      "id": "17cbafde-4a7c-5510-8deb-ffadab6e9c49",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/17cbafde-4a7c-5510-8deb-ffadab6e9c49.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "what-spirits-arm-revealed-in-a-patch-of-martian-soil-2004-01-18",
+    "lang": "en",
+    "title": "What Spirit’s Arm Revealed in a Patch of Martian Soil",
+    "description": "On January 18, 2004, NASA’s Astronomy Picture of the Day featured a microscopic image of a Martian soil patch.",
+    "original": "2004-01-18",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/image-article/apod-2004-january-18-a-close-up-of-martian-soil/",
+    "paragraphs": [
+      "The rover Spirit’s arm positioned the microscopic imager to inspect a patch approximately 1.5 centimeters across. JPL’s January 16 release had already reported use of the instrument.",
+      "The feature illustrates visual detail, not a new capture on January 18 or a chemical conclusion."
+    ],
+    "audio": {
+      "id": "ce39b18a-5440-56c1-8728-eeea43f07514",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ce39b18a-5440-56c1-8728-eeea43f07514.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "kukas-proposed-robot-check-focuses-on-the-space-a-job-actually-uses-2012-01-18",
+    "lang": "en",
+    "title": "KUKA’s Proposed Robot Check Focuses on the Space a Job Actually Uses",
+    "description": "A European patent application published January 18, 2012 describes measuring a robot arm in the portion of its workspace used for a job.",
+    "original": "2012-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/f4/b3/52/4accd14ebdf61a/EP2407282A2.pdf",
+    "paragraphs": [
+      "The proposal compares an externally measured mounting-point position with a corresponding commanded position.",
+      "The related German application was published January 12; neither publication proves a measured production improvement or certification."
+    ],
+    "audio": {
+      "id": "4eb90fa0-cd3b-56ba-b561-77ec0241824a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4eb90fa0-cd3b-56ba-b561-77ec0241824a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "the-board-feeder-that-waits-for-two-clear-signals-1955-01-18",
     "lang": "en",
     "title": "The Board Feeder That Waits for Two Clear Signals",
