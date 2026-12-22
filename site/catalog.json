@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "one-scale-sorts-each-article-to-one-of-five-exits-1943-01-19",
+    "lang": "en",
+    "title": "One Scale Sorts Each Article to One of Five Exits",
+    "description": "A 1943 patent shows how one scale can sort articles by weight and route them to one of five exits.",
+    "original": "1943-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/85/37/4a/2d7f00e2b4674a/US2308729.pdf",
+    "paragraphs": [
+      "Four hinged chutes open under timing control while a fifth remains open at the end. An optical arrangement reads movement of the scale; the conveyor moves the article to the correct exit.",
+      "The patent uses graded hams as an example and reports no operating results."
+    ],
+    "audio": {
+      "id": "e2a4ed8c-af49-5cf2-b62b-a7aab6be6dec",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e2a4ed8c-af49-5cf2-b62b-a7aab6be6dec.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-feeder-inserts-one-carbon-piece-then-lifts-the-rest-1954-01-19",
+    "lang": "en",
+    "title": "A Feeder Inserts One Carbon Piece, Then Lifts the Rest",
+    "description": "A 1954 Western Electric grant describes feeding a single carbon piece into a porcelain part.",
+    "original": "1954-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/31/6e/d1/12a043ba228bb5/US2666255.pdf",
+    "paragraphs": [
+      "A sleeve stop and continued downward motion release the column. The tapered end centers the porcelain and guides the bottom piece. On the return, a grip lifts the remaining column away from the inserted piece.",
+      "The patent describes a proposed station, not an account of factory throughput or lifetime."
+    ],
+    "audio": {
+      "id": "3907e7c5-2152-539b-9f36-9f5df9f5d3b6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3907e7c5-2152-539b-9f36-9f5df9f5d3b6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-mail-belt-kept-moving-while-one-envelope-stopped-1965-01-19",
+    "lang": "en",
+    "title": "The Mail Belt Kept Moving While One Envelope Stopped",
+    "description": "A 1965 Philco patent describes stopping one envelope at a time for an address reader while the main belts continue to move.",
+    "original": "1965-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/3d/7e/2b/fe4c4d94c2bc0c/US3166182.pdf",
+    "paragraphs": [
+      "A gate holds the envelope locally. Spring-supported members present it against a glass reading surface, then lower it for release.",
+      "The patent covers handling rather than the scanner electronics or the outcome of a postal installation."
+    ],
+    "audio": {
+      "id": "fc2d4b0a-4d1d-56a3-8c2e-f860f6b78575",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fc2d4b0a-4d1d-56a3-8c2e-f860f6b78575.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "kawasaki-and-foxconns-pan-propose-a-robotics-venture-in-taiwan-2026-12-22",
