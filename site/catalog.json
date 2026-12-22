@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-tether-that-told-an-industrial-robot-to-stop-1989-01-03",
+    "lang": "en",
+    "title": "The Tether That Told an Industrial Robot to Stop",
+    "description": "A January 3, 1989 patent assigned to Polaroid describes a tether that trips a switch at a travel boundary in a parts-handling cell.",
+    "original": "1989-01-03",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/af/36/6c/e4f43a8877c6e1/US4795957.pdf",
+    "paragraphs": [
+      "The mechanism interrupts linked power and requires manual reset. The document does not establish tested stop distances, workplace performance, or certification."
+    ],
+    "audio": {
+      "id": "f9099295-0e2e-5306-8ca0-9c3959460bcc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9099295-0e2e-5306-8ca0-9c3959460bcc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "three-layers-of-webbs-sunshield-come-under-tension-2022-01-03",
+    "lang": "en",
+    "title": "Three Layers of Webb’s Sunshield Come Under Tension",
+    "description": "NASA’s Webb team reported that the first three sunshield layers were fully tightened on January 3, 2022.",
+    "original": "2022-01-03",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/blogs/webb/2022/01/03/second-and-third-layers-of-sunshield-fully-tightened/",
+    "paragraphs": [
+      "Those were the three layers closest to the Sun. The final two remained scheduled for the next day, and the update did not report science readiness."
+    ],
+    "audio": {
+      "id": "d7693340-fe6c-5bc2-9cea-4c040dd96caa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7693340-fe6c-5bc2-9cea-4c040dd96caa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-turnstile-makes-rows-of-bottles-1978-01-03",
+    "lang": "en",
+    "title": "A Turnstile Makes Rows of Bottles",
+    "description": "On January 3, 1978, a U.S. patent assigned to The Lodge & Shipley Company described directing a single file of bottles into several lanes.",
+    "original": "1978-01-03",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4066163A/en",
+    "paragraphs": [
+      "A wheel counted bottles and a temporary stop let the swinging guide shift from one lane to another. The grant covered the row former separately from the earlier case-packer patent."
+    ],
+    "audio": {
+      "id": "916f16c3-8e1f-5b0f-bfd3-93b566d93bea",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/916f16c3-8e1f-5b0f-bfd3-93b566d93bea.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-moving-measuring-pocket-fills-a-moving-package-1956-01-03",
