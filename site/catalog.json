@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "hickeys-warehouse-machine-brings-steel-stock-to-the-order-filler-1968-12-24",
+    "lang": "en",
+    "title": "Hickey’s Warehouse Machine Brings Steel Stock to the Order Filler",
+    "description": "A December 24, 1968, patent proposes sending steel bars and similar stock from warehouse bins to an order-filling station.",
+    "original": "1968-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/d7/f7/91/ef6bd41021145e/US3417857.pdf",
+    "paragraphs": [
+      "William Hickey’s design uses a movable platform to line up with a selected storage shelf. A reversible set of rollers transfers the stock, while an operator still chooses what to retrieve and measures what is needed.",
+      "The grant describes a materials-handling design, not evidence of an installed system or measured warehouse throughput."
+    ],
+    "audio": {
+      "id": "955ab358-4115-5eef-98d8-882b7d6d4ff1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/955ab358-4115-5eef-98d8-882b7d6d4ff1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "remote-hands",
+    "show_name": "Remote Hands",
+    "key": "mit-patent-brings-the-feel-of-a-virtual-wall-to-a-fingertip-1996-12-24",
+    "lang": "en",
+    "title": "MIT Patent Brings the Feel of a Virtual Wall to a Fingertip",
+    "description": "A patent granted to MIT on December 24, 1996, describes a haptic interface that pushes back as a person moves a handle.",
+    "original": "1996-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/64/1d/ca/5e081e3747dc80/US5587937.pdf",
+    "paragraphs": [
+      "Sensors measure the motion, and the mechanism applies forces back to the operator. A virtual boundary can therefore resist movement without a physical wall at that position. One embodiment allows unpowered rotation while producing translational force.",
+      "The patent describes an interface, not proof that a simulated contact feels identical to real touch."
+    ],
+    "audio": {
+      "id": "a04e0443-3880-5ea2-8ff0-aeb97dbcf6d0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a04e0443-3880-5ea2-8ff0-aeb97dbcf6d0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/remote-hands/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-releases-the-huygens-probe-for-its-journey-to-titan-2004-12-24",
+    "lang": "en",
+    "title": "Cassini Releases the Huygens Probe for Its Journey to Titan",
+    "description": "NASA’s Jet Propulsion Laboratory reported the successful separation of the European Space Agency’s Huygens probe from Cassini on December 24, 2004, California time.",
+    "original": "2004-12-24",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/cassini-mission-status-report-2/",
+    "paragraphs": [
+      "ESA records the same event on December 25 in Coordinated Universal Time. Tracking stations heard from Cassini, confirming the release; Huygens was then on its way to Titan.",
+      "The probe had not yet entered Titan’s atmosphere. At the time of the report, its descent and planned data relay through Cassini were still ahead."
+    ],
+    "audio": {
+      "id": "94edae26-34af-5e8a-a33f-1e008e94eab0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/94edae26-34af-5e8a-a33f-1e008e94eab0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-flexible-chute-feeds-a-moving-platen-1941-12-23",
