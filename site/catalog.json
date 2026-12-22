@@ -3,6 +3,90 @@
     "date_policy": "editorial-date-v1",
     "show": "food-service-robotics",
     "show_name": "Food Service Robotics",
+    "key": "a-dicing-machine-sends-produce-through-several-stations-at-once-1949-12-27",
+    "lang": "en",
+    "title": "A Dicing Machine Sends Produce Through Several Stations at Once",
+    "description": "A U.S. patent issued December 27, 1949 describes a machine that sends produce to several dicing stations.",
+    "original": "1949-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/64/54/fc/e625323db9fe05/US2492260.pdf",
+    "paragraphs": [
+      "A ring-shaped distributor feeds multiple stations, and a collector brings their output to a common discharge.",
+      "The grant describes the arrangement rather than reporting a measured production rate."
+    ],
+    "audio": {
+      "id": "2fa478d4-6f47-55d2-949c-6ffbf9f317cb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2fa478d4-6f47-55d2-949c-6ffbf9f317cb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-shuffle-feeder-gives-each-lane-one-piece-at-a-time-1955-12-27",
+    "lang": "en",
+    "title": "A Shuffle Feeder Gives Each Lane One Piece at a Time",
+    "description": "A patent issued December 27, 1955 describes feeding individual pieces in several lanes.",
+    "original": "1955-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/a5/a7/e2/09cd11b28bfa52/US2728443.pdf",
+    "paragraphs": [
+      "Two stages guide pieces into lanes and control the release from each lane while diverting excess.",
+      "The grant describes the timing of the feeder, not verified output in a plant."
+    ],
+    "audio": {
+      "id": "1e50c208-cb0b-51f4-97d2-e1a3d1d45ace",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1e50c208-cb0b-51f4-97d2-e1a3d1d45ace.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-arm-with-two-limits-on-the-same-movement-2018-12-27",
+    "lang": "en",
+    "title": "A Robot Arm With Two Limits on the Same Movement",
+    "description": "A U.S. application published December 27, 2018 describes physical limits for two kinds of motion in a robot arm.",
+    "original": "2018-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/86/73/fe/73dd4fda6d6119/US20180370049A1.pdf",
+    "paragraphs": [
+      "The proposal separates the elements that limit linear travel from elements that limit travel at a rotary joint.",
+      "The publication is not a certification or an operating performance report."
+    ],
+    "audio": {
+      "id": "d8057877-4ec6-5d5e-a326-3a6fb64eb4b1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d8057877-4ec6-5d5e-a326-3a6fb64eb4b1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-gripper-changes-its-reach-without-losing-the-angle-of-its-cups-2022-12-27",
+    "lang": "en",
+    "title": "A Gripper Changes Its Reach Without Losing the Angle of Its Cups",
+    "description": "A patent issued December 27, 2022 describes changing the spacing of suction elements on a robot tool.",
+    "original": "2022-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/a3/a2/99/aa00c9e9fecd4e/US11534927.pdf",
+    "paragraphs": [
+      "In the illustrated arrangement, the cup counter-rotates as its arm swings, helping it keep facing the same direction. Some alternatives allow independent orientation.",
+      "The grant describes the mechanism, not measured picking performance."
+    ],
+    "audio": {
+      "id": "8b0108f6-cc47-5080-901b-22d6b139d44e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b0108f6-cc47-5080-901b-22d6b139d44e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
     "key": "a-robot-tool-lifts-food-from-below-rather-than-pinching-it-2005-12-27",
     "lang": "en",
     "title": "A Robot Tool Lifts Food From Below Rather Than Pinching It",
