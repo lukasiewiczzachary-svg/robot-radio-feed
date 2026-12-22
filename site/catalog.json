@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-beam-of-light-told-a-1949-shear-when-to-cut-1949-01-11",
+    "lang": "en",
+    "title": "A Beam of Light Told a 1949 Shear When to Cut",
+    "description": "A 1949 patent uses interruption of a light beam to recognize that material has advanced far enough.",
+    "original": "1949-01-11",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2458612A/en",
+    "paragraphs": [
+      "The detector coordinates a cut and clearing of the piece before feeding resumes. It senses material, not people.",
+      "The grant describes the historical operation, not a guard or a verified factory installation."
+    ],
+    "audio": {
+      "id": "e89c2866-d8f1-5d4e-a387-6e9897222844",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e89c2866-d8f1-5d4e-a387-6e9897222844.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-light-bulb-meets-its-metal-base-1955-01-11",
+    "lang": "en",
+    "title": "A Light Bulb Meets Its Metal Base",
+    "description": "A 1955 grant shows separate paths that bring a glass bulb and a metal shell together.",
+    "original": "1955-01-11",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2698987A/en",
+    "paragraphs": [
+      "The supply mechanism presents correctly oriented parts and withholds a shell unless a bulb is in place, before a threading operation.",
+      "The grant does not document assembly yield or plant adoption."
+    ],
+    "audio": {
+      "id": "28676b9f-5775-5814-96b6-a1fca7cc89e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/28676b9f-5775-5814-96b6-a1fca7cc89e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-sliding-table-lines-up-a-shirt-for-its-buttons-1966-01-11",
+    "lang": "en",
+    "title": "A sliding table lines up a shirt for its buttons",
+    "description": "A 1966 sewing machine patent describes advancing a shirt on a guided table with reference notches.",
+    "original": "1966-01-11",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3228364A/en",
+    "paragraphs": [
+      "A signal from the sewing cycle helps coordinate table advancement to the next location.",
+      "The document records a mechanical proposal, not a measured output."
+    ],
+    "audio": {
+      "id": "b6282c08-be22-59a6-a6e3-4de7623f7eab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b6282c08-be22-59a6-a6e3-4de7623f7eab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-warehouse-fork-reaches-between-the-shelf-bars-1972-01-11",
+    "lang": "en",
+    "title": "A warehouse fork reaches between the shelf bars",
+    "description": "A 1972 grant describes transferring loads with a fork whose tines can pass between the members of a shelf.",
+    "original": "1972-01-11",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3633769A/en",
+    "paragraphs": [
+      "The handling unit moves along the aisle and aligns with a shelf before lifting or setting a load.",
+      "The document gives examples of transport and packaging, not operating results."
+    ],
+    "audio": {
+      "id": "109407b7-e0ca-509d-aec4-e85767c8f5c4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/109407b7-e0ca-509d-aec4-e85767c8f5c4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-mold-helped-time-the-arm-that-reached-into-it-1983-01-11",
+    "lang": "en",
+    "title": "The Mold Helped Time the Arm That Reached Into It",
+    "description": "A 1983 Husky patent describes coordinating a transfer arm with a mold’s motion.",
+    "original": "1983-01-11",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4368018A/en",
+    "paragraphs": [
+      "A mechanical timing arrangement connects phases of the molding and transfer cycles so the arm can take a part in the intended sequence.",
+      "The patent shows a mechanism, not evidence of safeguarded operation or measured plant performance."
+    ],
+    "audio": {
+      "id": "7b29e784-c707-5194-9087-ad1b3f2fd505",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b29e784-c707-5194-9087-ad1b3f2fd505.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "the-half-round-pin-that-held-a-robots-tool-1995-01-10",
