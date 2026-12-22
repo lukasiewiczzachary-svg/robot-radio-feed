@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-cap-liner-that-waits-for-a-cap-1945-12-25",
+    "lang": "en",
+    "title": "The Cap Liner That Waits for a Cap",
+    "description": "A patent issued December 25, 1945, describes coordinating a feed of caps with the strip used for their liners.",
+    "original": "1945-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/45/1a/3c/627098715cab43/US2391381.pdf",
+    "paragraphs": [
+      "A cap-sensing arrangement governs liner material feed. The punches cut the liners, and separate tamping rods press them into the caps later in the same downward stroke.",
+      "The grant describes the mechanism, not a production record or claim that the machine stops all motion when a cap is missing."
+    ],
+    "audio": {
+      "id": "cd43ef64-a645-53f3-b796-5f62e5d9e7dc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd43ef64-a645-53f3-b796-5f62e5d9e7dc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-potato-bagger-that-slows-down-before-the-scale-tips-1956-12-25",
+    "lang": "en",
+    "title": "The Potato Bagger That Slows Down Before the Scale Tips",
+    "description": "A December 25, 1956, patent describes weighing portions of potatoes before feeding them into bags.",
+    "original": "1956-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/4b/5d/23/d8d70a09394d5c/US2775425.pdf",
+    "paragraphs": [
+      "The machine reduces its feed rate as the scale approaches the target. A gate isolates the weighing step before the measured portion leaves, and the downstream conveyors help separate the discharge flow.",
+      "The design does not establish an accuracy rate or evidence of commercial adoption."
+    ],
+    "audio": {
+      "id": "2d920d4e-c5b9-55a1-a9d5-4b4f45a2004c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2d920d4e-c5b9-55a1-a9d5-4b4f45a2004c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-pallet-unstacker-that-picks-up-cases-by-their-sides-1962-12-25",
+    "lang": "en",
+    "title": "The Pallet Unstacker That Picks Up Cases by Their Sides",
+    "description": "A United States patent issued December 25, 1962, proposes an automatic way to remove stacked cases from a pallet.",
+    "original": "1962-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ac/c9/04/f2327f55746df9/US3070241.pdf",
+    "paragraphs": [
+      "An indexed elevator presents the tiers to a reciprocating carriage. A driven roller on the advancing carriage engages the cases and helps move them onto the unloading surface.",
+      "The grant describes the proposed transfer sequence, not its production rate or compatibility with every type of load."
+    ],
+    "audio": {
+      "id": "b814ff57-1cb1-5624-984e-0b867cdbda24",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b814ff57-1cb1-5624-984e-0b867cdbda24.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-checks-which-hand-is-on-the-stand-2018-12-25",
+    "lang": "en",
+    "title": "A Robot Checks Which Hand Is on the Stand",
+    "description": "A Fanuc patent granted December 25, 2018, describes how a robot can identify an interchangeable hand before attaching it.",
+    "original": "2018-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/f7/c9/0e/54ff34bdb3f62c/US10160119.pdf",
+    "paragraphs": [
+      "In the disclosed design, the arrangement of electrical contact positions lets the robot check which tool it is reaching for at the stand.",
+      "The grant follows an earlier application publication. The document describes the proposed identification check, not field reliability or a safety certification."
+    ],
+    "audio": {
+      "id": "2836ae1c-5359-5693-9c86-3aea243ad8d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2836ae1c-5359-5693-9c86-3aea243ad8d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "a-first-person-video-task-opens-on-pi-datalab-2026-12-17",
+    "lang": "en",
+    "title": "A First-Person Video Task Opens on Pi DataLab",
+    "description": "On December 17, 2026, Pi Network announced the first task on its Pi DataLab beta: a limited collection of first-person video for Strata Captures.",
+    "original": "2026-12-17",
+    "published": "2026-12-22",
+    "source": "https://minepi.com/blog/datalab-first-task/",
+    "paragraphs": [
+      "The announcement illustrated the kind of movement a recording might capture with an example of folding a shirt. The footage is collected from a person’s viewpoint. Eligibility varies, and individual recordings are reviewed for whether they meet the task.",
+      "The announcement did not make a dataset public, report how many videos had been collected, or show a robot trained from these recordings."
+    ],
+    "audio": {
+      "id": "8c8cb9ef-200e-52cb-8a08-f7a2f6257e06",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8c8cb9ef-200e-52cb-8a08-f7a2f6257e06.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "mars-express-reaches-orbit-as-europe-waits-for-beagle-two-2003-12-25",
