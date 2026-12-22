@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "a-glass-line-weighs-a-jar-to-correct-the-next-charge-1942-12-29",
+    "lang": "en",
+    "title": "A Glass Line Weighs a Jar to Correct the Next Charge",
+    "description": "A patent issued December 29, 1942 describes ways to use feedback to adjust how much glass a forming machine receives.",
+    "original": "1942-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2306789A/en",
+    "paragraphs": [
+      "One version weighs a sample from the line; a different version estimates volume using a timed check.",
+      "The design describes a feedback mechanism without reporting measured production results."
+    ],
+    "audio": {
+      "id": "1315dedb-cc9a-51ec-a8ca-148c7f40df8d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1315dedb-cc9a-51ec-a8ca-148c7f40df8d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-six-pack-loader-staggers-the-cans-before-it-lines-them-up-1959-12-29",
+    "lang": "en",
+    "title": "The Six-Pack Loader Staggers the Cans Before It Lines Them Up",
+    "description": "A patent issued December 29, 1959 describes loading cans into a prefastened sleeve.",
+    "original": "1959-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2918765A/en",
+    "paragraphs": [
+      "The machine offsets the rows at the sleeve entrance, then uses a wheel to complete seating.",
+      "The grant describes the sequence, not a verified packing rate or deployment."
+    ],
+    "audio": {
+      "id": "4a2fcd5a-6472-50e1-8de9-9dd861c77c1e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4a2fcd5a-6472-50e1-8de9-9dd861c77c1e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "abb-patent-uses-three-arms-to-position-one-tool-in-tight-spaces-2009-12-29",
     "lang": "en",
     "title": "ABB Patent Uses Three Arms to Position One Tool in Tight Spaces",
