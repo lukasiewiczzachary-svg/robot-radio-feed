@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-printing-press-that-lifted-its-rollers-over-a-stencil-1945-01-09",
+    "lang": "en",
+    "title": "A printing press that lifted its rollers over a stencil",
+    "description": "A 1945 printing-press patent describes using cam timing to lift contact rollers during selected portions of a stencil pass.",
+    "original": "1945-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2366884A/en",
+    "paragraphs": [
+      "An earlier arrangement used a fixed ribbon, while the proposed unit could move and use adjustable control segments.",
+      "The grant documents a mechanism and does not establish commercial use or press speed."
+    ],
+    "audio": {
+      "id": "8822b38a-edf2-5f44-9700-83bce2d15055",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8822b38a-edf2-5f44-9700-83bce2d15055.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "one-loom-two-ways-to-feed-its-frames-1951-01-09",
+    "lang": "en",
+    "title": "One Loom, Two Ways to Feed Its Frames",
+    "description": "A 1951 loom patent describes controlling the timing of frame feed.",
+    "original": "1951-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2537549A/en",
+    "paragraphs": [
+      "The Geneva mechanism indexes through part of a turn and locks between drives; the patent also illustrates a conveyor-timing variant.",
+      "The document gives mechanisms, not a measured productivity result."
+    ],
+    "audio": {
+      "id": "3f747488-b0f6-54c6-9eec-c04ecaa8b10b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3f747488-b0f6-54c6-9eec-c04ecaa8b10b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "tongs-take-glassware-out-of-an-opening-mold-1968-01-09",
+    "lang": "en",
+    "title": "Tongs take glassware out of an opening mold",
+    "description": "A 1968 glassware-handling grant describes using a moving head and pivoting tongs to remove ware from a mold.",
+    "original": "1968-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3362545A/en",
+    "paragraphs": [
+      "A shared timing drum coordinates the lift and tong movement.",
+      "The grant does not report production speed, yield or use on a named line."
+    ],
+    "audio": {
+      "id": "a8a65233-6d0f-5eb6-b8b0-cff83de49972",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8a65233-6d0f-5eb6-b8b0-cff83de49972.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "fmcs-fruit-conveyor-put-the-sorting-gate-flat-on-the-belt-1973-01-09",
+    "lang": "en",
+    "title": "FMC’s Fruit Conveyor Put the Sorting Gate Flat on the Belt",
+    "description": "A 1973 FMC conveyor patent lays a sorting blade nearly flat when the ordinary route should remain clear.",
+    "original": "1973-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3709353A/en",
+    "paragraphs": [
+      "On cue the blade rises at an angle to divert fruit, and its mounting can be adjusted for different widths.",
+      "The patent leaves the reason for the incoming switch signal unspecified and reports no measured sorting accuracy."
+    ],
+    "audio": {
+      "id": "1dfe81cb-e959-5164-b575-95d3e01a5a53",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1dfe81cb-e959-5164-b575-95d3e01a5a53.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "the-wrist-that-made-room-for-its-own-gears-1985-01-09",
+    "lang": "en",
+    "title": "The Wrist That Made Room for Its Own Gears",
+    "description": "A January 1985 Toyoda Koki application sets out a compact industrial robot wrist with separate motions around offset axes.",
+    "original": "1985-01-09",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/EP0130539A2/en",
+    "paragraphs": [
+      "The arrangement gives the gear trains and drive shafts distinct jobs in a constrained space.",
+      "This is the application publication, not the grant date, and it gives no verified performance measurement."
+    ],
+    "audio": {
+      "id": "7975a9e2-353f-5a0f-a272-10ef24e3cba2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7975a9e2-353f-5a0f-a272-10ef24e3cba2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-robot-fingertip-measures-more-than-pressure-1991-01-08",
