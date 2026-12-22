@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "dawn-took-its-first-navigation-images-of-ceres-2015-01-13",
+    "lang": "en",
+    "title": "Dawn Took Its First Navigation Images of Ceres",
+    "description": "On January 13, 2015, NASA’s Dawn spacecraft took images of Ceres for optical navigation during its approach.",
+    "original": "2015-01-13",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/photojournal/ceres-from-dawn-raw/",
+    "paragraphs": [
+      "The event date is the image acquisition date, not the date NASA published the images. The pictures helped the navigation team locate Ceres against background stars."
+    ],
+    "audio": {
+      "id": "11e58fe7-9ec9-5d17-82e5-48f6c7fa3df8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/11e58fe7-9ec9-5d17-82e5-48f6c7fa3df8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-machine-tool-that-aimed-with-two-points-1998-01-13",
+    "lang": "en",
+    "title": "A Machine Tool That Aimed with Two Points",
+    "description": "On January 13, 1998, Japan published a patent application by Günter Pritschow and Karl-Heinz Wurst for positioning an object in space.",
+    "original": "1998-01-13",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/JPH106159A/ja",
+    "paragraphs": [
+      "The application shows how separately positioning two points can change where a rod points. Rotation around its long axis is a separate motion. The publication does not report manufacturing performance."
+    ],
+    "audio": {
+      "id": "2c7e3e67-a261-5a90-9e4d-6213b538e9c6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2c7e3e67-a261-5a90-9e4d-6213b538e9c6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "bjornson-put-a-turning-joint-inside-the-robot-gripper-1992-01-14",
+    "lang": "en",
+    "title": "Bjornson Put a Turning Joint Inside the Robot Gripper",
+    "description": "On January 14, 1992, the U.S. Patent and Trademark Office granted a patent for a robotic gripper incorporating a turning joint.",
+    "original": "1992-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ff/e6/0e/9e6d326d33ab42/US5080415.pdf",
+    "paragraphs": [
+      "The disclosure describes a way to turn the grip within the tool assembly. It does not report a production deployment or measured performance."
+    ],
+    "audio": {
+      "id": "1554dddf-94f0-569d-9d7d-7cb6be57ac57",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1554dddf-94f0-569d-9d7d-7cb6be57ac57.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "glen-johnson-turned-bearing-rollers-while-grinding-their-ends-1948-01-13",
