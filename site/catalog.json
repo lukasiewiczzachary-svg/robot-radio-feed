@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "gausium-says-tesco-express-cleaning-robot-rollout-spans-1-300-uk-stores-2026-12-21",
+    "lang": "en",
+    "title": "Gausium Says Tesco Express Cleaning Robot Rollout Spans 1,300 UK Stores",
+    "description": "Gausium said its Mira cleaning robots were rolling out across a program covering 1,300 Tesco Express stores in the United Kingdom with ICE, its UK supply partner. That figure is the supplier’s stated program footprint, not a count of commissioned stores or robots.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://gausium.com/news/gausium-mira-cleaning-robots-tesco-express/",
+    "paragraphs": [
+      "Gausium describes operator-guided lidar mapping, adjustable cleaning zones and sweeping and scrubbing in one pass. ICE corroborates the product category, not the store count or completion of the rollout.",
+      "The announcement does not report how many stores were already operating the machines, or measured cleaning, time or staffing outcomes. Its conditional setup-time example is not a Tesco Express average."
+    ],
+    "audio": {
+      "id": "d8e3c857-92af-52eb-acab-0856646a9bb6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d8e3c857-92af-52eb-acab-0856646a9bb6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "humanoid-dispatch",
     "show_name": "Humanoid Dispatch",
     "key": "edion-plans-two-humanoid-roles-at-its-osaka-store-2026-12-18",
