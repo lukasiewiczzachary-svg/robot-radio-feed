@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "opportunitys-before-and-after-photos-show-a-rock-in-a-new-spot-2014-01-21",
+    "lang": "en",
+    "title": "Opportunity’s Before-and-After Photos Show a Rock in a New Spot",
+    "description": "On January 21, 2014, NASA’s Jet Propulsion Laboratory published two Opportunity rover images showing a small bright rock in a spot where it had not appeared in the earlier frame.",
+    "original": "2014-01-21",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/images/pia17761-rock-that-appeared-in-front-of-opportunity-on-murray-ridge/",
+    "paragraphs": [
+      "Opportunity’s Pancam photographed the same patch on December 26, 2013 and January 8, 2014. The publication date is not the capture date or the date the rock moved.",
+      "JPL said a rover wheel likely dislodged the rock before the second picture. The comparison showed the visible change, not the rock’s movement or proof it flipped."
+    ],
+    "audio": {
+      "id": "9e9b6c14-91fb-5b9b-97f4-7a6994c046ac",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9e9b6c14-91fb-5b9b-97f4-7a6994c046ac.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "the-robot-and-the-table-share-a-center-1992-01-21",
