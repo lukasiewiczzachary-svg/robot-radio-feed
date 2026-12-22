@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "a-europa-lander-that-would-send-the-science-home-2022-01-26",
+    "lang": "en",
+    "title": "A Europa Lander That Would Send the Science Home",
+    "description": "A January 26, 2022 peer-reviewed paper by K. P. Hand and colleagues describes a robotic Europa lander mission concept, separate from Europa Clipper’s planned flyby work.",
+    "original": "2022-01-26",
+    "published": "2026-12-22",
+    "source": "https://iopscience.iop.org/article/10.3847/PSJ/ac4493",
+    "paragraphs": [
+      "The paper describes candidate tools, Earth-based ice-cutting tests and how a sample might move from tool to instrument. It also explains a shift from an orbital relay concept to direct communication with Earth.",
+      "The research addressed design and data prioritization. The paper does not report a landing, operational sampling on Europa, or authorization to fly."
+    ],
+    "audio": {
+      "id": "a8848de5-bab8-53ca-8e15-34c2dbc07a0c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8848de5-bab8-53ca-8e15-34c2dbc07a0c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-bottle-that-picks-up-its-own-cap-1948-01-27",
+    "lang": "en",
+    "title": "The Bottle That Picks Up Its Own Cap",
+    "description": "A U.S. patent issued January 27, 1948 describes Joseph W. Cameron’s bottle capper, assigned to Boyle-Midway. The advancing bottle neck draws an exposed cap from the retaining end of a chute.",
+    "original": "1948-01-27",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2435127A/en",
+    "paragraphs": [
+      "A top guide and rails stabilize the loose cap above the bottle. Later wheels turn the cap onto the threaded neck while the conveyor and side belts carry the bottle onward.",
+      "The grant explains the timing and division of mechanical tasks, not a measured production rate or the installation history of a specific plant."
+    ],
+    "audio": {
+      "id": "a8087f73-de74-585b-bfe4-723e9d3c27e4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8087f73-de74-585b-bfe4-723e9d3c27e4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-thread-rolling-machine-that-lets-one-part-through-at-a-time-1959-01-27",
+    "lang": "en",
+    "title": "A Thread-Rolling Machine That Lets One Part Through at a Time",
+    "description": "Johann Hubl’s U.S. grant for Landis Machine Company dated January 27, 1959 describes how a machine can feed a thread-rolling workpiece one at a time.",
+    "original": "1959-01-27",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2870663A/en",
+    "paragraphs": [
+      "Linked latches and contact with an approaching slide coordinate release of the lowest piece while restraining the incoming row. A resilient connection allows some further slide movement.",
+      "An alternative design uses spring strips and a rocking part to move the queued work. The grant describes designs, not actual throughput or adoption."
+    ],
+    "audio": {
+      "id": "dfd5dcdf-bffb-5b49-9d76-a484aa63cb43",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dfd5dcdf-bffb-5b49-9d76-a484aa63cb43.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "the-artificial-hand-that-yielded-at-contact-1981-01-27",
+    "lang": "en",
+    "title": "The Artificial Hand That Yielded at Contact",
+    "description": "George T. Pinson’s January 27, 1981 U.S. patent assigned to Boeing describes a digitally controlled artificial hand with jointed fingers and wrist movement.",
+    "original": "1981-01-27",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4246661A/en",
+    "paragraphs": [
+      "Cable pull closes the fingers; a spring in the drive can yield at contact while other fingers continue moving. Spring-driven extension as the motors reverse is separate from the response to contact during closing.",
+      "The patent’s pressure switches are a proposed input, not returned sensation. The description does not establish use by a wearer or a clinical outcome."
+    ],
+    "audio": {
+      "id": "d45f47a3-2971-549b-91bb-a3a5be617b66",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d45f47a3-2971-549b-91bb-a3a5be617b66.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "three-ways-to-set-a-bottle-under-the-same-filling-nozzle-1998-01-27",
+    "lang": "en",
+    "title": "Three Ways to Set a Bottle Under the Same Filling Nozzle",
+    "description": "William Joseph Zurweller’s January 27, 1998 U.S. grant describes a bottle-centering bracket for a star-wheel filling line, assigned to Lever Brothers, a division of Conopco.",
+    "original": "1998-01-27",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5711411A/en",
+    "paragraphs": [
+      "The bracket changes how different bottles are supported at the neck and foot. The disclosed adjustment paths include a lever for height, a separately released lower foot, and exchangeable neck grips.",
+      "The grant covers the bracket arrangement, not a complete filling machine or a tested changeover time."
+    ],
+    "audio": {
+      "id": "6bf87114-29b2-586f-bf79-fe3359e1dbdd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6bf87114-29b2-586f-bf79-fe3359e1dbdd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "spirits-two-toned-rock-leaves-a-question-open-2006-01-26",
