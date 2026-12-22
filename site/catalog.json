@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "sidney-carter-used-a-groove-to-turn-bottles-before-labeling-1943-01-12",
+    "lang": "en",
+    "title": "Sidney Carter Used a Groove to Turn Bottles Before Labeling",
+    "description": "A 1943 patent describes using a groove in a bottle’s base to orient it for labeling.",
+    "original": "1943-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/c3/32/c2/1fb0b08c69d69f/US2308154.pdf",
+    "paragraphs": [
+      "Chains guide bottles toward the turning operation. A rib can meet the groove so that the mechanism stops turning at a repeatable point.",
+      "The patent documents orientation. It does not establish throughput or how widely the device was used."
+    ],
+    "audio": {
+      "id": "f09a0ed9-df90-5b23-a06c-00a0db48c387",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f09a0ed9-df90-5b23-a06c-00a0db48c387.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "clyde-smith-used-punched-cards-to-route-store-orders-1954-01-12",
+    "lang": "en",
+    "title": "Clyde Smith Used Punched Cards to Route Store Orders",
+    "description": "A 1954 patent describes routing store orders through equipment controlled by punched cards.",
+    "original": "1954-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/3b/bb/a5/c1da7977479a64/US2665775.pdf",
+    "paragraphs": [
+      "A coded order selects supplies from separate storage positions and routes them toward a delivery path.",
+      "The mechanism is a proposal for order fulfillment, not proof a store installed it."
+    ],
+    "audio": {
+      "id": "8fb71f85-aa49-5d4b-90ce-2f723db8b4ca",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8fb71f85-aa49-5d4b-90ce-2f723db8b4ca.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-stamping-press-hands-each-part-to-the-next-die-1965-01-12",
+    "lang": "en",
+    "title": "A Stamping Press Hands Each Part to the Next Die",
+    "description": "A 1965 press-transfer patent describes gripping a workpiece while moving it between stamping stations.",
+    "original": "1965-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/b4/e4/96/ad0c690457b2ad/US3165192.pdf",
+    "paragraphs": [
+      "The mechanism distinguishes the short motion that engages the workpiece at a stop from the locked condition during travel.",
+      "The original drawings show a proposal, not a specification for a modern safety system."
+    ],
+    "audio": {
+      "id": "95643b8f-17dc-4518-ad7f-244863e792b5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95643b8f-17dc-4518-ad7f-244863e792b5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-car-wash-conveyor-that-hid-under-the-track-1971-01-12",
+    "lang": "en",
+    "title": "The Car-Wash Conveyor That Hid Under the Track",
+    "description": "A 1971 patent describes a conveyor that moves a car through a wash by pushing one tire with a roller.",
+    "original": "1971-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/db/61/9b/f68d6ee68c7c22/US3554132.pdf",
+    "paragraphs": [
+      "A guided roller rises into the tire path, then returns beneath the track. The patent describes separated rollers rather than a continuous moving floor.",
+      "The grant describes the motion, not commercial uptake or measured performance."
+    ],
+    "audio": {
+      "id": "3d5536ad-5b74-4876-831f-f786d38621ce",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3d5536ad-5b74-4876-831f-f786d38621ce.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-conveyor-lift-let-other-parts-pass-1988-01-12",
+    "lang": "en",
+    "title": "A Conveyor Lift Let Other Parts Pass",
+    "description": "A 1988 patent shows a conveyor lifting one carrier so another can pass below.",
+    "original": "1988-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/b5/7b/c9/cb4883ae3e27a6/US4718533.pdf",
+    "paragraphs": [
+      "Auxiliary guides direct the raised carrier into a separate position. It can rejoin the line when the merge point is clear.",
+      "The grant describes a mechanical routing method, not measured plant output."
+    ],
+    "audio": {
+      "id": "9dfd0187-c2a7-48eb-ac37-5309ebb6100e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9dfd0187-c2a7-48eb-ac37-5309ebb6100e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-polishing-robot-that-could-change-its-own-disk-1994-01-11",
