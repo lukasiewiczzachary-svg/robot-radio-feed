@@ -1,6 +1,106 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "an-adelaide-factory-starts-making-housing-components-2026-08-31",
+    "lang": "en",
+    "title": "An Adelaide Factory Starts Making Housing Components",
+    "description": "On August 31, 2026, two South Australian government agencies reported that 5North’s factory in Edinburgh was operating and named the Noarlunga development as an early user of its building components.",
+    "original": "2026-08-31",
+    "published": "2026-12-22",
+    "source": "https://renewalsa.sa.gov.au/news/robots-helping-to-accelerate-thousands-of-homes-a-year",
+    "paragraphs": [
+      "The plant makes parts for construction crews to assemble on site. Its reported daily figure is component production capacity, not a count of completed homes."
+    ],
+    "audio": {
+      "id": "ec729d32-e871-5f6e-aa37-a0307f41f5f2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ec729d32-e871-5f6e-aa37-a0307f41f5f2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-document-feeder-that-paused-without-stopping-1974-01-15",
+    "lang": "en",
+    "title": "The Document Feeder That Paused Without Stopping",
+    "description": "On January 15, 1974, the United States granted an IBM patent on a document feeder that could withhold feeding while its pickup heads continued their sliding motion.",
+    "original": "1974-01-15",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3785640A/en",
+    "paragraphs": [
+      "The latch held the guides back so the heads cycled without reaching the paper. The grant describes how that separation worked, not its speed or a deployment result."
+    ],
+    "audio": {
+      "id": "38b19595-855f-5f94-98dc-4a562b6b96f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/38b19595-855f-5f94-98dc-4a562b6b96f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "blue-ghost-begins-its-trip-with-ten-nasa-payloads-2025-01-15",
+    "lang": "en",
+    "title": "Blue Ghost Begins Its Trip With Ten NASA Payloads",
+    "description": "On January 15, 2025, Firefly Aerospace’s civilian robotic Blue Ghost lander began its trip to the Moon with ten NASA science and technology payloads.",
+    "original": "2025-01-15",
+    "published": "2026-12-22",
+    "source": "https://www.nasa.gov/blogs/clps/2025/01/15/liftoff-firefly-lunar-lander-begins-journey-to-the-moon/",
+    "paragraphs": [
+      "Firefly reported initial contact with the spacecraft. The departure announcement described intended lunar work, not arrival or experimental results."
+    ],
+    "audio": {
+      "id": "ee14820d-6561-562f-9ee9-d09cfa4aa8ce",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ee14820d-6561-562f-9ee9-d09cfa4aa8ce.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-carton-machine-chose-its-stop-1974-01-15",
+    "lang": "en",
+    "title": "How a Carton Machine Chose Its Stop",
+    "description": "On January 15, 1974, the United States granted a Tetra Pak packaging patent that used a row of fixed-position pivoting stops for different carton lengths.",
+    "original": "1974-01-15",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3785113A/en",
+    "paragraphs": [
+      "A partially inserted carton blank blocked some stops and allowed the matching wing to engage. The patent explains an intended mechanism, not production throughput or measured waste reduction."
+    ],
+    "audio": {
+      "id": "e076b95e-23e1-5a4d-a5c9-e44b9c338647",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e076b95e-23e1-5a4d-a5c9-e44b9c338647.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-conveyor-pulled-one-parcel-away-from-the-pile-2002-01-17",
+    "lang": "en",
+    "title": "How a Conveyor Pulled One Parcel Away From the Pile",
+    "description": "A U.S. patent application published on January 17, 2002 described a parcel singulator that could separate a selected package from others around it.",
+    "original": "2002-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US20020005333A1/en",
+    "paragraphs": [
+      "The illustrated controls move selected conveyor elements to create separation. The January date is the application’s publication, not a grant or a deployment."
+    ],
+    "audio": {
+      "id": "2c9ea7ce-485e-577c-9d93-e316f771d4d2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2c9ea7ce-485e-577c-9d93-e316f771d4d2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "wearable-assistance",
     "show_name": "Wearable Assistance",
     "key": "what-people-could-feel-through-a-robotic-thumb-2026-12-21",
