@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "A Factory Line Gives Incoming Work Somewhere to Wait",
+    "description": "A U.S. patent issued January 24, 1978, credited to Jean-Pierre Teyssedre, describes a factory line with room for work carriers to wait before processing and checking.",
+    "date": "2026-12-22T18:37:31Z",
+    "original": "1978-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dfd4d4fb-2ba3-548d-8595-9ae1707707b0.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 272,
+    "guid": "dfd4d4fb-2ba3-548d-8595-9ae1707707b0"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "RightHand Introduces a New Piece-Picking System",

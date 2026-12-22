@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-factory-line-gives-incoming-work-somewhere-to-wait-1978-01-24",
+    "lang": "en",
+    "title": "A Factory Line Gives Incoming Work Somewhere to Wait",
+    "description": "A U.S. patent issued January 24, 1978, credited to Jean-Pierre Teyssedre, describes a factory line with room for work carriers to wait before processing and checking.",
+    "original": "1978-01-24",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4069764A/en",
+    "paragraphs": [
+      "In the illustrated layout, parallel branches receive guided carriers. Separate positions let incoming work wait while another group is treated, then sent to inspection and returned to a shared discharge.",
+      "The patent describes an arrangement, including generally manually propelled carriers. It does not demonstrate a working factory installation or quantify a throughput gain."
+    ],
+    "audio": {
+      "id": "dfd4d4fb-2ba3-548d-8595-9ae1707707b0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dfd4d4fb-2ba3-548d-8595-9ae1707707b0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "righthand-introduces-a-new-piece-picking-system-2024-01-24",
