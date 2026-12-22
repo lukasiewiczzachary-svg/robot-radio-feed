@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "two-mechanical-paths-through-a-welding-robots-wrist-1986-01-14",
+    "lang": "en",
+    "title": "Two Mechanical Paths Through a Welding Robot’s Wrist",
+    "description": "A January 14, 1986 U.S. patent assigned to Mitsubishi Electric describes separate mechanisms on opposite sides of a welding robot wrist.",
+    "original": "1986-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/db/dd/56/3118a338f4a5e1/US4564741.pdf",
+    "paragraphs": [
+      "Hirotoshi Yasuoka’s design used a gear path to drive the wrist and a chain path to manage relative orientation. The patent did not measure factory performance."
+    ],
+    "audio": {
+      "id": "b7c3bd73-1e30-55ec-9771-e24e037f9038",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b7c3bd73-1e30-55ec-9771-e24e037f9038.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiosity-builds-one-sharp-view-from-several-focus-settings-2014-01-14",
+    "lang": "en",
+    "title": "Curiosity Builds One Sharp View From Several Focus Settings",
+    "description": "NASA’s archive records an onboard focus merge by Curiosity’s arm-mounted MAHLI camera on January 14, 2014, Sol 512.",
+    "original": "2014-01-14",
+    "published": "2026-12-22",
+    "source": "https://mars.nasa.gov/raw_images/124795/",
+    "paragraphs": [
+      "A merge combines frames taken at different focus settings. The merge time is not necessarily when the individual frames were acquired, and this product is one documented example, not a first."
+    ],
+    "audio": {
+      "id": "e59bba53-37a7-54a6-9a5f-d748541ac1d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e59bba53-37a7-54a6-9a5f-d748541ac1d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "south-korea-puts-physical-ai-training-data-up-for-discussion-2026-12-21",
+    "lang": "en",
+    "title": "South Korea Puts Physical AI Training Data Up for Discussion",
+    "description": "South Korea’s science ministry said on December 21 that its Physical AI Alliance had released draft data guidelines for comment.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://m.korea.kr/news/policyNewsView.do?newsId=148978434&pWise=mSub&pWiseSub=C5",
+    "paragraphs": [
+      "The ministry also reported that 22 small and midsize manufacturers received training and consulting on adoption scenarios. That is not a count of robot installations, and referrals for policy finance are not awards."
+    ],
+    "audio": {
+      "id": "7e63c57d-c687-57f8-9639-62b7eeb4da5e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7e63c57d-c687-57f8-9639-62b7eeb4da5e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-case-loader-that-raised-the-box-around-the-bottles-1958-01-14",
