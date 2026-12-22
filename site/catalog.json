@@ -3,6 +3,111 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "gregors-conveyor-stores-a-buffer-between-the-food-line-and-the-packers-1975-12-23",
+    "lang": "en",
+    "title": "Gregor’s Conveyor Stores a Buffer Between the Food Line and the Packers",
+    "description": "Waughn Gregor’s December 23, 1975, patent describes using vibrating conveyor trays to buffer a food production line against changes in packaging demand.",
+    "original": "1975-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/bc/21/d9/d65664173f3ead/US3927758.pdf",
+    "paragraphs": [
+      "The packaging end can briefly need less or more food than the production end is supplying. The mechanism stores excess product in a separate path and then returns it to the line when it is needed.",
+      "The patent describes a way to organize the product flow rather than a verified output rate or deployment."
+    ],
+    "audio": {
+      "id": "3a29750e-a42b-50b2-b616-3c9edc73b0d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3a29750e-a42b-50b2-b616-3c9edc73b0d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "triax-patent-keeps-a-tall-warehouse-carrier-aligned-with-its-bins-1969-12-23",
+    "lang": "en",
+    "title": "Triax Patent Keeps a Tall Warehouse Carrier Aligned With Its Bins",
+    "description": "A December 23, 1969, patent describes guiding a tall stacker along an aisle of warehouse bins.",
+    "original": "1969-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/79/fa/43/637b3b1e56673f/US3485389.pdf",
+    "paragraphs": [
+      "The carrier needs to stay lined up with the storage rack across its travel and at different heights. The patent separates guidance along the aisle from lifting and the transfer of a load into a bin.",
+      "This is a historical equipment design, not evidence of an installation, an operating speed or a present-day safety rating."
+    ],
+    "audio": {
+      "id": "8d283966-c477-5219-8b50-250533b298e1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8d283966-c477-5219-8b50-250533b298e1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirit-uses-two-viewpoints-to-show-the-depth-of-the-columbia-hills-2005-12-23",
+    "lang": "en",
+    "title": "Spirit Uses Two Viewpoints to Show the Depth of the Columbia Hills",
+    "description": "NASA’s Jet Propulsion Laboratory released this stereo panorama of the Columbia Hills and Gusev Crater on December 23, 2005.",
+    "original": "2005-12-23",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/images/pia03250-sweeping-view-of-the-columbia-hills-and-gusev-crater-3-d/",
+    "paragraphs": [
+      "Spirit’s panoramic camera captured the underlying views over seven days in September. Assembled as a stereo image, the different perspectives help separate nearby rocks and slopes from features farther away.",
+      "The December date marks release of the mosaic, not when Spirit took the individual photographs."
+    ],
+    "audio": {
+      "id": "94c31934-a523-54c8-9608-bebcb6ed7a0f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/94c31934-a523-54c8-9608-bebcb6ed7a0f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "silicon-valley-groups-wafer-gripper-centers-the-disk-as-it-picks-it-up-1997-12-23",
+    "lang": "en",
+    "title": "Silicon Valley Group’s Wafer Gripper Centers the Disk as It Picks It Up",
+    "description": "A December 23, 1997, patent for Silicon Valley Group describes an end effector that locates and handles a semiconductor wafer by its edge.",
+    "original": "1997-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/b0/d9/14/d4359b0fb8c292/US5700046.pdf",
+    "paragraphs": [
+      "The wafer does not have to arrive at precisely the end effector’s center for the fingers to guide it into a repeatable position. The contact sequence is part of the pickup design, rather than a separate inspection claim.",
+      "The grant describes a proposed approach to handling delicate workpieces. It does not establish an adopted production yield or a damage-rate measurement."
+    ],
+    "audio": {
+      "id": "d90589e8-4f40-5fd0-9361-d6f96b3a70d9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d90589e8-4f40-5fd0-9361-d6f96b3a70d9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "gmfs-paint-booth-patent-moves-the-robots-rails-outside-the-spray-area-1986-12-23",
+    "lang": "en",
+    "title": "GMF’s Paint Booth Patent Moves the Robot’s Rails Outside the Spray Area",
+    "description": "A December 23, 1986, patent from GMF describes an industrial painting robot whose carriage travels alongside a spray booth.",
+    "original": "1986-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/37/f0/3b/9914e8ea0d3a46/US4630567.pdf",
+    "paragraphs": [
+      "The robot reaches into the work area while the rails supporting its travel are outside the spray area. That arrangement changes what is exposed to paint without describing a different painting operation.",
+      "The patent is a drawing and description of the proposed cell, not proof of paint savings, uptime or regulatory compliance."
+    ],
+    "audio": {
+      "id": "f6e11daa-0e3c-501b-970f-848ab59b9399",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f6e11daa-0e3c-501b-970f-848ab59b9399.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-conveyor-loader-first-closes-the-gaps-then-sets-the-spacing-1942-12-22",
     "lang": "en",
     "title": "A Conveyor Loader First Closes the Gaps, Then Sets the Spacing",
