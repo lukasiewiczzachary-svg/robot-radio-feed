@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "care-at-home",
+    "show_name": "Care at Home",
+    "key": "care-professionals-consider-robots-but-set-limits-on-hands-on-help-2026-12-22",
+    "lang": "en",
+    "title": "Care Professionals Consider Robots but Set Limits on Hands-On Help",
+    "description": "A study of 25 older adults and 15 care professionals asked about socially assistive robots after a short video, without hands-on use.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.2015644/full",
+    "paragraphs": [
+      "The care professionals reported greater anticipated comfort at home, but the groups differed in age and other ways. Eleven of 15 professionals named limits on personal or hands-on care.",
+      "These are exploratory attitudes, not evidence of clinical benefit, actual use or safety for a specific task."
+    ],
+    "audio": {
+      "id": "2c10c118-bf5a-5da0-b631-5a99c9f79648",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2c10c118-bf5a-5da0-b631-5a99c9f79648.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/care-at-home/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotaxi-report",
     "show_name": "Robotaxi Report",
     "key": "xpeng-opens-its-supervised-guangzhou-robotaxi-service-to-the-public-2026-12-22",
