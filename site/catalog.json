@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "a-mold-takeout-arm-turns-its-gripper-as-it-swings-1990-01-23",
+    "lang": "en",
+    "title": "A Mold Takeout Arm Turns Its Gripper as It Swings",
+    "description": "A U.S. patent issued January 23, 1990, names Isamu Tadokoro as inventor and Shinsei Kagaku as assignee. The device carries a gripper that removes newly molded parts and turns as the arm swings.",
+    "original": "1990-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4895554A/en",
+    "paragraphs": [
+      "A belt tracks a stationary noncircular pulley and a circular pulley rotating with the gripper. A different hydraulic action draws the part clear of the mold before the swing.",
+      "The described trajectory is the inventor’s intended motion, not a result measured in a factory. The grant does not establish adoption or cycle time."
+    ],
+    "audio": {
+      "id": "a49268a7-1c3e-5cc2-b0e5-a2f47be27043",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a49268a7-1c3e-5cc2-b0e5-a2f47be27043.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "two-transfers-keep-cartons-moving-past-one-filling-station-1968-01-23",
+    "lang": "en",
+    "title": "Two Transfers Keep Cartons Moving Past One Filling Station",
+    "description": "A January 23, 1968 U.S. patent names Roger H. Stohlquist as inventor and Anderson Brothers Manufacturing as assignee. The machine coordinates a main carton transfer with a separate exchange at the filler.",
+    "original": "1968-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3364651A/en",
+    "paragraphs": [
+      "Interleaved fingers transfer the incoming carton while it moves. The outgoing handoff instead pauses briefly. At the nozzle, a cam raises the carton and a spring opposes its descent as it fills.",
+      "Ice cream is an example in the patent, not evidence of a particular installation. The document supplies no independently measured throughput or cleaning outcomes."
+    ],
+    "audio": {
+      "id": "75db8a47-9376-53aa-8734-701481c43ac7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75db8a47-9376-53aa-8734-701481c43ac7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "a-robot-hand-moves-its-motors-into-the-arm-1991-01-22",
     "lang": "en",
     "title": "A Robot Hand Moves Its Motors Into the Arm",
