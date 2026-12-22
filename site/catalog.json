@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-circuit-board-carries-an-address-through-the-factory-1988-01-19",
+    "lang": "en",
+    "title": "A Circuit Board Carries an Address Through the Factory",
+    "description": "A 1988 Siemens patent describes moving electronic modules among factory stations by assigning destinations to the carriers.",
+    "original": "1988-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/51/13/44/fb55940b692dcb/US4719694.pdf",
+    "paragraphs": [
+      "The first route head issues an address, and later equipment can transfer a circuit board to a soldering carrier that inherits the last address. The conveyor’s controls are distinct from machine and station controls.",
+      "The grant documents a design, not measured changeover time."
+    ],
+    "audio": {
+      "id": "982a6dca-5372-5b91-afa9-966e8ead9abb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/982a6dca-5372-5b91-afa9-966e8ead9abb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-machine-tool-steady-extends-before-it-grips-1999-01-19",
+    "lang": "en",
+    "title": "A Machine-Tool Steady Extends Before It Grips",
+    "description": "A 1999 patent shows a machine-tool steady that extends its arms before turning the side arms inward around a workpiece.",
+    "original": "1999-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/a9/74/ac/c38b30c2fe41bf/US5860341.pdf",
+    "paragraphs": [
+      "One actuator moves the center member directly; guide and cam surfaces give the side arms a different path. In the driven-return embodiment, the outer contacts turn away before the arms retract.",
+      "The original design gives no measured centering accuracy or adoption."
+    ],
+    "audio": {
+      "id": "3c0ecb13-a9a5-5d2b-ac8e-8603ffcde4ed",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3c0ecb13-a9a5-5d2b-ac8e-8603ffcde4ed.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-carton-sealer-folds-before-it-presses-1971-01-19",
