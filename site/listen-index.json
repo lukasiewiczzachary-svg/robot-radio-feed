@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "title": "Edion Plans Two Humanoid Roles at Its Osaka Store",
+    "description": "Japanese electronics retailer Edion announced a two-humanoid customer-service trial for its Osaka Namba flagship in a December 18 release, with a planned December 19 start.",
+    "date": "2026-12-22T16:52:41Z",
+    "original": "2026-12-18",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8a3f648-961c-57b7-80e7-d31812a21557.mp3",
+    "feed": "/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
+    "duration": 315,
+    "guid": "a8a3f648-961c-57b7-80e7-d31812a21557"
+  },
+  {
+    "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "Shi Yuqi Wins a Badminton Exhibition After the Robot Takes Game One",
+    "description": "Southeast University’s December 20 sports department account describes a December 19 campus badminton exhibition with world champion Shi Yuqi in the closing robot match.",
+    "date": "2026-12-22T16:52:41Z",
+    "original": "2026-12-20",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/951871e5-cbf6-5ae0-b267-2ae40e33e2f5.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 287,
+    "guid": "951871e5-cbf6-5ae0-b267-2ae40e33e2f5"
+  },
+  {
+    "lang": "en",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "title": "How Robots Use Sound to Locate Hidden Contact",

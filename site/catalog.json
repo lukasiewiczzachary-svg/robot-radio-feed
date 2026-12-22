@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "edion-plans-two-humanoid-roles-at-its-osaka-store-2026-12-18",
+    "lang": "en",
+    "title": "Edion Plans Two Humanoid Roles at Its Osaka Store",
+    "description": "Japanese electronics retailer Edion announced a two-humanoid customer-service trial for its Osaka Namba flagship in a December 18 release, with a planned December 19 start.",
+    "original": "2026-12-18",
+    "published": "2026-12-22",
+    "source": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261218_pr_2.pdf",
+    "paragraphs": [
+      "The company assigned one role to selected product descriptions and another to floor guidance at the first-floor information counter. It described the two units as demonstration exhibits with no sales plans at that point.",
+      "The announcement supplies a trial plan, not independently verified opening, autonomous operation or customer-service results."
+    ],
+    "audio": {
+      "id": "a8a3f648-961c-57b7-80e7-d31812a21557",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a8a3f648-961c-57b7-80e7-d31812a21557.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "shi-yuqi-wins-a-badminton-exhibition-after-the-robot-takes-game-one-2026-12-20",
+    "lang": "en",
+    "title": "Shi Yuqi Wins a Badminton Exhibition After the Robot Takes Game One",
+    "description": "Southeast University’s December 20 sports department account describes a December 19 campus badminton exhibition with world champion Shi Yuqi in the closing robot match.",
+    "original": "2026-12-20",
+    "published": "2026-12-22",
+    "source": "https://news.seu.edu.cn/2026/1220/c5495a594842/page.htm",
+    "paragraphs": [
+      "A Jiangsu News Radio report republished by the university gives Shi’s scores as 4–21, 21–13 and 23–21. The robot won the opening game; Shi won the match 2–1.",
+      "The exhibition result is not evidence of sanctioned tournament performance or training outcomes. The campus account and broadcaster score report are linked separately."
+    ],
+    "audio": {
+      "id": "951871e5-cbf6-5ae0-b267-2ae40e33e2f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/951871e5-cbf6-5ae0-b267-2ae40e33e2f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "twin-dagger-turns-robot-corrections-into-training-data-2026-12-21",
