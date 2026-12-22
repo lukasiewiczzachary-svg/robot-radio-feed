@@ -1,6 +1,115 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "two-belts-carry-loose-material-up-a-steep-climb-1966-01-27",
+    "lang": "en",
+    "title": "Two Belts Carry Loose Material Up a Steep Climb",
+    "description": "A German patent describes pressing together the foam edges of two facing conveyor belts to hold loose materials during a steep climb. The patent does not report measured leakage or adoption.",
+    "original": "1966-01-27",
+    "original_display": "January 27, 1966 (German patent publication)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/DE1209942B/de",
+    "paragraphs": [
+      "January twenty-seventh, nineteen sixty-six. This is Robot Radio. You're listening to Pick, Pack and Sort. Today in Robotics History, we are looking at a German patent for a steep conveyor, by Gert Bechtloff, Wolfgang Bruns and Andreas Pitter. The publication number is D E, one, two, zero, nine, nine, four, two, B. It describes two facing belts that carry loose material up between them. The problem is not just how to climb. It is how to keep the material from escaping at the sides, without making the edges hard to turn around at the top.",
+      "First picture a stretch of conveyor with two belts facing one another. Each belt has a resilient foam layer on the side facing the material. Where the two belts travel together, the load runs between their foam surfaces. Unlike a bucket, this enclosure has to form as the belts meet, keep its shape along the steep run, and open again as the belts separate. The patent treats the belt surface and its edges as separate parts of that problem.",
+      "The distinction matters most with bulk material. One solid piece might sit between the flexible surfaces without touching the edges. Loose material can spread laterally until it finds the seam between them. The patent describes an earlier approach using interlocking edge strips, a bit like the teeth of a zipper. Those teeth are meant to close the sides. The authors say particles could lodge between them and interfere with the closure, and the strips could cause trouble when the belts turn at the end. Those are the patent authors' explanations, not the results of an independent comparison.",
+      "The inventors proposed a different geometry. With a belt unloaded, its foam layers have projecting margins at the edges. The margins on facing belts press together in pairs along the steep section. They deform so that, with no load between the middle surfaces, the seams at the margins and at the center lie nearly in the same plane. With material between the belts, the middle surfaces can open around the load while the edges stay in contact. The aim is to keep the sides closed using the shape and compression of the foam, rather than teeth locked into one another.",
+      "The drawings make the sequence easier to follow. The first shows a cross section of a single belt without a load. Look for the raised edges rather than assuming the foam is flat from side to side. The second shows the two belts facing each other in the steep run without material between them. The third puts a column of bulk material inside. The opening drawn at the center is not a side opening; the two margins are still shown pressed against each other. Read together, the drawings explain how one cross section is meant to change its shape as the conveyor takes up a load.",
+      "There is a second trade-off at the ends. The patent describes another earlier approach in which shaped support rollers bend the belts into troughs. A belt that is curved across its width must flatten again where it wraps around an end drum. The proposed arrangement instead can use straight supporting rollers in the steep section, with the foam supplying the shape around the load. The design is a proposal to move some of the job from the shape of the rollers into the surface of the belt. The publication does not quantify maintenance, leakage, capacity, or how long the foam would hold its shape in use.",
+      "What makes this an automation story is that the sensing and decision problem some engineers might look for is not the center of the design. The inventors are describing a material-handling interface. It needs to admit material, hold it at a steep angle, and let it go again, all as the belts keep moving. The same surface cannot be treated as a fixed wall. Its purpose is to change shape just enough at the right point in the path. This is Robot Radio. You've been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "a2b486b0-fd12-5fe5-b27f-d7c6e947107b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a2b486b0-fd12-5fe5-b27f-d7c6e947107b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/two-belts-carry-loose-material-up-a-steep-climb-1966-01-27/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "nineteen-curiosity-frames-show-the-rovers-surroundings-2014-01-27",
+    "lang": "en",
+    "title": "Nineteen Curiosity Frames Show the Rover’s Surroundings",
+    "description": "Curiosity’s mast camera captured 19 frames in Gale Crater on January 27. A NASA resource dated January 29 shows their assembly into a full-circle panorama, rather than claiming it was assembled by the rover.",
+    "original": "2014-01-27",
+    "original_display": "Images captured January 27, 2014; NASA resource dated January 29, 2014",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/resource/sol-0524-left-navigation-camera-cylindrical-projection/",
+    "paragraphs": [
+      "January twenty-seventh, twenty fourteen. This is Robot Radio. You're listening to Planetary Rovers. Today in Robotics History, we're looking at the day NASA's Curiosity rover took nineteen navigation-camera images inside Gale Crater. NASA's public resource is dated January twenty-ninth, two days after the exposures it describes. The distinction matters here. We're following the work the robot did on January twenty-seventh, not saying that the finished image was released on that day.",
+      "The camera is mounted on the rover's mast, and the NASA resource identifies these as images from the left navigation camera. Each image covers forty-five degrees of view. The resulting view goes all the way around: three hundred and sixty degrees, assembled from the nineteen images rather than recorded as a single frame. NASA calls it a seam-corrected mosaic in cylindrical projection. What is available to the viewer, then, is not simply one exposure with an unusually wide lens. It is a way of fitting a set of individual views onto one continuous representation.",
+      "Consider the difference between pointing a camera in one direction and later asking how that view relates to what is behind it. An individual view might show something clearly without showing how it sits in the larger surroundings. In a full panorama, the same patch is part of an arrangement. It can be seen next to an adjacent patch, and the viewer can continue around toward the other side of the rover. The image is still a representation made from camera views. It is not a new map of distances, and the public resource doesn't give us a reconstruction of every point in three dimensions.",
+      "The projection gives the viewer a consistent way to read direction across the mosaic. NASA specifies that it is centered on an azimuth of one hundred and eighty degrees, measured clockwise from north. Put less formally, the middle points south. That is a reference direction for the finished view. It tells us how to orient the panorama on the page, not which way the rover must have been driving. The resource also gives a local mean solar time of three in the afternoon. That is a Mars time reference for the exposures, not the terrestrial time of the image's publication.",
+      "NASA identifies the sequence with Sol five hundred and twenty-four of the Mars Science Laboratory mission, drive fourteen ninety-six, and site twenty-five. These identifiers are useful alongside the earth date. For a rover with a long image record, a date can answer when, while a mission location identifier helps locate the observing sequence among other stops. NASA credits Jet Propulsion Laboratory and Caltech along with the agency on the resource. The source identifies the camera and the frames. It doesn't say in this record that the rover made the published panorama on board or used this specific panorama to make a particular driving decision.",
+      "Nineteen frames with fields of view forty-five degrees wide contain more visual coverage in total than is required to make a single turn. That is another reason not to imagine nineteen tiles placed edge to edge. The resource gives the frame count and the width of each one, but it does not give the overlap for each pair of frames.",
+      "A useful way to look at the image is to choose one direction and gradually follow the landscape around rather than stopping at the middle of the picture. The edges of a flattened picture can look like endpoints; in a full turn they belong to neighboring directions. The seams are a reminder that this is an assembled record and that each view started as its own exposure. The panorama offers context at this one stop, while the underlying camera frames make it possible to ask more precise questions about how the view was assembled. Keeping these layers of evidence separate gives the robot credit for the observation it actually made without assigning it work that the source doesn't establish. This is Robot Radio. You've been listening to Planetary Rovers."
+    ],
+    "audio": {
+      "id": "7b4436d6-3635-5bf3-97a7-9c1b4461f6a3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b4436d6-3635-5bf3-97a7-9c1b4461f6a3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/nineteen-curiosity-frames-show-the-rovers-surroundings-2014-01-27/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "star-seikis-robot-arm-had-to-fit-under-a-low-ceiling-2005-01-27",
+    "lang": "en",
+    "title": "Star Seiki’s Robot Arm Had to Fit Under a Low Ceiling",
+    "description": "Star Seiki’s patent application describes a material transfer arm for a factory with restricted overhead space. It proposes a compact layout, not documented cycle times or installation results.",
+    "original": "2005-01-27",
+    "original_display": "January 27, 2005 (Japanese patent application publication)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/JP2005022001A/ja",
+    "paragraphs": [
+      "January twenty-seventh, two thousand five. This is Robot Radio. You're listening to The Robot Cell. Today in Robotics History, a published Japanese patent application from Star Seiki starts with a question about the room around the robot. How much height does a machine need if its job is to lift a workpiece and carry it to a neighboring station? The application identifies Tatsunari Ito and Keiji Matsunaga as the inventors. Its publication number is J P, two, zero, zero, five, zero, two, two, zero, zero, one, A. The application was filed in two thousand three. January twenty-seventh is the publication date, not an installation date.",
+      "The authors compare the idea with an earlier design of their own. That design supports a moving member that raises and lowers the hand on a frame. In their description, putting one succession of moving components on another made the overall device tall. They also describe a related mismatch: a tall overhead device can make the hand carry the workpiece higher than is useful for transferring it between nearby surfaces. That is the inventors' account of the earlier design. It is not an independent survey of factories or a comparison against every design available at the time.",
+      "The proposal puts a vertical moving shaft near the base of a pair of arms. A drive moves that shaft up and down. That brings the arms and their hand to a different height. In the illustrated arrangement, the first link rises with the shaft but does not swivel at its base. The second link swings relative to it, and the belt drive also turns the hand. At the far end is a hand that holds the workpiece. The assembly separates two tasks in a direct way: lifting to a workable height and reaching across from one location to another. The patent illustrates this as a way to work near the heights of adjacent handling equipment rather than assuming that every transfer needs the same high clearance.",
+      "Look more closely at the arms and there is another distinction. The arm links do not simply telescope in and out. The application describes rotating bodies and belts routed through two arms. They carry motion through the links. To the person watching the machine, the thing that matters about those links is how they move the hand relative to a base and a work surface. To the person designing the cell, the mechanism also has to occupy real space as it moves. An arm can fit in a room in one position and still need room to swing through a different position in the same job.",
+      "One example of the difference is a transfer from an incoming surface onto an outgoing one. Imagine both surfaces sitting near the same height. The hand still needs enough lift for the piece to clear what it was sitting on. But a lot of additional lift would lengthen the route without necessarily making the destination easier to reach. Next picture those surfaces at different heights. Now the vertical movement may be necessary even if the horizontal separation is unchanged. That example is a way to understand the design motivation, not a motion plan for installing or using the equipment.",
+      "The drawings and prose describe a proposed mechanism and several motions. They do not tell us how many of these systems were built, what production cycle times a buyer achieved, or whether a particular factory could use the system safely. Those are questions for a different set of records. What the Japanese application gives us is an example of an engineering design being shaped by a space constraint. A factory cell doesn't begin at the robot's joints and end at its hand. It includes the room around it, the fixtures that hold the work, and the height where one machine hands a piece to the next. A lower machine is only useful if the hand can still follow the route the work actually needs. This is Robot Radio. You've been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "8cb17875-8aa3-5ba3-992a-a881e2c80bf8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8cb17875-8aa3-5ba3-992a-a881e2c80bf8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/star-seikis-robot-arm-had-to-fit-under-a-low-ceiling-2005-01-27/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robotics-m-a",
+    "show_name": "Robotics M&A",
+    "key": "fort-robotics-announces-the-next-step-in-its-proposed-merger-2026-12-22",
+    "lang": "en",
+    "title": "FORT Robotics Announces the Next Step in Its Proposed Merger",
+    "description": "FORT says the registration statement for its proposed merger is effective. Newbury Street scheduled a shareholder vote for January 11. Neither event is closing.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (issuer announcement; SEC notice effective December 16)",
+    "published": "2026-12-22",
+    "source": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to Robotics M and A. FORT Robotics announced today that a registration statement for its proposed business combination with Newbury Street Two Acquisition Corp has been declared effective. The Securities and Exchange Commission's notice gives December sixteenth as the effective date. That date is earlier than the announcement. And there is a separate date still ahead: Newbury Street scheduled a shareholder vote for January eleventh, twenty twenty-seven. This is a filing milestone, not a completed merger or a new stock listing.",
+      "Why cover a filing when no company has changed hands yet? Because a proposed deal, a registration statement that has taken effect, a vote, and a closing answer different questions. The announced plan tells us what the companies want to do. The notice from the regulator tells us that a specific registration statement reached an effective date. The scheduled meeting tells us when shareholders are expected to consider the proposals. None of the first three tells us that the legal combination has closed. FORT's announcement says that a January closing is expected if shareholders approve the combination and customary closing conditions are satisfied. The dates are part of a sequence, not interchangeable ways to describe the same event.",
+      "The company expects the resulting business to trade on Nasdaq under the symbol F R O B, if the transaction closes as planned. For this story we are treating that as a proposed future listing, not a current symbol. Similarly, when the company describes expected gross proceeds, we should hear the conditions attached to the number. Its announcement estimates about fifty-eight point seven million dollars in gross proceeds assuming no further redemptions by Newbury Street's public shareholders. It also describes about forty-one point two five million dollars of private investment commitments. The release says some of those commitments can be satisfied by investors keeping shares instead of redeeming them. A number quoted before closing is not proof that money of that amount has already arrived at the robotics company.",
+      "What puts FORT in the robotics story is its position as a supplier rather than the maker of a single headline robot. The issuer describes safety and control products for autonomous machines. In its release, FORT says that buying Mapless A I earlier this year added remote human supervision and onboard safety capabilities. The December filing milestone is about FORT's own proposed combination with Newbury Street, not another announcement that Mapless is being acquired. And the fact that FORT's issuer release says some products carry third-party safety certifications is not a finding that any robot using one of them is automatically safe or certified. A robot, the way it is integrated, and its operating environment are different subjects from the finances and disclosures of a component supplier.",
+      "The useful thing to watch next is a document that reports an outcome, not another forecast. A meeting can be scheduled and still change. A favorable vote is an outcome in its own right, but it would still leave the question of whether closing conditions were satisfied and whether the companies reported an actual close. Today's evidence is narrower and enough to say something concrete: the regulator's notice establishes an effective date, and the company announced a specific date for the shareholder meeting that would consider the next step. Neither source makes the next step a done deal. This is Robot Radio. You've been listening to Robotics M and A."
+    ],
+    "audio": {
+      "id": "4c1ee2fe-139a-5699-8776-45d7a00fa9b2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4c1ee2fe-139a-5699-8776-45d7a00fa9b2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-m-a/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robotics-m-a/en/fort-robotics-announces-the-next-step-in-its-proposed-merger-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "galileo-brings-a-wheeled-robot-into-construction-inspections-in-marbella-2026-12-22",
