@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-robot-chooses-which-part-to-pick-first-2025-01-14",
+    "lang": "en",
+    "title": "How a Robot Chooses Which Part to Pick First",
+    "description": "The U.S. Patent and Trademark Office granted a work-robot patent to Nobuo Oishi, assigned to Fuji, on January 14, 2025.",
+    "original": "2025-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/1a/0d/7d/580bc63303ea96/US12194644.pdf",
+    "paragraphs": [
+      "It describes ranking regions before a separate check asks whether the available tool can grip a recognized part without interfering with nearby parts."
+    ],
+    "audio": {
+      "id": "224402d7-21dd-5cef-9fbe-88e23040acee",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/224402d7-21dd-5cef-9fbe-88e23040acee.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-soft-gripper-reaches-where-the-wrist-cannot-2019-01-15",
+    "lang": "en",
+    "title": "A Soft Gripper Reaches Where the Wrist Cannot",
+    "description": "On January 15, 2019, the U.S. Patent and Trademark Office granted a patent about using a soft gripper to get to a target when the wrist has limited room.",
+    "original": "2019-01-15",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/79/1b/e6/4351129b7f8d87/US10179411.pdf",
+    "paragraphs": [
+      "The patent describes alternative configurations. It does not establish adoption or a measured performance result."
+    ],
+    "audio": {
+      "id": "1bae4260-cf4f-52c7-9f8e-be6cc7a5e1ab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1bae4260-cf4f-52c7-9f8e-be6cc7a5e1ab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-packaging-wheel-that-gave-spare-pieces-another-pass-1957-01-15",
+    "lang": "en",
+    "title": "The Packaging Wheel That Gave Spare Pieces Another Pass",
+    "description": "On January 15, 1957, the United States Patent Office granted a patent for a machine that fed pieces into a packaging sequence.",
+    "original": "1957-01-15",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/1f/5b/68/57f68f8515fd03/US2777561.pdf",
+    "paragraphs": [
+      "Its illustrated wheel gives pieces another pass through the feed rather than relying on each one to enter the outgoing stream on the first attempt."
+    ],
+    "audio": {
+      "id": "f7226566-825f-5978-979d-e0462c4a5cc8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f7226566-825f-5978-979d-e0462c4a5cc8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "dawn-took-its-first-navigation-images-of-ceres-2015-01-13",
