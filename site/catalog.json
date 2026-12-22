@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-labeling-machine-lets-each-part-meet-the-label-at-its-own-height-1947-01-21",
+    "lang": "en",
+    "title": "A Labeling Machine Lets Each Part Meet the Label at Its Own Height",
+    "description": "On January 21, 1947, George von Hofe’s patent described a labeling machine with two separately spring-yielding article supports on a common carrier.",
+    "original": "1947-01-21",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2414621A/en",
+    "paragraphs": [
+      "Two suction heads transferred labels from stacks. Adjustable stop screws set the starting positions of the supports, allowing one part to yield on contact while the other reached its label.",
+      "Release of suction created the initial transfer; a separate pressure step pressed the labels down. The patent described the mechanism, not factory adoption or measured output."
+    ],
+    "audio": {
+      "id": "a406bf87-de0c-59df-bb27-b45e899a30be",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a406bf87-de0c-59df-bb27-b45e899a30be.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-carton-line-separates-blanks-before-overlapping-them-again-1975-01-21",
     "lang": "en",
     "title": "A Carton Line Separates Blanks Before Overlapping Them Again",
