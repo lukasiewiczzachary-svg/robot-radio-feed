@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-weighing-conveyor-separates-load-from-drive-torque-1944-01-25",
+    "lang": "en",
+    "title": "A Weighing Conveyor Separates Load From Drive Torque",
+    "description": "Carl S. Weyandt’s U.S. patent issued January 25, 1944, describes a conveyor scale that separates the belt’s drive forces from the weight being measured.",
+    "original": "1944-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2340030A/en",
+    "paragraphs": [
+      "It describes a constant-speed belt, a feeder whose rate responds to the load signal, and a pivoted torque bar that helps isolate the drive reaction from the scale.",
+      "The patent describes how the arrangement is intended to work. It establishes no tested accuracy or factory deployment."
+    ],
+    "audio": {
+      "id": "e46bc3c4-f1d4-553f-8fe7-13ca58d6402d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e46bc3c4-f1d4-553f-8fe7-13ca58d6402d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "firefly-fits-nine-cameras-for-a-far-side-moon-mission-2026-12-22",
+    "lang": "en",
+    "title": "Firefly Fits Nine Cameras for a Far-Side Moon Mission",
+    "description": "Firefly Aerospace said December 22, 2026, that it completed integration of nine cameras on Elytra for its planned second Blue Ghost lunar mission.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://fireflyaerospace.gcs-web.com/news-releases/news-release-details/firefly-aerospace-integrates-solux-cameras-capture-unprecedented",
+    "paragraphs": [
+      "The company plans to test imagery transmission during parts of the trip, with three wide-angle cameras offering the possibility of stitched views. It says the cameras are meant to document mission events including lander separation and deployment of the European Space Agency’s Lunar Pathfinder.",
+      "Integration is the completed milestone. The far-side mission, the imagery and the transmission tests remain prospective."
+    ],
+    "audio": {
+      "id": "3ac8420d-55cd-5b23-b511-d5ea41f70c57",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3ac8420d-55cd-5b23-b511-d5ea41f70c57.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "an-industrial-robot-arm-turns-at-slanted-joints-1990-01-24",

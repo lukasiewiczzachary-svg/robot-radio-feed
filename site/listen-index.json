@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Weighing Conveyor Separates Load From Drive Torque",
+    "description": "Carl S. Weyandt’s U.S. patent issued January 25, 1944, describes a conveyor scale that separates the belt’s drive forces from the weight being measured.",
+    "date": "2026-12-22T19:11:09Z",
+    "original": "1944-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e46bc3c4-f1d4-553f-8fe7-13ca58d6402d.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 285,
+    "guid": "e46bc3c4-f1d4-553f-8fe7-13ca58d6402d"
+  },
+  {
+    "lang": "en",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "title": "Firefly Fits Nine Cameras for a Far-Side Moon Mission",
+    "description": "Firefly Aerospace said December 22, 2026, that it completed integration of nine cameras on Elytra for its planned second Blue Ghost lunar mission.",
+    "date": "2026-12-22T19:11:09Z",
+    "original": "2026-12-22",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3ac8420d-55cd-5b23-b511-d5ea41f70c57.mp3",
+    "feed": "/robot-radio-feed/shows/orbit-workshop/feed.xml",
+    "duration": 277,
+    "guid": "3ac8420d-55cd-5b23-b511-d5ea41f70c57"
+  },
+  {
+    "lang": "en",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "title": "A Chicago TV Station Moves Routine Titles Into the Projection Booth",
