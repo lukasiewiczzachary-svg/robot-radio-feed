@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-weighing-belt-that-controls-its-own-supply-1944-12-26",
+    "lang": "en",
+    "title": "A Weighing Belt That Controls Its Own Supply",
+    "description": "A patent issued December 26, 1944 describes a weighing belt that regulates the supply of material feeding it.",
+    "original": "1944-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/4d/81/ce/3c84215314c00d/US2366075.pdf",
+    "paragraphs": [
+      "The outlet belt is weighed while it runs. The weighing mechanism changes how fast a separate vibrator supplies material upstream.",
+      "The patent describes continuous feeding rather than weighing individual packages or measuring the throughput of a factory."
+    ],
+    "audio": {
+      "id": "8eb7eee1-33e7-5b2e-ad97-4f383bdb56b2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8eb7eee1-33e7-5b2e-ad97-4f383bdb56b2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "the-icing-machine-that-lets-its-applicator-drape-1950-12-26",
+    "lang": "en",
+    "title": "The Icing Machine That Lets Its Applicator Drape",
+    "description": "A patent issued December 26, 1950 describes applying icing with flexible strands above a conveyor.",
+    "original": "1950-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/bd/c6/5e/d7c840a86aad7f/US2535573.pdf",
+    "paragraphs": [
+      "As the rotating assembly moves, slack, beaded strands can drape over the passing confection. The patent also presents an alternate drum arrangement.",
+      "The patent explains proposed mechanisms, not a quantified finish quality or a report of adoption."
+    ],
+    "audio": {
+      "id": "e8bff0de-a79e-5edc-a63a-2d074af326af",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e8bff0de-a79e-5edc-a63a-2d074af326af.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-arm-that-extends-and-bends-in-sections-2017-12-26",
+    "lang": "en",
+    "title": "A Robot Arm That Extends and Bends in Sections",
+    "description": "A U.S. patent issued December 26, 2017 describes an arm made of several extendable, articulating groups.",
+    "original": "2017-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/74/4c/25/cf71ed6001db5d/US9849585.pdf",
+    "paragraphs": [
+      "Shafts within the groups serve different roles as the structure extends or changes angle.",
+      "The grant describes the mechanisms; it does not identify a factory deployment or quantify reach under load."
+    ],
+    "audio": {
+      "id": "bdb4fdd0-a4e6-5c4d-b7b9-e410c97549de",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bdb4fdd0-a4e6-5c4d-b7b9-e410c97549de.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-mirror-helps-a-robot-see-how-it-picked-up-the-part-2023-12-26",
+    "lang": "en",
+    "title": "A Mirror Helps a Robot See How It Picked Up the Part",
+    "description": "A Japanese application published December 26, 2023 shows a robot using a reflection to check how it is holding a part.",
+    "original": "2023-12-26",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/d1/2f/7f/8eaf70caa062e5/JP2023182423A.pdf",
+    "paragraphs": [
+      "The system compares the reflected view with a corresponding reference to help correct where the robot puts the part.",
+      "The application describes pose and placement, not a measure of grip force or a verified production result."
+    ],
+    "audio": {
+      "id": "4a596f03-5f53-58d3-9e1c-15d9180f9559",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4a596f03-5f53-58d3-9e1c-15d9180f9559.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "applied-materials-application-describes-a-gripper-that-holds-wafers-through-turns-2000-12-26",
