@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-packing-line-that-alternated-between-two-tables-1955-01-04",
+    "lang": "en",
+    "title": "The Packing Line That Alternated Between Two Tables",
+    "description": "A patent issued January 4, 1955 describes diverting different groups of packages to two packing tables.",
+    "original": "1955-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2698693A/en",
+    "paragraphs": [
+      "Switches and a cam-controlled sequence operate pushers and can hold one row for later return.",
+      "The grant describes the sequence, not a tested packing rate."
+    ],
+    "audio": {
+      "id": "74655979-603c-5363-851a-2390b71c5cda",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74655979-603c-5363-851a-2390b71c5cda.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-that-lets-one-load-stop-without-stopping-the-line-1972-01-04",
+    "lang": "en",
+    "title": "A Conveyor That Lets One Load Stop Without Stopping the Line",
+    "description": "A patent issued January 4, 1972 describes a conveyor that can let stopped loads accumulate while its drive keeps moving.",
+    "original": "1972-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3631967A/en",
+    "paragraphs": [
+      "The straight run and curves use different roller arrangements, and the curved drive can slip under a stopped load.",
+      "The grant does not report an installed system or a measured force."
+    ],
+    "audio": {
+      "id": "0cefe1cf-671a-5ffe-8d2b-775a6d6dcda1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0cefe1cf-671a-5ffe-8d2b-775a6d6dcda1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "fanuc-corrects-a-robots-path-while-it-moves-1994-01-04",
+    "lang": "en",
+    "title": "Fanuc Corrects a Robot’s Path While It Moves",
+    "description": "A January 4, 1994 patent describes correcting a robot’s path using measurements near a groove and torch.",
+    "original": "1994-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5276777A/en",
+    "paragraphs": [
+      "The controller translates the deviation from a local frame into the fixed frame and then into axis movement.",
+      "The patent describes a method, not measured factory performance."
+    ],
+    "audio": {
+      "id": "2d6b28e2-4f19-557c-bfc8-5b2da65b267c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2d6b28e2-4f19-557c-bfc8-5b2da65b267c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-a-conveyor-remembered-where-it-put-each-order-2000-01-04",
+    "lang": "en",
+    "title": "How a Conveyor Remembered Where It Put Each Order",
+    "description": "A January 4, 2000 patent describes remembering the actual loading position for orders stored on a conveyor.",
+    "original": "2000-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US6009991A/en",
+    "paragraphs": [
+      "An operator identifies the order and loads it; the controller stores the location and can bring it back to the pickup station.",
+      "The grant explains a tracking approach without claiming verified time savings."
+    ],
+    "audio": {
+      "id": "6ed91b22-7f36-4792-99ed-433802ed0f71",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6ed91b22-7f36-4792-99ed-433802ed0f71.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-crane-and-a-plate-share-one-pallet-handoff-2011-01-04",
+    "lang": "en",
+    "title": "A Crane and a Plate Share One Pallet Handoff",
+    "description": "A January 4, 2011 grant describes handing a pallet between a crane and a machine tool.",
+    "original": "2011-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US7862284B2/en",
+    "paragraphs": [
+      "Support-arm clearance lets another carrier enter the same handoff area, while locating features help set the pallet down.",
+      "The grant follows the 2008 application publication and does not report operational results."
+    ],
+    "audio": {
+      "id": "0f22ac31-412d-4fc3-bf3b-8ac8da29bb69",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0f22ac31-412d-4fc3-bf3b-8ac8da29bb69.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "ff-eai-robotics-reports-a-delivery-to-a-california-career-education-center-2026-12-21",
