@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "mujin-raises-26-8-billion-yen-in-a-series-d-extension-2026-12-22",
+    "lang": "en",
+    "title": "Mujin Raises 26.8 Billion Yen in a Series D Extension",
+    "description": "Mujin announced a 26.8 billion yen Series D extension on December 22, 2026: 11.2 billion yen in equity and 15.6 billion yen in debt financing.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://mujin.co.jp/news/11736/",
+    "paragraphs": [
+      "Mujin reported 86.4 billion yen in cumulative financing. It says the debt and cumulative figures include refinancing existing borrowing and facilities under commitment lines, but exclude simple maturity extensions. They do not measure new unrestricted cash.",
+      "The company plans to develop MujinOS, broaden factory and warehouse automation, and explore leases and monthly robot options with partners. The release did not announce a customer rollout or launch those financing options."
+    ],
+    "audio": {
+      "id": "e30df9b2-ce98-5713-8457-0da41055aa3b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e30df9b2-ce98-5713-8457-0da41055aa3b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "machine-senses",
     "show_name": "Machine Senses",
     "key": "surveyor-sevens-camera-sees-two-lights-from-earth-1968-01-20",
