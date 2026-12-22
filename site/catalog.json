@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "japans-hopping-moon-rover-relays-its-companions-data-2024-01-20",
+    "lang": "en",
+    "title": "Japan’s Hopping Moon Rover Relays Its Companion’s Data",
+    "description": "On January 20, 2024 in Japan, JAXA’s SLIM lander deployed two small robots near the Moon’s surface.",
+    "original": "2024-01-20",
+    "published": "2026-12-22",
+    "source": "https://www.jaxa.jp/press/2024/01/20240125-2_j.html",
+    "paragraphs": [
+      "JAXA confirmed LEV-1 carried out hopping movement and communicated directly with Earth. Its radio also relayed data from its companion.",
+      "LEV-2 took the photograph of SLIM. JAXA’s January 25 release did not confirm that LEV-1 itself had captured an image."
+    ],
+    "audio": {
+      "id": "1eaba958-d2f8-547b-af4d-134b937e69b2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1eaba958-d2f8-547b-af4d-134b937e69b2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-robot-gripper-that-can-pinch-or-curl-2015-01-20",
