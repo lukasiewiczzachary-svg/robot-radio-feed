@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "huygens-lands-on-titan-and-cassini-brings-its-data-home-2005-01-14",
+    "lang": "en",
+    "title": "Huygens Lands on Titan, and Cassini Brings Its Data Home",
+    "description": "ESA’s Huygens probe landed on Saturn’s moon Titan on January 14, 2005. Cassini received one of its two transmitted data channels and brought the recorded data back to Earth.",
+    "original": "2005-01-14",
+    "published": "2026-12-22",
+    "source": "https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/europe-reaches-new-frontier-huygens-lands-on-titan",
+    "paragraphs": [
+      "Earth-based telescopes directly detected a carrier signal, not the probe’s images. That signal later helped researchers reconstruct wind measurements."
+    ],
+    "audio": {
+      "id": "ea0b8d7a-aecf-5327-8b35-6846107407d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ea0b8d7a-aecf-5327-8b35-6846107407d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "futronic-plans-to-show-three-approaches-to-humanoid-joint-actuation-2026-12-22",
+    "lang": "en",
+    "title": "Futronic Plans to Show Three Approaches to Humanoid Joint Actuation",
+    "description": "Futronic announced from Seoul on December 22 that it planned to show integrated humanoid joint actuators at CES 2027.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://en.prnasia.com/releases/global/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027-561433.shtml",
+    "paragraphs": [
+      "The supplier lists planetary, strain-wave and cycloidal approaches and plans an actuator demonstration. The announcement is neither a deployment nor independent safety validation."
+    ],
+    "audio": {
+      "id": "b69f58d0-57d3-5091-976c-c6a36ac12ec5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b69f58d0-57d3-5091-976c-c6a36ac12ec5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "autonomous-surface-vessels",
+    "show_name": "Autonomous Surface Vessels",
+    "key": "what-a-recorded-ship-track-can-tell-you-about-its-next-turn-2026-12-21",
+    "lang": "en",
+    "title": "What a Recorded Ship Track Can Tell You About Its Next Turn",
+    "description": "A December 21 PLOS ONE paper tested a method for predicting vessel tracks using sequences of archived AIS observations and images made from those tracks.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://doi.org/10.1371/journal.pone.0364631",
+    "paragraphs": [
+      "The experiments compared prediction error, not at-sea control or proven collision avoidance. The evaluation used recordings from a coastal China dataset and held out vessels from training."
+    ],
+    "audio": {
+      "id": "d61b8fcf-4eaf-5d36-b4ec-4509a8974cf4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d61b8fcf-4eaf-5d36-b4ec-4509a8974cf4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "the-tether-that-told-an-industrial-robot-to-stop-1989-01-03",
