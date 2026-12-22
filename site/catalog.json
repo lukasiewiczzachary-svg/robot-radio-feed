@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "two-routes-through-a-gate-leave-a-press-blank-facing-the-same-way-1955-01-25",
+    "lang": "en",
+    "title": "Two Routes Through a Gate Leave a Press Blank Facing the Same Way",
+    "description": "Jakob Sulger’s U.S. patent issued January 25, 1955, describes feeding curved metal blanks to an extrusion press with a uniform final orientation.",
+    "original": "1955-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2700450A/en",
+    "paragraphs": [
+      "Timed stops admit one blank at a time. An upright blank comes to rest before the control slide opens the chamber, letting it tip or slide depending on its starting orientation. The slide then advances to hand it off to the delivery mechanism.",
+      "The grant describes mechanism and timing, not measured output or a factory deployment."
+    ],
+    "audio": {
+      "id": "f01df3be-643d-5370-8a71-9c033ab43eff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f01df3be-643d-5370-8a71-9c033ab43eff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-sorting-conveyor-tilts-only-the-slats-it-needs-1966-01-25",
+    "lang": "en",
+    "title": "A Sorting Conveyor Tilts Only the Slats It Needs",
+    "description": "A U.S. patent issued January 25, 1966, describes discharge from a conveyor made of adjoining slats instead of separate large trays.",
+    "original": "1966-01-25",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3231066A/en",
+    "paragraphs": [
+      "The drawing shows one selected slat tipping with two neighbors at the discharge location. The station mechanism acts where its supporting wheel has already cleared the track; destination selection and physical discharge are separate functions.",
+      "The grant documents a design, not sorting rates, reliability results or verified factory deployment."
+    ],
+    "audio": {
+      "id": "d937984d-1837-5155-9881-15db89744bfd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d937984d-1837-5155-9881-15db89744bfd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-weighing-conveyor-separates-load-from-drive-torque-1944-01-25",

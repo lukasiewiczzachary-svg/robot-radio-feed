@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "Two Routes Through a Gate Leave a Press Blank Facing the Same Way",
+    "description": "Jakob Sulger’s U.S. patent issued January 25, 1955, describes feeding curved metal blanks to an extrusion press with a uniform final orientation.",
+    "date": "2026-12-22T19:17:14Z",
+    "original": "1955-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f01df3be-643d-5370-8a71-9c033ab43eff.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 277,
+    "guid": "f01df3be-643d-5370-8a71-9c033ab43eff"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Sorting Conveyor Tilts Only the Slats It Needs",
+    "description": "A U.S. patent issued January 25, 1966, describes discharge from a conveyor made of adjoining slats instead of separate large trays.",
+    "date": "2026-12-22T19:17:14Z",
+    "original": "1966-01-25",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d937984d-1837-5155-9881-15db89744bfd.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 272,
+    "guid": "d937984d-1837-5155-9881-15db89744bfd"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "A Weighing Conveyor Separates Load From Drive Torque",
