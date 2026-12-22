@@ -3,6 +3,90 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "a-robot-hand-moves-its-motors-into-the-arm-1991-01-22",
+    "lang": "en",
+    "title": "A Robot Hand Moves Its Motors Into the Arm",
+    "description": "A U.S. patent issued January 22, 1991, naming Yuji Maeda as inventor, describes a mechanical hand and wrist whose actuators sit farther back inside the arm.",
+    "original": "1991-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4986723A/en",
+    "paragraphs": [
+      "Wires over pulleys carry motion to joints in the hand. A rotary coupling and tubular assembly let the wrist move, and the illustrated actuator arrangement leaves a path for the wires.",
+      "The patent describes a mechanical layout, not measured dexterity, payload, placement precision or factory adoption."
+    ],
+    "audio": {
+      "id": "353d4cdb-74f3-5348-a664-faeb2e891566",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/353d4cdb-74f3-5348-a664-faeb2e891566.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-loads-a-bundle-one-end-at-a-time-1957-01-22",
+    "lang": "en",
+    "title": "A Conveyor Loads a Bundle One End at a Time",
+    "description": "A U.S. patent issued January 22, 1957, names Harry E. Engleson and Elmer D. Sramek as inventors and describes grouping and loading elongated articles into a conveyor pocket.",
+    "original": "1957-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2778476A/en",
+    "paragraphs": [
+      "Partitions establish alignment; as they rise, side members close in and compact the group. The leading ends are directed down first; the support withdraws while a second member seats the remaining ends.",
+      "The grant explains a mechanical sequence, not factory adoption, production rates or measured breakage. It is distinct from the inventors’ 1963 carton opening design."
+    ],
+    "audio": {
+      "id": "da7f613f-7b0c-53bd-a276-f662d4bee5ac",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/da7f613f-7b0c-53bd-a276-f662d4bee5ac.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-biscuit-filler-turns-the-tray-instead-of-the-stack-1974-01-22",
+    "lang": "en",
+    "title": "A Biscuit Filler Turns the Tray Instead of the Stack",
+    "description": "A U.S. patent issued January 22, 1974, names René Fluck as inventor and Schweizerische Industrie-Gesellschaft as assignee. It describes moving vertical biscuit stacks sideways into a container.",
+    "original": "1974-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3786617A/en",
+    "paragraphs": [
+      "In the example, moving fingers push stacks into pockets while a loose flap guides the entry. A support then turns the filled container upright, and a separate plunger moves it to a discharge track.",
+      "The illustrated machine has three lanes, not a universal requirement. The specification does not establish factory installation, actual output or breakage rates."
+    ],
+    "audio": {
+      "id": "5029e2a2-a996-5475-957a-6eca05000a33",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5029e2a2-a996-5475-957a-6eca05000a33.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-raspberry-pi-book-teaches-robotics-one-behavior-at-a-time-2019-01-22",
+    "lang": "en",
+    "title": "A Raspberry Pi Book Teaches Robotics One Behavior at a Time",
+    "description": "The distributor’s paperback record gives January 22, 2019 as publication date for Matt Timmons-Brown’s Learn Robotics with Raspberry Pi, published by No Starch Press.",
+    "original": "2019-01-22",
+    "published": "2026-12-22",
+    "source": "https://www.penguinrandomhouse.com/books/576881/learn-robotics-with-raspberry-pi-by-matt-timmons-brown/9781593279202/",
+    "paragraphs": [
+      "The publisher describes using a two-wheeled Pi-and-Python robot for a series of projects that move from human control to following lines, avoiding obstacles and recognizing objects with selected visual features.",
+      "The dated book is evidence of a specific beginner teaching approach, not a claim of classroom adoption, learning outcomes or a new robot invention."
+    ],
+    "audio": {
+      "id": "cd51b8ff-887e-5fd6-ab60-68e1711814c9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cd51b8ff-887e-5fd6-ab60-68e1711814c9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "a-take-out-arm-swings-while-the-bottles-stay-upright-1985-01-22",
     "lang": "en",
     "title": "A Take-Out Arm Swings While the Bottles Stay Upright",
