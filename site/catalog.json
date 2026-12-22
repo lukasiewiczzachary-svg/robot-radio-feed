@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "the-same-robot-design-across-564-scenes-2024-03-19",
+    "lang": "en",
+    "title": "The Same Robot Design Across 564 Scenes",
+    "description": "The March 19, 2024 first DROID preprint presents a standardized robot setup used to collect demonstrations across 564 work settings in 52 buildings. The authors report roughly 76,000 demonstrations labeled successful by their collectors.",
+    "original": "2024-03-19",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/html/2403.12945v1",
+    "paragraphs": [
+      "Across the authors’ six evaluated tasks, they compared task-only data, task data plus DROID, and task data plus a curated Open X-Embodiment selection. The changes tested are specified research conditions, not unattended deployment.",
+      "A same-size comparison across wider and narrower collections illustrates why count and environmental variety are distinct."
+    ],
+    "audio": {
+      "id": "172e3a97-21c4-510e-a627-806613db924b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/172e3a97-21c4-510e-a627-806613db924b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "what-the-camera-misses-when-a-robot-makes-contact-2023-07-02",
+    "lang": "en",
+    "title": "What the Camera Misses When a Robot Makes Contact",
+    "description": "Hao-Shu Fang and colleagues posted the first RH20T preprint July 2, 2023. The dataset was built to preserve multiple views and signals around physical robot manipulation and contact.",
+    "original": "2023-07-02",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2307.00595v1",
+    "paragraphs": [
+      "Cameras, force and torque measurements, microphones and recorded actions support different ways to study a manipulation attempt. The authors describe calibration and time synchronization.",
+      "The headline figure counts camera streams separately. It is not a count of distinct motions performed by successful trained robots."
+    ],
+    "audio": {
+      "id": "3f505964-2d63-5b5d-9e15-9cc382605ea6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3f505964-2d63-5b5d-9e15-9cc382605ea6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "bridgedata-v2-changes-the-room-not-just-the-robots-task-2023-08-24",
+    "lang": "en",
+    "title": "BridgeData V2 Changes the Room, Not Just the Robot’s Task",
+    "description": "In the August 24, 2023 first BridgeData V2 preprint, Homer Walke and colleagues describe 60,096 trajectories across 24 environments, heavily represented by toy kitchens.",
+    "original": "2023-08-24",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2308.12952v1",
+    "paragraphs": [
+      "The dataset uses both teleoperated and scripted collection. Goal images and language instructions support different ways to frame the same learning task.",
+      "The authors studied task and data diversity in research evaluations; the results do not establish performance in arbitrary new workplaces."
+    ],
+    "audio": {
+      "id": "d00c4016-f271-501f-85cf-9932768e52a2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d00c4016-f271-501f-85cf-9932768e52a2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "a-handheld-gripper-lets-people-record-robot-lessons-away-from-the-robot-2024-02-15",
+    "lang": "en",
+    "title": "A Handheld Gripper Lets People Record Robot Lessons Away From the Robot",
+    "description": "Cheng Chi and colleagues posted the first Universal Manipulation Interface preprint on February 15, 2024. Human operators used a handheld tool and camera to record demonstrations separately from a robot arm.",
+    "original": "2024-02-15",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2402.10329v1",
+    "paragraphs": [
+      "The method reconstructs tool motion from video and represents actions relative to the demonstrated motion. The evaluation compares the effects of timing and includes specified physical tasks.",
+      "Tests on compatible setups illustrate transfer under stated conditions, not universal transfer to any robot or task."
+    ],
+    "audio": {
+      "id": "f262afa9-cb5a-5a77-89cd-96f02005423c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f262afa9-cb5a-5a77-89cd-96f02005423c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "what-a-robot-can-learn-from-a-missed-grasp-2026-12-08",
+    "lang": "en",
+    "title": "What a Robot Can Learn From a Missed Grasp",
+    "description": "ETH Zurich’s Research Collection dates the data and model record December 8, 2026. Giulio Schiavi and colleagues describe the underlying work in an earlier author preprint.",
+    "original": "2026-12-08",
+    "published": "2026-12-22",
+    "source": "https://www.research-collection.ethz.ch/entities/researchdata/212ef36a-49e8-4f84-a0cd-53f8fd44722f",
+    "paragraphs": [
+      "The method stores outcomes to inform later grasp scoring without retraining the representation network. Recalled human demonstrations can supply additional candidate grasps.",
+      "The researchers report simulation and physical-robot experiments. The outcome measures apply to their selected categories and conditions, not a commercial deployment."
+    ],
+    "audio": {
+      "id": "1760a298-7e14-5ae5-8cfb-eaaedfba6903",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1760a298-7e14-5ae5-8cfb-eaaedfba6903.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "a-europa-lander-that-would-send-the-science-home-2022-01-26",
