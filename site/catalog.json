@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-case-loader-that-raised-the-box-around-the-bottles-1958-01-14",
+    "lang": "en",
+    "title": "The Case Loader That Raised the Box Around the Bottles",
+    "description": "A January 14, 1958 U.S. patent assigned to Lynch Corporation describes raising a divided case around a stationary group of bottles.",
+    "original": "1958-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/9b/22/21/ced89bdffbec69/US2819576.pdf",
+    "paragraphs": [
+      "Alvin F. Hendricks and Robert F. Wiley described yielding supports to line up the tops and a brief drop into the raised case, without providing measured factory results."
+    ],
+    "audio": {
+      "id": "9a2293a9-237a-5df2-bafe-c527c921bd57",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9a2293a9-237a-5df2-bafe-c527c921bd57.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-sugar-cubes-continue-but-their-tray-goes-back-1964-01-14",
+    "lang": "en",
+    "title": "The Sugar Cubes Continue, but Their Tray Goes Back",
+    "description": "A January 14, 1964 patent by John L. Dix, assigned to the American Sugar Refining Company, describes separating sugar cube groups from their carrying trays.",
+    "original": "1964-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/5d/f1/96/60eb20fb423d06/US3117687.pdf",
+    "paragraphs": [
+      "The cubes continue toward packaging as an intact array and the trays return on another path. The document describes a controlled handoff, not measured performance."
+    ],
+    "audio": {
+      "id": "c977e267-a759-5b00-8988-ebf54ccfee33",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c977e267-a759-5b00-8988-ebf54ccfee33.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "huygens-lands-on-titan-and-cassini-brings-its-data-home-2005-01-14",
