@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-stops-a-drum-long-enough-to-check-its-seams-1954-01-26",
+    "lang": "en",
+    "title": "A Conveyor Stops a Drum Long Enough to Check Its Seams",
+    "description": "Stanley S. Johns’s January 26, 1954 U.S. patent for Rheem Manufacturing describes moving cylindrical drums through a conveyor line and pausing one drum for a pressure test.",
+    "original": "1954-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2667062A/en",
+    "paragraphs": [
+      "An upending mechanism sets the drum upright. A shuttle advances and removes drums at the test position while a stop controls the next drum. Bubbles in the test liquid can reveal a leak; the source does not describe an automatic detector making that judgment.",
+      "The illustrated rejection path requires a manual action. The patent documents the design, not measured leak-detection accuracy or a particular installation."
+    ],
+    "audio": {
+      "id": "755ff2d9-52cd-56dc-ab41-98a23827e6cb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/755ff2d9-52cd-56dc-ab41-98a23827e6cb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-conveyor-drive-hands-the-pull-from-one-finger-to-the-next-1943-01-26",
     "lang": "en",
     "title": "A Conveyor Drive Hands the Pull From One Finger to the Next",
