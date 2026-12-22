@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-circuit-board-inserter-takes-the-part-by-its-leads-1981-01-20",
+    "lang": "en",
+    "title": "A Circuit-Board Inserter Takes the Part by Its Leads",
+    "description": "Universal Instruments’ patent describes a shuttle that selects one taped electronic component and hands it to an insertion head.",
+    "original": "1981-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/5b/6e/ea/de0678e2c2e3a0/US4245385.pdf",
+    "paragraphs": [
+      "The head grips the leads, pivots toward a circuit board and inserts them into predrilled holes. Tools below the board trim and clinch the leads for retention.",
+      "The patent explains the mechanical sequence and the handling of different standard spacings, not factory adoption, production rate or electrical testing."
+    ],
+    "audio": {
+      "id": "782ba604-1ef8-5233-91b0-6a9649b6a826",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/782ba604-1ef8-5233-91b0-6a9649b6a826.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "a-warehouse-picker-drops-packages-to-a-shared-belt-1970-01-20",
