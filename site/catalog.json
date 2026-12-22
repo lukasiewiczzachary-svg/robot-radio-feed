@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-document-sorter-handles-stiff-cards-and-thin-checks-on-the-same-line-1964-12-22",
+    "lang": "en",
+    "title": "A Document Sorter Handles Stiff Cards and Thin Checks on the Same Line",
+    "description": "A patent issued to William L. Poland and Morton P. Matthew on December 22, 1964, describes carrying stiff cards and flexible paper documents through a sorting apparatus.",
+    "original": "1964-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/93/0b/fa/b4318ef8465fbd/US3162437.pdf",
+    "paragraphs": [
+      "A deflector and suction drum take a document through the branch. The machine uses the leading edge to change which suction paths act on the sheet, then transfers it toward a braking surface. The routing decision and the movement that follows it are separate jobs.",
+      "The patent explains the proposed sheet handling. It does not give a verified processing rate or establish that a particular bank deployed the device."
+    ],
+    "audio": {
+      "id": "936f0429-0cea-58d3-b0f1-89ee3b754a80",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/936f0429-0cea-58d3-b0f1-89ee3b754a80.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "gentrys-pulpwood-stacker-turns-loose-sections-into-orderly-loads-1970-12-22",
+    "lang": "en",
+    "title": "Gentry’s Pulpwood Stacker Turns Loose Sections Into Orderly Loads",
+    "description": "A U.S. patent issued December 22, 1970, describes using a shuttle, a lifting mechanism and a cradle to stack pieces of pulpwood in layers.",
+    "original": "1970-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/80/21/a6/a4ae674d839cd9/US3548895.pdf",
+    "paragraphs": [
+      "The shuttle organizes the incoming wood. The lifting mechanism takes a layer so the shuttle can move clear, then lowers it onto the load. The patent also describes an operator-selected way to handle a piece that does not belong in the regular stack.",
+      "The aim was an orderly group of pieces for later handling. The drawing and description are records of the proposed mechanism, not a report on adoption or throughput."
+    ],
+    "audio": {
+      "id": "802ffeee-804a-5776-8f53-86ce6942f68d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/802ffeee-804a-5776-8f53-86ce6942f68d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "cascades-driverless-vehicle-checks-the-space-before-it-sets-down-a-load-1987-12-22",
+    "lang": "en",
+    "title": "Cascade’s Driverless Vehicle Checks the Space Before It Sets Down a Load",
+    "description": "A patent issued December 22, 1987, describes extra checks for a driverless industrial vehicle before it releases a load into a storage position.",
+    "original": "1987-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/49/4c/f6/6c0c85c8e8204d/US4714399.pdf",
+    "paragraphs": [
+      "The design distinguishes finding a rear reference from checking other conditions, including obstructions, support and possible sag. The checks help explain why reaching a programmed position is not the same thing as establishing that the load can be released there.",
+      "This is a historical description of the Cascade patent. It does not establish equipment compliance, workplace readiness or operating performance today."
+    ],
+    "audio": {
+      "id": "47a6235c-f491-5d5b-aedb-d4b3397221c1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/47a6235c-f491-5d5b-aedb-d4b3397221c1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-utah-robot-hand-patent-uses-different-grips-for-a-sheet-and-a-bolt-1992-12-22",
+    "lang": "en",
+    "title": "A Utah Robot Hand Patent Uses Different Grips for a Sheet and a Bolt",
+    "description": "A U.S. patent issued December 22, 1992, describes a gripper that presents different contact surfaces to flat, rounded and hexagonal shapes.",
+    "original": "1992-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/80/81/ab/5ecc3f60503453/US5172951.pdf",
+    "paragraphs": [
+      "A sheet can be pinched between opposed surfaces. A bolt head can be held with different points of contact around its faces. The patent makes it possible to see why changing what touches a part can matter as much as closing the fingers.",
+      "The grant is a record of design intent and examples, not proof that the gripper can reliably handle every part."
+    ],
+    "audio": {
+      "id": "959b8244-c73a-5a58-ae37-4a4f474d134d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/959b8244-c73a-5a58-ae37-4a4f474d134d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "sharps-robot-hand-proposal-shifts-an-object-without-setting-it-down-2005-12-22",
+    "lang": "en",
+    "title": "Sharp’s Robot Hand Proposal Shifts an Object Without Setting It Down",
+    "description": "A Japanese patent application published December 22, 2005, describes a Sharp robot hand meant to change a held object’s position within the hand.",
+    "original": "2005-12-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/JP2005349491A/ja",
+    "paragraphs": [
+      "The fingers can move at their joints and also rotate at their bases. The specification illustrates how opposite base rotation and a separate support may let the hand reposition a grasped object without first setting it down.",
+      "The date is the public application publication, not a grant or launch. The specification shows a proposed design and does not establish operating reliability or scope."
+    ],
+    "audio": {
+      "id": "95fdefba-90a9-5e4e-9360-fdd96dc57f55",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/95fdefba-90a9-5e4e-9360-fdd96dc57f55.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "autonomous-surface-vessels",
     "show_name": "Autonomous Surface Vessels",
     "key": "imo-asks-operators-what-autonomous-ships-do-at-sea-2026-12-21",
