@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "keeping-an-oven-tray-level-around-a-turn-1947-01-14",
+    "lang": "en",
+    "title": "Keeping an Oven Tray Level Around a Turn",
+    "description": "A January 14, 1947 patent assigned to the Middleby-Marshall Oven Company describes keeping an oven tray level when its rear support turns.",
+    "original": "1947-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/17/3a/ca/898d41fd28a19f/US2414164.pdf",
+    "paragraphs": [
+      "John R. Nalbach’s design coordinates a chain pivot and a swinging arm so the free end can transfer between supports. The patent describes motion, not measured results."
+    ],
+    "audio": {
+      "id": "ae1dc1d3-bd66-5b65-82b5-21c169799ab6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ae1dc1d3-bd66-5b65-82b5-21c169799ab6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "how-moving-bottles-met-moving-overhead-grippers-1975-01-14",
+    "lang": "en",
+    "title": "How Moving Bottles Met Moving Overhead Grippers",
+    "description": "A January 14, 1975 patent assigned to Indian Head describes moving glass bottles from an upright belt to overhead grippers and back.",
+    "original": "1975-01-14",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0d/46/c4/4ad158a8b05d71/US3860104.pdf",
+    "paragraphs": [
+      "Leopold Strauss’s design coordinates spacing, neck pickup, suspended rotation at a spray station, and belt support before release. The patent does not document factory performance."
+    ],
+    "audio": {
+      "id": "d1c698f0-542d-59b6-aa41-7f56b902c1f5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d1c698f0-542d-59b6-aa41-7f56b902c1f5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "two-mechanical-paths-through-a-welding-robots-wrist-1986-01-14",
