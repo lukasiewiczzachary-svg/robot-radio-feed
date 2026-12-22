@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
+    "key": "spirit-reads-the-elements-in-a-patch-of-martian-soil-2004-01-20",
+    "lang": "en",
+    "title": "Spirit Reads the Elements in a Patch of Martian Soil",
+    "description": "On January 20, 2004, NASA released Spirit’s elemental spectrum from Martian soil near its landing site.",
+    "original": "2004-01-20",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/photojournal/a-rainbow-of-martian-elements/",
+    "paragraphs": [
+      "Silicon and iron were the most prevalent elements NASA reported; sulfur and chlorine also appeared, and the spectrum identified traces of zinc and nickel.",
+      "The measurements described the soil patch, not Adirondack. The team treated the possible role and origin of salts as hypotheses."
+    ],
+    "audio": {
+      "id": "abb66818-447c-557b-91be-1c4e783fc99a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/abb66818-447c-557b-91be-1c4e783fc99a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
     "key": "japans-hopping-moon-rover-relays-its-companions-data-2024-01-20",
     "lang": "en",
     "title": "Japan’s Hopping Moon Rover Relays Its Companion’s Data",
