@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "honeywell-s-straight-line-feeder-loaded-a-stack-from-below-1978-01-17",
+    "lang": "en",
+    "title": "Honeywell’s Straight-Line Feeder Loaded a Stack From Below",
+    "description": "The January 17, 1978 patent, assigned to Honeywell Information Systems, shows a straight-line feeder that moves carriers from the bottom of one stack to the bottom of another.",
+    "original": "1978-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4068767A/en",
+    "paragraphs": [
+      "Shaped support surfaces use part of the transfer motion to lift the receiving stack without a separate lift."
+    ],
+    "audio": {
+      "id": "3829db09-f1dd-46e3-9fa2-2399725ea808",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3829db09-f1dd-46e3-9fa2-2399725ea808.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "asada-and-kanade-put-the-motors-inside-the-robot-arm-1984-01-17",
+    "lang": "en",
+    "title": "Asada and Kanade Put the Motors Inside the Robot Arm",
+    "description": "On January 17, 1984, the U.S. Patent and Trademark Office granted a direct-drive robotic manipulator patent to Haruhiko Asada and Takeo Kanade, assigned to Carnegie Mellon University.",
+    "original": "1984-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4425818A/en",
+    "paragraphs": [
+      "The design drives the joint directly, while retaining separate sensing connections. The patent is not evidence of measured factory performance."
+    ],
+    "audio": {
+      "id": "b7eb88d8-0a90-48f6-a974-42479a55687f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b7eb88d8-0a90-48f6-a974-42479a55687f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-transfer-robot-lifts-and-turns-on-one-axis-1985-01-15",
+    "lang": "en",
+    "title": "A Transfer Robot Lifts and Turns on One Axis",
+    "description": "Rimrock’s January 15, 1985 patent describes a transfer arm that moves lengthwise along a shaft and turns around the same centerline.",
+    "original": "1985-01-15",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/07/06/ca/68cacf94ca6e89/US4493245.pdf",
+    "paragraphs": [
+      "Separated bearing assemblies support the shaft as it moves. The document does not report actual factory placement accuracy or production rate."
+    ],
+    "audio": {
+      "id": "3eabc9a3-c0db-5205-bb01-36c4a1b7bd03",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3eabc9a3-c0db-5205-bb01-36c4a1b7bd03.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "inspection-rounds",
     "show_name": "Inspection Rounds",
     "key": "a-mark-that-returns-with-every-turn-1979-01-16",
