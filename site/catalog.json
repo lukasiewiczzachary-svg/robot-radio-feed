@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-carton-sealer-folds-before-it-presses-1971-01-19",
+    "lang": "en",
+    "title": "A Carton Sealer Folds Before It Presses",
+    "description": "A 1971 grant describes partly folding a pliable carton before an anvil completes the fold and presses it against a stationary head.",
+    "original": "1971-01-19",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/13/6e/07/a8cf90bf0a48dd/US3555975.pdf",
+    "paragraphs": [
+      "Raised ribs and sections at different heights apply pressure where layers of the material meet. The patent describes the process for plastic-coated paper-based material.",
+      "The original grant does not establish factory throughput, leak-test results or food-safety outcomes."
+    ],
+    "audio": {
+      "id": "31a2179c-33f5-59a5-945b-1e8c0884f0a7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/31a2179c-33f5-59a5-945b-1e8c0884f0a7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "one-scale-sorts-each-article-to-one-of-five-exits-1943-01-19",
     "lang": "en",
     "title": "One Scale Sorts Each Article to One of Five Exits",
