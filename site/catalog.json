@@ -3,6 +3,66 @@
     "date_policy": "editorial-date-v1",
     "show": "inspection-rounds",
     "show_name": "Inspection Rounds",
+    "key": "a-mark-that-returns-with-every-turn-1979-01-16",
+    "lang": "en",
+    "title": "A Mark That Returns With Every Turn",
+    "description": "The January 16, 1979 patent describes detecting marks that recur at intervals on a moving sheet.",
+    "original": "1979-01-16",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4134684A/en",
+    "paragraphs": [
+      "The system uses the locations of flaws to look for a repeating pattern that fits a roller interval, rather than directly inspecting the roller."
+    ],
+    "audio": {
+      "id": "2b61bf0f-b70b-5827-91e7-e32e107ed273",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2b61bf0f-b70b-5827-91e7-e32e107ed273.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "two-pins-line-up-a-button-before-it-reaches-the-needle-1968-01-16",
+    "lang": "en",
+    "title": "Two Pins Line Up a Button Before It Reaches the Needle",
+    "description": "The January 16, 1968 patent describes an apparatus for feeding and orienting buttons before they reach a sewing machine.",
+    "original": "1968-01-16",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3363805A/en",
+    "paragraphs": [
+      "With the button centered in loose jaws, a turning pad rotates it until the holes line up with two pins. The pins then help carry the oriented button to the next tool."
+    ],
+    "audio": {
+      "id": "d2cc74f9-2328-5295-9031-eb698250e1f1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d2cc74f9-2328-5295-9031-eb698250e1f1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "inspection-rounds",
+    "show_name": "Inspection Rounds",
+    "key": "rca-s-bottle-inspector-kept-track-of-each-reject-1946-01-15",
+    "lang": "en",
+    "title": "RCA’s Bottle Inspector Kept Track of Each Reject",
+    "description": "A January 15, 1946 patent assigned to RCA described inspecting transparent bottles and diverting those flagged for foreign particles.",
+    "original": "1946-01-15",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2393188A/en",
+    "paragraphs": [
+      "A selector disc moving in step with the bottle turret carries the rejection instruction from the sensor to the gate. The patent does not report an observed factory rejection rate."
+    ],
+    "audio": {
+      "id": "6c12177f-7021-53d0-9c41-34e60ec1d5de",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6c12177f-7021-53d0-9c41-34e60ec1d5de.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "inspection-rounds",
+    "show_name": "Inspection Rounds",
     "key": "the-rollers-that-read-the-rim-of-a-bottle-1963-01-15",
     "lang": "en",
     "title": "The Rollers That Read the Rim of a Bottle",
