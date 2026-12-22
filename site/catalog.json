@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "ff-eai-robotics-reports-a-delivery-to-a-california-career-education-center-2026-12-21",
+    "lang": "en",
+    "title": "FF EAI Robotics Reports a Delivery to a California Career Education Center",
+    "description": "FF EAI Robotics says it delivered Aegis EDU and Navi robots to a California school district’s career education center.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ffr-attend-ces-2027-major-launches-including-education-brain-physical-ai-protoken-shared-cloud/",
+    "paragraphs": [
+      "The Dec. 21 issuer update did not name the district, give a unit count or specify the handover date. It described a different milestone from its earlier school shipment.",
+      "The company report establishes what it said about the delivery, not district confirmation, classroom use or student outcomes."
+    ],
+    "audio": {
+      "id": "b0b3b180-0b3e-58dd-b034-6a09fa84ed29",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b0b3b180-0b3e-58dd-b034-6a09fa84ed29.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "virginia-funds-a-robotics-academy-that-spans-two-school-divisions-2026-12-21",
+    "lang": "en",
+    "title": "Virginia Funds a Robotics Academy That Spans Two School Divisions",
+    "description": "Virginia announced a $516,366 award for the Goochland Academy for Mechatronics and Robotics.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131423-en.html",
+    "paragraphs": [
+      "Goochland and Powhatan are the participating localities; the public board packet describes expanding access through the existing cross-division career and technical education agreement.",
+      "The award announcement and application targets do not establish disbursement, an opening date, hiring or outcomes."
+    ],
+    "audio": {
+      "id": "c2b416d8-cbc2-5932-aa59-43e088277509",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c2b416d8-cbc2-5932-aa59-43e088277509.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "softbank-and-daiwa-house-to-test-robotic-floor-support-placement-2026-12-22",
+    "lang": "en",
+    "title": "SoftBank and Daiwa House to Test Robotic Floor-Support Placement",
+    "description": "SoftBank and Daiwa House announced a joint evaluation of a robot applying adhesive to and placing floor-panel support posts.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+    "paragraphs": [
+      "The plan uses rule-driven motions in simulation and remotely operated motions in a physical test setup to collect training data.",
+      "The companies plan to evaluate the model in the test setup. They did not report results, certify the system or announce a customer deployment."
+    ],
+    "audio": {
+      "id": "bdbcfa11-c0e8-5da0-8c10-96ed80953c63",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bdbcfa11-c0e8-5da0-8c10-96ed80953c63.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-robot-gripper-adds-a-flexible-surface-between-its-fingers-2016-12-29",
