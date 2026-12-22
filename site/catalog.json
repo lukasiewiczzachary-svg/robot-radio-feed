@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "inspection-rounds",
+    "show_name": "Inspection Rounds",
+    "key": "the-rollers-that-read-the-rim-of-a-bottle-1963-01-15",
+    "lang": "en",
+    "title": "The Rollers That Read the Rim of a Bottle",
+    "description": "On January 15, 1963, the U.S. Patent Office granted Walter Antoszewski a patent for gauging a bottle or jar rim.",
+    "original": "1963-01-15",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/cc/42/07/1378d28ee64e30/US3073034.pdf",
+    "paragraphs": [
+      "It shows a rotating test head whose rollers can move clear between jars. One roller follows height changes and moves the core of a transformer to produce a measuring signal."
+    ],
+    "audio": {
+      "id": "e14c5a45-1c34-54a0-9901-e8cd015ab089",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e14c5a45-1c34-54a0-9901-e8cd015ab089.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/inspection-rounds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-disc-clamp-that-travels-without-its-drive-1991-01-15",
+    "lang": "en",
+    "title": "A Disc Clamp That Travels Without Its Drive",
+    "description": "A January 15, 1991 patent described a workpiece clamp for equipment that coats discs in a vacuum chamber.",
+    "original": "1991-01-15",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ff/c0/4e/cf013c1b2c4952/US4984531.pdf",
+    "paragraphs": [
+      "The clamp rides with the disc, while the drive that opens and closes it remains at the transfer station. The patent is not evidence of installation or throughput."
+    ],
+    "audio": {
+      "id": "f9f5169c-d236-5f81-aea0-87866503d70a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f9f5169c-d236-5f81-aea0-87866503d70a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-bakery-scale-adjusts-the-next-cut-1951-01-16",
+    "lang": "en",
+    "title": "A Bakery Scale Adjusts the Next Cut",
+    "description": "The U.S. Patent Office granted John Thomas Wood a patent on automatic dough-divider adjustment on January 16, 1951.",
+    "original": "1951-01-16",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2538346A/en",
+    "paragraphs": [
+      "The design samples the weight of a portion of dough and uses an out-of-range measurement to adjust how the machine cuts later pieces."
+    ],
+    "audio": {
+      "id": "3a598cbf-9a4d-5aa8-9e46-69d463614a2a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3a598cbf-9a4d-5aa8-9e46-69d463614a2a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "lg-cns-says-it-was-listed-in-gartner-s-physical-ai-services-report-2026-12-21",

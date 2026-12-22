@@ -14,6 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 
 <item>
+<title>The Rollers That Read the Rim of a Bottle</title>
+<description>&lt;p&gt;On January 15, 1963, the U.S. Patent Office granted Walter Antoszewski a patent for gauging a bottle or jar rim.&lt;/p&gt;&lt;p&gt;It shows a rotating test head whose rollers can move clear between jars. One roller follows height changes and moves the core of a transformer to produce a measuring signal.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/inspection-rounds/en/the-rollers-that-read-the-rim-of-a-bottle-1963-01-15/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patentimages.storage.googleapis.com/cc/42/07/1378d28ee64e30/US3073034.pdf&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&amp;amp;identifier=oai%3Apubmedcentral.nih.gov%3A12693759&amp;amp;metadataPrefix=pmc&quot;&gt;When Synthetic Images Trained a Weld Inspector&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.jstage.jst.go.jp/article/kikai1938/36/291/36_291_1944/_pdf/-char/ja&quot;&gt;What a weld image can and cannot show&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>268</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/inspection-rounds/en/the-rollers-that-read-the-rim-of-a-bottle-1963-01-15/</link>
+<guid isPermaLink="false">e14c5a45-1c34-54a0-9901-e8cd015ab089</guid>
+<pubDate>Tue, 22 Dec 2026 00:41:29 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/inspection-rounds/e14c5a45-1c34-54a0-9901-e8cd015ab089-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e14c5a45-1c34-54a0-9901-e8cd015ab089.mp3" length="4284716" type="audio/mpeg"/>
+</item>
+<item>
 <title>When Synthetic Images Trained a Weld Inspector</title>
 <description>Can a camera learn what a faulty battery weld looks like without training on a real photograph? In a December 1, 2025 Sensors paper, Jonathan Zender, Stefan Maier, Alois Herkommer and Michael Layh trained a classifier on rendered images of laser welds for lithium-ion batteries, then tested it on real photographs. The authors report 94% precision and 98% recall for the binary classifier on those images. Those numbers describe classification on their test set, not weld strength or how the model would perform on another production line.&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/?show=inspection-rounds&quot;&gt;Inspection Rounds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/inspection-rounds/en/when-a-camera-looked-for-missing-screws-2021-12-03/&quot;&gt;When a Camera Looked for Missing Screws&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
