@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "mars-express-reaches-orbit-as-europe-waits-for-beagle-two-2003-12-25",
+    "lang": "en",
+    "title": "Mars Express Reaches Orbit as Europe Waits for Beagle Two",
+    "description": "On December 25, 2003, the European Space Agency confirmed its Mars Express spacecraft had reached orbit around Mars.",
+    "original": "2003-12-25",
+    "published": "2026-12-22",
+    "source": "https://www.esa.int/Newsroom/Press_Releases/Merry_Christmas_from_Mars",
+    "paragraphs": [
+      "The orbiter was still being commissioned. The agency had not heard from its separately released lander Beagle Two, despite a listening attempt by NASA’s Mars Odyssey. Further attempts were planned.",
+      "The orbit confirmation and the missing lander signal were different results. The report did not establish whether the lander had touched down."
+    ],
+    "audio": {
+      "id": "0c8f84e9-4008-54ca-a2e9-1dd7d8d64759",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0c8f84e9-4008-54ca-a2e9-1dd7d8d64759.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-nasa-patent-has-a-robot-hand-sense-before-it-grasps-1990-12-25",
+    "lang": "en",
+    "title": "A NASA Patent Has a Robot Hand Sense Before It Grasps",
+    "description": "A patent issued on December 25, 1990, describes a NASA robot hand that uses proximity readings before closing on an object.",
+    "original": "1990-12-25",
+    "published": "2026-12-22",
+    "source": "https://ntrs.nasa.gov/api/citations/19910012229/downloads/19910012229.pdf",
+    "paragraphs": [
+      "The design uses groups of sensors to support alignment and contour sensing before contact. During closing, the hand can use readings to adjust how it approaches the object.",
+      "The grant describes a sensing and grasp sequence, not proof of a flight deployment or a measured success rate."
+    ],
+    "audio": {
+      "id": "584cf3cd-72ba-5cf5-8e95-c97ad9314a05",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/584cf3cd-72ba-5cf5-8e95-c97ad9314a05.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "hitachi-patent-compares-what-a-robot-saw-before-its-next-move-1984-12-25",
+    "lang": "en",
+    "title": "Hitachi Patent Compares What a Robot Saw Before Its Next Move",
+    "description": "A Hitachi patent granted December 25, 1984, describes comparing a current observation with a stored reference at selected robot positions.",
+    "original": "1984-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0f/1d/ac/0b97848757432e/US4490660.pdf",
+    "paragraphs": [
+      "The comparison is tied to a particular step or position in the program. The patent describes using a mismatch to inhibit the proposed next movement or raise an alarm.",
+      "The design does not establish certified safeguarding, or show that all changes in an industrial workspace can be detected."
+    ],
+    "audio": {
+      "id": "d44f683d-7e91-595a-9bd5-7b515da89267",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d44f683d-7e91-595a-9bd5-7b515da89267.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "hitachi-patent-lets-an-assembly-gripper-yield-sideways-1979-12-25",
+    "lang": "en",
+    "title": "Hitachi Patent Lets an Assembly Gripper Yield Sideways",
+    "description": "A Hitachi patent issued on December 25, 1979, describes a holder that can shift slightly to accommodate an assembly part that is out of alignment.",
+    "original": "1979-12-25",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/60/0f/6b/7b83fe71210a79/US4179783.pdf",
+    "paragraphs": [
+      "The design separates sideways compliance from compliance along the insertion axis. It can detect relative movement, and the patent describes an option to lock the compliant mechanism.",
+      "The patent does not report a measured assembly yield, an adoption rate, or current industrial safety approval."
+    ],
+    "audio": {
+      "id": "ecccbb9e-ac7c-5e5f-b666-064e675b8a2e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ecccbb9e-ac7c-5e5f-b666-064e675b8a2e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-robot-arm-that-changes-reach-by-changing-a-triangle-1985-12-24",
