@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-suction-cup-that-stayed-flat-on-a-swinging-arm-1946-01-08",
+    "lang": "en",
+    "title": "The Suction Cup That Stayed Flat on a Swinging Arm",
+    "description": "A 1946 patent shows how a transfer head could stay flat against a sheet even though its carrier swung through an arc.",
+    "original": "1946-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2392403A/en",
+    "paragraphs": [
+      "The patent’s linkage, slide and ball joint help control approach orientation and route suction or venting as needed.",
+      "The document describes an apparatus, not a measured production result."
+    ],
+    "audio": {
+      "id": "48e42a1d-994b-5384-a80a-2934e129ef8a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/48e42a1d-994b-5384-a80a-2934e129ef8a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "wilcox-designed-a-conveyor-that-turned-cans-off-the-line-with-a-magnet-1957-01-08",
+    "lang": "en",
+    "title": "Wilcox Designed a Conveyor That Turned Cans Off the Line With a Magnet",
+    "description": "A 1957 patent describes selectively turning a moving metal can off the main line with a magnet.",
+    "original": "1957-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2776739A/en",
+    "paragraphs": [
+      "A fixed magnet supplies attraction; a separate solenoid changes the available route. The spring leaves the normal path open.",
+      "The grant illustrates the proposed sorter rather than a trial on an installed line."
+    ],
+    "audio": {
+      "id": "75880e27-fe11-5f09-8d0e-00172fa4793a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/75880e27-fe11-5f09-8d0e-00172fa4793a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-jar-gripper-that-checked-the-rim-1963-01-08",
+    "lang": "en",
+    "title": "A Jar Gripper That Checked the Rim",
+    "description": "A 1963 patent uses a suction head to pick up a jar and check the seal at its rim.",
+    "original": "1963-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3072252A/en",
+    "paragraphs": [
+      "An intermediate pusher removes a jar marked for rejection, while accepted jars continue to the end of the carriage cycle.",
+      "The grant does not give a measured detection rate for defective jars."
+    ],
+    "audio": {
+      "id": "3fd73d82-40bf-5508-8b93-7de3be653299",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3fd73d82-40bf-5508-8b93-7de3be653299.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "tokyo-shibaura-electric-keeps-a-robot-hand-from-turning-with-its-support-1974-01-08",
+    "lang": "en",
+    "title": "Tokyo Shibaura Electric keeps a robot hand from turning with its support",
+    "description": "A 1974 patent assigned to Tokyo Shibaura Electric describes a robot hand whose orientation can be decoupled from a support’s motion.",
+    "original": "1974-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3784031A/en",
+    "paragraphs": [
+      "The illustrated linkage treats two coupled directions differently, so the movement of the structure need not fully dictate the hand’s orientation.",
+      "The patent sets out a mechanical proposal, not evidence of field adoption."
+    ],
+    "audio": {
+      "id": "0758f0d8-4356-5e8b-befc-a5046a5a655d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0758f0d8-4356-5e8b-befc-a5046a5a655d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "bilsing-puts-a-working-tool-at-both-ends-of-a-transfer-robot-1985-01-08",
+    "lang": "en",
+    "title": "Bilsing puts a working tool at both ends of a transfer robot",
+    "description": "A 1985 patent describes using two separately operated holders on a common transfer arm.",
+    "original": "1985-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4492511A/en",
+    "paragraphs": [
+      "Retracting the active holder clears surrounding equipment as parts are moved through the arrangement.",
+      "The patent illustrates proposed handling equipment and does not report an installed cell or throughput gain."
+    ],
+    "audio": {
+      "id": "40bcef0a-cb38-577d-b957-f73382fb61e8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/40bcef0a-cb38-577d-b957-f73382fb61e8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "nords-three-ethernet-drives-don-t-make-the-same-safety-claims-2026-12-16",
