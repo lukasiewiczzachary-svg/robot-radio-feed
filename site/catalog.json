@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-arm-that-changes-reach-by-changing-a-triangle-1985-12-24",
+    "lang": "en",
+    "title": "A Robot Arm That Changes Reach by Changing a Triangle",
+    "description": "A British patent grant published on December 24, 1985, describes Walter Herbert van Deberg’s robotic manipulator.",
+    "original": "1985-12-24",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/GB2120635B/en",
+    "paragraphs": [
+      "The arm changes reach by altering the geometry of a linkage that forms a triangle. Its design keeps drive components on the frame and includes a separate arrangement for orienting the tool.",
+      "The patent family was already public before the British grant date. The design does not establish a commercial installation or measured performance."
+    ],
+    "audio": {
+      "id": "055ba23c-f16f-5a3e-bde5-bd48fc7227ef",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/055ba23c-f16f-5a3e-bde5-bd48fc7227ef.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "how-a-turning-disk-moves-two-gripper-jaws-in-straight-lines-2019-12-24",
+    "lang": "en",
+    "title": "How a Turning Disk Moves Two Gripper Jaws in Straight Lines",
+    "description": "A Chinese utility model published on December 24, 2019, shows a gripper that converts rotation into straight-line jaw motion.",
+    "original": "2019-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/3c/e9/3b/29b138daebca9e/CN209831685U.pdf",
+    "paragraphs": [
+      "Dobot’s design uses a turning disk or bar and coupled links so opposing sliders guide the jaws. The specification describes alternative guide features and pads where the jaws meet an object.",
+      "The document describes how the pieces move; it does not establish measured grip force or an industrial installation."
+    ],
+    "audio": {
+      "id": "127d4cd1-bdc1-5d58-87a9-45ae7f068258",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/127d4cd1-bdc1-5d58-87a9-45ae7f068258.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "parkers-closest-solar-pass-and-the-signal-that-came-later-2024-12-24",
+    "lang": "en",
+    "title": "Parker’s Closest Solar Pass and the Signal That Came Later",
+    "description": "NASA’s Parker Solar Probe made its closest solar pass on December 24, 2024, during a planned gap in contact with Earth.",
+    "original": "2024-12-24",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/blogs/parker-solar-probe/2024/12/27/nasas-parker-solar-probe-reports-successful-closest-approach-to-sun/",
+    "paragraphs": [
+      "The mission team received the spacecraft’s beacon late on December 26. NASA reported the successful pass and the initial health indication the next day.",
+      "The signal established that the probe survived the pass and was operating normally. It did not contain the scientific measurements collected during the encounter."
+    ],
+    "audio": {
+      "id": "26ee0e52-a615-5a2f-8fae-6e8548e53980",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/26ee0e52-a615-5a2f-8fae-6e8548e53980.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "food-service-robotics",
     "show_name": "Food Service Robotics",
     "key": "a-patty-mold-that-moves-from-filling-to-release-1946-12-24",
