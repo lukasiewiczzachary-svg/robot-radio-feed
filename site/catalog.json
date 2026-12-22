@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "the-roller-that-sends-a-double-sheet-off-the-line-1943-12-21",
+    "lang": "en",
+    "title": "The Roller That Sends a Double Sheet Off the Line",
+    "description": "A U.S. patent issued December 21, 1943 describes a sheet feeding machine that can divert material that is thicker than expected.",
+    "original": "1943-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/c1/21/04/8fed90902df5d5/US2337064.pdf",
+    "paragraphs": [
+      "A resilient roller shifts when it encounters excess thickness and triggers a gate to send those sheets away from the normal route.",
+      "The patent describes a proposed mechanism, not a measured reduction in rejected product."
+    ],
+    "audio": {
+      "id": "fe150006-a08e-5a6c-b1f1-c46077fc5bcc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fe150006-a08e-5a6c-b1f1-c46077fc5bcc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "counting-floor-tiles-one-step-at-a-time-1954-12-21",
+    "lang": "en",
+    "title": "Counting Floor Tiles One Step at a Time",
+    "description": "A patent issued December 21, 1954 proposes counting floor tiles individually rather than relying on stack height.",
+    "original": "1954-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/46/4a/98/c519cc64d84556/US2697528.pdf",
+    "paragraphs": [
+      "A stepped plate accommodates individual pieces before a counted group is handled for packaging.",
+      "The patent includes an example of manual carton packing rather than a verified automated packing line."
+    ],
+    "audio": {
+      "id": "a55b1ae2-c77d-5014-95ec-404ec661a785",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a55b1ae2-c77d-5014-95ec-404ec661a785.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-gripper-checks-where-resistance-begins-2017-12-21",
+    "lang": "en",
+    "title": "A Gripper Checks Where Resistance Begins",
+    "description": "A German application published December 21, 2017 describes checking whether a gripper encounters resistance before its intended position.",
+    "original": "2017-12-21",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/04/9f/fb/d75b5d77b3b110/DE102016111173A1.pdf",
+    "paragraphs": [
+      "The proposal distinguishes expected workpiece contact from earlier opposing force, and describes additional sensing during transport.",
+      "The document is an application publication, not a field validation, certification, or deployment report."
+    ],
+    "audio": {
+      "id": "6a151ca3-bb8c-5367-83e9-463772beb764",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6a151ca3-bb8c-5367-83e9-463772beb764.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "an-automatic-packer-builds-stacks-before-the-tray-arrives-1994-01-18",
     "lang": "en",
     "title": "An Automatic Packer Builds Stacks Before the Tray Arrives",
