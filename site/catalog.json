@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "what-to-say-when-a-safety-test-cannot-decide-2026-12-22",
+    "lang": "en",
+    "title": "What to Say When a Safety Test Cannot Decide",
+    "description": "A December 22 Scientific Reports paper by Kevin Williams uses a simulated engine fault-detection example to distinguish passing, failing and insufficient evidence in assessments of AI safety.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://www.nature.com/articles/s41598-026-83802-x",
+    "paragraphs": [
+      "The proof of concept applied ten of 93 subrequirements. The assessed model failed checks including coverage, input robustness and raw calibration. Two other results could not be resolved with the available evidence because the intervals crossed the thresholds.",
+      "The experiment tests a method for evaluating evidence. It does not establish real-world performance or certify a model for aircraft use."
+    ],
+    "audio": {
+      "id": "d284dd39-4999-523f-b981-9894e9c58644",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d284dd39-4999-523f-b981-9894e9c58644.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "kia-plans-a-logistics-robot-reveal-and-a-separate-vehicle-swap-demo-2026-12-21",
+    "lang": "en",
+    "title": "Kia Plans a Logistics Robot Reveal and a Separate Vehicle Swap Demo",
+    "description": "Kia said on December 21 that it plans to unveil a new Hyundai Motor Group robot for logistics at CES 2027. The company also plans to discuss the logistics direction for Atlas and demonstrate a full-size vehicle body-swapping station.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://worldwide.kia.com/en/newsroom/view/?id=161991",
+    "paragraphs": [
+      "These are separate announcements. The station is an Easy Swap demonstration for vehicles that can change roles. Kia did not name the upcoming robot or say it, or Atlas, would perform the vehicle body swap.",
+      "The company announced a January 5 presentation and January 6–9 exhibition in Las Vegas. It did not report a warehouse deployment, performance results or a robot ship date."
+    ],
+    "audio": {
+      "id": "2cdaa25d-a334-5e40-b40c-821a0fe574f0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2cdaa25d-a334-5e40-b40c-821a0fe574f0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-document-sorter-handles-stiff-cards-and-thin-checks-on-the-same-line-1964-12-22",
