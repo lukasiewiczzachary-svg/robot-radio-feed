@@ -1,6 +1,115 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "coal-india-tests-line-of-sight-remote-operation-for-mine-dozers-2026-09-15",
+    "lang": "en",
+    "title": "Coal India Tests Line-of-Sight Remote Operation for Mine Dozers",
+    "description": "India’s Ministry of Coal reported line-of-sight remote dozer pilots at SECL and NCL. The pilots involved human operation, were separate from the DigiCoal seven-mine program and did not establish autonomous deployment or a measured safety outcome.",
+    "original": "2026-09-15",
+    "original_display": "September 15, 2026 (original Ministry of Coal report)",
+    "published": "2026-12-22",
+    "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2310319&lang=2&reg=48",
+    "paragraphs": [
+      "September fifteenth, twenty twenty-six. This is Robot Radio. You’re listening to The Automated Jobsite. From the archive, India’s Ministry of Coal reported that two Coal India subsidiaries were piloting dozers operated from a distance. The companies are South Eastern Coalfields and Northern Coalfields. Their names appear in the notice as S E C L and N C L. The ministry calls the equipment line-of-sight remote operated. That is the part to pay attention to. It does not say the dozer plans its own work, picks a route on its own, or runs a shift without a human operator. And the report describes pilots, not a completed fleet rollout.",
+      "Think about what changes when a worker is no longer seated in the machine. The operator still has to decide which direction to move, when to pause, and whether the machine is clear of people and other equipment. But the operator is now looking at the machine and work area from a different position. The location of that position, the parts of the job the operator can see, and what happens when the view is obstructed all matter. In a line-of-sight system, visibility is not merely a nice feature added to a fully independent routine. It is part of how the human can control the job. The term itself does not tell us how the pilots managed visibility in particular terrain or when dust or weather changed conditions.",
+      "The notice appeared in a broad government report about Coal India’s technology. It includes other examples that did not all reach the same stage. It says vehicle tracking, fleet monitoring and weighbridge automation were among systems already deployed as part of its operational technology work, with a pilot known as DigiCoal covering seven mines. Coal India’s own DigiCoal page describes a program for collecting operational data, using analytics and helping people plan work. That is not a list of seven remote-dozer sites. The ministry links the dozer pilots to the two named subsidiaries, and the seven-mine figure to the separate DigiCoal effort. The two numbers belong to different claims.",
+      "Likewise, the report says underground monitoring rovers, private communications networks and digital twins were being developed. That is distinct from the two line-of-sight dozer pilots. A machine collecting inspection data underground might need a different way to communicate and work than a dozer whose operator is expected to see it. An overview that lists both technologies is evidence that both were on the organization’s agenda, not evidence that they used the same control system or that the rovers were already deployed. The broad language about intelligent mining does not change how the dozer pilots themselves were described.",
+      "What information would move the story from a pilot to a result? We would want to know which tasks the dozers did, which jobs were kept out of the remote mode, and how much of a shift could be worked that way. A mine operator might also be able to say how it tracked unexpected stops and disruptions, or how it checked what people near the equipment could see. These are questions for an eventual report, not facts about this pilot. The ministry did not publish measured productivity, verified exposure reductions, technical test results, or a decision to expand the machines across Coal India in this notice.",
+      "There is value in the narrow description anyway. Moving the operator away from the cab can change where people have to stand to get the job done. It leaves other things to be worked out, including how that person can observe the task and how the equipment fits with activity elsewhere in the mine. The September record tells us the subsidiaries were trying line-of-sight remote operation. It does not tell us that a remote pilot finished, that the results were good, or that a dozer had become autonomous. Those are separate milestones. This is Robot Radio. You’ve been listening to The Automated Jobsite."
+    ],
+    "audio": {
+      "id": "f621bd11-d9c5-56a5-b7ee-71b3906760d5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f621bd11-d9c5-56a5-b7ee-71b3906760d5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-automated-jobsite/en/coal-india-tests-line-of-sight-remote-operation-for-mine-dozers-2026-09-15/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-routes-its-tool-lines-in-short-loops-1986-01-30",
+    "lang": "en",
+    "title": "A Robot Routes Its Tool Lines in Short Loops",
+    "description": "A Japanese Kuka application describes routing a robot tool’s hoses and cables through several shorter loops. Swiveling holders and flared ends guide motion; the publication does not report a durability test.",
+    "original": "1986-01-30",
+    "original_display": "January 30, 1986 (Japanese application publication)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/JPS61500160A/ja",
+    "paragraphs": [
+      "January thirtieth, nineteen eighty-six. This is Robot Radio. You’re listening to The Robot Cell. Today in Robotics History, a patent application published in Japan shows a way to route the cables and hoses that supply a robot’s tool. The applicant named in the record is Kuka. The publication is number J P S six, one, five, zero, zero, one, six, zero, A. The drawings use a robot with a welding tool as an example. The tool and the arm can move in different directions, and the tool might need several separate supply lines. The question is how to give those lines room to follow without leaving one long loop hanging from the robot.",
+      "A moving tool might need electrical power or fluid from elsewhere in the cell. Those supplies have weight and need room to bend. One simple arrangement is to let a bundle hang from a fixed point and run to the tool. As the tool moves, the loop changes shape. That can work over some movements. The Kuka application describes disadvantages when the arm has to travel farther in three dimensions or swing its boom upward. A large free loop can twist, bend sharply, or end up somewhere the designer would rather keep clear. The point is not that the cable performs a different function. Its path through the space is the problem.",
+      "The drawings show a different arrangement. Several holders attach near joints on the outside of the arm. The lines run in a bundle between them, with smaller loops of free length instead of one large suspended loop. The holders can swivel, and the idea is to let a short span between neighboring links change shape as those links move relative to each other. Other spans need not move as much for that particular joint movement. Think about a robot lifting one section while the base stays still. The line near that moving connection needs room to respond. The whole cable bundle does not need to sweep that same distance.",
+      "The application pays attention to what happens where each bundle enters and leaves a holder. In one illustrated version, the housing flares outward at both ends. When the bundle changes direction, those openings give it more room to curve gently rather than folding at the edge. The drawings also show replaceable inserts that support the individual lines. The inserts can be configured for lines of different sizes or for a different number of lines. Some of the openings are near the rim so an individual line can be put in from the side, and the document describes a narrowed entry intended to retain it. Different tool choices can therefore change the bundle without necessarily changing the entire holder.",
+      "The distinction between a guide and a clamp is important here. The drawings do not set out to make the whole bundle rigid. The lines need to move over part of the distance, and the holders need to let each short loop do that with the arm. For some combinations the application shows a split insert, so a set of hoses can be supported without having to treat every holder as a single closed ring. Again, these are proposed configurations for a machine builder. The publication does not prove that a combination fits every robot, tool or duty cycle.",
+      "There is also no measured increase in hose life in the application, and no verified safety claim about a particular installation. What the source gives us is a picture of a design problem that is easy to miss when looking only at a machine’s tool path. A robot can turn exactly where its program says and still make the hose do something awkward. Each of the tool’s supplies has to travel with it. This solution distributes that travel into several small bends and twists, and tries to give each one a predictable place to go. The tool’s freedom to move depends in part on what follows it. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "c1dd11d4-e5ba-52d3-a209-30f6ecd75c9d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c1dd11d4-e5ba-52d3-a209-30f6ecd75c9d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-robot-routes-its-tool-lines-in-short-loops-1986-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-can-lid-feeder-turns-the-lid-while-moving-it-1951-01-30",
+    "lang": "en",
+    "title": "A Can Lid Feeder Turns the Lid While Moving It",
+    "description": "William Pechy’s design uses grooves to rock a metal can end as a rotating feeder carries it, then guides it outward and holds it in the receiving pocket until the punch takes over.",
+    "original": "1951-01-30",
+    "original_display": "January 30, 1951 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2539467A/en",
+    "paragraphs": [
+      "January thirtieth, nineteen fifty-one. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, a United States patent describes feeding a metal can end into a machine that works on it. The inventor is William Pechy, and the assignee is American Can Company. The patent is numbered two, five, three, nine, four, six, seven. The interesting operation is not making the round end in the first place. It is taking one end from the bottom of a stack, changing the angle at which it is held, and lining it up for the next machine, all as one continuous sequence.",
+      "The can ends start in a magazine, or holder, above part of a rotating mechanism. The patent shows them stacked at a slight angle that makes it easier to separate the bottom end from the rest. A rotating screw separator engages the stack and allows that bottom piece to descend onto the start of two guides. The separator and the rotating feeder are driven in time with each other in the example. That timing matters because the feeder needs the next single piece when its finger comes past, not just a promise that the magazine contains plenty of pieces.",
+      "The feeder carries the piece along part of a circle. A finger engages the end and moves it out from beneath the stack. The edges then travel in two shaped grooves, one on either side of the path. Those grooves start at different heights relative to the plane in which the finger moves. One descends and the other rises until the two are approximately in that plane. As the piece advances, its edges follow those changing heights. The disc rocks in the feeder’s pocket. There is no need for a separate powered gripper to stop, pick the disc up, turn it in place, and put it down again.",
+      "There is a small extension on the front of each finger. As a finger picks up the bottom disc, the extension reaches over its edge, keeping it in the pocket for the first portion of the move. At the other end of the route, the patent draws a short housing attached to the press’s support plate. Grooves in that housing continue the paths of the earlier guides. The can end therefore stays in a guide while moving between those parts of the feeder.",
+      "It is worth separating two changes that happen to the can end. Its angle is changed while it is still in the rotating feeder. Later, a continuation of the guides moves it radially outward, away from the center of the turntable. That second movement gets the disc out of the feeder’s pocket and into a location alongside its circular path. If you watched the disc from above, you would see its route bend out to meet the receiving pocket. Look from the side and the change in angle is a different part of the same trip.",
+      "The patent describes a receiving plate with a circular pocket that centers the can end at the work station. The outer edge of the feed finger passes along that station and holds the end against the pocket while a timed punch comes down to grip it. The die press is one example of how the feeder could hand off the part. The claims concern moving, turning and locating the end, rather than insisting that every machine downstream performs the same operation. The feed finger moves the part, and its shape also helps hold the part briefly when the move is over.",
+      "One way to read this design is as a lesson in giving a part fewer chances to wander. A thin metal disc can shift or tilt if a guide merely pushes on one point and leaves the other edges free. Here, the edges are managed by two grooves as the disc turns, then by a shaped route into a pocket. The transfer gives the next operation a part in a known position, which is different from simply bringing it close to the press. The document does not provide a measured error rate, running speed, or proof of use at a specific plant. What it shows is how someone proposed turning and locating the piece through the shape of the guides themselves. A rotary feeder that moves a lid is useful. One that puts it at the angle and location the next station needs is doing part of that station’s work before the punch even moves. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "529a1b1d-1aae-5733-9345-599cd80f17c4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/529a1b1d-1aae-5733-9345-599cd80f17c4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-can-lid-feeder-turns-the-lid-while-moving-it-1951-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "a-wearable-robot-uses-a-first-person-camera-to-read-a-reach-2019-01-30",
+    "lang": "en",
+    "title": "A Wearable Robot Uses a First-Person Camera to Read a Reach",
+    "description": "Kim and colleagues studied whether first-person video could help time grasp and release assistance from a wearable glove. A research demonstration is not a clinical outcome or a recommendation to use the device.",
+    "original": "2019-01-30",
+    "original_display": "January 30, 2019 (Science Robotics Focus article)",
+    "published": "2026-12-22",
+    "source": "https://www.science.org/doi/10.1126/scirobotics.aav2949",
+    "paragraphs": [
+      "January thirtieth, twenty nineteen. This is Robot Radio. You’re listening to Wearable Assistance. Today in Robotics History, researchers from Seoul National University and the Korea Advanced Institute of Science and Technology published a study that used a first-person camera to help a wearable robot decide when to assist a grasp. The Science Robotics paper was written by Daekyum Kim, Brian Byunghyun Kang and their colleagues. The camera was looking outward, in the direction the person was facing. It did not read someone’s mind or measure a private thought. The researchers asked whether recorded behavior could provide a useful clue about what the person was trying to do with their hand.",
+      "Consider reaching across a table for a cup. Long before the fingers close, the arm’s movement and the relationship between the hand and the cup begin to change. Those visible cues are ordinary parts of a reach. To a control system, they could serve as evidence that the object is about to be grasped. But a single image could be misleading. A hand can pass near a cup without picking it up. The researchers showed a way for the model to use both the placement of the hand and object, and how the scene changed from one moment to the next. They described this as combining spatial and temporal information.",
+      "Why does that matter for a wearable robot? A device that helps close a person’s fingers must still know when to help. Some control interfaces depend on a consciously issued command, such as pressing a button. That lets the wearer choose precisely when to send the signal, but it adds a separate action to what they are already trying to do. This work explored an alternative in which a camera on glasses captures the wearer’s viewpoint. The model detects patterns it associates with reaching for or releasing an object. The purpose was to see whether assistance could follow the action instead of requiring a separate button press in the demonstrated setup.",
+      "Looking from the person’s point of view has a tradeoff. The camera can see the table and what the wearer is approaching without needing a camera by every table. But what it can see depends on where the head is pointing and whether the hand or object stays visible. The team discusses problems with generality when the visual evidence is missing or when a behavior is not adequately represented. The study also compared predictions to measurements from muscles in its investigation of the approach. That comparison is not the same as saying that glasses can substitute for all other sensing, or that eye position was being directly measured by this system.",
+      "The paper shows experiments with healthy participants and a demonstration involving a person with a spinal cord injury. The university describes the person using the prototype in a café example. That distinguishes a demonstration from a network tested only on stored clips. It still does not establish how often the system would respond correctly for many users across their everyday lives, or that it would be suitable for any particular person’s treatment. There are no grounds here to read a short research demonstration as an approval, outcome guarantee or recommendation to use a device.",
+      "The bigger question is how a machine offers assistance without confusing a guess with an instruction. A reach can end in a grasp, but it can also stop midway or move to something else. A device’s usefulness depends not only on whether it can help close a hand, but on how it handles those uncertain moments. The researchers made that problem visible by showing what a first-person camera could contribute. The input was not a thought. It was the pattern of a hand, an object, and a movement unfolding in view. For an assistive device, learning from those cues is an engineering step, and deciding how much control to give them remains a separate question. This is Robot Radio. You’ve been listening to Wearable Assistance."
+    ],
+    "audio": {
+      "id": "73d62a2a-a8eb-54e5-83c3-ade1706c32a6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/73d62a2a-a8eb-54e5-83c3-ade1706c32a6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/wearable-assistance/en/a-wearable-robot-uses-a-first-person-camera-to-read-a-reach-2019-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-1934-sorter-compares-a-steel-bar-with-the-gap-between-two-contacts-1934-01-30",
