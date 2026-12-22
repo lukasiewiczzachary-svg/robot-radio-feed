@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-feeder-that-gives-a-misaligned-part-another-try-1985-01-16",
+    "lang": "en",
+    "title": "The Feeder That Gives a Misaligned Part Another Try",
+    "description": "On January 16, 1985, the European Patent Office published the grant for a Matsushita feeder that separates wrongly positioned headed parts from an orderly row.",
+    "original": "1985-01-16",
+    "published": "2026-12-22",
+    "source": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/19850116/patents/EP0057103NWB1/document.html",
+    "paragraphs": [
+      "A swinging blade carried parts toward a chute. The described rejector let well-seated heads pass while returning misplaced pieces to the hopper. The document describes a design, not a measured result."
+    ],
+    "audio": {
+      "id": "439f1081-7e2c-5f9c-82eb-682ba9d02399",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/439f1081-7e2c-5f9c-82eb-682ba9d02399.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirits-view-before-it-rolled-off-the-lander-2004-01-16",
+    "lang": "en",
+    "title": "Spirit’s View Before It Rolled Off the Lander",
+    "description": "On January 16, 2004, NASA’s Astronomy Picture of the Day published a view of Martian rocks and soil based on color data collected while Spirit was on its landing platform.",
+    "original": "2004-01-16",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/image-article/apod-2004-january-16-martian-surface-in-perspective/",
+    "paragraphs": [
+      "The rover drove off the platform the previous day, January 15, as documented in a separate NASA Photojournal image. The January 16 picture records the earlier scene, not the drive."
+    ],
+    "audio": {
+      "id": "a9b7a7f4-188e-578f-b28e-a960aa4a7a3b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a9b7a7f4-188e-578f-b28e-a960aa4a7a3b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-fixed-frame-guides-a-moving-gripper-1996-01-16",
