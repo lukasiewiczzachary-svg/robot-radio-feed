@@ -3,6 +3,90 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-spinning-roller-gives-falling-oranges-another-chance-1944-01-04",
+    "lang": "en",
+    "title": "A spinning roller gives falling oranges another chance",
+    "description": "A January 4, 1944 patent describes guiding oranges into pockets on a fruit feeder.",
+    "original": "1944-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2338148A/en",
+    "paragraphs": [
+      "A small rotating roller pushes unseated fruit back so it can find another pocket, while seated fruit can pass.",
+      "The mechanism is described in the grant, without reported production performance."
+    ],
+    "audio": {
+      "id": "824d9cdc-e86e-574f-8f7d-b7fcbda8d4c4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/824d9cdc-e86e-574f-8f7d-b7fcbda8d4c4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "lemelson-designs-a-handling-arm-that-bends-1966-01-04",
+    "lang": "en",
+    "title": "Lemelson Designs a Handling Arm That Bends",
+    "description": "A January 4, 1966 patent describes deliberately bending the end of a handling arm.",
+    "original": "1966-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3227290A/en",
+    "paragraphs": [
+      "One variant uses jaws and another uses suction. Bend near the target is separate from moving the carriage.",
+      "The patent describes proposed mechanisms, not a measured production outcome."
+    ],
+    "audio": {
+      "id": "ed07289c-1463-5bc3-a0b8-ed6d1014f4ef",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ed07289c-1463-5bc3-a0b8-ed6d1014f4ef.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "how-nordsons-robot-helped-a-painter-teach-it-a-path-1983-01-04",
+    "lang": "en",
+    "title": "How Nordson’s Robot Helped a Painter Teach It a Path",
+    "description": "Nordson’s January 4, 1983 continuation grant describes power assistance for heavy arm links while a person guides the robot.",
+    "original": "1983-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4367532A/en",
+    "paragraphs": [
+      "The system distinguishes force used during teaching from the positions saved for playback. The lighter wrist is not powered during teaching in the illustrated arrangement.",
+      "The grant supplies no measured paint-quality improvement or evidence of a deployment."
+    ],
+    "audio": {
+      "id": "c9d6ce5a-b6a4-4f0a-8ef3-28ecfb484346",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c9d6ce5a-b6a4-4f0a-8ef3-28ecfb484346.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "replay-the-same-drive-commands-to-tune-a-robot-simulator-2022-01-04",
+    "lang": "en",
+    "title": "Replay the same drive commands to tune a robot simulator",
+    "description": "A January 4, 2022 grant describes replaying recorded robot commands in simulation and comparing the simulated result with the observed run.",
+    "original": "2022-01-04",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US11213946B1/en",
+    "paragraphs": [
+      "The discrepancy can guide parameter adjustments in the model or its simulated environment.",
+      "The patent describes the workflow, not measured transfer gains."
+    ],
+    "audio": {
+      "id": "03882562-0940-5a00-98f0-af5bac405b0b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/03882562-0940-5a00-98f0-af5bac405b0b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "the-packing-line-that-alternated-between-two-tables-1955-01-04",
     "lang": "en",
     "title": "The Packing Line That Alternated Between Two Tables",
