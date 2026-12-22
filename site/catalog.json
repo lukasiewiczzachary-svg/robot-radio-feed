@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "nords-three-ethernet-drives-don-t-make-the-same-safety-claims-2026-12-16",
+    "lang": "en",
+    "title": "NORD’s three Ethernet drives don't make the same safety claims",
+    "description": "NORD’s December 16 announcement identifies three decentralized drives with on-board Ethernet, but their integrated safety functions differ by model.",
+    "original": "2026-12-16",
+    "published": "2026-12-22",
+    "source": "https://www.nord.com/us/company/current-events/news-archives/articles/nordac-link-ethernet-functional-safety.jsp",
+    "paragraphs": [
+      "The 382P supports additional safety communication and monitoring. CIP Safety and its TÜV certificate were still in preparation at publication.",
+      "NORD reported December production approval and an estimated delivery time, not installation evidence or validation of a machine safety function."
+    ],
+    "audio": {
+      "id": "008631c4-9890-5428-bae1-20fc47ec0b4a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/008631c4-9890-5428-bae1-20fc47ec0b4a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirits-navigation-camera-gives-nasa-a-stereo-view-of-gusev-crater-2004-01-05",
+    "lang": "en",
+    "title": "Spirit’s navigation camera gives NASA a stereo view of Gusev Crater",
+    "description": "JPL released Spirit’s first navigation-camera stereo panorama on January 5, 2004.",
+    "original": "2004-01-05",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/images/pia04993-first-3-d-panorama-of-spirits-landing-site/",
+    "paragraphs": [
+      "The view included the shallow feature called Sleepy Hollow. JPL reported impact and wind erosion as alternative explanations, not a settled cause.",
+      "The published panorama helped document the rover’s surroundings before rollout; the release date is not the landing or capture time."
+    ],
+    "audio": {
+      "id": "aff6cec0-8d03-5e32-b490-86c374c37042",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/aff6cec0-8d03-5e32-b490-86c374c37042.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "one-loop-carries-bakery-buns-while-another-action-opens-the-carton-1943-01-05",
+    "lang": "en",
+    "title": "One loop carries bakery buns while another action opens the carton",
+    "description": "A January 1943 grant describes grouping buns without losing their arrangement while a separate mechanism opens a folded carton.",
+    "original": "1943-01-05",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2307510A/en",
+    "paragraphs": [
+      "Paired plates carry the group, and a shared timed drive links the carrier to a carton-opening cycle.",
+      "The patent documents a proposed mechanism, not a measured bakery output or an installation."
+    ],
+    "audio": {
+      "id": "7a6a61ac-fdd1-57a8-a2d6-30c854b0a7c6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7a6a61ac-fdd1-57a8-a2d6-30c854b0a7c6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "webb-locks-its-secondary-mirror-support-into-place-2022-01-05",
+    "lang": "en",
+    "title": "Webb locks its secondary mirror support into place",
+    "description": "NASA announced on January 5, 2022, that Webb’s secondary-mirror support structure had deployed.",
+    "original": "2022-01-05",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/blogs/webb/2022/01/05/secondary-mirror-deployment-confirmed/",
+    "paragraphs": [
+      "The team distinguished extension, latching and confirmation of the locked state. The 1.5 millimeter figure describes a design tolerance, not a reported deviation.",
+      "The secondary mirror redirects light collected by the primary mirror into Webb’s instruments. This milestone was separate from unfolding the primary mirror wings."
+    ],
+    "audio": {
+      "id": "e042ca6a-c24b-506d-b5fb-1f9f9763f34a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e042ca6a-c24b-506d-b5fb-1f9f9763f34a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "how-one-station-pressed-three-labels-onto-a-bottle-1954-01-05",
