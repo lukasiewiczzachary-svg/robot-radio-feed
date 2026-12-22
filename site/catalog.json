@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "teaching-a-simulated-robot-what-counts-as-progress-2026-12-21",
+    "lang": "en",
+    "title": "Teaching a Simulated Robot What Counts as Progress",
+    "description": "In a December 21 preprint, Zhangye Lin, Hao Xu and Pengcheng Xu describe EmbodiMind, a system that revises the cues it uses to recognize progress on simulated kitchen tasks.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.alphaxiv.org/abs/2612.embodied-dense-learning.pdf",
+    "paragraphs": [
+      "The authors report 97.16% success across 2,500 episodes and 96% across the 800 held-out composite episodes. Both figures come from the RoboCasa365 simulation. The blender lid in the paper illustrates why recognizing progress can mean checking whether a lid fits, not whether a wrist stayed level.",
+      "The study does not test a physical robot or isolate how much its feedback loop contributed to the result."
+    ],
+    "audio": {
+      "id": "b65e57a3-8b66-5ec0-bc85-9fe795fb0ff8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b65e57a3-8b66-5ec0-bc85-9fe795fb0ff8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-foundation-models",
+    "show_name": "Robot Foundation Models",
+    "key": "what-a-vase-demonstration-shows-about-gpt-ada-and-robots-2026-12-21",
+    "lang": "en",
+    "title": "What a Vase Demonstration Shows About GPT-Ada and Robots",
+    "description": "OpenAI introduced Voyager on December 21, a limited partner program whose first available model is GPT-Ada. One of the company’s lab videos shows a robot remove a printed vase and adjust it before setting it down.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://openai.com/index/voyager/",
+    "paragraphs": [
+      "The company reports gains relative to earlier OpenAI models in a 50-task comparison involving physical and simulated robots. The vase footage is edited from multiple sessions with interruptions, so its length does not tell us how long a robot would take on the task.",
+      "The announcement and experiments describe limited access and lab results. They do not establish production reliability or a general release."
+    ],
+    "audio": {
+      "id": "0f5286cb-967d-535c-916d-980fbd6d4442",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0f5286cb-967d-535c-916d-980fbd6d4442.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-foundation-models/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-safety-case",
     "show_name": "The Safety Case",
     "key": "what-to-say-when-a-safety-test-cannot-decide-2026-12-22",
