@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-laundry-conveyor-carries-a-workers-routing-choice-1951-01-23",
+    "lang": "en",
+    "title": "A Laundry Conveyor Carries a Worker’s Routing Choice",
+    "description": "A January 23, 1951 U.S. patent naming Harry D. Forse describes mechanically routing bundles inside a laundry while leaving classification and assignment to an operator.",
+    "original": "1951-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2539013A/en",
+    "paragraphs": [
+      "The operator selects a perforated disk that fits its carrier stud one way. A matching station can hold a discharge plate so the moving carrier releases the disk and its attached load.",
+      "The patent supplies a routing principle, not measured savings, adoption or evidence of automatic recognition."
+    ],
+    "audio": {
+      "id": "2df93119-ca93-5a3d-ac19-d06e494c0bf5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2df93119-ca93-5a3d-ac19-d06e494c0bf5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-cartons-flaps-carry-the-result-of-a-mechanical-check-1945-01-23",
+    "lang": "en",
+    "title": "A Carton’s Flaps Carry the Result of a Mechanical Check",
+    "description": "A U.S. patent issued January 23, 1945, names Clarence J. Malhiot as inventor and the F. B. Redington Company as assignee. It describes loading individual solid articles into cartons on a rotating wheel and inspecting them mechanically.",
+    "original": "1945-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2367684A/en",
+    "paragraphs": [
+      "Contact elements affect the flap treatment: the machine folds and tucks covers on cartons that pass its check while leaving differently folded flaps on cartons that need attention.",
+      "That difference is a visible handoff to an operator, not evidence of a separate reject conveyor, measured detection rates or factory adoption. This is distinct from Malhiot’s later granular-material patent."
+    ],
+    "audio": {
+      "id": "e908dc62-1fd6-5980-9e84-c53c1d673de7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e908dc62-1fd6-5980-9e84-c53c1d673de7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-press-hands-off-the-bale-without-letting-it-spring-back-1985-01-23",
+    "lang": "en",
+    "title": "A Press Hands Off the Bale Without Letting It Spring Back",
+    "description": "The European Patent Office published the granted specification January 23, 1985, naming Siegfried Rewitzer as inventor and Hoechst as proprietor. The European application had already been published in 1981.",
+    "original": "1985-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/EP0029977B1/en",
+    "paragraphs": [
+      "The machine moves a freshly pressed bale out of the main press with the press faces still holding it. A holder maintains compression during the handoff while packaging and straps are applied outside the main press.",
+      "The arrangement explains how the proposed machine separates compression and packaging. It does not establish a factory installation, staffing savings or measured output."
+    ],
+    "audio": {
+      "id": "59b34084-eb60-5032-9232-58350b2c478a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/59b34084-eb60-5032-9232-58350b2c478a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-lid-tuck-that-travels-with-the-container-1973-01-23",
     "lang": "en",
     "title": "A Lid Tuck That Travels With the Container",
