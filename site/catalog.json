@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "a-map-traces-opportunitys-first-decade-of-driving-on-mars-2014-01-23",
+    "lang": "en",
+    "title": "A Map Traces Opportunity’s First Decade of Driving on Mars",
+    "description": "NASA’s January 23, 2014 map traces Opportunity’s first decade of driving from Eagle Crater to the western rim of Endeavour. The caption gives cumulative driving distance as 24.07 miles (38.73 kilometers), not a straight-line distance.",
+    "original": "2014-01-23",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/resource/opportunitys-first-decade-of-driving-on-mars/",
+    "paragraphs": [
+      "The map uses a Mars Reconnaissance Orbiter Context Camera mosaic, with the traverse map made at the New Mexico Museum of Natural History and Science. The caption places Opportunity above Solander Point and treats Cape Tribulation as a possible destination ahead.",
+      "The date marks publication of the map, not a new drive, the landing, or an arrival at Cape Tribulation. The map provides geographic context, not a daily log of operations."
+    ],
+    "audio": {
+      "id": "19ffae77-fd9b-5254-93ef-ab211e3ee9d4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/19ffae77-fd9b-5254-93ef-ab211e3ee9d4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-mold-takeout-arm-turns-its-gripper-as-it-swings-1990-01-23",
