@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "messenger-sees-a-crescent-mercury-before-the-flyby-2008-01-13",
+    "lang": "en",
+    "title": "MESSENGER Sees a Crescent Mercury Before the Flyby",
+    "description": "NASA’s MESSENGER spacecraft acquired a narrow-angle image of crescent Mercury on January 13, 2008, from about 470,000 miles away.",
+    "original": "2008-01-13",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/photojournal/countdown-to-messengers-closest-approach-with-mercury/",
+    "paragraphs": [
+      "The January 14 closest approach and later publication of the image were distinct events. The image records the approach, not a result of the closest pass."
+    ],
+    "audio": {
+      "id": "6cc61725-6d4f-5436-85c3-5070593fe0f2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6cc61725-6d4f-5436-85c3-5070593fe0f2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sidewalk-dispatch",
+    "show_name": "Sidewalk Dispatch",
+    "key": "serve-reports-a-sidewalk-delivery-within-a-defined-area-2022-01-13",
+    "lang": "en",
+    "title": "Serve Reports a Sidewalk Delivery Within a Defined Area",
+    "description": "On January 13, 2022, Serve Robotics announced next-generation delivery robots and reported a recent commercial delivery in designated areas.",
+    "original": "2022-01-13",
+    "published": "2026-12-22",
+    "source": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-becomes-first-autonomous-vehicle-company",
+    "paragraphs": [
+      "Serve described that run as Level 4 autonomy within defined conditions. The announcement did not document unrestricted autonomy, independent safety validation, or the exact date of that delivery."
+    ],
+    "audio": {
+      "id": "de907be0-20e6-58a8-8f80-d484ef9944c9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/de907be0-20e6-58a8-8f80-d484ef9944c9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sidewalk-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "keeping-an-oven-tray-level-around-a-turn-1947-01-14",
