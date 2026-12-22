@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "a-polishing-robot-that-could-change-its-own-disk-1994-01-11",
+    "lang": "en",
+    "title": "A Polishing Robot That Could Change Its Own Disk",
+    "description": "A 1994 patent describes a robot finishing head that can apply a controlled push and replace its abrasive disk.",
+    "original": "1994-01-11",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ed/d7/00/3955aac4afd407/US5277688.pdf",
+    "paragraphs": [
+      "One cylinder applies the push and a second offsets the head’s weight in the vertical arrangement shown. The design separates moving into position from applying pressure.",
+      "The patent documents a proposed mechanism, not a measured gain in finish quality."
+    ],
+    "audio": {
+      "id": "59aeff60-e63d-562d-9d13-c3eecb726ed1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/59aeff60-e63d-562d-9d13-c3eecb726ed1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "a-mars-rover-photographs-the-shield-that-protected-it-2005-01-11",
+    "lang": "en",
+    "title": "A Mars rover photographs the shield that protected it",
+    "description": "A color image released in January 2005 shows the Mars rover Opportunity’s own heat shield on the Martian surface.",
+    "original": "2005-01-11",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/images/pia07224-opportunitys-heat-shield-in-color-sol-335/",
+    "paragraphs": [
+      "The view combines two panoramic camera frames from January 2. The heat shield protected the rover on entry; the picture shows the shield on the ground, not the descent.",
+      "The image lets engineers look back at what remained of equipment that was no longer needed for driving."
+    ],
+    "audio": {
+      "id": "57abf8fe-c82b-53e0-85c2-4e8a39b87f87",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/57abf8fe-c82b-53e0-85c2-4e8a39b87f87.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "students-ran-their-robot-programs-aboard-the-space-station-2018-01-11",
+    "lang": "en",
+    "title": "Students Ran Their Robot Programs Aboard the Space Station",
+    "description": "In January 2018, students on Earth watched their programs run on small robots inside the International Space Station.",
+    "original": "2018-01-11",
+    "published": "2026-12-22",
+    "source": "https://zerorobotics.mit.edu/announcements/43/",
+    "paragraphs": [
+      "The Zero Robotics tournament finals used enclosed-cabin SPHERES robots. A search for life on Saturn’s moon Enceladus was the game’s premise, not a real mission.",
+      "MIT’s tournament organizers and NASA’s station log record the event. It was not an open remote-control service or a satellite deployment."
+    ],
+    "audio": {
+      "id": "a53965c5-f839-5bb2-8952-1c060f214775",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a53965c5-f839-5bb2-8952-1c060f214775.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "a-beam-of-light-told-a-1949-shear-when-to-cut-1949-01-11",
     "lang": "en",
     "title": "A Beam of Light Told a 1949 Shear When to Cut",
