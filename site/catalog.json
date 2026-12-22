@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "a-robot-tool-lifts-food-from-below-rather-than-pinching-it-2005-12-27",
+    "lang": "en",
+    "title": "A Robot Tool Lifts Food From Below Rather Than Pinching It",
+    "description": "A U.S. patent granted December 27, 2005 describes a robot tool for lifting food without squeezing it between jaws.",
+    "original": "2005-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/2c/bf/fb/1e42b6e98920e3/US6978882.pdf",
+    "paragraphs": [
+      "A support reaches beneath an item, with a spaced-strap conveyor allowing lengthwise approach in one embodiment and another arrangement allowing transverse approach.",
+      "The grant describes alternative designs, not measured food-handling performance."
+    ],
+    "audio": {
+      "id": "256d8a41-f700-54c3-97f4-857cd175a133",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/256d8a41-f700-54c3-97f4-857cd175a133.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "asea-patent-keeps-a-welding-robots-seam-sensor-clear-1988-12-27",
+    "lang": "en",
+    "title": "ASEA Patent Keeps a Welding Robot’s Seam Sensor Clear",
+    "description": "An ASEA patent issued December 27, 1988 describes keeping a welding robot’s optical seam detector clear.",
+    "original": "1988-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/2c/3f/35/5c786046118672/US4794223.pdf",
+    "paragraphs": [
+      "The arrangement distinguishes the welding torch and the detector, including a shielding structure and directed air supply.",
+      "This is a patent proposal rather than measured weld quality or adoption."
+    ],
+    "audio": {
+      "id": "f974cbea-63c1-5a42-8433-c55a6dfcc9a4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f974cbea-63c1-5a42-8433-c55a6dfcc9a4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-1977-lathe-patent-divides-the-handoff-between-robot-and-machine-1977-12-27",
+    "lang": "en",
+    "title": "A 1977 Lathe Patent Divides the Handoff Between Robot and Machine",
+    "description": "A patent issued December 27, 1977 describes moving a workpiece from a robot to a lathe fixture.",
+    "original": "1977-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/f1/26/b5/958df8971e0100/US4064774.pdf",
+    "paragraphs": [
+      "The patent divides approach and final locating between the handling mechanism and a jig, with a spring-biased arrangement.",
+      "The grant describes an optional manual handling path too, not a verified production change."
+    ],
+    "audio": {
+      "id": "2443ee35-f154-5c35-8e7a-1cfd1ec58170",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2443ee35-f154-5c35-8e7a-1cfd1ec58170.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-1966-transfer-arm-moves-parts-between-factory-stations-1966-12-27",
+    "lang": "en",
+    "title": "A 1966 Transfer Arm Moves Parts Between Factory Stations",
+    "description": "A patent issued December 27, 1966 describes a transfer arm that carries workpieces between stations.",
+    "original": "1966-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/7d/eb/e2/70e10ec1ce58af/US3294256.pdf",
+    "paragraphs": [
+      "The movable carriage and arm mechanism coordinate transfer, orientation and end-of-travel behavior.",
+      "The patent does not report a commissioned factory or measured throughput."
+    ],
+    "audio": {
+      "id": "39cf5dbc-b4c2-544f-8e55-c89964c74bf8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/39cf5dbc-b4c2-544f-8e55-c89964c74bf8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-fanuc-patent-gives-the-robots-cables-a-detachable-arm-1994-12-27",
+    "lang": "en",
+    "title": "A FANUC Patent Gives the Robot’s Cables a Detachable Arm",
+    "description": "A FANUC patent issued December 27, 1994 describes a detachable housing for cables connected to a robot arm.",
+    "original": "1994-12-27",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/48/6c/14/6c00db0e2b1867/US5375480.pdf",
+    "paragraphs": [
+      "The housing runs alongside the arm and includes connectors, bearings and an access cover for maintenance.",
+      "The grant describes the design, not measured reliability in a factory."
+    ],
+    "audio": {
+      "id": "fbdd3fba-8bcb-5f6a-869f-74e465f1b073",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fbdd3fba-8bcb-5f6a-869f-74e465f1b073.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-roller-that-sends-a-double-sheet-off-the-line-1943-12-21",
