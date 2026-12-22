@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-fingertip-measures-more-than-pressure-1991-01-08",
+    "lang": "en",
+    "title": "A robot fingertip measures more than pressure",
+    "description": "A 1991 patent describes a compliant robot fingertip with four sensing elements for contact forces.",
+    "original": "1991-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4982611A/en",
+    "paragraphs": [
+      "The signals help distinguish normal force, sideways force in two directions, and a twist around the contact axis.",
+      "The patent describes a measuring design rather than field performance."
+    ],
+    "audio": {
+      "id": "8ccc5ce5-b60b-51f5-b487-e9a6256f4a9d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8ccc5ce5-b60b-51f5-b487-e9a6256f4a9d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "the-wafer-robot-that-changed-which-side-it-gripped-2002-01-08",
+    "lang": "en",
+    "title": "The Wafer Robot That Changed Which Side It Gripped",
+    "description": "A 2002 patent assigned to Mosel Vitelic shows a wafer transfer that switches the surface it handles.",
+    "original": "2002-01-08",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US6336787B1/en",
+    "paragraphs": [
+      "The first pickup takes the taped face from above; an aligning station and backside pickup prepare the wafer for peeling.",
+      "The grant describes the handling sequence without reporting production yield or deployment."
+    ],
+    "audio": {
+      "id": "d49fb87e-ca49-53d0-8232-4eee352edffd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d49fb87e-ca49-53d0-8232-4eee352edffd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "a-rover-tether-that-measures-its-own-shape-2018-01-08",
+    "lang": "en",
+    "title": "A rover tether that measures its own shape",
+    "description": "A NASA Technical Reports Server preprint dated January 8, 2018, describes reconstructing a rover tether’s shape using optical measurements.",
+    "original": "2018-01-08",
+    "published": "2026-12-22",
+    "source": "https://ntrs.nasa.gov/citations/20210008118",
+    "paragraphs": [
+      "The team distinguished a 100-meter sensing demonstration from the Axel rover’s 50-meter Earth test in the Mars Yard.",
+      "The study did not report a Martian deployment or demonstrate automatic recovery from a snag."
+    ],
+    "audio": {
+      "id": "a04017d7-7cf3-50df-9ddd-55c6b72d1d58",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a04017d7-7cf3-50df-9ddd-55c6b72d1d58.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-suction-cup-that-stayed-flat-on-a-swinging-arm-1946-01-08",
