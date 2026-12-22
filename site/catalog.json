@@ -1,6 +1,122 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-imitation-learning",
+    "show_name": "Robot Imitation Learning",
+    "key": "a-robot-learns-to-balance-a-pole-by-watching-a-person-1996",
+    "lang": "en",
+    "title": "A Robot Learns to Balance a Pole by Watching a Person",
+    "description": "Stefan Schaal reported an early robot pole-balancing experiment, using a human demonstration to give the controller a starting point. The paper separates what happened in a specific laboratory trial from what would work in harder, less controlled settings.",
+    "original": "1996",
+    "original_display": "NIPS conference proceedings, 1996",
+    "published": "2026-12-22",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/1996/hash/68d13cf26c4b4f4f932e3eff990093ba-Abstract.html",
+    "paragraphs": [
+      "This is Robot Radio. You’re listening to Robot Imitation Learning. In the nineteen ninety-six NIPS conference archive, Stefan Schaal, whose paper lists affiliations with Georgia Tech and ATR Human Information Processing in Kyoto, asks what a robot can learn from watching someone balance a pole. The answer in his experiment was not a movie that the robot could play back with its arm. The useful information was about how the pole moved and how the robot might respond to that movement. After a human demonstration lasting thirty seconds, the paper reports that the physical robot learned the balancing task in a single trial. That is a result from a specific laboratory setup, and the setup is what makes it worth looking at.",
+      "Imagine balancing a broom upright on your palm. If it starts to fall to the right, you can move your hand to get back under it. The same hand movement would be wrong if the broom were already falling to the left. Even when the broom looks almost upright, the direction and speed of its movement matter. You’re not trying to reproduce a memorized path for your hand. You’re responding to what the broom is doing at that moment. Schaal uses a version of that problem to ask what kind of information a demonstration should give a learning system.",
+      "There are several possible answers. One approach is to infer a rule for what action the teacher chose in different situations. Another is to estimate how useful a situation or an action is for keeping the pole upright. A third is to learn a model of the dynamics: if the pole is moving one way and the support moves another way, what is likely to happen next? A rule tells the machine what to do in a situation. A dynamics model helps it reason about the consequences of doing something. The research compares these ideas instead of assuming that watching a teacher automatically tells the robot which movements to copy.",
+      "The physical experiment used an anthropomorphic robot arm. The arm took the place of the moving support in the familiar cart-and-pole problem. Two cameras watched the pole, and colored marks gave the vision system features it could track. A person stood in front of the cameras and balanced the pole. The robot could observe movements. It could not directly read every force the person applied or everything the person was taking into account when deciding how to move. If a person begins a correction based on something the cameras don’t measure, copying the visible movement may not capture the rule behind it.",
+      "The cameras introduced another problem. The paper reports a visual processing delay of about a hundred and twenty milliseconds. What the robot received was a view of the pole a short time before it had to make its next move. And even a command to the robot arm did not always produce exactly the motion requested. Schaal describes using the observed movement, rather than assuming every command was executed exactly. In the model-based approach, the system used its estimate of the pole’s dynamics both to calculate a control policy and to help predict the state in spite of the delay. The demonstration was a starting point for that estimate, not a replacement for checking the pole while it moved.",
+      "The paper distinguishes that physical result from its simulation comparisons. In the more restricted linear control setting, several techniques benefited from a demonstration. But the laboratory arm brought in delays, imperfect execution and a teacher whose internal decisions were not directly observable. In that setup the model provided useful information that was harder to recover by trying to fit the teacher’s visible behavior directly. Without a demonstration, the paper says it took about ten to twenty trials before the robot could reliably balance for longer than a minute. With the thirty-second demonstration, it reports learning in one trial across tests with different poles and people in the lab.",
+      "That does not make one human demonstration a general solution for teaching robots. Schaal was studying a particular task with a pole the cameras could track, not showing that a robot could watch someone assemble a product and infer every hidden step. The result is more precise than that. A demonstration can give a machine clues about how the world responds, even when the machine cannot simply copy the person who supplied those clues. The original paper is Stefan Schaal’s Learning from Demonstration, in the nineteen ninety-six conference proceedings linked with this episode. This has been Robot Imitation Learning on Robot Radio."
+    ],
+    "audio": {
+      "id": "ea283030-9ff7-5bbf-bbbb-2519d1202017",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ea283030-9ff7-5bbf-bbbb-2519d1202017.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-imitation-learning/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-imitation-learning/en/a-robot-learns-to-balance-a-pole-by-watching-a-person-1996/cover.jpg",
+    "original_precision": "year"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "a-van-learned-to-follow-a-road-from-pictures-that-never-existed-1989",
+    "lang": "en",
+    "title": "A Van Learned to Follow a Road From Pictures That Never Existed",
+    "description": "Dean Pomerleau trained Carnegie Mellon’s early ALVINN road-following model on computer-generated pictures. A cautious campus test complemented its simulated steering evaluation; it was not a test of general driving.",
+    "original": "1989",
+    "original_display": "NIPS 1988 conference; Carnegie Mellon lists the publication in December 1989",
+    "published": "2026-12-22",
+    "source": "https://proceedings.nips.cc/paper_files/paper/1988/hash/812b4ba287f5ee0bc9d43bbf5bbe87fb-Abstract.html",
+    "paragraphs": [
+      "This is Robot Radio. You're listening to Robot Training Data. At the nineteen eighty-eight Neural Information Processing Systems conference, Carnegie Mellon researcher Dean Pomerleau presented a system called ALVINN. The university's bibliography dates the resulting publication to nineteen eighty-nine. ALVINN was designed to steer a research van along a road. But before the experiment with the van, the system learned from a set of road pictures that had never been taken by a camera. The pictures were generated by a computer. What the researchers put into those pictures made a difference, and so did what they left out.",
+      "Start with the job itself. If you're on a quiet curved road, it may seem obvious where to turn. A road-following program can't start with that intuition. It needs some way to relate what its sensors see to a direction to steer. ALVINN was a small neural network that took in a camera image and readings represented as an image from a laser range finder. It produced a suggested driving direction. That is a narrower job than driving through a city. The paper wasn't testing how to negotiate a busy intersection, understand a traffic signal, or make a safe decision near a person in the road.",
+      "Why make pictures rather than collect them? Pomerleau pointed out the practical burden of capturing examples under many conditions. Even changing how a camera was pointed could mean collecting another set. With simulated pictures, the team could generate examples of roads appearing in different positions and orientations, under different lighting and with added noise. In the paper's example, the network trained on twelve hundred generated scenes. A corresponding range image could be simulated too. The idea wasn't that a computer picture looked convincing to a person. It was that, at the coarse resolution the system used, an artificial input could retain some of the visual structure the sensors needed.",
+      "The paper describes another subtle choice. The network could carry forward a simple clue about whether the road appeared brighter or darker than its surroundings in the previous image. That can be useful on a wooded path where the contrast doesn't change abruptly from one moment to the next. But if a training exercise makes that hint too dependable, a learner might just repeat it and ignore what it actually sees. The researchers describe varying the hint early in training, rather than letting the system take that shortcut from the start. It is a modest example of a bigger training-data question: when an extra bit of information is usually right, how do you discover whether a system can do the job when that clue is wrong?",
+      "There were two kinds of tests, and they tell different stories. On simulated road images that had not been used for training, the paper reports that the suggested turn was within two of the system's steering units of the expected answer about ninety percent of the time. That number does not describe miles driven safely on a real road. On the Carnegie Mellon research van, the author reports a separate outdoor test: about four hundred meters along a wooded campus path at about half a meter per second, in sunny fall conditions. A different Carnegie Mellon method had achieved similar accuracy on the same course at a higher speed under similar conditions. These were early, narrow experiments, not a contest that settled which approach worked better everywhere.",
+      "The researchers also looked inside the network to see whether changing the training examples changed what it learned to look for. The paper describes a difference between networks trained on roads of a fixed width and networks trained with examples that varied in width. That finding is useful even if you care more about a warehouse or a kitchen than a road. If every training aisle has the same width, or every object sits in front of the same background, the system can become very good at using that regularity. Change the scene and you may find out that the regularity, not the skill you intended to teach, was doing much of the work.",
+      "The lesson from this early project is not that simulation is a substitute for going outside. The outdoor trial is precisely what makes it an interesting account of simulation. The team made examples that were easier to vary than real trips, measured the steering task separately in a simulated test, then showed limited performance in a physical setting. In the proceedings paper, you can see all three parts, including the conditions of that last test. When you hear that a robot learned from synthetic data, those are good things to look for: what changed in the generated examples, what was held out, and what actually happened when the machine encountered the physical world.",
+      "You've been listening to Robot Training Data on Robot Radio."
+    ],
+    "audio": {
+      "id": "291a2d56-4563-5a71-bfeb-3bf72e2006e4",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/291a2d56-4563-5a71-bfeb-3bf72e2006e4.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-training-data/en/a-van-learned-to-follow-a-road-from-pictures-that-never-existed-1989/cover.jpg",
+    "original_precision": "year"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-reinforcement-learning",
+    "show_name": "Robot Reinforcement Learning",
+    "key": "figure-opens-a-lab-to-test-reinforcement-learning-across-400-robots-2026-12-22",
+    "lang": "en",
+    "title": "Figure Opens a Lab to Test Reinforcement Learning Across 400 Robots",
+    "description": "Figure says it has opened a facility where 400 robots try dishwashing tasks and upload experience every five minutes. The announcement describes a setup for experiments, not measured improvements or a deployment in customers’ homes.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026",
+    "published": "2026-12-22",
+    "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to Robot Reinforcement Learning. Imagine a room full of kitchen sinks. At each one, a robot is trying some version of the same job: wash the dishes, then load the dishwasher. If every robot simply got through its own set of dishes, it would be an unusual factory scene. Figure says it built this room for something different. The company wants robots to share what happens when they try the task, and it wants to compare how different ways of learning change what they do next.",
+      "Figure introduced the facility today in a company announcement. It calls the project The Loop and says four hundred of its robots work at home-style stations there. Figure says the robots upload their experience every five minutes, including both attempts that worked and ones that didn't. The company describes using the collected data to fine-tune models and then distributing updated policies back to the robots. That five-minute interval is the reported cadence for uploading experience. It is not a claim that a new model passes a test or ships back to all four hundred machines every five minutes.",
+      "A policy, in this context, is the rule the robot uses to choose what to do given what it observes. To picture why that matters, consider a plate that starts out leaning against the side of a sink. Reaching in exactly the same way every time might work if the plate always begins at one angle. If it leans more steeply, the same movement might nudge it rather than lift it. What happened after the robot tried is useful information. A record of the plate slipping is not equivalent to a record of a completed task. But both can tell researchers something about the connection between the action and the outcome. The leaning plate is an illustration; Figure's announcement doesn't give a breakdown of particular mistakes like that.",
+      "The reason to have so many machines in one place is not only that they can collect more examples. It also gives the research team a way to set up comparisons. Figure says it can split the fleet into groups, try different learning approaches in parallel, and vary how specific behavior is rewarded. Think of two groups using otherwise comparable stations. If their training differs in one well-chosen way, the team can ask whether that change affects performance more than natural variation from one set of attempts to another. That's the idea behind the setup, not a comparison result the announcement itself provides. It doesn't say how large an improvement the team has measured, or establish how it defined and scored a complete dishwashing run.",
+      "There is a tradeoff in keeping the conditions similar. It helps you understand what changed between trials. It also tells you less about what happens in a place you haven't tested. The appliance door in a different kitchen might open differently. Lighting might be dimmer. Somebody might have stacked a bowl on a plate the system expects to handle separately. The announcement presents a lab organized around one example job. It does not establish that the policies already generalize to those other environments, or that the robots are operating in customers' homes.",
+      "There's a second distinction worth keeping in view. Sharing a record of the last five minutes isn't the same as sharing a reliable answer. The system still has to decide what information from those attempts is useful, whether an apparent improvement is real, and whether it holds up when the next group of robots tries it. Those are questions the facility is meant to help researchers investigate. In the announcement, scale is the reason these questions are interesting, not evidence that they've already been answered.",
+      "The useful thing to watch next is a comparison that identifies what changed, how the team measured it, and whether an improvement stuck on later attempts or at different stations. That would tell us more than the number of robots in the room. Figure's primary announcement describes how the facility is set up to do the research. It shouldn't be read as a report of a completed household rollout.",
+      "You've been listening to Robot Reinforcement Learning on Robot Radio."
+    ],
+    "audio": {
+      "id": "abba69be-f140-504c-8961-9def88b363a0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/abba69be-f140-504c-8961-9def88b363a0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-reinforcement-learning/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-reinforcement-learning/en/figure-opens-a-lab-to-test-reinforcement-learning-across-400-robots-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Robôs abaixo da superfície",
+    "key": "da-simulacao-a-agua-os-barcos-em-teste-na-usp-de-sao-carlos-2026-09-24",
+    "lang": "pt-br",
+    "title": "Da simulação à água: os barcos em teste na USP de São Carlos",
+    "description": "No ICMC da USP, em São Carlos, pesquisadores estão montando pequenas embarcações e testando sistemas em simulação. Levar os robôs à água ainda era um passo futuro na reportagem de setembro.",
+    "original": "2026-09-24",
+    "original_display": "24 de setembro de 2026",
+    "published": "2026-12-22",
+    "source": "https://www.icmc.usp.br/noticias/7701-pesquisas-sobre-robos-aquaticos-unem-treinamento-de-algoritmos-inteligencia-artificial-e-impressao-3d-no-icmc",
+    "paragraphs": [
+      "Vinte e quatro de setembro de dois mil e vinte e seis. Esta é a Robot Radio. Você está ouvindo Robôs abaixo da superfície. Em São Carlos, uma equipe da Universidade de São Paulo está montando pequenas embarcações para estudar como robôs podem observar rios, lagos e represas. Algumas das perguntas estão debaixo da água. Outras começam com o que aparece boiando. A reportagem publicada hoje pelo Instituto de Ciências Matemáticas e de Computação mostra que os estudantes já estão experimentando a construção do barco. Os testes dos sistemas ainda acontecem em simulação, e levar a embarcação à água aparece como um próximo passo.",
+      "A linha de pesquisa é coordenada pelo professor Matheus Machado dos Santos, no Laboratório de Robótica Móvel. Ele explica que os equipamentos usados em robótica aquática podem ser caros e difíceis de obter. Por isso, uma parte do trabalho é investigar o que o grupo consegue construir com uma impressora tridimensional comum e materiais acessíveis. Os estudantes partiram de um modelo descrito por pesquisadores da Nova Zelândia. A reportagem mostra módulos impressos que, encaixados, formam um barco de cerca de meio metro. Ter as peças montadas é uma etapa concreta. Não significa que o conjunto já tenha demonstrado resistência ou navegação confiável em campo.",
+      "Antes da impressão, a equipe também buscou formas de desenhar o casco. Artur Pereira Scachetti participa de uma comparação entre modelos criados com inteligência artificial generativa, desenhos de projetos abertos e peças modeladas manualmente. O professor diz que a equipe considerou características do casco, sua flutuabilidade e a posição do centro de massa. Pense em colocar uma bateria ou um instrumento em um barco pequeno. O mesmo peso, em outro ponto, pode mudar a maneira como o barco fica na água. É um exemplo de por que o formato sozinho não resolve a escolha. A reportagem não publica uma classificação dos modelos nem diz que um casco gerado por inteligência artificial venceu a comparação.",
+      "Outra parte do projeto olha para o fundo. O mestrando Tales Coutinho Moreira desenvolve um sistema de controle para que várias embarcações possam cooperar no mapeamento. Um sonar pode ajudar a estimar a profundidade em pontos diferentes. A posição do barco ajuda a associar uma leitura ao lugar onde ela foi feita. Se duas embarcações fossem usadas na mesma área, uma pergunta seria como dividir o percurso sem deixar trechos de fora. É uma maneira de entender a proposta, não um resultado anunciado. O grupo já usa um sonar de baixo custo e ainda pretendia obter um equipamento de imagens acústicas mais preciso. A reportagem não traz um mapa de fundo produzido por uma frota no campo.",
+      "Leonardo Zaniboni Silva, também da pós-graduação, investiga outro problema: identificar resíduos sólidos na superfície. A proposta usa uma câmera no barco e algoritmos para detectar objetos, estimar a distância e determinar a localização. A ideia é terminar o percurso com um mapa do que foi encontrado. Ver algo numa imagem e saber onde voltar para encontrá-lo são duas tarefas diferentes. Imagine uma garrafa que muda de posição com o movimento da água. Mesmo que a câmera registre a garrafa, a utilidade do mapa vai depender das condições e de como a posição foi estimada. O instituto descreve o que o sistema pretende fazer, não informa uma taxa de acerto e não diz que o barco recolhe o lixo.",
+      "O projeto também prevê testar navegação por pontos definidos com apoio de geolocalização, sensores e controle. A equipe estuda comunicação por rádio entre robôs para que possam trabalhar juntos. Em simulação, os pesquisadores conseguem repetir um percurso e alterar uma condição para ver o que acontece. Na água, o comportamento do casco, o movimento causado por ondas e a visibilidade da câmera podem mudar a pergunta. Isso não torna a simulação inútil. Mostra por que construir o barco, testar os algoritmos e verificar o sistema no ambiente real são etapas distintas.",
+      "O próximo sinal de avanço, portanto, não é apenas ver outro casco sair da impressora. É ter um relato de quais testes foram feitos na água e do que os instrumentos conseguiram registrar. Até a data desta reportagem, o que se pode afirmar é que há trabalhos de simulação e testes de construção, com experimentos na água ainda nos planos. A fonte é a reportagem do Instituto de Ciências Matemáticas e de Computação da USP, publicada em vinte e quatro de setembro. Você ouviu Robôs abaixo da superfície, na Robot Radio."
+    ],
+    "audio": {
+      "id": "a79f9120-5e51-57db-870f-497251cca0cd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a79f9120-5e51-57db-870f-497251cca0cd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/pt-br/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/below-the-surface/pt-br/da-simulacao-a-agua-os-barcos-em-teste-na-usp-de-sao-carlos-2026-09-24/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "the-same-robot-design-across-564-scenes-2024-03-19",
