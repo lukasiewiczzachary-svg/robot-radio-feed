@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-wafer-robot-gains-height-by-nesting-its-lift-2002-01-29",
+    "lang": "en",
+    "title": "A Wafer Robot Gains Height by Nesting Its Lift",
+    "description": "A Samsung Electronics patent application describes a three-stage telescoping lift for a wafer transfer arm. It addresses vertical reach, not measured yield or factory throughput.",
+    "original": "2002-01-29",
+    "original_display": "January 29, 2002 (South Korean application publication, not grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/KR20020007527A/ko",
+    "paragraphs": [
+      "January twenty-ninth, two thousand two. This is Robot Radio. You’re listening to The Robot Cell. Today in Robotics History, a published South Korean patent application from Samsung Electronics describes a robot that moves semiconductor wafers from a cassette. It gives the arm more vertical reach by making its lift nest into itself. The patent application publication is number K R two, zero, zero, two, zero, zero, zero, seven, five, two, seven, A. This is the date the application was published. The grant came later. The document describes a proposed machine, not the date it went into operation at a Samsung plant.",
+      "A cassette holds several wafers. Think of flat discs resting in separate horizontal slots up the height of a box. To remove one, a thin end piece, which the document calls a finger, has to line up with the chosen slot. It has to reach in along the slot rather than push the wafer sideways. It also has to be able to orient toward a working position outside the cassette. The application describes horizontal arms for straight motion and a separate rotating arm. Those motions do not replace the one needed to reach higher or lower slots. For that there is a vertical lift under the rotating arm.",
+      "The designers identify a space problem with the kind of arrangement they illustrate as prior art. A lift with a single cylinder must have enough room not only for the range the arm needs to cover, but also to house the parts that produce that range. At the point where the robot is supposed to fit other equipment, just making the lift taller is not an attractive choice. The proposed lift uses nested frames. One frame moves relative to the base. The next frame moves relative to the first, and a third moves relative to the second. Each of those movements can add to the overall change in height of the arm at the top.",
+      "The example in the application starts with a motor on the base that turns a ball screw. On the first stage, the screw turns and moves a nut that is attached to the first frame. For the second stage, the example uses a pulley and a loop to send some of that rotation to a different nut. Here the relationship is reversed: turning the second nut makes its screw move linearly, and that screw is connected to the next frame. Both stages use a screw and nut, but in one stage the nut is the part that goes up, and in the other it is the screw. The motion comes from relative movement between the two parts, not from which part has a particular name.",
+      "The top stage in the example uses a different mechanism. A roller is carried on a column attached to the middle frame. A belt goes over that roller, with one end connected to the earlier frame and the other to the top frame. As the middle frame rises, the roller rises with it. The application describes how the belt then draws the top frame upward as well. Guide members help constrain the stages to the intended vertical movement. This is a specific example in the application, not a claim that every telescoping wafer robot uses a belt or that all versions must use three stages.",
+      "The stack of frames moves the height of the upper mechanism. It is still the horizontal and rotating parts, together with the finger, that position and pick up the wafer at the cassette. Keeping those jobs separate helps to explain what this design does and what it does not do. It is an attempt to get a longer stroke from a lift that can take up less room when retracted. It does not tell us the alignment error, cycle time, particle count, or wafer breakage for a machine installed on a production line. It also does not show which factories, if any, used this exact arrangement. What survives in the original record is a solution to a packaging problem: when the robot needs to reach more slots, give it more travel without treating the full height of that travel as empty space the machine must occupy all the time. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "e08146d4-a9cb-5f91-a515-46cbca190540",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e08146d4-a9cb-5f91-a515-46cbca190540.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-wafer-robot-gains-height-by-nesting-its-lift-2002-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-can-conveyor-turns-spare-pallets-into-a-buffer-1974-01-29",
+    "lang": "en",
+    "title": "A Can Conveyor Turns Spare Pallets Into a Buffer",
+    "description": "Kenneth Carlson’s patent describes letting patterned groups of cans pass through, stacking them on pallets, or unloading them again to buffer a filling line. The operator selects whether to store a group or send it through.",
+    "original": "1974-01-29",
+    "original_display": "January 29, 1974 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3788497A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen seventy-four. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, a patent describes a can conveyor that can keep moving empty cans through a production line, store them when the next machine stops, or bring them back when the first machine has nothing to send. Kenneth Carlson’s United States patent is number three, seven, eight, eight, four, nine, seven. The two machines are a can maker and a filler. Between them, the dividing line between a conveyor and a storage machine is a sliding sheet over a pallet lift.",
+      "The problem starts when the two ends of a production line can run independently. The machine making empty cans might be ready to keep going when the filling machine stops. Then the empty containers have nowhere to go. Or the filling machine might be ready while the supply of new cans stops. If the two machines are connected only by a conveyor, the line has little choice about where the next group of cans comes from. Carlson’s arrangement puts a place to stack and unstack cans between the supply and delivery belts. The invention uses a single work area for both jobs rather than taking cans to a separate machine for each job.",
+      "Look at the group of cans the sweep bar moves. The cans are not all left in whatever position they arrived in. Features on the supply side of the bar help start a staggered pattern, with neighboring rows fitting together like the cells of a honeycomb. A separate row of fingers can lower into cans at the back of one group to help keep that pattern together during the move. Think of the fingers as keeping the trailing row with the others. The patent doesn’t describe a robot gripping and lifting every can by itself. The machine’s unit of work is a pallet-sized layer.",
+      "When both ends want to run, the drawing shows the sweep bar moving a formed layer onto the flat sheet that bridges the lift opening. The bar comes back raised, above the cans already on that sheet. Then the following group moves in and the bar pushes the earlier group onto the conveyor that goes to the filling machine. The sheet is a temporary platform during this operation. The layer can cross the gap without first being stored on a pallet. In the described operation, the operator chooses whether the layer goes through or onto a pallet. The bar needs a different height on the way back because otherwise it would run into the same cans it just put in place.",
+      "The same sheet takes on another job when a layer needs to be stored. The lift brings a pallet or the top of a stack underneath it. The sheet slides out to the side, leaving the layer on the pallet or on the group already there. The lift then moves down by one layer height. The sheet can return before another group is sent across. That vertical adjustment leaves room for the next layer without changing the height of the incoming can conveyor. In the opposite mode, when a stack is the supply, the lift brings the upper layer into position and the bar sweeps it onto the outgoing belt, one layer at a time.",
+      "A separate conveyor in the patent is for the pallets themselves. When the lift lowers a full pallet to that conveyor, the stack can move out of the way until there is a reason to draw from storage. Those are two different flows through the same equipment. The high route delivers loose cans to the filler. The lower route moves the stacks that wait for later.",
+      "This design doesn’t make the can maker or the filler inherently faster. It gives them some independence by keeping work in a third place. How long a filler could run from that supply would depend on how many cans were stored and how quickly it used them. The grant doesn’t document a particular plant’s downtime or savings. What it does show is how a machine can vary the path of the work without making a separate decision for every object on the line. Change the position of the sheet and the lift, and the same space stands in as a bridge, a place to build a stack, or a place to take one apart. That is what makes this early buffering design worth looking at today. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "6e2a070c-5dd1-5d6b-9290-dcc097d9e3f0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6e2a070c-5dd1-5d6b-9290-dcc097d9e3f0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-can-conveyor-turns-spare-pallets-into-a-buffer-1974-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-manipulation-lab",
+    "show_name": "The Manipulation Lab",
+    "key": "a-robot-wrist-brings-three-axes-to-one-point-1985-01-29",
+    "lang": "en",
+    "title": "A Robot Wrist Brings Three Axes to One Point",
+    "description": "William J. Langer’s patent describes a hydraulic wrist with three axes meeting at one point, sealed passages at rotating interfaces and flexible actuator mounts. Neighboring axes are perpendicular; the first and third can align.",
+    "original": "1985-01-29",
+    "original_display": "January 29, 1985 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4496279A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen eighty-five. This is Robot Radio. You’re listening to The Manipulation Lab. Today in Robotics History, a patent for an industrial robot wrist describes three axes that meet at a point. William J. Langer is the inventor named on United States patent four, four, nine, six, two, seven, nine, assigned to M T S Systems Corporation. His proposal is not just a way to turn the tool. It is a way to turn the tool about several axes without putting all the mechanisms that power those movements as far out on the arm as they could be.",
+      "A robot arm needs to put its working end near the desired location. The wrist gives it a way to choose the working end’s orientation once it gets there. Imagine the difference between bringing a brush to the middle of a panel and deciding the angle at which the brush meets the panel. One is a location problem. The other is an orientation problem. In this patent, the three wrist movements rotate about axes that share a common point. Neighboring axes remain perpendicular as the wrist moves, but the first and third can line up. The drawing puts that point where the wrist axes meet, not necessarily at the tip of whatever tool is attached. Turn a long tool around that point and its tip can still trace an arc.",
+      "The first wrist axis runs along a continuously rotatable shaft inside the forearm. It rolls the rest of the wrist. A hydraulic rotary actuator at the base end of the forearm turns the shaft that runs out to the wrist mounting. The next actuator rotates a shaft across that direction, carrying another mounting block with it. A further actuator rotates the tool mount on the third axis. What matters is that the orientations build on one another. Move an earlier axis and the later mechanism moves along with it. Putting one of the actuators closer to the base end of the forearm also means that particular drive does not have to sit next to the tool.",
+      "There is an awkward plumbing problem in that arrangement. The wrist rotates, but hydraulic fluid still has to reach the actuators and return. The patent describes grooves around rotating interfaces and passages through the shaft. The grooves let fluid routes continue across parts that turn relative to one another. Separate passages serve pressure, return and drain. Look at the drawings and you can follow that path from the forearm toward the wrist. It is part of what allows the forearm shaft to keep turning without asking ordinary supply lines at the stationary interface to wind around with it.",
+      "The document pays attention to how the force travels through the hardware, too. It describes bearings that support the rotating shafts and a flexible plate between an actuator housing and its support. The plate is meant to resist the tendency of the actuator body to twist when it applies torque, while yielding to other small movements. Langer explains why a rigid attachment can be a problem. If bearings inside and outside an actuator are not perfectly aligned, a rigid mounting can turn that small mismatch into bending and wear. The proposed plate addresses that path while the bearings support the shaft. That is the design rationale in the patent, not a life test.",
+      "The drawings use position sensing and feedback as part of an illustrated hydraulic control arrangement. They do not tell us how precisely a production system made a particular movement, how long the seals lasted, or how many arms using this design were built. Nor does an issued patent certify a wrist for a factory task. What the record does show is that a part we call a wrist has several overlapping jobs. In addition to turning the tool, it needs space for bearings, a route for fluid while parts rotate, a way to take up forces and a way to tell the controller where it stopped. The shared point for the three axes is the visible idea. Making the rest of the mechanism work around that point is the less visible work. This is Robot Radio. You’ve been listening to The Manipulation Lab."
+    ],
+    "audio": {
+      "id": "74371bfd-207e-55c2-86fa-75fd7e0ebe1c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74371bfd-207e-55c2-86fa-75fd7e0ebe1c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-manipulation-lab/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-manipulation-lab/en/a-robot-wrist-brings-three-axes-to-one-point-1985-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "innoscience-and-uniontec-put-gan-power-electronics-inside-a-robot-joint-2026-12-21",
+    "lang": "en",
+    "title": "Innoscience and Uniontec Put GaN Power Electronics Inside a Robot Joint",
+    "description": "Innoscience describes gallium nitride power electronics inside Uniontec’s Dexa Cyclo actuator. Conversion losses, power-stage footprint and total module size are distinct supplier comparisons, not whole-robot performance.",
+    "original": "2026-12-21",
+    "original_display": "December 21, 2026 (original issuer date; December 22 syndication)",
+    "published": "2026-12-22",
+    "source": "https://www.innoscience.com/news/press-releases/19600",
+    "paragraphs": [
+      "December twenty-first, twenty twenty-six. This is Robot Radio. You’re listening to Humanoid Dispatch. Innoscience says it worked with Uniontec Intelligent on the power electronics for a family of robot joints called Dexa Cyclo. The announcement on Innoscience’s website is dated December twenty-first. An issuer release distributed through the wire the following day describes the same work. It is a joint-module story, not an announcement of a humanoid going to work. The two companies are talking about what they can fit together inside a component that a robot builder could use for a joint.",
+      "An electric robot joint does more than connect two pieces of metal. It needs a motor, something to transmit the motion, electronics to send controlled current to the motor, and a way of finding out what the motor and the output are doing. Put the whole assembly in a shoulder or a knee and its size starts to matter. A case has to accommodate the electrical and mechanical parts while leaving some way for waste heat to get out. A smaller circuit may leave more room for the other parts. It does not automatically make the whole joint proportionally smaller.",
+      "Here, the change Innoscience describes is in the switching devices for the motor’s power electronics. It is using gallium nitride, often shortened to GaN, instead of conventional silicon devices as the reference in the announcement. A switching device turns portions of the electrical flow on and off so the drive can control the motor. The companies describe a bridge for a three-phase motor, with the switching devices and their control circuits designed together. The announcement says the faster switching and lower losses help make the drive more compact. That is their explanation of the component design, not evidence that a robot built with it can do any particular job.",
+      "Innoscience reports three different comparisons. It says power conversion losses were reduced by half. It says the main power stage was seventy-five percent smaller. And it says the overall joint module was fifteen to twenty percent smaller. These figures refer to different things. The power stage is only part of the module, so shrinking it by three quarters does not make the entire assembly shrink by that amount. Halving the losses in power conversion does not halve the total energy a robot consumes, either. The release does not provide a complete independent comparison across loads, motion profiles or temperatures, and it does not show a measured gain in the running time of a deployed humanoid.",
+      "The mechanical side of the module is a cycloidal transmission. A transmission lets the motor and the joint output move differently, trading speed for torque. Uniontec’s module description also includes two magnetic encoders, one associated with the motor and the other with the output. That gives a controller two places to measure position rather than assuming the output is following the motor perfectly. The issuer says the module combines those parts with a force sensor, a brake and a wired industrial communications interface. None of those features alone establishes how a completed robot will behave around people, whether it can safely hold a particular load, or what happens in every fault.",
+      "What would help evaluate the design? Start by asking which silicon drive the vendor used as a baseline, whether the power stage and the whole module were measured at matched ratings and conditions, and how the joint behaves as heat builds during repetitive work. For the controls, a builder would want to know what measurements are available and which ones the controller actually uses. Those are questions the component announcement makes possible. They are not questions the release answers conclusively.",
+      "The reason to pay attention is not the market forecast in the announcement. It is that a change to a power circuit can affect what else fits in the joint, and how an engineering team has to balance the parts. The evidence on the record today is narrower: the companies describe an integrated module design and report component-level comparisons. There is no verified customer installation, performance across a whole machine or independent certification in the release. This is Robot Radio. You’ve been listening to Humanoid Dispatch."
+    ],
+    "audio": {
+      "id": "967bb741-e60e-5a46-b067-78c6b6480e58",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/967bb741-e60e-5a46-b067-78c6b6480e58.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/humanoid-dispatch/en/innoscience-and-uniontec-put-gan-power-electronics-inside-a-robot-joint-2026-12-21/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-training-data",
     "show_name": "Robot Training Data",
     "key": "what-a-cooking-video-could-teach-a-robot-in-2015-2015-01-29",
