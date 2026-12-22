@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-bakery-conveyor-brings-the-empty-pans-back-1956-01-24",
+    "lang": "en",
+    "title": "A Bakery Conveyor Brings the Empty Pans Back",
+    "description": "A U.S. patent issued January 24, 1956, credits Hiram E. Temple with a conveyor arrangement that moved pans through a bakery and returned them empty.",
+    "original": "1956-01-24",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2732057A/en",
+    "paragraphs": [
+      "The drawings show alternating stops and a staggered pan arrangement. They include a return and cleaning loop, and optional bread proofers upstream of the ovens.",
+      "The document describes an engineering design, not production rates or adoption at a particular bakery."
+    ],
+    "audio": {
+      "id": "bc81beca-709b-52cd-b92e-eea796769857",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bc81beca-709b-52cd-b92e-eea796769857.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "vecna-puts-the-work-queue-ahead-of-the-robot-fleet-2019-01-24",
+    "lang": "en",
+    "title": "Vecna Puts the Work Queue Ahead of the Robot Fleet",
+    "description": "Vecna Robotics announced Pivot.al on January 24, 2019, describing software meant to assign work across warehouse robots, people, and equipment.",
+    "original": "2019-01-24",
+    "published": "2026-12-22",
+    "source": "https://www.globenewswire.com/news-release/2019/01/24/1704754/0/en/Vecna-Robotics-Launches-First-Ever-Multi-Agent-AI-Orchestration-Engine.html",
+    "paragraphs": [
+      "The issuer described task allocation based on the current operation, including accessibility, location, and resource capability, and discussed integration with existing systems.",
+      "The dated release states the design goal; it does not independently establish first-in-market status or measured installation results."
+    ],
+    "audio": {
+      "id": "ed090bfa-a299-53a9-b8c0-fdf44c21d404",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ed090bfa-a299-53a9-b8c0-fdf44c21d404.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-factory-line-gives-incoming-work-somewhere-to-wait-1978-01-24",

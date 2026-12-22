@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "title": "Vecna Puts the Work Queue Ahead of the Robot Fleet",
+    "description": "Vecna Robotics announced Pivot.al on January 24, 2019, describing software meant to assign work across warehouse robots, people, and equipment.",
+    "date": "2026-12-22T18:47:17Z",
+    "original": "2019-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ed090bfa-a299-53a9-b8c0-fdf44c21d404.mp3",
+    "feed": "/robot-radio-feed/shows/fleet-control/feed.xml",
+    "duration": 300,
+    "guid": "ed090bfa-a299-53a9-b8c0-fdf44c21d404"
+  },
+  {
+    "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Bakery Conveyor Brings the Empty Pans Back",
+    "description": "A U.S. patent issued January 24, 1956, credits Hiram E. Temple with a conveyor arrangement that moved pans through a bakery and returned them empty.",
+    "date": "2026-12-22T18:47:17Z",
+    "original": "1956-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/bc81beca-709b-52cd-b92e-eea796769857.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 264,
+    "guid": "bc81beca-709b-52cd-b92e-eea796769857"
+  },
+  {
+    "lang": "en",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "title": "A Factory Line Gives Incoming Work Somewhere to Wait",
