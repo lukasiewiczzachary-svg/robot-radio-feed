@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-board-feeder-that-waits-for-two-clear-signals-1955-01-18",
+    "lang": "en",
+    "title": "The Board Feeder That Waits for Two Clear Signals",
+    "description": "A patent issued January 18, 1955 describes feeding individual boards from a stack.",
+    "original": "1955-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ca/6a/2b/529dba4f5bb67f/US2699862.pdf",
+    "paragraphs": [
+      "The design uses signals indicating that the last board has cleared and the next board is in place before another stroke begins.",
+      "The grant explains the feeder control proposal, not recorded throughput or deployment."
+    ],
+    "audio": {
+      "id": "edf46316-4f31-5262-8637-c325acb4ca2a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/edf46316-4f31-5262-8637-c325acb4ca2a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-tube-that-keeps-moving-with-the-produce-then-waits-for-the-bag-1966-01-18",
+    "lang": "en",
+    "title": "The Tube That Keeps Moving With the Produce, Then Waits for the Bag",
+    "description": "A U.S. patent issued January 18, 1966 describes bringing produce from a continuously moving conveyor to a bagging machine.",
+    "original": "1966-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/7e/dc/45/38772ca2314591/US3229803.pdf",
+    "paragraphs": [
+      "Transfer tubes match the motion of the conveyor during pickup and stop for delivery into the package.",
+      "The patent describes synchronization rather than measured production output."
+    ],
+    "audio": {
+      "id": "ea9cde46-4ee2-5423-9c43-3b22faa0c91e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ea9cde46-4ee2-5423-9c43-3b22faa0c91e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-warehouse-crane-reaches-into-racks-on-either-side-1977-01-18",
+    "lang": "en",
+    "title": "A Warehouse Crane Reaches Into Racks on Either Side",
+    "description": "A U.S. divisional patent issued January 18, 1977 describes a warehouse stacker crane.",
+    "original": "1977-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/cd/45/e4/fdb03bc7254d49/US4003296.pdf",
+    "paragraphs": [
+      "A tray can extend in either direction along a rack aisle; the patent separates load-bearing members and drive functions.",
+      "This grant is not the first family publication or a measured operational result."
+    ],
+    "audio": {
+      "id": "dd5c0169-ea4c-5443-ab45-ee011993c350",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dd5c0169-ea4c-5443-ab45-ee011993c350.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "how-a-curved-guide-makes-a-gripper-jaw-move-straight-1983-01-18",
+    "lang": "en",
+    "title": "How a Curved Guide Makes a Gripper Jaw Move Straight",
+    "description": "A patent issued January 18, 1983 describes a gripper that keeps the jaws traveling in straight paths.",
+    "original": "1983-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/67/7d/ee/32b3c7403ac10b/US4368913.pdf",
+    "paragraphs": [
+      "A guide compensates for the curve that would otherwise result from the crank arrangement, with a separate opposed drive for opening and closing.",
+      "The grant explains a design, not a proven grip force or factory deployment."
+    ],
+    "audio": {
+      "id": "3afa4920-c5da-51c7-a416-5d638aeafd8d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3afa4920-c5da-51c7-a416-5d638aeafd8d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "kamms-assembly-machine-lets-the-work-station-set-the-final-position-1976-12-21",
