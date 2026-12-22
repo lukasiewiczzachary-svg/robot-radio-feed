@@ -1,6 +1,115 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "what-a-cooking-video-could-teach-a-robot-in-2015-2015-01-29",
+    "lang": "en",
+    "title": "What a Cooking Video Could Teach a Robot in 2015",
+    "description": "Researchers converted annotated cooking videos into candidate robot commands. They compared the commands with a reference on 12 short clips, not completed cooking tasks.",
+    "original": "2015-01-29",
+    "original_display": "January 29, 2015 (scheduled AAAI presentation; not proceedings publication)",
+    "published": "2026-12-22",
+    "source": "https://ojs.aaai.org/index.php/AAAI/article/view/9671",
+    "paragraphs": [
+      "January twenty-ninth, twenty fifteen. This is Robot Radio. You’re listening to Robot Training Data. Today in Robotics History, a research team reported what it could recover from people’s cooking videos: not a recipe the robot could follow reliably from beginning to end, but pieces of a plan for handling objects. Yezhou Yang, Yi Li, Cornelia Fermüller and Yiannis Aloimonos were scheduled to present the work at the Association for the Advancement of Artificial Intelligence conference in Austin, Texas, that day. The University of Maryland announced the talk earlier that month. We are marking the presentation date, not treating the earlier announcement or the proceedings record as the same event.",
+      "Here is the training problem. A cooking video might show one hand keeping a bowl still while the other pours. Those hands are doing different jobs. The outline of the bowl, the type of grip and the fact that something is being poured are clues, but they don’t yet tell a robot which thing to hold and what movement should come next. In the paper, the team asked whether a system could take a video recorded for people, in a kitchen it didn’t control, and produce a short ordered description of the manipulations. It wasn’t a request for footage recorded from a robot’s own cameras or a sequence of joint positions captured from an operator.",
+      "The team worked from a publicly available collection called YouCook. The paper describes eighty-eight cooking videos filmed from a third-person viewpoint; forty-nine came with frame-by-frame object annotations. The researchers also added labels to patches of training images containing hands, with six types of grasp represented. This is a useful distinction if you’ve heard the project described simply as robots learning from the web. The videos were not a finished instruction manual. Human-made labels helped the system learn what the hands and objects looked like. Those labels were part of the training data, even if they weren’t supplied afresh at every test.",
+      "Different components supplied different clues. One visual model proposed likely objects. A second classified ways of grasping. The team did not ask a vision system to recognize every verb directly from the movement. The paper explains that a language model helped infer the likely action from the objects involved, drawing on pairs of nouns and candidate verbs in a separate text collection. Think of that as a prior expectation, not a second camera. A knife and an ingredient might make cutting plausible, but seeing those objects doesn’t prove that cutting is what the person actually did.",
+      "The researchers then combined those uncertain guesses with rules for putting an action together. They borrowed a useful idea from sentence parsing. Naming a hand, an object and an action separately tells you less than showing how they fit together. The system formed a tree whose branches represented those relationships. Reading the selected tree back in another order yielded individual commands, in the authors’ representation, for a robot to use. That last step is different from demonstrating a robot reliably moves a real utensil through the action. A command can be well formed and still be wrong about the thing in front of it.",
+      "What did the experiment actually measure? The paper set aside twelve clips, each containing one typical kitchen action. It reports that sixty-eight percent of the generated commands matched their reference commands. A wrong object, a wrong grasp or a wrong action was enough to mark a command wrong. Sixty-eight percent is not a cooking success rate, and the twelve clips are not twelve complete meals. The results make the idea more concrete while making clear where it still failed.",
+      "A lesson for people collecting robot training data is that footage, labels and usable actions are separate layers. Lots of footage can show you more kitchens, hands and tools. It doesn’t automatically tell a robot what job each hand was doing or which guesses the evaluation should count as correct. This study made one early attempt to bridge that gap, and the published error rate shows why the bridge mattered. This is Robot Radio. You’ve been listening to Robot Training Data."
+    ],
+    "audio": {
+      "id": "c6d7757f-9feb-566c-9e6d-7772701f4c6e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c6d7757f-9feb-566c-9e6d-7772701f4c6e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-training-data/en/what-a-cooking-video-could-teach-a-robot-in-2015-2015-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "fleet-control",
+    "show_name": "Fleet Control",
+    "key": "tiny-robots-have-to-share-a-telescopes-focal-plane-2021-01-29",
+    "lang": "en",
+    "title": "Tiny Robots Have to Share a Telescope’s Focal Plane",
+    "description": "EPFL researchers reviewed how optical-fiber positioners can share a crowded telescope focal plane. Assigning targets and coordinating motion are distinct problems, and their review does not guarantee safe operation.",
+    "original": "2021-01-29",
+    "original_display": "January 29, 2021 (publication date recorded by EPFL)",
+    "published": "2026-12-22",
+    "source": "https://infoscience.epfl.ch/entities/publication/b4fa7e7a-97e6-4b1a-99d9-5864a0f6ac7b",
+    "paragraphs": [
+      "January twenty-ninth, twenty twenty-one. This is Robot Radio. You’re listening to Fleet Control. Today in Robotics History, researchers at the Swiss Federal Institute of Technology in Lausanne looked at a fleet of robots that never leaves the telescope. Each one moves the tip of an optical fiber. Together the robots can help astronomers collect light from many objects during a single exposure. The hard part is not just moving lots of little mechanisms at once. Neighbors can reach into some of the same space, so a movement that makes sense for one robot can stop another one from finishing. Matin Macktoobian, Denis Gillet and Jean-Paul Kneib described that problem in a review for the Institute of Electrical and Electronics Engineers. Their university records January twenty-ninth as the publication date.",
+      "A telescope brings the light from a patch of sky into focus near a surface called the focal plane. In the arrangement the authors describe, the position of a fiber on that surface determines which point in the observed field supplies the light it collects. The other end of the fiber carries that light to a spectrograph, where astronomers can study how much light arrives at different wavelengths. One robot does not take a picture of the sky. Its job is to place one fiber. Many correctly placed fibers keep many different light paths open at once. Change the part of the sky under observation, and those fiber tips need to move to new positions.",
+      "The little positioners described in the review each have two rotational joints. You can picture a small shoulder and elbow turning in a plane, with the fiber at the outer tip. The whole arm is built around the job of moving that tip, rather than grabbing a tool. The positions that one arm can reach form a patch of the focal plane. Put another arm close to it and parts of their patches overlap. Overlap can be useful, because a given point may be reachable by more than one robot. It also means that two individually reasonable routes might ask two arms to pass through the same space.",
+      "The authors separate the problem into three parts. First, assign the targets to the positioners. Which fibers should go where? That choice can make the following motion easier or harder. Second, coordinate how the robots move. If one positioner is unaware of what its neighbor is trying to reach, there can be a situation where neither can finish its move, even without a collision. Third, look ahead. Given a proposed set of assignments, could the observatory predict when too many robots will fail to reach their targets before it commits time to the move? A shortcut at that stage could narrow the candidate plans that need more expensive simulation.",
+      "Here is a way to understand why this is not just a collision problem. Imagine two neighbors both stop because neither can continue on its own planned path. They may have protected the instrument by stopping. But if they stay there, neither of their fibers collects light from its assigned target in the coming exposure. The fleet has more than one job: avoid hitting a neighbor, put as many fibers as possible where they belong, and leave enough observing time to make the exposure useful. A solution that optimizes only one of those can leave the telescope short of what it was built to do.",
+      "The paper is a survey and discussion of methods, not an announcement that one controller had solved this for every observatory. It compares different instruments and considers problems that might come up as projects contemplate even larger numbers of positioners. A future instrument listed in the review is not a verified deployment, and a proposed prediction method is not a guarantee that an individual move is safe. But the basic question is already concrete. Who gets each target, and can all those assignments fit together in the real instrument? What makes the telescope an interesting fleet is that the robots have no need to drive anywhere. The shared resource is room to move a few small arms across the same surface. This is Robot Radio. You’ve been listening to Fleet Control."
+    ],
+    "audio": {
+      "id": "5ad074ad-eb74-5b8f-9a7c-89091381e0cc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5ad074ad-eb74-5b8f-9a7c-89091381e0cc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/fleet-control/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/fleet-control/en/tiny-robots-have-to-share-a-telescopes-focal-plane-2021-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "an-egg-conveyor-lifts-eggs-clear-before-turning-them-1963-01-29",
+    "lang": "en",
+    "title": "An Egg Conveyor Lifts Eggs Clear Before Turning Them",
+    "description": "Peter Frederick Gibbs’s patent describes lifting eggs off rotating rollers before a rail turns eggs that face the wrong way. It does not report plant speed or breakage.",
+    "original": "1963-01-29",
+    "original_display": "January 29, 1963 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3075629A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen sixty-three. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, a British machinery designer wanted a conveyor to deliver eggs the same way around without stopping its rollers. Peter Frederick Gibbs, the inventor named on United States patent three, zero, seven, five, six, two, nine, assigned the design to Brecknell, Dolman and Rogers, a company in Bristol, England. The purpose was not to tell a fresh egg from a stale one or check its weight. It was to turn the eggs that arrived pointed the wrong way, then hand the batch over with all the smaller ends pointing in one direction.",
+      "To see how the idea works, imagine laying one egg in the gap between two parallel rollers. The rollers hold it from below. When they turn in the same direction, the egg starts rotating about its own long axis. The patent describes an effect that can be useful on a handling line: the egg tends to travel sideways, along the length of the rollers, toward the direction its smaller end already points. An egg that starts out pointing the other way travels toward the opposite ends of the same rollers. The two starting orientations physically separate, without having to identify each egg from a picture.",
+      "Gibbs’s design uses a chain conveyor to carry the rollers along the line. That means there are two different motions to keep straight. The roller assemblies travel with the chain, and then, over a particular stretch, the individual rollers also turn on their own spindles. The patent drawings put a fixed rack alongside small sprockets attached to the rollers. As the assemblies move past the rack, the sprockets turn. Collars and flanges on the rollers limit how far the eggs can drift sideways. The orientation has been turned into a difference in location, which the next piece of the machine can act on.",
+      "The fixed turnover rail extends only partway across the rollers. An egg that has drifted toward the rail encounters it; an egg at the other end does not. But there is a snag. An egg pressed against a turning roller is still spinning around its long axis, and that is not the same movement as turning it end for end. The design adds small cradles between adjoining rollers. As a cradle enters the turnover section, a stationary ramp tips its supports upward, lifting the egg off the spinning surface. The conveyor still moves the egg forward, now on the cradle, and the rollers themselves never have to stop.",
+      "As the cradle travels through the section, the egg on the side with the rail is turned end for end by contact with it. The egg that started on the other side avoids the rail. The patent calls for the cradles to drop back down after the turn, with a resetting rail to make sure they retract. The eggs then rest on the rollers again. Now that the smaller ends are meant to face the same way, the drift that initially separated the two groups can bring them back into one line for delivery. A bridge plate helps transfer the eggs to the next conveyor, which the patent says could feed a weight grader. That is an example use, not a claim that this orienter measures the eggs.",
+      "What stands out is how the design changes the support under the egg instead of asking the whole machine to pause. First, take advantage of friction and the shape of the egg to make its orientation matter. Then remove the influence of the spinning rollers just long enough for the rail to do a different kind of work. Finally, lower the egg to restore the original rolling action. The patent tells us how Gibbs proposed doing that; it doesn’t tell us how many eggs per minute a plant achieved or whether fragile shells were less likely to break in practice. The design is an early example of making an object’s shape do part of the sorting work before anything attempts to turn it. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "cad3e517-41f3-536a-805a-faf9b58a0874",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/cad3e517-41f3-536a-805a-faf9b58a0874.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/an-egg-conveyor-lifts-eggs-clear-before-turning-them-1963-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-modular-robot-arm-puts-its-drive-inside-its-joints-1991-01-29",
+    "lang": "en",
+    "title": "A Modular Robot Arm Puts Its Drive Inside Its Joints",
+    "description": "Maurice Gabillet’s patent integrates the working wall of a rotary actuator with a manipulation arm’s hollow link. It describes proposed mechanisms rather than a factory installation or certified safety result.",
+    "original": "1991-01-29",
+    "original_display": "January 29, 1991 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4988259A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen ninety-one. This is Robot Radio. You’re listening to The Robot Cell. Today in Robotics History, a patent describes a robot arm built out of a series of moving modules. The inventor, Maurice Gabillet, wanted the arm to produce useful force without making every link so heavy that the arm spent much of that force supporting itself. His United States patent is number four, nine, eight, eight, two, five, nine. Rather than make the links into housings for entirely separate drive assemblies, he proposed that part of each hollow link could form the working wall of the joint’s drive.",
+      "Start with two hollow cylinders next to each other. They are the bodies of two neighboring links. In the illustrated embodiment, a ring and two sets of pivots join the bodies in a universal joint. Inside each cylinder is a shaft along its center. The end of each shaft carries a plate, and the two plates meet on angled faces. Now picture keeping one of the cylinders fixed and turning a shaft. Because of those angled faces and the way the bodies are allowed to rock, the neighboring cylinder can tilt. It is not just spinning around the long axis it started with.",
+      "The patent describes how turning both shafts in a coordinated way controls how far the moving cylinder tilts and in which direction. The orientation is therefore a result of the two shafts and the geometry between them. The angle of the faces and the limits of the surrounding universal joint affect the range. The drawings use a particular face angle as an example, not as a requirement for every arm built this way. Once the intended orientation is reached, the illustrated arm uses disk brakes to hold the shafts relative to their bodies. Setting a joint and holding it there are treated as two different jobs.",
+      "How does the arm turn those shafts? One example uses a rotary jack. Think of fluid pressure working on a movable partition inside a round chamber. A distributor directs the fluid, and the pressure difference moves the partition and turns the shaft. What is distinctive here is partly the packaging: the inside surface of the link body can form the outer wall of the jack, and the outside of the shaft can form the inner wall. A relatively small motor can control the distributor without supplying the full torque at the arm. In the hydraulic example the pressurized fluid, not that little control motor, supplies the force for the movement.",
+      "Gabillet also discusses routing fluid through hollow shaft portions. Other configurations in the drawings show why he calls the idea modular. A sequence of links of increasing lengths can be arranged to wind in a spiral, for example, and another figure groups some elements on a common base to make a gripping hand. Those are drawings of proposed arrangements. They are not separate records of a factory installation, a tested end effector or an arm carrying a stated payload. The patent offers a way to assemble and configure parts, not the evidence needed to decide where such a machine could operate reliably.",
+      "The holding brake is a good example of that distinction. The inventor says the preferred brake can hold position when power or fluid pressure falls. That is an intended behavior described in the document, not a measured stopping result or a modern safety certification. The design can still be interesting without any of those claims. Part of the same mass problem appears whenever a moving machine must carry its own actuators, and simply adding a stronger drive can make the rest of the machine heavier. Gabillet's answer was to ask which surfaces and parts could do two jobs. The link houses the drive, and it can also form part of the drive’s chamber. The shaft transmits motion, and its outer wall can help define that chamber. Put those ideas together and you have a particular solution to the old problem of where to put the machinery that makes a robot move. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "3ae8c2d4-9982-5c91-a70d-ba551d0ee84c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3ae8c2d4-9982-5c91-a70d-ba551d0ee84c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-modular-robot-arm-puts-its-drive-inside-its-joints-1991-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "curiosity-checks-the-push-before-it-drills-a-martian-rock-2013-01-28",
