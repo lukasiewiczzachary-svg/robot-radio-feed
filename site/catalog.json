@@ -1,6 +1,149 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "galileo-brings-a-wheeled-robot-into-construction-inspections-in-marbella-2026-12-22",
+    "lang": "en",
+    "title": "Galileo Brings a Wheeled Robot Into Construction Inspections in Marbella",
+    "description": "Galileo Robotics says it has begun using a wheel-legged robot to gather interior records at construction projects in Marbella. Its release does not establish independent accuracy or approval of construction milestones.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (Marbella dateline)",
+    "published": "2026-12-22",
+    "source": "https://www.prnewswire.com/news-releases/galileo-c1w-robot-dog-brings-reliable-verification-inside-europes-luxury-building-sites-302973239.html",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to The Automated Jobsite. Think of a camera fixed to a pole at the edge of a construction site. It can show when a roof goes on. It can't tell you what changed behind a wall or farther down a corridor. Galileo Robotics says it has begun using a mobile robot on building projects in Marbella, Spain, to gather some of the records that a fixed camera cannot. The company's announcement is about collecting evidence of work, not a robot performing the work or deciding that somebody should be paid.",
+      "The machine is a wheeled robot with legs, called the Galileo C One W. The supplier says it is working with a Spanish construction-inspection software partner. The company says the machine carries imaging and laser-scanning equipment and sends the records back to the partner's platform. The announcement refers to projects such as villas, apartment buildings, hotels, and resorts. It does not name the partner or individual projects, give a fleet size, or say how many inspection visits the robots have made. That means we can describe the use the supplier reports, but not how much of Marbella's construction work it represents.",
+      "A photograph records what is visible from a particular position. A laser scan gives a different kind of record: a collection of points laid out in space. The two can be useful together. For example, a photograph could show the surface of a wall, while a map could help you find that wall later. If an inspector expects to compare the same room on a later visit, knowing where the first observation was made helps. This is an example of why a mobile record might be useful. It isn't a claim that Galileo's system has achieved any particular measuring accuracy on these projects.",
+      "The biggest practical question might be whether the observations are comparable. A construction site isn't a finished office. Work changes the shape of the route. Materials are stored in different places, floors can be unfinished, and a temporary barrier may block access from one day to the next. The company describes movement between rooms and floors. It does not provide a test protocol, coverage figure, or account of how often people had to intervene. A report that shows a clear image of one room could be valuable without showing every room. A useful inspection process would tell the reader which places were covered and which were not. That is a requirement to look for, not a feature verified by the announcement.",
+      "There's also a difference between collecting a record and interpreting it. A scan might show that something is in place, while the contract calls for a material, an installation standard, or a completed inspection the scan alone cannot establish. If the information feeds a decision about releasing a payment, the person responsible still has to understand what the record proves. The announcement says the project is intended to help investors assess progress. It does not show that the robot has been authorized to certify work or replace the judgement of an inspector. Nor does it give an independently measured result for accuracy, safety, or reduced visits.",
+      "What I'd watch next is not the robot's ability to take a dramatic trip through a half-built hotel. It is whether someone outside the vendor can point to an inspection where the mobile data helped them make a better judgement. Was the visit repeatable? Did a comparison show the same change in the same part of a building? Were important omissions clear? Those details would help tell a useful change in the inspection process from a novel way to gather images.",
+      "Our source is Galileo Robotics' announcement distributed by PR Newswire and dated December twenty-second in Marbella. It describes an early use of mobile sensing inside construction projects. It leaves open how well the method performs next to existing inspections.",
+      "You've been listening to The Automated Jobsite on Robot Radio."
+    ],
+    "audio": {
+      "id": "43dbba93-f334-5f74-8308-0e06d308b1d8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/43dbba93-f334-5f74-8308-0e06d308b1d8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-automated-jobsite/en/galileo-brings-a-wheeled-robot-into-construction-inspections-in-marbella-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "techforce-demonstrates-linen-transport-at-a-hotel-technology-competition-2026-12-22",
+    "lang": "en",
+    "title": "TechForce Demonstrates Linen Transport at a Hotel Technology Competition",
+    "description": "Nightfood Holdings says a robot carried a linen bin during a hospitality technology event in Las Vegas. The award recognizes a demonstration, not measured performance in a hotel.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (competition held December 2)",
+    "published": "2026-12-22",
+    "source": "https://www.globenewswire.com/news-release/2026/12/22/3425941/0/en/nightfood-s-techforce-robotics-wins-first-place-at-nevada-hospitality-technology-competition-showcasing-subscription-based-automation.html",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to The Human Shift. When someone says a hotel is trying robots, you may picture a machine greeting guests in the lobby. The work that interests me here is farther from the front desk. Someone has to move linens. The job repeats even when the building is full, the elevators are busy, or the staff is trying to get rooms ready at the same time. TechForce Robotics says it showed one robot transporting a linen bin at a hospitality technology competition this month. That is a small, specific job. It gives us a better starting point than the general idea of a hotel run by robots.",
+      "Nightfood Holdings announced the result today. It says the robot demonstration took place on December second in Las Vegas, during the Nevada Hotel and Lodging Association's technology conference. The company says it won first place at the association's competition. According to the same release, a machine called Tim E carried a linen bin in front of judges. There were other machines on display, including a separate beverage machine. The release doesn't give the distance of the linen run, a comparison with a staff member's work, or a log of the conditions where it succeeded or failed. The award tells you how a competition ended, not how a hotel shift changed.",
+      "For a worker, moving a bin is just one part of the job. Someone recognizes when the bin is ready, knows where it has to go, and deals with what happens if the destination is blocked. There might be a door that only staff can open, a cart left in the way, or a spill that needs somebody's attention. At the other end, someone still needs to know that the linen arrived. These are examples from the kind of workflow such a system would enter; they aren't problems the company says it tested in Las Vegas. They matter because when moving the load gets easier, taking care of the exceptions can become the bigger part of the work.",
+      "There's a similar distinction between an automation purchase and the changes it can produce. The company pitches the robot as part of a managed subscription. It describes support, training and maintenance as part of that offering. That is a description of a business model, not evidence of what any specific hotel paid or saved. If a machine needs an adjustment during a busy shift, knowing who can make the adjustment matters more than whether the brochure says the machine is easy to use. Is the job handled by a trained member of staff, or is somebody waiting on support? Does the original task get harder for other workers while the machine is occupied? The company release doesn't resolve those questions.",
+      "A practical evaluation would start by observing how this one task works today rather than treating all work in a hotel as interchangeable. When do staff carry linens? What else are they doing on that trip? If an employee normally checks a supply area on the way, having a robot carry a bin does not automatically replace the rest of that trip. A useful comparison could examine how much carrying the staff still does across a shift, whether recovery is manageable, and whether rooms get the supplies they need. Those are examples of evidence to look for, not results of a published evaluation.",
+      "What we have is a company report of a demonstration and an industry award. The next useful evidence would be a dated operational account from a hotel, covering both the trips that worked and the ones that had to be handled by a person. Until then, the interesting point is the choice of task: an unglamorous, recurring part of the hotel that a visitor may never see. It can be worth improving without proving that the entire workflow is ready to automate.",
+      "Our source is the company announcement distributed by GlobeNewswire on December twenty-second. You've been listening to The Human Shift on Robot Radio."
+    ],
+    "audio": {
+      "id": "dc7471ae-881f-5ccf-bb70-00a36d8064a8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc7471ae-881f-5ccf-bb70-00a36d8064a8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-human-shift/en/techforce-demonstrates-linen-transport-at-a-hotel-technology-competition-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "nasa-awards-voyager-a-delivery-contract-for-a-lunar-night-test-2026-12-21",
+    "lang": "en",
+    "title": "NASA Awards Voyager a Delivery Contract for a Lunar Night Test",
+    "description": "NASA awarded Voyager a contract to deliver a technology demonstration for the lunar south polar region by 2029. The award covers delivery work; it is not a report that equipment has survived a lunar night.",
+    "original": "2026-12-21",
+    "original_display": "December 21, 2026",
+    "published": "2026-12-22",
+    "source": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "paragraphs": [
+      "December twenty-first, twenty twenty-six. This is Robot Radio. You're listening to Orbit Workshop. At the Moon's south pole, one of the problems for equipment isn't how to begin its work. It's how to be there, and still be usable, when the light comes back. NASA says it has awarded Voyager Technologies a contract to deliver a payload built by Northrop Grumman to the south polar region. The payload is meant to demonstrate technology that can cope with long periods in shadow. Nothing has landed under this award. It is a decision about who will integrate, test, and deliver a future demonstration.",
+      "NASA calls the payload Lunar Infrastructure Demonstration One. In its announcement, the agency gives a value of about one hundred sixty million dollars including two options. It says delivery is planned by twenty twenty-nine. An award with options is not the same as a claim that every option has been exercised. And a delivery target is not a launch date or proof that the spacecraft will arrive on time. The bounded thing we know today is the scope NASA announced: integration, testing, and delivery of this payload to the Moon.",
+      "For a machine on the surface, an interval in shadow can change what is possible at the same time in two ways. If it relies on sunlight for electrical power, that supply can drop away. Cold can also make the job of keeping electronics and other components within their working conditions more difficult. Surviving may mean spending part of the time doing very little rather than operating continuously. Imagine a remote sensor that pauses its measurements and then comes back when its environment improves. The ability to restart can be valuable even if the machine never took a reading in the coldest part of the interval. This is an example of the engineering problem, not a description of the specific operating design NASA selected. Its release does not identify a method or give a measured result.",
+      "The agency calls this the first of three planned infrastructure technology demonstrations from Northrop Grumman for its Moon Base effort. It says later demonstrations would examine other needs, including electronics, power and eventually the groundwork for shared power on the surface. Shared power is an interesting idea because an instrument and its local power system don't have to be managed as if they are the only pieces of equipment on an entire site. But this first award does not build that system. It delivers a test intended to tell NASA something before it decides how to build later equipment.",
+      "The company name also appears in another section of the same release, and it's easy to miss that NASA is talking about a different mission. It says Voyager's Griffin One flight is targeted for early twenty twenty-seven. That earlier mission is described as carrying multiple loads, including Astrolab's Flip rover. The award announced today concerns Lunar Infrastructure Demonstration One, with a different delivery target. The mention of Griffin One does not mean the lunar-night payload is already aboard it.",
+      "The point of doing this in stages is that a successful delivery and a successful demonstration are not the same performance measure. If the payload reaches the surface, the landing has cleared one question. After that, a useful test would tell the team what conditions the hardware actually experienced and whether it could return to what it was intended to do. Conditions at one site won't necessarily describe conditions at the next. By separating the trip, the environment, and the result, you can understand exactly which uncertainty a test reduces. The announcement is evidence of a planned test, not evidence that those questions have been answered.",
+      "This award is part of NASA's Commercial Lunar Payload Services program. The source is NASA's December twenty-first release on the new Moon Base contracts. What I'll watch next is a stated test objective the project can measure after landing, and a later report that says whether the payload met it. A delivery contract sets that work in motion; it doesn't tell us how the machinery fared in the lunar night.",
+      "You've been listening to Orbit Workshop on Robot Radio."
+    ],
+    "audio": {
+      "id": "8e9847b1-6fb6-5542-874b-a52afb402ce6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e9847b1-6fb6-5542-874b-a52afb402ce6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/orbit-workshop/en/nasa-awards-voyager-a-delivery-contract-for-a-lunar-night-test-2026-12-21/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "autocore-and-lumotive-introduce-surround-sensing-for-heavy-equipment-2026-12-22",
+    "lang": "en",
+    "title": "AutoCore and Lumotive Introduce Surround Sensing for Heavy Equipment",
+    "description": "AutoCore introduced a system for monitoring areas around heavy vehicles using Lumotive-based sensors. Its reported coverage demonstration is not independent validation of protection or a safety certification.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026",
+    "published": "2026-12-22",
+    "source": "https://autocore.ai/en/news-20261222",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to The Safety Case. A big vehicle can block part of its operator's view, including an area someone might need to cross to do their job. AutoCore says it has introduced a system that uses sensors based on Lumotive's programmable optics to detect and track people and objects around vehicles. The company calls it surround personnel protection. The useful question for this show is what the announcement tells us about what the system has detected, and what it doesn't tell us about whether a vehicle or a worker is protected.",
+      "First, the announcement. AutoCore says it runs its perception software on an edge computing device, without requiring a dedicated graphics processor. The software interprets point clouds, which are collections of measured locations in space. The sensors, based on Lumotive's technology, direct light under software control. In broad terms, the companies say this lets them adapt where their system looks depending on the type of equipment. They describe examples including large construction vehicles, port machinery and delivery vehicles. Those are proposed or supported use cases in a supplier announcement, not a list of sites where people are already relying on the system.",
+      "AutoCore says it demonstrated coverage all the way around large vehicles with up to six sensors connected to one computing platform. That is a claim about a company demonstration and its coverage. It is not a measurement of how often the system sees every person, nor whether it sees them soon enough in every condition. Imagine standing at the edge of what a sensor can see and then stepping behind part of a load. The point is not that AutoCore's system missed that person in an experiment. The announcement doesn't report that. The example illustrates why the direction a sensor can look and the circumstances in which it actually sees an object are two different questions.",
+      "There is another jump between seeing something and getting a safe outcome. A system could draw a box around a person on a screen. A separate process still has to decide what should happen next, and whether that can happen soon enough. It might involve an operator or another system on the vehicle. The release does not give a complete account of those dependencies for the different settings it mentions. It does not report independent validation, safety certification, or the results of a collision-reduction study. Available for customer integration is not the same as ready to rely on in a specific place with a specific kind of vehicle.",
+      "The claim about running without a separate graphics processor is interesting for a different reason. Fewer pieces of dedicated computing hardware could make an installation easier to package. But the amount of hardware it needs is not an answer to how the system behaves when it is busy, when something goes wrong, or when part of the view is obscured. An announcement can be specific about its computing architecture and still leave those outcomes unmeasured. It is worth keeping both facts in view, rather than treating a new way to build a sensor system as proof that the whole application has improved.",
+      "This is also a different announcement from the programmable depth-sensing evaluation kit that Lumotive and onsemi announced a day earlier. The evaluation kit is for exploring sensing performance. Today's AutoCore release describes a system combining sensing and perception software for larger vehicles. That distinction matters because results for one product shouldn't be borrowed to fill in the gaps for another. AutoCore says the new system will be shown at the Consumer Electronics Show. A demonstration offers a chance to learn how engineers have set up a particular example, but it is not a substitute for a report that says what was tested and what happened outside that example.",
+      "The next evidence I'd look for would be a dated account of repeatable tests on an actual vehicle, with the limits and missed detections made as clear as the successes. Our primary source is AutoCore's December twenty-second announcement. It supports that the companies introduced a system and describes what they say they demonstrated. It does not show that the system is a certified safety function or that it has reduced collisions in service.",
+      "You've been listening to The Safety Case on Robot Radio."
+    ],
+    "audio": {
+      "id": "7214d945-ad26-5db3-91d7-8309b826f023",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7214d945-ad26-5db3-91d7-8309b826f023.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-safety-case/en/autocore-and-lumotive-introduce-surround-sensing-for-heavy-equipment-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "hospital-rounds",
+    "show_name": "Hospital Rounds",
+    "key": "what-counts-as-success-for-a-surgical-robot-2026-12-16",
+    "lang": "en",
+    "title": "What Counts as Success for a Surgical Robot?",
+    "description": "Fangxun Zhong and colleagues reviewed 592 reports to examine what experimental endoscopic robot results show and what outcomes remain uncertain in supervised clinical work. The paper is not a new clinical trial.",
+    "original": "2026-12-16",
+    "original_display": "December 16, 2026",
+    "published": "2026-12-22",
+    "source": "https://www.elspub.com/doi/10.55092/rl20260031",
+    "paragraphs": [
+      "December sixteenth, twenty twenty-six. This is Robot Radio. You’re listening to Hospital Rounds. A new review in the journal Robot Learning asks what a robot’s successful experiment tells us about its usefulness in endoscopic surgery. Fangxun Zhong and colleagues examined five hundred and ninety-two reports. That is a count of reports, not a count of patients, operations, or clinical trials. The reviewers did not run a new trial. They looked across existing research and asked how much of what works in an experiment would still be useful when a surgeon has to supervise it.",
+      "Start with a term that can carry more weight than it should: autonomy. In this literature it might refer to a camera moving within specified limits, or to a system finishing a selected step in a test. The review describes physical experiments that achieved those things and others that carried out selected stages. The conditions matter. What the system could do in one experiment depended on how the study set up the task and what help people provided. The label does not turn a robot’s work on one part of a task into evidence that it can carry out a whole operation without a surgeon.",
+      "The question gets sharper when a report gives a success rate. Consider two hypothetical tests. In one, every attempt counts, including the attempts a person has to interrupt. In the other, the authors calculate the result only after removing attempts they consider outside the test. The same percentage could describe two quite different records. Human assistance adds another distinction. A robot that finishes after someone helps it has still done useful work. But if the report does not record that help, the reader cannot tell how often the robot could finish without it. Zhong and colleagues say they read the reported success rates with those limitations in mind.",
+      "The authors used structured searches covering two thousand through September twenty twenty-six. They grouped the approaches into six families, including methods that use visual feedback, methods based on optimization, and approaches that learn from data. They compared the reports in narrative form and took study design into account. They also describe limits on their own review: a single reviewer selected the reports, the searches did not cover everything, some outcomes were incompletely reported, and the authors chose particular examples to examine closely. Those limitations are a reason not to read the six families as entries on a single scoreboard.",
+      "People from several surgical specialties helped the authors consider what the experiments left unanswered. One concern was what happens when the view or the scene changes. Another was whether a surgeon could understand what the system was doing and stay in control if it did something unexpected. The authors also raise questions about setting up a robot at the bedside and about maintaining the operator’s skills. Those are parts of a working environment that are easy to overlook when the research question is whether the robot can finish a particular step. They are requirements the review points toward, not features it says have been validated across the systems it examined.",
+      "The paper proposes directions for future work, including making supervision easier and anticipating unsafe situations. These are proposals, not outcomes. In a later study, it would be useful to know how many attempts had to be stopped, how often someone helped, and what counted as finishing. It would also matter whether a study tested the device only in a controlled setting or reported outcomes that matter to patients and care teams. Those are different questions, and getting a clearer answer to one does not settle the others.",
+      "The practical takeaway is to look past the word success and ask what the researchers actually counted. A camera that behaves as expected under stated conditions is evidence about that camera task. A selected step carried out with supervision is evidence about that step and that setup. Neither is evidence of an unsupervised operation or proof of better patient outcomes. The value of the review is that it brings those distinctions together and makes the gaps harder to miss. Our source is the review by Fangxun Zhong and colleagues, published in Robot Learning on December sixteenth and linked with this episode. You’ve been listening to Hospital Rounds on Robot Radio."
+    ],
+    "audio": {
+      "id": "25f22cde-e642-5525-b00b-05ecfd768b8f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/25f22cde-e642-5525-b00b-05ecfd768b8f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/hospital-rounds/en/what-counts-as-success-for-a-surgical-robot-2026-12-16/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-imitation-learning",
     "show_name": "Robot Imitation Learning",
     "key": "a-robot-learns-to-balance-a-pole-by-watching-a-person-1996",
