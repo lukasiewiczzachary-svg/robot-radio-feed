@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
+    "key": "a-robots-parts-tray-carries-a-physical-status-record-1998-01-20",
+    "lang": "en",
+    "title": "A Robot’s Parts Tray Carries a Physical Status Record",
+    "description": "Norman D. Best’s design sends a wrist-held pallet through stationary workstations and indexes it to present parts in turn.",
+    "original": "1998-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/09/b0/7f/a4425168398878/US5709303.pdf",
+    "paragraphs": [
+      "Movable pins let the pallet carry brief condition signals for individual nests or the complete tray. The patent gives pass or fail as one example of an assigned meaning.",
+      "A stationary detector can read pin positions, while a fixed contact can set them when the robot moves the tray. The grant makes no claim about actual factory use or performance measurements."
+    ],
+    "audio": {
+      "id": "d7ecac39-7a18-50e5-8931-c5cceb87f8c9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d7ecac39-7a18-50e5-8931-c5cceb87f8c9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
     "key": "a-circuit-board-inserter-takes-the-part-by-its-leads-1981-01-20",
     "lang": "en",
     "title": "A Circuit-Board Inserter Takes the Part by Its Leads",
