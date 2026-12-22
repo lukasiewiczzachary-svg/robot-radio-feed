@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "A Lid Tuck That Travels With the Container",
+    "description": "A U.S. patent issued January 23, 1973, naming George H. Logemann and Gerhardt G. Voelz Jr. as inventors, describes tucking a cover flange under a container rim while the container keeps moving.",
+    "date": "2026-12-22T17:56:13Z",
+    "original": "1973-01-23",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b96b8023-6c8b-5c9f-a074-6711f22f2de8.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 253,
+    "guid": "b96b8023-6c8b-5c9f-a074-6711f22f2de8"
+  },
+  {
+    "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "Spirit Sends Data After an Earlier Acknowledgment",
+    "description": "NASA’s Jet Propulsion Laboratory reported January 23, 2004, that Spirit returned limited data in proper response to a ground command. A prior acknowledgment had carried no data.",
+    "date": "2026-12-22T17:56:13Z",
+    "original": "2004-01-23",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a519b640-f071-5190-986c-13f788437624.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 272,
+    "guid": "a519b640-f071-5190-986c-13f788437624"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "A Map Traces Opportunity’s First Decade of Driving on Mars",

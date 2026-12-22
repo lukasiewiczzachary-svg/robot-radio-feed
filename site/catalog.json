@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-lid-tuck-that-travels-with-the-container-1973-01-23",
+    "lang": "en",
+    "title": "A Lid Tuck That Travels With the Container",
+    "description": "A U.S. patent issued January 23, 1973, naming George H. Logemann and Gerhardt G. Voelz Jr. as inventors, describes tucking a cover flange under a container rim while the container keeps moving.",
+    "original": "1973-01-23",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3712021",
+    "paragraphs": [
+      "A traveling plate follows the container while diagonal corner tools work, then lifts clear and returns. Optional downstream rollers can finish the flange along opposite straight sides.",
+      "The record describes a mechanical closure, not measured sealing, output, or use in a particular factory."
+    ],
+    "audio": {
+      "id": "b96b8023-6c8b-5c9f-a074-6711f22f2de8",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b96b8023-6c8b-5c9f-a074-6711f22f2de8.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirit-sends-data-after-an-earlier-acknowledgment-2004-01-23",
+    "lang": "en",
+    "title": "Spirit Sends Data After an Earlier Acknowledgment",
+    "description": "NASA’s Jet Propulsion Laboratory reported January 23, 2004, that Spirit returned limited data in proper response to a ground command. A prior acknowledgment had carried no data.",
+    "original": "2004-01-23",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/updated-mars-exploration-rover-mission-status/",
+    "paragraphs": [
+      "The command went out at 5:02 a.m. PST via the Deep Space Network complex near Madrid. The data session began at 5:26 a.m. and lasted 20 minutes at 120 bits per second.",
+      "The update did not identify the data contents, confirm a root cause or announce normal science operations. Later contacts were planned."
+    ],
+    "audio": {
+      "id": "a519b640-f071-5190-986c-13f788437624",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a519b640-f071-5190-986c-13f788437624.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "a-map-traces-opportunitys-first-decade-of-driving-on-mars-2014-01-23",
