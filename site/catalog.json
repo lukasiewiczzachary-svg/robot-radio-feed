@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "righthand-introduces-a-new-piece-picking-system-2024-01-24",
+    "lang": "en",
+    "title": "RightHand Introduces a New Piece-Picking System",
+    "description": "RightHand Robotics announced its fourth-generation RightPick system on January 24, 2024, describing software, sensor, and hardware changes for warehouse piece picking.",
+    "original": "2024-01-24",
+    "published": "2026-12-22",
+    "source": "https://www.globenewswire.com/news-release/2024/01/24/2816040/0/en/righthand-robotics-introduces-the-rightpick-4-system-the-next-generation-autonomous-robotic-piece-picking-system-for-warehouse-order-fulfillment.html",
+    "paragraphs": [
+      "The company reported stronger suction-seal quality detection and a wider supported range than its predecessor. Its size and weight figures are supplier comparisons, not independent warehouse trial results.",
+      "For a specific installation, first-attempt picks, item damage, correct placement, and interventions should be measured on the warehouse’s own item mix."
+    ],
+    "audio": {
+      "id": "5353aaf9-446b-536b-b14d-6ef5362db8aa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5353aaf9-446b-536b-b14d-6ef5362db8aa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-suction-gripper-lets-contact-set-the-timing-1967-01-24",
+    "lang": "en",
+    "title": "A Suction Gripper Lets Contact Set the Timing",
+    "description": "A U.S. patent issued January 24, 1967, naming Hans A. Jensen and Augustus H. Eberman describes a vacuum gripper with a contact-triggered pickup and a distinct release movement.",
+    "original": "1967-01-24",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3300063A/en",
+    "paragraphs": [
+      "A projecting actuator touches first and the pad follows. The sequence moves the slide valve into the vacuum position. During release the head moves relative to its carriage, disengaging the actuator so continued motion can restore the venting state.",
+      "The patent describes the mechanism; it does not establish performance on a particular material or in a factory."
+    ],
+    "audio": {
+      "id": "4b92a861-9bda-5ef1-9a81-662e91149cab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b92a861-9bda-5ef1-9a81-662e91149cab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "opportunity-lands-at-meridiani-planum-2004-01-24",

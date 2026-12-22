@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "RightHand Introduces a New Piece-Picking System",
+    "description": "RightHand Robotics announced its fourth-generation RightPick system on January 24, 2024, describing software, sensor, and hardware changes for warehouse piece picking.",
+    "date": "2026-12-22T18:35:20Z",
+    "original": "2024-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5353aaf9-446b-536b-b14d-6ef5362db8aa.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 299,
+    "guid": "5353aaf9-446b-536b-b14d-6ef5362db8aa"
+  },
+  {
+    "lang": "en",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "title": "A Suction Gripper Lets Contact Set the Timing",
+    "description": "A U.S. patent issued January 24, 1967, naming Hans A. Jensen and Augustus H. Eberman describes a vacuum gripper with a contact-triggered pickup and a distinct release movement.",
+    "date": "2026-12-22T18:35:20Z",
+    "original": "1967-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4b92a861-9bda-5ef1-9a81-662e91149cab.mp3",
+    "feed": "/robot-radio-feed/shows/robot-grippers/feed.xml",
+    "duration": 281,
+    "guid": "4b92a861-9bda-5ef1-9a81-662e91149cab"
+  },
+  {
+    "lang": "en",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "title": "Voyager 2 Had Hours for Its Closest Look at Uranus",
