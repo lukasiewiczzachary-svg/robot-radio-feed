@@ -1,6 +1,19 @@
 [
   {
     "lang": "en",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "title": "Fraunhofer’s Rotary Joint Has Two Very Different Power Ratings",
+    "description": "A December 21 article by researchers at Fraunhofer IISB describes how a humanoid-joint demonstrator’s brief power capability differs from its continuous rating.",
+    "date": "2026-12-22T16:24:42Z",
+    "original": "2026-12-21",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc885c92-25f3-58bb-b96b-eed140e6825d.mp3",
+    "feed": "/robot-radio-feed/shows/humanoid-dispatch/feed.xml",
+    "duration": 302,
+    "guid": "dc885c92-25f3-58bb-b96b-eed140e6825d"
+  },
+  {
+    "lang": "en",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "title": "A Wafer Robot Checks Where Its Coordinates Really Lead",

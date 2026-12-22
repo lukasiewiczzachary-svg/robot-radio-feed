@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "fraunhofers-rotary-joint-has-two-very-different-power-ratings-2026-12-21",
+    "lang": "en",
+    "title": "Fraunhofer’s Rotary Joint Has Two Very Different Power Ratings",
+    "description": "A December 21 article by researchers at Fraunhofer IISB describes how a humanoid-joint demonstrator’s brief power capability differs from its continuous rating.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.iisb.fraunhofer.de/en/press_media/press_releases/pressearchiv/archiv_2026/pcim-magazine-robotics.html",
+    "paragraphs": [
+      "The authors report a peak of up to 250 newton-meters versus 30 newton-meters rated, and 3.5 kilowatts for ten seconds versus 0.4 kilowatts continuous. The ten seconds qualifies peak power, not peak torque.",
+      "The component article does not demonstrate a complete humanoid or establish what an installed drive would do on a job. It is not a first unveiling of the demonstrator."
+    ],
+    "audio": {
+      "id": "dc885c92-25f3-58bb-b96b-eed140e6825d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dc885c92-25f3-58bb-b96b-eed140e6825d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-wafer-robot-checks-where-its-coordinates-really-lead-2003-01-21",
