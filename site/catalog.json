@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-gripper-slows-to-take-a-folded-sheet-from-a-stack-1958-01-21",
+    "lang": "en",
+    "title": "A Gripper Slows to Take a Folded Sheet From a Stack",
+    "description": "A January 21, 1958 patent described a transfer mechanism that took folded printed sheets individually from a stack to a conveyor.",
+    "original": "1958-01-21",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2820629A/en",
+    "paragraphs": [
+      "The drum turned steadily while the gripper nearly stopped at pickup. Suction helped present the leading folded sheet; the mechanical grip then took it across to the conveyor.",
+      "In the drawing, a receiving link supported part of the sheet before the grip released. The patent did not document measured throughput or a factory installation."
+    ],
+    "audio": {
+      "id": "ffbd48af-83c4-586a-86d7-5f50c73649e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ffbd48af-83c4-586a-86d7-5f50c73649e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "hospital-rounds",
     "show_name": "Hospital Rounds",
     "key": "two-centers-evaluate-a-robot-for-supervised-thyroid-ultrasound-2026-12-22",
