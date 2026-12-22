@@ -1,6 +1,66 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-fixed-frame-guides-a-moving-gripper-1996-01-16",
+    "lang": "en",
+    "title": "A Fixed Frame Guides a Moving Gripper",
+    "description": "On January 16, 1996, the United States published Mohsen Saadat’s grant for a gripper whose fixed rods guide a traveling carriage.",
+    "original": "1996-01-16",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5484181A/en",
+    "paragraphs": [
+      "The moving carriage drives finger linkages while the rod-and-plate cage gives the tool a frame intended to resist bending and twisting. The document records a design, not an independently measured result or commercial deployment."
+    ],
+    "audio": {
+      "id": "2f00d487-48fa-5dc7-8f0b-c7f73ab8bfe7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2f00d487-48fa-5dc7-8f0b-c7f73ab8bfe7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "the-route-curiosity-had-taken-and-the-route-still-ahead-2014-01-16",
+    "lang": "en",
+    "title": "The Route Curiosity Had Taken, and the Route Still Ahead",
+    "description": "On January 16, 2014, NASA’s Scientific Visualization Studio released a tour of Curiosity’s route through part of Gale Crater.",
+    "original": "2014-01-16",
+    "published": "2026-12-22",
+    "source": "https://svs.gsfc.nasa.gov/11442",
+    "paragraphs": [
+      "The visualization places an earlier science stop at Yellowknife Bay alongside the route the team expected to take past Murray Buttes. Its release date is not the date of a rover drive or an arrival."
+    ],
+    "audio": {
+      "id": "4f6efc23-57fc-5506-b182-f91bb39615e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4f6efc23-57fc-5506-b182-f91bb39615e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-machine-that-moved-parts-one-station-along-1945-01-16",
+    "lang": "en",
+    "title": "The Machine That Moved Parts One Station Along",
+    "description": "On January 16, 1945, the United States granted John T. Kane a patent on an apparatus that moved blanks along a row of machine tools.",
+    "original": "1945-01-16",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2367505A/en",
+    "paragraphs": [
+      "The Western Electric design coordinated the carrier, vises, tool motions and unload position. The patent illustrates the sequence for electrical relay cores; it does not report deployment or a production rate."
+    ],
+    "audio": {
+      "id": "a0b9df20-b1d0-59d0-9d8b-a829ec07ed21",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0b9df20-b1d0-59d0-9d8b-a829ec07ed21.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "messenger-sees-a-crescent-mercury-before-the-flyby-2008-01-13",
