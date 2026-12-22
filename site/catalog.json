@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-candy-feeder-waits-for-a-full-pack-1948-01-20",
+    "lang": "en",
+    "title": "A Candy Feeder Waits for a Full Pack",
+    "description": "Oscar Sandberg’s feeder used a belt and a pusher to move a package-sized group of candy toward a shared wrapper. Seven pieces are shown in the patent’s example.",
+    "original": "1948-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/b8/90/d6/93ef0a4ec4eb36/US2434772.pdf",
+    "paragraphs": [
+      "An operator loaded the conveyor. A stop separated the front of the row, and the pusher moved the waiting group sideways toward the next operation.",
+      "A candy-actuated trip prevented the pusher from sending a partial set when there were not enough pieces. The patent describes the mechanism, not factory adoption or measured throughput."
+    ],
+    "audio": {
+      "id": "152cd037-7ece-5843-9ab9-95fae768d7e0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/152cd037-7ece-5843-9ab9-95fae768d7e0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "curiosity-builds-a-dune-portrait-from-fifty-seven-frames-2016-01-19",
