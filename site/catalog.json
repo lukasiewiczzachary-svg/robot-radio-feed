@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiosity-checks-the-push-before-it-drills-a-martian-rock-2013-01-28",
+    "lang": "en",
+    "title": "Curiosity Checks the Push Before It Drills a Martian Rock",
+    "description": "JPL reported pre-load tests at four positions on John Klein, with Curiosity pressing its drill against rock so that expected and applied loads could be compared. This was not sample collection.",
+    "original": "2013-01-28",
+    "original_display": "January 28, 2013 (NASA/JPL publication; testing and image capture January 27)",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/curiosity-maneuver-prepares-for-drilling/",
+    "paragraphs": [
+      "January twenty-eighth, twenty thirteen. This is Robot Radio. You're listening to Planetary Rovers. Today in Robotics History, NASA's Jet Propulsion Laboratory reported that Curiosity had put its drill against a Martian rock and pressed down with its arm. The test took place a day earlier, on January twenty-seventh. The report and the image were published on January twenty-eighth. The image shows the drill touching a flat area of veined rock known as John Klein in Gale Crater. The important detail is what the drill had not done yet. It was in position for a load test, not shown taking a sample.",
+      "The report says the rover had pressed the drill against four locations. It's easy to see a tool touch a rock and think about the drill bit. For the team, the action was also a test of the robot arm that carries the bit. The engineers wanted to compare the force that resulted from the commanded motion with what they had predicted. Commanding a robot to move to a point describes a motion. When there is a rock in the way, the result includes contact and force. The two aren't the same, even when the tip ends up where the drawing says it should.",
+      "Consider the difference between touching a surface and leaning on it. When a tool moves freely, a small change in its position doesn't push back against the arm. Once the end of the tool meets a rock, additional movement can apply a load. That is why engineers can learn something useful before the bit starts turning. JPL said the next step would be an overnight pre-load test, using lower loads than planned for drilling to see how the temperature swing affected stress on the hardware. The report doesn't give us license to assume that every load matched its prediction. It tells us what the test was intended to check.",
+      "The overnight test addresses something the camera cannot show. In the report, JPL estimated that across the local day-to-night swing, elements of the rover change size by about two point four millimeters. A change that small can still alter the stress on the hardware when the drill is already pressing on a surface. This was a contingency check; the team did not plan to leave the drill in rock overnight during normal drilling.",
+      "The drill was on a collection of tools at the end of the arm. The image wasn't taken through the drill or by a camera inside the hole. It came from the rover's front hazard-avoidance camera, which could see the arm in contact with the rock. The camera view is useful proof of position and setting: the tool was at John Klein, in the Yellowknife Bay area. It is not a graph of the force that the hardware experienced. That distinction is useful in robotics reporting. An image can show where a tool is. The engineering data from a test are what can tell the team how the machine responded.",
+      "The January twenty-eighth report lists other tests still ahead. One would briefly use the drill's hammering action without rotating the bit. Another was intended to make a small ring of powdered rock on the surface using a shallow test hole. The report presents those as planned steps. They were not outcomes produced by the pre-load check. The team was separating questions rather than asking the drill to answer all of them on the first try. It could compare load with prediction first, then check another part of the drill's behavior, then look at what the tool produced. The photograph records the first kind of question, not the end of the sequence.",
+      "That order matters if you are trying to learn from a test that might not go as designed. Pressing a tool against rock without collecting a sample doesn't tell you whether the eventual sample will be usable. But it gives the team evidence about the contact step without mixing in every other part of drilling and handling material. The published record for this day is narrow and concrete: Curiosity touched several locations at John Klein with its drill, and engineers used that exercise to compare physical loading with what they expected. There was still work between touching the rock and collecting something to study. This is Robot Radio. You've been listening to Planetary Rovers."
+    ],
+    "audio": {
+      "id": "c229d8b6-6607-56e5-8515-cbc611706c15",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c229d8b6-6607-56e5-8515-cbc611706c15.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/curiosity-checks-the-push-before-it-drills-a-martian-rock-2013-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "aerial-survey-robotics",
+    "show_name": "Aerial Survey Robotics",
+    "key": "a-typhoon-simulation-shows-why-wind-varies-across-a-drone-route-2026-12-22",
+    "lang": "en",
+    "title": "A Typhoon Simulation Shows Why Wind Varies Across a Drone Route",
+    "description": "Zhang and colleagues simulated how urban winds change the feasibility and energy demands of civilian disaster-survey drone trips. Their research does not report a real typhoon deployment or establish a safe flight window.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (AIP publisher release)",
+    "published": "2026-12-22",
+    "source": "https://publishing.aip.org/publications/latest-content/simulations-identify-how-drones-could-help-during-typhoons/",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You're listening to Aerial Survey Robotics. A new study reported by A I P Publishing asks what a typhoon does to the air a small aircraft actually encounters above a city. Xuelin Zhang and colleagues explored the question in simulations, with possible uses such as surveying damage and delivering supplies. They did not report sending a drone through a real typhoon on a relief mission. The result is about how different a route can look when the weather model includes what buildings do to the wind.",
+      "The study comes from researchers affiliated with Sun Yat-sen University, the China Meteorological Administration, Hong Kong Metropolitan University and the Hong Kong Observatory. The paper is in Physics of Fluids. Its starting point is a distinction between the wind reported for an area and the wind the aircraft might encounter at a particular location. In a city, buildings interrupt the flow of air. One stretch may be sheltered while another has stronger or more turbulent wind. If the wind turns, the locally sheltered and exposed places can change even when the overall wind speed for the city doesn't change as much.",
+      "The researchers paired broader weather data with modeling of the winds around buildings. In that representation they could compare portions of simulated airspace that stayed within the model's acceptable conditions with portions that did not. The publishing account calls the latter no-fly areas in the simulations. That phrase describes the authors' modeling classification. It is not a new legal airspace restriction, and the areas on a map that remain outside one of those zones are not a recommendation to launch a real aircraft. The model is attempting to show how much route feasibility depends on weather and surroundings, not granting clearance.",
+      "A change in wind direction provided one comparison. In one of the reported simulation cases, the fraction of airspace classified as unsuitable at the examined height roughly tripled. That's a result inside a particular modeled case, not a universal multiplier for flying near tall buildings. The practical point is narrower. If a route estimate keeps only a city-wide wind speed, it can miss a change in how the wind meets the buildings. The geometry didn't have to change for the set of places the model considered unsuitable to grow.",
+      "In another case the authors considered energy on a round trip. An aircraft on the outbound leg carried a supply load, then dropped it for the return. Intuitively, taking the weight away might make the return seem easier. In that simulation the return used more energy because the wind conditions had changed. It doesn't follow that a lighter aircraft generally needs more energy, or that an aircraft's battery range can be read off this study. It shows that payload was not the only variable shaping that particular comparison. A modeled outward trip and a modeled return can differ both in what the aircraft is carrying and in the air it has to move through.",
+      "For a damage survey, that distinction matters even before anyone asks how good the camera is. A planned view exists on paper, then the aircraft has to be able to make the observation and get back. If the change in wind is different in neighboring areas, one average for the whole region can't describe every segment equally well. In the publisher's account the researchers emphasize that their method doesn't show aircraft can operate safely in all typhoons. Some conditions can mean a flight should not go ahead at all.",
+      "The useful finding is not that drones unlock every kind of weather. It is that a model of flight during a city typhoon becomes more informative when it treats a route as a series of local conditions that can change, including between departure and return. The research asks better questions about feasibility. It does not replace flight authorities, operator limits, or evidence from real operations. This is Robot Radio. You've been listening to Aerial Survey Robotics."
+    ],
+    "audio": {
+      "id": "4a1e0ce0-bb96-58fb-8f05-4b1a1786a646",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4a1e0ce0-bb96-58fb-8f05-4b1a1786a646.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/aerial-survey-robotics/en/a-typhoon-simulation-shows-why-wind-varies-across-a-drone-route-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-paper-roll-loader-waits-until-both-lanes-are-ready-1957-01-29",
+    "lang": "en",
+    "title": "A Paper Roll Loader Waits Until Both Lanes Are Ready",
+    "description": "Edwin Gage’s patent coordinates loading two lanes of rolled paper for a cutting carrier. Switches and an alternating deflector are part of the proposed sequence, not evidence of a production outcome or safety certification.",
+    "original": "1957-01-29",
+    "original_display": "January 29, 1957 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2779413A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen fifty-seven. This is Robot Radio. You're listening to Pick, Pack and Sort. Today in Robotics History, Edwin Gage's United States patent describes a loader that supplies two rolls of paper to a cutting machine. The patent, assigned to Gilbertville Woven Label Corporation, is number two, seven, seven, nine, four, one, three. The document calls the long paper rolls logs. These are not tree trunks. The job is to take rolls that arrive one after another, put them side by side in a carrier, and keep a following roll from falling into a lane while that carrier is moving.",
+      "The incoming path is above the center of the two lanes. An overhead belt advances each paper roll toward a stop plate. When the front of a roll reaches the plate, it moves the plate enough to operate a switch. That event does two jobs in the design. It identifies an arriving roll at a known forward position, and it provides a trigger for the mechanism that will send the roll to one side. The roll doesn't continue directly forward into the cutter from that upper belt. It has to be placed into a lower channel first.",
+      "To do that, the patent describes a pneumatic actuator that moves a pivoted arrangement of supports and deflectors. One movement sends a roll toward one lower channel. A movement the other way sends another roll into the other channel. The swing alternates in the illustrated design so that two parallel positions can be fed from one incoming line. The channels then hold the two logs spaced apart. The description calls for the carrier to move intermittently in the cutting cycle, rather than continuously taking every roll away as soon as it lands.",
+      "There is a timing problem even if every roll follows its intended path. Suppose a roll is ready at the stop plate, but the channel it would enter still has a piece passing through its receiving area. Letting the next roll go would put two pieces into a space that isn't ready. The design describes limit switches for the respective channels that prevent a new roll from being deflected into either one until the previous roll has cleared the relevant point. The patent also claims a switching arrangement to keep a roll from being dropped while the carrier is advancing. Those are separate conditions: whether a lane has room and whether the carrier is in a state where it should receive anything.",
+      "The feed belt itself is part of the coordination. The description ties the stop-plate switch to the motor drive through a clutch and a brake. The idea is that reaching the loading point can interrupt the supply from above. A belt that arrives at the right spot but cannot stop would leave the lower mechanism unable to manage spacing by itself. Likewise, one lane being clear is not enough to start the normal two-roll cutting sequence. The patent describes controls intended to keep the carrier from operating before the pair is in position. The signals are position and motion conditions, not a measurement of finished cut quality.",
+      "There is also a mechanical way to tell when the lower carrier is ready. In the illustrated version, cams turn with the shaft that drives the indexing mechanism. Raised portions of those cams operate separate switches. Rather than asking a timer to guess when the carrier will stop, the design can use the position of the mechanism that moves it. The carrier itself has repeated supports. Each has two depressions for the paper rolls, and the cutter works between neighboring supports while the carrier is stopped.",
+      "That is the interesting part of an otherwise ordinary transfer. A roll hits a plate, a switch changes state, the machine chooses a route by alternating the deflector, and other switches keep two pieces from competing for the same lane. The patent shows how the designer organized those steps. It does not establish what output a real plant achieved, whether every roll size worked, or whether the system would satisfy any later safety standard. The machinery is meant to wait at several points even while it has work to do. In the design, waiting is the step that keeps the two lanes coordinated. This is Robot Radio. You've been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "029190f5-6a4e-5d2b-9cd4-6db0bde8f9e7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/029190f5-6a4e-5d2b-9cd4-6db0bde8f9e7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-paper-roll-loader-waits-until-both-lanes-are-ready-1957-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "agricultural-robotics",
+    "show_name": "Agricultural Robotics",
+    "key": "a-threshers-reel-changes-how-its-tines-meet-the-crop-1946-01-29",
+    "lang": "en",
+    "title": "A Thresher’s Reel Changes How Its Tines Meet the Crop",
+    "description": "Charles Schooler’s patent describes a reel that changes how tine bars engage cut crop material as it reaches a thresher. It describes timed mechanical feeding, not autonomous crop assessment or measured farm performance.",
+    "original": "1946-01-29",
+    "original_display": "January 29, 1946 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2393823A/en",
+    "paragraphs": [
+      "January twenty-ninth, nineteen forty-six. This is Robot Radio. You're listening to Agricultural Robotics. Today in Robotics History, Charles Schooler's United States patent describes a way to feed cut crop material into a threshing machine. The patent number is two, three, nine, three, eight, two, three. The device is a reel with rows of metal tines. A reel has to turn to meet the crop, but the tines don't have to point outward in the same way all the time. The design uses a linkage to change the motion of the tines as the reel turns at the entrance to the machine.",
+      "The job comes before the threshing itself. A conveyor brings vegetation toward the opening where the thresher will work on it. Schooler places the reel near the end of that conveyor, beside the entrance to the threshing cylinder. At that point the crop is already moving along a prepared path. The reel is meant to help pass it into the next part of the machine. It isn't a robot scouting a field for individual plants. It's a mechanical feeding device whose tines repeat a movement in time with the rotation of the reel.",
+      "The inventor describes tine bars arranged around the reel. Each bar carries several tines and turns relative to supports at the ends of the reel. A link to a crank arrangement changes how the tine bars move while the reel rotates. The motion of a tine has two contributions as a result. Its bar is being carried around the reel, and the bar can be turned while that happens. If you look only at the circular path of the bar, you miss that second motion. The inventor uses it to make the tines approach and move through the crop differently over parts of a single turn.",
+      "Why change the angle? Consider what the tines must do during a cycle. First they need to enter enough of the loose material to move it. The faster sweep near the bottom helps feed the crop onward and pull the tines free; they rise with little further change in angle. A fixed tine just follows the rotation of the reel. A tine on a turning bar can change its angle relative to the crop at different points in the cycle. That is the difference this mechanism is meant to use. It does not depend on a camera recognizing a piece of straw or an operator adjusting the angle at each turn.",
+      "Schooler draws another head at one end, turning on a disc whose center is offset from the main shaft. The patent says that disc can be adjusted relative to the shaft. A separate crank and link connect that head to each tine bar. Picture two turning assemblies that are close together but do not share the same center. As they turn, the link changes how the bar sits in its support. It is that change, on top of the movement of the whole reel, that accounts for the faster sweep during part of the turn.",
+      "The patent figures show the reel and its linkages arranged around an entrance, rather than treating the reel as an isolated rotating tool. Its purpose is to move material from one mechanism to the next at a point where the material may not arrive as a neat, uniform layer. This is one reason the timing matters. A part can be moving fast enough in general and still make poor contact if it meets the crop at the wrong angle. The patent proposes a way to shape that contact. It doesn't give a controlled comparison of throughput, grain loss, or performance across farms, and an issued grant does not by itself tell us how often the device was built.",
+      "There is a modest lesson here about what mechanical automation can and cannot decide. The linkage can repeat the same change in tine angle during each rotation. That makes the motion predictable for the designer, but it doesn't mean the machine knows how much crop is entering or can pick a new strategy for what it sees. The inventor's idea is to make the normal feeding action useful by the geometry of the parts themselves. Follow where the crop reaches the reel, and then where it leaves. The two points ask the same tine to do different things. The moving linkage, not a new judgment call at either point, is what gives it those two jobs. This is Robot Radio. You've been listening to Agricultural Robotics."
+    ],
+    "audio": {
+      "id": "10dfd6c6-3c7e-5cfa-a424-560107e20f2e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/10dfd6c6-3c7e-5cfa-a424-560107e20f2e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/agricultural-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/agricultural-robotics/en/a-threshers-reel-changes-how-its-tines-meet-the-crop-1946-01-29/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robotics-capital",
     "show_name": "Robotics Capital",
     "key": "apkudo-raises-financing-around-the-records-its-robots-help-make-2026-12-21",
