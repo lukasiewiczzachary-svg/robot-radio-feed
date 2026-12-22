@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "apkudo-raises-financing-around-the-records-its-robots-help-make-2026-12-21",
+    "lang": "en",
+    "title": "Apkudo Raises Financing Around the Records Its Robots Help Make",
+    "description": "Apkudo announced $105 million in financing for broader data, AI and partner infrastructure. Its device-testing automation connects the story to robotics, but the financing is not a new hardware release or a disclosed robotics equipment budget.",
+    "original": "2026-12-21",
+    "original_display": "December 21, 2026 (issuer announcement)",
+    "published": "2026-12-22",
+    "source": "https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html",
+    "paragraphs": [
+      "December twenty-first, twenty twenty-six. This is Robot Radio. You're listening to Robotics Capital. Apkudo announced one hundred and five million dollars in new financing today. The Baltimore company's announcement says the financing was anchored by Mitsubishi U F J Financial Group, along with Grotech Ventures and some of its limited partners. Apkudo says it will use the money to develop its data and artificial intelligence capabilities, strengthen the infrastructure for its Device Passport product, and expand a partner program. It did not announce a new robot model or say how much of the financing would go into buying or making robots.",
+      "The robotics angle starts with a returned smartphone. It may look ready to sell again, but somebody needs to know whether the screen works, whether the device responds to touches, and what condition the outside is in. Different businesses can handle the same phone at different times. A reseller might want to know what a testing station found without repeating the same test. A refurbisher might need to distinguish cosmetic wear from a problem with a particular component. The useful outcome isn't just a device moved off a conveyor. It is the device and a record that tells the next person what was checked.",
+      "Apkudo's own product documentation describes a modular automated line for processing mobile devices. The company lists cells that handle preparation, inspection and testing. In one example, an automated stylus is used for touch testing. The line documentation also lists checks involving displays, buttons and cameras. Those are different observations. A device can respond to a touch even if the display has a visible defect, and a clean-looking exterior is not evidence that the microphone works. The company describes an integrated line, not a single measurement that stands in for everything about a phone.",
+      "The financing announcement talks about the Device Passport platform. Apkudo says it combines records from software and automated equipment as devices move through sale, return, reuse, or other stages. For this story, the important distinction is between what a machine directly checks and what a later step does with the resulting information. The test cell can exercise part of a phone and record the outcome. A separate process might decide whether that phone is sent for repair, held for more testing, or passed along for sale. The funding release is about expanding the system that carries and uses the records, not a newly announced diagnostic result or a comparison of every competing line.",
+      "That distinction also keeps the scale claims in the right place. The company describes handling large volumes through its automation and presents its existing product as designed for high-throughput device return centers. Those are Apkudo's claims, not an independent test. The announcement says the company has data from more than eighty million devices for training its proprietary models. That is a statement about the data the company says it has used, not a claim that one robot inspected eighty million phones, that the newest funding caused those inspections, or that a particular automated device grade is always correct.",
+      "One practical question for a business receiving used phones is whether the same kind of defect would get the same result at two different stations. Another is whether a later buyer can tell which test was run before accepting a grade. A device being tested by a robot doesn't automatically answer either. A consistent record is one way to make those questions easier to investigate. Apkudo's financing announcement tells us that Apkudo plans to expand the platform and tools around those records. The current product documentation tells us how some physical measurements can enter the records in the first place. Read the two together, and the robotics connection is concrete, but narrower than a new factory opening. The machine tests a device; the system preserves evidence that someone later in the chain can use. This is Robot Radio. You've been listening to Robotics Capital."
+    ],
+    "audio": {
+      "id": "1eafd221-ab75-5caa-b444-f463cb13d954",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1eafd221-ab75-5caa-b444-f463cb13d954.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robotics-capital/en/apkudo-raises-financing-around-the-records-its-robots-help-make-2026-12-21/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "new-mexicos-team-reaches-the-final-round-of-a-simulated-lunar-challenge-2021-01-28",
+    "lang": "en",
+    "title": "New Mexico’s Team Reaches the Final Round of a Simulated Lunar Challenge",
+    "description": "The University of New Mexico reported that its team advanced to the final competition round within Phase Two of NASA’s Space Robotics Challenge. The challenge tested software in a simulated lunar setting.",
+    "original": "2021-01-28",
+    "original_display": "January 28, 2021 (university announcement; NASA announced qualifiers January 15)",
+    "published": "2026-12-22",
+    "source": "https://news.unm.edu/news/unm-team-qualifies-for-second-phase-of-nasa-robotics-challenge",
+    "paragraphs": [
+      "January twenty-eighth, twenty twenty-one. This is Robot Radio. You're listening to Sim to Real. Today in Robotics History, the University of New Mexico reported that its Swarmathon computer science team had advanced from the qualification round to the final competition round within Phase Two of the N A S A Space Robotics Challenge. N A S A announced on January fifteenth that twenty-two teams had advanced. The university reported its own team’s advancement on January twenty-eighth. Its announcement isn't a report of a robot landing on the Moon, or even a report of a robot completing the final challenge. It's a report that a university team earned a place in the next stage of a contest that would test software in a simulated lunar environment.",
+      "The university said its Swarmathon team was based in the Department of Computer Science and that research professor Matthew Fricke served as its adviser. The contest was developed through a partnership between Space Center Houston and N A S A Centennial Challenges. The January announcement didn't name the team's eventual finishing position. At that point the important result was advancement: the university could take what it had done in the qualification round into the final competition round, where the software would face the next evaluation.",
+      "This phase of the challenge asked teams to write software for robots operating in a simulated planetary environment. The university describes work on autonomous operation, navigation and decision-making. Teams would not be judged on whether their real rovers could stand in a laboratory for a photograph. The aim described for the second phase was to advance robot systems for activities such as collecting and processing useful material on the Moon, while the contest itself would make them attempt tasks in simulation. The verbs can sound like a field operation. The distinction is whether collection happened in a virtual setting or on an actual surface.",
+      "Navigation is one part of that challenge. A robot may need to know enough about its surroundings to go from one place to another. Choosing where to go is a separate question. If one location has something useful and another only looks useful in the model, the system still has to decide what to try. Completing the larger task may require collecting something, moving it, or supplying it to a different stage. The university's description gives listeners a reason to think about these as connected decisions rather than one action that can be declared successful as soon as a robot moves. Those examples illustrate what the challenge emphasizes; they are not a report of the team's specific software design.",
+      "A simulated contest can give teams a shared setting where their choices can be compared. It can also give a programmer another chance to try a plan without rebuilding a physical test area. That doesn't make the simulation identical to a real landing site. A site on the Moon would bring conditions such as dust and terrain that could matter differently from how they are represented in software. The January announcement doesn't claim that the team's contest entry had solved those problems. Qualification gives the team a chance to keep testing against the challenge's requirements, not authorization for a space mission.",
+      "It's worth separating this work from the earlier round of the Space Robotics Challenge that dealt with N A S A's humanoid Valkyrie. The university describes that earlier competition separately and says winners were awarded in twenty seventeen. The twenty twenty-one story is about UNM advancing within Phase Two, into the final round of the lunar software contest. Its own report said the round would continue through July, with winners to be announced in September. So the event documented on January twenty-eighth is a team advancing into more testing, not an outcome from the end of the contest. The useful signal is concrete but modest: a university team had done enough to get to the next test, and the next test had a well-defined job for its software. This is Robot Radio. You've been listening to Sim to Real."
+    ],
+    "audio": {
+      "id": "ba3427e0-c0ee-5e74-b94a-6390b083cbe9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ba3427e0-c0ee-5e74-b94a-6390b083cbe9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/sim-to-real/en/new-mexicos-team-reaches-the-final-round-of-a-simulated-lunar-challenge-2021-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-slanted-wheel-turns-tiny-switch-parts-upright-1975-01-28",
+    "lang": "en",
+    "title": "A Slanted Wheel Turns Tiny Switch Parts Upright",
+    "description": "Kenneth Litchfield’s patent describes feeding reeds horizontally onto a beveled vacuum wheel and releasing them vertically into a rack. The disclosure concerns electrical switch parts, not measured production output.",
+    "original": "1975-01-28",
+    "original_display": "January 28, 1975 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3862536A/en",
+    "paragraphs": [
+      "January twenty-eighth, nineteen seventy-five. This is Robot Radio. You're listening to Pick, Pack and Sort. Today in Robotics History, a U.S. patent assigned to G T E Automatic Electric Laboratories describes a machine for loading small metal parts into racks. The inventor named on the grant is Kenneth Litchfield. The patent number is three, eight, six, two, five, three, six. The parts are reeds for electrical contact switches, not plant stems. They must arrive at the rack in a common orientation. The design turns them from horizontal to vertical while a wheel carries them from a magazine to the loading station.",
+      "The patent describes a reed with a thin blade at one end and a cylindrical shank at the other. In a reed contact switch, two such pieces can meet inside a glass envelope to complete an electrical circuit. The loading machine is for a different stage, before the switch is assembled. It's getting reeds into racks for later operations such as plating the contact region. The rack needs a known orientation so that the intended part of each reed is exposed for processing. Simply delivering a quantity of parts is not enough if their ends are mixed.",
+      "The machine first uses vibration to sort the parts mechanically into a common direction. In the illustrated arrangement, tubes carry the oriented reeds away from the feeder and curved chutes lay them flat into a magazine. Magnets establish a field across the magazine to keep the reeds broadly horizontal and parallel as they move toward the outlet. That use of magnetism does not turn the parts upright at the loading station. It helps preserve the direction set earlier and takes part in feeding them toward the bottom, where a different device will collect them.",
+      "That device is a rotating wheel set at a slant. Its beveled edge carries a series of slots. Where the edge passes the magazine outlet, the receiving surface is substantially horizontal. It can accept a reed without asking the part to make a sudden turn as it leaves the stack. Vacuum at a slot holds the reed against the wheel. As the same slot travels around to the loading station, the angle of the beveled surface relative to the floor changes. At that end of the path the surface is substantially vertical. The wheel doesn't need a separate grasp to set the reed upright. It changes the angle of the surface that the reed is already resting against.",
+      "At the loading station the patent describes removing the vacuum and dropping the vertical reed into a receptacle as the rack advances. It also describes a curved stripping blade that can help dislodge a reed from its slot. Another feature discussed in the claims is a check for several consecutive empty slots, which can stop the loader rather than silently advancing the rack through repeated missing parts. The patent gives the steps and the intended checks. It is not an independent measurement of how fast the machine moved or how many racks a plant actually loaded.",
+      "In the illustrated embodiment, the loader can stop after two empty slots in succession. An empty slot does not become a substitute part, and the check is not described as a device that fills the gap. Its purpose is to catch a repeated interruption in the feed before treating the output as a normal run.",
+      "The useful idea is to follow which part of the system is responsible for what. The feeder gives the loose pieces a common direction. The magazine holds that direction rather than undoing it. The wheel uses the shape of its edge to make the same piece leave at a new angle. The rack receives it in that new orientation. A machine that only lifted the part from one place to another would solve one of those jobs, but it would leave the orientation problem untouched. Here the direction in which the part enters and leaves is built into the transport path. That is a little piece of automation with a consequence at the next station: the contact end can be presented for the next operation without having to sort it again. This is Robot Radio. You've been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "dfb587cf-7c05-581a-9ceb-3c40bbd26ea5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dfb587cf-7c05-581a-9ceb-3c40bbd26ea5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-slanted-wheel-turns-tiny-switch-parts-upright-1975-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-sliding-bushing-opens-and-closes-both-gripper-fingers-1986-01-28",
+    "lang": "en",
+    "title": "A Sliding Bushing Opens and Closes Both Gripper Fingers",
+    "description": "Lawrence Yuda’s patent uses a moving cylindrical bushing in two conforming finger recesses to drive opposed pivoting jaws. The proposed closing geometry is not a reported force measurement.",
+    "original": "1986-01-28",
+    "original_display": "January 28, 1986 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4566727A/en",
+    "paragraphs": [
+      "January twenty-eighth, nineteen eighty-six. This is Robot Radio. You're listening to Robot Grippers. Today in Robotics History, Lawrence Yuda's United States patent describes a way to turn a straight actuator stroke into the opening and closing of two robot fingers. The patent number is four, five, six, six, seven, two, seven. The central piece is a cylindrical bushing. It moves with the actuator, but it sits against curved recesses in the fingers. The way those surfaces meet determines how the fingers respond to motion in both directions.",
+      "The two fingers face each other. Each can pivot within the gripper body. The drawings show a fluid-powered actuator moving a bracket up and down, and the bracket carries the bushing across the space between the fingers. The curved parts of the fingers nearly conform to the shape of that bushing. When the bracket moves along its stroke, the bushing applies motion to surfaces on both fingers. The resulting pivot motion opens them or closes them, depending on which way the actuator moves. The opening motion is driven too. It is not just a case of turning off the closing force and hoping the jaws fall open.",
+      "The opening end of the stroke gives the shape another job. The patent describes reliefs extending from the curved recesses. As the fingers swing apart, those relieved areas allow room for outward motion through the stroke. The surfaces can then serve as stops against further opening. The design separates clearance during motion from the geometry at the end of travel, even though both are made into the fingers. The patent doesn't give an independent wear test or tell us that the stops would be suitable for all objects and duty cycles.",
+      "The other end of travel is where the inventor discusses what he calls over-gripping. Near closure, the bushing and the finger pivots come into approximate alignment. Tapered opposing surfaces allow the bushing to move farther past that alignment as the fingers approach their gripping position. The account describes this geometry as a way to amplify the gripping action. It does not report how much holding force a particular workpiece experienced. The distinction is between a link geometry that changes the way force is applied and a claim about force measured at a specific part. The drawing tells us about the first of those things.",
+      "The drawings include a top view of the gripper and another version with a round housing. That alternative changes the shape of the body around the mechanism. It is not described as another way of gripping a part. The important relationship for this description is still between the moving bushing and the two pivots inside that body.",
+      "A gripper in a pick-and-place cell has to let an object go, not just get a good hold of it. Consider a part that sits in a fixture. It may need the jaws to spread enough to approach without touching the fixture, then converge onto the part, then separate again at the destination. Those are three uses of the same mechanism. The Yuda patent is about making the jaw motion follow one actuator stroke in either direction and shaping the ends of that movement. It isn't a claim that the gripper could determine the right force on its own or identify what the robot was trying to grasp.",
+      "To understand the idea, follow the motion from the middle rather than starting at the tips. The actuator moves the bracket. The bracket carries the cylinder. The cylinder bears on the curved finger surfaces, and the fingers turn about their hinges. Notice that the motion of the bracket is not the motion seen at the tips. The linkage converts one into the other. The conversion can look ordinary during much of the travel, and its shape can affect leverage near closure. That is the problem Yuda was addressing. The record does not tell us whether the disclosed version was deployed at a particular plant or performed better than a different approach. It gives us an example of a gripper designer putting the behavior of two fingers into the shapes of the parts that touch between them. This is Robot Radio. You've been listening to Robot Grippers."
+    ],
+    "audio": {
+      "id": "74d762e4-a301-53b7-8451-e6fbdb7c4586",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/74d762e4-a301-53b7-8451-e6fbdb7c4586.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-grippers/en/a-sliding-bushing-opens-and-closes-both-gripper-fingers-1986-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-printing-line-puts-clean-paper-between-inked-bags-1941-01-28",
