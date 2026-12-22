@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "cosit-gives-an-unchanged-robot-policy-notes-from-simulated-trials-2026-12-21",
+    "lang": "en",
+    "title": "CoSiT gives an unchanged robot policy notes from simulated trials",
+    "description": "The Dec. 21 CoSiT preprint asks whether a fixed robot policy can use a record of trial runs made in simulation.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://arxiv.org/abs/2612.34071",
+    "paragraphs": [
+      "In a four-task physical comparison, one run per condition on each task, access to the record reduced total action segments by 62% and active execution time by 39.7%.",
+      "A separate held-out renderer benchmark addressed video fidelity. The paper does not establish end-to-end savings or an operating deployment."
+    ],
+    "audio": {
+      "id": "abfdfd7f-3cdf-5d4e-a9e6-ed67329dcb0c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/abfdfd7f-3cdf-5d4e-a9e6-ed67329dcb0c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "before-a-machine-can-sort-by-color-it-has-to-line-up-the-beans-1956-01-10",
+    "lang": "en",
+    "title": "Before a Machine Can Sort by Color, It Has to Line Up the Beans",
+    "description": "A sorting patent granted in 1956 starts with arranging small pieces into single-file paths before inspecting their color.",
+    "original": "1956-01-10",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2730234A/en",
+    "paragraphs": [
+      "Its arrangement filters and guides the pieces before a detection station and uses an air pulse to divert acceptable pieces in the illustrated setup.",
+      "The patent documents an arrangement rather than measured accuracy or a production deployment."
+    ],
+    "audio": {
+      "id": "887432c4-36fc-5b91-967f-4e0f6faa6cdb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/887432c4-36fc-5b91-967f-4e0f6faa6cdb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-conveyor-that-sent-chocolate-bars-to-the-right-line-1967-01-10",
+    "lang": "en",
+    "title": "The Conveyor That Sent Chocolate Bars to the Right Line",
+    "description": "A 1967 patent describes selecting where chocolate bars go when downstream conveyors request product.",
+    "original": "1967-01-10",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3297129A/en",
+    "paragraphs": [
+      "One illustrated tray arrangement uses photoelectric sensing; the grant also describes different ways to route bars.",
+      "The original is a patent, not proof of installation or a measured sorting rate."
+    ],
+    "audio": {
+      "id": "5c46341e-333b-5e0e-b8f1-b7a413521d18",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5c46341e-333b-5e0e-b8f1-b7a413521d18.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-conveyor-that-lined-up-sliced-food-before-wrapping-1978-01-10",
+    "lang": "en",
+    "title": "The Conveyor That Lined Up Sliced Food Before Wrapping",
+    "description": "Edward Toby’s 1978 patent describes collecting sliced food into rows and columns before wrapping.",
+    "original": "1978-01-10",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4067435A/en",
+    "paragraphs": [
+      "The illustrated configuration gathers two rows of four, with tabs used at distinct row and column stages.",
+      "The source does not record an installed line, test rate, or product-loss improvement."
+    ],
+    "audio": {
+      "id": "a3f7d9e4-a8c2-5ea0-a801-d14fcfac0ab1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a3f7d9e4-a8c2-5ea0-a801-d14fcfac0ab1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-safety-case",
+    "show_name": "The Safety Case",
+    "key": "a-robot-wrist-that-flags-an-overload-1989-01-10",
+    "lang": "en",
+    "title": "A Robot Wrist That Flags an Overload",
+    "description": "A 1989 patent describes detecting unexpected displacement at an industrial robot wrist.",
+    "original": "1989-01-10",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4797564A/en",
+    "paragraphs": [
+      "Its switch and target provide an overload signal; that signal is distinct from how a controller stops a complete machine.",
+      "The published design does not demonstrate personnel protection, certification or a validated stop."
+    ],
+    "audio": {
+      "id": "34df10b7-2d6b-5b42-a73d-b4c05e136f31",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/34df10b7-2d6b-5b42-a73d-b4c05e136f31.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-safety-case/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "smc-put-two-pistons-in-one-cylinder-to-drive-a-robot-gripper-1990-01-09",

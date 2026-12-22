@@ -14,6 +14,18 @@
 <itunes:owner><itunes:name>Robot Radio</itunes:name><itunes:email>zacpauluk@icloud.com</itunes:email></itunes:owner>
 
 <item>
+<title>CoSiT gives an unchanged robot policy notes from simulated trials</title>
+<description>&lt;p&gt;The Dec. 21 CoSiT preprint asks whether a fixed robot policy can use a record of trial runs made in simulation.&lt;/p&gt;&lt;p&gt;In a four-task physical comparison, one run per condition on each task, access to the record reduced total action segments by 62% and active execution time by 39.7%.&lt;/p&gt;&lt;p&gt;A separate held-out renderer benchmark addressed video fidelity. The paper does not establish end-to-end savings or an operating deployment.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/cosit-gives-an-unchanged-robot-policy-notes-from-simulated-trials-2026-12-21/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://arxiv.org/abs/2612.34071&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/replay-the-same-drive-commands-to-tune-a-robot-simulator-2022-01-04/&quot;&gt;Replay the same drive commands to tune a robot simulator&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/teaching-a-simulated-robot-what-counts-as-progress-2026-12-21/&quot;&gt;Teaching a Simulated Robot What Counts as Progress&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<itunes:author>Robot Radio</itunes:author>
+<itunes:duration>304</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<link>https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/cosit-gives-an-unchanged-robot-policy-notes-from-simulated-trials-2026-12-21/</link>
+<guid isPermaLink="false">abfdfd7f-3cdf-5d4e-a9e6-ed67329dcb0c</guid>
+<pubDate>Tue, 22 Dec 2026 09:40:58 +0000</pubDate>
+<itunes:image href="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/shows/sim-to-real/abfdfd7f-3cdf-5d4e-a9e6-ed67329dcb0c-cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/abfdfd7f-3cdf-5d4e-a9e6-ed67329dcb0c.mp3" length="4870700" type="audio/mpeg"/>
+</item>
+<item>
 <title>Replay the same drive commands to tune a robot simulator</title>
 <description>&lt;p&gt;A January 4, 2022 grant describes replaying recorded robot commands in simulation and comparing the simulated result with the observed run.&lt;/p&gt;&lt;p&gt;The discrepancy can guide parameter adjustments in the model or its simulated environment.&lt;/p&gt;&lt;p&gt;The patent describes the workflow, not measured transfer gains.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/replay-the-same-drive-commands-to-tune-a-robot-simulator-2022-01-04/&quot;&gt;Read the article&lt;/a&gt; · &lt;a href=&quot;https://patents.google.com/patent/US11213946B1/en&quot;&gt;Primary source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Related listening:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-robot-path-looked-different-on-the-test-bench-2025-12-03/&quot;&gt;When a Robot Path Looked Different on the Test Bench&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://lukasiewiczzachary-svg.github.io/robot-radio-feed/articles/sim-to-real/en/when-a-balancing-robot-reached-the-test-bench-2025-12-03/&quot;&gt;When a Balancing Robot Reached the Test Bench&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <itunes:author>Robot Radio</itunes:author>
