@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "the-robot-and-the-table-share-a-center-1992-01-21",
+    "lang": "en",
+    "title": "The Robot and the Table Share a Center",
+    "description": "A U.S. patent issued January 21, 1992 put a robot arm above the center of a rotating worktable. Both moved about a common axis, but the base-mounted column was independent of the table.",
+    "original": "1992-01-21",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5083070A/en",
+    "paragraphs": [
+      "Mark D. Poupard and Edward L. Cooper described computer coordination of the table drive and position sensing with the robotic tool. The description allowed sequential moves or simultaneous motion.",
+      "The inventors argued for a more compact layout and easier access. The grant did not document measured cycle times, installed results, or validated safeguards."
+    ],
+    "audio": {
+      "id": "1fd90f0a-8cbf-5f67-906c-b00b23a74838",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1fd90f0a-8cbf-5f67-906c-b00b23a74838.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-pneumatic-gripper-turns-a-straight-push-into-a-straight-grip-1987-01-21",
