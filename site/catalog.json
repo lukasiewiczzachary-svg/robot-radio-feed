@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "autonomous-surface-vessels",
+    "show_name": "Autonomous Surface Vessels",
+    "key": "imo-asks-operators-what-autonomous-ships-do-at-sea-2026-12-21",
+    "lang": "en",
+    "title": "IMO Asks Operators What Autonomous Ships Do at Sea",
+    "description": "The International Maritime Organization’s December 21 briefing says its safety committee endorsed a reporting framework for real-world experience with autonomous ships. It is a step toward writing rules, not the adoption of a mandatory code.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.imo.org/en/mediacentre/pressbriefings/pages/msc-112-autonomous-shipping-maritime-security.aspx",
+    "paragraphs": [
+      "The voluntary safety code was adopted in May 2026. The new framework and reporting template are meant to help governments and industry share what they learn when applying that code. The organization named matters such as remote operator competence, human oversight, safety management and accountability.",
+      "The committee agreed in principle to technical specifications for a portal and data repository, with work by the World Maritime University subject to funding. The revised roadmap envisages adoption of a mandatory code in 2030 and entry into force in 2032. Those dates describe the plan rather than rules already in effect."
+    ],
+    "audio": {
+      "id": "584fcfa6-d26a-5b3c-bec7-59d33bf5f31c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/584fcfa6-d26a-5b3c-bec7-59d33bf5f31c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/autonomous-surface-vessels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-saw-tooth-fixture-that-clears-the-tool-between-cuts-1946-01-17",
+    "lang": "en",
+    "title": "A Saw-Tooth Fixture That Clears the Tool Between Cuts",
+    "description": "A British patent publication dated January 17, 1946, describes a LaPointe fixture that held stacked strips of band-saw stock, moved them out of the cutting tool’s way and advanced them for the next pass.",
+    "original": "1946-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/GB574734A/en",
+    "paragraphs": [
+      "The fixture coordinated motion along the stock with motion toward or away from the cutter. A cam and roller linked the timing of the two slides. Alternating clamps made it possible to move the stock with the carriage without dragging it back on the other stroke.",
+      "The publication describes a machine-tool design, not a deployment or production count. It shows how fixed mechanical relationships can coordinate holding, clearing and feeding in one industrial cycle."
+    ],
+    "audio": {
+      "id": "a457531b-eb5b-5848-b418-5db06cbf3297",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a457531b-eb5b-5848-b418-5db06cbf3297.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-turning-drum-sorts-loose-closures-into-a-line-1966-01-13",
+    "lang": "en",
+    "title": "A Turning Drum Sorts Loose Closures Into a Line",
+    "description": "Published in Germany on January 13, 1966, an American Can Company patent by George M. Tarzian describes a drum and belt that turned loose closures into an ordered line.",
+    "original": "1966-01-13",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/DE1209053B/de",
+    "paragraphs": [
+      "Suction holds the flat sides of lightweight closures against the inner wall of a rotating perforated drum. A moving belt carries the pieces out; a guide and a projecting feature on a part can help govern how it leaves the mechanism.",
+      "The specification shows picking up a usable face, removing one part, and carrying that part in a useful orientation as parts of the same process. It does not report factory adoption or a measured sorting rate."
+    ],
+    "audio": {
+      "id": "fade8389-8399-5afd-924a-cca34892aee5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fade8389-8399-5afd-924a-cca34892aee5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "pulling-a-shoe-upper-before-and-after-the-cut-1946-01-03",
+    "lang": "en",
+    "title": "Pulling a Shoe Upper Before and After the Cut",
+    "description": "A British patent publication dated January 3, 1946, describes a machine that pulled a shoe upper over a form, trimmed inner layers around the toe, then pulled the upper again before folding the outer layer onto the insole.",
+    "original": "1946-01-03",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/GB574397A/en",
+    "paragraphs": [
+      "The operator positioned the pulling grippers and initiated the cycle. Fluid-powered devices then handled the grip, cut and wiping operations in timed order. Taking away some layers without cutting all the way through left a margin of outer material for the later step.",
+      "The patent describes a method and mechanism from British United Shoe Machinery, not a factory installation or measurement of output. The two pulls are the key: the first prepared the material for trimming and the second got the remaining margin ready for lasting."
+    ],
+    "audio": {
+      "id": "1c852e18-7a83-5db5-b87f-db8de1808958",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1c852e18-7a83-5db5-b87f-db8de1808958.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-bobbin-sorter-felt-for-leftover-yarn-1949-01-18",
+    "lang": "en",
+    "title": "A Bobbin Sorter Felt for Leftover Yarn",
+    "description": "A U.S. patent issued to Louis Cotchett on January 18, 1949, describes separating bare winding bobbins from ones that still carried yarn.",
+    "original": "1949-01-18",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/df/31/20/6fdfbaa1d5b669/US2459309.pdf",
+    "paragraphs": [
+      "A conveyor brought each bobbin to roughened feelers. If yarn caught a feeler, the bobbin’s travel moved the feeler with it. The resulting change in the lever arrangement determined which end of the bobbin encountered a pusher.",
+      "The sorter turned a difference in surface contact into a choice of destination. The grant does not establish how widely the design was used, its error rate or the amount of yarn a workshop recovered."
+    ],
+    "audio": {
+      "id": "a9cebd8f-4485-59c0-93b7-d02e3c57e858",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a9cebd8f-4485-59c0-93b7-d02e3c57e858.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "an-adelaide-factory-starts-making-housing-components-2026-08-31",
