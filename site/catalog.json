@@ -3,6 +3,142 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-printing-line-puts-clean-paper-between-inked-bags-1941-01-28",
+    "lang": "en",
+    "title": "A Printing Line Puts Clean Paper Between Inked Bags",
+    "description": "Adolph Potdevin’s 1941 patent describes timed placement of a pre-cut slip sheet between printed bags to help keep ink from transferring. The disclosed suction pickup, rollers, and chain gripper form separate handoffs.",
+    "original": "1941-01-28",
+    "original_display": "January 28, 1941 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2230089A/en",
+    "paragraphs": [
+      "January twenty-eighth, nineteen forty-one. This is Robot Radio. You're listening to Pick, Pack and Sort. Today in Robotics History, Adolph Potdevin's United States patent describes a machine for slipping clean sheets between pieces of printed paper. The patent number is two, two, three, zero, zero, eight, nine. A freshly printed paper bag can transfer ink to the next bag if the two land on top of each other. The apparatus adds a separate piece of paper between them. It has to pick each insert up, move it to an entirely different carrier, and release it where the bag is going to land.",
+      "The drawing follows two streams. One is the printed material, illustrated as paper bags. A moving pair of chains carries the bags through the printing machine and toward an outlet. Spring-loaded grippers hold the leading edge of each bag on the way. The printed pieces reach a discharge conveyor that runs across the direction of those chains. That conveyor is the place where the protected order needs to appear. On another path, the plain paper is not part of the print run at all. The insert sheets have already been cut and are waiting in a stack. Those two paths have different jobs, even though both are moving pieces of paper.",
+      "The patent's introduction describes the broader machine as able to start with a continuous length of material and cut it before the pieces are printed and collected. The inserts begin as separate sheets. A cut on the main path therefore doesn't create the next insert. The insert feeder has to supply that second piece from its own stock.",
+      "To start the insert on its way, suction cups take an individual sheet from the stack. The suction head does more than rise and fall. It also pivots, moving the leading edge of the sheet toward a pair of forwarding rollers. That transfer matters because a suction head can pick up a flexible sheet without needing to hold its edge. The rollers need the edge where they can take it. A curved guide carries the advancing edge around to a gripper on a second set of chains. That gripper takes over for the journey to the discharge conveyor. The patent describes separate handoffs rather than one mechanism carrying the sheet through every stage.",
+      "The moving parts are timed mechanically. The patent describes cams that coordinate the lifting and pivoting of the suction head. A set of rollers includes a segment that comes into place to grip the sheet as its edge arrives. On the second chain, a gripper opens to accept the arriving sheet. A later cam opens that gripper above the discharge belt so that the sheet can fall. Potdevin also describes an arm that can help push the released sheet down. That is an additional way to encourage a clean release, not a claim that the sheet's position on the belt was monitored by a sensor.",
+      "At the end, the intended order is printed bag, clean sheet, printed bag, clean sheet. The patent describes a printed bag dropping onto the belt as the system places a slip sheet onto it. A clean sheet that comes too early or too late doesn't do the job simply because it reached the conveyor. The relevant outcome is what it lands on. The timing coordinates two paths even though they have different starting points and handle paper differently. That is the automation problem described by the drawings. They are not a report of a particular factory's defect rate or evidence that every sheet in a real installation landed exactly as intended.",
+      "A useful way of reading the grant is to follow who holds the sheet at each point. The stack holds it first. Suction lifts it without gripping its edge. The rollers take the leading edge and advance it. A chain gripper holds it until the release position. At the last step, the machine relies on placement and timing, not on holding the insert any longer. None of those jobs by itself prevents ink transfer. The insert has to arrive between the two pieces of printed material. That is why a small piece of plain paper ends up needing a whole route of its own. This is Robot Radio. You've been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "5cbe85c8-2c6c-5434-baec-5d6f48730c85",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5cbe85c8-2c6c-5434-baec-5d6f48730c85.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-printing-line-puts-clean-paper-between-inked-bags-1941-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-bottle-sorter-uses-light-to-set-a-gate-1958-01-28",
+    "lang": "en",
+    "title": "A Bottle Sorter Uses Light to Set a Gate",
+    "description": "Gerald Fowler and Robert Wilson proposed using light from passing bottles to move a hinged sorter gate. The patent illustrates reflection and describes transmission as another option.",
+    "original": "1958-01-28",
+    "original_display": "January 28, 1958 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2821302A/en",
+    "paragraphs": [
+      "January twenty-eighth, nineteen fifty-eight. This is Robot Radio. You're listening to Pick, Pack and Sort. Today in Robotics History, Gerald Fowler and Robert Wilson's U.S. patent describes a machine that sends empty bottles down different paths. The patent number is two, eight, two, one, three, zero, two. It begins with a practical problem at a bottling plant: containers come back mixed together, but not every bottle is meant to go back through the same filling line. The proposed machine uses light to obtain a signal about the bottle and a moving gate to turn that signal into a direction.",
+      "Start at the belt. An incoming chute holds the bottles on a route toward a hinged guide. Beyond the hinge there are two ways the bottles can go. Swing the guide one way and it leads the bottle into one passage. Swing it the other way and the bottle takes the other passage. The conveyor keeps doing the work of moving the bottle forward. The gate changes the path rather than lifting the bottle off the belt. An electromagnetically operated device called a solenoid moves the gate when it is energized. A spring supplies the return position when it is not energized.",
+      "Now look upstream at the detection idea. The inventors place a lamp and a light receiver near the belt. In the illustrated arrangement the receiver responds to light reflected from the bottle. They describe another possible arrangement in which light passes through the glass. The lamp and receiver can be adjusted to different angles, and the strength of the light can be adjusted in the circuit. The authors suggest that these settings can make some bottles trigger the receiver and leave other bottles below the trigger. That is not a camera building a picture of a bottle, and it is not a claim that the device infers the contents. It is a proposed decision based on how a particular bottle affects the light at a particular setting.",
+      "There is another choice after sensing. Which route should the machine take when the signal triggers? The pivoting mounting bracket allows the solenoid to be positioned on the opposite side so that the gate's response is reversed. The authors explain that this can change the routing without changing the light source or receiver adjustment. That separates the feature used to notice a bottle from the decision about where to send it. The same optical choice can be associated with a different physical route. It is a useful reminder that identifying a difference and acting on that difference are two distinct jobs, even when both jobs are handled by one compact machine.",
+      "The patent illustrates two sorting units and three kinds of bottles. A unit can separate one preferred kind from a mixed stream. Another unit can make another decision along the path. By changing the arrangement, the authors describe selecting which kind continues directly toward filling equipment while the streams are still separated. They also mention that more units could be put in series if more kinds need sorting. That is a layout proposed in the grant, not a measured guarantee about how many kinds can be distinguished or how often a bottle will be placed correctly.",
+      "A bottle in a photograph might look easy to identify; on a conveyor the question is whether the available light signal is repeatable at the moment a route must be chosen. The patent gives examples of glass color differences and describes possible adjustments, but it doesn't report a controlled comparison of dirty bottles, damaged bottles, or changing surroundings. It does tell us where the engineers put the decision: one part of the machine senses a change in light, another moves the gate, and the belt carries the bottle through whichever passage is open to it. The bottling line gets a physical result from an electrical signal, without asking the machine to recognize more than it needs for that particular sort. This is Robot Radio. You've been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "9e85888b-98e2-5629-8e87-9fd4d4557e95",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9e85888b-98e2-5629-8e87-9fd4d4557e95.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-bottle-sorter-uses-light-to-set-a-gate-1958-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "ranger-threes-camera-worked-but-never-saw-the-moon-1962-01-28",
+    "lang": "en",
+    "title": "Ranger Three’s Camera Worked but Never Saw the Moon",
+    "description": "NASA’s Ranger 3 flew past the Moon on January 28, 1962. NASA’s technical history records that the camera sent frames but did not show the lunar surface.",
+    "original": "1962-01-28",
+    "original_display": "January 28, 1962 (lunar encounter; January 26 launch)",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/missions/ranger-3/",
+    "paragraphs": [
+      "January twenty-eighth, nineteen sixty-two. This is Robot Radio. You're listening to Orbit Workshop. Today in Robotics History, NASA's Ranger Three went by the Moon instead of landing on it. It had launched two days earlier. The mission was supposed to radio photographs of the Moon's surface back to Earth during the approach, then make a rough landing and deliver a small set of instruments, including a seismometer. The mission did not land and the photographs did not show the Moon. But NASA's history of the project describes an unusual detail: the camera itself did operate.",
+      "That detail matters because a camera functioning isn't quite the same thing as a mission making an observation. Think of what had to happen in order. The spacecraft needed to approach a place where a picture would show the Moon at useful scale. Its camera needed to point in the right direction at that time. The instrument needed to record a picture, and the radio needed to deliver enough of that signal for a receiver on Earth to make sense of it. The mission depended on those jobs fitting together, not just on a camera responding to an instruction.",
+      "The Jet Propulsion Laboratory's mission summary attributes the miss to several malfunctions, especially problems with guidance, and says the spacecraft flew faster than planned. NASA's technical history describes an attempt to turn the spacecraft so the television camera could face the Moon. As the vehicle began turning, the radio signal weakened. The later account says the central computer and sequencer failed, and the craft continued turning without being able to finish the maneuver as intended. The camera was already programmed to start returning images. It did so, but the high-gain antenna was not pointed toward Earth and the received video was weak and noisy. A camera can send something while the system around it fails to send what the people on the ground need.",
+      "When the pictures were examined, the project history says the images included reference crosses from the camera optics, but not the Moon. The crosses showed that part of the image-making process was active. They didn't show that the camera had acquired its intended subject. There's a difference between a blank record and a record that contains clues about what worked. In this case engineers could separate a dataset that was missing the target from a camera that never started at all. They could not recover a lunar picture simply by recognizing that distinction.",
+      "Ranger Three also carried a gamma-ray spectrometer, a radar altimeter, and the seismometer intended for delivery. NASA's project history describes the spectrometer returning some data from interplanetary space before encounter. That's a separate result from getting television images of the Moon or putting a working instrument onto the surface. A hardware list describes what went on the vehicle. It doesn't tell us what evidence returned from each instrument or whether it did what it was launched to do. The spacecraft passed the Moon and went into solar orbit. The original surface mission never occurred.",
+      "Imagine reading two possible status lines for January twenty-eighth. One says the camera sent frames. The other says the camera sent pictures that showed the Moon. The first describes a piece of a process; the second would have been a result of the mission. Ranger Three managed the first only. The mission's engineering history is useful precisely because the two statements can be distinguished, and because the record explains what broke between the signal being generated and the target being seen. From a distance, a spacecraft looks like one machine. On a bad day, its instruments, its ability to turn, and its connection to Earth can provide three different answers to the question of whether it worked. This is Robot Radio. You've been listening to Orbit Workshop."
+    ],
+    "audio": {
+      "id": "61dd5e60-4be3-539e-a030-155a765d089b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/61dd5e60-4be3-539e-a030-155a765d089b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/orbit-workshop/en/ranger-threes-camera-worked-but-never-saw-the-moon-1962-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirits-first-picture-back-showed-where-its-arm-had-stopped-2004-01-28",
+    "lang": "en",
+    "title": "Spirit’s First Picture Back Showed Where Its Arm Had Stopped",
+    "description": "Spirit’s first returned image since communications trouble began showed its instrument arm still near Adirondack. It showed the arm’s current position, not a completed recovery or a new mineral reading.",
+    "original": "2004-01-28",
+    "original_display": "Image captured and sent January 28, 2004; NASA Photojournal added it January 29",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/photojournal/recovering-spirit-sends-a-new-picture/",
+    "paragraphs": [
+      "January twenty-eighth, two thousand four. This is Robot Radio. You're listening to Planetary Rovers. Today in Robotics History, NASA's Spirit rover returned a picture after a week of communications and computer problems. The front hazard camera showed the rover's arm still extended toward a rock called Adirondack. It wasn't an image of the arm moving again. It was the first image the mission had received from Spirit since the interruption began, and it let the team see whether the arm was where they thought it would be.",
+      "When a rover stops sending images, there are different things the next message can tell you. A radio message may confirm that some part of the spacecraft can answer. Engineering data can help the people on Earth track what the computer and its subsystems are doing. An image can answer a separate question about what is physically in front of the camera. NASA's Jet Propulsion Laboratory had already reported limited data on January twenty-third. The significance of the twenty-eighth isn't that Spirit had been completely silent until then. It's that the rover could take and send a picture of a specific piece of hardware in the scene around it.",
+      "The camera was looking forward from the rover rather than out from the end of the arm. The arm appears in the view, stretched toward the rock. JPL's account the following day says the arm was still extended in the position it had held when the problems developed. At the end was a Mössbauer spectrometer, an instrument used to identify minerals. Seeing it at Adirondack confirms something about the position. It does not by itself give the team a measurement of minerals, show that the arm had retracted, or show that the interrupted work had resumed. A picture of the instrument and a science result from the instrument answer different questions.",
+      "The state of the computer was also a separate matter. In reports during the recovery, JPL described the team working around problems associated with use of flash memory, the kind of memory that can retain data when power is off. An earlier report said the team had stopped repeated resets by operating without using flash memory in that mode. Engineers were still working toward normal operations, and the January twenty-ninth report presented reformatting as something the team might choose to do in the following days. The first picture was not a way to prove that the underlying computer problem was gone. It was evidence about what the robot could do within a recovery that was still going on.",
+      "Think about what the team already knew before the picture arrived. It could know the last place the arm had been commanded to go and the task that was expected to follow. It did not have to treat the last commanded position as the same thing as a newly observed position. The image closed part of that gap: the front camera could see the arm at the rock. In the following day's report the mission manager said it was where the team expected. Nothing in that observation made the rover's entire condition visible. The camera showed one view, at one moment, from one part of the machine.",
+      "The other Mars rover, Opportunity, was at a different landing site and was in a different phase of its own mission. JPL reported progress on both vehicles together, but the evidence about where Spirit's arm had stopped doesn't describe anything Opportunity did. Keep the two vehicle histories apart, and keep the dates apart too. Spirit took and sent the camera image on January twenty-eighth. JPL's next-day report explained how it fit into a continuing recovery. Seen that way, the news was modest and useful: a rover that had not returned an image for days sent the mission a current view of the arm, with enough detail for the team to check its physical position rather than rely on the last command alone. This is Robot Radio. You've been listening to Planetary Rovers."
+    ],
+    "audio": {
+      "id": "ebc70a78-bfb8-5304-9e94-5b4d9b58d821",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ebc70a78-bfb8-5304-9e94-5b4d9b58d821.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/spirits-first-picture-back-showed-where-its-arm-had-stopped-2004-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-cell-reads-the-pallet-before-it-picks-up-a-part-1992-01-28",
+    "lang": "en",
+    "title": "A Robot Cell Reads the Pallet Before It Picks Up a Part",
+    "description": "Hisao Kato’s Mitsubishi Electric patent describes a machining robot that reads pallet records, checks the correct tool and available parts, and writes updated input and output counts after a transfer.",
+    "original": "1992-01-28",
+    "original_display": "January 28, 1992 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5084829A/en",
+    "paragraphs": [
+      "January twenty-eighth, nineteen ninety-two. This is Robot Radio. You're listening to The Robot Cell. Today in Robotics History, a United States patent assigned to Mitsubishi Electric describes a machining cell where the pallet brings information as well as parts. The named inventor is Hisao Kato. The patent number is five, zero, eight, four, eight, two, nine. The cell has a robot, a machine that works on a piece held in a chuck, and two circulating conveyor loops. An information card goes with each pallet. A reader at the robot's work area checks the card before the robot has to decide which piece to pick.",
+      "Start with the two loops. One presents pallets of material that has not been machined. The other presents pallets with spaces for the finished pieces. They do not have to advance in step so that the next incoming pallet always goes with the next outgoing one. The design checks both. One needs to offer the kind of material called for by the job. The other needs to be the right kind of discharge pallet and still have room. The stations on both loops are within the robot's work area. The whole flow depends on presenting the right thing there, not just on making the robot reach farther.",
+      "The sequence begins with a production command. The specification says it includes the kind and number of pieces to produce. The controller first checks whether the robot has a hand that goes with that command. If not, the sequence calls for a tool change and checks again. That is separate from checking the part. A gripper can be correct while the material in front of it is wrong. Once a supply pallet is stopped at the station, an information head reads its card. If the type on the card does not match the command, the supply loop can advance the next pallet. The robot isn't identifying the material by sight in this description. It is relying on work information already associated with the pallet.",
+      "A second head checks the pallet on the discharge loop. A pallet can be the right type without having room for another finished piece. In the sequence described by the patent, an outgoing pallet that reaches its specified count can leave the loop. The design includes a display to get another appropriate pallet supplied. Similarly, if a suitable supply pallet is empty, the sequence can discharge it and signal what material is needed. The description includes a person responding to those displays. It is not a claim that an entire factory finds and replenishes everything without people.",
+      "When there is material to pick and there is space for the finished part, the robot takes the material to the chuck. The working machine forms the piece. The robot then moves that finished work to a discharge pallet. One piece has left the supply; one has been added to the discharge side. The information heads write the new counts to the cards. Reading and writing both matter. If the card simply named the type of part, it could not describe how many pieces remain. If the count changed only inside one stationary controller, the pallet would not carry that updated count with it as specified in this design.",
+      "There is a useful difference between knowing a part type and knowing a cell can continue. The hand needs to match. A correctly identified input needs at least one piece. A usable output needs room. The controller can coordinate the three decisions by reading records and advancing pallets, while using the robot for the physical transfer. The patent describes that sequence and the equipment around it. It does not independently establish the throughput of a production installation or show how every incorrect pallet record could be detected. Its contribution is more specific: it puts some of the work information right on the thing that is moving. The robot can use that information at the station without needing to infer everything about the load from the shape of the part in front of it. This is Robot Radio. You've been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "a75c3914-672a-55a9-93ed-18561fc7f77b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a75c3914-672a-55a9-93ed-18561fc7f77b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-robot-cell-reads-the-pallet-before-it-picks-up-a-part-1992-01-28/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "two-belts-carry-loose-material-up-a-steep-climb-1966-01-27",
     "lang": "en",
     "title": "Two Belts Carry Loose Material Up a Steep Climb",
