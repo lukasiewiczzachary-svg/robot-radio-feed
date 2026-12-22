@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-loader-first-closes-the-gaps-then-sets-the-spacing-1942-12-22",
+    "lang": "en",
+    "title": "A Conveyor Loader First Closes the Gaps, Then Sets the Spacing",
+    "description": "A United States patent issued December 22, 1942, describes a loader that gathered billets into a group and metered them onto a moving conveyor.",
+    "original": "1942-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0c/f0/99/475754c75e0690/US2306133.pdf",
+    "paragraphs": [
+      "Kirtland Marsh’s design separated the gathering step from the synchronized feed. Once the incoming pieces were gathered, the loader and receiving conveyor could run in relation to each other to control the spacing of the outgoing billets.",
+      "The patent includes a preheating furnace as an example of where the equipment could be used. It does not document adoption or measured capacity."
+    ],
+    "audio": {
+      "id": "f8edf0d3-b009-5075-b5a4-5e88a6c0833d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f8edf0d3-b009-5075-b5a4-5e88a6c0833d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-egg-scale-that-lowers-before-it-tips-1953-12-22",
+    "lang": "en",
+    "title": "The Egg Scale That Lowers Before It Tips",
+    "description": "Orval Parker’s December 22, 1953, patent shows a conveyor system for sorting eggs by weight.",
+    "original": "1953-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/4a/83/ab/02446341a75ffb/US2663422.pdf",
+    "paragraphs": [
+      "The inlet holds back following eggs while one enters. The egg moves past weighing sections. At the applicable threshold, the scale section first lowers while level, then tips to deliver the egg away from the main track.",
+      "The drawings show the proposed movement sequence, not a tested sorting rate, commercial installation or quality guarantee."
+    ],
+    "audio": {
+      "id": "d2b67bee-ae29-57c1-b76d-3675bcbcb66f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d2b67bee-ae29-57c1-b76d-3675bcbcb66f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-robot-arms-balancer-gets-a-second-job-2015-12-22",
+    "lang": "en",
+    "title": "A Robot Arm’s Balancer Gets a Second Job",
+    "description": "A United States patent granted to Yaskawa on December 22, 2015, describes using a robot arm’s balancer assembly to help route a cable on the outside of the arm.",
+    "original": "2015-12-22",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0a/95/59/4dc68e3ba3dfee/US9216479.pdf",
+    "paragraphs": [
+      "The balancer helps compensate for arm weight. A stay associated with it supports the external cable. The design brings those jobs together without implying that the cable runs through the balancer cylinder.",
+      "The grant follows an earlier application publication that year. It describes a design arrangement rather than proof of real-world adoption, service life or measured performance."
+    ],
+    "audio": {
+      "id": "e7ea50b0-aa18-5e11-bc4d-4b2e49ac06b1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e7ea50b0-aa18-5e11-bc4d-4b2e49ac06b1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "sim-to-real",
     "show_name": "Sim to Real",
     "key": "teaching-a-simulated-robot-what-counts-as-progress-2026-12-21",
