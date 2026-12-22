@@ -3,6 +3,27 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-scale-catches-the-next-batch-while-it-changes-buckets-1953-01-20",
+    "lang": "en",
+    "title": "A Scale Catches the Next Batch While It Changes Buckets",
+    "description": "Luther W. Aldridge’s weighing machine used a bulk feed to approach the target and a smaller stream to finish the dose.",
+    "original": "1953-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0b/83/6f/7d02506d339b61/US2626042.pdf",
+    "paragraphs": [
+      "In the illustrated design, two baffles created a temporary hopper after the target was reached. They held new material while the completed bucket moved out, then released it into the replacement bucket.",
+      "Aldridge also described an alternative that stops the smaller feed and omits the temporary hopper. The patent reports no measured production rate."
+    ],
+    "audio": {
+      "id": "f94501d4-ab4c-5132-a2d9-917188be7d70",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f94501d4-ab4c-5132-a2d9-917188be7d70.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "a-candy-feeder-waits-for-a-full-pack-1948-01-20",
     "lang": "en",
     "title": "A Candy Feeder Waits for a Full Pack",
