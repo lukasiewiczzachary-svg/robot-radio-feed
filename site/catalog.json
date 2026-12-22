@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-carton-opens-on-its-way-into-the-conveyor-1963-01-22",
+    "lang": "en",
+    "title": "A Carton Opens on Its Way Into the Conveyor",
+    "description": "The U.S. patent issued January 22, 1963, naming Harry E. Engleson and Elmer D. Sramek as inventors. It describes opening a flattened carton and setting it in a conveyor bucket during the same downward transfer.",
+    "original": "1963-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3074326A/en",
+    "paragraphs": [
+      "Opposing suction cups first pull the broad panels apart. After the upper cups release, the moving carton passes against a stationary inclined plate that expands the carton farther before placement.",
+      "The grant describes the proposed mechanism. It does not establish deployment, throughput, failure rates, or placement of products inside cartons."
+    ],
+    "audio": {
+      "id": "31d3c8f8-dcfb-51d9-b901-f7f80dc6bf14",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/31d3c8f8-dcfb-51d9-b901-f7f80dc6bf14.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "gausium-says-tesco-express-cleaning-robot-rollout-spans-1-300-uk-stores-2026-12-21",
