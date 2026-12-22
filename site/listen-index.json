@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "title": "Voyager 2 Had Hours for Its Closest Look at Uranus",
+    "description": "Voyager 2 made its closest approach to Uranus on January 24, 1986, using a short window for its closest observations of the planet and moons.",
+    "date": "2026-12-22T18:27:24Z",
+    "original": "1986-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9b5189d2-b206-5ad0-a0a9-7095ba9aed15.mp3",
+    "feed": "/robot-radio-feed/shows/orbit-workshop/feed.xml",
+    "duration": 278,
+    "guid": "9b5189d2-b206-5ad0-a0a9-7095ba9aed15"
+  },
+  {
+    "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "Opportunity Lands at Meridiani Planum",
+    "description": "NASA’s Opportunity rover landed at Meridiani Planum on January 24, 2004, Pacific time. NASA records January 25 in UTC for the same landing.",
+    "date": "2026-12-22T18:27:24Z",
+    "original": "2004-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/7b73fd0b-392c-5b5b-b616-b684ce2abf73.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 266,
+    "guid": "7b73fd0b-392c-5b5b-b616-b684ce2abf73"
+  },
+  {
+    "lang": "en",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "title": "A Carton’s Flaps Carry the Result of a Mechanical Check",
