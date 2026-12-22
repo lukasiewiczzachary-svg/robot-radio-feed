@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "abb-patent-describes-fine-tuning-a-robots-path-2004-12-28",
+    "lang": "en",
+    "title": "ABB Patent Describes Fine-Tuning a Robot’s Path",
+    "description": "A U.S. grant issued December 28, 2004 describes fine-tuning a robot’s path.",
+    "original": "2004-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ab/50/48/e82d09b359fe7a/US6836702.pdf",
+    "paragraphs": [
+      "The proposal compares intended geometry with measured outcomes and makes adjustments in local reference frames.",
+      "The grant follows an earlier publication and does not establish measured performance at a factory."
+    ],
+    "audio": {
+      "id": "4af064b6-c3af-51cb-8228-b4214460bd80",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4af064b6-c3af-51cb-8228-b4214460bd80.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-1965-transfer-arm-takes-its-instructions-from-a-shaped-track-1965-12-28",
+    "lang": "en",
+    "title": "A 1965 Transfer Arm Takes Its Instructions From a Shaped Track",
+    "description": "A U.S. patent issued December 28, 1965 describes a mechanical transfer arm.",
+    "original": "1965-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/39/8d/4a/70ca7a09e966f2/US3225941.pdf",
+    "paragraphs": [
+      "A shaped track coordinates the arm’s motion as it takes a part from the pickup table to a dial holder and returns empty.",
+      "The patent describes a design rather than measured throughput."
+    ],
+    "audio": {
+      "id": "9fbff277-c1f9-57af-9ca1-a15bbf2cdb63",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9fbff277-c1f9-57af-9ca1-a15bbf2cdb63.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-fujitsu-fanuc-patent-gives-an-industrial-robot-four-reasons-to-stop-1982-12-28",
+    "lang": "en",
+    "title": "A Fujitsu FANUC Patent Gives an Industrial Robot Four Reasons to Stop",
+    "description": "A Fujitsu FANUC patent issued December 28, 1982 describes distinct reasons for an industrial robot to stop.",
+    "original": "1982-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/a0/84/75/c8d8ecbc3f44bc/US4366423.pdf",
+    "paragraphs": [
+      "The historical controller proposal distinguishes waiting, a temporary hold, inhibition and emergency stopping.",
+      "The grant is not a modern safety instruction or evidence of compliance."
+    ],
+    "audio": {
+      "id": "fad56d07-2b47-5d72-b0ed-15f7274afc58",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fad56d07-2b47-5d72-b0ed-15f7274afc58.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-1976-printing-feeder-grips-moving-paper-without-piercing-it-1976-12-28",
+    "lang": "en",
+    "title": "A 1976 Printing Feeder Grips Moving Paper Without Piercing It",
+    "description": "A U.S. patent issued December 28, 1976 describes a printing feeder that handles moving sheets.",
+    "original": "1976-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/80/a1/2d/09d7a6c40ac58c/US3999454.pdf",
+    "paragraphs": [
+      "The approach coordinates the sheet’s movement with delivery to a slower gripper mechanism, using grippers rather than piercing the paper.",
+      "The patent describes the sequence, not measured print-shop performance."
+    ],
+    "audio": {
+      "id": "6f44ab49-190c-5e37-bcdf-ebf326e1641d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6f44ab49-190c-5e37-bcdf-ebf326e1641d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "fanuc-patent-describes-flexible-fixtures-for-car-body-assembly-1993-12-28",
+    "lang": "en",
+    "title": "FANUC Patent Describes Flexible Fixtures for Car Body Assembly",
+    "description": "A patent issued December 28, 1993 describes fixtures for assembling car body parts.",
+    "original": "1993-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/2e/d2/4a/45e7e14f87f943/US5272805.pdf",
+    "paragraphs": [
+      "It distinguishes fixed locating points and programmable positions used to support alignment for different workpieces.",
+      "The grant describes a proposed system, not measured assembly results or production adoption."
+    ],
+    "audio": {
+      "id": "5f3705f4-5efb-5133-9760-6d3c15f3a644",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5f3705f4-5efb-5133-9760-6d3c15f3a644.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "food-service-robotics",
     "show_name": "Food Service Robotics",
     "key": "a-dicing-machine-sends-produce-through-several-stations-at-once-1949-12-27",
