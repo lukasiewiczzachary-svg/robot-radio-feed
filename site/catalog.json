@@ -1,6 +1,46 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "wearable-assistance",
+    "show_name": "Wearable Assistance",
+    "key": "what-people-could-feel-through-a-robotic-thumb-2026-12-21",
+    "lang": "en",
+    "title": "What People Could Feel Through a Robotic Thumb",
+    "description": "A December 21, 2026 study found that beginners could use some contact cues transmitted indirectly through the Third Thumb, a wearable robotic thumb.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://www.nature.com/articles/s41467-026-79436-2",
+    "paragraphs": [
+      "In a separate week-long comparison, the researchers found a change in the similarity between brain activity patterns for stimulation of the extra thumb and biological fingers. The results do not establish a clinical benefit or improvement on every sensory test."
+    ],
+    "audio": {
+      "id": "d4add679-e3f2-58f0-8f40-6102776c1107",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d4add679-e3f2-58f0-8f40-6102776c1107.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/wearable-assistance/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "stardusts-samples-come-home-2006-01-15",
+    "lang": "en",
+    "title": "Stardust’s Samples Come Home",
+    "description": "NASA’s Stardust sample return capsule landed in Utah on January 15, 2006, carrying comet and interstellar material collected by the spacecraft.",
+    "original": "2006-01-15",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/audio/nasas-comet-cargo-is-home/",
+    "paragraphs": [
+      "The recovery team took the capsule to a temporary cleanroom. A later handoff moved the canister to Johnson Space Center. The landing returned samples; it did not establish what scientists would learn from them."
+    ],
+    "audio": {
+      "id": "fb1dae79-5389-5153-abf5-2df89a8d6abb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fb1dae79-5389-5153-abf5-2df89a8d6abb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-pickup-that-moved-with-the-conveyor-1956-01-17",
