@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robotics-capital",
+    "show_name": "Robotics Capital",
+    "key": "lg-takes-a-minority-stake-in-robotis-a-maker-of-robot-joints-2018-01-12",
+    "lang": "en",
+    "title": "LG Takes a Minority Stake in Robotis, a Maker of Robot Joints",
+    "description": "LG Electronics announced in January 2018 that it had acquired a 10.12% minority stake in Robotis.",
+    "original": "2018-01-12",
+    "published": "2026-12-22",
+    "source": "https://www.lg.co.kr/media/release/8754",
+    "paragraphs": [
+      "LG reported buying 19,231 common shares for about ₩9 billion through a capital increase. Robotis supplied actuators, controllers, sensor modules and software.",
+      "The disclosure did not announce an exclusive supply arrangement or a new named installation."
+    ],
+    "audio": {
+      "id": "60467888-ec52-522d-9e2d-321961478dbf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/60467888-ec52-522d-9e2d-321961478dbf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robotics-capital/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "yinghes-warehouse-picker-opens-one-compartment-instead-of-emptying-the-bin-2021-01-12",
+    "lang": "en",
+    "title": "Yinghe’s Warehouse Picker Opens One Compartment Instead of Emptying the Bin",
+    "description": "A Chinese patent application published in 2021 describes a storage system that releases the contents of a selected bin compartment.",
+    "original": "2021-01-12",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/86/31/df/a52b8d5bd07ed4/CN112208999A.pdf",
+    "paragraphs": [
+      "A stacker returns the storage bin to its rack while the selected goods move toward an intermediate container and conveyor. A separate robot handles the downstream transfer.",
+      "The application describes a proposed design, not a measured operating result."
+    ],
+    "audio": {
+      "id": "c012ece3-e43d-5177-b313-bcb91421316a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c012ece3-e43d-5177-b313-bcb91421316a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-sheet-metal-cell-gives-the-part-its-own-gripper-1999-01-12",
