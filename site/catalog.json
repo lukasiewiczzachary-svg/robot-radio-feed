@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "microduck-follows-commands-in-a-simulated-cafe-2026-12-21",
+    "lang": "en",
+    "title": "Microduck Follows Commands in a Simulated Café",
+    "description": "NVIDIA published a demonstration with the application and the controller running on Jetson hardware, and the robot body, its feedback and the café simulated in Isaac Sim.",
+    "original": "2026-12-21",
+    "published": "2026-12-22",
+    "source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "paragraphs": [
+      "The published sequence showed a simulated robot sitting, standing, scanning the virtual room, approaching a blue ball and rolling.",
+      "The article describes testing the same sequence on the physical Microduck as future work, not a reported result."
+    ],
+    "audio": {
+      "id": "a0495d4a-78ed-55ea-8800-5b4d5a37aa34",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a0495d4a-78ed-55ea-8800-5b4d5a37aa34.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "minebeamitsumi-details-its-22-joint-robot-hand-ahead-of-ces-2026-12-22",
