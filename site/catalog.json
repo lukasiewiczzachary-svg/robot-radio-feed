@@ -1,6 +1,90 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-switch-that-chooses-which-rollers-carry-the-box-1948-12-28",
+    "lang": "en",
+    "title": "A Conveyor Switch That Chooses Which Rollers Carry the Box",
+    "description": "A patent issued December 28, 1948 describes a switch at a junction of gravity conveyors.",
+    "original": "1948-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/de/66/51/ad92fed3bbbacb/US2457408.pdf",
+    "paragraphs": [
+      "The junction can send a package along a fixed curve or onto rollers raised to carry it straight ahead.",
+      "The patent describes the routing mechanism, not a measured handling rate."
+    ],
+    "audio": {
+      "id": "05c64685-cfed-5bf7-8986-4553fae524ff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/05c64685-cfed-5bf7-8986-4553fae524ff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-sheet-stacker-keeps-running-while-the-full-pile-leaves-1954-12-28",
+    "lang": "en",
+    "title": "A Sheet Stacker Keeps Running While the Full Pile Leaves",
+    "description": "A patent issued December 28, 1954 describes temporarily supporting incoming sheets while a completed stack is exchanged.",
+    "original": "1954-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/fb/23/6d/c8ce0d271568d0/US2698176.pdf",
+    "paragraphs": [
+      "Auxiliary fingers receive the sheets during a short gap, then withdraw after a new main support is in position.",
+      "The grant is a design description rather than evidence of measured output."
+    ],
+    "audio": {
+      "id": "db39482e-1344-5ed2-8c96-40993c2a85a7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/db39482e-1344-5ed2-8c96-40993c2a85a7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-rail-bound-robot-carries-the-box-but-a-person-picks-the-goods-2011-12-28",
+    "lang": "en",
+    "title": "A Rail-Bound Robot Carries the Box, but a Person Picks the Goods",
+    "description": "A European grant publication dated December 28, 2011 describes transport for boxes in a warehouse order-picking system.",
+    "original": "2011-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/ce/06/23/b3621b8a9d0242/EP1975091B1.pdf",
+    "paragraphs": [
+      "A rail-bound carrier moves boxes while a person receives separate instructions to pick items.",
+      "The grant follows an October 2008 application publication and does not report a measured operational result."
+    ],
+    "audio": {
+      "id": "9bb073ca-c096-5970-88b3-7f63393eb65f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/9bb073ca-c096-5970-88b3-7f63393eb65f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-robot-can-make-a-good-grip-in-the-wrong-place-2023-12-28",
+    "lang": "en",
+    "title": "A Robot Can Make a Good Grip in the Wrong Place",
+    "description": "A Bosch application published December 28, 2023 describes distinguishing a good mechanical grip from a grip in a preferred location.",
+    "original": "2023-12-28",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/d1/70/70/91ce5511493a0c/DE102022206274A1.pdf",
+    "paragraphs": [
+      "One map estimates grasp quality; a separate map represents locations a user has marked preferred or avoided.",
+      "The application describes a proposal, not a verified field deployment or a performance benchmark."
+    ],
+    "audio": {
+      "id": "96fb58b8-ef74-54f0-888a-b1fc405d7984",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/96fb58b8-ef74-54f0-888a-b1fc405d7984.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "abb-patent-describes-fine-tuning-a-robots-path-2004-12-28",
