@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "title": "An Orange Feeder Runs Its Belt Uphill",
+    "description": "A January 22, 1946 patent described a feeder that moved oranges from a common chute into staggered single-file lanes.",
+    "date": "2026-12-22T16:37:08Z",
+    "original": "1946-01-22",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f70b67f2-743a-5220-8f30-b8f7f9b59e90.mp3",
+    "feed": "/robot-radio-feed/shows/pick-pack-sort/feed.xml",
+    "duration": 301,
+    "guid": "f70b67f2-743a-5220-8f30-b8f7f9b59e90"
+  },
+  {
+    "lang": "en",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "title": "Spirit Acknowledges Earth, but Still Sends No Data",
+    "description": "On January 22, 2004, JPL reported that Spirit sent a short acknowledgment after receiving a transmission from Earth, but had not resumed returning data.",
+    "date": "2026-12-22T16:37:08Z",
+    "original": "2004-01-22",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ac2b029a-9db6-5248-b266-f79806c1cd99.mp3",
+    "feed": "/robot-radio-feed/shows/planetary-rovers/feed.xml",
+    "duration": 308,
+    "guid": "ac2b029a-9db6-5248-b266-f79806c1cd99"
+  },
+  {
+    "lang": "en",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "title": "NASA Tests Spring Tires on a Mars Yard in England",

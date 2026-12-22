@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "an-orange-feeder-runs-its-belt-uphill-1946-01-22",
+    "lang": "en",
+    "title": "An Orange Feeder Runs Its Belt Uphill",
+    "description": "A January 22, 1946 patent described a feeder that moved oranges from a common chute into staggered single-file lanes.",
+    "original": "1946-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2393334A/en",
+    "paragraphs": [
+      "James Carlyle Mobley and Bronson C. Skinner illustrated an uphill-moving belt that countered gravity near the lane entrances to loosen crowding. The grant also illustrated alternatives using rollers or a moving plate.",
+      "The grant separates lane feeding from the later loading of moving cups. It does not document adoption or measured production throughput."
+    ],
+    "audio": {
+      "id": "f70b67f2-743a-5220-8f30-b8f7f9b59e90",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f70b67f2-743a-5220-8f30-b8f7f9b59e90.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirit-acknowledges-earth-but-still-sends-no-data-2004-01-22",
+    "lang": "en",
+    "title": "Spirit Acknowledges Earth, but Still Sends No Data",
+    "description": "On January 22, 2004, JPL reported that Spirit sent a short acknowledgment after receiving a transmission from Earth, but had not resumed returning data.",
+    "original": "2004-01-22",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/mars-exploration-rover-mission-status-5/",
+    "paragraphs": [
+      "During the preceding evening Spirit had transmitted through Mars Global Surveyor without data and had missed other communications opportunities. A testbed at JPL did not reproduce the problem.",
+      "JPL described software and memory trouble as possibilities, not findings. Subsequent communications were planned at the time of the release, not known results."
+    ],
+    "audio": {
+      "id": "ac2b029a-9db6-5248-b266-f79806c1cd99",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ac2b029a-9db6-5248-b266-f79806c1cd99.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
     "key": "nasa-tests-spring-tires-on-a-mars-yard-in-england-2025-01-21",
