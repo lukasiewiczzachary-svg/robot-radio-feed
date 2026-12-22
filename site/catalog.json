@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "abb-patent-uses-three-arms-to-position-one-tool-in-tight-spaces-2009-12-29",
+    "lang": "en",
+    "title": "ABB Patent Uses Three Arms to Position One Tool in Tight Spaces",
+    "description": "A patent issued December 29, 2009 describes three arms connected to a single tool platform.",
+    "original": "2009-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US7637710B2/en",
+    "paragraphs": [
+      "The three linkages move a common platform, rather than sending three robots to work independently.",
+      "The patent describes a design and an elongated workspace variant, not measured performance in a factory."
+    ],
+    "audio": {
+      "id": "fe7d2bc0-920a-588b-9d3a-77acebf8ee15",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fe7d2bc0-920a-588b-9d3a-77acebf8ee15.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-robot-uses-a-small-target-to-stand-in-for-an-entire-car-body-1998-12-29",
+    "lang": "en",
+    "title": "A Robot Uses a Small Target to Stand In for an Entire Car Body",
+    "description": "A patent issued December 29, 1998 describes a robot presenting selected surfaces to a camera to check alignment around a car body.",
+    "original": "1998-12-29",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5854880A/en",
+    "paragraphs": [
+      "The camera can observe a machined reference block rather than requiring a second complete body as a measuring target.",
+      "The grant describes a calibration approach, not a reported gain in production accuracy."
+    ],
+    "audio": {
+      "id": "8b2b0cfe-3d91-5208-a6bd-e1455e2439bf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b2b0cfe-3d91-5208-a6bd-e1455e2439bf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-conveyor-switch-that-chooses-which-rollers-carry-the-box-1948-12-28",
