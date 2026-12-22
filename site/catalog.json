@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "hospital-rounds",
+    "show_name": "Hospital Rounds",
+    "key": "two-centers-evaluate-a-robot-for-supervised-thyroid-ultrasound-2026-12-22",
+    "lang": "en",
+    "title": "Two Centers Evaluate a Robot for Supervised Thyroid Ultrasound",
+    "description": "A study published December 22 in Nature Biomedical Engineering tested a supervised robotic thyroid ultrasound workflow at two centers.",
+    "original": "2026-12-22",
+    "published": "2026-12-22",
+    "source": "https://www.nature.com/articles/s41551-026-01856-8",
+    "paragraphs": [
+      "The researchers enrolled 301 participants and reported 91.7 percent scanning success, with 25 failures. The specialist’s blinded reading of robot-acquired images is a separate comparison from end-to-end diagnostic performance.",
+      "The study used one robotic system at two centers. It does not establish unsupervised operation, routine replacement of clinicians, safety certification or regulatory clearance."
+    ],
+    "audio": {
+      "id": "8c6ccc19-bfb6-5022-91d7-1001704cb046",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8c6ccc19-bfb6-5022-91d7-1001704cb046.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/hospital-rounds/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-short-push-sends-a-box-to-a-side-conveyor-1969-01-21",
