@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-take-out-arm-swings-while-the-bottles-stay-upright-1985-01-22",
+    "lang": "en",
+    "title": "A Take-Out Arm Swings While the Bottles Stay Upright",
+    "description": "A U.S. patent issued January 22, 1985, names Jack I. Perry as inventor and Owens-Illinois as assignee. It describes carrying newly formed bottles from a blow mold to a cooling plate without tipping them.",
+    "original": "1985-01-22",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4494973A/en",
+    "paragraphs": [
+      "A fixed sprocket and moving sprocket connected by a chain maintain the tongs’ orientation. A counterweight balances the assembly about the pivot; a spring-loaded sprocket maintains chain tension during the swing.",
+      "The patent describes the mechanism, not measured smoothness, throughput, installation history or plant yield."
+    ],
+    "audio": {
+      "id": "a75296ea-9d31-5fba-b669-4b4fe47025d2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a75296ea-9d31-5fba-b669-4b4fe47025d2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-wrapping-machine-leaves-the-next-wrapper-ready-1945-01-10",
+    "lang": "en",
+    "title": "A Wrapping Machine Leaves the Next Wrapper Ready",
+    "description": "A British specification for the National Bread Wrapping Machine Company was published January 10, 1945. Its national-office abstract describes a roll-fed machine that leaves the leading end of the wrapper ready for the next article.",
+    "original": "1945-01-10",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/GB566702A/en",
+    "paragraphs": [
+      "The pivoting carrier brings the article into position, rollers draw out a loop, paired cutters separate the wrapper, and the next push uses the cut end to cover the underside. A leading end remains on the supply side for the following cycle.",
+      "The January date is the British publication, not its 1943 filing or 1942 convention date. The separate U.S. document is a counterpart with its own 1944 issue date. These records do not establish factory adoption or measured rates."
+    ],
+    "audio": {
+      "id": "e5a7c1fb-5c91-58ab-af59-42d852a60749",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e5a7c1fb-5c91-58ab-af59-42d852a60749.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-carton-opens-on-its-way-into-the-conveyor-1963-01-22",
