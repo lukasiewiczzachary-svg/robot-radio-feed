@@ -1,6 +1,32 @@
 [
   {
     "lang": "en",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "title": "A Chicago TV Station Moves Routine Titles Into the Projection Booth",
+    "description": "Chicago’s WBKB began commercial use of its Multiscope on January 24, 1949, according to that day’s original Broadcasting report.",
+    "date": "2026-12-22T18:57:12Z",
+    "original": "1949-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b6d13d0-8357-5cd1-ae30-5cc842f3d8e2.mp3",
+    "feed": "/robot-radio-feed/shows/the-human-shift/feed.xml",
+    "duration": 282,
+    "guid": "8b6d13d0-8357-5cd1-ae30-5cc842f3d8e2"
+  },
+  {
+    "lang": "en",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "title": "An Industrial Robot Arm Turns at Slanted Joints",
+    "description": "The January 24, 1990 British grant publication for Ove Larsson’s Komatsu industrial robot arm is a separate milestone from the earlier international and British application publications.",
+    "date": "2026-12-22T18:57:12Z",
+    "original": "1990-01-24",
+    "audio": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0af26cad-17d9-5603-ac5a-7ba28400a473.mp3",
+    "feed": "/robot-radio-feed/shows/the-robot-cell/feed.xml",
+    "duration": 273,
+    "guid": "0af26cad-17d9-5603-ac5a-7ba28400a473"
+  },
+  {
+    "lang": "en",
     "show": "fleet-control",
     "show_name": "Fleet Control",
     "title": "Vecna Puts the Work Queue Ahead of the Robot Fleet",

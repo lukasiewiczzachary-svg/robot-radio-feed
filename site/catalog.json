@@ -1,6 +1,48 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "an-industrial-robot-arm-turns-at-slanted-joints-1990-01-24",
+    "lang": "en",
+    "title": "An Industrial Robot Arm Turns at Slanted Joints",
+    "description": "The January 24, 1990 British grant publication for Ove Larsson’s Komatsu industrial robot arm is a separate milestone from the earlier international and British application publications.",
+    "original": "1990-01-24",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/GB2207655B/en",
+    "paragraphs": [
+      "The related specifications depict independently rotating joints on slanted surfaces and an internal passage for lines between the base and the hand link.",
+      "The patent family describes the design. It does not verify production adoption, precision or performance."
+    ],
+    "audio": {
+      "id": "0af26cad-17d9-5603-ac5a-7ba28400a473",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0af26cad-17d9-5603-ac5a-7ba28400a473.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "a-chicago-tv-station-moves-routine-titles-into-the-projection-booth-1949-01-24",
+    "lang": "en",
+    "title": "A Chicago TV Station Moves Routine Titles Into the Projection Booth",
+    "description": "Chicago’s WBKB began commercial use of its Multiscope on January 24, 1949, according to that day’s original Broadcasting report.",
+    "original": "1949-01-24",
+    "published": "2026-12-22",
+    "source": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1949/1949-01-24-BC.pdf#page=64",
+    "paragraphs": [
+      "The projector mechanism combined a news ticker, time, weather and sponsorship in one picture. Station director John Balaban told the magazine it put routine title work in the projection booth, with one projectionist for the apparatus.",
+      "The contemporary report and original station illustration support the presentation and staffing arrangement, not claims of layoffs, measured productivity, or the first use of projection in television."
+    ],
+    "audio": {
+      "id": "8b6d13d0-8357-5cd1-ae30-5cc842f3d8e2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b6d13d0-8357-5cd1-ae30-5cc842f3d8e2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-bakery-conveyor-brings-the-empty-pans-back-1956-01-24",
