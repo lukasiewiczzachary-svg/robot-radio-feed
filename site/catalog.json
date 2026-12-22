@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-dryer-conveyor-carries-wet-moulding-on-the-edges-of-its-belts-1973-01-30",
+    "lang": "en",
+    "title": "A Dryer Conveyor Carries Wet Moulding on the Edges of Its Belts",
+    "description": "James Rash’s patent uses canted belt edges to support freshly coated wooden moulding through a dryer. A different mechanism catches each incoming strip before it rests on the belts. The patent does not report plant defect rates.",
+    "original": "1973-01-30",
+    "original_display": "January 30, 1973 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3713421A/en",
+    "paragraphs": [
+      "January thirtieth, nineteen seventy-three. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, a patent describes a conveyor that carries newly coated wooden moulding without touching it with the flat face of a belt. The inventor is James T. Rash. The United States patent, assigned to Mouldings Incorporated, is number three, seven, one, three, four, two, one. The line in the drawings coats long strips, lets them settle on a conveyor, and takes them through a dryer. Rash’s part of the problem is how to support an article while its fresh surface still shows the marks of whatever touches it.",
+      "A normal belt spreads its contact over an area. That is useful if an object needs a stable platform, but a strip that has just been coated makes that broad patch a liability. The patent shows several parallel belts extending along the dryer route. Each belt has a rectangular cross section. Along the upper part of the route, the belts run in angled slots that tip their cross sections. Seen from the side, the tallest part of each is now one corner rather than a flat face. A strip laid across the belts rests on those corners. The intended contact is a narrow line at each belt instead of a broad strip across the wet surface.",
+      "This does not mean the entire belt drive is tilted over. The drawings use one roller at either end of the conveyor for the group of belts. The guide slots tip the supporting runs locally, where the wet pieces travel. The patent contrasts that with an earlier arrangement that needed separate angled roller axes. That detail matters to the machinery: getting the orientation where the part needs it is different from making every component hold that orientation. Rash’s design tries to keep the roller arrangement simple while shaping the top section of each belt for the workpiece.",
+      "There is another moment when the coating can get marked: the handoff from the coating station. The illustration shows a strip moving across the conveyor’s direction before it comes to rest. The front end meets a stop on the far side. The patent describes the strip rebounding backward until its other end reaches a second stop. The two faces have different jobs. The first is intended to let the strip rebound. The second is intended to absorb much of the remaining motion, so the strip drops toward the belts without continuing to move sideways. The design allows the stops to be repositioned for different lengths. The coating equipment itself is treated as separate; the drawings are about receiving what comes out of it.",
+      "Why not just guide the strip with a wide tray? The patent’s aim is to limit the drag or rubbing against a freshly treated surface. Once the strip is resting across those belt edges, the belts do not need to reposition the strip sideways. They carry it along toward the dryer. It is a transfer between two directions. What matters during the first moment is placing the strip without dragging it across the supports. What matters afterward is holding it with a small contact area and moving it forward with the other pieces.",
+      "The two movements can be understood separately. At the infeed, the stop faces govern motion across the narrow ends of the belts. Farther along, the tip of each belt provides the resting surface, and the moving belts take the piece toward the dryer. The stop is not what supports the piece through the dryer, and tilting the belt does not make the incoming piece stop.",
+      "The patent’s author describes reduced smudging as an intended benefit. The grant does not give independent measurements of coating quality, throughput or defect rates in a particular plant. It is not proof the same design would work for every liquid coating or every shape. It is a clear example of how an automation problem can come down to where two surfaces meet. The conveyor is doing the familiar work of moving one object after another. What is unusual is that the part is supported by an edge that most ordinary conveyors would try to keep out of the way. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "25b56ab8-b926-520f-a8cc-0a746f3d1b57",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/25b56ab8-b926-520f-a8cc-0a746f3d1b57.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-dryer-conveyor-carries-wet-moulding-on-the-edges-of-its-belts-1973-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-looks-at-a-knot-in-saturns-f-ring-2008-01-30",
+    "lang": "en",
+    "title": "Cassini Looks at a Knot in Saturn’s F Ring",
+    "description": "NASA released a narrow-angle Cassini view tracing a local bright feature in Saturn’s F ring. The geometry is recorded, but the image alone does not identify a unique cause.",
+    "original": "2008-01-30",
+    "original_display": "January 30, 2008 (image release; exposed December 31, 2007)",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/resource/f-ring-knot/",
+    "paragraphs": [
+      "January thirtieth, two thousand eight. This is Robot Radio. You’re listening to Orbit Workshop. Today in Robotics History, NASA releases a narrow view of Saturn’s F ring from the robotic Cassini spacecraft. In the middle of the band there’s a feature the image caption calls a knot. The exposure was not made on the thirtieth of January. The record says Cassini took it on December thirty-first, two thousand seven. January thirtieth is the day this particular view was released. An image number in the archive lets someone go back to the exact record rather than guessing which of Cassini’s thousands of ring pictures it was.",
+      "Saturn’s rings can look like flat stripes from a long way away. The F ring, in this view, isn’t a clean uniform stroke. NASA’s caption places the feature in the ring’s disturbed core and compares its appearance with a feature in another Cassini image. That is a comparison of what the images show, not a claim that the same material was observed twice. It also does not settle what caused this particular bright disturbance. A picture is a way to give people something specific to measure or compare. It isn’t a complete record of how the shape came to be.",
+      "The image record gives the geometry. Cassini looked toward the unilluminated side of the rings from about thirty-two degrees above the plane of the rings. The angle between the directions of the Sun and the spacecraft as seen from the rings was sixty-three degrees. The record calls that the phase angle. Those two angles are not measuring the same thing. One describes the spacecraft’s position above the ring plane. The other describes how the observer and the light source are arranged relative to the target. For something made up of particles lit by the Sun, changing that geometry can change what shows up clearly in the frame.",
+      "As the image was taken, Cassini was about one point seven million kilometers from Saturn. The recorded scale was ten kilometers to a pixel. That figure helps put the detail into perspective. A pixel is a sample of the incoming light, not an image of a separate speck of ring material. It would be a mistake to look at an isolated bright pixel and describe the shape of an individual particle from it. A feature that lasts across several pixels is at a much larger apparent scale, and the caption names its appearance without promising more explanation than the image can support.",
+      "Cassini used its narrow-angle camera in visible light for this view. The spacecraft had two digital cameras in its Imaging Science Subsystem. NASA’s technical description calls the wide-angle one useful for context and the narrow-angle one useful for resolving particular features. Both cameras could use filters to select wavelengths. The record for this frame tells us which of those cameras the team used and the kind of light it observed. That information, together with the date, distance and viewing geometry, is part of what turns a picture into an observation that another researcher can interpret.",
+      "The image is also a record of what a spacecraft can do when it stays around a distant planet. Cassini did not have to infer the history of the entire ring from this one frame. It could return to the subject from different positions and in different lighting, and the imaging team could compare what came back. For this release we can point to the exact exposure and the related view mentioned in the caption. We can say which feature the team called out and what instrument recorded the light. We can’t turn it into a discovery claim about the F ring’s first sighting or a definitive explanation of the knot. The image is published with credit to NASA, the Jet Propulsion Laboratory and the Space Science Institute. This is Robot Radio. You’ve been listening to Orbit Workshop."
+    ],
+    "audio": {
+      "id": "50282fbe-65de-5293-a034-903256d414cf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/50282fbe-65de-5293-a034-903256d414cf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/orbit-workshop/en/cassini-looks-at-a-knot-in-saturns-f-ring-2008-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "design-students-ask-what-it-means-to-share-a-home-with-a-robot-2026-11-20",
+    "lang": "en",
+    "title": "Design Students Ask What It Means to Share a Home With a Robot",
+    "description": "QYRO and Central Saint Martins MA Narrative Environments students explored sharing spaces with robots through seven weeks of design research. The student presentation was not a home rollout or a usability trial.",
+    "original": "2026-11-20",
+    "original_display": "November 20, 2026 (final presentation; reported by QYRO December 22)",
+    "published": "2026-12-22",
+    "source": "https://www.prnewswire.co.uk/news-releases/qyro-collaborates-with-central-saint-martins-ma-narrative-environments-students-to-explore-human-robot-interaction-through-design-302973371.html",
+    "paragraphs": [
+      "November twentieth, twenty twenty-six. This is Robot Radio. You’re listening to The Human Shift. Today in Robotics History, design students at Central Saint Martins in London present proposals about what happens when people and robots live under the same roof. The presentation ended seven weeks of collaboration with the personal robotics brand QYRO, formerly known as PrimeBOT. The company’s report was released a month later, on December twenty-second. It dates the presentation to November twentieth. No one announced a home deployment at that presentation. It was a chance for students to try working with physical robot hardware and use what they learned to make proposals.",
+      "The students were in the Narrative Environments master’s program at Central Saint Martins, part of the University of the Arts London. QYRO says it supplied three of its Q One robots. The organizers called the final presentation Co-dwelling. That word matters because the question was not simply whether a robot can move across a room successfully. Rather, if an object that can sense and act joins a household, what kind of place does it take up in everyday life? Where should it get out of the way? When is it a machine someone wants to interact with, and when should they be able to leave it alone?",
+      "The company describes four project titles. They were Soft Design, New Family Games, Mindful Interaction and Interaction Boundaries. The release does not explain their individual prototypes in enough detail to say exactly what each group made or how a proposed behavior worked. The titles nevertheless show different areas the program offered the students to explore. Games suggest taking turns or sharing attention. Boundaries raise questions about who sets the limits on interaction. It would be different to say that the teams implemented a verified sharing protocol or a specific privacy feature; the release does not establish either of those things.",
+      "You can see why providing working hardware changes the character of the design assignment. On paper, it is easy to design an encounter without specifying how much room the robot takes up or how quickly a person can get past it. A physical platform can make questions about distance, sound, movement or interruption more concrete even if you are not trying to certify its performance. That is a reason to value hands-on work. It is not a finding that these particular proposals reduced discomfort or made a robot easier to use. The reported outcome is a presentation with design proposals, not a controlled comparison between households.",
+      "The school’s digital innovation partnerships manager, Stefan Sloneczny, is quoted in the company report as saying the students explored both possible ways of living alongside robots and what those relationships should look like. That is a design question different from asking how many tasks a robot can perform. An inventor might test whether a machine can recognize when a person approaches it. A household might also want to know what the machine does when nobody wants to be recognized. The first question is about a capability. The second is about who has control over when the capability is used.",
+      "The company ties the project to a broader vision for personal robotics. That remains the company’s goal, not evidence that a product can deliver all the interaction imagined in a studio. The public account provides the length of the collaboration, the robots supplied, the participants and the final presentation date. It does not provide results for repeated use in houses, a purchase announcement, or proof that any student proposal is shipping. What makes this project a useful addition to the record is the way it lets us ask a different question about putting a robot in a room. Can it do the task? That still matters. But a person who has to share the room also gets a say in whether the task, the movement or the interaction belongs there in the first place. This is Robot Radio. You’ve been listening to The Human Shift."
+    ],
+    "audio": {
+      "id": "08bbdac4-d03b-5ef8-82f8-ec5060d410b5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/08bbdac4-d03b-5ef8-82f8-ec5060d410b5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-human-shift/en/design-students-ask-what-it-means-to-share-a-home-with-a-robot-2026-11-20/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "what-a-soft-robot-finger-can-sense-without-a-camera-2019-01-30",
+    "lang": "en",
+    "title": "What a Soft Robot Finger Can Sense Without a Camera",
+    "description": "Researchers embedded strain sensors in a soft laboratory finger and used movement sequences to estimate motion and force. External motion capture supplied training reference, not live inputs to the trained estimator.",
+    "original": "2019-01-30",
+    "original_display": "January 30, 2019 (university release and journal issue)",
+    "published": "2026-12-22",
+    "source": "https://today.ucsd.edu/story/see_think_predict",
+    "paragraphs": [
+      "January thirtieth, twenty nineteen. This is Robot Radio, and you’re listening to Machine Senses. Can a soft robot tell where its finger is without someone pointing a camera at it? A team from UC San Diego and the BioRobotics Institute at Scuola Superiore Sant’Anna asked a version of that question. Thomas George Thuruthel, Benjamin Shih, Cecilia Laschi and Michael Tolley published their work in Science Robotics. The apparatus included a soft robotic finger, sensors inside it, and a learning system that turned changing sensor signals into estimates about the finger. The important distinction is that cameras helped teach the system. They were not meant to be part of its everyday inputs afterward.",
+      "A rigid robot arm often has a small set of joints with angles that can be measured. Knowing those angles and the lengths of the rigid links can tell you a great deal about where the tool is. A flexible finger is different. Bending can be distributed over a section instead of concentrated at a hinge. Contact can also change the shape that results from the same actuation. This is why attaching a sensor and measuring its electrical response is only part of the job. You still have to decide what that response says about the shape or force you care about.",
+      "The team embedded soft strain sensors in the finger. These sensors responded as the material around them stretched or deformed. UC San Diego described their placement as arbitrary, rather than a design where one carefully positioned sensor corresponded to one named joint. Different signals could overlap in what they told the system. The researchers treated that overlap as useful. A combination of signals can carry information about a deformation that is hard to interpret by looking at any single reading on its own.",
+      "During training, a motion capture system provided a way to observe the finger from outside. That made it possible to relate what was happening physically to the signals the finger measured internally. Once training was complete, the learned model could use the embedded measurements without receiving live motion capture input. It is the same distinction you might draw between a scale used to calibrate a machine and a scale that has to stay on the line forever. The training equipment can have a job even if the end system is designed not to carry it around.",
+      "The model was a recurrent neural network. In ordinary terms, that means it could use the sequence of readings, not just one isolated snapshot. A particular sensor value can happen on the way into a bend or on the way out of it, and the surrounding readings can help distinguish the two. The paper reports experiments estimating the finger’s movements and forces. That is a measurement problem, not permission to assume the finger can autonomously pick up any object, move safely with a person nearby, or recognize arbitrary surfaces.",
+      "A sensible next question is what happens when you change the hardware. If one sensor is placed differently, or the finger is made from a different material, the relationship between the readings and the motion could change. This study does not establish that a trained model transfers to every soft robot without new data. The university also described closing the feedback loop as future work. Estimating motion or force and using that estimate to correct the robot’s behavior are different achievements. Here the researchers were developing the former, opening the door to tests of the latter.",
+      "So the lesson is not that a soft robot suddenly acquires a human sense of touch. It is that the same flexible body that makes motion difficult to describe can also carry some of the measurements needed to describe it. With an external reference during training and several changing readings during operation, the researchers gave one laboratory finger a way to estimate aspects of its own movement. This is Robot Radio. You’ve been listening to Machine Senses."
+    ],
+    "audio": {
+      "id": "e2375e0b-d0f4-58a3-9d8c-e45926c8a0c0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e2375e0b-d0f4-58a3-9d8c-e45926c8a0c0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/machine-senses/en/what-a-soft-robot-finger-can-sense-without-a-camera-2019-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-automated-jobsite",
     "show_name": "The Automated Jobsite",
     "key": "coal-india-tests-line-of-sight-remote-operation-for-mine-dozers-2026-09-15",
