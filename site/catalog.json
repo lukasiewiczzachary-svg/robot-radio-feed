@@ -1,6 +1,106 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-pickup-that-moved-with-the-conveyor-1956-01-17",
+    "lang": "en",
+    "title": "A Pickup That Moved With the Conveyor",
+    "description": "On January 17, 1956, the United States published Homer Harrison’s patent for transferring an object while its source conveyor kept moving.",
+    "original": "1956-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2731127A/en",
+    "paragraphs": [
+      "In the illustrated arrangement, the pickup briefly follows the moving rack, then guides steer the carrier toward the receiving position. The document describes the design, not measured performance."
+    ],
+    "audio": {
+      "id": "8bd81919-a8bb-5133-b0b0-f99dad308304",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8bd81919-a8bb-5133-b0b0-f99dad308304.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-butter-dispenser-fed-from-a-roll-1967-01-17",
+    "lang": "en",
+    "title": "The Butter Dispenser Fed From a Roll",
+    "description": "On January 17, 1967, the United States granted Clayton Hahn a patent for dispensing butter or margarine portions from compartments on a flexible belt.",
+    "original": "1967-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3298567A/en",
+    "paragraphs": [
+      "The reel held the wrapped supply; the dispenser separated the strip from the belt, advanced one compartment, and released the portion through a flap. The patent does not report field results."
+    ],
+    "audio": {
+      "id": "82d0a955-947e-54d8-8ef4-344377e2aeb7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/82d0a955-947e-54d8-8ef4-344377e2aeb7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "changing-where-a-wafer-rests-2006-01-17",
+    "lang": "en",
+    "title": "Changing Where a Wafer Rests",
+    "description": "On January 17, 2006, the Korean Intellectual Property Office published a Samsung Electronics application for a wafer transfer device with rounded contact inserts.",
+    "original": "2006-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/KR20060005245A/ko",
+    "paragraphs": [
+      "The application proposes protecting a wafer’s underside from scratching if it shifts against the paddle. It records an intended design effect, not measured production yield."
+    ],
+    "audio": {
+      "id": "f4549522-ab45-5d4d-a90c-752df2fce998",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4549522-ab45-5d4d-a90c-752df2fce998.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "the-drums-that-put-rice-on-nori-1995-01-17",
+    "lang": "en",
+    "title": "The Drums That Put Rice on Nori",
+    "description": "On January 17, 1995, the United States granted Chikara R. Tateno a patent for preparing sushi products. One arrangement feeds prepared rice and nori along separate paths before joining them.",
+    "original": "1995-01-17",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5381728A/en",
+    "paragraphs": [
+      "The machine delivers a rice-covered sheet and describes a separate rice-forming operation. It does not show fillings being added or a finished maki roll being assembled."
+    ],
+    "audio": {
+      "id": "8b96ec53-8c71-57df-a8e5-dbd2a54cf8a2",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8b96ec53-8c71-57df-a8e5-dbd2a54cf8a2.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "danone-selects-balyo-for-a-ten-truck-plan-2023-01-17",
+    "lang": "en",
+    "title": "Danone Selects BALYO for a Ten-Truck Plan",
+    "description": "On January 17, 2023, BALYO announced that Danone had selected it to automate pallet storage and shipping at a manufacturing plant in northern France.",
+    "original": "2023-01-17",
+    "published": "2026-12-22",
+    "source": "https://www.balyo.com/hubfs/Press%20Release/EN/PR_BALYO_Danone_17012023_EN_VDEF.pdf",
+    "paragraphs": [
+      "The supplier reported one pilot and planned ten autonomous reach trucks during 2023. The announcement did not establish completion, measured performance or independent safety findings."
+    ],
+    "audio": {
+      "id": "6ae2674a-83cd-5653-97a6-ec55d680ee64",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/6ae2674a-83cd-5653-97a6-ec55d680ee64.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "long-haul-autonomy",
     "show_name": "Long Haul Autonomy",
     "key": "daily-driverless-freight-on-one-ikea-highway-lane-2026-12-14",
