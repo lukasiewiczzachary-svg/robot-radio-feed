@@ -1,6 +1,116 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-1934-sorter-compares-a-steel-bar-with-the-gap-between-two-contacts-1934-01-30",
+    "lang": "en",
+    "title": "A 1934 Sorter Compares a Steel Bar With the Gap Between Two Contacts",
+    "description": "Michael Wallace’s patent describes comparing the length of a bar with the spacing of two moving contacts. When the rear clears the first before reaching the second, the lift sends the bar off the conveyor.",
+    "original": "1934-01-30",
+    "original_display": "January 30, 1934 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US1945455A/en",
+    "paragraphs": [
+      "January thirtieth, nineteen thirty-four. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, Michael D. Wallace described an automatic sorter for long materials such as bars, beams and tubes. The United States patent is number one, nine, four, five, four, five, five. The design does not try to display the length of every bar. It asks a simpler question at each sorting station: does this object reach a second contact before it has finished passing over the first? The answer can send a bar off the conveyor or let it continue to the next station.",
+      "Picture driven rollers carrying bars along a straight track. At one point there are two contacts set some distance apart in the path of each bar. The front of the bar reaches the first contact and moves it. Now there are two possible orders for what happens next. If the bar is longer than the gap between the two contacts, its front can reach the second while its rear is still across the first. For a shorter bar, that order is reversed. Its rear clears the first contact before the front reaches the second. The spacing between the contacts is what gives the station its length threshold. It does not have to measure the speed of the bar to learn which of those two things happened first.",
+      "In the patent’s first example the contacts are swinging members. Counterweights normally hold them upright. A passing bar pushes them out of the way. The first contact’s return movement is what can call for the lifting arms to operate. The second contact can prevent that from happening if it moves while the first is still held down. This is more than a switch that says there is an object on the conveyor. The sequence distinguishes one group of objects from another. In the drawings, a linkage and a fluid control valve turn that sequence into a command to a cylinder.",
+      "Now look below the conveyor. A shaft runs lengthwise on the side of the path, with lifting arms that extend under it. When the cylinder moves the mechanism, the shaft rotates and the arms rise. They lift a selected bar off the rollers and allow it to roll or slide sideways onto inclined tracks leading to a collection area. When the arms are down, material keeps moving along the rollers. The same conveyor can therefore bring several lengths over each sorting station, with the setting at that station deciding which group leaves.",
+      "Wallace describes several ways to achieve the switching and lifting. There are examples using a fluid-powered lift and others using electrical components. Some contacts swing and others move vertically. The underlying comparison is the same in the patent’s claim that describes two members and their release order. With the second member still free, letting the first member go can start the lift. If the second member engages too early, the lift is held back. Separating the choice from the means of lifting is what lets the inventor draw different implementations of the sorting idea.",
+      "One useful detail here is that no part of the mechanism needs to remember a number such as the length of a particular bar in inches. To separate lengths, the designer sets a physical interval and lets the shape of the workpiece determine what the contacts do. A more general inspection system could report dimensions across a range, but there is no claim that this machine does that. Nor does the patent tell us how fast a mill could run it, whether it worked on every shape mentioned in the description, or how long the contacts lasted. It documents one way of turning the order of two events into a physical sorting action.",
+      "That’s why it belongs in a history of automatic handling. The old machine arrives at a conditional decision without needing a photograph or a computer. A moving piece of metal depresses one contact and either reaches the next one in time or it doesn’t. Different effects follow, and the next piece can be evaluated by the same arrangement. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "b493896e-3581-55a9-bd69-7702e91bcc4f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b493896e-3581-55a9-bd69-7702e91bcc4f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-1934-sorter-compares-a-steel-bar-with-the-gap-between-two-contacts-1934-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "ranger-six-reached-the-moon-but-sent-no-pictures-1964-01-30",
+    "lang": "en",
+    "title": "Ranger Six Reached the Moon but Sent No Pictures",
+    "description": "Ranger Six reached the Moon on its intended path after launching January 30, but the onboard television package returned no pictures. JPL identified inadvertent early activation and likely arcing without establishing every incident detail.",
+    "original": "1964-01-30",
+    "original_display": "January 30, 1964 (launch; lunar impact February 2)",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/mission/ranger-6/",
+    "paragraphs": [
+      "January thirtieth, nineteen sixty-four. This is Robot Radio. You’re listening to Orbit Workshop. Today in Robotics History, NASA’s Ranger Six starts a trip to the Moon. The spacecraft will make it there, close to the place the mission team planned. But it will not send back a picture. The primary objective is to return television images before an intentional lunar impact. Hitting near the target without those images leaves the main scientific question unanswered. NASA’s mission page and the Jet Propulsion Laboratory’s later technical report record the launch on January thirtieth and the impact on February second.",
+      "Ranger Six carried a set of six television cameras. The project did not plan to put the cameras on the ground and operate them from a lander. The idea was to look down at the surface during the final approach. Images taken at different distances could show progressively smaller features as the spacecraft came closer. That meant the camera system had to work during a short part of the trip, and the pictures had to make it to Earth before the spacecraft hit the Moon. There was no opportunity to recover a film roll or retrieve data from the wreck afterward. The radio transmission was part of the experiment.",
+      "On the way there, much of the spacecraft continued to do what the mission needed. The team could track it and received telemetry, the signals that report engineering conditions aboard the machine. The report describes signals indicating that part of the television equipment was active much earlier than intended. It later records no video and no radio transmissions from either of the two television channels at the ground recording stations. Tracking the spacecraft and hearing engineering signals were not substitutes for the television data. They established that other parts of the mission still worked and gave the investigators evidence about what might have happened.",
+      "The technical report discusses an early, unintended activation during launch. The investigators concluded that high-voltage arcing under the pressure conditions at the time damaged the transmitter power supplies and might also have harmed some of the camera circuitry. They did not find one simple explanation that accounted for every observation. That distinction matters: the report describes a strong explanation for the loss of television, and it is more cautious about resolving every detail of the chain of events. In the final approach, the changes the team wanted to see in the television signals did not turn into a picture.",
+      "A lunar mission can have several overlapping definitions of success. Did the spacecraft take the intended path? Did the systems for tracking it continue to operate? Did the scientific instrument produce the material the investigators needed? Ranger Six has different answers to those questions. The trajectory brought it to an impact close to the intended area of the Moon. The report says the flight functions were carried out. The television objective failed. That is not the same story as a working camera on a spacecraft that misses the Moon, and it is not a story about a lander that went quiet after a touchdown. The machine made the planned impact, but the intended record of the approach never arrived.",
+      "There is a practical reason to keep those outcomes separate. If a team treated the result simply as a failure to reach the Moon, it could spend time fixing systems that did their jobs. If it treated hitting near the desired point as success, it could miss what the mission was launched to do. The camera equipment and the rest of the vehicle had to work together while also keeping their own timing. A fault in the picture system erased the scientific output without erasing the engineering evidence before and after it. Ranger Six is still interesting for that separation. It is a documented case where you could follow a machine for nearly the whole mission and still come away without the one thing you had sent it there to collect. This is Robot Radio. You’ve been listening to Orbit Workshop."
+    ],
+    "audio": {
+      "id": "d94c17a9-f3a2-5599-9347-a89508faec4d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d94c17a9-f3a2-5599-9347-a89508faec4d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/orbit-workshop/en/ranger-six-reached-the-moon-but-sent-no-pictures-1964-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-paper-bottle-line-raises-the-track-instead-of-its-tools-1945-01-30",
+    "lang": "en",
+    "title": "A Paper Bottle Line Raises the Track Instead of Its Tools",
+    "description": "Charles Monroe’s conveyor raised or lowered the track for different-height paper bottles while the overhead stations stayed fixed. The adjustment was a setup change rather than automatic height sensing.",
+    "original": "1945-01-30",
+    "original_display": "January 30, 1945 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US2368483A/en",
+    "paragraphs": [
+      "January thirtieth, nineteen forty-five. This is Robot Radio. You’re listening to Pick, Pack and Sort. Today in Robotics History, a United States patent proposes a conveyor that can bring paper containers of different heights to the same tools. Charles Z. Monroe is the inventor named on patent two, three, six, eight, four, eight, three. The company is American Paper Bottle, of Toledo, Ohio. The paper container in the drawings has a square cross section, a flat base and panels that fold together at the top. Monroe’s invention is not a new shape for the container. It changes how the container moves past the equipment above it.",
+      "Picture a line set up for a tall paper bottle. Above the track there are separate tools for putting liquid into the container, closing the top and sealing it. Now imagine a shorter bottle on the same track. If nothing else moves, its top is lower and may not arrive where the overhead tools expect it. One answer would be to reposition those tools whenever a different size comes along. The patent puts the adjustment below the bottle instead. The long horizontal support under the containers can move up or down, bringing tops of different-height containers to the working level of the tools.",
+      "This is an adjustment an operator makes to set up the line. It is not an automatic way to notice and compensate for a random mixture of tall and short containers in the same run. The description shows two vertical toothed racks supporting the long track. Two gears connected to a common shaft move those supports together so the track stays level. A hand crank turns a worm gear to make the height change. The design also describes a lock intended to prevent unintended adjustment. The overhead stations stay put while the support height changes.",
+      "The track’s other job is just to carry the load. An earlier arrangement discussed in the patent held the container at its base as the machinery worked on the top. Monroe’s version separates support from propulsion. The base slides on the track. The pusher is not part of the track itself. A chain carries fingers past the container’s rear face. The patent describes a push high on that face, near the place where the top-closing mechanism resists movement. The aim is to apply the advancing load in a useful place rather than relying entirely on a grip at the bottom.",
+      "The claims describe upper and lower chains with pushers that can contact the container at different levels. Their positions matter because the track needs room to move. The lower chain sits to one side of the track’s vertical path, so moving the support does not require it to pass through that chain. At the inlet, a chute places containers upright onto the track, and a separate pusher sends each from the chute toward the conveying section. The patent is chiefly about presenting the bottles. It does not specify exactly how every filler or closing tool has to be built.",
+      "Monroe names half-pint, pint and quart containers as examples. The assumption in the example is that the capacities differ with the height, while the basic base and folding top remain compatible. It is not an assertion that this one setting can handle every kind of carton. The claim that changeover would be quick is the inventor’s account. The patent does not give us comparative factory measurements, reject rates, or proof of a particular installation.",
+      "The idea is still easy to recognize. In one sense, nothing complicated happens at the tool. The top is brought to the same place it had to reach before. The work is in changing the reference underneath the product without disrupting the way it advances. That is a useful example of how a production line can accommodate several sizes without asking all of its stations to adjust separately. The bottles move; the tools stay put; and the track establishes what the line means by the right height. This is Robot Radio. You’ve been listening to Pick, Pack and Sort."
+    ],
+    "audio": {
+      "id": "1e2ec8f3-5b21-5792-bf9f-4f2bf3c4f01e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1e2ec8f3-5b21-5792-bf9f-4f2bf3c4f01e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-paper-bottle-line-raises-the-track-instead-of-its-tools-1945-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "machine-senses",
+    "show_name": "Machine Senses",
+    "key": "a-deburring-robot-uses-force-to-decide-which-section-to-repeat-1990-01-30",
+    "lang": "en",
+    "title": "A Deburring Robot Uses Force to Decide Which Section to Repeat",
+    "description": "A Toyoda Koki patent uses the maximum force recorded along one taught path segment to decide at its boundary whether to repeat the deburring pass. It gives no measured production results or personnel safety claim.",
+    "original": "1990-01-30",
+    "original_display": "January 30, 1990 (U.S. patent grant)",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4897586A/en",
+    "paragraphs": [
+      "January thirtieth, nineteen ninety. This is Robot Radio. You’re listening to Machine Senses. Today in Robotics History, a patent from Toyoda Koki describes a robot that uses force feedback to decide whether to repeat part of a machining job. The inventors are Shuichi Nakata, Katsumi Yamamoto, Toshio Aono and Shinichi Sugita. The United States patent is number four, eight, nine, seven, five, eight, six. The example is deburring, the work of removing small unwanted edges left behind on a part. The robot has a taught path. The question is whether following the path once is enough for each part of that path.",
+      "A taught path is a description of where the tool should go. In this example, stored points describe a contour around the workpiece. The controller can fill in points between the ones that were taught, so the robot can move along a line rather than jumping directly from point to point. That solves a motion-planning problem, but it doesn’t tell the robot how much material it encountered. A particular part may have a larger burr in one place than in another. If a tool is pushed away from its intended position by contact, knowing what position was requested is not the same as knowing what happened to the edge.",
+      "The design adds a force sensor between the tool and the robot wrist. It detects reaction force on the machining tool. The controller divides the taught line into sections. As the tool works along one of these sections, the example stores the largest force it has seen for that section, rather than just using the last reading. There is a reason for that. The tool might encounter strong resistance in the middle of the section and almost none at the end. If the controller looked only at the final sample, it could miss the event it was supposed to use.",
+      "As the tool moves, the controller compares the stored maximum with a set threshold. At the boundary, it checks whether that comparison called for another pass. If the force did not exceed the threshold, the example moves on. If it did, the controller can repeat the section. The description shows the tool withdrawing from the part and returning to an offset position near the beginning of the section for another pass. It also shows the maximum being reset for that repeat. Without a reset, the machine could keep reacting to a high reading from work it had already done. The decision on the next pass needs information from that pass.",
+      "A useful detail here is that the controller does not simply stop the moment it encounters a high force and call the whole part finished or faulty. The action the inventors describe is tied to a section boundary. The stored reading is evidence for another pass through a defined portion of the contour, not a verdict on the entire workpiece. The patent relates the force threshold to a permissible amount of deviation from the taught line in its example. That is a way of choosing a signal for the decision. It is not the same as measuring the final burr directly with a gauge or camera.",
+      "The patent shows deburring with a rotary cutting tool and discusses machining work in an industrial robot. It does not give a publicly verified factory cycle-time comparison or results for every material. The repeat logic should not be read as a safety system for a person near the arm. What it establishes is the proposed connection between a measured physical effect, a section of a taught trajectory and the next command. That makes the case useful beyond the particular tool in the drawing. If you want a machine to correct its work, you need to define where the evidence belongs. Here it belongs to one piece of the path. Saving the peak lets the controller use what happened along that piece instead of misreading how quiet the tool was when it reached the end. This is Robot Radio. You’ve been listening to Machine Senses."
+    ],
+    "audio": {
+      "id": "8e46045e-fcbe-5ddb-aab8-c5dcdadf2fbb",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8e46045e-fcbe-5ddb-aab8-c5dcdadf2fbb.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/machine-senses/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/machine-senses/en/a-deburring-robot-uses-force-to-decide-which-section-to-repeat-1990-01-30/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-wafer-robot-gains-height-by-nesting-its-lift-2002-01-29",
