@@ -1,6 +1,26 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "long-haul-autonomy",
+    "show_name": "Long Haul Autonomy",
+    "key": "daily-driverless-freight-on-one-ikea-highway-lane-2026-12-14",
+    "lang": "en",
+    "title": "Daily Driverless Freight on One IKEA Highway Lane",
+    "description": "Kodiak AI said on December 14, 2026, that it had begun daily commercial driverless highway service for Inter IKEA Group between Dallas and Houston.",
+    "original": "2026-12-14",
+    "published": "2026-12-22",
+    "source": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+    "paragraphs": [
+      "Kodiak dates its first customer run without anyone in the cab to December 5. The corridor and customer are specific; the announcement does not establish broader coverage or comparative safety."
+    ],
+    "audio": {
+      "id": "02fc44ec-31ee-56aa-9f05-63d72759af1c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/02fc44ec-31ee-56aa-9f05-63d72759af1c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/long-haul-autonomy/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "the-feeder-that-gives-a-misaligned-part-another-try-1985-01-16",
