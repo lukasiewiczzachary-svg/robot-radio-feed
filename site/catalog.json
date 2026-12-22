@@ -1,6 +1,111 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "spirits-two-toned-rock-leaves-a-question-open-2006-01-26",
+    "lang": "en",
+    "title": "Spirit’s Two-Toned Rock Leaves a Question Open",
+    "description": "NASA’s January 26, 2006 Astronomy Picture of the Day presented a Spirit rover photograph with a two-toned rock in the lower right. The rover had taken the image a few days earlier.",
+    "original": "2006-01-26",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/image-article/apod-2006-january-26-an-unusual-two-toned-rock-on-mars/",
+    "paragraphs": [
+      "The original caption did not establish how the rock formed. The color boundary was an observation, not a confirmed composition, age, or history.",
+      "The image illustrates the difference between spotting a feature through rover imagery and identifying its physical origin."
+    ],
+    "audio": {
+      "id": "8ce07ec1-075b-57bf-9678-d6931ef1180d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/8ce07ec1-075b-57bf-9678-d6931ef1180d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-welding-robot-makes-room-for-its-transformer-1982-01-26",
+    "lang": "en",
+    "title": "A Welding Robot Makes Room for Its Transformer",
+    "description": "A U.S. patent issued January 26, 1982 describes a six-motion Comau manipulator for applications including spot welding. Marcello Favareto is named as inventor.",
+    "original": "1982-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US4312622A/en",
+    "paragraphs": [
+      "The movable base support, hinged arm, extension, column rotation and two working-head axes provide separate ways to position and orient the tool. Hydraulic actuation is distinct from the separately housed programming equipment.",
+      "The grant describes placing a welding transformer externally or on the arm, and also describes suspended mounting. It does not document a named installation or measured performance."
+    ],
+    "audio": {
+      "id": "b37f0b85-44e0-5661-81b3-46672d478aa1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b37f0b85-44e0-5661-81b3-46672d478aa1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-lift-truck-that-reaches-sideways-1965-01-26",
+    "lang": "en",
+    "title": "A Lift Truck That Reaches Sideways",
+    "description": "George F. Quayle’s U.S. grant, issued January 26, 1965 and assigned through intermediaries to Yale and Towne, describes a lift truck that reaches sideways without shifting the entire lift structure sideways.",
+    "original": "1965-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3167201A/en",
+    "paragraphs": [
+      "Lifting cylinders and chains move the carriage vertically. A separate rack-and-pinion drive extends and retracts the forks, with linked gears coordinating the motion.",
+      "The illustrated truck is remotely controlled; the specification also contemplates manual driving. It does not establish autonomy, a safe load rating, or commercial adoption."
+    ],
+    "audio": {
+      "id": "4bbb3d86-2a89-5a74-8c2c-d81ea2dfa7cf",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4bbb3d86-2a89-5a74-8c2c-d81ea2dfa7cf.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-suction-gripper-lets-go-of-the-extra-load-1971-01-26",
+    "lang": "en",
+    "title": "A Suction Gripper Lets Go of the Extra Load",
+    "description": "A January 26, 1971 U.S. grant describes a suction head intended to transfer a fragile ceramic plate without carrying the plaster mold along with it. The printed grant names Alfred Netsch, Erwin Weber and Wolfgang Ullrich.",
+    "original": "1971-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US3558171A/en",
+    "paragraphs": [
+      "The mechanism uses a spring-supported part to open a path for outside air when an unintended heavier load pulls on the head. It reacts to the load, not to the identity of the material.",
+      "The patent describes deliberate release at the receiving station separately from rejecting a pickup. It does not establish how many devices were installed or how much breakage they prevented."
+    ],
+    "audio": {
+      "id": "488b4f29-134c-5326-8635-59b612afa6ca",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/488b4f29-134c-5326-8635-59b612afa6ca.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-rotating-warehouse-shelf-that-remembers-where-each-carton-went-1999-01-26",
+    "lang": "en",
+    "title": "A Rotating Warehouse Shelf That Remembers Where Each Carton Went",
+    "description": "A January 26, 1999 U.S. patent assigned to Computer Aided Systems describes a carousel storage system that moves shelves past transfer equipment for inserting and removing cartons.",
+    "original": "1999-01-26",
+    "published": "2026-12-22",
+    "source": "https://patents.google.com/patent/US5863172A/en",
+    "paragraphs": [
+      "The mechanism moves a carton at a selected tray as the carousel advances. Identification tied to the tray and feedback about storage positions serve distinct roles in maintaining location records.",
+      "The grant describes the apparatus and operating sequences; it is not proof of an installation, a measured retrieval rate, or a first invention date."
+    ],
+    "audio": {
+      "id": "3e91f474-0550-5a97-8be8-98ab2a749e81",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3e91f474-0550-5a97-8be8-98ab2a749e81.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-conveyor-stops-a-drum-long-enough-to-check-its-seams-1954-01-26",
