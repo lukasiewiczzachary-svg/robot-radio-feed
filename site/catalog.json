@@ -3,6 +3,48 @@
     "date_policy": "editorial-date-v1",
     "show": "planetary-rovers",
     "show_name": "Planetary Rovers",
+    "key": "curiosity-builds-a-dune-portrait-from-fifty-seven-frames-2016-01-19",
+    "lang": "en",
+    "title": "Curiosity Builds a Dune Portrait from Fifty-Seven Frames",
+    "description": "Fifty-seven images taken by Curiosity’s arm-mounted camera on January 19, 2016 became a portrait beside Namib Dune.",
+    "original": "2016-01-19",
+    "published": "2026-12-22",
+    "source": "https://www.jpl.nasa.gov/news/sandy-selfie-sent-from-nasa-mars-rover/",
+    "paragraphs": [
+      "The first scoop preceded photography; a second scoop followed that day. The third scoop and separate close-up of grains came on January 22.",
+      "JPL reported the composite later in January. This archive entry uses the date the frames were captured."
+    ],
+    "audio": {
+      "id": "a4022d67-7453-5739-ac84-acea6a67cdc0",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/a4022d67-7453-5739-ac84-acea6a67cdc0.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "ingenuitys-flight-update-ends-before-touchdown-2024-01-19",
+    "lang": "en",
+    "title": "Ingenuity’s Flight Update Ends Before Touchdown",
+    "description": "NASA’s January 19 update reported that Ingenuity reached its planned altitude during the previous day’s flight.",
+    "original": "2024-01-19",
+    "published": "2026-12-22",
+    "source": "https://science.nasa.gov/blog/flight-72-status-update/",
+    "paragraphs": [
+      "Communications to the Perseverance rover stopped during descent before touchdown. The rover was the helicopter’s relay to Earth.",
+      "The update did not establish a cause, a landing result, or whether contact had resumed."
+    ],
+    "audio": {
+      "id": "c8af5ca6-bb23-5d9e-b8c7-08737f8fb076",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c8af5ca6-bb23-5d9e-b8c7-08737f8fb076.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
     "key": "opportunity-identifies-heat-shield-rock-as-a-meteorite-2005-01-19",
     "lang": "en",
     "title": "Opportunity Identifies Heat Shield Rock as a Meteorite",
