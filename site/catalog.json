@@ -1,6 +1,27 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "warehouse-on-wheels",
+    "show_name": "Warehouse on Wheels",
+    "key": "a-warehouse-picker-drops-packages-to-a-shared-belt-1970-01-20",
+    "lang": "en",
+    "title": "A Warehouse Picker Drops Packages to a Shared Belt",
+    "description": "J. A. Castaldi’s storage system sent a horizontal carriage and vertical slide to a coded compartment on a fixed rack.",
+    "original": "1970-01-20",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/a1/75/4f/e70928588a6a90/US3490616.pdf",
+    "paragraphs": [
+      "The slide could withdraw a package using a vacuum cup, release it into a guided drop, and pass it to a common takeaway conveyor.",
+      "The patent describes a design for selected packaged items. It does not establish installation, operating throughput, or priority over other retrieval systems."
+    ],
+    "audio": {
+      "id": "4a1ec15c-47c0-53c5-934d-ce4b66c2a84c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4a1ec15c-47c0-53c5-934d-ce4b66c2a84c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/warehouse-on-wheels/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
     "key": "a-scale-catches-the-next-batch-while-it-changes-buckets-1953-01-20",
