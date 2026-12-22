@@ -1,6 +1,69 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "a-patty-mold-that-moves-from-filling-to-release-1946-12-24",
+    "lang": "en",
+    "title": "A Patty Mold That Moves From Filling to Release",
+    "description": "A December 24, 1946, patent describes a machine for shaping hamburger patties.",
+    "original": "1946-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/0f/3b/99/e0b8afee5d739e/US2413046.pdf",
+    "paragraphs": [
+      "Harry H. Holly’s design moves a mold between where it is filled and where the finished patty is released. A cam and ejector move the patty out of the mold rather than relying on the operator to pull it free.",
+      "The patent describes shaping and release, not cooking, validated throughput, or use in restaurants."
+    ],
+    "audio": {
+      "id": "69c5eae6-3fde-5a4a-8c0e-010c93ec310b",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/69c5eae6-3fde-5a4a-8c0e-010c93ec310b.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-carton-blank-pauses-before-joining-a-moving-conveyor-1957-12-24",
+    "lang": "en",
+    "title": "A Carton Blank Pauses Before Joining a Moving Conveyor",
+    "description": "A patent issued on December 24, 1957, describes feeding flat carton blanks one at a time from a stack to a conveyor.",
+    "original": "1957-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/5d/80/3b/6ff233c0b7ef70/US2817518.pdf",
+    "paragraphs": [
+      "The mechanism bends the exposed blank out, withdraws it with a swinging suction assembly, and momentarily holds it for alignment before the conveyor carries it away.",
+      "This is the alignment and feed mechanism in U.S. patent 2,817,518, not a measured production result or a claim that the machine assembles complete cartons."
+    ],
+    "audio": {
+      "id": "09f6df04-6eb5-52db-ae7c-f33161a8ff19",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/09f6df04-6eb5-52db-ae7c-f33161a8ff19.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "keeping-a-bags-folds-apart-until-the-bottom-is-ready-1974-12-24",
+    "lang": "en",
+    "title": "Keeping a Bag’s Folds Apart Until the Bottom Is Ready",
+    "description": "A December 24, 1974, patent shows equipment for forming flat-bottom bags from material with folded sides.",
+    "original": "1974-12-24",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/3c/99/4d/349edde375b017/US3855907.pdf",
+    "paragraphs": [
+      "A splitter helps preserve access to the folds during the handoff. Cutting and subsequent gripping are separate operations, and the machine carries the bag blank through bottom formation in the proposed sequence.",
+      "The grant describes one way to handle the folded material; it does not establish production rates or commercial adoption."
+    ],
+    "audio": {
+      "id": "e6ee7838-40ed-5d90-9d54-dbc32e7f547a",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e6ee7838-40ed-5d90-9d54-dbc32e7f547a.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "warehouse-on-wheels",
     "show_name": "Warehouse on Wheels",
     "key": "hickeys-warehouse-machine-brings-steel-stock-to-the-order-filler-1968-12-24",
