@@ -3,6 +3,69 @@
     "date_policy": "editorial-date-v1",
     "show": "pick-pack-sort",
     "show_name": "Pick, Pack, Sort",
+    "key": "a-flexible-chute-feeds-a-moving-platen-1941-12-23",
+    "lang": "en",
+    "title": "A Flexible Chute Feeds a Moving Platen",
+    "description": "A patent issued on December 23, 1941 describes a chute that flexes to feed articles onto a moving platen.",
+    "original": "1941-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/51/58/54/d041822a38081f/US2266933.pdf",
+    "paragraphs": [
+      "Lorris Williams combined a flexible section near the moving surface with a pusher that advances an article into position. The design addresses how to bring the feed and the platen together during a machine cycle.",
+      "The grant describes the proposed mechanism, not a tested rate or a documented factory installation."
+    ],
+    "audio": {
+      "id": "5682d3c2-48c0-5f15-a0de-293ee4072161",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5682d3c2-48c0-5f15-a0de-293ee4072161.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-pan-transfer-between-the-proofer-and-the-oven-1952-12-23",
+    "lang": "en",
+    "title": "A Pan Transfer Between the Proofer and the Oven",
+    "description": "A patent issued on December 23, 1952 shows a machine arrangement for moving bakery pans from a proofer to an oven conveyor.",
+    "original": "1952-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/1f/6b/de/bf67bcb48ce425/US2622718.pdf",
+    "paragraphs": [
+      "Harry Feige’s design treats the transfer as its own operation. The machine moves the pans between the two pieces of equipment rather than assuming their receiving surfaces line up throughout the cycle.",
+      "The patent describes a proposed transfer mechanism, not evidence of operating rates, production adoption, or product quality."
+    ],
+    "audio": {
+      "id": "c86bab2f-2fbd-50a1-b51e-6e34583e5fd9",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c86bab2f-2fbd-50a1-b51e-6e34583e5fd9.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "testing-where-a-robots-joint-axes-actually-meet-2014-12-23",
+    "lang": "en",
+    "title": "Testing Where a Robot’s Joint Axes Actually Meet",
+    "description": "A United States patent granted on December 23, 2014 describes a way to detect an offset between the joint axes of a robot.",
+    "original": "2014-12-23",
+    "published": "2026-12-22",
+    "source": "https://patentimages.storage.googleapis.com/c0/96/df/d9096d0f1e0f2a/US8918210.pdf",
+    "paragraphs": [
+      "The Denso patent distinguishes the axis geometry assumed by the robot model from the geometry that the mechanism actually has. The proposed test uses measurements to estimate that difference.",
+      "The grant describes a calibration method, not a safety certification or a documented field-performance improvement."
+    ],
+    "audio": {
+      "id": "b60a8eb5-ee00-5ce8-8052-a114ba36a110",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b60a8eb5-ee00-5ce8-8052-a114ba36a110.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    }
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
     "key": "gregors-conveyor-stores-a-buffer-between-the-food-line-and-the-packers-1975-12-23",
     "lang": "en",
     "title": "Gregor’s Conveyor Stores a Buffer Between the Food Line and the Packers",
