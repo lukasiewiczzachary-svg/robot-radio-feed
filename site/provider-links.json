@@ -2907,13 +2907,15 @@
       "es": {
         "title": "Manipulación móvil",
         "links": {
-          "spotify": "https://open.spotify.com/show/0JueFXBhrd2bsQURT56cAI"
+          "spotify": "https://open.spotify.com/show/0JueFXBhrd2bsQURT56cAI",
+          "pocketcasts": "https://pca.st/owx1iw4i"
         },
         "episodes": {
           "5d5e90da-7cd8-e991-5262-a7ba31caff09": {
             "title": "Un robot móvil recoge nuevos ejemplos mientras trabaja",
             "links": {
-              "spotify": "https://open.spotify.com/episode/2Zote5wtU0JEqJk4fOXwat"
+              "spotify": "https://open.spotify.com/episode/2Zote5wtU0JEqJk4fOXwat",
+              "pocketcasts": "https://pocketcasts.com/podcast/manipulaci%C3%B3n-m%C3%B3vil/d959c740-e091-013f-844b-0afff6cc8737/un-robot-m%C3%B3vil-recoge-nuevos-ejemplos-mientras-trabaja/e3f2cfd0-58a7-4e16-915d-da922d6cf6a2"
             }
           }
         }
@@ -3161,6 +3163,20 @@
             }
           }
         }
+      },
+      "es": {
+        "title": "Entregas por aire",
+        "links": {
+          "pocketcasts": "https://pca.st/mmub6wtj"
+        },
+        "episodes": {
+          "deacb213-79ae-be64-cf46-488add49e05d": {
+            "title": "Qué hace falta para entregar un paquete por aire en un domicilio",
+            "links": {
+              "pocketcasts": "https://pocketcasts.com/podcast/entregas-por-aire/cf3ad150-e091-013f-844b-0afff6cc8737/qu%C3%A9-hace-falta-para-entregar-un-paquete-por-aire-en-un-domicilio/886fad4b-ef99-479d-82b9-742b0fa0582d"
+            }
+          }
+        }
       }
     },
     "machine-senses": {
@@ -3276,13 +3292,15 @@
       "es": {
         "title": "La obra automatizada",
         "links": {
-          "spotify": "https://open.spotify.com/show/5edPGtbO3FMqgd7mFgZZQE"
+          "spotify": "https://open.spotify.com/show/5edPGtbO3FMqgd7mFgZZQE",
+          "pocketcasts": "https://pca.st/o8bjnad1"
         },
         "episodes": {
           "c19f94a9-abb1-54c1-000a-adcccdcc0b3a": {
             "title": "Un robot móvil imprime el molde de una cúpula",
             "links": {
-              "spotify": "https://open.spotify.com/episode/1EZ2Q2OsUjHUMofXEyxSom"
+              "spotify": "https://open.spotify.com/episode/1EZ2Q2OsUjHUMofXEyxSom",
+              "pocketcasts": "https://pocketcasts.com/podcast/la-obra-automatizada/d01b4150-cd50-013f-5fec-0effd344c7f3/un-robot-m%C3%B3vil-imprime-el-molde-de-una-c%C3%BApula/f13fb2da-30c1-4ade-b99d-b4e9b1f084ec"
             }
           }
         }
