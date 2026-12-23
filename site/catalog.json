@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "aerial-survey-robotics",
+    "show_name": "Aerial Survey Robotics",
+    "key": "two-drones-give-a-field-team-the-view-from-above-2018-02-02",
+    "lang": "en",
+    "title": "Two Drones Give a Field Team the View From Above",
+    "description": "Kathryn Hansen describes a New Mexico field team combining drone views with tripod lidar and other sensors during simulated excursions.",
+    "original": "2018-02-02",
+    "original_display": "February 2, 2018 (NASA field report)",
+    "published": "2026-12-23",
+    "source": "https://science.nasa.gov/blogs/notes-from-the-field/2018/02/02/staying-afloat-in-a-sea-of-data/",
+    "paragraphs": [
+      "February second, twenty eighteen. This is Robot Radio. You’re listening to Aerial Survey Robotics. A NASA field team studying how future astronauts might document a site has brought two small aircraft to New Mexico. One looks like a plane. The other is a quadcopter. They can both show what lies ahead from above. But the closer the team gets to studying a cliff, the less useful that view becomes on its own. A picture taken from above may show exactly where the edge is without showing much of the rock face below it. The team’s solution was to bring instruments that could see the same place from different angles.",
+      "In her February second field note, NASA’s Kathryn Hansen describes work at Kilbourne Hole and Aden Crater. The terrain is on Earth. The people wearing cameras were taking part in simulated excursions outside a spacecraft, not flying these aircraft on another world. The field team was interested in how to combine the information collected during those exercises, and how scientists might revisit the site afterward. Ben Feist, a collaborator from Canada, helped explore how to put the material together so others could understand the scene and the work.",
+      "The two aircraft gave the team broad overhead views. With enough overlapping photographs, images taken from the air can also support a three-dimensional model of the terrain. That is an important advantage when you need to understand where one feature sits in relation to another across an entire site. But a model can only use the surfaces the camera has seen. The field note points out that an airborne view is less helpful for vertical surfaces. A scientist who needs to understand the shape of a rock wall does not want to treat the edge of a map as if it were a view of that wall.",
+      "So the team also set up a lidar instrument on a tripod on the ground. Lidar sends out pulses of light and uses their returns to measure distances. The setup described in the field note scans the scene from one place and also takes a sweep of photographs. A side view lets the team record surfaces that the aircraft mostly see from above. Even then, the lidar answers a particular kind of question. Knowing the shape of a wall gives a scientist a place to point to, but the shape alone does not establish what the rocks are made of.",
+      "For that, there were still more instruments. A hyperspectral camera helped the team compare how materials looked at different wavelengths in the thermal infrared. That could help pick areas worth a closer visit and supply context for individual samples. Handheld instruments could examine small targets for clues about their composition. And cameras worn by Butch Wilmore and Liz Rampe during the simulated excursions captured another kind of context: what someone on the ground could see while doing the work. No one sensor could stand in for all the others. The wide pictures, measured shapes, material clues and first-person views describe different aspects of the same place.",
+      "There’s a practical lesson for surveying with robots. Before you ask how much detail an aircraft can capture, ask which surfaces matter and which ones will be hidden from it. A good plan can give the aircraft the job of showing the larger layout and give a ground instrument the job of looking across it. It also helps to decide how the pictures and measurements will be tied together so someone who wasn’t there can tell where a particular observation belongs. The NASA field note describes instruments and a research exercise. It doesn’t report a measured improvement from combining them, or say that this exact collection of hardware should be used on any future mission.",
+      "What it does show is why a convincing map can be incomplete. You can know the shape of the terrain from overhead and still need to stand to one side to see the part that answers your question. The better survey comes from knowing what each view leaves out. The source is Kathryn Hansen’s February second report for NASA Science, with the field images credited on that original page. I’m here with Aerial Survey Robotics, on Robot Radio."
+    ],
+    "audio": {
+      "id": "adf8e06f-2082-5364-8829-c022b66dac3d",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/adf8e06f-2082-5364-8829-c022b66dac3d.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/aerial-survey-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/aerial-survey-robotics/en/two-drones-give-a-field-team-the-view-from-above-2018-02-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "a-robot-learns-a-task-in-simulation-then-gets-a-hint-2026-02-02",
+    "lang": "en",
+    "title": "A Robot Learns a Task in Simulation, Then Gets a Hint",
+    "description": "A Carnegie Mellon thesis presentation and subsequent research paper show how targeted guidance can shift a learned arm policy in bounded tabletop tests.",
+    "original": "2026-02-02",
+    "original_display": "February 2, 2026 (Carnegie Mellon thesis presentation)",
+    "published": "2026-12-23",
+    "source": "https://www.ri.cmu.edu/event/grappa-generalizing-and-adapting-robot-policies-via-online-agentic-guidance/",
+    "paragraphs": [
+      "February second, twenty twenty-six. This is Robot Radio. You’re listening to Sim to Real. At Carnegie Mellon University, Arthur Fender Coelho Bucker has a thesis presentation today about what to do when a robot learns a job in simulation, and the real bench looks different. The example is deliberately plain: a small robot arm trying to press a button on a cluttered tabletop. The question is where to be flexible when the robot’s practiced movements don’t get it to the right place. Should you retrain the whole system, or can you give it just enough guidance to make better use of what it already knows?",
+      "The Carnegie Mellon team calls its approach GRAPPA. A robot policy, in this context, is the piece of software that takes information about the scene and turns it into movements. The researchers start with an existing policy instead of replacing it. They add a layer that looks at the task and identifies relevant objects or regions in the camera view, then nudges the policy toward moves that fit that guidance. The arm still relies on the base policy for much of its motion. The research asks whether the guidance and the existing policy can work together, not whether a language model on its own can safely run a robot.",
+      "Think about the difference between telling someone which button they’re looking for and teaching them how to move their arm. The guidance is closer to the first job. On a cluttered table, finding the right button can help the robot avoid spending its effort elsewhere. But it may still need details of the motion it learned before, like how to approach with the gripper in the right orientation. The researchers use several kinds of feedback in their system, including information about what objects the vision system sees and what happened in an attempted movement. The idea is to make the hint more relevant without throwing away the original skill.",
+      "The research paper, accepted a few days after the thesis date listed by Carnegie Mellon, makes the experiment more concrete. The team used a six-axis arm with a parallel-jaw gripper and a color-and-depth camera. For the button test, they trained one policy in simulation and arranged the physical work area to resemble the simulated one in its dimensions and camera placement. The physical workbench still presented a cluttered situation that challenged the original policy. The authors report better outcomes for several guided settings, though the amount of guidance mattered. One setting did worse than its comparison because the perception system failed to keep track of the target button. A hint can pull a movement in the wrong direction if it points to the wrong thing.",
+      "They also tried picking up and placing objects. There, the policy had already been fine-tuned on fifteen physical demonstrations. Later tests changed either where a familiar object was placed or how objects of the same general kind looked. The paper reports success on three out of five of the changed-position trials, and four out of five of the changed-appearance trials, with one guided setting. The underlying policy failed those particular trial sets without the extra guidance. Those numbers are from small tests on one setup. They are not a general rate at which a robot will adapt to arbitrary objects or a reason to skip demonstrations in every project.",
+      "There is a second reason not to equate stronger guidance with better performance. The authors describe cases where steering the arm heavily toward a target helped it reach the general area but spoiled the more precise movements needed to finish. The better setting can depend on the starting policy, the amount of clutter and whether the object was correctly located. This is a way to make some learned skills more adaptable in a controlled experiment, not a field deployment or a safety guarantee. The useful evidence is the difference between the cases where the hint helped and the case where the robot acted on bad information.",
+      "The February second date is Carnegie Mellon’s thesis presentation; the fuller results are documented in the paper by Bucker, Pablo Ortega-Kral, Jonathan Francis and Jean Oh. The lesson is not that every robot should be guided more. It is that you need to know what the robot already knows how to do before deciding what the hint should change. I’m here with Sim to Real, on Robot Radio."
+    ],
+    "audio": {
+      "id": "12799018-f23e-5018-8dc8-6279630f87e5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/12799018-f23e-5018-8dc8-6279630f87e5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/sim-to-real/en/a-robot-learns-a-task-in-simulation-then-gets-a-hint-2026-02-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "robosense-plans-to-show-how-one-camera-can-feed-three-robot-workflows-2026-12-18",
+    "lang": "en",
+    "title": "RoboSense Plans to Show How One Camera Can Feed Three Robot Workflows",
+    "description": "RoboSense says it plans to show three uses of its next-generation spatial camera at CES: first-person data, full-body motion capture and real-scene reconstruction for simulation.",
+    "original": "2026-12-18",
+    "original_display": "December 18, 2026 (RoboSense company exhibition preview)",
+    "published": "2026-12-23",
+    "source": "https://www.roboladar.com/CES2027.html",
+    "paragraphs": [
+      "December eighteenth, twenty twenty-six. This is Robot Radio. You’re listening to Robot Training Data. RoboSense says it will unveil its next-generation Space Camera at CES in January. What caught my eye in the company’s preview isn’t just the new camera. It’s the three ways the company and its partners say they plan to use the same class of spatial data: footage from a person’s point of view, motion capture of somebody’s whole body, and the reconstruction of a real scene for simulation. The announcement describes what the exhibitors plan to demonstrate. It doesn’t yet tell us how well those demonstrations will work.",
+      "The term Space Camera here means a camera for measuring the space around a robot, not something intended for orbit. In an earlier results announcement RoboSense describes the family as combining color images with depth data. A regular photograph can show you what a hand or a tool looks like. Add a depth measurement and a system can also estimate how far away parts of that scene are. Color and distance give you complementary information about the same event. A system making use of both still has to know whether the two measurements refer to the same place and moment.",
+      "Consider the first planned display, first-person capture. If you’re recording someone opening a drawer, their view can tell you which handle they chose and what they could see just before reaching. That point of view doesn’t necessarily show where their elbow was, or what happened behind their hand when the grip closed. A recording can provide useful training material without being a complete record of the action. Knowing what the camera couldn’t see is just as important as knowing what it recorded.",
+      "A full-body motion capture setup asks a different question. It might try to follow how a person bends, turns or reaches so someone can compare the movement from outside. That kind of record can describe parts of the body that are absent from a first-person image. But it doesn’t automatically establish what a person felt at contact or what force a robot should apply to the handle. The preview lists motion capture among the planned applications. It doesn’t describe a contact-force dataset or tell us how measurements from each of the demonstrations will be made comparable.",
+      "The third planned application goes from a real scene to a simulator. A record of where surfaces and objects are can help someone rebuild the bench, shelf or table where a robot will train or be evaluated. That can be useful if you want to see how a change in placement affects a task. A reconstructed scene is not the same as the real task, though. The geometry might look right even when the software doesn’t know how heavy a box is or how much friction a drawer has. This is one reason the three planned applications shouldn’t be treated as interchangeable versions of a single dataset.",
+      "The announcement also lists a separate industrial safety lidar and other RoboSense products for the booth. That doesn’t make this training-data camera a safety system, and the preview supplies no certification finding or independent accuracy result for it. RoboSense’s November financial release already described the Space Camera family, so the December notice is a preview of the next version and planned demonstrations, not the first time the company has talked about color-and-depth cameras. The exhibition is scheduled for January sixth through ninth in Las Vegas. It has not happened as of this announcement.",
+      "If the demonstration produces something worth tracking, I’d look for which measurements users can actually export, how those streams line up in time, and whether a second lab could use the resulting data without rebuilding the whole setup. Those are practical questions that matter more for training than how polished a booth demo looks. For now, the record is a dated company preview of three proposed uses, not performance data. The sources are RoboSense’s December eighteenth exhibition notice and its earlier explanation of the camera family. I’m here with Robot Training Data, on Robot Radio."
+    ],
+    "audio": {
+      "id": "81c51475-9d19-51c9-9e42-14788e7c9026",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/81c51475-9d19-51c9-9e42-14788e7c9026.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-training-data/en/robosense-plans-to-show-how-one-camera-can-feed-three-robot-workflows-2026-12-18/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "humanoid-dispatch",
+    "show_name": "Humanoid Dispatch",
+    "key": "wirobotics-plans-to-put-its-humanoid-arms-on-wheels-2026-12-14",
+    "lang": "en",
+    "title": "WIRobotics Plans to Put Its Humanoid Arms on Wheels",
+    "description": "WIRobotics plans a CES debut for ALLEX-02, combining its two-arm platform with height adjustment and a four-wheel mobile base. The preview is not a customer deployment.",
+    "original": "2026-12-14",
+    "original_display": "December 14, 2026 (WIRobotics issuer preview)",
+    "published": "2026-12-23",
+    "source": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html",
+    "paragraphs": [
+      "December fourteenth, twenty twenty-six. This is Robot Radio. You’re listening to Humanoid Dispatch. South Korea’s WIRobotics says it plans to show a new version of its ALLEX robot at CES in January. The company introduced the earlier upper-body machine at the previous show. The next one, called ALLEX Zero Two, adds an adjustable lower body and a base with four independently driven and steered wheels. It’s a preview of a machine with two arms that can move between work surfaces, not a report from a customer site or a demonstration that has already happened.",
+      "Putting arms on a mobile base changes what counts as the robot’s workspace. A fixed arm reaches as far as its joints let it reach from the place where it’s mounted. A mobile machine can change where those joints start. WIRobotics says the new base can move sideways as well as forward and back, or turn in place. Its height adjustment is intended to let it reach from floor level to above two meters. That’s a company description of the range the mechanism is designed for, not a test of what weight it can safely handle at every point in that range.",
+      "The wheels are a practical choice for indoor work around benches and shelves. If the robot can shift sideways instead of turning and advancing, it could line up with a work surface without changing the way its arms face. On the other hand, the company’s own listed step capability is about twenty millimeters. Wheels that can handle a small threshold do not make it a stair-climbing machine. How it would handle a thicker floor transition, a narrow aisle or a more congested work area needs evidence from a demo or a field test, not just a brochure.",
+      "There’s a second distinction in the announcement that’s easy to miss. WIRobotics lists up to three kilograms of payload per arm, and it separately gives a much larger load figure for one particular hook grip on the hand. Those figures describe different parts of the system in different conditions. The hook number is not the amount you can put in a hand while the arm holds it out at a shelf. The company also says the hands can sense small forces at the fingertips without separate tactile sensors. Being able to detect a change in force is useful for a careful grasp, but it doesn’t show how reliably the machine will handle a slippery object or deal with a person who unexpectedly moves into its working area.",
+      "WIRobotics also describes mechanical gravity compensation in the neck, waist and lower body. The company says the mechanisms are intended to support the robot’s weight and help it hold its posture if it loses power. Imagine an arm and torso that would otherwise have to keep motors working to resist their own weight. Mechanical support can change what happens when those motors are no longer active. That description doesn’t tell us how the complete machine behaves while it is moving, while holding an object, or after a fault. The release gives no independent safety certification or field test, and it should not be read as one.",
+      "The company’s supply plans are staged. WIRobotics says it intends to offer orders for ALLEX Zero Two in South Korea starting in twenty twenty-seven. It says the first United States offerings are intended for research and will use its upper-body or dual-arm systems. The production model of the mobile robot is targeted for twenty twenty-eight, alongside a planned bipedal research platform. Those are separate pieces of hardware, and plans are not confirmed deliveries.",
+      "The practical thing to watch at the show is how the robot puts all these motions together. Can it drive to a bench, line itself up, adjust its height and use its hands without somebody resetting the scene between steps? That would tell us something a reach figure or a gripping figure can’t tell us on its own. For now, the facts are a new design and a scheduled exhibition. The source is WIRobotics’ December fourteenth announcement. I’m here with Humanoid Dispatch, on Robot Radio."
+    ],
+    "audio": {
+      "id": "43a8c956-3411-55f3-b258-3f1a545af82c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/43a8c956-3411-55f3-b258-3f1a545af82c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/humanoid-dispatch/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/humanoid-dispatch/en/wirobotics-plans-to-put-its-humanoid-arms-on-wheels-2026-12-14/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-gripper-holds-the-package-and-whats-inside-1999-02-02",
