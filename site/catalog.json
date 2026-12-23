@@ -1,6 +1,117 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "tu-wien-robotics",
+    "show_name": "TU Wien Robotics",
+    "key": "vienna-opens-a-lab-for-robots-that-learn-with-people-2025-01-31",
+    "lang": "en",
+    "title": "Vienna Opens a Lab for Robots That Learn With People",
+    "description": "TU Wien and the German Aerospace Center inaugurated a joint lab with demonstrations of motion imitation, physical teaching and robot control. The event was not a commercial deployment or safety validation.",
+    "original": "2025-01-31",
+    "original_display": "January 31, 2025 (joint laboratory inauguration)",
+    "published": "2026-12-23",
+    "source": "https://www.tuwien.at/etit/ict/asl/news/eroeffnung-des-tu-wien-dlr-joint-laboratory-on-human-centered-robotics",
+    "paragraphs": [
+      "January thirty-first, twenty twenty-five. This is Robot Radio. You’re listening to TU Wien Robotics. At the Technical University of Vienna, researchers marked the opening of a joint laboratory with the German Aerospace Center. The subject was human-centered robotics. The university’s account does not announce a robot ready for use in a home, hospital or factory. It records an inauguration, a seminar and a set of demonstrations. Taken together, the demonstrations show the kinds of questions the researchers want to explore. How does a robot interpret a human motion? When does it guide a movement rather than just follow it? How can it recognize whether the conditions for an action are present?",
+      "There were demonstrations from two university groups. The Autonomous Systems Lab, led by Dongheui Lee, listed motion imitation between a human and a humanoid, shared autonomy and variable impedance during physical teaching, forecasting human intent, and estimating conditions before and after an action. The Robotic Systems Lab, led by Christian Ott, showed bipedal balancing, walking and jumping, work on impact without slipping, and another demonstration of teaching a robot by physically guiding it. The launch report lists what the demonstrations were called. It does not give scores that would let us rank them or claim one approach works better on an unfamiliar task.",
+      "One of the useful contrasts is between motion imitation and teaching by touch. In motion imitation, a person's movement can give the robot a pattern to interpret. What looks like the same gesture on screen may not be the same mechanically, because a humanoid and a person need not have identical joint ranges or balance constraints. In physical teaching, the person instead guides the machine directly. The interaction depends on how much the machine yields or resists. That is where impedance, a way of describing the robot's response to a push or pull, becomes relevant. The university names both approaches, but does not say its demonstrations solved the general problem of converting any human motion into an appropriate robot action.",
+      "The shared-autonomy demonstration also raises a different question. If a person guides the robot along a path and the robot supplies some of the behavior on its own, the person’s input and the machine’s choices are not the same thing. The division can matter when a person and a machine disagree about where to go. The inauguration account gives a topic and the names of people who demonstrated it, not a protocol for deciding who is in control in an industrial installation. The important point for the listener is that researchers are separating several problems people sometimes lump together as teaching a robot.",
+      "The demonstration about conditions before and after an action illustrates another separation. Moving a robot's arm toward a drawer is different from knowing the drawer started closed, or establishing that it ended open. The drawer is an example, not a reported task from the event. A robot can complete a motion yet fail to produce the intended change. Estimating the conditions around an action gives researchers a way to ask whether a motion made sense in its setting. But a description in a university launch report does not tell us its error rate or what happens when a person interrupts it.",
+      "The seminar included talks from Jamie Paik at EPFL and Matteo Saveriano at the University of Trento. The organizers connected questions in materials and mechanical design with machine learning and control. That mix fits the demonstrations: a robot cannot learn its way around every physical limitation, and a new mechanical design does not answer every question about what a person intends. The January event marked the opening of the joint laboratory, not evidence of deployment or proof of safety. What it offered was a look at several research questions on the same floor, and a reminder that the person’s role changes depending on whether they are showing, guiding, sharing control or checking the result. This is Robot Radio. You’ve been listening to TU Wien Robotics."
+    ],
+    "audio": {
+      "id": "1acce1cf-65eb-58d7-9ca8-15f59de7cf89",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1acce1cf-65eb-58d7-9ca8-15f59de7cf89.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/tu-wien-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/tu-wien-robotics/en/vienna-opens-a-lab-for-robots-that-learn-with-people-2025-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "texas-robotics",
+    "show_name": "Texas Robotics",
+    "key": "a-texas-team-tests-household-robots-on-competition-day-2025-08-25",
+    "lang": "en",
+    "title": "A Texas Team Tests Household Robots on Competition Day",
+    "description": "UT Austin reported a RoboCup at Home finals berth for Villa, its best showing to date, and separate third-place results in the Humanoid and Standard Platform leagues. The report does not give a final household-league placing.",
+    "original": "2025-08-25",
+    "original_display": "August 25, 2025 (university report on July 15–21 competition)",
+    "published": "2026-12-23",
+    "source": "https://robotics.utexas.edu/news/328",
+    "paragraphs": [
+      "August twenty-fifth, twenty twenty-five. This is Robot Radio. You’re listening to Texas Robotics. The University of Texas at Austin has published its account of a trip to RoboCup in Salvador, Brazil. The competition ran from July fifteenth through the twenty-first. One of the team's results came from a league with a less familiar name than robot soccer: RoboCup at Home. The machines there are not trying to score goals. They face domestic tasks, including identifying groceries and putting them away. The university said its UT Austin Villa at Home team achieved its best result to date and made the finals. Today’s story is about what that kind of contest can show, and what it cannot.",
+      "The university account describes eight household tasks in the competition. Putting away groceries is a useful example because it is familiar enough to picture. A robot has to identify an item, but identification is only part of the work. The object also has to be handled, moved to an intended place and left there. A person might move an item that is in the way before picking up the groceries. A machine has to make some set of choices at each stage, whether those choices were designed in advance or learned from data. The university does not provide a record of every attempted item or action, so this example describes the challenge rather than claiming that the Austin team completed every step without errors.",
+      "Recognition, movement and interaction can also pull the design in different directions. A camera angle that makes it easier to recognize a package is not necessarily where the arm should be for grasping. A route that reaches the storage area neatly might put the machine in a poor position to see a new object. In a scripted exercise, each of those can be isolated. In a competition that asks the machine to move through a task, the parts have to work together. That is the point of treating the contest as another kind of test, not as a demonstration of a single algorithm.",
+      "Student team member Raghav Arora told Texas Robotics that a strong performance on the second-to-last day moved the group into second place and secured a spot in the finals. Those words describe where the team stood at that point in the event. The university page calls the overall finish the team's best yet, but does not state an exact final number for its household entry in the account. It does report third place for the Texas teams in the Humanoid and Standard Platform League competitions. Those are separate results. It would be misleading to borrow one of those rankings and attach it to the household robot.",
+      "There is a reason to keep that accounting straight even if you do not follow the tournament. The same institution can bring more than one team to an event, the leagues can reward different skills, and the scoreboard can change from one round to the next. A finalist spot and a final position are different data points. Here the university reported the first for Villa at Home and specific finishes for two other entries. All three belong in the story, but only with their league and context attached.",
+      "A household competition can expose integration problems under a common set of rules. That is useful preparation for research because it makes a team run the overall task, not just show the segment that worked on a bench. It still does not establish that a system can operate in an arbitrary home or safely handle unfamiliar objects around residents. The rules, the room and the judging define the result being discussed. Moving from that result to a product would require more evidence of how it behaves over time and around different people. The university account made no claim that the contest robot had entered home service.",
+      "So the next time you hear that a university placed at a robotics competition, ask what the machine had to do to earn it. In Salvador, the Texas household team earned a finals appearance by competing on tasks that combined perception, manipulation and interaction. The report is dated August twenty-fifth, and the competition itself was in July. This is Robot Radio. You’ve been listening to Texas Robotics."
+    ],
+    "audio": {
+      "id": "b369424d-3b32-560c-a442-dde451a8e40f",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b369424d-3b32-560c-a442-dde451a8e40f.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/texas-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/texas-robotics/en/a-texas-team-tests-household-robots-on-competition-day-2025-08-25/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "cornell-robotics-desk",
+    "show_name": "Cornell Robotics Desk",
+    "key": "a-handheld-gripper-collects-what-a-camera-cannot-feel-2025-05-27",
+    "lang": "en",
+    "title": "A Handheld Gripper Collects What a Camera Cannot Feel",
+    "description": "The Cornell-led CLAMP team collected touch measurements from thousands of household objects, then ran bounded physical robot tests for recognition and handling. Measurements are neither distinct objects nor proof of deployment.",
+    "original": "2025-05-27",
+    "original_display": "May 27, 2025 (arXiv version 1)",
+    "published": "2026-12-23",
+    "source": "https://arxiv.org/abs/2505.21495v1",
+    "paragraphs": [
+      "May twenty-seventh, twenty twenty-five. This is Robot Radio. You’re listening to Cornell Robotics Desk. What does a robot have to know before it decides whether an object is stiff, soft or easy to damage? A camera can help, but two objects that look similar can respond differently when touched. A research team led by Pranav Thakkar and colleagues at Cornell’s EmPRISE Lab has published an approach called CLAMP. Instead of collecting every training example with a robot in a laboratory, the team made a handheld grabber that people could use on household objects. The device collected measurements during contact so a model could learn from more than pictures.",
+      "The tool started with an ordinary idea: a person holds a reacher and uses its jaws to pick up something. The researchers added sensors to record different aspects of what happened. A touch recording in this setting is not the same thing as a photograph or even a single force reading. It can include changing measurements as the jaws contact and squeeze the object. Contact depends both on the object and on what the operator does with the tool. A soft object can deform a little with a light grip and a lot with a firmer one. A training dataset has to contain enough variation that a model does not simply learn one person's way of moving the handle.",
+      "The first paper describes sixteen tools used by forty-one participants. The researchers count twelve point three million data points across five thousand three hundred fifty-seven household objects. Those are different units. The big number is measurements, not twelve million different objects. The authors describe the tools as costing under two hundred dollars each. That is a reported cost for their research design, not a retail price or evidence that the tools were available everywhere. Using a portable device meant participants could collect examples in everyday environments rather than wait for access to a laboratory arm.",
+      "The team used the recordings to train a model to extract useful information about material and compliance. Compliance, here, is about how readily an object gives way under force. The project's broader perception model combines touch with visual information. The two kinds of evidence can complement one another. Looking can help narrow down what the object is and where it is. Touch can provide a new clue after the tool actually makes contact. A change in how something yields, for example, can matter even when two surfaces look alike. That example illustrates the problem, not a claim that the model can always tell any two materials apart.",
+      "The researchers tested versions of the approach on robots. Their examples included separating items into trash or recycling, getting an object from a cluttered bag, and distinguishing ripe from overripe bananas. These are demonstrations under particular conditions. They do not show that a single untouched model transferred to every robot. The authors say additional task and hardware-specific tuning was used. A technician with a robot of a different shape would still need to find out whether the same contact measurements mean the same thing in that setting.",
+      "The lesson sits in the space between who collects the data and who uses them. People holding a tool can reach objects in places that are awkward to reproduce in a lab. But a model that learned from a human-operated tool eventually has to make sense of contact produced by a machine. Differences in the jaws, the sensors and the movement can change what a measurement represents. That is why both the household dataset and the physical robot tests matter. The first expands the examples the researchers can learn from. The second checks whether the learned cues are useful somewhere other than the instrument that first captured them.",
+      "CLAMP is an example of widening a dataset without pretending that scale answers every question. The next question after counting the measurements is whether those measurements cover the kinds of contact a robot will actually encounter. The Cornell work offers a collection method and a few bounded tests of transfer. It does not establish routine home deployment or general safety around people. This is Robot Radio. You’ve been listening to Cornell Robotics Desk."
+    ],
+    "audio": {
+      "id": "2719f817-2583-5523-8b20-fa1b1a85bcc1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/2719f817-2583-5523-8b20-fa1b1a85bcc1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/cornell-robotics-desk/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/cornell-robotics-desk/en/a-handheld-gripper-collects-what-a-camera-cannot-feel-2025-05-27/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-chip-tester-picks-up-the-package-without-gripping-its-leads-1989-01-31",
+    "lang": "en",
+    "title": "A Chip Tester Picks Up the Package Without Gripping Its Leads",
+    "description": "Daymarc’s patent describes two vacuum stages that carry an integrated-circuit package by the body and present its fragile leads to a contactor. The grant does not provide independently measured damage rates.",
+    "original": "1989-01-31",
+    "original_display": "January 31, 1989 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US4801234A/en",
+    "paragraphs": [
+      "January thirty-first, nineteen eighty-nine. This is Robot Radio. You’re listening to The Robot Cell. A patent granted today describes how to present an integrated circuit to a test station without using its delicate leads as the places to grab it. The inventor was Nicholas J. Cedrone, and the patent was assigned to Daymarc. Its United States number is four, eight, zero, one, two, three, four. In the design, chips pass through an automated handler one after another. The question is how to take an individual package out of that flow, line it up with electrical contacts, run the test and put it back into the flow without bending the legs along its edges.",
+      "The workpiece is a packaged integrated circuit, not a sheet of silicon or a circuit board. The patent is especially concerned with surface mount packages with soft leads around their sides. Those thin metal connections have to meet the contacts of the tester in the right orientation. They cannot be treated as convenient handles for moving the part. If one of them changes shape on the way in, it can interfere with how the package makes contact. That makes the transport mechanism responsible for preserving some of the conditions that the electrical test needs before it can tell you anything about the device.",
+      "The drawing starts with packages queued along a track. At the first stop, a spring clip is arranged to catch the package body rather than an electrical lead. A pickup then uses vacuum on the surface of the package. The patent calls this part the pick. It sits on a moving slide and is mounted so that it can pivot during the transfer. With the part supported and guided, the mechanism lowers it toward the test level. This part of the operation is not the electrical measurement. It is a handoff from the track to a position where a separate placing mechanism can take over.",
+      "At that next stage, a different vacuum head holds the package. The drawings describe a small head with several vacuum openings connected to a linear actuator. It moves the package out of the main path and toward the plane of the electrical contacts. There, the leads can meet the contactor, which is connected to the test circuitry. The first pickup and the second head have different jobs. One brings the package down the feed path into a defined position. The other moves it sideways to the place where the test occurs. The whole mechanism does not need to lift an entire row of packages or use a general-purpose robot arm to fetch one.",
+      "After the test, the actuator returns the part toward the track. A guide helps separate it from the vacuum head while the rails support it. Gravity can then take it onward in the product flow. In the handler shown in the patent, devices move to different bins depending on the test result. Sorting is the downstream step. The holder’s purpose is to get the package into and out of the contactor in a repeatable orientation, not to decide whether the circuit passes.",
+      "The patent also describes adjustments for different package sizes. Changing the position of a stop can move the package’s test height, and changing the spacing in the staging area can accommodate different thicknesses. That is a useful reminder that a machine designed to repeat one kind of motion still has to account for the things it handles changing. The patent describes the arrangement and its intended benefits. It does not give an independently measured damage rate or establish that one setting covers every possible package.",
+      "If you follow one chip through this drawing, the sequence is easier to see. Stop it by the body. Support it by vacuum. Use the guides to hold orientation. Bring its leads into electrical contact only where the tester needs them. Then return it to the track for the result to be acted on. The surface that makes the electrical connection is deliberately not the surface the machine uses to carry the package through the cell. That is the small handling decision this grant makes visible. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "81c65471-80e2-56c4-a017-f401a98c1143",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/81c65471-80e2-56c4-a017-f401a98c1143.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-chip-tester-picks-up-the-package-without-gripping-its-leads-1989-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "orbit-workshop",
     "show_name": "Orbit Workshop",
     "key": "when-explorer-ones-low-count-was-not-a-quiet-sky-1958-01-31",
