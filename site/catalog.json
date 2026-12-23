@@ -1,6 +1,119 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "an-assembly-line-lets-each-station-work-at-its-own-pace-1983-02-01",
+    "lang": "en",
+    "title": "An Assembly Line Lets Each Station Work at Its Own Pace",
+    "description": "Irving Erlichman’s Polaroid patent separates carrier transport from work at a station. Standard bases and product-specific nests let stages share transport without requiring a common work cycle.",
+    "original": "1983-02-01",
+    "original_display": "February 1, 1983 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US4371075A/en",
+    "paragraphs": [
+      "February first, nineteen eighty-three. This is Robot Radio. You’re listening to The Robot Cell. A Polaroid patent describes how to set up an assembly line without requiring every station to work at the same speed as its conveyor. The inventor is Irving Erlichman. The United States patent is number four, three, seven, one, zero, seven, five. It proposes a standard unit with a work table and its own conveyor, which can be used alone or joined to other units. The idea is to separate two questions that are easy to confuse. How does the product travel between stations? And how does it stay in the right place while work is performed?",
+      "Picture a workpiece sitting in a small carrier. A conveyor takes it toward a station, but the movement of the conveyor is not the movement the worker or machine needs while fitting a part. The description contrasts a line where work has to keep up with a continuous conveyor with one where carriers can be taken out of that motion at a work station. Uncoupling the carrier lets the operation take a different amount of time. It also lets the equipment locate the workpiece in a precise position, rather than assuming the moving belt will bring it to rest in the right place.",
+      "The patent describes a carrier with a reusable base and a part-holding insert, called a nest. The nest supports the shape of the product. The standardized base is the part that interacts with the conveyor and locating mechanism. That means a change in product does not automatically mean changing every part of the transport system. A different nest might hold a different item while the standard carrier interface remains the same. The patent is proposing a division between tooling dedicated to the product and equipment that can be reused across different lines. It does not show how long a changeover takes in a particular factory.",
+      "At a work station, the equipment disengages the carrier from the conveyor drive, locates it and locks it at a fixed work position. After the operation, the carrier is reengaged so it can move away. The important detail is not simply having a conveyor next to a table. It is having a handoff that changes the carrier from a moving object into a fixture for the operation, and then back into a moving object. That same handling arrangement can support a person performing a procedure or a machine performing it, provided the operation fits the station.",
+      "The units can also pass carriers from one conveyor to the next. Guides can direct a carrier across connecting rollers and onto a neighboring work table's conveyor. The drawings include an option to divert carriers through an accumulator, where carriers can wait between operations. That can absorb some unevenness, but it does not make the slower station faster. If the next process cannot accept work for a long time, a buffer has finite room. The patent uses that space to give the designer options about where products wait, not to claim a line can never back up.",
+      "Erlichman also describes starting with some stations staffed by people and later mounting an automatic machine at a selected station when it makes sense to do so. The document explicitly notes that a line can contain both kinds of work. That is different from designing the transport to make every task automatic on day one. A modular carrier and a fixed work position give each operation a repeatable starting point, even if the way the task is done changes. The patent's examples are a proposal for organizing equipment, not a record of production volumes or a guarantee that changing a station requires no new engineering.",
+      "This is an early example of a lesson that still applies in robot cells. A transport problem, a positioning problem and an assembly problem do not have to be solved by one machine. The conveyor can be good at moving a carrier. A locating mechanism can be good at holding the product still. At that point, the decision about which work should be done by a person or by automation can be made station by station. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "f34cca48-4612-5eaa-a407-283ae57d4be5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f34cca48-4612-5eaa-a407-283ae57d4be5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/an-assembly-line-lets-each-station-work-at-its-own-pace-1983-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "orbit-workshop",
+    "show_name": "Orbit Workshop",
+    "key": "cassini-maps-a-cloud-over-titan-s-north-pole-2007-02-01",
+    "lang": "en",
+    "title": "Cassini Maps a Cloud Over Titan's North Pole",
+    "description": "Cassini detected a broad cloud in a scan of Titan’s north polar region and saw it again two weeks later. The lake connection was a mission hypothesis, not a measurement of precipitation.",
+    "original": "2007-02-01",
+    "original_display": "February 1, 2007 (image release; acquired December 29, 2006)",
+    "published": "2026-12-23",
+    "source": "https://science.nasa.gov/resource/titans-giant-north-pole-cloud/",
+    "paragraphs": [
+      "February first, two thousand seven. This is Robot Radio. You’re listening to Orbit Workshop. NASA has released an image from the Cassini spacecraft showing a giant cloud around the north pole of Titan, Saturn's largest moon. The mission team already had models that predicted a polar cloud. What it had not seen before was this much detail. The image puts a location and a shape on the cloud, using a December observation in infrared light. It also gives the team a way to ask whether the weather over the pole might be connected to lakes that a different instrument had found below.",
+      "The spacecraft did not take the picture on the day it was released. Cassini gathered the observations on December twenty-ninth, two thousand six. At the time, the spacecraft was about ninety thousand kilometers away. The observation was designed to scan Titan's limb, the curved boundary you see when you look toward a world's edge instead of straight down at its surface. As the instrument scanned that boundary, the cloud stood out across the north polar region. The release describes a cloud system on the order of twenty-four hundred kilometers across. It was visible at every longitude covered in the image. That describes the ground sampled in this observation, not a claim that a camera had inspected every point around the pole.",
+      "The instrument was Cassini's visual and infrared mapping spectrometer. A useful detail is that the image does not ask the eye to see infrared. It assigns visible blue, green, and red to measurements from three different infrared wavelengths. That is why color helps show differences between parts of the composite even though those colors aren't what a person would have seen looking through a window. The image notice says the instrument team produced the composite at the University of Arizona. Comparing the data through the three channels is a different task from identifying the ordinary visible color of a cloud.",
+      "There was also an opportunity to check whether this was more than a single glimpse. During the January thirteenth flyby, the team saw the same cloud system again, about two weeks after the first observation. NASA says the second view was less favorable. Two views therefore give the mission evidence that the cloud persisted, but not two interchangeable pictures from which to read off every small change. And they do not show that it remained unchanged the entire time in between. The spacecraft sees what its instruments can reach during each pass.",
+      "The lake connection comes from putting two records side by side. Cassini's radar team had reported lakes in Titan's north polar region. The infrared team was observing cloud material in the atmosphere. NASA's release compares a possible methane cycle to Earth's water cycle: material can fall, collect on the surface, and evaporate back toward the atmosphere. The release also suggests that material in the cloud could contribute to the liquids in those lakes. But this particular image is not a measurement of rainfall arriving at any one lake. And the second sighting of the cloud does not establish how much material passed between the cloud and the surface.",
+      "A further check takes longer than a pair of flybys. Ground observations had suggested a seasonal pattern, and NASA described one Titan season as lasting roughly seven Earth years. Circulation models predicted what might happen to clouds over many years. Those predictions were reasons to monitor Titan, not events Cassini had already watched unfold by February first. Repeated observations under changing conditions were the way to compare the proposed pattern with what happened.",
+      "That's what makes this release useful beyond the image itself. The spectrometer can map where the cloud shows up under a particular viewing geometry. The radar record describes something different on the surface. And a later pass can test whether the atmospheric feature is still detectable. The evidence gets stronger when those distinctions stay visible, not when all three observations are treated as if they measured the same thing.",
+      "Our sources are NASA's February first Cassini mission release and image record. Cassini-Huygens was a mission of NASA, the European Space Agency, and the Italian Space Agency. For Orbit Workshop, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "d4cb7a98-c082-5016-8529-7db78faf2bb5",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d4cb7a98-c082-5016-8529-7db78faf2bb5.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/orbit-workshop/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/orbit-workshop/en/cassini-maps-a-cloud-over-titan-s-north-pole-2007-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "a-kitchen-dispenser-weighs-fries-before-filling-a-basket-1994-02-01",
+    "lang": "en",
+    "title": "A Kitchen Dispenser Weighs Fries Before Filling a Basket",
+    "description": "A Restaurant Technology patent describes weighing a portion of fries upstream of a basket and moving filled baskets through a staging area. It documents a design, not a measured restaurant deployment.",
+    "original": "1994-02-01",
+    "original_display": "February 1, 1994 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US5282498A/en",
+    "paragraphs": [
+      "February first, nineteen ninety-four. This is Robot Radio. You’re listening to Food Service Robotics. A patent assigned to Restaurant Technology describes a machine that portions french fries before they reach the fryer. Robert Cahlander and his co-inventors separate two jobs a person might otherwise do together: measuring out fries and handling the basket that will carry them. The machine must check that an empty basket is in place, measure a portion, release it, and move the filled basket out of the way. The patent is interesting because it describes how those steps are arranged, not because it records a restaurant that installed the machine.",
+      "Start with the product, not the basket. In one version in the drawings, bulk fries sit in a storage bin. A rotating drum with paddles feeds them out of that bin a little at a time. They fall into a smaller weighing bin. A sensor on that bin measures the weight of what has entered. The description gives an example portion of about a pound and a half. When that amount is reached, the machine stops the drum and opens doors beneath the weighing bin. The fries drop by gravity into the basket at the filling station. That number illustrates the way one version operates, not a claim about the right portion in every kitchen.",
+      "Now follow the basket. An empty one can slide down an inclined track toward the filling station. A stop holds back the waiting baskets so they do not all move into the same place together. The patent describes a presence sensor at the receiving frame. Confirming that a basket is there is separate from measuring the amount of food. If you only knew the weight in the measuring bin, you would not know whether there was anything below to catch it. If you only knew a basket was in position, you would not know how much food you were about to release. Both pieces of information serve different purposes.",
+      "Once the basket is filled, the first lift lowers it to a staging area. In the illustrated sequence, the frame can pivot so that it receives the empty basket at an angle but can hand off the filled basket horizontally. A position switch checks that the frame is in the right place before a transfer arm pushes the basket into staging. When baskets are staged in succession, this movement can advance other baskets as well. A second lift brings a filled basket up to the input and output station. That station serves both as the point where an empty basket can be dropped off and where a measured portion comes back. The patent does not put cooking into the sequence just because the container is called a fry basket.",
+      "Consider what the staging space changes. If bringing back a filled basket were the only thing a machine could do before taking an empty one, those operations would always compete for the exact same physical slot. The illustrated design lets baskets wait on different parts of the route. The drawings also show other arrangements, including an inclined lower track between two lifts instead of the horizontal staging arrangement. The broader idea is to manage a sequence of baskets rather than treat the machine as a scoop connected to a scale. Staging can help organize that sequence, but it doesn't tell us how many orders an actual kitchen could handle.",
+      "The weighing bin is optional. The description also allows fries to discharge directly into a basket without that separate bin. In the version with the sensor on the weighing bin, the weight is what tells the machine to stop the drum. That is different from relying on the drum to turn for a fixed amount of time, because pieces need not come off a feeder in perfectly regular amounts. The route without the separate bin is another option described in the text, not a separately reported weighing test. The patent does not give a commercial kitchen trial that compares the results of those two routes.",
+      "The document does not give us adoption figures or a lunch-rush comparison. It does give us a useful picture of where to put the decisions: check for a basket, measure the portion, then move the filled basket on. Our source is United States patent number five, two, eight, two, four, nine, eight, granted today, naming Cahlander and colleagues as inventors, and assigned to Restaurant Technology. For Food Service Robotics, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "e1ce4494-e353-529e-a412-f852cc8908b1",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e1ce4494-e353-529e-a412-f852cc8908b1.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/food-service-robotics/en/a-kitchen-dispenser-weighs-fries-before-filling-a-basket-1994-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "a-slush-machine-measures-the-drink-before-the-cup-1972-02-01",
+    "lang": "en",
+    "title": "A Slush Machine Measures the Drink Before the Cup",
+    "description": "Welker and Burton’s dispenser determines the amount of unflavored slush in a separate chamber before releasing it into a customer cup. The design keeps that measurement distinct from the supply-level checks.",
+    "original": "1972-02-01",
+    "original_display": "February 1, 1972 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US3638392A/en",
+    "paragraphs": [
+      "February first, nineteen seventy-two. This is Robot Radio. You’re listening to Food Service Robotics. Harry Welker Junior and Michael Burton have a United States patent for a vending machine that measures a portion of slush before it pours it into a customer's cup. The design is an example of a curious problem in automated food service. When a machine has trouble telling how much it has already delivered, the first thing to change might not be the sensor. It might be the place where the measurement happens.",
+      "The inventors describe an earlier approach that tries to measure the rising level in the customer's cup. A pair of electrodes can sense when the material reaches them, because the slush can provide a path for electrical current between the electrodes. But the patent points out a problem with taking that signal during the pour. The incoming drink can make a wave. The wave touches the electrodes before the settled level gets there. The machine can then momentarily stop, resume when the wave drops, and send in more slush. In the inventors' account, the effect is enough to cause splashing and can lead to a spill. That is a description of the problem they set out to solve, not a count of how often it happened in shops.",
+      "Dispensing by time is another alternative discussed in the patent. You could hold a valve open for a fixed interval and expect the same amount each time. That works best when the rate of flow stays similar. A semifrozen mix doesn't guarantee that. If the mixture gets thicker, a given opening time need not produce the same portion. That is a different issue from the wave in the cup. In one case the machine sees a signal, but the signal arrives at the wrong moment. In the other, it never measures the portion directly.",
+      "In Welker and Burton's design, the customer cup is not where the sensing takes place. There is a separate measuring chamber upstream. The machine lets unflavored slush enter that chamber. The electrodes detect when the product has reached the selected height. The inlet is then shut off and an outlet opens so the measured amount falls into the cup below. Separating the two parts of the cycle means the customer cup is receiving a dose that has already been measured, instead of supplying the feedback while it fills. The patent describes adjustable electrodes, so the selected level in the chamber need not be the same for every setup.",
+      "The cup has a route of its own. The drawings show a supply of stacked cups, with a cup released to slide down into a holder. The patent also describes adding a selected flavor separately. That makes the measuring chamber responsible for the unflavored base; it does not need a different ice supply for each flavor in the example. Below the cup, the drawing shows a drain path and a removable waste container. Those details are separate from the measuring idea, but they show what else the cabinet needs when no worker is standing there to handle each transaction.",
+      "The inventors also distinguish ordinary control from shutting the machine down in an abnormal condition. The electronic controls described in the patent include separate probes for several levels in the refrigerated storage chamber, including an overfill level. Those are not the pair measuring the next serving. Their job is tied to the supply inside the machine, not to how high the drink should come in the customer's cup. That is why a drawing of one cabinet can legitimately contain several level sensors doing different jobs.",
+      "The patent is not an independent test of serving accuracy or maintenance costs. What it gives us is the proposed sequence and the reason for moving the measurement upstream. This is a lesson that applies beyond drinks: if the final container is a noisy place to measure a portion, a machine can measure that portion somewhere else and deliver it after the decision is made. Our source is United States patent number three, six, three, eight, three, nine, two, granted today to Harry Welker Junior and Michael Burton. For Food Service Robotics, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "13fccc68-7d83-5b20-8184-276efe18abcd",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/13fccc68-7d83-5b20-8184-276efe18abcd.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/food-service-robotics/en/a-slush-machine-measures-the-drink-before-the-cup-1972-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "robot-grippers",
     "show_name": "Robot Grippers",
     "key": "a-toshiba-robot-hand-bends-its-fingers-with-fluid-pressure-1995-01-31",
