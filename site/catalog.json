@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-carton-closer-staples-across-the-corner-1948-02-03",
+    "lang": "en",
+    "title": "A Carton Closer Staples Across the Corner",
+    "description": "Joseph Lang’s carton closer pinches the edge of a box so that a staple can be bent from outside instead of sliding a support between the flaps and contents.",
+    "original": "1948-02-03",
+    "original_display": "February 3, 1948 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US2435397A/en",
+    "paragraphs": [
+      "February third, nineteen forty-eight. This is Robot Radio. You’re listening to Pick, Pack, Sort. The United States Patent Office has granted Joseph Lang a patent for closing a cardboard shipping carton by stapling its corner. The unusual part is where the staple goes. Instead of driving it down through the middle of a stack of overlapping top flaps, the mechanism pinches material from two adjoining faces together at the edge. It sends the staple across that gathered corner and bends the ends against a tool on the outer side. The design is meant to go around a particular difficulty: how do you clinch a staple once you’ve already put the goods inside the box?",
+      "If you’ve ever used a desk stapler, there’s a little plate under the paper that bends the ends of the staple. The carton poses the same problem, but the piece that needs support is no longer lying flat on a desk. One way to staple a closed carton would be to slide a thin support beneath an overlapping flap and pull it out afterward. Lang points out two drawbacks in the patent. The support has to be thin enough to get through a small opening, and it can flex under pressure. You also need an opening large enough to withdraw it. With some goods packed inside, the flaps themselves can sag when the tool presses down on them.",
+      "Lang changes which surfaces the tool grips. As the two jaws close, material near the top-and-side corner is squeezed together. For a moment, the two pieces of board that normally meet at roughly a right angle are brought closer to parallel where the fastener will pass. The boxes going into the machine aren’t manufactured with flat, permanent corners. The tool makes that local shape just for the stapling operation. The machine has a support for the carton, with the stapling head approaching the edge diagonally rather than straight down through the top.",
+      "One jaw carries the metal surface against which the ends of the staple are bent. Because the staple crosses the edge and emerges at the side, that supporting surface can approach the box from outside. The jaws and the staple driver are arranged to work in sequence so that the carton is squeezed in the right place as the staple crosses it. If you only moved the staple head to the corner without controlling what the board did there, the fastener wouldn’t have the same path. In this design, the gripper prepares the material, and the driver and its opposing surface finish the fastening.",
+      "The patent illustrates closing a box top, but says the same idea can be applied to a bottom or a side closure where the geometry allows it. The intended material is rigid or semi-rigid, with corrugated board given as a particular example. That matters because the material must be able to fold and compress far enough for the jaws to hold it, without behaving like a loose bag. And getting a neat clinch on the outside doesn’t establish every other property someone might want from the finished carton. The patent doesn’t provide drop-test results or tell us what happens with every board thickness, coating or shape of product.",
+      "This is not a claim that a robot knows how to find the right corner by vision, or the record of an automatic warehouse deployment. It’s a small piece of mechanical coordination: put the carton against a support, pinch a known corner and carry out the fastening while the material is held. You can see the same general idea in many kinds of packaging machines. Rather than ask the fastening tool to adapt to whatever the package does, make another part of the machine present one predictable shape at the right moment.",
+      "The answer to Lang’s original problem was to give the staple a route where its ends could be reached from outside. That let him put the tool for bending those ends in a jaw, instead of sliding it between the lid and the goods. The source is Joseph Lang’s United States patent, number two four three five three nine seven. I’m here with Pick, Pack, Sort, on Robot Radio."
+    ],
+    "audio": {
+      "id": "ab518fe9-d6a1-50f0-98c4-7caa499f0d12",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/ab518fe9-d6a1-50f0-98c4-7caa499f0d12.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-carton-closer-staples-across-the-corner-1948-02-03/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "a-rock-loader-lets-its-conveyor-give-under-the-load-1953-02-03",
+    "lang": "en",
+    "title": "A Rock Loader Lets Its Conveyor Give Under the Load",
+    "description": "Anthony Biedess’s excavation loader cushions the handoff onto a belt by mounting the front support and its drive roller on a spring-supported pivoting section.",
+    "original": "1953-02-03",
+    "original_display": "February 3, 1953 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US2627357A/en",
+    "paragraphs": [
+      "February third, nineteen fifty-three. This is Robot Radio. You’re listening to The Automated Jobsite. The United States Patent Office has granted Anthony Biedess a patent for a rock-loading machine whose conveyor is allowed to give a little when a load lands on it. The design isn’t trying to teach a machine where to dig. It changes what happens at the handoff from the scoop to the belt. Equipment at the receiving end can move against springs, while the back of the conveyor stays supported on the main frame. That lets one part of the machine absorb the arrival of a load without making the entire conveyor move.",
+      "The patent calls it a mucking machine. In this context, muck means loose excavated material that needs to be taken away. Its job is to pick up that material low in front and take it to a higher discharge point at the rear. The machine in the drawings travels on rails. A scoop, which the patent calls a dipper, is hinged to a boom at the front. It gathers material as the machine moves forward with the scoop lowered. The patent treats that basic scoop and boom arrangement as familiar equipment. The new design is concentrated on the receiving section of the conveyor and the way it fits around the existing drives.",
+      "Once the scoop and boom are raised, material travels down the inclined boom by gravity and lands at the front of the rearward conveyor. That sounds like a routine handoff until you consider how irregular the load can be. A piece of rock may be much heavier than the pieces around it. Two loads that weigh the same can also hit differently if one falls as a single lump and the other arrives spread out. Biedess designed the front belt support so it can pivot downward a little rather than treating the receiving point as a fixed surface. Springs beneath it support that section and let it yield when material lands.",
+      "The important detail is that the front drive roller is attached to the section that moves. If only part of the belt were free to move and the roller stayed behind, you’d create another problem about how the belt follows the change in shape. Here the roller and its local support can move together. The rear section still holds its position, carrying material up and away from the scoop. The drawings show a hinge between portions of the support rather than an entire belt assembly suspended on springs.",
+      "That moving roller introduces a different problem for the chain carrying power to it. The machine needs the drive to stay engaged even when the roller shifts. The patent describes a chain running along one side of the conveyor and an extra guide pulley associated with the moving section. The arrangement is meant to accommodate the change in chain tension as the front section moves. In the illustrated machine, the side chain also carries power to the mechanism that hoists the scoop and boom. Keeping the drive to the side is part of how the inventor described making room for a wider conveyor, not proof of an increase in tons per hour.",
+      "There is no sensor in the patent deciding whether a particular rock needs a softer landing. The support responds to the load because the pivot and springs let it move. It is a simple way to make a mechanism tolerate something that can’t be made perfectly consistent. Nor is this a driverless digging machine or a field trial. The patent describes how the civil excavation equipment is arranged. It doesn’t report test data for the reduction in shock, the life of the belt, or the output of a particular mine or jobsite.",
+      "That distinction is what makes it a useful piece of automation history. The feeding part of a machine may have to be tough, while the transfer point to the next part needs some give. If you make just that handoff compliant, you can keep the receiving machine arranged for its normal work without insisting that every load arrive gently. The source is Anthony Biedess’s United States patent, number two six two seven three five seven, assigned to Goodman Manufacturing. I’m here with The Automated Jobsite, on Robot Radio."
+    ],
+    "audio": {
+      "id": "dedcd92f-3078-5080-9186-81e7e4c4567e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/dedcd92f-3078-5080-9186-81e7e4c4567e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-automated-jobsite/en/a-rock-loader-lets-its-conveyor-give-under-the-load-1953-02-03/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-palletizing-robot-gets-a-plan-for-the-whole-load-1987-02-03",
+    "lang": "en",
+    "title": "A Palletizing Robot Gets a Plan for the Whole Load",
+    "description": "Hitachi’s palletizing patent uses an operator-planned layout to derive a stacking sequence, supply the right packages in order and plan robot motions around earlier placements.",
+    "original": "1987-02-03",
+    "original_display": "February 3, 1987 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US4641271A/en",
+    "paragraphs": [
+      "February third, nineteen eighty-seven. This is Robot Radio. You’re listening to Pick, Pack, Sort. The United States Patent and Trademark Office has granted a Hitachi team a patent for planning how a robot stacks packages on a pallet. The idea starts before a robot reaches for the first box. An operator plans where the packages should go. The computer uses that layout to work out the stacking order and robot motions, and the supply system brings the packages in that order. The patent separates those decisions because a stack that looks good on paper can still be awkward to build.",
+      "The inventors are Yozo Konishi, Kichizo Akashi, Hideo Watase and Tatsuo Yoshioka. They describe a planning station that takes the dimensions of the goods and works with an effective space on the pallet. Think about loading boxes for transport. The load must fit within the useful width and length, and it can’t grow past whatever height is allowed. The operator enters the package positions and orientations. The computer displays the proposed arrangement so the operator can inspect and revise it. It’s not just learning where to drop identical boxes on a grid; the sizes can differ, and the people using it need a way to inspect the pattern.",
+      "Once you have a picture of the completed load, you still have to build it one box at a time. A box near the far side may be easier to place before another box is put in front of it. You can’t place an upper box before whatever is supposed to be underneath it. In one rule described in the patent, the machine generally fills from low to high, then from the far side toward the robot, and across a row in an assigned direction. That is an example rule, not a proof that it finds the best possible order for every stack. What it does is give the computer a way to know which packages should already be in place at each step.",
+      "That matters for motion. The robot doesn’t move through an empty volume all the way through a job. Its own successful work changes the scene. If there are boxes on the pallet where the arm used to have room to pass, the next placement may need a different route. Hitachi’s patent uses the planned positions and piling order to generate a sequence of robot motions that takes the already placed cargo into account. It is planning from the expected arrangement, not describing a camera that inspects a shifted box every time the arm moves. That distinction matters whenever a plan depends on previous placements having gone as intended.",
+      "There’s also the question of how the right package gets to the station. The patent describes a sorting or staging device that takes boxes that arrive in arbitrary order and sends them to the robot in the order specified by the pallet plan. A storage system or a loop conveyor are examples that could serve that role. This part may be easy to overlook in a close-up of a robot stacking a pallet. The arm can’t reach for a box of the correct size if the upstream equipment supplies the wrong one. Planning the load and controlling the order of arrivals have to agree for the arrangement to work.",
+      "An example control sequence also waits for the robot to signal that it’s ready or that an operation has completed before advancing. That separates the instruction to move from confirmation that the previous move finished. In this patent, those are control signals from the equipment, not an outside assessment of how safely the loaded pallet can be transported. The grant doesn’t report a fleet installation or a measured improvement across mixed shipments. It describes a system designed to coordinate three jobs that otherwise could get out of step: arranging packages, delivering them in order, and moving a robot through the growing stack.",
+      "The lesson is that a good pallet plan is more than the picture at the end. You need a sequence that makes that picture possible and a way to present each package before the robot is ready to place it. The source is the Hitachi team’s United States patent, number four six four one two seven one. I’m here with Pick, Pack, Sort, on Robot Radio."
+    ],
+    "audio": {
+      "id": "3366e8a1-6170-543c-9519-32992bf7854c",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/3366e8a1-6170-543c-9519-32992bf7854c.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-palletizing-robot-gets-a-plan-for-the-whole-load-1987-02-03/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Below the Surface",
+    "key": "a-soft-robot-changes-its-limbs-for-land-and-water-2023-02-03",
+    "lang": "en",
+    "title": "A Soft Robot Changes Its Limbs for Land and Water",
+    "description": "A UConn seminar on shape-changing soft robots provides context for Yale-led work on a turtle-inspired platform tested with different limb forms and movements on land and in water.",
+    "original": "2023-02-03",
+    "original_display": "February 3, 2023 (University of Connecticut seminar listing)",
+    "published": "2026-12-23",
+    "source": "https://polymer-ims.media.uconn.edu/wp-content/uploads/sites/252/2023/01/Rebecca-Kramer-Bottiglio-Seminar-Flyer.pdf",
+    "paragraphs": [
+      "February third, twenty twenty-three. This is Robot Radio. You’re listening to Below the Surface. The University of Connecticut lists a seminar today by Yale engineer Rebecca Kramer-Bottiglio about soft robots that can change their shape. A question behind the talk is what to do when the same machine has to move in two places that ask for different things from its body. An example from her research group is a turtle-inspired robot with limbs that can change their shape. It’s meant to give researchers a way to compare movement on land, in water and at the place where those environments meet.",
+      "If you have to move across land, you need a way to push against the ground without spending all your effort dragging the rest of your body. In water, a limb that presents a broad surface can push against the water and work differently during the return stroke. These are different uses of the same appendage. One way of building a robot for both jobs is to put two separate sets of equipment on the machine. Then it has to carry whichever set it isn’t using. Another way is to build one compromise limb. Then you may not have a particularly good limb for either job. The group wanted to test a third option: change the limb itself.",
+      "The research paper, published in Nature in twenty twenty-two, describes a robot that combines rigid parts with soft materials. The body is not made entirely out of a single flexible substance. Its limbs can take different shapes, and the robot can change the way it moves those limbs. The researchers call the combined change adaptive morphogenesis. In ordinary language, the phrase means changing the robot’s physical form to suit a job. In this case, changing a movement pattern is part of the idea too. A paddle with the wrong motion might still perform poorly, just as a movement learned for a different limb can lose its usefulness after the limb changes shape.",
+      "The group used turtles as inspiration, not as a blueprint the robot copies in every detail. Different turtles use limbs adapted for their environments. The research lets a single engineered platform compare alternative forms. In the trials, the team investigated how the shape of the limb, its pattern of motion and the surrounding environment worked together. One of the things they examined was the cost of transport: a way to compare how much effort it takes to move a given distance. A shape that helps in one environment isn’t automatically best in the other. And neither shape by itself decides how well a robot will behave at the boundary between the two.",
+      "That boundary is a useful place to think about design. There are moments when part of the machine is in water and another part is supported by the ground. The best place to switch a movement pattern may not be obvious from a table of tests run entirely in one environment. The paper reports a research platform for studying those differences. It doesn’t show that the robot already handles arbitrary rivers, unseen weather, or a real rescue assignment. Nor does the seminar listing establish which individual examples were demonstrated live. What UConn says is that the talk is about several shape-changing soft robots and about materials that make deliberate changes to body shape possible.",
+      "A consequence of this work is that the designer has one more thing to choose. It isn’t just the shape of a limb on a drawing board, or the motion a controller sends to its joints. It’s also when changing the form is worth the time, material requirements and complexity. That is a useful question whether you are designing a machine that crosses a shoreline or one that has to adapt to a new surface halfway through a job. You can sometimes change the body instead of asking the same body to do everything.",
+      "The February third date comes from UConn’s listing for Rebecca Kramer-Bottiglio’s seminar. The turtle-inspired robot and its experiments were documented in the earlier paper by Robert Baines and colleagues. I’m here with Below the Surface, on Robot Radio."
+    ],
+    "audio": {
+      "id": "99328704-20e4-5ab6-b888-7e122e9d3291",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/99328704-20e4-5ab6-b888-7e122e9d3291.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/below-the-surface/en/a-soft-robot-changes-its-limbs-for-land-and-water-2023-02-03/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "aerial-survey-robotics",
     "show_name": "Aerial Survey Robotics",
     "key": "two-drones-give-a-field-team-the-view-from-above-2018-02-02",
