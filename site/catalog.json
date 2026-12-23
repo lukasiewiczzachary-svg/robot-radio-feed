@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-shoe-factory-sends-its-work-trays-back-under-the-line-1949-02-01",
+    "lang": "en",
+    "title": "A Shoe Factory Sends Its Work Trays Back Under the Line",
+    "description": "Bruno Gialdini’s shoemaking conveyor lets operators handle small batches on removable pans. A sloped return below the powered line takes pans and shoe forms back to the start.",
+    "original": "1949-02-01",
+    "original_display": "February 1, 1949 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US2460782A/en",
+    "paragraphs": [
+      "February first, nineteen forty-nine. This is Robot Radio. You’re listening to The Robot Cell. Bruno Gialdini has a United States patent for moving shoes between operations in a factory. The proposal has two paths. Work in progress moves along a powered conveyor at working height. After the finished shoes are removed, the empty forms and the trays that hold them can go back toward the beginning on a lower return conveyor. It's an example of a factory handling system designed around something the customer never buys: the tooling that has to come back before the next piece can be made.",
+      "The patent starts with a problem Gialdini describes in earlier factory layouts. A large wheeled rack can move many shoes at once. That means fewer trips pushing racks, but it also means a lot of work can wait together while an operator works on one shoe. Making every large rack smaller without changing how the work moves would send people on more trips. Gialdini had previously described a conveyor that carried individual forms between operations. In this patent he proposes a system for handling smaller groups with removable pans. The question now is what should stay with the conveyor, what can move away from it, and what should return to the start.",
+      "The shoe forms in the patent are called lasts. They give shoes their shape while the work is being performed. A pan can carry a set of lasts mounted on a row of pins. One drawing has eight pins, but the patent says a pan could hold a different number. That matters because a worker is meant to be able to lift the pan with its work on board when an operation has to happen at an adjacent machine. The number on the drawing is not a fixed batch size. It illustrates how a group can be kept together without the weight and handling of a full factory rack.",
+      "The pans sit on a bed of powered rollers. The patent says that an operator can hold a pan still while the rollers continue turning below it. That differs from shutting off the conveyor every time somebody needs to stop one tray. Some operations, including hand work mentioned in the patent, can be done with the pan supported by the line. Other work needs a separate position; in those cases the pan can be lifted off and later put back. The proposal doesn't replace the shoemaking operation. It changes how the partly finished pieces get positioned and handed from one job to the next.",
+      "Drying is another reason not to make every operation follow the same movement. Gialdini describes a dryer that can sit partway along the route. Pans can be moved to separate carriers in the dryer, pass through a drying cycle, and then return to the work conveyor. The drying time does not have to be spent occupying the same place on the main line. The patent describes that arrangement as an example; it does not give a measured drying time or prove that different materials can all use the same cycle.",
+      "Now go to the end of the line. The operator takes the completed shoes off the lasts. The shoe and the equipment holding it no longer need to go to the same destination. The empty pan and the lasts can be placed on a sloping roller conveyor below the powered one, where gravity takes them back toward the entry end. The return arrangement is semi-automatic: the patent includes a person handling the parts, not a system that independently takes apart the tray and starts the next job.",
+      "This is a proposal for coordinating the flow of work and reusable tools. It is not a record of how many shoes a factory made with it or an independent estimate of savings. It makes visible a planning detail that can otherwise be missed: the end of a product’s trip might be the middle of the tool’s trip. Our source is Bruno Gialdini's United States patent number two, four, six, zero, seven, eight, two, granted today. For The Robot Cell, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "5a45d2de-4c1e-5dc0-8b6f-d9a3bcf98542",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5a45d2de-4c1e-5dc0-8b6f-d9a3bcf98542.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-shoe-factory-sends-its-work-trays-back-under-the-line-1949-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-automated-jobsite",
+    "show_name": "The Automated Jobsite",
+    "key": "agirobots-and-daiwa-house-start-a-construction-robot-trial-2026-12-22",
+    "lang": "en",
+    "title": "AGIRobots and Daiwa House Start a Construction Robot Trial",
+    "description": "AGIRobots says a construction-like test with Daiwa House began in December. The project explores remotely operated motion collection and models on a mobile two-arm machine, not a live-site rollout.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (AGIRobots announcement, Japan)",
+    "published": "2026-12-23",
+    "source": "https://www.agirobots.com/jp/news/daiwa-house-physical-ai/",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You’re listening to The Automated Jobsite. Japanese robot maker A G I Robots says it began a construction research trial this month with Daiwa House Industry. It plans to collect examples of movements made through remote operation and evaluate robot work using A I models. This is research in a test environment meant to represent construction tasks. It is not an announcement that the robot is doing regular work at a building site. The useful distinction is between collecting examples of what a machine should do and showing that it can do the job under the conditions the contractor actually faces.",
+      "The machine is called the A G I Robots Worker. The maker calls it a semi-humanoid, and specifies a mobile platform and two arms. It says it designed and manufactures the machine in Japan. The arms and mobile base are the relevant features for this project. The announcement does not need to put the robot on a pair of legs to say it is exploring tasks usually performed by people. And its illustrated image of a construction setting is not evidence of a completed job. The release itself labels the image illustrative.",
+      "The first part of the trial is collection. In remote operation, a person directs the movements the robot performs. A record of those movements can show developers a sequence that actually took place on the robot. That's a different kind of input from a sentence telling the robot what to do. A useful example might capture the moment a person adjusts the robot's approach, rather than only the intended end position. The maker has not specified what it will record besides motion data, how many examples it wants, or what parts of the record will be available outside the project.",
+      "The second part is evaluating work performance with models. A recorded example by itself is not a test of an A I model's performance. In a test, you can change the starting conditions or present something the system has not seen in the same arrangement. That helps distinguish a model that can handle a change from a model that only repeats a familiar sequence. The announcement does not say which models the partners will evaluate, what conditions they will vary, or how they will score the results. These are examples of questions the trial makes useful, not a description of a protocol Daiwa House has already agreed to publish.",
+      "The construction setting explains why they are asking those questions. A work area changes as the job progresses. Space beside materials may be available on one day and gone on the next. One trade may need the same area at a different stage. The release argues that these changing conditions can make it hard to use a machine designed around one fixed task. The research idea is to see whether equipment with a more flexible set of movements can be useful as conditions change. That is not evidence that a more general-looking machine will be more reliable than a dedicated tool, or that this particular machine can handle construction work without supervision.",
+      "There is another distinction about safety. The organizations cite worker safety, productivity and passing on skilled practices as reasons to explore the design. Those are goals. A controlled test would need to establish what happens when conditions depart from assumptions, when there is an unexpected obstruction, or when a person needs to intervene. No outcomes or formal safety acceptance are stated in the announcement. Nor does it name a site installing the result, a date for production work or a rollout size.",
+      "So the concrete announcement is a project starting in December, with a mobile two-arm machine, a construction-like test environment, remote-operation examples, and an evaluation planned for model-based work. The next evidence worth looking for is a named task and a clear comparison between what was taught and what the robot later did on its own, under stated test conditions. Our source is the December twenty-second release from A G I Robots in Japan. For The Automated Jobsite, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "e93c6870-03fd-5a04-b178-394bda81a8e6",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e93c6870-03fd-5a04-b178-394bda81a8e6.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-automated-jobsite/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-automated-jobsite/en/agirobots-and-daiwa-house-start-a-construction-robot-trial-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "the-vitamin-shoppe-selects-robot-carts-for-its-arizona-warehouse-2026-12-22",
+    "lang": "en",
+    "title": "The Vitamin Shoppe Selects Robot Carts for Its Arizona Warehouse",
+    "description": "Robust.AI announced that The Vitamin Shoppe selected Carter carts to support Arizona warehouse e-commerce picking and store replenishment. No start date or measured results were reported.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (Robust.AI issuer announcement)",
+    "published": "2026-12-23",
+    "source": "https://www.globenewswire.com/news-release/2026/12/22/3425982/0/en/robust-ai-announces-the-vitamin-shoppe-has-selected-its-carter-robots-to-scale-the-retailer-s-ecommerce-business.html",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You’re listening to Pick, Pack and Sort. The Vitamin Shoppe has selected collaborative mobile robots from Robust A I for its distribution operation in Arizona. The robot supplier says the Carter carts will support both online orders and store replenishment. The release does not report a fleet size, a start date, or measured results from that warehouse. The concrete news is the selection and the work the companies say they want the carts to support. The interesting design choice is that one cart fleet would serve two different kinds of orders.",
+      "Start with the online order. A worker might take an item from a shelf for one customer, then take a different item for another order. When a cart carries picks for several orders, the software needs to keep track of which items belong where. The release says Carter helps plan pick routes and uses cameras to check a pick and its position on the cart. In that description, the camera is checking what was handled; it isn't an arm that reaches into the shelf and handles the item on behalf of the worker. The machine's contribution is in moving, organizing and helping check the work.",
+      "Store replenishment can look different. The same warehouse is trying to get goods to a store instead of filling an individual customer's parcel. That can change where picks go next or how they are grouped. Robust A I says the same fleet will support both flows. How that works in practice will depend on how the warehouse assigns orders and carts, and on what happens if both businesses need more capacity at once. The supplier has not published the Arizona facility's order mix or explained which operation gets priority when demand spikes. The fact that the plan includes two kinds of orders is not evidence that the fleet has already adapted to both during a busy shift.",
+      "The cart also has a handlebar that the supplier says allows a worker to guide it and control its movement. That gives the person another way of working with the machine when they need to change where the cart is going. Routing software and a physical handle are different kinds of controls. One is part of the plan for making picks efficiently; the other lets the worker interact directly with the cart. The release does not say how often workers will use the handle in Arizona or describe every situation in which the cart needs a worker's help.",
+      "Tim Metzgar, who leads supply chain for The Vitamin Shoppe, is quoted in the announcement describing the partnership as a way to adapt to demand and build a faster supply chain. Those are the customer's objectives. To see whether the plan delivers on them, I’d look at what happened to the total work per order, not only the time the cart spent traveling. A shorter walk is useful, but problems can move to other points in the process. If a checker has to stop often to sort out a camera reading, or if several orders wait for a cart, that affects throughput. These are questions to ask of a future site result, not problems reported by this retailer.",
+      "The other measurement is accuracy. A camera checking that a pick has been placed in the correct position might catch a mistake earlier than a packing station does. That doesn't tell us how often it catches one, how often a worker is asked to check a correct item again, or what the comparison with the previous process would look like. The release gives a reason to measure those things, but it does not publish a site comparison.",
+      "Put those together and this is a plan for warehouse carts that share order movement and checking with people. The promised use spans online picks and replenishment, but measured performance in that building remains an open question. Our source is the December twenty-second announcement issued by Robust A I, including comment from The Vitamin Shoppe. For Pick, Pack and Sort, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "4ac88467-fcb4-52d5-8876-4d53a6f1e4ff",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/4ac88467-fcb4-52d5-8876-4d53a6f1e4ff.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/the-vitamin-shoppe-selects-robot-carts-for-its-arizona-warehouse-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "robot-training-data",
+    "show_name": "Robot Training Data",
+    "key": "t-rex-gives-robot-training-a-record-of-fingertip-contact-2026-06-15",
+    "lang": "en",
+    "title": "T-Rex Gives Robot Training a Record of Fingertip Contact",
+    "description": "Niu and colleagues paired robot actions with synchronized tactile measurements. Their fixed-base two-handed experiments compare how tactile-refinement training helped on 12 bounded manipulation tasks.",
+    "original": "2026-06-15",
+    "original_display": "June 15, 2026 (first arXiv manuscript)",
+    "published": "2026-12-23",
+    "source": "https://arxiv.org/abs/2606.17055v1",
+    "paragraphs": [
+      "June fifteenth, twenty twenty-six. This is Robot Radio. You’re listening to Robot Training Data. Dantong Niu and colleagues have posted a manuscript called T-Rex about training robot hands to react to what they feel. The researchers recorded people directing a real two-arm robot through many short interactions with everyday objects. They kept the camera views, the commands and the sensory readings together. The difference from an ordinary demonstration video is that a later model can see which movement happened when contact changed. That can matter even when the object and both robot hands are already visible.",
+      "Think about pressing on a soft object. A camera might show the hand approaching and then show the object bending. But the video does not directly tell the robot which fingertip started taking more of the load or what happened just before that load changed. In this project there is a record of forces at the fingertips and a record of how the touch-sensor surface changed shape. Those two records capture different aspects of contact. A force reading can tell the system that a load has changed. A picture of deformation at the sensor can retain information about where contact is happening on the surface. Putting those records on the same timeline as actions is the training-data decision at the center of the work.",
+      "The researchers describe collecting roughly a hundred hours for that tactile training stage. The collection is not presented as a hundred hours of repeating one final task. They arranged it around reusable small kinds of movements and varied the objects involved. The paper reports more than two hundred everyday objects and twenty-two basic motion categories. That matters if you want a robot to learn more about contact than the one sequence you happen to demonstrate for a formal test. It is still a particular set of objects and one robot setup, not a list of every object or work surface the system could encounter.",
+      "The paper divides the training into stages. The first uses video recorded from a human point of view to learn broad patterns of actions. That video doesn't give the same contact readings as a robotic fingertip. A middle stage uses the recorded robot interactions, where touch and robot motion can be matched. For the particular evaluation skills, the team then trains further on demonstrations for the task. Separating these stages is useful because the materials are not interchangeable. More human video can add examples of how an action looks. It cannot replace missing robot touch measurements just by showing more of that action.",
+      "There is a related choice when the trained system acts. The researchers separate planning actions at a slower rate from refining them with more frequent touch information. The intent is to let a robot do something about a local change in contact before it has to rethink the whole movement. A planned action might still be the right one, even though the robot needs to alter how it presses or supports an object during the action. The manuscript compares variants of the system, so the question is not just whether sensors were attached, but whether the system used them in a form and at a time that helped.",
+      "The paper reports tests on twelve two-handed manipulation tasks. These are comparisons on a fixed-base robot with the same type of dexterous hands used for the recordings, not evidence about how an arbitrary robot would perform in another facility. The results support the authors' case for this combination of contact data and training on those tasks. They do not establish that the collection is complete or that the policy can safely handle every soft object or uncertain grip. A reader deciding whether to use the data would still want to know which objects and contact situations resemble the one they care about.",
+      "The practical takeaway is a question to ask of any demonstration dataset. When something shifts or bends during a movement, did the recording keep only what the camera saw, or did it also preserve what the robot felt and how it responded? Our source is the first version of the T-Rex manuscript posted to arXiv on June fifteenth. For Robot Training Data, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "fca4c7b4-a0d4-5ac4-b1f3-dc56ccec6645",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fca4c7b4-a0d4-5ac4-b1f3-dc56ccec6645.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-training-data/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-training-data/en/t-rex-gives-robot-training-a-record-of-fingertip-contact-2026-06-15/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "pittsburgh-robotics",
     "show_name": "Pittsburgh Robotics",
     "key": "carnegie-mellon-tests-a-robot-that-works-inside-a-pipe-2024-02-01",
