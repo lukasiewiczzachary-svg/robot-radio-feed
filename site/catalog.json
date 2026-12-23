@@ -1,6 +1,117 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "driver-assist-watch",
+    "show_name": "Driver Assist Watch",
+    "key": "a-traffic-simulator-tests-how-a-slowdown-spreads-2026-12-21",
+    "lang": "en",
+    "title": "A Traffic Simulator Tests How a Slowdown Spreads",
+    "description": "Researchers use recorded vehicle paths to tune a simulation of mixed traffic, then show how interruptions can spread through traffic in a modeled weave.",
+    "original": "2026-12-21",
+    "original_display": "December 21, 2026 (Federal Highway Administration research index)",
+    "published": "2026-12-23",
+    "source": "https://highways.dot.gov/media/290911",
+    "paragraphs": [
+      "December twenty-first, twenty twenty-six. This is Robot Radio. You’re listening to Driver Assist Watch. A research team has published a Federal Highway Administration poster about simulating roads where human drivers and automated vehicles share the same lanes. In one demonstration the researchers interrupted traffic in a lane and watched the slowdown spread through the simulation. The interesting question wasn’t whether a single car could slow down. It was what happened to the other cars that had to respond, some of them far from the original interruption.",
+      "Pedram Beigi and colleagues at George Washington University, the University of Illinois Urbana-Champaign, Northwestern University and the Federal Highway Administration call the framework Next Generation Models. The agency’s research index lists the poster on December twenty-first, even though the suggested citation on the poster is dated twenty twenty-seven. This is a research demonstration, not a change to road rules or a new driving feature tested in public. Its contribution is a way to bring recorded movements of real vehicles into the preparation of a traffic simulation, and then run scenarios in which the traffic mix can change.",
+      "Here’s why that distinction matters. When you simulate traffic, you have to make assumptions about how people follow a car ahead of them or decide to change lanes. Give everyone the same reactions, and you might get a tidy result that doesn’t resemble the variety you see on a real road. Instead, the team used recorded vehicle trajectories from two datasets, including Waymo Moves, to identify driving events and tune the models that describe those behaviors. Think of a trajectory as a record of where a vehicle was over time. It can tell you something about how its motion changed around other vehicles; it isn’t a transcript of what the driver was thinking.",
+      "The researchers stored the fitted model values in reusable libraries. When they set up a simulation, they could draw from those values rather than giving every simulated vehicle identical behavior. They built the framework on the traffic simulator known as Sumo, with a way to add different models of following or changing lanes without rewriting the central simulation. They could also configure whether vehicles communicated, how long a message took to arrive, and what happened when some messages were lost. Those are variables they can change in an experiment. They aren’t promises about how reliably any actual vehicle will communicate.",
+      "One demonstration mixed vehicles on a road where traffic had to weave between lanes. The researchers imposed interruptions in one lane at two points in the simulated run. A chart traces the waves of slowing and stopping that followed. Instead of seeing only a single average speed for the entire road, you can look at when and where the slow traffic spread. That makes it possible to ask whether changing one assumption, like how vehicles react to a slowdown ahead, also changes the behavior of vehicles that weren’t anywhere near the original interruption.",
+      "There’s a limit to what that chart proves. The researchers chose the model, the geometry and the interruptions. They show that the framework can produce and let them examine the resulting waves of traffic. They don’t show that a certain mix of vehicles will reduce crashes, or that a particular driver assistance system is ready for the road. Even a model tuned to recorded trajectories can still get a new intersection, an unusual merge or a very different mix of drivers wrong. The poster lists better calibration for people outside vehicles, along with other changes, as future work.",
+      "The useful step is making it easier to see which assumptions are driving the result. If one simulation predicts that a disruption will dissipate and another shows it traveling back through traffic, you can ask whether the difference comes from the road layout, the fitted driving behavior or the communication assumptions. That makes the simulator a place to pose sharper questions before a field test, not a substitute for one. The source is the Federal Highway Administration’s poster by Pedram Beigi and colleagues. I’m here with Driver Assist Watch, on Robot Radio."
+    ],
+    "audio": {
+      "id": "c802ba75-2397-5ab0-9e3f-08e1e8f30efc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/c802ba75-2397-5ab0-9e3f-08e1e8f30efc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/driver-assist-watch/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/driver-assist-watch/en/a-traffic-simulator-tests-how-a-slowdown-spreads-2026-12-21/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-machine-wraps-tea-bags-one-at-a-time-1943-02-02",
+    "lang": "en",
+    "title": "A Machine Wraps Tea Bags One at a Time",
+    "description": "Mervin Allatt’s tea-bag wrapper uses a timed gate and transfer table to make a sealed package, then feeds the finished wrapper into a stack.",
+    "original": "1943-02-02",
+    "original_display": "February 2, 1943 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US2309621A/en",
+    "paragraphs": [
+      "February second, nineteen forty-three. This is Robot Radio. You’re listening to Pick, Pack, Sort. The United States Patent Office has granted Mervin Allatt a patent for wrapping individual tea bags. The bag already holds the tea when it arrives. Allatt’s machine is meant to put that small, flat bag inside its own sealed outer wrapper and deliver it in a stack. That sounds like a simple piece of packaging, until you try to make the next bag and the next wrapper show up in the right places at exactly the right time, over and over.",
+      "Allatt calls the pieces tea balls in parts of the patent. His drawings and description make clear that he’s talking about small, flat bags, not a round metal tea strainer. The conveyor can receive spaced bags directly from a tea bag machine, or people can load finished bags onto it separately. The patent doesn’t say that every factory used it the same way. It describes a mechanism that could be connected to the bag-making operation or run on its own. The outer wrapping is a different job from filling and closing the inner bag.",
+      "In the illustrated version, the wrapping material comes from a roll, while the tea bags arrive flat on the conveyor. The machine feeds a length of wrapper material and cuts it. The wrapper is held in a curved passage at the end of the bag’s path. When the bag advances into the bend, it carries the wrapper with it, bringing the two sides of the wrapper around the bag. The design uses small moving arms to center the bag and help shape the fold, so the loose sheet doesn’t have to line itself up cleanly by chance. It’s a mechanical answer to a problem you’d solve almost without thinking if you folded the wrapper by hand.",
+      "A gate is what keeps this from becoming a pileup. Allatt shows it blocking the next bag while the preceding one is being wrapped and sealed. The conveyor can bring a bag up toward the gate while another section of the machine is still carrying out its previous movement. Once the gate is clear and the mechanisms are back in position, a pusher advances the next piece. The bags don’t just have to be spaced apart on the belt. Their advance must agree with the cycle of the equipment at the other end.",
+      "From there, a small transfer table takes over. It receives the bag with the material folded around it. Jaws hold the wrapper near the body of the bag, leaving the free edges beyond them. The table turns the package toward the sealer and slides it forward. Heated dies press the free edges together to make the seam, while the bag itself is held back from those edges. The table then returns to line up for the next delivery. The finished package stays with the sealer long enough for the release mechanism to send it down a chute. A pusher sets the package upright against the ones that have already come out, leaving a stack that can be counted and removed.",
+      "One useful detail is the machine’s response to a gap in incoming bags. The patent describes a clutch that lets the operator keep the conveyor moving while the wrapping mechanisms are temporarily disengaged. The idea is to rebuild the spaced row of bags before restarting the rest of the cycle. That is not automatic recognition of an empty belt. It’s a deliberate way for an operator to recover the timing of a line whose movements are otherwise set by cams and their linkages.",
+      "The patent records that particular solution, not measured output from a tea factory or the invention of the tea bag. The lesson is in the handoffs. The wrapper is shaped before the bag reaches it, the gate protects an occupied station, and the transfer table hands a soft package to a tool that makes a sealed edge. Those small decisions are what let a process that looks like one operation from the outside run as a series of timed steps. The source is Mervin Allatt’s United States patent, number two three zero nine six two one. I’m here with Pick, Pack, Sort, on Robot Radio."
+    ],
+    "audio": {
+      "id": "fae60a08-bb72-5002-ab65-68651f70aa26",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/fae60a08-bb72-5002-ab65-68651f70aa26.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-machine-wraps-tea-bags-one-at-a-time-1943-02-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "food-service-robotics",
+    "show_name": "Food Service Robotics",
+    "key": "lawson-puts-ramen-on-the-robots-menu-at-three-stores-2026-12-02",
+    "lang": "en",
+    "title": "Lawson Puts Ramen on the Robot’s Menu at Three Stores",
+    "description": "Lawson plans to add five made-to-order ramen options at three stores in Tokyo and Kanagawa. A TechMagic cooking robot heats the noodles and soup.",
+    "original": "2026-12-02",
+    "original_display": "December 2, 2026 (Lawson announcement, Japan)",
+    "published": "2026-12-23",
+    "source": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+    "paragraphs": [
+      "December second, twenty twenty-six. This is Robot Radio. You’re listening to Food Service Robotics. Lawson says three convenience stores in the Tokyo and Kanagawa area will start selling ramen cooked to order with help from a robot. The five dishes are due to go on sale in phases starting tomorrow. The chain has been trying the same TechMagic cooking equipment with other dishes. What’s new here is the addition of hot soup and noodles to the menu at those three stores, not a claim that a robot now runs the whole kitchen.",
+      "The machine is TechMagic’s I-Robo Two. In a September announcement about Lawson, TechMagic described equipment designed to move a pan the way a cook does when stir-frying food. Lawson says the trial began at selected stores in July of last year and has offered food including fried rice, stir-fried vegetables, fried noodles and pasta. A bowl of ramen asks the equipment to do a different job. For this menu, Lawson describes the robot heating the noodles and the soup. The goal, the retailer says, is to serve both hot from the store’s kitchen after an order, not to hand the customer a preheated bowl sitting on a shelf.",
+      "The announcement gets unusually specific about what the customer buys. At the low end, three hundred ninety-nine yen pays for soy-sauce ramen with noodles, soup and green onion. At the high end, six hundred ninety-nine yen pays for a bigger miso ramen with vegetables and roast pork. Between those are other versions including a white soup with vegetables. Lawson says the ramen starts with around two hundred grams of noodles and three hundred fifty milliliters of soup. A shop can change the finished dish quite a bit while keeping those parts of the cooking job similar. The announcement doesn’t say the robot assembles every topping or hands the bowl to the customer.",
+      "An order may start on a phone, at a register using an order card, or at a dedicated in-store terminal at the Ebina Chuo location. All of those routes still lead to preparation at that store and pickup there. There is no delivery option described for the launch. Lawson estimates about five to ten minutes from order to service, with a caveat that the wait depends on how busy the store is and what was ordered. That’s a customer wait estimate. It doesn’t tell us the cooking cycle time, the number of orders a store could serve in an hour, or how the timing changes when several people order at once.",
+      "There’s one store-level result already in the release, but it’s not from this ramen menu. Lawson says sales of food cooked in the store at Ebina Chuo increased by at least thirty percent compared with before it installed the robot. The comparison includes the store’s existing kitchen products. Lawson also says orders have often come around lunch or at night when nearby restaurants are closed. The release offers no control store or breakdown that would isolate what the robot contributed, and the ramen has not started selling under this announcement yet. Those earlier numbers are a clue about demand, not evidence that the new bowls will sell at the same rate.",
+      "The retail experiment is useful because it puts the robot inside an existing service rather than building the shop around it. The store still has to receive orders, have ingredients ready, fit the cooking into other work and get a hot bowl to the right person. If the new menu works, the next things to look for are how often someone orders it, how quickly it moves during busier hours, and what the staff still have to do to finish each bowl. For now, the record is a dated plan for five ramen dishes at three stores. The sources are Lawson’s December announcement and TechMagic’s earlier account of its work with the chain. I’m here with Food Service Robotics, on Robot Radio."
+    ],
+    "audio": {
+      "id": "0de2fabe-e5e2-5085-a457-515b8996d2fa",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0de2fabe-e5e2-5085-a457-515b8996d2fa.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/food-service-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/food-service-robotics/en/lawson-puts-ramen-on-the-robots-menu-at-three-stores-2026-12-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "rail-mounted-tools-follow-the-work-instead-of-waiting-1971-02-02",
+    "lang": "en",
+    "title": "Rail-Mounted Tools Follow the Work Instead of Waiting",
+    "description": "Jerome Lemelson’s patent shows rail-mounted production tools that approach work on a conveyor or at temporary side stations.",
+    "original": "1971-02-02",
+    "original_display": "February 2, 1971 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US3559256A/en",
+    "paragraphs": [
+      "February second, nineteen seventy-one. This is Robot Radio. You’re listening to The Robot Cell. The United States Patent Office has granted Jerome Lemelson a patent for a factory layout in which the tools don’t always wait for a part to come to them. They can move along tracks beside the work. In one arrangement, a tool travels with a moving part as it carries out a programmed operation. In another, a part leaves the conveyor for a while and comes back after it’s been worked on. The question behind both arrangements is the same: what if the machine on the line could move too?",
+      "Lemelson’s drawings show several versions, rather than one recipe for a production line. In one of them, an overhead track and a floor track run parallel, next to the work. They guide a tool assembly that can be sent to different places along the line. In another drawing, a conveyor runs between routes for tools, so machines on either side can be brought near the same piece of work. Some tools might drill holes or put in fasteners. Others might check a part. Those are examples in the patent, not a record of what any factory installed.",
+      "The layout does more than give a tool a parking spot. Imagine a bulky casting on a moving conveyor. To work on one location as it passes, the tool has to travel with the casting while also making whatever movement the job calls for. A drill might point in a different direction from the direction the machine travels. Those are separate movements. The track brings the tool along the line. The head positions the working end relative to the place it needs to reach. Lemelson also offered a simpler alternative in which the conveyor stops, and the tool works on the part while it’s still.",
+      "Another option is to clear the main conveyor for a particular job. A transfer device moves the work to a temporary station beside the line. A tool might be waiting there or might receive instructions to go there. The patent describes looking for a marker at the station, the work itself, or the pallet carrying it to help the tool line up. After the operation, the same machine or a separate manipulator can move the piece back to the conveyor. The station gives a part somewhere to go while a machine works on it, without assuming that every operation has to happen in the same place.",
+      "If one piece needs several tools, Lemelson describes how they could work from both sides of the conveyor. A large workpiece might need more than one operation, and in some cases the equipment could act at the same time. This doesn’t mean every tool is free to overlap its movements with every other tool. The patent describes programmed sequences and a controller that can send commands to different machines. That controller can, in one arrangement, coordinate the loading, conveyor movement and tool operation, using the planned timing to keep track of where the work should be. Other descriptions use signals from the work or the station to help locate it. Those approaches solve different parts of the alignment problem.",
+      "There’s a useful tradeoff in putting a tool on a track. The track lets one tool reach several places without moving the whole line around it. But a machine that can go to several places now has to be told where to go and when. The controller has to keep the movement of the part and the movement of the tool in agreement, particularly if the conveyor keeps running. The patent also doesn’t establish how quickly that could happen or how often a factory would choose one arrangement over another. What it preserves is a set of options for where a job could take place and what should move to bring the tool to it.",
+      "The next time you see a factory video in which a car body rolls past several stationary machines, try turning that arrangement around in your head. Sometimes it’s the part that travels; sometimes it’s the tool. Lemelson’s patent makes both motions part of the plan. The source is Jerome Lemelson’s United States patent, number three five five nine two five six. I’m here with The Robot Cell, on Robot Radio."
+    ],
+    "audio": {
+      "id": "af82ab33-4f5c-55ea-9cd9-96aae4c2cc2e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/af82ab33-4f5c-55ea-9cd9-96aae4c2cc2e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/rail-mounted-tools-follow-the-work-instead-of-waiting-1971-02-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-human-shift",
     "show_name": "The Human Shift",
     "key": "at-robocup-changsha-teams-shared-the-same-robot-2026-12-21",
