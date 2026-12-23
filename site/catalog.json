@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "the-human-shift",
+    "show_name": "The Human Shift",
+    "key": "at-robocup-changsha-teams-shared-the-same-robot-2026-12-21",
+    "lang": "en",
+    "title": "At RoboCup Changsha, Teams Shared the Same Robot",
+    "description": "Hunan reports the results of the completed Changsha RoboCup invitational. The common robot platform lets student teams focus on how to program and coordinate their players.",
+    "original": "2026-12-21",
+    "original_display": "December 21, 2026 (Hunan provincial results report)",
+    "published": "2026-12-23",
+    "source": "https://www.enghunan.gov.cn/hneng/News/Localnews/202612/t20261221_34131704.html",
+    "paragraphs": [
+      "December twenty-first, twenty twenty-six. This is Robot Radio. You’re listening to The Human Shift. In Changsha, China, the RoboCup Asia-Pacific invitational has finished, and a Brazilian team won both of the humanoid soccer formats reported by the Hunan provincial government. The tournament ended at Hunan University on December twentieth. All twelve teams used the same model of robot, supplied by a company affiliated with Zoomlion. Giving teams a common machine makes it possible to look at what they do with it. It does not make every variable the same, and a score on the soccer field isn't a general test of everything a humanoid robot can do.",
+      "The organizers reported three-a-side and five-a-side soccer results. Team Brazil took first place in both. The University of Malaya's Robotedge team came second in both. The third-place teams differed: a team from Huazhong University of Science and Technology in the smaller format, and a combined team from Hunan University and Jilin University in the larger one. The official results also distinguish soccer matches from events for individual skills. That's a useful distinction. A field result depends on several machines doing a series of things in the same game. An individual test can ask a narrower question about, for example, getting a robot to move a ball accurately to a target.",
+      "The provincial report says that teams used Zvalley's Z-zero-one bipedal humanoids. Zoomlion's announcement also says the event used a common development platform called Robot Ops. The soccer challenge was autonomous rather than a contest of remote driving a robot with a controller from the side. That doesn't remove the work people did beforehand. Teams still had to prepare their entries and make choices about how a robot would interpret what it sees and what it would do next. The rule about the robot making decisions during play tests a different thing from how quickly a person can work a joystick.",
+      "There is a reason to make the robots the same model. In an open hardware contest, different results can reflect differences in the physical machines as well as differences in the software or team preparation. Here, the field offers one starting point for the machines, which reduces one obvious difference. It does not rule out differences in preparation, calibration, team decisions or what happens in an individual game. The published results are not a controlled experiment isolating one software change. They tell us which team did well in the competition that was actually held.",
+      "The event also included industrial and household application challenges. Hunan University reports that its Big Hero X Two team won the industrial challenge and took second in the household challenge. The provincial report credits a team from Hunan Normal University with winning the household event. A competition can give a team something specific to test in each setting. It does not make the industrial challenge a factory deployment, or the household challenge an assessment of how a robot fits into somebody's home. Those are questions for different environments and longer observations.",
+      "And the venue demonstrates another reason people have competitions like this. A university team sees what other teams try with a similar machine, different event formats expose different weaknesses, and the problems that show up under one set of rules can shape what students practice or research next. The Hunan report says there were technical exchanges after the closing ceremony. That is a sign the event was intended to be a place to share lessons, not evidence that a winning system was ready to transfer straight into production work.",
+      "The event began on December seventeenth. The results we are reporting are the outcomes from the tournament that ended on the twentieth, released in the Hunan provincial account on the twenty-first. Our sources are that results report, Hunan University's report on its own teams, and the robot supplier's account of the shared platform. For The Human Shift, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "0db729aa-4fc3-5e2b-964b-a6886b752e82",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/0db729aa-4fc3-5e2b-964b-a6886b752e82.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-human-shift/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-human-shift/en/at-robocup-changsha-teams-shared-the-same-robot-2026-12-21/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "below-the-surface",
+    "show_name": "Robôs abaixo da superfície",
+    "key": "o-ibama-treina-equipes-para-observar-o-que-esta-debaixo-dagua-2026-12-07",
+    "lang": "pt-br",
+    "title": "O Ibama treina equipes para observar o que está debaixo d’água",
+    "description": "Oito servidores do Ibama praticaram em piscina a operação de um robô subaquático em Macaé. O instituto avalia onde o equipamento poderia ajudar em emergências ambientais.",
+    "original": "2026-12-07",
+    "original_display": "7 de dezembro de 2026 (notícia do Ibama)",
+    "published": "2026-12-23",
+    "source": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/servidores-do-ibama-aprendem-a-operar-robo-subaquatico-com-o-objetivo-de-avaliar-o-uso-da-tecnologia-em-emergencias-ambientais/",
+    "paragraphs": [
+      "Sete de dezembro de dois mil e vinte e seis. Esta é a Robot Radio. Você está ouvindo Robôs abaixo da superfície. O Ibama publicou hoje o relato de um treinamento em Macaé, no estado do Rio de Janeiro. Oito servidores praticaram a operação de um veículo subaquático controlado a distância. A ideia era conhecer a ferramenta e avaliar onde ela poderia ajudar numa emergência ambiental. O treinamento aconteceu em outubro, não hoje. E o relato descreve exercícios em piscina, não o uso do robô num acidente. Vale separar essas duas coisas para entender o que o instituto já fez e o que ainda está estudando.",
+      "O equipamento se chama Blue R O V Dois. A sigla em inglês indica um veículo operado remotamente. Nesse caso, uma pessoa continua no comando enquanto a máquina se desloca debaixo da água. Isso é diferente de programar uma missão e esperar que o robô decida sozinho o que fazer ao encontrar uma situação inesperada. O curso relatado pelo Ibama foi voltado a pessoas que precisariam conhecer o equipamento e interpretar o que ele permite observar. Não foi um teste para medir o desempenho de um sistema autônomo.",
+      "A atividade ocorreu nos dias vinte e sete e vinte e oito de outubro, com participação da empresa B R S Robótica. No primeiro dia, os servidores conheceram os componentes mecânicos e elétricos, além dos princípios de operação. Foram apresentadas possibilidades de uso em monitoramento e inspeção. Dá para fazer uma distinção importante aqui. Aprender que um equipamento pode ser usado para observar uma estrutura submersa é um passo. Descobrir se ele permite que a equipe entenda o estado de uma estrutura em condições difíceis é outro. A notícia não apresenta esse tipo de resultado de campo.",
+      "No segundo dia, os participantes assumiram o controle do veículo na piscina e praticaram manobras. Esse ambiente permite que uma equipe observe como os operadores se entendem e como respondem a uma tarefa conhecida. Em água aberta, as condições podem ser diferentes. Pode haver pouca visibilidade, corrente ou obstáculos que a equipe não consegue ver da superfície. Esses são exemplos de questões a avaliar, não dificuldades que o Ibama tenha registrado nesse exercício. O instituto não publicou tempos de resposta, limites de operação nem comparações com outras formas de inspeção.",
+      "Pensar no que fazer com as imagens também ajuda a entender para que serve o treinamento. Em uma avaliação ambiental, uma equipe pode querer saber se há material acumulado em um ponto ou se algo mudou em torno de uma estrutura. Uma imagem pode ajudar a formular a próxima pergunta, mas não necessariamente explica de onde veio o material, se há contaminação ou quanto da área foi afetado. O robô é uma ferramenta de observação. Ele não substitui a interpretação dos profissionais nem os outros tipos de evidência que uma ocorrência pode exigir. Esse é um limite do que se pode concluir a partir de uma imagem, não um defeito observado no veículo de Macaé.",
+      "O Ibama informa que recebeu o equipamento em meados de dois mil e vinte e cinco por meio de um projeto associado à conversão de uma multa ambiental no Rio Grande do Sul. A primeira turma foi capacitada em junho de dois mil e vinte e seis. A turma de outubro ampliou o grupo de pessoas com experiência no equipamento. Isso ajuda a explicar por que o anúncio fala em capacitação, e não em compra de uma frota ou início de um serviço nacional. O Centro Nacional de Emergências Ambientais também menciona o interesse em aprofundar a cooperação com empresas e instituições de pesquisa. A nota não anuncia um novo contrato para esse trabalho.",
+      "O que ficou demonstrado, segundo o relato, é que uma segunda turma praticou a operação e que o instituto está explorando possíveis usos para emergências e avaliações subaquáticas. Para avançar, seria útil saber que tipo de ocorrência motivaria o uso da ferramenta e o que a equipe conseguiu confirmar com ela em condições reais. Por enquanto, nossa fonte é a notícia publicada pelo Ibama em sete de dezembro, sobre a formação realizada em Macaé. Você ouviu Robôs abaixo da superfície, da Robot Radio."
+    ],
+    "audio": {
+      "id": "d0d1be0a-965b-5057-8b67-b71345a85513",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d0d1be0a-965b-5057-8b67-b71345a85513.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/below-the-surface/pt-br/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/below-the-surface/pt-br/o-ibama-treina-equipes-para-observar-o-que-esta-debaixo-dagua-2026-12-07/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "sim-to-real",
+    "show_name": "Sim to Real",
+    "key": "ohm-and-siemens-propose-testing-a-robot-on-the-next-part-2026-12-22",
+    "lang": "en",
+    "title": "Ohm and Siemens Propose Testing a Robot on the Next Part",
+    "description": "Ohm reports two lab deburring trials. A proposed project with Siemens would compare a digital model with the physical workcell and test what changes when a new part arrives.",
+    "original": "2026-12-22",
+    "original_display": "December 22, 2026 (Siemens Cre8Ventures announcement)",
+    "published": "2026-12-23",
+    "source": "https://blogs.sw.siemens.com/cre8ventures/2026/12/22/ohm-robotics-works-with-siemens-cre8ventures-to-help-industrial-robots-master-the-next-part/",
+    "paragraphs": [
+      "December twenty-second, twenty twenty-six. This is Robot Radio. You’re listening to Sim to Real. Siemens Cre8Ventures says it wants to work with Ohm Robotics on a test for industrial robot changeovers. The work they propose starts with deburring, the job of removing unwanted rough material left on the edges of a manufactured part. The question is not simply whether an arm can move a finishing tool. It is how much work the engineers have to do when the part changes. Siemens describes a possible comparison between a digital model of the workcell and a physical robot. That comparison has not been reported as a completed result.",
+      "Picture the next part arriving at a cell that already has a finishing operation. Before a robot can do useful work, someone has to decide where the new object sits, which areas need attention and how the tool should reach them. A drawing of the shape is useful but it doesn't automatically tell the equipment how a particular example is seated in its fixture. Nor does reaching an edge prove that a finished part meets the customer's quality requirement. Those are different steps for an engineer to check when a changeover is being evaluated.",
+      "Siemens reports that Ohm has already tried deburring two different parts on a Fairino robot in Ohm's lab. One was a machined steel plate. The other was a smaller flanged part. The examples used different tools. That tells us what Siemens is proposing to build on. It does not tell us how fast the setup was, how many parts met a quality check, or whether the cell handled normal factory variation. And the two lab examples are not the result of the proposed joint comparison with a digital twin.",
+      "The proposal would start by choosing a reusable skill and deciding which robot, controller and interfaces the collaboration needs to model. A digital twin in this setting is a model of the workcell that engineers can use to try a program before or alongside running it on the real equipment. If a model leaves out a fixture or represents a tool badly, then a convincing-looking simulation might be the wrong evidence for a factory decision. The blog names Siemens modeling tools as things the collaborators would assess. It doesn't say that every interface or physical condition is already represented in those tools.",
+      "There is a second distinction about the role of a language model. Siemens says an engineer can use one in preparing a program, then read, adjust and approve the result. The approved program runs without a language model in the robot's control loop. So the idea is not to let the robot take a sentence from a worker and continuously decide by itself how to move a finishing tool. It is to help prepare an artifact an engineer can inspect and then use in the cell. That description is not, on its own, a qualification that the program or installation is safe. Safety and acceptable part quality would still have to be evaluated for the particular work.",
+      "The comparison Siemens proposes would ask how much engineering time a changeover takes and how it compares with an integrator's estimate for the same job. It also proposes a part new to the system to see whether checking it in the twin first saves time on the physical equipment. For that to tell an engineer anything, both trials have to agree on what counts as finished. A run that moves faster is not a useful saving if the first part needs to go back for more work. The report discusses those measures as things to test, not numbers the companies have already produced.",
+      "The practical value of this announcement is the shape of the proposed comparison. Keep the part and quality requirement clear, distinguish work in simulation from work on the robot, and count the setup time an engineer actually needs before the first acceptable result. The claim to watch for is a measured result from that comparison. Our source is the December twenty-second announcement from Siemens Cre8Ventures about its proposed work with Ohm Robotics. For Sim to Real, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "13ea3389-49f6-59f2-847b-722b4ea8b9ce",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/13ea3389-49f6-59f2-847b-722b4ea8b9ce.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/sim-to-real/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/sim-to-real/en/ohm-and-siemens-propose-testing-a-robot-on-the-next-part-2026-12-22/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "opportunity-looks-all-the-way-around-its-landing-site-2004-02-02",
+    "lang": "en",
+    "title": "Opportunity Looks All the Way Around Its Landing Site",
+    "description": "NASA published Opportunity’s first full-circle, high-resolution color panorama. The 225-frame mosaic shows landing-airbag marks in the small crater at Meridiani Planum.",
+    "original": "2004-02-02",
+    "original_display": "February 2, 2004 (NASA image release)",
+    "published": "2026-12-23",
+    "source": "https://science.nasa.gov/resource/as-far-as-opportunitys-eye-can-see/",
+    "paragraphs": [
+      "February second, two thousand four. This is Robot Radio. You’re listening to Planetary Rovers. NASA has released the first high resolution color panorama to look all the way around Opportunity’s landing site on Mars. There’s a clue in the dirt: a string of marks left by the airbags that cushioned its landing. The marks lead down the inside of the little crater where the spacecraft came to rest. They’re not wheel tracks from a drive. They show how the spacecraft got to that spot before Opportunity began exploring on its own wheels.",
+      "NASA’s image team assembled two hundred twenty-five frames from Opportunity’s panoramic camera to make the mosaic. On the page the image is a long strip. Think about turning in a full circle instead of looking straight out a window. You can see the slope inside the crater, the rim above it and an exposed rock outcrop. The view is unusual because it puts terrain that was behind the camera at one moment and in front of it at another into one continuous picture. The outer edges of the printed strip are a break in the picture, not the end of the view.",
+      "The airbag marks give the image a story in reverse. Start near the final resting place and look back along the line of impressions. The marks are evidence of where the landing system made contact with the ground, even though the rover wasn’t taking these pictures as it bounced. The camera documented what was left afterward. NASA places the spacecraft in a small crater at Meridiani Planum, the broad region the mission targeted. That difference in scale matters: selecting a landing region tells you where to send the spacecraft, not what every meter around it will look like when you get there.",
+      "The rock outcrop offers a different kind of clue. NASA identified it as something the team planned to examine. The panorama shows where the rock is exposed in the crater. It doesn’t tell you, by itself, which minerals make up the rock or how it formed. Seeing an object, deciding whether it’s worth a closer look and testing what it’s made of are three different jobs. A wide picture is particularly good at the first two because it lets you compare one place with the ground around it.",
+      "There was another milestone that day. NASA’s Jet Propulsion Laboratory reported that Opportunity extended its robotic arm for the first time since testing before launch. The team planned to use the arm’s microscope and a spectrometer to examine a patch of soil, then turn the arm’s tool turret to point a different instrument at the same patch. Those were plans for close-up work, not results already visible in the panorama. And the panoramic camera wasn’t limited to ordinary color pictures. The science team explained that the instrument’s filters could also compare how bright rocks and soil looked at different wavelengths. That gave the team another way to decide which targets to investigate.",
+      "That division of work is what makes the February second release interesting for robotics. A panorama lets a team at home see where a candidate target sits relative to slopes and surrounding terrain. A tool on the arm gets close enough to ask a more specific question about that target. When both kinds of observations refer to the same place, they can help put a small instrument reading back in its larger setting. This is useful even before the rover takes a long drive. Right here, the material in front of the rover and the outcrop farther away call for different choices.",
+      "The picture NASA released on February second doesn’t settle the geological history of the site. What it does is give the team something better than a handful of isolated views: a scene they can come back to as they decide what to examine next. If you open the original mosaic, try following the landing marks before looking over to the rock. One tells you how the machine arrived. The other gives it a reason to keep working. Image credit goes to NASA, the Jet Propulsion Laboratory at Caltech, and Cornell University. I’m here with Planetary Rovers, on Robot Radio."
+    ],
+    "audio": {
+      "id": "d8b97e08-03be-5b8d-854a-9ee7100a0bf3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/d8b97e08-03be-5b8d-854a-9ee7100a0bf3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/opportunity-looks-all-the-way-around-its-landing-site-2004-02-02/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "a-shoe-factory-sends-its-work-trays-back-under-the-line-1949-02-01",
