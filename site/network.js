@@ -127,13 +127,42 @@ function rrProviderButtons(reg,container,showID,locale,guid,title){
 }
 function rrArticleProvider(){
  if(v!=='article')return;
- const m=location.pathname.match(new RegExp('^'+B+'/articles/('+rrSlug+')/([a-z-]+)/'+rrSlug+'/?$'));
- const box=document.querySelector('#listen[data-player]');const audio=box?.querySelector('audio');const title=document.querySelector('article h1')?.textContent;
- if(!m||!audio||!title)return;
- try{
-  const u=new URL(audio.src,location.href),g=u.pathname.match(new RegExp('^/lukasiewiczzachary-svg/robot-radio-feed/main/audio/('+rrUuid+')\\.mp3$'));
-  if(u.origin==='https://raw.githubusercontent.com'&&g)rrProviderData().then(reg=>rrProviderButtons(reg,box.querySelector('.controls')||box,m[1],m[2],g[1],title));
+ const m=location.pathname.match(new RegExp('^'+B+'/articles/('+rrSlug+')/([a-z]+(?:-[a-z0-9]+)*)/'+rrSlug+'/?$'));
+ const box=document.querySelector('#listen[data-player]');
+ if(!m||!box)return;
+ const [,showID,locale]=m, controls=box.querySelector('.controls')||box;
+ const crumb=Array.from(document.querySelectorAll('a[data-show-label]')).find(a=>a.dataset.showLabel===showID&&a.closest('nav'));
+ const showTitle=crumb?.textContent?.trim();
+ const spanish=locale.split('-')[0]==='es';
+ const showPath=B+(spanish?'/es':'')+'/shows/';
+ if(crumb&&showTitle&&!controls.querySelector('.rr-episode-show-link')){
+  try{
+   const dest=new URL(crumb.href,location.href);
+   const exact=dest.origin===location.origin&&dest.pathname===showPath&&dest.searchParams.get('show')===showID;
+   if(exact){
+    const a=link(dest.href,(spanish?'Ver programa: ':'View show: ')+showTitle,'rr-episode-show-link');
+    controls.append(document.createTextNode(' '),a);
+   }
+  }catch{}
+ }
+ const audio=box.querySelector('audio'), title=document.querySelector('article h1')?.textContent;
+ let guid;
+ if(audio&&title)try{
+  const u=new URL(audio.src,location.href);
+  const g=u.pathname.match(new RegExp('^/lukasiewiczzachary-svg/robot-radio-feed/main/audio/('+rrUuid+')\\.mp3$'));
+  if(u.origin==='https://raw.githubusercontent.com'&&g)guid=g[1];
  }catch{}
+ rrProviderData().then(reg=>{
+  if(guid)rrProviderButtons(reg,controls,showID,locale,guid,title);
+  const entry=reg[showID]?.[rrProviderLocales[locale]];
+  const verifiedTitle=entry?.title;
+  if(!verifiedTitle||box.querySelector('.rr-article-show-apps'))return;
+  const apps=el('div',null,'controls rr-article-show-apps');
+  const label=el('span',spanish?'Programa en aplicaciones: ':'Show in podcast apps: ');
+  apps.append(label);
+  rrProviderButtons(reg,apps,showID,locale,null,verifiedTitle);
+  if(apps.querySelector('.rr-provider-links'))box.append(apps);
+ });
 }
 rrArticleProvider();
 
