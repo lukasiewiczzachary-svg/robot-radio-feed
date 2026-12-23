@@ -1,6 +1,118 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "robot-grippers",
+    "show_name": "Robot Grippers",
+    "key": "a-toshiba-robot-hand-bends-its-fingers-with-fluid-pressure-1995-01-31",
+    "lang": "en",
+    "title": "A Toshiba Robot Hand Bends Its Fingers With Fluid Pressure",
+    "description": "Kohichi Suzumori’s Toshiba patent uses multiple pressure chambers and direction-dependent stretch to bend flexible fingers inward or outward. The described motions are patent examples, not measured grasp outcomes.",
+    "original": "1995-01-31",
+    "original_display": "January 31, 1995 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US5385080A/en",
+    "paragraphs": [
+      "January thirty-first, nineteen ninety-five. This is Robot Radio. You’re listening to Robot Grippers. Today in Robotics History, a Toshiba patent describes a hand that gives up some of the familiar hardware of a robot gripper. Instead of fingers made from a chain of rigid bars with a joint at each knuckle, it uses flexible cylinders. The inventor is Kohichi Suzumori. The United States patent is number five, three, eight, five, zero, eight, zero. Its question is how a machine can get a grip when the objects it handles vary in shape, softness and how easily they might be damaged.",
+      "Each of the flexible cylinders contains several lengthwise pressure chambers. These are separate spaces inside one continuous finger. The surrounding wall is elastic, but it does not stretch equally in every direction. The patent describes a fiber-reinforced wall that more readily changes length along the cylinder than around its circumference. That bias matters when fluid pressure is applied. If you stretch only one side of a flexible object more than the other, the object can change its curvature. The hand in the drawings uses that idea to make bending part of the finger itself. There is no need for the bending motion to occur at a single point where two rigid pieces meet.",
+      "In one version there are four fingers on the same base, and three chambers in each finger. Tubes bring fluid, such as air, to the chambers. Valves let the design adjust those pressures separately. With one pressure pattern, the four fingers can curl inward around an object. With another, they can bend outward against the inside of an object they can reach into. Those are two different ways of using the same material. A rigid gripper can also grip from inside or outside, but Suzumori's design changes the contact by reshaping the fingers themselves, rather than relying on a fixed set of hard jaws.",
+      "It also matters what is moving and what is staying put. The patent illustrates arrangements in which the fingers shift a held object by bending differently from one another without moving the arm to which the hand is attached. This is a local motion at the end of the arm, not an argument that the hand can manage an entire task by itself. Imagine the difference between carrying a cup across a room and adjusting where it sits in your hand before setting it down. The invention is aimed at motions in the second category as well as simply closing onto the object. The pictures explain proposed motions, not the results of a trial across different cups.",
+      "The flexibility is not a command to apply whatever pressure you want. The fingers change shape because of a relationship between the chamber pressures, the geometry and the material. A change to one of those can change where the fingertips move or how they settle against the workpiece. This is a useful trade in robotics. Putting more of the motion into the material reduces the need for rigid mechanical joints, but it makes the material and the pressure response part of what you must understand. The patent provides examples of ways to control the chambers. It is not a set of universal gripping limits.",
+      "The inventors of hands like this were trying to cover shapes that are difficult for two flat surfaces to hold. That does not mean the patent establishes a successful pick rate for fruit, a damage limit for glass or an approved way to handle a person. It sets out a mechanism and shows how different motions might be coordinated. Those distinctions matter when an old patent looks uncannily like a modern idea. A filing can show that an approach was being worked on without telling you what ultimately shipped.",
+      "The lasting detail is the division of labor between the valve and the finger. The valves vary pressure, but the shape of the finger turns that pressure into a movement. By giving different chambers different jobs, Suzumori proposed an end tool that could change how it grips by changing how it bends. This is Robot Radio. You’ve been listening to Robot Grippers."
+    ],
+    "audio": {
+      "id": "b6d227b6-98a5-5f1a-a4b4-e6356b1515d7",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/b6d227b6-98a5-5f1a-a4b4-e6356b1515d7.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/robot-grippers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/robot-grippers/en/a-toshiba-robot-hand-bends-its-fingers-with-fluid-pressure-1995-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "opportunitys-first-meter-away-from-the-lander-2004-01-31",
+    "lang": "en",
+    "title": "Opportunity’s First Meter Away From the Lander",
+    "description": "NASA confirmed Opportunity had rolled all six wheels from its lander onto Mars. The reconstruction distinguished known terrain from areas without three-dimensional data; a separate rear-camera image showed the empty lander.",
+    "original": "2004-01-31",
+    "original_display": "January 31, 2004 (NASA confirmation and image publication)",
+    "published": "2026-12-23",
+    "source": "https://science.nasa.gov/photojournal/virtual-rover-on-its-own/",
+    "paragraphs": [
+      "January thirty-first, two thousand four. This is Robot Radio. You’re listening to Planetary Rovers. NASA has released a picture of a Mars rover that is not quite what it looks like. The scene shows Opportunity a short distance from its lander, but the rover and the ground are shown through software used by its engineers. A separate view from the rover's rear hazard camera shows the empty lander itself. Taken together, the two records tell the story of a move that ends with all six wheels on Martian soil. This is the roll off the platform, one week of Martian days into the mission, not the landing that delivered the platform in the first place.",
+      "The engineers had to move a machine across a boundary. On the platform, the rover was still sitting on part of the system that had carried it to Mars. After it came down, it would be traveling on a surface the mission had never touched before at that spot. The move was short enough to say in one sentence, but it depended on knowing where the rover was, what was around the lander and what the route looked like from the vehicle's own cameras. There was nobody standing at the end of a ramp with a hand on the machine to make a last-second correction.",
+      "The screenshot came from software NASA says was used to plan the route and simulate the rover's movement. The three-dimensional terrain around the rover was built from pictures taken by Opportunity’s stereo navigation cameras. Stereo means two views of a scene from slightly different places. Features shift by different amounts in those views. With a known camera arrangement, that difference helps estimate how far away a surface is. The resulting virtual terrain lets the team look at shapes and clearances from a viewpoint other than the one the camera was physically in when it took the picture.",
+      "There is a revealing choice in the visualization. For parts of the scene where the rover had not yet collected three-dimensional data, the display used beige. It did not paint every missing patch as perfectly measured ground. A model can be useful precisely because it marks the difference between what was observed and what is still unknown. The screenshot does not prove that the rover made a perfect map or could plan every part of the drive by itself. It is a ground tool, built with rover observations, that helped the engineers reason about a particular planned motion.",
+      "NASA says confirmation that the rover's six wheels had reached the ground arrived at three oh one in the morning Pacific Standard Time, on January thirty-first. That is the reported time the team received confirmation, not a promise that the wheels made contact at that exact instant on Mars. In the NASA depiction, Opportunity is roughly a meter in front of the lander and facing north. The rear hazard camera provided a different view of the milestone: the machine could now look back at the empty platform behind it. A rendered view and a camera image do not play interchangeable roles. One represents the information engineers used to understand the scene; the other records what the rover could see afterward.",
+      "A first meter does not sound impressive compared with the much longer traverses a rover can make. But the questions here were specific. Can this vehicle leave the platform it arrived on? Can the team understand the geometry well enough to plan the move? And after sending the instructions, does the returned evidence show the machine is where it should be? The work goes from observing to modeling, then to action, then back to observation. Leaving any one of those steps out would make it harder to tell the difference between a well-drawn plan and a rover actually standing on the ground.",
+      "The photojournal image is valuable because it preserves a view of that process rather than only a distant destination. It shows how engineers worked with a model that included both visible terrain and gaps in their knowledge. Then the hazard camera looked back at the lander, from the other side of the first drive. This is Robot Radio. You’ve been listening to Planetary Rovers."
+    ],
+    "audio": {
+      "id": "36fbbd21-d4de-5cba-927b-c3a3ba464fab",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/36fbbd21-d4de-5cba-927b-c3a3ba464fab.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/opportunitys-first-meter-away-from-the-lander-2004-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "the-robot-cell",
+    "show_name": "The Robot Cell",
+    "key": "a-printing-machine-uses-a-float-to-control-its-ink-supply-1949-01-31",
+    "lang": "en",
+    "title": "A Printing Machine Uses a Float to Control Its Ink Supply",
+    "description": "R. Hoe’s Swiss patent separates float-operated ink supply from a pair of rollers that work and recirculate the ink. It is an industrial control precursor, not an early robot or measured print-quality result.",
+    "original": "1949-01-31",
+    "original_display": "January 31, 1949 (Swiss patent publication)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/CH259458A/fr",
+    "paragraphs": [
+      "January thirty-first, nineteen forty-nine. This is Robot Radio. You’re listening to The Robot Cell. Today a Swiss patent shows two kinds of automation in a printing machine: regulating the level of ink in a tank and preparing the ink before it reaches the printing cylinder. The document names R. Hoe and Company Limited. Its Swiss number is two, five, nine, four, five, eight. This is the date of the Swiss publication, not the earlier filing date. The equipment was not a robot arm. It belongs here as a precursor: an industrial machine giving separate jobs to a sensor, a mechanical control and the parts that change the material.",
+      "The company starts with the ink, not with the print on the page. Ink may arrive at the press after traveling from where it was made. Its ingredients can settle and its temperature can change, so the condition at the press is not necessarily the condition when the ink left the mill. A machine might have an adequate quantity in its reservoir and still feed ink that is less uniform than intended. Putting more ink in the tank is therefore not the same job as preparing what is already there. This patent is useful because it separates those jobs inside a single piece of equipment.",
+      "One drawing shows a float in the main reservoir. It is attached to a lever that moves a sleeve around a supply tube. When the ink level falls, openings in the sleeve and the tube line up and allow ink to enter. As the level rises, the linkage changes that alignment. There is no electronic controller in the drawing. The surface of the ink moves the float, the float moves a part that admits more ink, and the new ink moves the surface back. That is mechanical feedback: a change in the quantity being controlled affects the very mechanism that supplies it.",
+      "The patent describes a separate pair of rollers whose surfaces move at different speeds. New ink is directed toward them so it can be worked, or milled, as it enters. One roller also extends below the normal ink level. That arrangement lets it pick up ink already in the reservoir and bring it through the working area again. In one of the illustrated versions, a smaller submerged reservoir and a guide help direct ink back through the two rollers. The essential distinction is that these rollers prepare and circulate the ink. They are not simply the same roller that takes the ink away to be used for printing.",
+      "The document shows more than one arrangement for taking conditioned ink onward. Several drawings use a pump. Others show an inking roller serving the press while the pair of working rollers remains physically separate from it. The patent also describes driving the working rollers with an electric motor so the ink can be prepared even while the press is stopped. That does not mean the machine has a sensor for viscosity or color. The float responds to the level, while the action of the rollers is a way to work the material. One loop regulates how much is present. The other mechanism aims to change its condition.",
+      "This distinction turns up in industrial systems that do not look like printing presses at all. A tank can have a sensor indicating that it is full without saying whether the material inside is ready for the next operation. You can then need separate evidence about the material, or a separate process to make it consistent. The Hoe design tries to solve the two jobs mechanically. There are no independently measured print-quality results in the patent, and it does not show that the design was used in any particular printing plant.",
+      "What the drawing gives us is something more modest: a direct view of how one output becomes the next input. As the ink level moves, it changes the position of the inlet. As ink travels toward the press, the working rollers can take some of it round again before it leaves. Neither job should be confused with reading a finished page or judging whether its printing is good. They are two small pieces of automatic control close to the material. This is Robot Radio. You’ve been listening to The Robot Cell."
+    ],
+    "audio": {
+      "id": "5a8f63f1-021b-54e0-bc80-76eb585eb691",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5a8f63f1-021b-54e0-bc80-76eb585eb691.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/the-robot-cell/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/the-robot-cell/en/a-printing-machine-uses-a-float-to-control-its-ink-supply-1949-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "curiosity-looks-beyond-a-dune-before-choosing-its-route-2014-01-31",
+    "lang": "en",
+    "title": "Curiosity Looks Beyond a Dune Before Choosing Its Route",
+    "description": "A Navcam mosaic at Dingo Gap helped engineers assess routes past a roughly one-meter dune. This is the view before the crossing, not evidence of an autonomous decision or a completed route.",
+    "original": "2014-01-31",
+    "original_display": "January 31, 2014 (mosaic release; January 30 capture)",
+    "published": "2026-12-23",
+    "source": "https://science.nasa.gov/resource/curiositys-view-past-dune-at-dingo-gap/",
+    "paragraphs": [
+      "January thirty-first, twenty fourteen. This is Robot Radio. You’re listening to Planetary Rovers. NASA has published a new view from its Curiosity rover, looking west past a sand dune at a place called Dingo Gap. The cameras took the pictures on January thirtieth, on the five hundred twenty-eighth Martian day of the mission. The distinction matters. The date on the release is today, but the scene shows the machine at the eastern edge of the gap after arriving there the previous day. It does not yet show the rover on the other side of the dune.",
+      "Curiosity was traveling through Gale Crater on a long journey toward the lower slopes of Mount Sharp. The people planning the route were not just looking for a clear path a few meters ahead. They were also trying to choose terrain that might make the next part of the trip easier. Images from NASA’s Mars Reconnaissance Orbiter had helped identify Dingo Gap as a possible doorway into that terrain. A view from above is useful at that scale. It can show how ridges, valleys and slopes fit together. It does not tell you everything a wheel will encounter when it reaches the surface of a particular dune.",
+      "That was the value of getting the rover to the edge. Its navigation camera could now look west into a valley that the crew had been assessing from orbit. In the released view, one dune spans the gap between two low scarps. A scarp is a small steep edge or slope in the landscape. NASA describes the dune as about one meter high in the middle, tapering toward the north and south sides. The height by itself does not say which line a rover should follow. The shape of the approach and the terrain beyond matter as well, and a photograph does not establish how firm the sand is under each wheel.",
+      "The picture is a mosaic from the navigation camera, presented as a cylindrical projection. That means multiple camera views were arranged into a panorama rather than made from a single wide exposure. NASA describes the left edge as looking south and the right edge as looking north-northwest. The format lets the team and the public see the relationship between the ends of the dune and the valley behind it. But it is still a representation of the view from where the rover stopped. It does not put the camera over the crest or give the rover a view through the dune.",
+      "The mission team used this evidence while deciding whether crossing the gap made sense. If the other side leads toward more favorable ground, a difficult but short crossing might be worthwhile. If the exit is worse than it looks from orbit, there may be little reason to attempt it. Those are examples of how to weigh the views, not a record of the team's exact scoring system. The NASA caption says the team was evaluating possible driving routes before deciding whether to cross. The contribution of the January picture was to narrow that uncertainty. It did not settle the choice on its own, and it does not show a robot autonomously committing to a valley.",
+      "Curiosity did cross later. A separate JPL photojournal entry shows the dune looking back from the far side, after the crossing. That later image is a different kind of evidence. The first picture is part of a route decision, the later one documents the result. Putting them in the right order gives a better account of what a rover can communicate from a remote site. A panorama may be the careful observation you want before moving. A view back after the drive is part of how you tell that the expected event actually happened.",
+      "The early picture at Dingo Gap is worth a second look for that reason. It is not only a landscape photograph. It is an intermediate piece of work, made when the next part of the journey was still a choice. Engineers could compare a broad orbital view with a closer look from the machine before deciding what to do next. This is Robot Radio. You’ve been listening to Planetary Rovers."
+    ],
+    "audio": {
+      "id": "f4554d56-2ea5-598f-8331-c40f50405ffc",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/f4554d56-2ea5-598f-8331-c40f50405ffc.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/curiosity-looks-beyond-a-dune-before-choosing-its-route-2014-01-31/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "tu-wien-robotics",
     "show_name": "TU Wien Robotics",
     "key": "vienna-opens-a-lab-for-robots-that-learn-with-people-2025-01-31",
