@@ -1,6 +1,119 @@
 [
   {
     "date_policy": "editorial-date-v1",
+    "show": "pittsburgh-robotics",
+    "show_name": "Pittsburgh Robotics",
+    "key": "carnegie-mellon-tests-a-robot-that-works-inside-a-pipe-2024-02-01",
+    "lang": "en",
+    "title": "Carnegie Mellon Tests a Robot That Works Inside a Pipe",
+    "description": "Carnegie Mellon described a modular robot for mapping and repairing distribution pipes. Peoples Gas provided a testbed; the announcement did not establish commercial deployment or a demonstrated long service life.",
+    "original": "2024-02-01",
+    "original_display": "February 1, 2024 (Carnegie Mellon University release)",
+    "published": "2026-12-23",
+    "source": "https://www.cs.cmu.edu/news/2024/pipe-repair-robots",
+    "paragraphs": [
+      "February first, two thousand twenty-four. This is Robot Radio. You’re listening to Pittsburgh Robotics. Carnegie Mellon University has described a research robot for inspecting and repairing existing gas distribution pipes from the inside. The Robotics Institute says the team has evaluated the system in a test facility built by Peoples Gas. That is distinct from sending the machine into a utility network as a routine repair service. The question the prototype asks is whether a robot can do useful work along the inside of a pipe without first requiring workers to dig up the full length that needs attention.",
+      "There is a difference between knowing that a pipe exists and knowing what is happening inside it. An old map may tell you where a line was laid. It will not necessarily tell you what condition a particular stretch is in today. A useful inspection record needs to connect an observation with a position in the pipe. Carnegie Mellon's team describes a mapping module that uses optical measurements to reconstruct the inside surface. The idea is not just to bring back a video and ask someone to recognize a mark from memory. It is to give the inspection team a record that relates what the robot observed to where it observed it.",
+      "The research design makes the jobs modular. Moving the system, mapping the pipe, and applying a repair material are different tasks. A vehicle that can carry a sensor has answered one useful engineering question. It has not necessarily shown that it can move the additional payload needed for a repair job. Likewise a mapping pass does not have to be treated as a repair pass. If the organization only needs to examine a stretch, it can judge the mapping capability on its own against the questions the inspection needs answered.",
+      "Next comes the difference between getting material onto a surface and knowing the service life of a repair. The university describes a module intended to apply a resin lining to the inner wall. A separate team at the University of Illinois developed the material. The funding program, at the United States Department of Energy, sets a long service life as an objective for technologies under the program. That objective is not a measurement of what Carnegie Mellon's robot has achieved. A useful demonstration of the coating operation and evidence about how the repair ages under service conditions answer different questions. The February report describes research and testing, not a completed decades-long observation of a repaired line.",
+      "There is also a gap between distance in development and distance in use. Carnegie Mellon reports a range of about two hundred feet at that point in the project, and describes two kilometers as a longer-term goal. That comparison matters more than a single figure quoted without context. A short test may show that the sensing, motion, and repair functions can be used on the same research platform. Working at a greater distance raises its own questions about keeping track of where observations were made and bringing back a usable record. The university also distinguishes a current design for a larger pipe size from a smaller version still in development. The application is not identical merely because both environments are called pipes.",
+      "The broader Department of Energy program is about rehabilitating aging distribution lines while reducing the disruption and cost of excavation. That gives us a reason to care about the distinction between field deployment and a controlled evaluation. A prototype is a chance to learn what an inspection or repair tool can do; the remaining tests and operator requirements determine where it might actually make sense to use it. Even a good result in one test setup does not imply that all pipes, materials, or operating conditions are covered.",
+      "The February first report names Howie Choset and research scientist Lu Li on the Carnegie Mellon team. Our sources are the university's research announcement and the Department of Energy's description of the repair research program. The result to take away is a testbed evaluation that brings mapping and repair into the same design, with larger-scale use still a goal. For Pittsburgh Robotics, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "e4fbff60-9168-5c15-b2b4-2c296305eb0e",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/e4fbff60-9168-5c15-b2b4-2c296305eb0e.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pittsburgh-robotics/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pittsburgh-robotics/en/carnegie-mellon-tests-a-robot-that-works-inside-a-pipe-2024-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-conveyor-stops-pushing-when-a-package-has-to-wait-1966-02-01",
+    "lang": "en",
+    "title": "A Conveyor Stops Pushing When a Package Has to Wait",
+    "description": "Robert Gotham described sensing a stopped article and lifting a group of carrying rollers out of contact with the moving drive. The arrangement let one region wait while the conveyor drive continued.",
+    "original": "1966-02-01",
+    "original_display": "February 1, 1966 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US3232415A/en",
+    "paragraphs": [
+      "February first, nineteen sixty-six. This is Robot Radio. You’re listening to Pick, Pack and Sort. Robert Gotham has a United States patent for a power roller conveyor that can let packages wait without continuing to drive every roller beneath them. The question is familiar anywhere two processes run at different speeds. If a package reaches a stage that cannot accept it yet, what should happen to the effort pushing it from behind? The patent proposes a way to take that effort away from a selected group of rollers without having to stop the drive for the whole conveyor.",
+      "Start with an ordinary powered section. Rollers under the package turn and move it forward. In the patent's design a moving drive member below the carrying rollers can turn them by contact. The drive member does not have to be attached to each package or to each roller by a separate motor. That gives the conveyor a useful second option. If the carrying rollers are lifted out of contact with that moving member, the drive can keep running underneath without continuing to turn those rollers. The effect is local to the group taken out of drive.",
+      "The design also distinguishes between the ordinary carrying rollers and sensing rollers at intervals along the bed. A package paused over a sensing roller can actuate the control mechanism there. In the patent's description, associated levers and a control shaft move a biased bar. That bar has inclined projections positioned to lift a series of carrying rollers clear of the drive. The important point is where the mechanism puts the decision. The conveyor doesn't have to know where the package was sent from, what's inside it, or what the next station is doing. It responds to a package stopping in the relevant part of the line.",
+      "That is different from making the package slip against rollers that continue to try to take it forward. If several packages are waiting, what happens to the force on each one depends on how the conveyor deals with the buildup. Removing drive locally gives the waiting stretch a different behavior from the stretch that's still bringing packages forward. It does not move the package off the conveyor or remove every force from it. Instead it changes whether that portion of the roller bed is still being driven. As the condition releases, the mechanism can return toward its normally biased position and the rollers can make contact with the moving drive again.",
+      "The word bearingless in the patent deserves a careful reading. The carrying rollers in the described arrangement are supported and guided at their ends, with some freedom to move as the mechanism changes their position. The patent specifically includes bearings in its description of the sensing rollers. The name of the patent therefore should not be read as a claim that there are no bearings anywhere in the machine. The distinction matters because the two kinds of rollers have different jobs. One group normally supports and moves the loads; a sensing roller participates in deciding when that drive should go away.",
+      "A waiting zone is not the same thing as making a slow operation run faster. If the next process continues to refuse work, a finite conveyor can still fill up. What Gotham proposes is a way to make that waiting less dependent on turning every roller all the time. It's also a reminder that an accumulation problem can be addressed at the place where the force gets into the conveyor. You don't have to start by changing every package route or adding a new drive to each individual roller.",
+      "The patent describes a design, not an operating report from a warehouse. It does not supply a general estimate of energy savings or tell us that the mechanism worked with every possible load. Its contribution is a particular way to sense a waiting package and temporarily disconnect selected carrying rollers from the common drive. Our source is Robert Gotham's United States patent number three, two, three, two, four, one, five, granted today. For Pick, Pack and Sort, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "5fe8e820-fc49-586f-8dae-a2c36bd0d487",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/5fe8e820-fc49-586f-8dae-a2c36bd0d487.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-conveyor-stops-pushing-when-a-package-has-to-wait-1966-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "pick-pack-sort",
+    "show_name": "Pick, Pack, Sort",
+    "key": "a-case-filler-arranges-bottles-before-they-drop-1955-02-01",
+    "lang": "en",
+    "title": "A Case Filler Arranges Bottles Before They Drop",
+    "description": "Allan Davis proposed forming a group of bottles to match a partitioned case, shifting the supporting grid to let them through, and transferring the group through a lowering basket.",
+    "original": "1955-02-01",
+    "original_display": "February 1, 1955 (U.S. patent grant)",
+    "published": "2026-12-23",
+    "source": "https://patents.google.com/patent/US2701085A/en",
+    "paragraphs": [
+      "February first, nineteen fifty-five. This is Robot Radio. You’re listening to Pick, Pack and Sort. Allan Davis has a United States patent for a machine that loads bottles into a case divided into individual cells. Put a group of bottles above a case, and there is still a problem to solve. The bottles have to line up with the spaces between the partitions. If they are only roughly in rows, a case that looks ready from the side can still be in the wrong place for the bottles to enter. Davis's patent treats building the group and lowering it into the case as different jobs.",
+      "The drawing starts with articles coming in on a feed conveyor. The machine brings them into rows and advances those rows in stages. The spacing is intended to match the pattern of the case below. There are guides to keep successive bottles in columns. This is not a device that looks at an arbitrary box and works out where it should put things. The machine's guides and moving parts establish a pattern that can be repeated for the intended case. Each row that it adds is part of the group it will transfer later.",
+      "For a while, the bottles rest on longitudinal rails in a grid. With the rails in their normal position, they provide a surface the bottles can ride on as the conveyor advances. Davis describes the bottles leaning slightly to one side, and a support near their necks helps manage that tilt. This detail is an attempt to control how they rest while advancing. It is not presented as the case dividers doing the work of straightening a loosely arranged group. The machine manages the geometry before the articles reach the case.",
+      "When the required rows have collected, the machine shifts the grid sideways. That movement is across the lengthwise path of the conveyor. The arriving group continues forward into alignment with the openings. Only then can the bottles descend from the grid into the receiving basket below. The point of the sideways move is that the same grid that has been supporting the group can now allow it through. There is a difference between withdrawing support somewhere under a bottle and letting the entire group descend through corresponding openings in an arranged pattern.",
+      "Below the grid is the basket, which is a transfer device and not the case that leaves the machine. Once the group is in the basket, the mechanism lowers the basket toward a case that is waiting below it. Only after that handoff does the group enter the cells of the case. The patent's layout therefore doesn't ask the bottles to fall from the top conveyor straight into a box passing by underneath. It creates an intermediate place to receive them and a separate lowering movement to place them.",
+      "That separation gives an engineer several things to check. Did enough rows arrive to form the group? Are the group and grid aligned for release? Is the case positioned to receive the bottles? Those questions are not interchangeable. An empty case waiting below the equipment does not tell you whether the next group above it is complete. And a complete group does not establish that the case has arrived. A line can be automatic only to the extent it deals with those handoffs, not just because it can move bottles from one end of a conveyor to another.",
+      "Davis uses bottles to explain the mechanism but identifies other similarly shaped items, such as cans, as possible articles for a case with cells. That is a description of the proposed scope, not a record of tested products or of the number of bottles broken during operation. The patent gives a layout for creating a group, changing the support beneath it, and transferring it downwards in a controlled sequence. It does not tell us what a specific bottling plant achieved with it.",
+      "Our source is Allan Davis's United States patent number two, seven, zero, one, zero, eight, five, granted today and assigned to the Davis Caser Company. For Pick, Pack and Sort, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "655a605e-2b8c-539c-800f-50635c1e3bc3",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/655a605e-2b8c-539c-800f-50635c1e3bc3.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/pick-pack-sort/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/pick-pack-sort/en/a-case-filler-arranges-bottles-before-they-drop-1955-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
+    "show": "planetary-rovers",
+    "show_name": "Planetary Rovers",
+    "key": "nyu-designs-a-rover-whose-wheels-also-dig-2017-02-01",
+    "lang": "en",
+    "title": "NYU Designs a Rover Whose Wheels Also Dig",
+    "description": "NYU Tandon students proposed using the same wheels to propel a competition rover and collect simulated regolith. The report documents the build phase, not a competition result or actual Mars hardware.",
+    "original": "2017-02-01",
+    "original_display": "February 1, 2017 (NYU Tandon project report)",
+    "published": "2026-12-23",
+    "source": "https://engineering.nyu.edu/news/mining-mars-robotics-design-team-builds-robot-nasa-competition",
+    "paragraphs": [
+      "February first, twenty seventeen. This is Robot Radio. You’re listening to Planetary Rovers. At New York University’s Tandon School of Engineering, a student team is building a rover whose wheels help it dig. It isn't going to Mars. It's an entry in a NASA competition on Earth, where students have to navigate simulated terrain and bring back material. NYU describes a machine in development, with a first build begun over winter break and the event still ahead. What the team has proposed is a way for the same hardware to do two jobs: get the vehicle to where it needs to work, and collect something once it gets there.",
+      "For the competition described in the university report, teams have to move around a simulated Martian surface and collect more than ten kilograms of material in a ten-minute window. That material stands in for regolith, the loose material at the surface of a rocky world. The setup is a bounded engineering task. It gives teams an arena, a time limit, and a material to move. Meeting that requirement in an Earth test environment would not establish that the machine could survive a launch, operate in the Martian atmosphere, or dig into any patch of actual Martian ground.",
+      "The NYU team has described a four-wheel-drive design. The wheels can move the rover and, in the concept described, also dig and deposit material into a collecting bin. That changes how you think about the jobs the vehicle must perform. If you build a separate scoop, you can choose the scoop and the drive wheels for their individual functions. If the wheels also collect material, you are asking the same parts to do well in both situations. You may save hardware, but a shape that digs well is not automatically the shape you would prefer for driving. The NYU story describes the design choice, not a head-to-head measurement between two finished versions.",
+      "The report names Orion Doscher as the team captain and says twenty-nine students were involved, from undergraduates to graduate students. They were looking for a light, compact machine and were using carbon fiber and parts made with three-dimensional printing. The practical point of printing, for this team, was not only the initial shape. It made some pieces easier to replace or resize while the design was still changing. In a student workshop, time between one test and the next can matter as much as the length of an individual test. The university quotes the team’s reasoning for the build; it does not supply a measured repair time from the event.",
+      "There's a separate competition question about how the robot is directed. NYU distinguishes a planned camera-based navigation approach from the work already done on the physical machine. Full autonomy is identified as a goal. It would be a mistake to turn that goal into a report that the rover had already mapped the arena and driven itself around it. The team was also developing a communications check based on repeated signals between the rover and a computer. Keeping track of whether a communications link is still present is not itself the same as achieving autonomous navigation. Those are two ways of reducing different uncertainties in an entry that's still being built.",
+      "The competition judged more than the amount of material collected. The university's account also describes factors such as the vehicle's weight, power use, communications bandwidth, and autonomy. Those criteria help explain why the team doesn't simply choose the biggest vehicle it can make. New hardware can add capacity, but it also adds mass and demands elsewhere in the design. A useful competition machine is one whose parts fit the job together, rather than a collection of individually impressive parts.",
+      "The February first report is an announcement from the build phase. It doesn't tell us who won the competition or establish that the proposed wheels or navigation met every target. It does give us a way to understand the team's decision before the event: if one part can drive and dig, can the robot carry fewer parts without losing what either task needs? Our source is the February first report from New York University's Tandon School of Engineering. For Planetary Rovers, this is Robot Radio."
+    ],
+    "audio": {
+      "id": "1f44ec09-1d15-53d9-bba2-7702edcd2770",
+      "url": "https://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/1f44ec09-1d15-53d9-bba2-7702edcd2770.mp3",
+      "rss": "https://lukasiewiczzachary-svg.github.io/robot-radio-feed/shows/planetary-rovers/feed.xml"
+    },
+    "cover": "/robot-radio-feed/articles/planetary-rovers/en/nyu-designs-a-rover-whose-wheels-also-dig-2017-02-01/cover.jpg"
+  },
+  {
+    "date_policy": "editorial-date-v1",
     "show": "the-robot-cell",
     "show_name": "The Robot Cell",
     "key": "an-assembly-line-lets-each-station-work-at-its-own-pace-1983-02-01",
