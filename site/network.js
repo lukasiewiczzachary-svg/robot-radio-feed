@@ -184,12 +184,6 @@ for(const row of items){const box=el('article',null,'show-episode');const label=
 }catch{out.replaceChildren(el('p',t.unavailable),link(route('shows'),t.overview,'btn'))}}
 async function shows(){const index=await(await load('site/show-locales.json')).json();const rows=index[l]||{};const preferred=['robot-foundation-models','humanoid-dispatch','the-robot-cell','autonomous-delivery-vans','robotics-capital'];if(by('topic-links'))by('topic-links').replaceChildren(...preferred.filter(k=>rows[k]).map(k=>link(route('shows')+'?show='+k,rows[k].title,'chip')));for(const x of document.querySelectorAll('[data-show-label]'))if(rows[x.dataset.showLabel])x.textContent=rows[x.dataset.showLabel].title;
 if(!by('show-results'))return;if(show&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(show))return showDetail(show);
-const shelf=by('locale-feature');
-if(shelf){
- const catalog=await(await load('site/catalog.json')).json();
- const chosen=Array.from(new Map(catalog.filter(a=>a.lang===l&&a.audio).map(a=>[a.show,a]).reverse()).values()).reverse().slice(0,3);
- if(chosen.length){const list=el('ul');for(const a of chosen){const li=el('li');li.append(el('small',rows[a.show]?.title||a.show_name),link(article(a)+'#listen',a.title));list.append(li)}shelf.replaceChildren(el('h2',t.featured_audio),list);shelf.hidden=false}
-}
 const input=by('filter-shows'), count=by('directory-count'), out=by('show-results');
  let directoryProviders={};
  function render(){const filter=input?.value.trim()||query;const entries=Object.entries(rows).filter(([id,r])=>!filter||norm(r.title+' '+r.description).includes(norm(filter))).sort((a,b)=>a[1].title.localeCompare(b[1].title,l));
@@ -197,7 +191,13 @@ const input=by('filter-shows'), count=by('directory-count'), out=by('show-result
  const cards=entries.map(([id,r])=>{const card=el('article',null,'directory-card');const h=el('h3');h.append(link(route(v==='listen'?'listen':'shows')+'?show='+id,r.title));const rss=link(B+'/'+feedOf(id),t.rss_short,'directory-rss');rss.setAttribute('aria-label',t.feed+': '+r.title);card.append(h,el('p',r.description,'muted'),rss);rrProviderButtons(directoryProviders,card,id,l,null,r.title);return card;});
  out.replaceChildren(...(cards.length?cards:[el('p',t.empty,'muted')]));}
  input?.addEventListener('input',render);render();
- void rrProviderData().then(links=>{if(Object.keys(links).length){directoryProviders=links;render();}});}
+ void rrProviderData().then(links=>{if(Object.keys(links).length){directoryProviders=links;render();}});
+ const shelf=by('locale-feature');
+if(shelf)void load('site/catalog.json').then(r=>r.json()).then(catalog=>{
+ const chosen=Array.from(new Map(catalog.filter(a=>a.lang===l&&a.audio).map(a=>[a.show,a]).reverse()).values()).reverse().slice(0,3);
+ if(chosen.length){const list=el('ul');for(const a of chosen){const li=el('li');li.append(el('small',rows[a.show]?.title||a.show_name),link(article(a)+'#listen',a.title));list.append(li)}shelf.replaceChildren(el('h2',t.featured_audio),list);shelf.hidden=false}
+}).catch(()=>{});
+}
 const storyPhotos={
  "robbyant-robot-map-memory-2026-11-27":{"show":"robot-foundation-models","file":"mapping-robot","en":"A lidar-equipped mobile research robot. File photo, not Robbyant’s hardware.","es":"Robot móvil de investigación equipado con lidar. Foto de archivo, no del equipo de Robbyant.","credit":"S. Winkvist","page":"https://commons.wikimedia.org/wiki/File:LIDAR_equipped_mobile_robot.jpg","license":null,"licenseName":null,"height":1005,"width":1280},
  "volvo-hexagon-ghent-2026-11-26":{"show":"humanoid-dispatch","file":"humanoid-research","en":"Researchers with the R1 humanoid in Genoa. File photo, not Volvo’s trial.","es":"Investigadores con el humanoide R1 en Génova. Foto de archivo, no de la prueba de Volvo.","credit":"European Commission / © European Union, 2026","page":"https://commons.wikimedia.org/wiki/File:P058324-237007.jpg","license":"https://creativecommons.org/licenses/by/4.0/","licenseName":"CC BY 4.0","height":853,"width":1280},
