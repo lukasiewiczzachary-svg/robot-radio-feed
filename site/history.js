@@ -101,7 +101,9 @@
  by('today').onclick=()=>{today=getToday();m=today.month;d=today.day;by('month').value=m;refreshDays();change(true)};
  render();
  const read=path=>fetch(B+'/'+path).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
- Promise.all([read('site/catalog.json'),read('site/listen-index.json').catch(()=>null)]).then(([data,queue])=>{
+ Promise.all([read('site/catalog.json'),read('site/listen-index.json').catch(()=>null),
+   read('site/catalog-delta.json').catch(()=>[])]).then(([base,queue,delta])=>{
+   const data=[...(Array.isArray(delta)?delta:[]),...base];
    listenUnavailable=!Array.isArray(queue);
    for(const entry of listenUnavailable?[]:queue){
      const url=entry?.audio&&localAudio(entry.audio);

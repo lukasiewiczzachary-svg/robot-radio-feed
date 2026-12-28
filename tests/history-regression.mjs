@@ -35,7 +35,7 @@ async function start(query='',opts={}){
  const by=id=>map['rr-history-'+id], all=(e)=>[e,...e.children.flatMap(all)];
  const document={documentElement:{lang:opts.es?'es':'en'},getElementById:id=>map[id],createElement:x=>new Element(x),addEventListener(){}};
  const location={get href(){return href},get pathname(){return new URL(href).pathname},origin:root,search:query,replace(v){nextPatch=v}};
- const fetch=async path=>{const isCatalog=path.endsWith('catalog.json');return {ok:!(isCatalog?opts.catalogFail:opts.indexFail),json:async()=>isCatalog?(opts.catalog??catalog):index};};
+ const fetch=async path=>{if(path.endsWith('catalog-delta.json'))return {ok:!opts.deltaFail,json:async()=>opts.delta??[]};const isCatalog=path.endsWith('catalog.json');return {ok:!(isCatalog?opts.catalogFail:opts.indexFail),json:async()=>isCatalog?(opts.catalog??catalog):index};};
  const DateMock=class extends Date{constructor(...args){super(...(args.length?args:[now]))}};
  vm.runInNewContext(script,{Date:DateMock,URL,URLSearchParams,Intl,document,fetch,location,history:{replaceState(_a,_b,x){href=x.href}},Option:class extends Element{constructor(label,value){super('option');this.textContent=label;this.value=value}},setInterval(fn){timer=fn},window:{addEventListener(){}}});
  await new Promise(resolve=>setImmediate(resolve));
@@ -69,3 +69,12 @@ const empty=await start('',{catalog:[]});assert.match(empty.status(),/No publish
 const badAudio=[root+base+'/audio/legacy.mp3','https://raw.githubusercontent.com/another/repo/main/audio/legacy.mp3',raw+'legacy.mp3?x=1',raw+'legacy.mp3#x',raw+'other.mp3','http://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/legacy.mp3'];
 for(const url of badAudio){const x=await start('?month=12&day=01',{catalog:[cardData('audio-negative','1970-12-01',{audio:{id:'legacy',url}})]});assert.equal(x.links().filter(a=>a.href.includes('/audio/')).length,0,url);assert.match(x.status(),/0 with audio/);}
 console.log('History regressions pass: original dates, audio, unavailable/empty, locale, URL pairs and Pacific midnight.');
+
+const delta = cardData('delta-only','1981-10-13',{audio:makeAudio('legacy')});
+const added = await start('?month=10&day=13',{delta:[delta],catalog:[]});
+assert.equal(added.cards().length,1);
+assert.equal(added.links().filter(a=>a.href.includes('/audio/')).length,1);
+const dup = await start('?month=10&day=13',{delta:[delta],catalog:[delta]});
+assert.equal(dup.cards().length,1);
+const optional = await start('?month=12&day=01',{deltaFail:true});
+assert.equal(optional.cards().length,2);
