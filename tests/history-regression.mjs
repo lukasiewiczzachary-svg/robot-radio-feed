@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const script=read('site/history.js');
-for(const route of ['history/index.html','es/history/index.html'])assert.match(read(route),/site\/history\.js\?v=5/);
+for(const route of ['history/index.html','es/history/index.html'])assert.match(read(route),/src="\/robot-radio-feed\/site\/history\.js\?v=6"/);
 const root='https://lukasiewiczzachary-svg.github.io', base='/robot-radio-feed';
 class Element{
  constructor(tag){this.tag=tag;this.children=[];this.value='';this.textContent=''}
@@ -35,7 +35,7 @@ async function start(query='',opts={}){
  const by=id=>map['rr-history-'+id], all=(e)=>[e,...e.children.flatMap(all)];
  const document={documentElement:{lang:opts.es?'es':'en'},getElementById:id=>map[id],createElement:x=>new Element(x),addEventListener(){}};
  const location={get href(){return href},get pathname(){return new URL(href).pathname},origin:root,search:query,replace(v){nextPatch=v}};
- const fetch=async path=>{if(path.endsWith('catalog-delta.json'))return {ok:!opts.deltaFail,json:async()=>opts.delta??[]};const isCatalog=path.endsWith('catalog.json');return {ok:!(isCatalog?opts.catalogFail:opts.indexFail),json:async()=>isCatalog?(opts.catalog??catalog):index};};
+ const fetch=async path=>{if(path.endsWith('catalog-delta.json'))return {ok:!opts.deltaFail,json:async()=>opts.delta??[]};const isCatalog=path.endsWith('catalog.json');return {ok:!(isCatalog?opts.catalogFail:opts.indexFail),json:async()=>isCatalog?(opts.catalog??catalog):(opts.index??index)};};
  const DateMock=class extends Date{constructor(...args){super(...(args.length?args:[now]))}};
  vm.runInNewContext(script,{Date:DateMock,URL,URLSearchParams,Intl,document,fetch,location,history:{replaceState(_a,_b,x){href=x.href}},Option:class extends Element{constructor(label,value){super('option');this.textContent=label;this.value=value}},setInterval(fn){timer=fn},window:{addEventListener(){}}});
  await new Promise(resolve=>setImmediate(resolve));
@@ -68,7 +68,6 @@ const empty=await start('',{catalog:[]});assert.match(empty.status(),/No publish
 
 const badAudio=[root+base+'/audio/legacy.mp3','https://raw.githubusercontent.com/another/repo/main/audio/legacy.mp3',raw+'legacy.mp3?x=1',raw+'legacy.mp3#x',raw+'other.mp3','http://raw.githubusercontent.com/lukasiewiczzachary-svg/robot-radio-feed/main/audio/legacy.mp3'];
 for(const url of badAudio){const x=await start('?month=12&day=01',{catalog:[cardData('audio-negative','1970-12-01',{audio:{id:'legacy',url}})]});assert.equal(x.links().filter(a=>a.href.includes('/audio/')).length,0,url);assert.match(x.status(),/0 with audio/);}
-console.log('History regressions pass: original dates, audio, unavailable/empty, locale, URL pairs and Pacific midnight.');
 
 const delta = cardData('delta-only','1981-10-13',{audio:makeAudio('legacy')});
 const added = await start('?month=10&day=13',{delta:[delta],catalog:[]});
@@ -78,3 +77,34 @@ const dup = await start('?month=10&day=13',{delta:[delta],catalog:[delta]});
 assert.equal(dup.cards().length,1);
 const optional = await start('?month=12&day=01',{deltaFail:true});
 assert.equal(optional.cards().length,2);
+
+const datedAudio=[
+ ['d1e8dd17-ee38-5da7-bcd3-830b3674c649',raw+'2026-12-18/d1e8dd17-ee38-5da7-bcd3-830b3674c649.mp3'],
+ ['258d63f1-c714-5fac-9f32-79a41545c874',raw.replace('/main/audio/','/main/audio-batches/')+'2026-12-29/258d63f1-c714-5fac-9f32-79a41545c874.mp3'],
+];
+const audioDate='?month=12&day=20';
+const listenLinks=x=>x.links().filter(a=>a.textContent==='Listen').map(a=>a.href);
+for(const [id,url] of datedAudio){
+ const row=cardData('dated-audio','1970-12-20',{audio:{id,url}});
+ const entry={show:row.show,lang:row.lang,guid:id,audio:url,duration:360};
+ const good=await start(audioDate,{catalog:[row],index:[entry]});
+ assert.deepEqual(listenLinks(good),[url]);
+ assert.match(good.status(),/1 with audio/);
+ for(const mismatch of [{show:'other-show'},{lang:'es'},{guid:'different-guid'},{audio:raw+id+'.mp3'},{duration:0}]){
+  const x=await start(audioDate,{catalog:[row],index:[{...entry,...mismatch}]});
+  assert.deepEqual(listenLinks(x),[],JSON.stringify(mismatch));
+  assert.match(x.status(),/0 with audio/);
+ }
+ for(const rejected of [
+  url.replace('/main/','/other-ref/'),url.replace('/robot-radio-feed/','/other-repo/'),
+  url.replace('raw.githubusercontent.com','other.test'),url.replace('https:','http:'),
+  url.replace(/2026-12-\d{2}/,'2026-02-29'),
+  url.replace(id,'extra/'+id),url.replace(id,'not-a-guid'),url+'?x=1',url+'#x',
+  url.replace('https://','https://user@'),url.replace('.com/','.com:8443/'),
+ ]){
+  const x=await start(audioDate,{catalog:[{...row,audio:{id,url:rejected}}],index:[{...entry,audio:rejected}]});
+  assert.deepEqual(listenLinks(x),[],rejected);
+  assert.match(x.status(),/0 with audio/);
+ }
+}
+console.log('History regressions pass: original dates, legacy and dated audio, index identity, URL refusals, unavailable/empty, locale, and Pacific midnight.');
