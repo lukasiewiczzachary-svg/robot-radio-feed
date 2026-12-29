@@ -20,7 +20,18 @@
  const safe=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
  // The production catalog supplies independently reviewed article sources.
  const sourceURL=value=>{try{const u=new URL(value);const unsafe=[...u.searchParams].some(([k,v])=>/^(url|redirect|next|continue|target|destination)$/i.test(k)&&/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(v.trim()));return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&!unsafe&&u.hostname.includes('.')?u.href:''}catch{return ''}};
- const localAudio=value=>{try{const u=new URL(value);return u.origin==='https://raw.githubusercontent.com'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&/^\/lukasiewiczzachary-svg\/robot-radio-feed\/main\/audio\/[a-z0-9-]+\.mp3$/.test(u.pathname)?u.href:''}catch{return ''}};
+ const localAudio=value=>{
+   try{
+     const u=new URL(value);
+     if(u.origin!=='https://raw.githubusercontent.com'||u.username||u.password||u.port||u.search||u.hash)return '';
+     const base='/lukasiewiczzachary-svg/robot-radio-feed/main/';
+     if(!u.pathname.startsWith(base))return '';
+     const path=u.pathname.slice(base.length);
+     if(/^audio\/[a-z0-9-]+\.mp3$/.test(path))return u.href;
+     const dated=path.match(/^(?:audio|audio-batches)\/(\d{4}-\d{2}-\d{2})\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\.mp3$/);
+     return dated&&realDate(dated[1])?u.href:'';
+   }catch{return ''}
+ };
  const listenKeys=new Set();let listenUnavailable=false;
  const identity=(show,lang,guid,url)=>JSON.stringify([show,lang,guid,url]);
  const audioURL=row=>{
